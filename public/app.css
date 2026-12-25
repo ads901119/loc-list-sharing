@@ -64,6 +64,7 @@ dialog form,dialog>div{display:grid;gap:14px}
 .maplibregl-ctrl-group button.base{width:auto;padding:0 12px;min-height:36px;color:#18202b;font:500 14px/1 inherit;font-family:inherit}
 .maplibregl-ctrl-group button.gps{display:grid;place-items:center;padding:0;color:#18202b}.maplibregl-ctrl-group button.gps[aria-pressed=true]{color:#0b6fd6}
 .maplibregl-ctrl-attrib{font-size:13px}.maplibregl-popup-content{color:#18202b;font:500 14px/1.4 "Noto Sans JP",sans-serif;padding:6px 10px}
+.spot{color-scheme:light}.spot .maplibregl-popup-content{padding:12px;border-radius:10px}.spot .maplibregl-popup-content div{display:grid;gap:10px;font-size:16px}.spot b{overflow-wrap:anywhere}.err{color:var(--shu);font-weight:500}.err:empty{display:none}
 @media(max-width:760px){
  header{flex-wrap:wrap;padding:6px 10px}#home{gap:6px;padding:0}#home b{font-size:16px}#home svg{width:27px}.search{order:9;flex:1 1 110px;max-width:none;margin:0 0 4px}nav{flex:1 0 auto;justify-content:end}nav button{padding:0 5px}#account{order:11;padding:0 8px;margin-bottom:4px}#lang{order:10;padding:4px;width:104px;margin-bottom:4px;font-size:16px}
  main{display:block;position:relative}#panel,#mapwrap{position:absolute;inset:0;border:0}#panel{padding-bottom:80px;z-index:2}

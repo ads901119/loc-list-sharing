@@ -27,10 +27,11 @@ const vague = p => ['municipality', 'district', 'segment'].includes(p.coord_leve
 // The same place can be in several lists (富士山 is in three mountain lists). Same name within 3 km counts as one place,
 // or within 15 km in the same prefecture when one of them is only known to the town.
 const near = (a, b) => { const d = km(a, b); return d < 3 || (d < 15 && (vague(a) || vague(b)) && prefsOf(a).some(x => prefsOf(b).includes(x))); };
+const same = (o, p) => has(o) && has(p) ? near(o, p) : !!p.prefecture && o.prefecture === p.prefecture;
 function index() {
   byKey = new Map(); groups = new Map(); visited = new Map(); const buckets = new Map();
   const add = p => { byKey.set(p.key, p); const b = buckets.get(p.sn) || []; if (!b.length) buckets.set(p.sn, b);
-    const g = b.find(g => g.some(o => has(o) && has(p) ? near(o, p) : !!p.prefecture && o.prefecture === p.prefecture));
+    const g = b.find(g => g.some(o => same(o, p)));
     if (g) { g.push(p); groups.set(p.key, g); } else { const n = [p]; b.push(n); groups.set(p.key, n); } };
   for (const l of Lists.values()) if (l.loaded) l.places.forEach(add);
   for (const [id, d] of Store.docs) if (id.startsWith('V_')) for (const [pid, r] of Object.entries(d.items || {})) {
@@ -275,7 +276,7 @@ const above = () => S.from || { view: isMine(cur()) ? 'home' : 'all' };
 function up(push = true) { const f = above(); S.q = $('#q').value = f.q || ''; go({ view: f.view }, push); S.n = f.n || 100; S.filter = f.filter || 'all'; render(); panel.scrollTop = f.top || 0; }
 function go(o, push = true) {
   if (S.view === 'edit' && o.view !== 'edit' && S.draft?.dirty && !o.force) return ask(T('放棄還沒儲存的修改？'), T('放棄修改'), () => go({ ...o, force: true }, push));
-  if (o.view !== 'edit') { S.draft = S.edit = null; pick(false); }
+  MapView.closeSpot(); if (o.view !== 'edit') { S.draft = S.edit = null; pick(false); }
   if (o.view === 'place') { if (S.view !== 'place') S.back = { view: S.view === 'edit' ? 'home' : S.view, list: S.list, top: panel.scrollTop }; }
   else if (o.view === 'spot') { S.back = null; if (o.keys) S.keys = o.keys; }
   else { S.n = 100; if (o.list !== S.list || o.view !== 'list') { S.pref = ''; S.sort = 'order'; S.filter = 'all'; } S.back = null; }
@@ -299,7 +300,7 @@ function openPlace(k) { if (S.view === 'edit') return; const p = byKey.get(k); i
 // ---------- dialogs ----------
 const dlg = $('#dlg'); let tt;
 function toast(t, undo) { const e = $('#toast'); e.textContent = ''; const s = document.createElement('span'); s.textContent = t; e.append(s); if (undo) { const b = document.createElement('button'); b.textContent = T('復原'); b.onclick = () => { e.hidden = true; undo(); }; e.append(b); } e.hidden = false; clearTimeout(tt); tt = setTimeout(() => { e.hidden = true; }, undo ? 7000 : 4500); }
-function modal(html, on = {}) { dlg.innerHTML = `<div>${html}</div>`; dlg.onclick = e => { const b = e.target.closest('[data-m]'); if (b) { if (b.dataset.m === 'x') dlg.close(); else on[b.dataset.m]?.(b); } }; if (!dlg.open) dlg.showModal(); }
+function modal(html, on = {}) { dlg.innerHTML = `<div>${html}</div>`; dlg.onclick = e => { const b = e.target.closest('[data-m]'); if (b) { if (b.dataset.m === 'x') { dlg.close(); MapView.closeSpot(); } else on[b.dataset.m]?.(b); } }; if (!dlg.open) dlg.showModal(); }
 const ask = (t, yes, fn) => modal(`<h2>${esc(t)}</h2><div class="btns"><button class="b p" data-m="y">${esc(yes)}</button><button class="b" data-m="x">${T('取消')}</button></div>`, { y() { dlg.close(); fn(); } });
 const signIn = why => modal(`<h2>${T('登入')}</h2>${why ? `<p>${esc(why)}</p>` : ''}<p class="small">${T('登入後，紀錄和清單會跟著你的帳號，這個瀏覽器裡現有的紀錄也會一起帶過去。')}</p><div class="btns"><button class="b p" data-m="g">${T('用 Google 帳號登入')}</button><button class="b" data-m="x">${T('取消')}</button></div>`, { async g() { if (await Store.signIn()) dlg.close(); } });
 async function copyText(t, ok) { try { await navigator.clipboard.writeText(t); toast(ok); } catch { modal(`<h2>${T('複製這段文字')}</h2><textarea rows="4" readonly>${esc(t)}</textarea><button class="b" data-m="x">${T('關閉')}</button>`); dlg.querySelector('textarea').select(); } }
@@ -357,12 +358,35 @@ function addTo(p) {
     async l(b) { dlg.close(); const l = Lists.get(b.dataset.id); if (!l) return; if (l.places.some(x => groups.get(x.key) === groups.get(p.key))) return toast(T('「{0}」裡已經有這個地點。', l.name)); if (await saveList({ ...l, places: [...l.places, c()] }, l.shared)) toast(T('已加入「{0}」', l.name)); },
     n() { dlg.close(); newDraft({ places: [c()], dirty: true }); } });
 }
+// A spot clicked on the map goes into one of the person's lists or a new one. The list used last is remembered in this browser only.
+const lastList = id => { try { return id ? localStorage.setItem('ashiato-addto', id) : localStorage.getItem('ashiato-addto'); } catch { return null; } };
+// No boundaries are at hand, so the prefecture is filled in only where the five nearest places with an exact position agree on it.
+function prefAt(c) { const s = new Set(byDist([...byKey.values()].filter(p => has(p) && !vague(p) && !p.gone && p.prefecture && km(p, c) < 60), c).slice(0, 5).map(p => p.prefecture)); return s.size === 1 ? [...s][0] : ''; }
+function addSpot(c) {
+  if (!Store.ready()) return toast(T('還在讀取你的資料，請稍候再試。'));
+  const L = own(), sel = [S.base.view === 'list' && S.base.list, lastList()].find(id => L.some(l => l.id === id)) || L[0]?.id || '', pf = prefAt(c), err = (t, f) => { $('#ae').textContent = t; if (f) $(f).focus(); };
+  modal(`<h2>${T('加入我的清單')}</h2><label class="f"><span>${T('地點名稱')}</span><input id="an" maxlength="120" value="${esc(c.name)}" ${c.name ? '' : 'autofocus'}></label>
+    ${L.length ? `<label class="f"><span>${T('加入哪份清單')}</span><select id="al">${L.map(l => `<option value="${esc(l.id)}" ${l.id === sel ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}<option value="">${T('建立新清單')}</option></select></label>` : ''}
+    <label class="f" id="aw"><span>${T('新清單的名稱')}</span><input id="ax" maxlength="80"></label><label class="f"><span>${T('說明（可不填）')}</span><textarea id="ad" rows="2" maxlength="2000"></textarea></label>
+    <p class="small mute">${esc([prefs(pf), `${c.lat}, ${c.lng}`].filter(Boolean).join('　'))}</p><p class="small" id="as">${T('這份清單已公開分享，加入的地點也會公開。')}</p><p class="small err" id="ae" role="alert"></p>
+    <div class="btns"><button class="b p" data-m="y" ${c.name ? 'autofocus' : ''}>${T('加入')}</button><button class="b" data-m="x">${T('取消')}</button></div>`, { async y() {
+      const name = $('#an').value.trim(), id = $('#al')?.value || '', title = $('#ax').value.trim(), l = id ? Lists.get(id) : { id: rid(), name: title, description: '', places: [], shared: false };
+      if (!name) return err(T('請輸入地點名稱。'), '#an'); if (!l) return err(T('找不到這份清單，可能已被刪除或停止分享。')); if (!id && !title) return err(T('請先輸入清單名稱。'), '#ax');
+      const p = { id: rid(), name, prefecture: pf, address: '', lat: c.lat, lng: c.lng, description: $('#ad').value.trim(), source_url: '', coord_precision: 'exact' };
+      if (l.places.some(x => x.sn === norm(name) && same(x, p))) return err(T('「{0}」裡已經有這個地點。', l.name));
+      dlg.close(); MapView.closeSpot(); if (!await saveList({ ...l, places: [...l.places, p] }, l.shared)) return; lastList(l.id);
+      toast(T('已加入「{0}」', l.name), () => { const n = Lists.get(l.id); if (n?.kind === 'mine') saveList({ ...n, places: n.places.filter(x => x.id !== p.id) }, n.shared); });
+    } });
+  const show = () => { const id = $('#al')?.value || ''; $('#aw').hidden = !!id; $('#as').hidden = !Lists.get(id)?.shared; $('#ae').textContent = ''; }; show(); $('#al')?.addEventListener('change', show);
+  for (const f of ['#an', '#ax']) $(f).onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) dlg.querySelector('[data-m=y]').click(); };
+}
+dlg.addEventListener('close', () => MapView.closeSpot());
 function finder() {
   modal(`<h2>${T('從現有地點加入')}</h2><input id="fq" class="b" style="width:100%" placeholder="${T('輸入地點名稱')}" aria-label="${T('輸入地點名稱')}"><div id="fr"></div><button class="b" data-m="x">${T('完成')}</button>`, { a(b) { const p = byKey.get(b.dataset.key); if (p && S.draft) { S.draft.places.push({ ...plain(p), id: rid() }); S.draft.dirty = true; b.disabled = true; b.textContent = T('已加入'); render(); } } });
   $('#fq').oninput = e => { const q = norm(e.target.value); $('#fr').innerHTML = q ? uniq([...byKey.values()].filter(p => !p.gone && p.s.includes(q))).slice(0, 30).map(p => `<div class="pl" style="align-items:center"><span style="flex:1"><b lang="${la(p)}">${esc(pn(p))}</b> <span class="small mute">${esc(prefs(p.prefecture))}</span></span><button data-m="a" data-key="${esc(p.key)}" style="color:var(--blue);font-weight:700">${T('加入')}</button></div>`).join('') || `<p class="mute">${T('沒有符合的地點')}</p>` : ''; };
   $('#fq').focus();
 }
-function pick(on) { MapView.picking = on; $('#pickbar').hidden = !on; if (on) document.body.classList.add('showmap'); swi(); }
+function pick(on) { MapView.closeSpot(); MapView.picking = on; $('#pickbar').hidden = !on; if (on) document.body.classList.add('showmap'); swi(); }
 const swi = () => { const m = document.body.classList.contains('showmap'); $('#sw-map').setAttribute('aria-pressed', m); $('#sw-list').setAttribute('aria-pressed', !m); };
 
 // ---------- actions ----------
@@ -376,7 +400,7 @@ const A = {
   goback() { const b = S.back || S.base; const k = { f: S.filter, p: S.pref, s: S.sort, n: S.n }; go(b); Object.assign(S, { filter: k.f, pref: k.p, sort: k.s, n: k.n }); render(); panel.scrollTop = b.top || 0; },
   more() { S.n += 200; render(); }, filter(d) { S.filter = d.id; S.n = 100; render(); }, searchall() { go({ view: 'all' }); },
   town(d) { document.body.classList.add('showmap'); swi(); MapView.map?.easeTo({ center: [+d.lng, +d.lat], zoom: 11 }); },
-  showlist() { document.body.classList.remove('showmap'); if (S.view === 'place' || S.view === 'spot') go(S.base); swi(); }, showmap() { document.body.classList.add('showmap'); swi(); },
+  showlist() { MapView.closeSpot(); document.body.classList.remove('showmap'); if (S.view === 'place' || S.view === 'spot') go(S.base); swi(); }, showmap() { document.body.classList.add('showmap'); swi(); },
   link() { copyText(SITE + '#list-' + S.list, T('已複製清單連結')); }, plink() { copyText(SITE + '#p-' + S.place.replace('/', '--'), T('已複製地點連結')); },
   export: exportLog, import() { pickFile(importLog); },
   new() { newDraft(); }, addto() { const p = byKey.get(S.place); if (p) addTo(p); },
@@ -417,7 +441,7 @@ panel.addEventListener('change', e => {
 });
 panel.addEventListener('input', e => { const t = e.target, D = { dn: 'name', dd: 'description' }, E = { en: 'name', ec: 'coords', ep: 'prefecture', ea: 'address', ed: 'description' };
   if (D[t.id] && S.draft) { S.draft[D[t.id]] = t.value; S.draft.dirty = true; } else if (t.id === 'dw' && S.draft) { S.draft.nick = t.value; S.draft.dirty = true; } else if (E[t.id] && S.edit) { S.edit[E[t.id]] = t.value; S.draft.dirty = true; } });
-MapView.onplace = openPlace;
+MapView.onplace = openPlace; MapView.onadd = addSpot; MapView.canadd = () => S.view !== 'edit';
 MapView.onspot = keys => { if (S.view !== 'edit') go({ view: 'spot', keys }); };
 MapView.onpick = c => { if (!S.edit) return; S.edit.coords = `${c.lat}, ${c.lng}`; S.draft.dirty = true; pick(false); document.body.classList.remove('showmap'); swi(); render(); toast(T('已設定位置')); };
 
@@ -438,7 +462,7 @@ function statics() {
   document.documentElement.lang = LANG; document.querySelectorAll('[data-t]').forEach(e => { e.textContent = T(e.dataset.t); });
   document.querySelectorAll('[data-ta]').forEach(e => { e.setAttribute('aria-label', T(e.dataset.ta)); if (e.placeholder) e.placeholder = T(e.dataset.ta); }); $('#lang').value = LANG;
 }
-$('#lang').addEventListener('change', e => { setLang(e.target.value); statics(); lastFeat = ''; MapView.setTowns(); MapView.label(); render(); });
+$('#lang').addEventListener('change', e => { setLang(e.target.value); MapView.closeSpot(); statics(); lastFeat = ''; MapView.label(); render(); MapView.restyle(); });
 statics();
 
 // ---------- start ----------

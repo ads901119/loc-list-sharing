@@ -221,6 +221,11 @@ const TEXT = {
  "回到首頁": ["回到首页", "Back to home", "ホームに戻る"],
  "地理院地圖": ["地理院地图", "GSI map", "地理院地図"],
  "一般地圖": ["一般地图", "Standard map", "標準地図"],
+ "{0} 附近": ["{0} 附近", "Near {0}", "{0}付近"],
+ "加入哪份清單": ["加入哪份清单", "Add to which list", "追加先のリスト"],
+ "新清單的名稱": ["新清单的名称", "Name of the new list", "新しいリストの名前"],
+ "說明（可不填）": ["说明（可不填）", "Description (optional)", "説明（任意）"],
+ "這份清單已公開分享，加入的地點也會公開。": ["这份清单已公开分享，加入的地点也会公开。", "This list is shared publicly, so the place will be public too.", "このリストは公開中のため、追加した場所も公開されます。"],
 };
 // Prefecture names: Japanese -> [zh-Hant, zh-Hans, en]
 const PREF_TEXT = {"沖縄県": ["沖繩縣", "冲绳县", "Okinawa"],

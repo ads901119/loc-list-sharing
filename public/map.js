@@ -4,7 +4,7 @@ const OWN = new Set(['bnd', 'water', 'seam', 'stream', 'r3', 'r2', 'rail', 'r1',
 // Japan basemap served with the site: map/v*.bin are gzip bundles of vector tiles (length, JSON index, tiles),
 // map/h*.webp is hillshade, map/index.json lists them. The other map is GSI's tile service.
 const MapView = {
-  map: null, data: { type: 'FeatureCollection', features: [] }, onpick() {}, onplace() {}, onspot() {}, onlocate() {}, onmoved() {}, sel: null,
+  map: null, data: { type: 'FeatureCollection', features: [] }, onpick() {}, onplace() {}, onspot() {}, onlocate() {}, onmoved() {}, onadd() {}, canadd() { return true; }, sel: null, spot: null,
   dark() { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; },
   async tiles() {
     const idx = await (await fetch('map/index.json')).json(), V = new Set(idx.v), O = new Set(idx.o), H = new Set(idx.h), cache = new Map();
@@ -144,6 +144,7 @@ const MapView = {
       if (e.tile) { if (Date.now() - this.good > 5000) this.setStreets(1); return; }
       this.setStreets(1); this.retry = Date.now() + 30000; for (const l of m.getStyle().layers) if (l.source === 'o') m.removeLayer(l.id); if (m.getSource('o')) m.removeSource('o'); this.osm = 0; });
   },
+  restyle() { this.map?.setStyle(this.style(), { diff: false }); },
   towns: [],
   setTowns(g) { if (g) this.towns = g; this.map?.getSource('t')?.setData(this.townData()); },
   townData() { return { type: 'FeatureCollection', features: this.towns.map(g => ({ type: 'Feature', properties: { k: g[1], n: townName(g), p: g[4], z: g[1] === 'city' ? (g[4] > 4e5 ? 5 : g[4] > 15e4 ? 6 : 7) : 0 }, geometry: { type: 'Point', coordinates: [g[3], g[2]] } })) }; },
@@ -166,9 +167,15 @@ const MapView = {
     m.addControl({ onAdd: () => { const d = document.createElement('div'); d.className = 'maplibregl-ctrl maplibregl-ctrl-group'; const b = this.btn = document.createElement('button'); b.className = 'base'; b.type = 'button'; b.onclick = () => this.setDetail(!this.detail); d.append(b); this.label(); return d; }, onRemove() {} }, 'top-left');
     if (innerWidth <= 760) m.once('load', () => $('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
     const pop = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12 });
+    let down = 0; m.getCanvasContainer().addEventListener('pointerdown', e => { down = e.timeStamp; }, true);
+    // A double tap zooms; the window its first tap opened goes away again.
+    m.on('zoomstart', () => { if (this.spot && Date.now() - this.spot.t < 500) this.closeSpot(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !$('dialog[open]')) this.closeSpot(); });
     m.on('click', async e => {
       if (this.picking) return this.onpick({ lat: +e.lngLat.lat.toFixed(6), lng: +e.lngLat.lng.toFixed(6) });
-      const b = 6, f = m.queryRenderedFeatures([[e.point.x - b, e.point.y - b], [e.point.x + b, e.point.y + b]], { layers: ['pt', 'ptn', 'cl'] })[0]; if (!f) return;
+      if (!m.getLayer('pt')) return; // the style is being rebuilt
+      const open = this.closeSpot(), o = e.originalEvent, b = 6, f = m.queryRenderedFeatures([[e.point.x - b, e.point.y - b], [e.point.x + b, e.point.y + b]], { layers: ['pt', 'ptn', 'cl'] })[0];
+      if (!f) { if (!open && this.canadd() && o.detail < 2 && o.timeStamp - down < 600) this.openSpot(e); return; }
       if (f.properties.cluster) { const src = m.getSource('p'), z = await src.getClusterExpansionZoom(f.properties.cluster_id);
         if (z > m.getMaxZoom()) { pop.remove(); return this.onspot((await src.getClusterLeaves(f.properties.cluster_id, 500, 0)).map(x => x.properties.key)); }
         m.easeTo({ center: f.geometry.coordinates, zoom: Math.max(z, m.getZoom() + 1) }); }
@@ -176,9 +183,32 @@ const MapView = {
     });
     m.on('mousemove', e => { if (this.picking) { m.getCanvas().style.cursor = 'crosshair'; return; } const f = m.getLayer('pt') && m.queryRenderedFeatures(e.point, { layers: ['pt', 'cl'] })[0]; m.getCanvas().style.cursor = f ? 'pointer' : '';
       if (f && !f.properties.cluster) pop.setLngLat(f.geometry.coordinates).setText(f.properties.n).addTo(m); else pop.remove(); });
-    const re = () => m.setStyle(this.style(), { diff: false });
+    const re = () => this.restyle();
     new MutationObserver(re).observe(document.documentElement, { attributeFilter: ['data-theme'] }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', re);
     new ResizeObserver(() => m.resize()).observe($('#map'));
+  },
+  // ---------- a spot without a marker ----------
+  // The landmark whose name is under the pointer, with its own position.
+  landmark({ x, y }) {
+    const m = this.map, b = 8, ids = ['o-stop', 'o-poi1', 'o-poi2', 'o-peak', 'o-lake', 'o-place1'].filter(i => m.getLayer(i)); if (!ids.length) return null;
+    const away = f => { if (f.geometry.type !== 'Point') return 99; const q = m.project(f.geometry.coordinates); return Math.hypot(q.x - x, q.y - y); };
+    const f = m.queryRenderedFeatures([[x - b, y - b], [x + b, y + b]], { layers: ids }).filter(f => f.layer.id !== 'o-place1' || f.properties.class === 'island').sort((a, b) => away(a) - away(b))[0]; if (!f) return null;
+    const p = f.properties; let name = String((LANG === 'en' ? p['name:en'] || p.name_en || p['name:latin'] : p['name:ja']) || p.name || '').trim().slice(0, 120); if (!name) return null;
+    if (f.layer.id === 'o-stop' && LANG !== 'en' && !name.endsWith('駅')) name += '駅';
+    const [lng, lat] = f.geometry.type === 'Point' ? f.geometry.coordinates : []; return { name, lat, lng };
+  },
+  townAt(p) { let r = null, d = 40; for (const g of this.towns) if (g[1] !== 'pref') { const k = km(p, { lat: g[2], lng: g[3] }); if (k < d) { d = k; r = g; } } return r; },
+  openSpot(e) {
+    const l = this.landmark(e.point), s = { name: l?.name || '', lat: +(l?.lat ?? e.lngLat.lat).toFixed(6), lng: +(l?.lng ?? e.lngLat.lng).toFixed(6) }, g = !l && this.townAt(s);
+    const d = document.createElement('div'), t = document.createElement('b'), b = document.createElement('button'); t.textContent = s.name || (g ? T('{0} 附近', townName(g)) : `${s.lat.toFixed(4)}, ${s.lng.toFixed(4)}`);
+    b.className = 'b p'; b.type = 'button'; b.textContent = T('加入我的清單'); b.onclick = () => this.onadd(s); d.append(t, b);
+    const pin = new maplibregl.Marker({ color: '#f0a03c' }).setLngLat([s.lng, s.lat]).addTo(this.map); pin.getElement().style.pointerEvents = 'none';
+    const pop = new maplibregl.Popup({ className: 'spot', closeButton: false, closeOnClick: false, maxWidth: '260px', offset: { top: [0, 8], 'top-left': [0, 8], 'top-right': [0, 8], bottom: [0, -42], 'bottom-left': [0, -42], 'bottom-right': [0, -42], left: [18, -20], right: [-18, -20] } }).setLngLat([s.lng, s.lat]).setDOMContent(d).addTo(this.map);
+    this.spot = { pin, pop, t: Date.now() };
+  },
+  closeSpot() {
+    const s = this.spot; if (!s) return false; this.spot = null; const f = s.pop.getElement()?.contains(document.activeElement);
+    s.pop.remove(); s.pin.remove(); if (f) this.map.getCanvas().focus({ preventScroll: true }); return true;
   },
   show(features) { this.data = { type: 'FeatureCollection', features }; this.map?.getSource('p')?.setData(this.data); },
   select(p) { this.sel = p && has(p) ? { lat: p.lat, lng: p.lng } : null; this.map?.getSource('s')?.setData(this.selData()); },

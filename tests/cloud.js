@@ -27,6 +27,8 @@ const SDK = path.dirname(require.resolve('firebase/package.json'));
   await v.click('[data-act=save]'); await v.click('#home'); assert(/追蹤的清單/.test(await text(v)) && /小店/.test(await text(v))); await v.click('#browse'); await v.click('[data-act=kind][data-id=pub]'); assert.equal(await v.getAttribute(`.fo[data-id="${id}"]`, 'aria-pressed'), 'true');
   await a.click('#home'); await a.click('#browse'); await a.click('[data-act=kind][data-id=pub]'); assert(/小店/.test(await text(a))); assert.equal(await a.$('.fo'), null); await a.click(`[data-act=list][data-id="${id}"]`);
   await v.click('#account'); assert(/Google/.test(await v.innerText('#dlg'))); await v.click('[data-m=x]');
+  // a spot from the map added to the shared list reaches the visitor, and so does its undo
+  await a.evaluate(() => MapView.onadd({ name: '店 2', lat: 35.1, lng: 135.1 })); assert(await a.isVisible('#as')); await a.click('[data-m=y]'); await nap(a, 1000); await v.click(`[data-act=list][data-id="${id}"]`); await nap(v, 800); assert(/店 2/.test(await text(v))); await a.click('#toast button'); await nap(a, 1000); assert(/店 1/.test(await text(v)) && !/店 2/.test(await text(v)));
   // rules
   const deny = async (p, what, fn, arg) => assert.equal(await p.evaluate(`(${fn})(Store.F, Store.db, ${JSON.stringify(arg)}).then(() => 'ok', e => e.code)`), 'permission-denied', what);
   const uid = await a.evaluate(() => Store.uid), c = await person(); await signIn(c, 'ben');
