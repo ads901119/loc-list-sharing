@@ -4,7 +4,6 @@
 列表|List|一覧
 地圖|Map|地図
 切換檢視|Switch view|表示の切り替え
-回到所有清單|Back to all lists|すべてのリストに戻る
 搜尋地點、清單、縣市|Search places, lists, towns|場所・リスト・市町村を検索
 在地圖上點一下，設定地點位置|Tap the map to set the location|地図をタップして位置を指定
 未命名清單|Untitled list|無題のリスト
@@ -25,12 +24,9 @@
 我的清單|My lists|マイリスト
 建立清單|New list|リストを作成
 把想去的地方做成自己的清單，也可以從任何地點頁面加入。|Make your own list of places to go. You can also add to it from any place page.|行きたい場所で自分のリストを作れます。各場所のページからも追加できます。
-收藏的清單|Saved lists|保存したリスト
 內建清單|Built-in lists|内蔵リスト
-其他人分享的清單|Shared by others|ほかの人が共有したリスト
 在地圖上前往|Go to on the map|地図で移動
 沒有符合的地點。可以試試較短的關鍵字，或用縣名搜尋，例如「長野」。|No places match. Try a shorter keyword, or a prefecture such as "Nagano".|一致する場所がありません。短い語や「長野」のような県名でお試しください。
-‹ 所有清單|‹ All lists|‹ すべてのリスト
 找不到這份清單，可能已被刪除或停止分享。|This list can't be found. It may have been deleted or is no longer shared.|このリストは見つかりません。削除されたか、共有が停止された可能性があります。
 正在載入清單…|Loading lists…|リストを読み込み中…
 清單沒有載入，請回上一頁再試一次。|The list didn't load. Go back and try again.|リストを読み込めませんでした。戻ってもう一度お試しください。
@@ -39,8 +35,6 @@
 公開分享|Share publicly|公開する
 編輯|Edit|編集
 複製成我的清單|Copy to my lists|マイリストに複製
-取消收藏|Unsave|保存を解除
-收藏|Save|保存
 匯出清單|Export list|リストを書き出す
 移除這份分享|Remove this shared list|この共有を削除
 都道府縣|Prefecture|都道府県
@@ -114,8 +108,6 @@
 已複製清單連結|List link copied|リストのリンクをコピーしました
 已複製地點連結|Place link copied|場所のリンクをコピーしました
 （我的版本）| (my copy)|（自分用）
-已取消收藏|Removed from saved lists|保存を解除しました
-已收藏，會出現在首頁|Saved. It now appears on the home page.|保存しました。ホームに表示されます。
 停止分享這份清單？別人會看不到它，已複製的版本不受影響。|Stop sharing this list? Others will no longer see it. Copies already made are not affected.|このリストの共有を停止しますか？ほかの人から見えなくなります。複製済みのものには影響しません。
 已停止分享|Sharing stopped|共有を停止しました
 已公開分享，可以複製連結給別人|Shared. You can copy the link and send it.|公開しました。リンクをコピーして送れます。
@@ -210,3 +202,20 @@
 瀏覽器沒有允許使用位置，請在瀏覽器的網站設定裡允許。|The browser isn't allowed to use your location. Allow it in the browser's site settings.|位置情報の使用が許可されていません。ブラウザーのサイト設定で許可してください。
 現在取不到位置，請再試一次。|Your location isn't available right now. Try again.|現在地を取得できません。もう一度お試しください。
 這個瀏覽器不支援定位。|This browser can't find your location.|このブラウザーは位置情報に対応していません。
+瀏覽全部清單|Browse all lists|すべてのリストを見る
+追蹤的清單|Followed lists|フォロー中のリスト
+追蹤|Follow|フォロー
+追蹤中|Following|フォロー中
+取消追蹤|Unfollow|フォローを解除
+追蹤「{0}」|Follow {0}|「{0}」をフォロー
+已追蹤，會出現在首頁|Followed. It now appears on your home page.|フォローしました。ホームに表示されます。
+已取消追蹤|Unfollowed|フォローを解除しました
+內建|Built-in|内蔵
+使用者分享|Shared by users|ユーザーの共有
+還沒有人分享清單。|Nobody has shared a list yet.|共有されたリストはまだありません。
+首頁只會顯示你建立和追蹤的清單。先瀏覽全部清單，追蹤有興趣的，或建立自己的清單。|Your home page shows only lists you make or follow. Browse all lists and follow the ones you like, or make your own.|ホームには、自分で作ったリストとフォロー中のリストだけが表示されます。すべてのリストから気になるものをフォローするか、自分で作ってみましょう。
+我的和追蹤的清單|My lists and followed lists|マイリストとフォロー中のリスト
+其他清單|Other lists|そのほかのリスト
+‹ 我的清單|‹ My lists|‹ マイリスト
+‹ 全部清單|‹ All lists|‹ すべてのリスト
+回到首頁|Back to home|ホームに戻る

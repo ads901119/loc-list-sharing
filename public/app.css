@@ -37,13 +37,14 @@ h1{font-size:26px;line-height:1.2;margin:0;font-weight:900;overflow-wrap:anywher
 .km{flex:none;font-weight:700;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .bar{display:block;height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--shu)}
 .pl{display:flex;border-bottom:1px solid var(--line)}.pl .row{border:0;padding-left:4px}.pl:hover{background:var(--soft)}
+.fl{align-items:center;padding-right:18px}.fl .row{padding-left:18px}.fo{flex:none;color:var(--blue);white-space:nowrap}.fo[aria-pressed=true]{background:var(--soft);color:var(--mute)}
 .stamp{flex:none;width:58px;min-height:56px;display:grid;place-items:center;border-radius:0}
 .stamp i{width:32px;height:32px;border-radius:50%;border:2px solid var(--mute);display:grid;place-items:center;font:900 15px/1 "Noto Sans JP",sans-serif;color:transparent}
 .stamp[aria-pressed=true] i{border-color:var(--shu);color:var(--shu);transform:rotate(-10deg);box-shadow:inset 0 0 0 2px var(--bg),inset 0 0 0 3px var(--shu)}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 .b{border:1px solid var(--line);background:var(--bg);font-weight:500;padding:0 14px}.b:hover{background:var(--soft)}
 .b.p{background:var(--blue);border-color:var(--blue);color:var(--onblue)}.b.d{color:var(--shu)}
-.seg{display:flex;background:var(--soft);border-radius:8px}.seg button{flex:1;padding:0 8px;white-space:nowrap}.seg [aria-pressed=true]{background:var(--blue);color:var(--onblue);font-weight:700}
+.seg{display:flex;background:var(--soft);border-radius:8px}.seg button{flex:1 1 auto;padding:0 8px;white-space:nowrap}.seg [aria-pressed=true]{background:var(--blue);color:var(--onblue);font-weight:700}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 select,.f input,.f textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 10px}
 .f{display:grid;gap:4px}.f>span{font-weight:500;font-size:14px}textarea{resize:vertical;line-height:1.5}
@@ -64,7 +65,7 @@ dialog form,dialog>div{display:grid;gap:14px}
 .maplibregl-ctrl-group button.gps{display:grid;place-items:center;padding:0;color:#18202b}.maplibregl-ctrl-group button.gps[aria-pressed=true]{color:#0b6fd6}
 .maplibregl-ctrl-attrib{font-size:13px}.maplibregl-popup-content{color:#18202b;font:500 14px/1.4 "Noto Sans JP",sans-serif;padding:6px 10px}
 @media(max-width:760px){
- header{flex-wrap:wrap;padding:6px 10px}#home{gap:6px;padding:0}#home b{font-size:16px}#home svg{width:27px}.search{order:9;flex:1 1 180px;max-width:none;margin:0 0 4px}nav{flex:1 0 auto;justify-content:end}nav button{padding:0 5px}#lang{order:10;padding:4px;width:104px;margin-bottom:4px;font-size:16px}
+ header{flex-wrap:wrap;padding:6px 10px}#home{gap:6px;padding:0}#home b{font-size:16px}#home svg{width:27px}.search{order:9;flex:1 1 110px;max-width:none;margin:0 0 4px}nav{flex:1 0 auto;justify-content:end}nav button{padding:0 5px}#account{order:11;padding:0 8px;margin-bottom:4px}#lang{order:10;padding:4px;width:104px;margin-bottom:4px;font-size:16px}
  main{display:block;position:relative}#panel,#mapwrap{position:absolute;inset:0;border:0}#panel{padding-bottom:80px;z-index:2}
  body:not(.showmap) #mapwrap{visibility:hidden}body.showmap #panel{display:none}
  body.showmap.detail #panel{display:block;top:auto;height:52%;z-index:3;border-radius:16px 16px 0 0;box-shadow:0 -6px 24px #0004;padding-bottom:70px}

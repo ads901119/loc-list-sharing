@@ -4,7 +4,7 @@ setTimeout(() => { console.error('timed out'); process.exit(1); }, 90000);
 (async () => {
   await serve(8124); const U = 'http://localhost:8124/', KYOTO = { latitude: 35.0394, longitude: 135.7292, accuracy: 20 };
   const b = await chromium.launch({ args: ['--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), errs = [];
-  const open = async (o, h = '', init) => { const c = await b.newContext({ locale: 'zh-TW', viewport: { width: 1280, height: 800 }, ...o }), p = await c.newPage(); p.on('pageerror', e => errs.push(e.message)); if (init) await p.addInitScript(init); await p.route('**/config.js', r => r.fulfill({ contentType: 'text/javascript', body: 'window.FIREBASE_CONFIG=null' })); await p.goto(U + h); await p.waitForSelector('.row, #nl'); await p.waitForFunction(() => MapView.map?.getSource('me')); return p; };
+  const open = async (o, h = '', init) => { const c = await b.newContext({ locale: 'zh-TW', viewport: { width: 1280, height: 800 }, ...o }), p = await c.newPage(); p.on('pageerror', e => errs.push(e.message)); if (init) await p.addInitScript(init); await p.route('**/config.js', r => r.fulfill({ contentType: 'text/javascript', body: 'window.FIREBASE_CONFIG=null' })); await p.goto(U + h); await p.waitForSelector('.row, #nl, #browse'); await p.waitForFunction(() => MapView.map?.getSource('me')); return p; };
   const text = p => p.innerText('#panel'), nap = (p, n = 300) => p.waitForTimeout(n), on = { geolocation: KYOTO, permissions: ['geolocation'] };
   const metres = p => p.$$eval('#panel .km', a => a.map(e => { const n = parseFloat(e.textContent.replace(/[^\d.]/g, '')); return / km$/.test(e.textContent) ? n * 1000 : n; }));
   const sorted = a => a.every((x, i) => !i || x >= a[i - 1] - 1000);   // whole kilometres are rounded
@@ -41,7 +41,11 @@ setTimeout(() => { console.error('timed out'); process.exit(1); }, 90000);
   await p.click('.gps'); await nap(p, 1500); c = await centre(p); assert(Math.abs(c[0] - 135.5023) < .02 && Math.abs(c[2] - 12) < .1, c.join());
   await p.route('https://cyberjapandata.gsi.go.jp/**', r => r.abort()); await p.click('button.base'); await nap(p, 500); assert(await p.evaluate(() => !!MapView.map.getLayer('gsi') && !!MapView.map.getLayer('me') && !!MapView.map.getLayer('mea'))); await p.click('button.base'); await nap(p, 500);
   // nearest to me inside a list
-  await p.click('#home'); await p.click('[data-act=list][data-id=hyakumeijo]'); assert.equal((await metres(p)).length, 0); await p.selectOption('#sort', 'me'); await nap(p); m = await metres(p); assert(m.length > 50 && sorted(m)); assert.equal(await current(p), 'nav-lists');
+  await p.click('#home'); await p.click('#browse'); await p.click('[data-act=list][data-id=hyakumeijo]'); assert.equal((await metres(p)).length, 0); await p.selectOption('#sort', 'me'); await nap(p); m = await metres(p); assert(m.length > 50 && sorted(m)); assert.equal(await current(p), 'nav-lists');
+  // the choice of lists: all for someone without any, own and followed ones as soon as there are some, and a choice is kept
+  const o = await open(on, '#near'); assert.equal(await o.inputValue('#nl'), ''); await o.click('#home'); await o.click('#browse'); await o.click('.fo[data-id=hyakumeijo]'); await nap(o); await o.click('#nav-near'); assert.equal(await o.inputValue('#nl'), 'mine');
+  const castles = () => o.$$eval('#panel [data-key]', a => a.length > 0 && a.every(e => e.dataset.key.startsWith('hyakumeijo/')));
+  await o.click('[data-act=locate]'); await known(o); await nap(o); assert(await castles()); await o.selectOption('#nl', ''); await nap(o); assert(!await castles()); await o.click('#home'); await o.click('#nav-near'); assert.equal(await o.inputValue('#nl'), '');
   // after a reload it goes on by itself, because it was used before and is still allowed
   await p.goto(U + '#near'); await p.reload(); await p.waitForSelector('#nl'); await known(p); await nap(p); assert((await metres(p)).length > 0);
 

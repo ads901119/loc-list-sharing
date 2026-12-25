@@ -3,7 +3,7 @@
 const SITE = location.origin + location.pathname;
 const Lists = new Map();            // id -> {id,name,description,places,kind:'builtin'|'mine'|'pub',owner,count,loaded}
 let Gaz = [], groups = new Map(), byKey = new Map(), visited = new Map(), booted = false;
-const S = { view: 'home', list: null, place: null, q: '', all: false, filter: 'all', pref: '', sort: 'order', n: 100, back: null, base: { view: 'home' }, near: { list: '', from: 'me', at: null }, keys: [], draft: null, edit: null };
+const S = { view: 'home', list: null, place: null, q: '', all: false, filter: 'all', pref: '', sort: 'order', n: 100, back: null, base: { view: 'home' }, near: { list: null, from: 'me', at: null }, kind: 'all', from: null, keys: [], draft: null, edit: null };
 const panel = $('#panel');
 const keyOf = (l, p) => l + '/' + p;
 
@@ -98,13 +98,20 @@ function hits(ps) {
   return r;
 }
 const uniq = ps => { const s = new Set(); return ps.filter(p => { const g = groups.get(p.key); return s.has(g) ? false : s.add(g); }); };
+// Home shows the lists a person made and the ones they follow (built-in or shared); the page of all lists shows the rest.
+const own = () => [...Lists.values()].filter(l => l.kind === 'mine');
+const followed = () => saved().map(id => Lists.get(id)).filter(l => l && l.kind !== 'mine');
+const isMine = l => !!l && (l.kind === 'mine' || saved().includes(l.id));
+const myLists = () => [...own(), ...followed()].filter(l => l.loaded);
+const starter = () => !own().length && !followed().length;   // nothing made or followed yet
 const openLists = () => [...Lists.values()].filter(l => l.loaded && (l.kind !== 'pub' || saved().includes(l.id)));
-const allPlaces = () => openLists().flatMap(l => l.places);
+const allPlaces = () => openLists().flatMap(l => l.places), myPlaces = () => myLists().flatMap(l => l.places);
 const byDist = (ps, c) => ps.map(p => [has(p) ? km(p, c) : 1e9, p]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-// The nearby page: one list or all of them, measured from the visitor or from the map centre. The centre is kept while a place
+// The nearby page: one list, the person's own and followed ones ('mine') or all of them (''), measured from the visitor or from the map centre. The centre is kept while a place
 // is open, because opening a place moves the map. Of the same place in several lists, one with an exact position goes first.
-const nearList = () => openLists().find(l => l.id === S.near.list);
-const nearPlaces = () => { const l = nearList(), ps = hits(l ? l.places : allPlaces()).filter(has); return l ? ps : uniq([...ps.filter(p => !vague(p)), ...ps.filter(vague)]); };
+const nearPick = () => { const c = S.near.list, my = myLists().length; return c === '' || c === 'mine' && my || c && openLists().some(l => l.id === c) ? c : my ? 'mine' : ''; };
+const nearList = () => { const c = nearPick(); return openLists().find(l => l.id === c); };
+const nearPlaces = () => { const l = nearList(), ps = hits(l ? l.places : nearPick() ? myPlaces() : allPlaces()).filter(has); return l ? ps : uniq([...ps.filter(p => !vague(p)), ...ps.filter(vague)]); };
 const nearAt = () => S.near.from === 'me' ? Geo.at : S.near.at ||= MapView.map?.getCenter() || null;
 function fitNear() { const at = Geo.at; if (S.view === 'near' && S.near.from === 'me' && MapView.covers(at)) MapView.fit([at, ...byDist(nearPlaces(), at).slice(0, 8)]); }
 const cur = () => Lists.get(S.list);
@@ -113,7 +120,7 @@ function scope() {
   if (S.base.view === 'list') return hits(cur()?.places || []);
   if (S.base.view === 'log') return [...visited.keys()].map(g => g[0]);
   if (S.base.view === 'near') return nearPlaces();
-  return uniq(hits(allPlaces()));
+  return uniq(hits(S.base.view === 'all' || S.q.trim() && starter() ? allPlaces() : myPlaces()));
 }
 let lastFeat = '';
 function drawMap() {
@@ -125,9 +132,10 @@ function drawMap() {
 // ---------- views ----------
 const pct = (a, b) => b ? a / b * 100 : 0;
 const author = l => l.ownerName || T('其他使用者');
-function listRow(l) {
-  const n = l.loaded ? done(l) : 0;
-  return `<button class="row" data-act="list" data-id="${esc(l.id)}"><span class="t"><b lang="${la(l)}">${esc(pn(l))}</b>${l.kind === 'pub' ? `<small>${esc(T('{0} 分享', author(l)))}</small>` : l.shared ? `<small>${T('已公開分享')}</small>` : ''}<span class="bar"><i style="width:${pct(n, l.count)}%"></i></span></span><span class="num">${l.loaded ? `<i>${n}</i> / ` : ''}${l.count ?? ''}</span></button>`;
+function listRow(l, follow) {
+  const n = l.loaded ? done(l) : 0, on = isMine(l);
+  const row = `<button class="row" data-act="list" data-id="${esc(l.id)}"><span class="t"><b lang="${la(l)}">${esc(pn(l))}</b>${l.kind === 'pub' ? `<small>${esc(T('{0} 分享', author(l)))}</small>` : l.shared ? `<small>${T('已公開分享')}</small>` : ''}<span class="bar"><i style="width:${pct(n, l.count)}%"></i></span></span><span class="num">${l.loaded ? `<i>${n}</i> / ` : ''}${l.count ?? ''}</span></button>`;
+  return follow === true && l.kind !== 'mine' ? `<div class="pl fl">${row}<button class="b fo" data-act="save" data-id="${esc(l.id)}" aria-pressed="${on}" aria-label="${esc(T('追蹤「{0}」', pn(l)))}">${on ? T('追蹤中') : T('追蹤')}</button></div>` : row;
 }
 function far(p, at) {
   const d = km(p, at), m = Math.round(d * 100) * 10; if (vague(p)) return T('約 {0}', Math.max(1, Math.round(d)) + ' km');
@@ -140,33 +148,44 @@ function placeRow(p, showList, at) {
   return `<div class="pl"><button class="stamp" data-act="toggle" data-key="${esc(p.key)}" aria-pressed="${!!r}" aria-label="${r ? T('取消去過') : T('標記去過')}：${esc(pn(p))}"><i>済</i></button><button class="row" data-act="place" data-key="${esc(p.key)}"><span class="t"><b lang="${la(p)}">${esc(pn(p))}</b><small>${esc(sub)}</small></span>${at && has(p) ? `<span class="km">${esc(far(p, at))}</span>` : ''}</button></div>`;
 }
 const more = n => n > S.n ? `<p class="pad"><button class="b" data-act="more">${T('再顯示 {0} 個（還有 {1} 個）', Math.min(200, n - S.n), n - S.n)}</button></p>` : '';
-const section = (t, ls, extra = '') => ls.length || extra ? `<div class="sec"><h2>${t}</h2>${extra}</div>${ls.map(listRow).join('')}` : '';
+const section = (t, ls, extra = '', follow = false) => ls.length || extra ? `<div class="sec"><h2>${t}</h2>${extra}</div>${ls.map(l => listRow(l, follow)).join('')}` : '';
 const status = () => Store.mode === 'local' && booted ? `<p class="note">${Store.cloud ? T('紀錄目前只存在這個瀏覽器。登入後可以跨裝置同步，也可以公開分享清單。') : T('紀錄和清單只存在這個瀏覽器，換裝置看不到。請記得匯出備份。')}</p>` : '';
 const seg = () => `<div class="seg" role="group" aria-label="${T('篩選')}">${[['all', T('全部')], ['todo', T('還沒去')], ['done', T('去過')]].map(([k, t]) => `<button data-act="filter" data-id="${k}" aria-pressed="${S.filter === k}">${t}</button>`).join('')}</div>`;
+
+const credits = () => `<p class="pad small mute">${T('內建清單的資料來源：')}<a href="https://ja.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>（CC0）、<span lang="ja">「大字・町丁目位置参照情報 国土交通省」</span>、<a href="https://j100s.com/" target="_blank" rel="noopener">j100s.com</a></p>`;
 
 const V = {
   home() {
     if (S.q.trim()) return V.search();
-    const L = [...Lists.values()], sv = saved(), all = uniq(allPlaces()), n = all.filter(rec).length;
-    const mine = L.filter(l => l.kind === 'mine'), pub = L.filter(l => l.kind === 'pub'), fav = pub.filter(l => sv.includes(l.id)), sample = L.some(l => l.sample);
-    return status() + `<div class="top"><div class="stats"><div><span class="big">${n}</span><span>${T('去過的地點')}</span></div><div><span class="big" style="color:var(--ink)">${all.length}</span><span>${T('清單裡的地點')}</span></div></div>${sample ? `<p class="small mute">${T('內建清單目前只放了少數範例地點，完整資料整理中。')}</p>` : ''}</div>`
-      + section(T('我的清單'), mine, `<button class="b" data-act="new">${T('建立清單')}</button>`) + (mine.length ? '' : `<p class="pad mute small" style="padding-top:0">${T('把想去的地方做成自己的清單，也可以從任何地點頁面加入。')}</p>`)
-      + section(T('收藏的清單'), fav) + section(T('內建清單'), L.filter(l => l.kind === 'builtin')) + section(T('其他人分享的清單'), pub.filter(l => !sv.includes(l.id)))
-      + `<p class="pad small mute">${T('內建清單的資料來源：')}<a href="https://ja.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>（CC0）、<span lang="ja">「大字・町丁目位置参照情報 国土交通省」</span>、<a href="https://j100s.com/" target="_blank" rel="noopener">j100s.com</a></p>`;
+    const mine = own(), fav = followed(), none = starter(), wait = none && !(booted && Store.ready()), browse = `<button class="b p" data-act="all" id="browse">${T('瀏覽全部清單')}</button>`;
+    return status() + `<div class="top"><div class="stats"><div><span class="big">${visited.size}</span><span>${T('去過的地點')}</span></div><div><span class="big" style="color:var(--ink)">${uniq(myPlaces()).length}</span><span>${T('清單裡的地點')}</span></div></div>
+      ${wait ? `<p class="mute">${T('正在載入清單…')}</p>` : none ? `<p>${T('首頁只會顯示你建立和追蹤的清單。先瀏覽全部清單，追蹤有興趣的，或建立自己的清單。')}</p>` : ''}<div class="btns">${browse}${none && !wait ? `<button class="b" data-act="new">${T('建立清單')}</button>` : ''}</div></div>`
+      + (none ? '' : section(T('我的清單'), mine, `<button class="b" data-act="new">${T('建立清單')}</button>`) + (mine.length ? '' : `<p class="pad mute small" style="padding-top:0">${T('把想去的地方做成自己的清單，也可以從任何地點頁面加入。')}</p>`) + section(T('追蹤的清單'), fav))
+      + (fav.some(l => l.kind === 'builtin') ? credits() : '');
   },
+  all() {
+    if (S.q.trim()) return V.search();
+    const L = [...Lists.values()], k = S.kind, pub = [...own().filter(l => l.shared), ...L.filter(l => l.kind === 'pub')];
+    return `<div class="top"><h1>${T('全部清單')}</h1><div class="seg" role="group" aria-label="${T('篩選')}">${[['all', T('全部')], ['builtin', T('內建')], ['pub', T('使用者分享')]].map(([x, t]) => `<button data-act="kind" data-id="${x}" aria-pressed="${k === x}">${t}</button>`).join('')}</div>${L.some(l => l.sample) ? `<p class="small mute">${T('內建清單目前只放了少數範例地點，完整資料整理中。')}</p>` : ''}</div>`
+      + (k === 'pub' ? '' : section(T('內建清單'), L.filter(l => l.kind === 'builtin'), '', true))
+      + (k === 'builtin' ? '' : `<div class="sec"><h2>${T('使用者分享')}</h2></div>` + (pub.map(l => listRow(l, true)).join('') || `<p class="pad mute">${T('還沒有人分享清單。')}</p>`)) + credits();
+  },
+  // On the page of all lists, or for someone without any list yet, the search covers everything; on home only their own and followed lists.
   search() {
-    const q = norm(S.q), ls = [...Lists.values()].filter(l => [l.name, ...LANGS.map(k => l.i18n?.[k]?.name || '')].some(n => norm(n).includes(q))), ps = uniq(hits(allPlaces())), gz = q ? Gaz.filter(g => g[8].includes(q)).slice(0, 4) : [];
-    return `<div class="top">${seg()}<p class="mute small">${ls.length ? T('找到 {0} 個地點、{1} 份清單', ps.length, ls.length) : T('找到 {0} 個地點', ps.length)}</p></div>` + ls.slice(0, 8).map(listRow).join('')
+    const page = S.view === 'all', all = page || starter(), pool = all ? [...Lists.values()].filter(l => l.kind !== 'mine' || l.shared) : [...own(), ...followed()];
+    const q = norm(S.q), ls = pool.filter(l => [l.name, ...LANGS.map(k => l.i18n?.[k]?.name || '')].some(n => norm(n).includes(q))), ps = uniq(hits(all ? allPlaces() : myPlaces())), gz = q ? Gaz.filter(g => g[8].includes(q)).slice(0, 4) : [];
+    return `<div class="top">${page ? `<h1>${T('全部清單')}</h1>` : ''}${seg()}<p class="mute small">${ls.length ? T('找到 {0} 個地點、{1} 份清單', ps.length, ls.length) : T('找到 {0} 個地點', ps.length)}</p></div>` + ls.map(l => listRow(l, all)).join('')
       + gz.map(g => `<button class="row" data-act="town" data-lat="${g[2]}" data-lng="${g[3]}"><span class="t"><b>${esc(townName(g))}</b><small>${T('在地圖上前往')}</small></span></button>`).join('')
       + ps.slice(0, S.n).map(p => placeRow(p, true)).join('') + more(ps.length)
-      + (ps.length || ls.length || gz.length ? '' : `<p class="pad">${T('沒有符合的地點。可以試試較短的關鍵字，或用縣名搜尋，例如「長野」。')}</p>`);
+      + (ps.length || ls.length || gz.length ? '' : `<p class="pad">${T('沒有符合的地點。可以試試較短的關鍵字，或用縣名搜尋，例如「長野」。')}</p>`)
+      + (all ? '' : `<p class="pad"><button class="b" data-act="searchall">${T('搜尋所有清單')}</button></p>`);
   },
   list() {
-    const l = cur(); if (!l) return `<div class="top"><button class="back" data-act="home">${T('‹ 所有清單')}</button><p>${booted && Store.ready() ? T('找不到這份清單，可能已被刪除或停止分享。') : T('正在載入清單…')}</p></div>`;
-    const head = `<button class="back" data-act="home">${T('‹ 所有清單')}</button><h1 lang="${la(l)}">${esc(pn(l))}</h1>`;
+    const l = cur(), up = `<button class="back" data-act="up">${above().view === 'all' ? T('‹ 全部清單') : T('‹ 我的清單')}</button>`; if (!l) return `<div class="top">${up}<p>${booted && Store.ready() ? T('找不到這份清單，可能已被刪除或停止分享。') : T('正在載入清單…')}</p></div>`;
+    const head = `${up}<h1 lang="${la(l)}">${esc(pn(l))}</h1>`;
     if (!l.loaded) return `<div class="top">${head}<p>${l.err ? T('清單沒有載入，請回上一頁再試一次。') : T('正在載入清單…')}</p></div>`;
     const n = done(l), ps = hits(l.places), pf = [...new Set(l.places.flatMap(prefsOf))].sort((a, b) => (PREFS.indexOf(a) + 100) % 100 - (PREFS.indexOf(b) + 100) % 100), sv = saved().includes(l.id);
-    const B = [l.kind !== 'mine' || l.shared ? `<button class="b" data-act="link">${T('複製連結')}</button>` : '', l.kind === 'mine' ? `<button class="b" data-act="share">${l.shared ? T('停止分享') : T('公開分享')}</button><button class="b" data-act="edit">${T('編輯')}</button>` : `<button class="b" data-act="copy">${T('複製成我的清單')}</button>`, l.kind === 'pub' ? `<button class="b" data-act="save">${sv ? T('取消收藏') : T('收藏')}</button>` : '', `<button class="b" data-act="explist">${T('匯出清單')}</button>`, l.kind === 'pub' && Store.admin ? `<button class="b d" data-act="takedown">${T('移除這份分享')}</button>` : ''].join('');
+    const B = [l.kind !== 'mine' ? `<button class="b${sv ? '' : ' p'}" data-act="save" data-id="${esc(l.id)}">${sv ? T('取消追蹤') : T('追蹤')}</button>` : '', l.kind !== 'mine' || l.shared ? `<button class="b" data-act="link">${T('複製連結')}</button>` : '', l.kind === 'mine' ? `<button class="b" data-act="share">${l.shared ? T('停止分享') : T('公開分享')}</button><button class="b" data-act="edit">${T('編輯')}</button>` : `<button class="b" data-act="copy">${T('複製成我的清單')}</button>`, `<button class="b" data-act="explist">${T('匯出清單')}</button>`, l.kind === 'pub' && Store.admin ? `<button class="b d" data-act="takedown">${T('移除這份分享')}</button>` : ''].join('');
     return `<div class="top">${head}${l.kind === 'pub' ? `<p class="mute small">${esc(T('{0} 分享', author(l)))}</p>` : ''}${l.description ? `<p class="desc small" lang="${la(l, 1)}">${esc(pd(l))}</p>` : ''}
       <div><span class="num" style="font-size:16px">${T('{0} / {1} 去過', `<i>${n}</i>`, +l.count)}</span><span class="bar"><i style="width:${pct(n, l.count)}%"></i></span></div><div class="btns">${B}</div>${seg()}
       <div class="two"><select id="pref" aria-label="${T('都道府縣')}"><option value="">${T('全部都道府縣')}</option>${pf.map(p => `<option value="${esc(p)}" ${p === S.pref ? 'selected' : ''}>${esc(prefs(p))}</option>`).join('')}</select><select id="sort" aria-label="${T('排序')}">${[['order', T('清單順序')], ['pref', T('由北到南')], ['near', T('離地圖中心近')], ['me', T('離目前位置近')]].map(([k, t]) => `<option value="${k}" ${k === S.sort ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div>`
@@ -190,10 +209,10 @@ const V = {
   },
   spot() { const ps = S.keys.map(k => byKey.get(k)).filter(Boolean); return `<div class="top"><button class="back" data-act="goback">${T('‹ 返回')}</button><h2>${T('這個位置有 {0} 個地點', ps.length)}</h2>${ps.some(vague) ? `<p class="small mute">${T('空心圓是概略位置：目前只知道所在的市町村、地區或路段，所以會疊在一起。')}</p>` : ''}</div>` + ps.map(p => placeRow(p, true)).join(''); },
   near() {
-    const me = S.near.from === 'me', at = nearAt(), l = nearList(), ps = at ? byDist(nearPlaces(), at) : [];
+    const me = S.near.from === 'me', at = nearAt(), l = nearList(), c = nearPick(), my = myLists(), ps = at ? byDist(nearPlaces(), at) : [];
     const note = me ? (at ? '' : geoText()) : at ? T('移動地圖，列表會跟著更新。') : $('#mapmsg').hidden ? T('正在載入…') : $('#mapmsg').textContent;
     return `<div class="top"><h1>${T('附近的地點')}</h1><div class="seg" role="group" aria-label="${T('從哪裡算距離')}">${[['me', T('目前位置')], ['center', T('地圖中心')]].map(([k, t]) => `<button data-act="nearfrom" data-id="${k}" aria-pressed="${S.near.from === k}">${t}</button>`).join('')}</div>
-      <select id="nl" aria-label="${T('要看的清單')}"><option value="">${T('全部清單')}</option>${openLists().map(x => `<option value="${esc(x.id)}" ${x === l ? 'selected' : ''}>${esc(pn(x))}</option>`).join('')}</select>${seg()}${note ? `<p class="small mute" role="status">${esc(note)}</p>` : ''}
+      <select id="nl" aria-label="${T('要看的清單')}"><option value="mine" ${c === 'mine' ? 'selected' : my.length ? '' : 'disabled'}>${T('我的和追蹤的清單')}</option><option value="" ${c ? '' : 'selected'}>${T('全部清單')}</option>${[[T('我的和追蹤的清單'), my], [T('其他清單'), openLists().filter(x => !isMine(x))]].map(([t, a]) => a.length ? `<optgroup label="${t}">${a.map(x => `<option value="${esc(x.id)}" ${x === l ? 'selected' : ''}>${esc(pn(x))}</option>`).join('')}</optgroup>` : '').join('')}</select>${seg()}${note ? `<p class="small mute" role="status">${esc(note)}</p>` : ''}
       ${me && !at ? `<div class="btns">${['wait', 'none'].includes(Geo.state) ? '' : `<button class="b p" data-act="locate">${T('使用目前位置')}</button>`}<button class="b" data-act="nearfrom" data-id="center">${T('改用地圖中心')}</button></div>` : ''}</div>`
       + ps.slice(0, S.n).map(p => placeRow(p, !l, at)).join('') + more(ps.length) + (at && !ps.length ? `<p class="pad">${T('沒有符合條件的地點。')}</p>` : '');
   },
@@ -223,10 +242,12 @@ const V = {
 };
 let lastRoute = '';
 function render() {
-  const r = S.view + S.list + S.place, keep = r === lastRoute ? panel.scrollTop : 0; lastRoute = r;
-  const open = panel.querySelector('details')?.open;
+  const r = S.view + S.list + S.place, same = r === lastRoute, keep = same ? panel.scrollTop : 0; lastRoute = r;
+  const open = panel.querySelector('details')?.open, f = same && panel.contains(document.activeElement) && document.activeElement.dataset;
   panel.innerHTML = V[S.view](); panel.scrollTop = keep; if (open && panel.querySelector('details')) panel.querySelector('details').open = true;
-  const bv = S.base.view; $('#nav-lists').toggleAttribute('aria-current', bv === 'home' || bv === 'list'); $('#nav-near').toggleAttribute('aria-current', bv === 'near'); $('#nav-log').toggleAttribute('aria-current', bv === 'log');
+  // The pressed button is a new element now; keyboard users stay on it.
+  if (f?.act) [...panel.querySelectorAll('button[data-act]')].find(b => ['act', 'id', 'key', 'i'].every(k => b.dataset[k] === f[k]))?.focus({ preventScroll: true });
+  const bv = S.base.view; $('#nav-lists').toggleAttribute('aria-current', ['home', 'all', 'list'].includes(bv)); $('#nav-near').toggleAttribute('aria-current', bv === 'near'); $('#nav-log').toggleAttribute('aria-current', bv === 'log');
   document.body.classList.toggle('detail', S.view === 'place' || S.view === 'spot');
   drawMap(); MapView.select(S.view === 'place' ? byKey.get(S.place) : null);
 }
@@ -246,26 +267,31 @@ addEventListener('pointerdown', () => { held = true; }, true);
 for (const e of ['pointerup', 'pointercancel']) addEventListener(e, () => { setTimeout(() => { held = false; settle(); }); }, true);
 
 // ---------- navigation ----------
-function hash() { return S.view === 'list' ? 'list-' + S.list : S.view === 'place' ? 'p-' + S.place.replace('/', '--') : S.view === 'log' || S.view === 'near' ? S.view : ''; }
+function hash() { return S.view === 'list' ? 'list-' + S.list : S.view === 'place' ? 'p-' + S.place.replace('/', '--') : ['all', 'log', 'near'].includes(S.view) ? S.view : ''; }
 const safeHash = h => /^[\w-]*$/.test(h) ? h : '';
+// Where a list was opened from, so that its back button returns there: home or the page of all lists, as it was left.
+const origin = () => { const v = S.base.view; return v === 'list' ? S.from : v !== 'home' && v !== 'all' ? null : { view: v, top: S.view === v ? panel.scrollTop : S.back?.view === v ? S.back.top : 0, q: S.q, n: S.n, filter: S.filter }; };
+const above = () => S.from || { view: isMine(cur()) ? 'home' : 'all' };
+function up(push = true) { const f = above(); S.q = $('#q').value = f.q || ''; go({ view: f.view }, push); S.n = f.n || 100; S.filter = f.filter || 'all'; render(); panel.scrollTop = f.top || 0; }
 function go(o, push = true) {
   if (S.view === 'edit' && o.view !== 'edit' && S.draft?.dirty && !o.force) return ask(T('放棄還沒儲存的修改？'), T('放棄修改'), () => go({ ...o, force: true }, push));
   if (o.view !== 'edit') { S.draft = S.edit = null; pick(false); }
   if (o.view === 'place') { if (S.view !== 'place') S.back = { view: S.view === 'edit' ? 'home' : S.view, list: S.list, top: panel.scrollTop }; }
   else if (o.view === 'spot') { S.back = null; if (o.keys) S.keys = o.keys; }
   else { S.n = 100; if (o.list !== S.list || o.view !== 'list') { S.pref = ''; S.sort = 'order'; S.filter = 'all'; } S.back = null; }
-  if (['home', 'near', 'log', 'list'].includes(o.view)) { S.base = { view: o.view, list: o.list }; if (o.view !== 'near') S.near.at = null; }
-  S.view = o.view; if (o.draft) { S.draft = o.draft; S.edit = null; } if (o.view === 'list') S.list = o.list; if (o.place) S.place = o.place; if (['home', 'near', 'log'].includes(o.view)) S.list = null;
+  if ('from' in o) S.from = o.from;
+  if (['home', 'all', 'near', 'log', 'list'].includes(o.view)) { S.base = { view: o.view, list: o.list }; if (o.view !== 'near') S.near.at = null; }
+  S.view = o.view; if (o.draft) { S.draft = o.draft; S.edit = null; } if (o.view === 'list') S.list = o.list; if (o.place) S.place = o.place; if (['home', 'all', 'near', 'log'].includes(o.view)) S.list = null;
   if (o.view === 'list') { want(S.list); }
   render();
   if (push) { const h = safeHash(hash()); if (location.hash.slice(1) !== h) location.hash = h; }
 }
 let routed = false;
 function route() {
-  const h = location.hash.slice(1); let m; if (routed && h === safeHash(hash())) return; routed = true;
-  if (m = h.match(/^list-(.+)$/)) go({ view: 'list', list: m[1] }, false), cur()?.loaded && MapView.fit(cur().places);
+  const h = location.hash.slice(1); let m; if (routed && h === safeHash(hash())) return; const from = routed ? origin() : null; routed = true;
+  if (m = h.match(/^list-(.+)$/)) go({ view: 'list', list: m[1], from }, false), cur()?.loaded && MapView.fit(cur().places);
   else if (m = h.match(/^p-(.+?)--(.+)$/)) { const k = m[1] + '/' + m[2]; if (Lists.get(m[1])?.kind === 'pub') want(m[1]); go({ view: 'place', place: k }, false); const p = byKey.get(k); if (p) MapView.fly(p); }
-  else if (h === 'log' || h === 'near') go({ view: h }, false); else go({ view: 'home' }, false);
+  else if (S.view === 'list' && S.from?.view === (h || 'home')) up(false); else if (['all', 'log', 'near'].includes(h)) go({ view: h }, false); else go({ view: 'home' }, false);
 }
 addEventListener('popstate', route); addEventListener('hashchange', route);
 function openPlace(k) { if (S.view === 'edit') return; const p = byKey.get(k); if (!p) return; go({ view: 'place', place: k }); MapView.fly(p); }
@@ -342,12 +368,13 @@ const swi = () => { const m = document.body.classList.contains('showmap'); $('#s
 // ---------- actions ----------
 const A = {
   home() { S.q = $('#q').value = ''; go({ view: 'home' }); }, log() { S.q = $('#q').value = ''; go({ view: 'log' }); },
-  list(d) { S.q = $('#q').value = ''; go({ view: 'list', list: d.id }); if (cur()?.loaded) MapView.fit(cur().places); },
+  all() { S.q = $('#q').value = ''; go({ view: 'all' }); }, kind(d) { S.kind = d.id; render(); }, up() { up(); },
+  list(d) { const from = origin(); S.q = $('#q').value = ''; go({ view: 'list', list: d.id, from }); if (cur()?.loaded) MapView.fit(cur().places); },
   near() { S.q = $('#q').value = ''; S.near.at = null; go({ view: 'near' }); fitNear(); },
   nearfrom(d) { S.near.from = d.id; S.near.at = null; S.n = 100; if (d.id === 'me') Geo.start(); render(); fitNear(); }, locate() { A.nearfrom({ id: 'me' }); },
   place(d) { openPlace(d.key); }, toggle(d) { const p = byKey.get(d.key); if (p) toggle(p); },
   goback() { const b = S.back || S.base; const k = { f: S.filter, p: S.pref, s: S.sort, n: S.n }; go(b); Object.assign(S, { filter: k.f, pref: k.p, sort: k.s, n: k.n }); render(); panel.scrollTop = b.top || 0; },
-  more() { S.n += 200; render(); }, filter(d) { S.filter = d.id; S.n = 100; render(); }, searchall() { const q = S.q; go({ view: 'home' }); S.q = q; render(); },
+  more() { S.n += 200; render(); }, filter(d) { S.filter = d.id; S.n = 100; render(); }, searchall() { go({ view: 'all' }); },
   town(d) { document.body.classList.add('showmap'); swi(); MapView.map?.easeTo({ center: [+d.lng, +d.lat], zoom: 11 }); },
   showlist() { document.body.classList.remove('showmap'); if (S.view === 'place' || S.view === 'spot') go(S.base); swi(); }, showmap() { document.body.classList.add('showmap'); swi(); },
   link() { copyText(SITE + '#list-' + S.list, T('已複製清單連結')); }, plink() { copyText(SITE + '#p-' + S.place.replace('/', '--'), T('已複製地點連結')); },
@@ -355,7 +382,7 @@ const A = {
   new() { newDraft(); }, addto() { const p = byKey.get(S.place); if (p) addTo(p); },
   edit() { const l = cur(); go({ view: 'edit', draft: { id: l.id, name: l.name, description: l.description, places: l.places.map(plain), shared: l.shared } }); },
   copy() { const l = cur(); newDraft({ name: pn(l) + T('（我的版本）'), description: pd(l), places: l.places.map(plain), dirty: true }); },
-  async save() { const s = saved(), id = S.list, on = s.includes(id); if (await Store.write('P', { ...(Store.docs.get('P') || {}), saved: on ? s.filter(x => x !== id) : [...s, id] })) toast(on ? T('已取消收藏') : T('已收藏，會出現在首頁')); refresh(); },
+  async save(d) { const s = saved(), id = d.id || S.list, on = s.includes(id), w = Store.write('P', { ...(Store.docs.get('P') || {}), saved: on ? s.filter(x => x !== id) : [...s, id] }); refresh(); if (await w) toast(on ? T('已取消追蹤') : T('已追蹤，會出現在首頁')); },
   share() { const l = cur(); if (!Store.canShare()) return Store.cloud ? signIn(T('公開分享清單需要先登入。')) : toast(T('這個網站沒有開啟公開分享。可以改用「匯出清單」把檔案傳給別人。'));
     if (l.shared) return ask(T('停止分享這份清單？別人會看不到它，已複製的版本不受影響。'), T('停止分享'), async () => { if (await saveList(l, false)) toast(T('已停止分享')); });
     modal(`<h2>${T('公開分享這份清單？')}</h2><p class="small">${T('任何人都能看到清單內容和下面的顯示名稱。去過紀錄不會公開。')}</p><label class="f"><span>${T('公開分享時的顯示名稱')}</span><input id="sn" maxlength="40" value="${esc(Store.nick())}"></label><div class="btns"><button class="b p" data-m="y">${T('公開分享')}</button><button class="b" data-m="x">${T('取消')}</button></div>`, { async y() { const n = $('#sn').value; dlg.close(); if (await saveList(l, true, n)) toast(T('已公開分享，可以複製連結給別人')); } }); },
@@ -364,7 +391,7 @@ const A = {
   takedown() { const l = cur(); ask(T('移除這份分享？其他人將看不到它，作者自己的清單仍會保留。'), T('移除'), async () => { try { await Store.unpublish(l.id); go({ view: 'home' }); refresh(); toast(T('已移除分享')); } catch { toast(T('沒有移除成功，請再試一次。')); } }); },
   async dsave(_, b) { const d = S.draft; if (S.edit) { if (S.edit.name.trim() || S.edit.coords.trim()) return toast(T('還有一個地點沒加入，請先按「加入地點」或「取消」。')); S.edit = null; }
     if (!d.name.trim()) { $('#dn').focus(); return toast(T('請先輸入清單名稱。')); } b.disabled = true; const ok = await saveList(d, d.shared, d.nick); if (b.isConnected) b.disabled = false; if (S.draft !== d) return;
-    if (ok || Store.docs.has('L_' + d.id) && !d.dirty) { d.dirty = false; go({ view: 'list', list: d.id }); MapView.fit(d.places); if (ok) toast(T('已儲存清單')); } },
+    if (ok || Store.docs.has('L_' + d.id) && !d.dirty) { d.dirty = false; go({ view: 'list', list: d.id, ...(d.isNew ? { from: null } : {}) }); MapView.fit(d.places); if (ok) toast(T('已儲存清單')); } },
   dcancel() { const d = S.draft; go(d.isNew ? { view: 'home' } : { view: 'list', list: d.id }); },
   ddelete() { const d = S.draft; ask(T('刪除「{0}」？清單刪除後無法復原，去過紀錄會保留。', d.name), T('刪除清單'), async () => { try { if (Store.docs.get('L_' + d.id)?.shared) await Store.unpublish(d.id); } catch { return toast(T('沒有停止分享成功，所以還沒刪除，請再試一次。')); } if (await Store.write('L_' + d.id, null)) { go({ view: 'home', force: true }); refresh(); toast(T('已刪除清單')); } }); },
   eadd() { S.edit = { name: '', coords: '', prefecture: '', address: '', description: '' }; render(); $('#en').focus(); }, efind: finder,

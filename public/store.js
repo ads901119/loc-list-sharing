@@ -53,11 +53,13 @@ const Store = {
   async signIn() { try { await this.A.signInWithPopup(this.auth, new this.A.GoogleAuthProvider()); return true; } catch (e) { if (!/popup-closed|cancelled-popup/.test(e?.code || '')) { console.error(e); this.ontrouble(/popup-blocked/.test(e?.code || '') ? 'popup' : 'signin'); } return false; } },
   signOut() { return this.A.signOut(this.auth); },
 
-  // What was recorded in this browser before signing in joins the account. Cloud records win.
+  // What was recorded in this browser before signing in joins the account. Cloud records win; followed lists are put together.
   async adoptLocal() {
     const l = this.readLocal(); if (!l.size) return; const all = [], me = this.uid;
     for (const [k, v] of l) { const cur = this.docs.get(k);
-      if (k.startsWith('V_')) all.push(this.write(k, { items: { ...v.items, ...(cur?.items || {}) } })); else if (!cur) all.push(this.write(k, v)); }
+      if (k.startsWith('V_')) all.push(this.write(k, { items: { ...v.items, ...(cur?.items || {}) } }));
+      else if (k === 'P' && cur) { const a = x => Array.isArray(x?.saved) ? x.saved : []; all.push(this.write(k, { ...v, ...cur, saved: [...new Set([...a(cur), ...a(v)])] })); }
+      else if (!cur) all.push(this.write(k, v)); }
     if ((await Promise.all(all)).every(Boolean) && this.uid === me) try { localStorage.removeItem(this.KEY); } catch {}
   },
 
