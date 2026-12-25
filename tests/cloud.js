@@ -48,6 +48,6 @@ const SDK = path.dirname(require.resolve('firebase/package.json'));
   const flip = async n => { await a.click('[data-act=share]'); await a.click('[data-m=y]'); await nap(a, 800); assert.equal(await v.evaluate(() => Store.shared.size), n); };
   await flip(0); await flip(1); await flip(0);
   // signing out leaves nothing behind
-  await a.click('#account'); await a.click('[data-m=o]'); await nap(a); assert.equal(await a.evaluate(() => Store.mode + Store.docs.size), 'local0'); await a.click('#home'); assert(!/小店|追蹤的清單/.test(await text(a)));
+  await a.click('#account'); await a.click('[data-m=o]'); await nap(a); assert.equal(await a.evaluate(() => Store.mode + Store.docs.size), 'local0'); await a.click('#home'); assert(!/小店/.test(await text(a))); assert.equal((await a.$$('#panel [data-act=list]')).length, 0);
   assert.deepEqual(errs, []); console.log('cloud: all passed'); process.exit(0);
 })().catch(e => { console.error(e); process.exit(1); });
