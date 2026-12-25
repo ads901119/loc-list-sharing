@@ -30,22 +30,23 @@
    "address": "北海道積丹郡積丹町",
    "lat": 43.29872,
    "lng": 140.598,
-   "description": "位於北海道的海濱。",
+   "description": "穿過步行隧道後，斷崖下展開透明的「積丹藍」海水。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的海濱。"
+     "description": "穿過步行隧道後，斷崖下展開透明的「積丹藍」海水。"
     },
     "zh-Hans": {
-     "description": "位于北海道的海滨。"
+     "description": "穿过步行隧道后，断崖下展开透明的「积丹蓝」海水。"
     },
     "en": {
-     "description": "A shore in Hokkaido."
+     "description": "Beyond a walkers' tunnel lies water of clear Shakotan blue beneath sheer cliffs.",
+     "name": "Shimamui Coast"
     },
     "ja": {
-     "description": "北海道にある渚。"
+     "description": "歩行者用トンネルを抜けると、断崖の下に透き通った「積丹ブルー」の海が広がる。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道島牧郡島牧村",
    "lat": 42.7005,
    "lng": 140.06153,
-   "description": "位於北海道的海濱。",
+   "description": "島牧村的日本海沙灘，與湘南名勝江之島同名。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的海濱。"
+     "description": "島牧村的日本海沙灘，與湘南名勝江之島同名。"
     },
     "zh-Hans": {
-     "description": "位于北海道的海滨。"
+     "description": "岛牧村的日本海沙滩，与湘南名胜江之岛同名。"
     },
     "en": {
-     "description": "A shore in Hokkaido."
+     "description": "A Sea of Japan beach that shares its name with the famous Enoshima.",
+     "name": "Enoshima Coast (Shimamaki)"
     },
     "ja": {
-     "description": "北海道にある渚。"
+     "description": "島牧村の日本海に面した砂浜。湘南の江の島と同じ名をもつ。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "北海道幌泉郡えりも町",
    "lat": 41.92551,
    "lng": 143.2483,
-   "description": "位於北海道的海濱。",
+   "description": "日高山脈盡頭的岬角，斑海豹棲息地為日本最大規模。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%9F%E8%A3%B3%E5%B2%AC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的海濱。"
+     "description": "日高山脈盡頭的岬角，斑海豹棲息地為日本最大規模。"
     },
     "zh-Hans": {
-     "description": "位于北海道的海滨。"
+     "description": "日高山脉尽头的岬角，斑海豹栖息地为日本最大规模。"
     },
     "en": {
-     "description": "A shore in Hokkaido."
+     "description": "The cape where the Hidaka range meets the sea, home to Japan's largest harbour seal colony.",
+     "name": "Hyakuninhama and Cape Erimo"
     },
     "ja": {
-     "description": "北海道にある渚。"
+     "description": "日高山脈が海に沈む岬。ゼニガタアザラシの国内最大の生息地。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "北海道野付郡別海町",
    "lat": 43.58101,
    "lng": 145.32852,
-   "description": "位於北海道的海濱。",
+   "description": "野付半島上枯立的庫頁冷杉林殘跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%89%E3%83%AF%E3%83%A9",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的海濱。"
+     "description": "野付半島上枯立的庫頁冷杉林殘跡。"
     },
     "zh-Hans": {
-     "description": "位于北海道的海滨。"
+     "description": "野付半岛上枯立的库页冷杉林残迹。"
     },
     "en": {
-     "description": "A shore in Hokkaido."
+     "description": "The bleached remains of a drowned fir forest on the Notsuke Peninsula.",
+     "name": "Todowara"
     },
     "ja": {
-     "description": "北海道にある渚。"
+     "description": "野付半島に立ち枯れたトドマツ林の跡が残る。"
     }
    }
   },
@@ -134,22 +138,23 @@
    "address": "北海道室蘭市",
    "lat": 42.31525,
    "lng": 140.97403,
-   "description": "位於北海道的海濱。",
+   "description": "室蘭的鳴沙海灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的海濱。"
+     "description": "室蘭的鳴沙海灘。"
     },
     "zh-Hans": {
-     "description": "位于北海道的海滨。"
+     "description": "室兰的鸣沙海滩。"
     },
     "en": {
-     "description": "A shore in Hokkaido."
+     "description": "A beach of singing sand in Muroran.",
+     "name": "Itanki Beach"
     },
     "ja": {
-     "description": "北海道にある渚。"
+     "description": "鳴き砂で知られる室蘭市の砂浜。"
     }
    }
   },
@@ -160,22 +165,23 @@
    "address": "青森県西津軽郡深浦町",
    "lat": 40.64786,
    "lng": 139.92753,
-   "description": "位於青森縣的海濱。",
+   "description": "津輕西海岸深浦町的海灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的海濱。"
+     "description": "津輕西海岸深浦町的海灘。"
     },
     "zh-Hans": {
-     "description": "位于青森县的海滨。"
+     "description": "津轻西海岸深浦町的海滩。"
     },
     "en": {
-     "description": "A shore in Aomori Prefecture."
+     "description": "A beach in Fukaura on Aomori's western coast.",
+     "name": "Okazaki Coast"
     },
     "ja": {
-     "description": "青森県にある渚。"
+     "description": "津軽の西海岸、深浦町の浜。"
     }
    }
   },
@@ -186,22 +192,23 @@
    "address": "青森県東津軽郡平内町",
    "lat": 40.92606,
    "lng": 140.95589,
-   "description": "位於青森縣的海濱。",
+   "description": "夏泊半島前端，為山茶自生北限地帶。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的海濱。"
+     "description": "夏泊半島前端，為山茶自生北限地帶。"
     },
     "zh-Hans": {
-     "description": "位于青森县的海滨。"
+     "description": "夏泊半岛前端，为山茶自生北限地带。"
     },
     "en": {
-     "description": "A shore in Aomori Prefecture."
+     "description": "Near the tip of the Natsudomari Peninsula, where wild camellias reach their northern limit.",
+     "name": "Tsubakiyama Coast"
     },
     "ja": {
-     "description": "青森県にある渚。"
+     "description": "夏泊半島の先端近く、ツバキ自生の北限地帯として知られる。"
     }
    }
   },
@@ -212,22 +219,23 @@
    "address": "青森県八戸市",
    "lat": 40.52611,
    "lng": 141.58444,
-   "description": "位於青森縣的海濱。",
+   "description": "東北地區最大級可從頭走到尾的沙灘，又有鳴沙。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88%E8%B3%80%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的海濱。"
+     "description": "東北地區最大級可從頭走到尾的沙灘，又有鳴沙。"
     },
     "zh-Hans": {
-     "description": "位于青森县的海滨。"
+     "description": "东北地区最大级可从头走到尾的沙滩，又有鸣沙。"
     },
     "en": {
-     "description": "A shore in Aomori Prefecture."
+     "description": "One of the longest walkable beaches in Tohoku, with singing sand.",
+     "name": "Osuka Coast"
     },
     "ja": {
-     "description": "青森県にある渚。"
+     "description": "端から端まで歩ける砂浜としては東北最大級とされる鳴き砂の浜。"
     }
    }
   },
@@ -238,23 +246,23 @@
    "address": "岩手県宮古市",
    "lat": 39.648889,
    "lng": 141.981667,
-   "description": "位於岩手縣的海濱。",
+   "description": "白色奇岩、赤松與湛藍海水相映的國家名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%84%E5%9C%9F%E3%83%B6%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Jōdogahama",
-     "description": "A shore in Iwate Prefecture."
+     "description": "White rocks, red pines and deep blue water; a national Place of Scenic Beauty."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的海濱。"
+     "description": "白色奇岩、赤松與湛藍海水相映的國家名勝。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的海滨。"
+     "description": "白色奇岩、赤松与湛蓝海水相映的国家名胜。"
     },
     "ja": {
-     "description": "岩手県にある渚。"
+     "description": "白い岩と赤松、群青の海が映える国の名勝。"
     }
    }
   },
@@ -265,23 +273,23 @@
    "address": "岩手県大船渡市",
    "lat": 38.98741,
    "lng": 141.74089,
-   "description": "位於岩手縣的海濱。",
+   "description": "扁平如圍棋子的黑石海灘，與三陸海蝕斷崖相連。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%81%E7%9F%B3%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Goishi Coast",
-     "description": "A shore in Iwate Prefecture."
+     "description": "A beach of flat stones like go pieces among Sanriku cliffs."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的海濱。"
+     "description": "扁平如圍棋子的黑石海灘，與三陸海蝕斷崖相連。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的海滨。"
+     "description": "扁平如围棋子的黑石海滩，与三陆海蚀断崖相连。"
     },
     "ja": {
-     "description": "岩手県にある渚。"
+     "description": "碁石のように平たい石の浜。三陸の断崖が続く。"
     }
    }
   },
@@ -292,23 +300,23 @@
    "address": "岩手県陸前高田市",
    "lat": 39.00714,
    "lng": 141.62692,
-   "description": "位於岩手縣的海濱。",
+   "description": "東日本大震災後僅存「奇蹟的一本松」，松原正在復育。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%AB%98%E7%94%B0%E6%9D%BE%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Roadside station Takatamatsubara",
-     "description": "A shore in Iwate Prefecture."
+     "description": "A pine shore lost to the 2011 tsunami; one tree, the Miracle Pine, stayed standing."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的海濱。"
+     "description": "東日本大震災後僅存「奇蹟的一本松」，松原正在復育。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的海滨。"
+     "description": "东日本大震灾后仅存「奇迹的一本松」，松原正在复育。"
     },
     "ja": {
-     "description": "岩手県にある渚。"
+     "description": "東日本大震災の津波で失われた松原。残った「奇跡の一本松」が知られる。"
     }
    }
   },
@@ -319,23 +327,23 @@
    "address": "宮城県気仙沼市",
    "lat": 38.871111,
    "lng": 141.631111,
-   "description": "位於宮城縣的海濱。",
+   "description": "氣仙沼大島上、日本最早經學術認定的鳴沙海灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%E6%B0%97%E4%BB%99%E6%B2%BC%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kugunari Beach",
-     "description": "A shore in Miyagi Prefecture."
+     "description": "A beach of singing sand on Oshima off Kesennuma."
     },
     "zh-Hant": {
-     "description": "位於宮城縣的海濱。"
+     "description": "氣仙沼大島上、日本最早經學術認定的鳴沙海灘。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的海滨。"
+     "description": "气仙沼大岛上、日本最早经学术认定的鸣沙海滩。"
     },
     "ja": {
-     "description": "宮城県にある渚。"
+     "description": "気仙沼大島の浜。日本で最初に学術的に認められた鳴き砂の浜とされる。"
     }
    }
   },
@@ -344,24 +352,25 @@
    "name": "奥松島",
    "prefecture": "宮城県",
    "address": "宮城県桃生郡鳴瀬町(東松島市)",
-   "lat": 38.3556,
-   "lng": 141.0764,
-   "description": "位於宮城縣的海濱。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6",
+   "lat": 38.335306,
+   "lng": 141.153889,
+   "description": "松島灣外側的宮戶島一帶，有日本三大溪之一嵯峨溪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%88%B8%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的海濱。"
+     "description": "松島灣外側的宮戶島一帶，有日本三大溪之一嵯峨溪。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的海滨。"
+     "description": "松岛湾外侧的宫户岛一带，有日本三大溪之一嵯峨溪。"
     },
     "en": {
-     "description": "A shore in Miyagi Prefecture."
+     "description": "The outer islands of Matsushima, with the sea cliffs of Sagakei.",
+     "name": "Oku-Matsushima"
     },
     "ja": {
-     "description": "宮城県にある渚。"
+     "description": "松島湾の外側、宮戸島のあたり。日本三大渓に数えられる嵯峨渓がある。"
     }
    }
   },
@@ -372,23 +381,23 @@
    "address": "秋田県男鹿市",
    "lat": 39.857294,
    "lng": 139.812159,
-   "description": "位於秋田縣的海濱。",
+   "description": "退潮時露出平坦岩床，可見含鯨魚化石的巨大結核。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B5%9C%E3%83%8E%E5%B4%8E%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Unosaki Coast",
-     "description": "A shore in Akita Prefecture."
+     "description": "A rock shelf bared at low tide, dotted with boulders that hold whale fossils."
     },
     "zh-Hant": {
-     "description": "位於秋田縣的海濱。"
+     "description": "退潮時露出平坦岩床，可見含鯨魚化石的巨大結核。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的海滨。"
+     "description": "退潮时露出平坦岩床，可见含鲸鱼化石的巨大结核。"
     },
     "ja": {
-     "description": "秋田県にある渚。"
+     "description": "潮が引くと平らな岩床が現れ、クジラの化石を含む丸い岩が見られる。"
     }
    }
   },
@@ -399,22 +408,23 @@
    "address": "秋田県由利郡象潟町(にかほ市)",
    "lat": 39.20633,
    "lng": 139.89461,
-   "description": "位於秋田縣的海濱。",
+   "description": "芭蕉造訪的景勝地象潟之濱，可遠眺鳥海山。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%A1%E6%BD%9F%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的海濱。"
+     "description": "芭蕉造訪的景勝地象潟之濱，可遠眺鳥海山。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的海滨。"
+     "description": "芭蕉造访的景胜地象潟之滨，可远眺鸟海山。"
     },
     "en": {
-     "description": "A shore in Akita Prefecture."
+     "description": "The shore of Kisakata, a landscape visited by the poet Basho.",
+     "name": "Kisakata Coast"
     },
     "ja": {
-     "description": "秋田県にある渚。"
+     "description": "芭蕉も訪れた景勝地・象潟の浜。"
     }
    }
   },
@@ -423,24 +433,25 @@
    "name": "荒崎",
    "prefecture": "山形県",
    "address": "山形県酒田市",
-   "lat": 38.91486,
-   "lng": 139.83672,
-   "description": "位於山形縣的海濱。",
+   "lat": 39.194444,
+   "lng": 139.548889,
+   "description": "日本海上的離島飛島之海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的海濱。"
+     "description": "日本海上的離島飛島之海岸。"
     },
     "zh-Hans": {
-     "description": "位于山形县的海滨。"
+     "description": "日本海上的离岛飞岛之海岸。"
     },
     "en": {
-     "description": "A shore in Yamagata Prefecture."
+     "description": "A rocky shore on Tobishima, an island in the Sea of Japan.",
+     "name": "Arasaki"
     },
     "ja": {
-     "description": "山形県にある渚。"
+     "description": "日本海に浮かぶ飛島の海岸。"
     }
    }
   },
@@ -451,22 +462,23 @@
    "address": "山形県鶴岡市",
    "lat": 38.720642,
    "lng": 139.699222,
-   "description": "位於山形縣的海濱。",
+   "description": "以白山島與夕陽聞名的溫泉海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的海濱。"
+     "description": "以白山島與夕陽聞名的溫泉海岸。"
     },
     "zh-Hans": {
-     "description": "位于山形县的海滨。"
+     "description": "以白山岛与夕阳闻名的温泉海岸。"
     },
     "en": {
-     "description": "A shore in Yamagata Prefecture."
+     "description": "A hot-spring shore known for Hakusan Island and its sunsets.",
+     "name": "Yura Coast"
     },
     "ja": {
-     "description": "山形県にある渚。"
+     "description": "白山島と夕日で知られる、温泉のある海辺。"
     }
    }
   },
@@ -475,24 +487,25 @@
    "name": "大洲海岸",
    "prefecture": "福島県",
    "address": "福島県相馬市",
-   "lat": 37.79667,
-   "lng": 140.91964,
-   "description": "位於福島縣的海濱。",
+   "lat": 37.8,
+   "lng": 140.97778,
+   "description": "分隔松川浦潟湖與太平洋、長約7公里的海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的海濱。"
+     "description": "分隔松川浦潟湖與太平洋、長約7公里的海岸。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的海滨。"
+     "description": "分隔松川浦潟湖与太平洋、长约7公里的海岸。"
     },
     "en": {
-     "description": "A shore in Fukushima Prefecture."
+     "description": "A 7 km strip of sand between Matsukawaura Lagoon and the Pacific.",
+     "name": "Osu Coast"
     },
     "ja": {
-     "description": "福島県にある渚。"
+     "description": "潟湖の松川浦と太平洋を約7kmにわたって仕切る浜。"
     }
    }
   },
@@ -503,22 +516,23 @@
    "address": "福島県いわき市",
    "lat": 37.003198,
    "lng": 140.974613,
-   "description": "位於福島縣的海濱。",
+   "description": "鹽屋埼燈塔北側的沙灘，與燈塔相映。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的海濱。"
+     "description": "鹽屋埼燈塔北側的沙灘，與燈塔相映。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的海滨。"
+     "description": "盐屋埼灯塔北侧的沙滩，与灯塔相映。"
     },
     "en": {
-     "description": "A shore in Fukushima Prefecture."
+     "description": "A beach stretching north from the Shioyazaki Lighthouse.",
+     "name": "Usuiso Coast"
     },
     "ja": {
-     "description": "福島県にある渚。"
+     "description": "塩屋埼灯台の北に広がる砂浜。"
     }
    }
   },
@@ -529,22 +543,23 @@
    "address": "茨城県北茨城市",
    "lat": 36.80189,
    "lng": 140.75103,
-   "description": "位於茨城縣的海濱。",
+   "description": "斷崖與五處海灣相連，岡倉天心的六角堂矗立於此。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的海濱。"
+     "description": "斷崖與五處海灣相連，岡倉天心的六角堂矗立於此。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的海滨。"
+     "description": "断崖与五处海湾相连，冈仓天心的六角堂矗立于此。"
     },
     "en": {
-     "description": "A shore in Ibaraki Prefecture."
+     "description": "Cliffs and five coves, with the seaside hexagonal hall of Okakura Tenshin.",
+     "name": "Izura Coast"
     },
     "ja": {
-     "description": "茨城県にある渚。"
+     "description": "断崖と五つの入り江が続く。岡倉天心ゆかりの六角堂が立つ。"
     }
    }
   },
@@ -555,22 +570,23 @@
    "address": "茨城県高萩市",
    "lat": 36.722997,
    "lng": 140.720718,
-   "description": "位於茨城縣的海濱。",
+   "description": "高萩市的海岸景勝地，斷崖與沙灘相連。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的海濱。"
+     "description": "高萩市的海岸景勝地，斷崖與沙灘相連。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的海滨。"
+     "description": "高萩市的海岸景胜地，断崖与沙滩相连。"
     },
     "en": {
-     "description": "A shore in Ibaraki Prefecture."
+     "description": "A scenic stretch of coast in Takahagi.",
+     "name": "Takado Coast"
     },
     "ja": {
-     "description": "茨城県にある渚。"
+     "description": "高萩市にある海岸の景勝地。"
     }
    }
   },
@@ -581,23 +597,23 @@
    "address": "茨城県東茨城郡大洗町",
    "lat": 36.315886,
    "lng": 140.589766,
-   "description": "位於茨城縣的海濱。",
+   "description": "岩礁與照葉樹林相連的太平洋岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%97%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōarai Coast",
-     "description": "A shore in Ibaraki Prefecture."
+     "description": "A rocky Pacific shore backed by evergreen broadleaf woods."
     },
     "zh-Hant": {
-     "description": "位於茨城縣的海濱。"
+     "description": "岩礁與照葉樹林相連的太平洋岸。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的海滨。"
+     "description": "岩礁与照叶树林相连的太平洋岸。"
     },
     "ja": {
-     "description": "茨城県にある渚。"
+     "description": "岩礁の海岸に、暖帯の照葉樹林が残る。"
     }
    }
   },
@@ -608,22 +624,23 @@
    "address": "千葉県銚子市",
    "lat": 35.706104,
    "lng": 140.862463,
-   "description": "位於千葉縣的海濱。",
+   "description": "犬吠埼燈塔旁的沙灘，太平洋波濤拍岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的海濱。"
+     "description": "犬吠埼燈塔旁的沙灘，太平洋波濤拍岸。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的海滨。"
+     "description": "犬吠埼灯塔旁的沙滩，太平洋波涛拍岸。"
     },
     "en": {
-     "description": "A shore in Chiba Prefecture."
+     "description": "A surf-beaten beach beside the Inubosaki Lighthouse.",
+     "name": "Kimigahama, Inubosaki"
     },
     "ja": {
-     "description": "千葉県にある渚。"
+     "description": "犬吠埼灯台のそばに続く、太平洋の荒波が寄せる浜。"
     }
    }
   },
@@ -634,23 +651,23 @@
    "address": "千葉県旭市、匝瑳市、山武市、山武郡横芝光町、九十九里町、大網白里町、長生郡白子町、長生村、一宮町",
    "lat": 35.529,
    "lng": 140.452,
-   "description": "位於千葉縣的海濱。",
+   "description": "綿延房總半島東岸、長達66公里的沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%8D%81%E4%B9%9D%E9%87%8C%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kujūkuri Beach",
-     "description": "A shore in Chiba Prefecture."
+     "description": "A 66 km crescent of sand along the east coast of the Boso Peninsula."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的海濱。"
+     "description": "綿延房總半島東岸、長達66公里的沙灘。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的海滨。"
+     "description": "绵延房总半岛东岸、长达66公里的沙滩。"
     },
     "ja": {
-     "description": "千葉県にある渚。"
+     "description": "房総半島の東岸に66kmにわたって弓なりに続く砂浜。"
     }
    }
   },
@@ -661,22 +678,23 @@
    "address": "千葉県勝浦市",
    "lat": 35.13757,
    "lng": 140.26223,
-   "description": "位於千葉縣的海濱。",
+   "description": "海蝕崖與清澈海灣相連的外房海岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%88%E8%B0%B7%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的海濱。"
+     "description": "海蝕崖與清澈海灣相連的外房海岸。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的海滨。"
+     "description": "海蚀崖与清澈海湾相连的外房海岸。"
     },
     "en": {
-     "description": "A shore in Chiba Prefecture."
+     "description": "Sea cliffs and clear coves on the outer Boso coast.",
+     "name": "Ubara-Moriya Coast"
     },
     "ja": {
-     "description": "千葉県にある渚。"
+     "description": "海食崖と澄んだ入り江が続く外房の海岸。"
     }
    }
   },
@@ -687,22 +705,23 @@
    "address": "千葉県鴨川市",
    "lat": 35.101496,
    "lng": 140.10378,
-   "description": "位於千葉縣的海濱。",
+   "description": "面向太平洋的鴨川沙灘，為海水浴與衝浪之地。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的海濱。"
+     "description": "面向太平洋的鴨川沙灘，為海水浴與衝浪之地。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的海滨。"
+     "description": "面向太平洋的鸭川沙滩，为海水浴与冲浪之地。"
     },
     "en": {
-     "description": "A shore in Chiba Prefecture."
+     "description": "A Pacific beach in Kamogawa, popular for swimming.",
+     "name": "Maebara-Yokosuka Coast"
     },
     "ja": {
-     "description": "千葉県にある渚。"
+     "description": "太平洋に面した鴨川の浜。海水浴場としてにぎわう。"
     }
    }
   },
@@ -713,22 +732,23 @@
    "address": "東京都江戸川区",
    "lat": 35.638389,
    "lng": 139.855556,
-   "description": "位於東京都的海濱。",
+   "description": "東京都內可戲水的人工海灘，為野鳥棲息的濕地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的海濱。"
+     "description": "東京都內可戲水的人工海灘，為野鳥棲息的濕地。"
     },
     "zh-Hans": {
-     "description": "位于东京都的海滨。"
+     "description": "东京都内可戏水的人工海滩，为野鸟栖息的湿地。"
     },
     "en": {
-     "description": "A shore in Tokyo."
+     "description": "Two man-made shores in Tokyo Bay with tidal flats for birds.",
+     "name": "Kasai Marine Park Beaches"
     },
     "ja": {
-     "description": "東京都にある渚。"
+     "description": "東京湾に造られた二つのなぎさ。野鳥が集まる干潟がある。"
     }
    }
   },
@@ -739,23 +759,23 @@
    "address": "東京都大島町",
    "lat": 34.706389,
    "lng": 139.445278,
-   "description": "位於東京都的海濱。",
+   "description": "伊豆大島海上高約30公尺、形如筆尖的火山岩柱。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%86%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Fudeshima",
-     "description": "A shore in Tokyo."
+     "description": "A rock standing like a brush in the sea off Izu Oshima."
     },
     "zh-Hant": {
-     "description": "位於東京都的海濱。"
+     "description": "伊豆大島海上高約30公尺、形如筆尖的火山岩柱。"
     },
     "zh-Hans": {
-     "description": "位于东京都的海滨。"
+     "description": "伊豆大岛海上高约30公尺、形如笔尖的火山岩柱。"
     },
     "ja": {
-     "description": "東京都にある渚。"
+     "description": "伊豆大島の沖に筆先のように立つ、高さ約30mの岩。火山の芯が残ったもの。"
     }
    }
   },
@@ -766,23 +786,23 @@
    "address": "神奈川県鎌倉市",
    "lat": 35.304444,
    "lng": 139.5125,
-   "description": "位於神奈川縣的海濱。",
+   "description": "稻村崎至小動岬間約2.9公里的海灘，可望江之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E9%87%8C%E3%83%B6%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shichirigahama",
-     "description": "A shore in Kanagawa Prefecture."
+     "description": "A 2.9 km beach in Kamakura with a view of Enoshima."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的海濱。"
+     "description": "稻村崎至小動岬間約2.9公里的海灘，可望江之島。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的海滨。"
+     "description": "稻村崎至小动岬间约2.9公里的海滩，可望江之岛。"
     },
     "ja": {
-     "description": "神奈川県にある渚。"
+     "description": "稲村ヶ崎と小動岬の間、約2.9kmの浜。江の島を望む。"
     }
    }
   },
@@ -793,22 +813,23 @@
    "address": "神奈川県中郡大磯町",
    "lat": 35.30689,
    "lng": 139.31131,
-   "description": "位於神奈川縣的海濱。",
+   "description": "綠鳩飛來飲海水的礁岩海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的海濱。"
+     "description": "綠鳩飛來飲海水的礁岩海岸。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的海滨。"
+     "description": "绿鸠飞来饮海水的礁岩海岸。"
     },
     "en": {
-     "description": "A shore in Kanagawa Prefecture."
+     "description": "A rocky shore where green pigeons come to drink seawater.",
+     "name": "Terugasaki Coast (Koyurugi Beach)"
     },
     "ja": {
-     "description": "神奈川県にある渚。"
+     "description": "アオバトが海水を飲みに飛来する岩礁の海岸。"
     }
    }
   },
@@ -819,22 +840,23 @@
    "address": "神奈川県三浦郡葉山町",
    "lat": 35.27206,
    "lng": 139.58625,
-   "description": "位於神奈川縣的海濱。",
+   "description": "皇室別墅所在的葉山海岸，可望富士山與江之島。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的海濱。"
+     "description": "皇室別墅所在的葉山海岸，可望富士山與江之島。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的海滨。"
+     "description": "皇室别墅所在的叶山海岸，可望富士山与江之岛。"
     },
     "en": {
-     "description": "A shore in Kanagawa Prefecture."
+     "description": "The seashore of Hayama, home of an imperial villa.",
+     "name": "Hayama Coast"
     },
     "ja": {
-     "description": "神奈川県にある渚。"
+     "description": "御用邸のある葉山の海岸。"
     }
    }
   },
@@ -845,22 +867,23 @@
    "address": "新潟県佐渡郡相川町(佐渡市)",
    "lat": 38.124129,
    "lng": 138.273919,
-   "description": "位於新潟縣的海濱。",
+   "description": "佐渡名勝，斷崖峽灣般深入內陸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的海濱。"
+     "description": "佐渡名勝，斷崖峽灣般深入內陸。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的海滨。"
+     "description": "佐渡名胜，断崖峡湾般深入内陆。"
     },
     "en": {
-     "description": "A shore in Niigata Prefecture."
+     "description": "A cove walled by jagged cliffs on Sado's scenic coast.",
+     "name": "Senkaku Bay"
     },
     "ja": {
-     "description": "新潟県にある渚。"
+     "description": "佐渡海府海岸を代表する名勝。切り立つ崖に囲まれた入り江。"
     }
    }
   },
@@ -871,22 +894,23 @@
    "address": "新潟県柏崎市",
    "lat": 37.357454,
    "lng": 138.523483,
-   "description": "位於新潟縣的海濱。",
+   "description": "緊鄰日本海的青海川車站與鯨波海灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的海濱。"
+     "description": "緊鄰日本海的青海川車站與鯨波海灘。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的海滨。"
+     "description": "紧邻日本海的青海川车站与鲸波海滩。"
     },
     "en": {
-     "description": "A shore in Niigata Prefecture."
+     "description": "A shore with Omigawa Station right at the edge of the Sea of Japan.",
+     "name": "Kujiranami-Omigawa Coast"
     },
     "ja": {
-     "description": "新潟県にある渚。"
+     "description": "日本海のすぐそばに駅がある青海川と、鯨波の浜。"
     }
    }
   },
@@ -897,22 +921,23 @@
    "address": "富山県下新川郡朝日町",
    "lat": 36.975028,
    "lng": 137.591306,
-   "description": "位於富山縣的海濱。",
+   "description": "可拾得翡翠原石的「翡翠海岸」。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E3%83%BB%E5%A2%83%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的海濱。"
+     "description": "可拾得翡翠原石的「翡翠海岸」。"
     },
     "zh-Hans": {
-     "description": "位于富山县的海滨。"
+     "description": "可拾得翡翠原石的「翡翠海岸」。"
     },
     "en": {
-     "description": "A shore in Toyama Prefecture."
+     "description": "The Jade Coast, where raw jade washes ashore.",
+     "name": "Miyazaki-Sakai Coast"
     },
     "ja": {
-     "description": "富山県にある渚。"
+     "description": "翡翠の原石が打ち上げられる「ヒスイ海岸」。"
     }
    }
   },
@@ -923,22 +948,23 @@
    "address": "富山県高岡市、氷見市",
    "lat": 36.827972,
    "lng": 137.018722,
-   "description": "位於富山縣的海濱。",
+   "description": "可隔著富山灣遠眺立山連峰，有義經岩傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E6%99%B4%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的海濱。"
+     "description": "可隔著富山灣遠眺立山連峰，有義經岩傳說。"
     },
     "zh-Hans": {
-     "description": "位于富山县的海滨。"
+     "description": "可隔著富山湾远眺立山连峰，有义经岩传说。"
     },
     "en": {
-     "description": "A shore in Toyama Prefecture."
+     "description": "The Tateyama peaks rise beyond the bay; legend says Yoshitsune sheltered from rain here.",
+     "name": "Amaharashi Coast and Matsudae Beach"
     },
     "ja": {
-     "description": "富山県にある渚。"
+     "description": "富山湾越しに立山連峰を望む。義経が雨宿りした岩の伝説が残る。"
     }
    }
   },
@@ -949,22 +975,23 @@
    "address": "石川県珠洲市",
    "lat": 37.43633,
    "lng": 137.26047,
-   "description": "位於石川縣的海濱。",
+   "description": "能登半島前端、珠洲市的白沙海水浴場。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的海濱。"
+     "description": "能登半島前端、珠洲市的白沙海水浴場。"
     },
     "zh-Hans": {
-     "description": "位于石川县的海滨。"
+     "description": "能登半岛前端、珠洲市的白沙海水浴场。"
     },
     "en": {
-     "description": "A shore in Ishikawa Prefecture."
+     "description": "A bathing beach near the tip of the Noto Peninsula.",
+     "name": "Hachigasaki Coast"
     },
     "ja": {
-     "description": "石川県にある渚。"
+     "description": "能登半島の先端近く、珠洲市の海水浴場。"
     }
    }
   },
@@ -973,24 +1000,25 @@
    "name": "千里浜なぎさドライブウェー",
    "prefecture": "石川県",
    "address": "石川県羽咋市、羽咋郡押水町、志雄町(宝達志水町)",
-   "lat": 36.89361,
-   "lng": 136.77897,
-   "description": "位於石川縣的海濱。",
-   "source_url": "https://j100s.com/nagisa.html",
+   "lat": 36.888972,
+   "lng": 136.764389,
+   "description": "日本少見可在沙灘上行車的約8公里海岸公路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%87%8C%E6%B5%9C%E3%81%AA%E3%81%8E%E3%81%95%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A6%E3%82%A7%E3%82%A4",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的海濱。"
+     "description": "日本少見可在沙灘上行車的約8公里海岸公路。"
     },
     "zh-Hans": {
-     "description": "位于石川县的海滨。"
+     "description": "日本少见可在沙滩上行车的约8公里海岸公路。"
     },
     "en": {
-     "description": "A shore in Ishikawa Prefecture."
+     "description": "An 8 km road on firm sand where cars drive along the waves.",
+     "name": "Chirihama Nagisa Driveway"
     },
     "ja": {
-     "description": "石川県にある渚。"
+     "description": "車で波打ち際を走れる、約8kmの砂浜の道。"
     }
    }
   },
@@ -1001,22 +1029,23 @@
    "address": "石川県石川郡美川町(白山市)",
    "lat": 36.49083,
    "lng": 136.49217,
-   "description": "位於石川縣的海濱。",
+   "description": "手取川河口南側的日本海沙灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的海濱。"
+     "description": "手取川河口南側的日本海沙灘。"
     },
     "zh-Hans": {
-     "description": "位于石川县的海滨。"
+     "description": "手取川河口南侧的日本海沙滩。"
     },
     "en": {
-     "description": "A shore in Ishikawa Prefecture."
+     "description": "A Sea of Japan beach just south of the Tedori River mouth.",
+     "name": "Komaiko Coast"
     },
     "ja": {
-     "description": "石川県にある渚。"
+     "description": "手取川の河口の南に広がる日本海の浜。"
     }
    }
   },
@@ -1027,23 +1056,23 @@
    "address": "福井県坂井郡三国町",
    "lat": 36.237778,
    "lng": 136.125278,
-   "description": "位於福井縣的海濱。",
+   "description": "輝石安山岩柱狀節理的懸崖，國家名勝與天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B0%8B%E5%9D%8A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tōjinbō",
-     "description": "A shore in Fukui Prefecture."
+     "description": "Towering cliffs of columnar andesite, a national Natural Monument."
     },
     "zh-Hant": {
-     "description": "位於福井縣的海濱。"
+     "description": "輝石安山岩柱狀節理的懸崖，國家名勝與天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于福井县的海滨。"
+     "description": "辉石安山岩柱状节理的悬崖，国家名胜与天然纪念物。"
     },
     "ja": {
-     "description": "福井県にある渚。"
+     "description": "輝石安山岩の柱状節理が続く断崖。国の名勝・天然記念物。"
     }
    }
   },
@@ -1054,23 +1083,23 @@
    "address": "福井県丹生郡越前町・越迺村、南条郡河野村(南条郡南越前町)",
    "lat": 35.981564,
    "lng": 135.959195,
-   "description": "位於福井縣的海濱。",
+   "description": "越前岬一帶奇岩斷崖相連，以水仙與越前蟹聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Echizen Coast",
-     "description": "A shore in Fukui Prefecture."
+     "description": "Cliffs and odd-shaped rocks along the Sea of Japan around Cape Echizen."
     },
     "zh-Hant": {
-     "description": "位於福井縣的海濱。"
+     "description": "越前岬一帶奇岩斷崖相連，以水仙與越前蟹聞名。"
     },
     "zh-Hans": {
-     "description": "位于福井县的海滨。"
+     "description": "越前岬一带奇岩断崖相连，以水仙与越前蟹闻名。"
     },
     "ja": {
-     "description": "福井県にある渚。"
+     "description": "越前岬を中心に、奇岩と断崖が日本海に続く。"
     }
    }
   },
@@ -1081,22 +1110,23 @@
    "address": "福井県小浜市",
    "lat": 35.494869,
    "lng": 135.740015,
-   "description": "位於福井縣的海濱。",
+   "description": "古都小濱所面向的若狹灣海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的海濱。"
+     "description": "古都小濱所面向的若狹灣海岸。"
     },
     "zh-Hans": {
-     "description": "位于福井县的海滨。"
+     "description": "古都小滨所面向的若狭湾海岸。"
     },
     "en": {
-     "description": "A shore in Fukui Prefecture."
+     "description": "The Wakasa Bay shore of Obama, a town of old temples.",
+     "name": "Wakasa-Obama"
     },
     "ja": {
-     "description": "福井県にある渚。"
+     "description": "古い寺の多い小浜の町が面する、若狭湾の海辺。"
     }
    }
   },
@@ -1107,22 +1137,23 @@
    "address": "山梨県南都留郡山中湖村",
    "lat": 35.416667,
    "lng": 138.875,
-   "description": "位於山梨縣的海濱。",
+   "description": "富士五湖中最大的湖，可賞染紅富士的夕照。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%AD%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的海濱。"
+     "description": "富士五湖中最大的湖，可賞染紅富士的夕照。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的海滨。"
+     "description": "富士五湖中最大的湖，可赏染红富士的夕照。"
     },
     "en": {
-     "description": "A shore in Yamanashi Prefecture."
+     "description": "On the largest of the Fuji Five Lakes, with Mt. Fuji at sunset.",
+     "name": "Lake Yamanaka Sunset Shore"
     },
     "ja": {
-     "description": "山梨県にある渚。"
+     "description": "富士五湖で最大の湖の岸。夕日に染まる富士山を望む。"
     }
    }
   },
@@ -1133,22 +1164,23 @@
    "address": "山梨県南都留郡河口湖町(冨士河口湖町)",
    "lat": 35.515,
    "lng": 138.756667,
-   "description": "位於山梨縣的海濱。",
+   "description": "富士山倒映的河口湖北岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的海濱。"
+     "description": "富士山倒映的河口湖北岸。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的海滨。"
+     "description": "富士山倒映的河口湖北岸。"
     },
     "en": {
-     "description": "A shore in Yamanashi Prefecture."
+     "description": "A shore of Lake Kawaguchi facing Mt. Fuji.",
+     "name": "Rusugaiwa Shore, Lake Kawaguchi"
     },
     "ja": {
-     "description": "山梨県にある渚。"
+     "description": "富士山を正面に望む河口湖の岸辺。"
     }
    }
   },
@@ -1159,22 +1191,23 @@
    "address": "長野県諏訪市",
    "lat": 36.049167,
    "lng": 138.085278,
-   "description": "位於長野縣的海濱。",
+   "description": "日本中部諏訪湖畔的親水岸邊，冬季有「御神渡」。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的海濱。"
+     "description": "日本中部諏訪湖畔的親水岸邊，冬季有「御神渡」。"
     },
     "zh-Hans": {
-     "description": "位于长野县的海滨。"
+     "description": "日本中部诹访湖畔的亲水岸边，冬季有「御神渡」。"
     },
     "en": {
-     "description": "A shore in Nagano Prefecture."
+     "description": "A lakeside promenade on Lake Suwa, whose ice sometimes ridges in winter.",
+     "name": "Lake Suwa Fureai Shore"
     },
     "ja": {
-     "description": "長野県にある渚。"
+     "description": "諏訪湖の親水の岸辺。冬は湖が凍り「御神渡り」が現れることがある。"
     }
    }
   },
@@ -1185,22 +1218,23 @@
    "address": "静岡県沼津市",
    "lat": 35.09558,
    "lng": 138.86344,
-   "description": "位於靜岡縣的海濱。",
+   "description": "沼津御用邸前的海岸，可望富士山。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的海濱。"
+     "description": "沼津御用邸前的海岸，可望富士山。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的海滨。"
+     "description": "沼津御用邸前的海岸，可望富士山。"
     },
     "en": {
-     "description": "A shore in Shizuoka Prefecture."
+     "description": "A Suruga Bay shore in front of the former Numazu Imperial Villa.",
+     "name": "Ushibuse-Shimago-Shige Coast"
     },
     "ja": {
-     "description": "静岡県にある渚。"
+     "description": "沼津御用邸の前に続く駿河湾の海岸。"
     }
    }
   },
@@ -1211,23 +1245,23 @@
    "address": "静岡県加茂郡南伊豆町",
    "lat": 34.634335,
    "lng": 138.890538,
-   "description": "位於靜岡縣的海濱。",
+   "description": "約1.2公里的弓形白沙灘，背後為松林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%93%E3%83%B6%E6%B5%9C_%28%E9%9D%99%E5%B2%A1%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Yumigahama Beach",
-     "description": "A shore in Shizuoka Prefecture."
+     "description": "A 1.2 km crescent of white sand backed by pines."
     },
     "zh-Hant": {
-     "description": "位於靜岡縣的海濱。"
+     "description": "約1.2公里的弓形白沙灘，背後為松林。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的海滨。"
+     "description": "约1.2公里的弓形白沙滩，背后为松林。"
     },
     "ja": {
-     "description": "静岡県にある渚。"
+     "description": "約1.2kmの弓なりの白い砂浜。背後に松原が広がる。"
     }
    }
   },
@@ -1238,23 +1272,23 @@
    "address": "愛知県知多郡南知多町",
    "lat": 34.73833,
    "lng": 136.864629,
-   "description": "位於愛知縣的海濱。",
+   "description": "伊勢灣畔的沙灘，為東海地區最大海水浴場的中心。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%B3%A5%E3%83%B6%E6%B5%9C_%28%E6%84%9B%E7%9F%A5%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Chidorigahama",
-     "description": "A shore in Aichi Prefecture."
+     "description": "A beach on Ise Bay, home to the largest bathing beach in the Tokai region."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的海濱。"
+     "description": "伊勢灣畔的沙灘，為東海地區最大海水浴場的中心。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的海滨。"
+     "description": "伊势湾畔的沙滩，为东海地区最大海水浴场的中心。"
     },
     "ja": {
-     "description": "愛知県にある渚。"
+     "description": "伊勢湾に面した砂浜。東海地区最大の内海海水浴場がある。"
     }
    }
   },
@@ -1265,23 +1299,23 @@
    "address": "愛知県渥美郡渥美町(田原市)",
    "lat": 34.580944,
    "lng": 137.0215,
-   "description": "位於愛知縣的海濱。",
+   "description": "伊良湖岬至日出石門的約1公里沙灘，流傳戀人傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%81%8B%E8%B7%AF%E3%83%B6%E6%B5%9C_%28%E7%94%B0%E5%8E%9F%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Koiji Beach",
-     "description": "A shore in Aichi Prefecture."
+     "description": "A 1 km beach at the tip of the Atsumi Peninsula, named for a legend of lovers."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的海濱。"
+     "description": "伊良湖岬至日出石門的約1公里沙灘，流傳戀人傳說。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的海滨。"
+     "description": "伊良湖岬至日出石门的约1公里沙滩，流传恋人传说。"
     },
     "ja": {
-     "description": "愛知県にある渚。"
+     "description": "伊良湖岬から日出の石門まで約1kmの砂浜。恋人たちの伝説が名の由来。"
     }
    }
   },
@@ -1292,23 +1326,23 @@
    "address": "三重県度会郡二見町",
    "lat": 34.509628,
    "lng": 136.788536,
-   "description": "位於三重縣的海濱。",
+   "description": "以夫婦岩聞名、伊勢參拜前淨身之海。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%A6%8B%E6%B5%A6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Futami-ga-ura",
-     "description": "A shore in Mie Prefecture."
+     "description": "A shore famous for the Wedded Rocks joined by sacred rope."
     },
     "zh-Hant": {
-     "description": "位於三重縣的海濱。"
+     "description": "以夫婦岩聞名、伊勢參拜前淨身之海。"
     },
     "zh-Hans": {
-     "description": "位于三重县的海滨。"
+     "description": "以夫妇岩闻名、伊势参拜前净身之海。"
     },
     "ja": {
-     "description": "三重県にある渚。"
+     "description": "夫婦岩で知られる海岸。"
     }
    }
   },
@@ -1319,23 +1353,23 @@
    "address": "三重県熊野市",
    "lat": 33.788889,
    "lng": 136.039,
-   "description": "位於三重縣的海濱。",
+   "description": "被稱為日本最長的砂礫海灘，熊野古道沿岸而行。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E9%87%8C%E5%BE%A1%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shichirimi Beach",
-     "description": "A shore in Mie Prefecture."
+     "description": "Said to be Japan's longest pebble beach, walked by Kumano pilgrims."
     },
     "zh-Hant": {
-     "description": "位於三重縣的海濱。"
+     "description": "被稱為日本最長的砂礫海灘，熊野古道沿岸而行。"
     },
     "zh-Hans": {
-     "description": "位于三重县的海滨。"
+     "description": "被称为日本最长的砂砾海滩，熊野古道沿岸而行。"
     },
     "ja": {
-     "description": "三重県にある渚。"
+     "description": "日本一長い砂礫の浜とされ、熊野古道の浜街道が通る。"
     }
    }
   },
@@ -1346,22 +1380,23 @@
    "address": "滋賀県大津市、守山市、高島郡高島町（高島市)",
    "lat": 35.255,
    "lng": 136.08,
-   "description": "位於滋賀縣的海濱。",
+   "description": "琵琶湖南岸綿延的湖濱公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的海濱。"
+     "description": "琵琶湖南岸綿延的湖濱公園。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的海滨。"
+     "description": "琵琶湖南岸绵延的湖滨公园。"
     },
     "en": {
-     "description": "A shore in Shiga Prefecture."
+     "description": "Parks along the shore of Lake Biwa, Japan's largest lake.",
+     "name": "Lake Biwa Nagisa Parks"
     },
     "ja": {
-     "description": "滋賀県にある渚。"
+     "description": "日本最大の湖、琵琶湖の岸に続く公園。"
     }
    }
   },
@@ -1372,23 +1407,23 @@
    "address": "京都府竹野郡網野町(京丹後市)",
    "lat": 35.699722,
    "lng": 135.041944,
-   "description": "位於京都府的海濱。",
+   "description": "約1.8公里、踩踏會鳴響的鳴沙海灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E5%BC%95%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kotohiki Beach",
-     "description": "A shore in Kyoto Prefecture."
+     "description": "A 1.8 km beach famous for sand that sings underfoot."
     },
     "zh-Hant": {
-     "description": "位於京都府的海濱。"
+     "description": "約1.8公里、踩踏會鳴響的鳴沙海灘。"
     },
     "zh-Hans": {
-     "description": "位于京都府的海滨。"
+     "description": "约1.8公里、踩踏会鸣响的鸣沙海滩。"
     },
     "ja": {
-     "description": "京都府にある渚。"
+     "description": "約1.8kmの白砂青松の浜。歩くと鳴る「鳴き砂」で知られる。"
     }
    }
   },
@@ -1397,24 +1432,25 @@
    "name": "伊根湾舟屋群",
    "prefecture": "京都府",
    "address": "京都府与謝郡伊根町",
-   "lat": 35.67522,
-   "lng": 135.27269,
-   "description": "位於京都府的海濱。",
+   "lat": 35.675722,
+   "lng": 135.287444,
+   "description": "一樓停船、二樓居住的舟屋沿海灣排列。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的海濱。"
+     "description": "一樓停船、二樓居住的舟屋沿海灣排列。"
     },
     "zh-Hans": {
-     "description": "位于京都府的海滨。"
+     "description": "一楼停船、二楼居住的舟屋沿海湾排列。"
     },
     "en": {
-     "description": "A shore in Kyoto Prefecture."
+     "description": "Houses with boat garages at sea level line this quiet bay.",
+     "name": "Ine Bay Boathouses"
     },
     "ja": {
-     "description": "京都府にある渚。"
+     "description": "1階が船の収納庫、2階が住居の舟屋が海沿いに並ぶ。"
     }
    }
   },
@@ -1425,23 +1461,23 @@
    "address": "京都府宮津市",
    "lat": 35.569361,
    "lng": 135.191528,
-   "description": "位於京都府的海濱。",
+   "description": "全長3.6公里沙洲，日本三景之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%A9%8B%E7%AB%8B",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Amanohashidate",
-     "description": "A shore in Kyoto Prefecture."
+     "description": "A 3.6 km pine-covered sandbar, one of the Three Views of Japan."
     },
     "zh-Hant": {
-     "description": "位於京都府的海濱。"
+     "description": "全長3.6公里沙洲，日本三景之一。"
     },
     "zh-Hans": {
-     "description": "位于京都府的海滨。"
+     "description": "全长3.6公里沙洲，日本三景之一。"
     },
     "ja": {
-     "description": "京都府にある渚。"
+     "description": "全長3.6kmの砂州。日本三景の一つ。"
     }
    }
   },
@@ -1452,23 +1488,23 @@
    "address": "兵庫県城崎郡竹野町(豊岡市)",
    "lat": 35.660972,
    "lng": 134.764306,
-   "description": "位於兵庫縣的海濱。",
+   "description": "透明度高的約1公里白沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E9%87%8E%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Takeno Beach",
-     "description": "A shore in Hyogo Prefecture."
+     "description": "A clear-water white beach about 1 km long."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的海濱。"
+     "description": "透明度高的約1公里白沙灘。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的海滨。"
+     "description": "透明度高的约1公里白沙滩。"
     },
     "ja": {
-     "description": "兵庫県にある渚。"
+     "description": "水の澄んだ、約1kmの白い砂浜。"
     }
    }
   },
@@ -1479,23 +1515,23 @@
    "address": "兵庫県神戸市",
    "lat": 34.642722,
    "lng": 135.121944,
-   "description": "位於兵庫縣的海濱。",
+   "description": "神戶阪神間僅存的自然海岸，自古以白沙青松聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Suma Beach",
-     "description": "A shore in Hyogo Prefecture."
+     "description": "The only natural beach left between Kobe and Osaka, long famed for its pines."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的海濱。"
+     "description": "神戶阪神間僅存的自然海岸，自古以白沙青松聞名。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的海滨。"
+     "description": "神户阪神间仅存的自然海岸，自古以白沙青松闻名。"
     },
     "ja": {
-     "description": "兵庫県にある渚。"
+     "description": "神戸・阪神間で唯一の自然海岸。古くから白砂青松で名高い。"
     }
    }
   },
@@ -1506,23 +1542,23 @@
    "address": "兵庫県三原郡西淡町(南あわじ市)",
    "lat": 34.343611,
    "lng": 134.738333,
-   "description": "位於兵庫縣的海濱。",
+   "description": "約5萬株黑松林立的國家名勝，夕陽優美。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%87%8E%E6%9D%BE%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Keino-matsubara",
-     "description": "A shore in Hyogo Prefecture."
+     "description": "A national scenic place with about 50,000 black pines."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的海濱。"
+     "description": "約5萬株黑松林立的國家名勝，夕陽優美。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的海滨。"
+     "description": "约5万株黑松林立的国家名胜，夕阳优美。"
     },
     "ja": {
-     "description": "兵庫県にある渚。"
+     "description": "約5万本のクロマツが茂る国の名勝。"
     }
    }
   },
@@ -1533,22 +1569,23 @@
    "address": "和歌山県日高郡由良町",
    "lat": 33.95931,
    "lng": 135.11833,
-   "description": "位於和歌山縣的海濱。",
+   "description": "石灰岩雪白海岬，黑尾鷗成群飛來。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的海濱。"
+     "description": "石灰岩雪白海岬，黑尾鷗成群飛來。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的海滨。"
+     "description": "石灰岩雪白海岬，黑尾鸥成群飞来。"
     },
     "en": {
-     "description": "A shore in Wakayama Prefecture."
+     "description": "A shore of white limestone where black-tailed gulls gather.",
+     "name": "Shirasaki Coast"
     },
     "ja": {
-     "description": "和歌山県にある渚。"
+     "description": "石灰岩の白い岬。春から夏にウミネコの群れが訪れる。"
     }
    }
   },
@@ -1559,23 +1596,23 @@
    "address": "和歌山県西牟婁郡白浜町",
    "lat": 33.682917,
    "lng": 135.343753,
-   "description": "位於和歌山縣的海濱。",
+   "description": "白濱溫泉的雪白沙灘，本州最早開放海水浴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%AF%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shirarahama",
-     "description": "A shore in Wakayama Prefecture."
+     "description": "The snow-white beach of Shirahama, first in Honshu to open for swimming."
     },
     "zh-Hant": {
-     "description": "位於和歌山縣的海濱。"
+     "description": "白濱溫泉的雪白沙灘，本州最早開放海水浴。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的海滨。"
+     "description": "白滨温泉的雪白沙滩，本州最早开放海水浴。"
     },
     "ja": {
-     "description": "和歌山県にある渚。"
+     "description": "白浜温泉の真っ白な砂浜。本州で最も早く海開きをする。"
     }
    }
   },
@@ -1586,23 +1623,23 @@
    "address": "鳥取県岩美郡岩美町",
    "lat": 35.5904,
    "lng": 134.326,
-   "description": "位於鳥取縣的海濱。",
+   "description": "約15公里里亞斯式海岸，奇岩洞門相連。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AF%8C%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Uradome Coast",
-     "description": "A shore in Tottori Prefecture."
+     "description": "A 15 km rugged coast of granite cliffs, arches and islets."
     },
     "zh-Hant": {
-     "description": "位於鳥取縣的海濱。"
+     "description": "約15公里里亞斯式海岸，奇岩洞門相連。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的海滨。"
+     "description": "约15公里里亚斯式海岸，奇岩洞门相连。"
     },
     "ja": {
-     "description": "鳥取県にある渚。"
+     "description": "約15kmのリアス海岸。花崗岩の断崖や洞門が続く。"
     }
    }
   },
@@ -1613,22 +1650,23 @@
    "address": "鳥取県鳥取市",
    "lat": 35.54,
    "lng": 134.2275,
-   "description": "位於鳥取縣的海濱。",
+   "description": "神話「因幡白兔」之濱與日本代表性沙丘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的海濱。"
+     "description": "神話「因幡白兔」之濱與日本代表性沙丘。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的海滨。"
+     "description": "神话「因幡白兔」之滨与日本代表性沙丘。"
     },
     "en": {
-     "description": "A shore in Tottori Prefecture."
+     "description": "The beach of the White Hare myth and Japan's best-known sand dunes.",
+     "name": "Hakuto Coast and Tottori Sand Dunes"
     },
     "ja": {
-     "description": "鳥取県にある渚。"
+     "description": "神話「因幡の白うさぎ」の浜と、日本を代表する砂丘。"
     }
    }
   },
@@ -1639,22 +1677,23 @@
    "address": "鳥取県境港市、米子市",
    "lat": 35.53961,
    "lng": 133.23161,
-   "description": "位於鳥取縣的海濱。",
+   "description": "隔開中海與日本海的弓形沙洲，可望大山。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的海濱。"
+     "description": "隔開中海與日本海的弓形沙洲，可望大山。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的海滨。"
+     "description": "隔开中海与日本海的弓形沙洲，可望大山。"
     },
     "en": {
-     "description": "A shore in Tottori Prefecture."
+     "description": "A bow-shaped sandbar between a lagoon and the sea, facing Mt. Daisen.",
+     "name": "Yumigahama Coast"
     },
     "ja": {
-     "description": "鳥取県にある渚。"
+     "description": "中海と日本海を隔てる弓形の砂州。大山を望む。"
     }
    }
   },
@@ -1665,23 +1704,23 @@
    "address": "島根県簸川郡大社町(出雲市)",
    "lat": 35.400806,
    "lng": 132.672139,
-   "description": "位於島根縣的海濱。",
+   "description": "神話中迎接八百萬神明登陸的沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E4%BD%90%E3%81%AE%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Inasa Beach",
-     "description": "A shore in Shimane Prefecture."
+     "description": "The mythic beach where Japan's gods are welcomed each autumn."
     },
     "zh-Hant": {
-     "description": "位於島根縣的海濱。"
+     "description": "神話中迎接八百萬神明登陸的沙灘。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的海滨。"
+     "description": "神话中迎接八百万神明登陆的沙滩。"
     },
     "ja": {
-     "description": "島根県にある渚。"
+     "description": "旧暦10月、八百万の神を迎えるとされる神話の浜。"
     }
    }
   },
@@ -1692,23 +1731,23 @@
    "address": "島根県邇摩郡仁摩町(大田市)",
    "lat": 35.1325,
    "lng": 132.39,
-   "description": "位於島根縣的海濱。",
+   "description": "以鳴沙聞名、流傳琴姬傳說的沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E3%83%B6%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kotogahama Beach",
-     "description": "A shore in Shimane Prefecture."
+     "description": "A beach of singing sand on the Shimane coast."
     },
     "zh-Hant": {
-     "description": "位於島根縣的海濱。"
+     "description": "以鳴沙聞名、流傳琴姬傳說的沙灘。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的海滨。"
+     "description": "以鸣沙闻名、流传琴姬传说的沙滩。"
     },
     "ja": {
-     "description": "島根県にある渚。"
+     "description": "踏むと鳴る「鳴き砂」の浜。琴姫の伝説が残る。"
     }
    }
   },
@@ -1719,22 +1758,23 @@
    "address": "岡山県倉敷市",
    "lat": 34.5025,
    "lng": 133.632778,
-   "description": "位於岡山縣的海濱。",
+   "description": "明治時代開設，為日本海水浴場的先驅。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%99%E7%BE%8E%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的海濱。"
+     "description": "明治時代開設，為日本海水浴場的先驅。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的海滨。"
+     "description": "明治时代开设，为日本海水浴场的先驱。"
     },
     "en": {
-     "description": "A shore in Okayama Prefecture."
+     "description": "One of Japan's first bathing beaches, opened as a health cure in 1880.",
+     "name": "Sami Coast"
     },
     "ja": {
-     "description": "岡山県にある渚。"
+     "description": "1880年に医療としての海水浴が始められた、海水浴の草分けの地。"
     }
    }
   },
@@ -1745,23 +1785,23 @@
    "address": "岡山県玉野市",
    "lat": 34.453889,
    "lng": 133.904722,
-   "description": "位於岡山縣的海濱。",
+   "description": "瀨戶內海國立公園內，岡山縣最大的海水浴場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shibukawa Beach",
-     "description": "A shore in Okayama Prefecture."
+     "description": "In Setonaikai National Park, with Okayama's largest bathing beach."
     },
     "zh-Hant": {
-     "description": "位於岡山縣的海濱。"
+     "description": "瀨戶內海國立公園內，岡山縣最大的海水浴場。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的海滨。"
+     "description": "濑户内海国立公园内，冈山县最大的海水浴场。"
     },
     "ja": {
-     "description": "岡山県にある渚。"
+     "description": "瀬戸内海国立公園の景勝地。県内最大の海水浴場がある。"
     }
    }
   },
@@ -1772,22 +1812,23 @@
    "address": "広島県安芸郡蒲刈町(呉市)",
    "lat": 34.19717,
    "lng": 132.73292,
-   "description": "位於廣島縣的海濱。",
+   "description": "上蒲刈島的白沙灘，附近有古代製鹽遺址。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的海濱。"
+     "description": "上蒲刈島的白沙灘，附近有古代製鹽遺址。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的海滨。"
+     "description": "上蒲刈岛的白沙滩，附近有古代制盐遗址。"
     },
     "en": {
-     "description": "A shore in Hiroshima Prefecture."
+     "description": "A white beach on Kamikamagari Island beside an ancient salt-making site.",
+     "name": "Kenmin-no-hama and Koigahama"
     },
     "ja": {
-     "description": "広島県にある渚。"
+     "description": "上蒲刈島の白い砂浜。古代の塩づくりの遺跡がある。"
     }
    }
   },
@@ -1798,22 +1839,23 @@
    "address": "広島県安芸郡倉橋町(呉市)",
    "lat": 34.10431,
    "lng": 132.50481,
-   "description": "位於廣島縣的海濱。",
+   "description": "倉橋島的松林沙灘，亦見於《萬葉集》。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的海濱。"
+     "description": "倉橋島的松林沙灘，亦見於《萬葉集》。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的海滨。"
+     "description": "仓桥岛的松林沙滩，亦见于《万叶集》。"
     },
     "en": {
-     "description": "A shore in Hiroshima Prefecture."
+     "description": "A pine-lined beach on Kurahashi Island.",
+     "name": "Katsuragahama (Kure)"
     },
     "ja": {
-     "description": "広島県にある渚。"
+     "description": "倉橋島の松原の浜。"
     }
    }
   },
@@ -1824,23 +1866,23 @@
    "address": "山口県長門市",
    "lat": 34.428944,
    "lng": 131.222167,
-   "description": "位於山口縣的海濱。",
+   "description": "日本海的奇岩洞門之島，國家名勝與天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%B5%B7%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōmijima",
-     "description": "A shore in Yamaguchi Prefecture."
+     "description": "An island ringed by sea caves and strange rocks, a national scenic place."
     },
     "zh-Hant": {
-     "description": "位於山口縣的海濱。"
+     "description": "日本海的奇岩洞門之島，國家名勝與天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于山口县的海滨。"
+     "description": "日本海的奇岩洞门之岛，国家名胜与天然纪念物。"
     },
     "ja": {
-     "description": "山口県にある渚。"
+     "description": "奇岩や洞門に囲まれた日本海の島。国の名勝・天然記念物。"
     }
    }
   },
@@ -1851,22 +1893,23 @@
    "address": "山口県光市",
    "lat": 33.969667,
    "lng": 131.915417,
-   "description": "位於山口縣的海濱。",
+   "description": "兩處相連的瀨戶內海白沙青松海岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%83%B6%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的海濱。"
+     "description": "兩處相連的瀨戶內海白沙青松海岸。"
     },
     "zh-Hans": {
-     "description": "位于山口县的海滨。"
+     "description": "两处相连的濑户内海白沙青松海岸。"
     },
     "en": {
-     "description": "A shore in Yamaguchi Prefecture."
+     "description": "Two pine-backed beaches on the Seto Inland Sea.",
+     "name": "Murozumi and Nijigahama Coast"
     },
     "ja": {
-     "description": "山口県にある渚。"
+     "description": "瀬戸内海に面した白砂青松の二つの浜。"
     }
    }
   },
@@ -1877,22 +1920,23 @@
    "address": "徳島県阿南市",
    "lat": 33.92178,
    "lng": 134.65953,
-   "description": "位於德島縣的海濱。",
+   "description": "30公頃松林與約2公里沙灘相伴。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的海濱。"
+     "description": "30公頃松林與約2公里沙灘相伴。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的海滨。"
+     "description": "30公顷松林与约2公里沙滩相伴。"
     },
     "en": {
-     "description": "A shore in Tokushima Prefecture."
+     "description": "A 2 km beach backed by over 30 hectares of pines.",
+     "name": "Kitanowaki Coast"
     },
     "ja": {
-     "description": "徳島県にある渚。"
+     "description": "30haを超える松原と約2kmの砂浜が広がる。"
     }
    }
   },
@@ -1903,23 +1947,23 @@
    "address": "徳島県海部郡日和佐町",
    "lat": 33.73388,
    "lng": 134.54159,
-   "description": "位於德島縣的海濱。",
+   "description": "赤蠵龜產卵地，為國家天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%9C%E6%B5%B7%E5%B2%B8_%28%E7%BE%8E%E6%B3%A2%E7%94%BA%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōhama-kaigan",
-     "description": "A shore in Tokushima Prefecture."
+     "description": "A nesting beach for loggerhead turtles, protected as a Natural Monument."
     },
     "zh-Hant": {
-     "description": "位於德島縣的海濱。"
+     "description": "赤蠵龜產卵地，為國家天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的海滨。"
+     "description": "赤蠵龟产卵地，为国家天然纪念物。"
     },
     "ja": {
-     "description": "徳島県にある渚。"
+     "description": "アカウミガメの産卵地として国の天然記念物に指定。"
     }
    }
   },
@@ -1930,23 +1974,23 @@
    "address": "香川県大川郡津田町(さぬき市)",
    "lat": 34.285278,
    "lng": 134.25325,
-   "description": "位於香川縣的海濱。",
+   "description": "約3000株黑松林立的白沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%B4%A5%E7%94%B0%E3%81%AE%E6%9D%BE%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Roadside station Tsuda-no-matsubara",
-     "description": "A shore in Kagawa Prefecture."
+     "description": "White sands with some 3,000 black pines."
     },
     "zh-Hant": {
-     "description": "位於香川縣的海濱。"
+     "description": "約3000株黑松林立的白沙灘。"
     },
     "zh-Hans": {
-     "description": "位于香川县的海滨。"
+     "description": "约3000株黑松林立的白沙滩。"
     },
     "ja": {
-     "description": "香川県にある渚。"
+     "description": "約3000本のクロマツが茂る白い砂浜。"
     }
    }
   },
@@ -1957,23 +2001,23 @@
    "address": "香川県仲多度郡満濃町",
    "lat": 34.163056,
    "lng": 133.872222,
-   "description": "位於香川縣的海濱。",
+   "description": "日本最大的灌溉蓄水池，國家名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E6%BF%83%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mannō Lake",
-     "description": "A shore in Kagawa Prefecture."
+     "description": "Japan's largest irrigation pond, a national scenic place."
     },
     "zh-Hant": {
-     "description": "位於香川縣的海濱。"
+     "description": "日本最大的灌溉蓄水池，國家名勝。"
     },
     "zh-Hans": {
-     "description": "位于香川县的海滨。"
+     "description": "日本最大的灌溉蓄水池，国家名胜。"
     },
     "ja": {
-     "description": "香川県にある渚。"
+     "description": "日本最大の灌漑用ため池。国の名勝。"
     }
    }
   },
@@ -1984,22 +2028,23 @@
    "address": "香川県観音寺市",
    "lat": 34.137817,
    "lng": 133.641208,
-   "description": "位於香川縣的海濱。",
+   "description": "約2公里沙灘，海濱植物群落聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E6%98%8E%E6%B5%9C",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的海濱。"
+     "description": "約2公里沙灘，海濱植物群落聞名。"
     },
     "zh-Hans": {
-     "description": "位于香川县的海滨。"
+     "description": "约2公里沙滩，海滨植物群落闻名。"
     },
     "en": {
-     "description": "A shore in Kagawa Prefecture."
+     "description": "A 2 km beach known for its seaside plants.",
+     "name": "Ariake Beach (Kan'onji)"
     },
     "ja": {
-     "description": "香川県にある渚。"
+     "description": "約2kmの砂浜。海浜植物の群落が広がる。"
     }
    }
   },
@@ -2010,22 +2055,23 @@
    "address": "愛媛県今治市",
    "lat": 34.020627,
    "lng": 133.031938,
-   "description": "位於愛媛縣的海濱。",
+   "description": "湯之浦溫泉下方的白沙青松海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的海濱。"
+     "description": "湯之浦溫泉下方的白沙青松海岸。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的海滨。"
+     "description": "汤之浦温泉下方的白沙青松海岸。"
     },
     "en": {
-     "description": "A shore in Ehime Prefecture."
+     "description": "A pine-backed beach below the Yunoura hot springs.",
+     "name": "Sakurai Coast"
     },
     "ja": {
-     "description": "愛媛県にある渚。"
+     "description": "湯ノ浦温泉の高台から望む白砂青松の海岸。"
     }
    }
   },
@@ -2036,23 +2082,23 @@
    "address": "愛媛県南宇和郡内海村(南宇和郡愛南町)",
    "lat": 33.037874,
    "lng": 132.484363,
-   "description": "位於愛媛縣的海濱。",
+   "description": "面向宇和海的愛南町海岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E3%83%8E%E5%B7%9D%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sunokawa Coast",
-     "description": "A shore in Ehime Prefecture."
+     "description": "A shore on the Uwa Sea in Ainan."
     },
     "zh-Hant": {
-     "description": "位於愛媛縣的海濱。"
+     "description": "面向宇和海的愛南町海岸。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的海滨。"
+     "description": "面向宇和海的爱南町海岸。"
     },
     "ja": {
-     "description": "愛媛県にある渚。"
+     "description": "宇和海に面した愛南町の海岸。"
     }
    }
   },
@@ -2063,22 +2109,23 @@
    "address": "高知県高知市",
    "lat": 33.497194,
    "lng": 133.575028,
-   "description": "位於高知縣的海濱。",
+   "description": "民謠所唱的名勝，坂本龍馬銅像眺望太平洋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E6%B5%9C",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的海濱。"
+     "description": "民謠所唱的名勝，坂本龍馬銅像眺望太平洋。"
     },
     "zh-Hans": {
-     "description": "位于高知县的海滨。"
+     "description": "民谣所唱的名胜，坂本龙马铜像眺望太平洋。"
     },
     "en": {
-     "description": "A shore in Kochi Prefecture."
+     "description": "A beach of folk song where a statue of Sakamoto Ryoma looks out to sea.",
+     "name": "Katsurahama Park"
     },
     "ja": {
-     "description": "高知県にある渚。"
+     "description": "よさこい節に歌われた浜。坂本龍馬の像が太平洋を望む。"
     }
    }
   },
@@ -2089,23 +2136,23 @@
    "address": "高知県室戸市",
    "lat": 33.242778,
    "lng": 134.176389,
-   "description": "位於高知縣的海濱。",
+   "description": "突出太平洋的海岬，亞熱帶植物群落為天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%88%B8%E5%B2%AC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Cape Muroto",
-     "description": "A shore in Kochi Prefecture."
+     "description": "A cape jutting into the Pacific, with protected subtropical plants."
     },
     "zh-Hant": {
-     "description": "位於高知縣的海濱。"
+     "description": "突出太平洋的海岬，亞熱帶植物群落為天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于高知县的海滨。"
+     "description": "突出太平洋的海岬，亚热带植物群落为天然纪念物。"
     },
     "ja": {
-     "description": "高知県にある渚。"
+     "description": "太平洋に突き出た岬。亜熱帯の植物群落は国の天然記念物。"
     }
    }
   },
@@ -2116,22 +2163,23 @@
    "address": "高知県幡多郡大方町",
    "lat": 33.03,
    "lng": 133.023194,
-   "description": "位於高知縣的海濱。",
+   "description": "3公里沙灘與樹齡逾300年黑松林相伴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E9%87%8E%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的海濱。"
+     "description": "3公里沙灘與樹齡逾300年黑松林相伴。"
     },
     "zh-Hans": {
-     "description": "位于高知县的海滨。"
+     "description": "3公里沙滩与树龄逾300年黑松林相伴。"
     },
     "en": {
-     "description": "A shore in Kochi Prefecture."
+     "description": "Three kilometres of sand backed by pines over 300 years old.",
+     "name": "Irino Coast"
     },
     "ja": {
-     "description": "高知県にある渚。"
+     "description": "3kmの砂浜の背後に、樹齢300年を超すクロマツの松原が広がる。"
     }
    }
   },
@@ -2142,23 +2190,23 @@
    "address": "福岡県福岡市",
    "lat": 33.66667,
    "lng": 130.36667,
-   "description": "位於福岡縣的海濱。",
+   "description": "連接志賀島與九州本土、全長約8公里的沙洲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E3%81%AE%E4%B8%AD%E9%81%93",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Umi no Nakamichi",
-     "description": "A shore in Fukuoka Prefecture."
+     "description": "An 8 km sandbar joining Shika Island to Kyushu."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的海濱。"
+     "description": "連接志賀島與九州本土、全長約8公里的沙洲。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的海滨。"
+     "description": "连接志贺岛与九州本土、全长约8公里的沙洲。"
     },
     "ja": {
-     "description": "福岡県にある渚。"
+     "description": "志賀島と九州を結ぶ、全長約8kmの砂州。"
     }
    }
   },
@@ -2169,23 +2217,23 @@
    "address": "福岡県糸島郡志摩町",
    "lat": 33.640472,
    "lng": 130.196639,
-   "description": "位於福岡縣的海濱。",
+   "description": "海中夫婦岩以注連繩相連的夕陽名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%A6%8B%E3%83%B6%E6%B5%A6_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Futamigaura",
-     "description": "A shore in Fukuoka Prefecture."
+     "description": "Two rocks in the sea joined by a great sacred rope."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的海濱。"
+     "description": "海中夫婦岩以注連繩相連的夕陽名勝。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的海滨。"
+     "description": "海中夫妇岩以注连绳相连的夕阳名胜。"
     },
     "ja": {
-     "description": "福岡県にある渚。"
+     "description": "海に立つ夫婦岩を注連縄が結ぶ景勝地。"
     }
    }
   },
@@ -2196,23 +2244,23 @@
    "address": "佐賀県東松浦郡鎮西町(唐津市)",
    "lat": 33.555722,
    "lng": 129.846278,
-   "description": "位於佐賀縣的海濱。",
+   "description": "東松浦半島最北端，面向玄界灘的海岬。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E6%88%B8%E5%B2%AC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Cape Hado",
-     "description": "A shore in Saga Prefecture."
+     "description": "A cape at the northern tip of a peninsula on the Genkai Sea."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的海濱。"
+     "description": "東松浦半島最北端，面向玄界灘的海岬。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的海滨。"
+     "description": "东松浦半岛最北端，面向玄界滩的海岬。"
     },
     "ja": {
-     "description": "佐賀県にある渚。"
+     "description": "東松浦半島の最北端、玄界灘に面した岬。"
     }
    }
   },
@@ -2223,23 +2271,23 @@
    "address": "佐賀県唐津市、東松浦郡浜玉町(唐津市)",
    "lat": 33.444056,
    "lng": 130.013556,
-   "description": "位於佐賀縣的海濱。",
+   "description": "日本三大松原之一，國家特別名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%81%AE%E6%9D%BE%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nijinomatsubara",
-     "description": "A shore in Saga Prefecture."
+     "description": "One of Japan's three great pine groves, a Special Place of Scenic Beauty."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的海濱。"
+     "description": "日本三大松原之一，國家特別名勝。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的海滨。"
+     "description": "日本三大松原之一，国家特别名胜。"
     },
     "ja": {
-     "description": "佐賀県にある渚。"
+     "description": "日本三大松原の一つ。国の特別名勝。"
     }
    }
   },
@@ -2250,22 +2298,23 @@
    "address": "長崎県上県郡上対馬町(対馬市)",
    "lat": 34.65367,
    "lng": 129.46197,
-   "description": "位於長崎縣的海濱。",
+   "description": "對馬北端附近、白沙與淺綠海水相映的海灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的海濱。"
+     "description": "對馬北端附近、白沙與淺綠海水相映的海灘。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的海滨。"
+     "description": "对马北端附近、白沙与浅绿海水相映的海滩。"
     },
     "en": {
-     "description": "A shore in Nagasaki Prefecture."
+     "description": "A beach near the northern end of Tsushima.",
+     "name": "Miuda Beach"
     },
     "ja": {
-     "description": "長崎県にある渚。"
+     "description": "対馬の北の端に近い、上対馬の海水浴場。"
     }
    }
   },
@@ -2276,22 +2325,23 @@
    "address": "長崎県壱岐郡石田町(壱岐市)",
    "lat": 33.74778,
    "lng": 129.75394,
-   "description": "位於長崎縣的海濱。",
+   "description": "壹岐東南岸、壹岐機場旁的白沙青松海灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的海濱。"
+     "description": "壹岐東南岸、壹岐機場旁的白沙青松海灘。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的海滨。"
+     "description": "壹岐东南岸、壹岐机场旁的白沙青松海滩。"
     },
     "en": {
-     "description": "A shore in Nagasaki Prefecture."
+     "description": "A white, pine-backed beach on the south-east coast of Iki.",
+     "name": "Tsutsukihama Beach"
     },
     "ja": {
-     "description": "長崎県にある渚。"
+     "description": "壱岐の南東岸にある白砂青松の浜。"
     }
    }
   },
@@ -2302,22 +2352,23 @@
    "address": "長崎県南松浦郡三井楽町(五島市)",
    "lat": 32.74289,
    "lng": 128.69017,
-   "description": "位於長崎縣的海濱。",
+   "description": "福江島上白沙淺灘，海色由綠轉藍。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的海濱。"
+     "description": "福江島上白沙淺灘，海色由綠轉藍。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的海滨。"
+     "description": "福江岛上白沙浅滩，海色由绿转蓝。"
     },
     "en": {
-     "description": "A shore in Nagasaki Prefecture."
+     "description": "A white shallow beach on Fukue Island with a lookout over its blues.",
+     "name": "Takahama Beach (Goto)"
     },
     "ja": {
-     "description": "長崎県にある渚。"
+     "description": "福江島の白い砂の遠浅の浜。展望所から海の色の移り変わりが見える。"
     }
    }
   },
@@ -2328,22 +2379,23 @@
    "address": "長崎県西彼杵郡野母崎町(長崎市)",
    "lat": 32.5815,
    "lng": 129.75944,
-   "description": "位於長崎縣的海濱。",
+   "description": "位於野母崎半島，可望海上的端島（軍艦島）。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的海濱。"
+     "description": "位於野母崎半島，可望海上的端島（軍艦島）。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的海滨。"
+     "description": "位于野母崎半岛，可望海上的端岛（军舰岛）。"
     },
     "en": {
-     "description": "A shore in Nagasaki Prefecture."
+     "description": "A shallow beach on the Nomozaki Peninsula south of Nagasaki.",
+     "name": "Takahama Beach (Nagasaki)"
     },
     "ja": {
-     "description": "長崎県にある渚。"
+     "description": "野母崎半島にある遠浅の浜。"
     }
    }
   },
@@ -2352,24 +2404,25 @@
    "name": "有明海・砂干潟",
    "prefecture": "熊本県",
    "address": "熊本県宇土市",
-   "lat": 32.688,
-   "lng": 130.65978,
-   "description": "位於熊本縣的海濱。",
-   "source_url": "https://j100s.com/nagisa.html",
+   "lat": 32.664688,
+   "lng": 130.534561,
+   "description": "退潮時沙灘現出弧形沙紋，夕陽名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%BC%BF%E6%9D%A5%E6%B5%B7%E5%B2%B8",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的海濱。"
+     "description": "退潮時沙灘現出弧形沙紋，夕陽名勝。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的海滨。"
+     "description": "退潮时沙滩现出弧形沙纹，夕阳名胜。"
     },
     "en": {
-     "description": "A shore in Kumamoto Prefecture."
+     "description": "Low tide on the Ariake Sea reveals curving patterns of sand.",
+     "name": "Ariake Sea Tidal Flats (Okoshiki Coast)"
     },
     "ja": {
-     "description": "熊本県にある渚。"
+     "description": "有明海の潮が引くと、砂の模様が現れる。夕日の名所。"
     }
    }
   },
@@ -2380,22 +2433,23 @@
    "address": "熊本県天草郡天草町",
    "lat": 32.37458,
    "lng": 129.99667,
-   "description": "位於熊本縣的海濱。",
+   "description": "天然白沙灘，與奇岩海蝕洞名勝「妙見浦」相鄰。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的海濱。"
+     "description": "天然白沙灘，與奇岩海蝕洞名勝「妙見浦」相鄰。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的海滨。"
+     "description": "天然白沙滩，与奇岩海蚀洞名胜「妙见浦」相邻。"
     },
     "en": {
-     "description": "A shore in Kumamoto Prefecture."
+     "description": "A white beach and the scenic rocks and sea caves of Myoken-ura.",
+     "name": "Shirotsuruhama and Myoken-ura"
     },
     "ja": {
-     "description": "熊本県にある渚。"
+     "description": "1kmの白い砂浜と、奇岩の名勝・妙見浦。"
     }
    }
   },
@@ -2404,24 +2458,25 @@
    "name": "キリシタンの黒崎津",
    "prefecture": "熊本県",
    "address": "熊本県天草郡河浦町",
-   "lat": 32.33286,
-   "lng": 130.07917,
-   "description": "位於熊本縣的海濱。",
+   "lat": 32.312433,
+   "lng": 130.025725,
+   "description": "潛伏基督徒聚落的漁港，為世界遺產構成資產。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的海濱。"
+     "description": "潛伏基督徒聚落的漁港，為世界遺產構成資產。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的海滨。"
+     "description": "潜伏基督徒聚落的渔港，为世界遗产构成资产。"
     },
     "en": {
-     "description": "A shore in Kumamoto Prefecture."
+     "description": "A fishing village of hidden Christians, part of a World Heritage Site.",
+     "name": "Sakitsu, Village of Hidden Christians"
     },
     "ja": {
-     "description": "熊本県にある渚。"
+     "description": "潜伏キリシタンの集落が残る漁港。世界遺産の構成資産。"
     }
    }
   },
@@ -2430,24 +2485,25 @@
    "name": "黒ケ浜",
    "prefecture": "大分県",
    "address": "大分県北海部郡佐賀関町(大分市)",
-   "lat": 33.24703,
-   "lng": 131.8765,
-   "description": "位於大分縣的海濱。",
+   "lat": 33.253565,
+   "lng": 131.884078,
+   "description": "佐賀關半島前端的黑色礫石海灘，海上有緲岩。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的海濱。"
+     "description": "佐賀關半島前端的黑色礫石海灘，海上有緲岩。"
     },
     "zh-Hans": {
-     "description": "位于大分县的海滨。"
+     "description": "佐贺关半岛前端的黑色砾石海滩，海上有缈岩。"
     },
     "en": {
-     "description": "A shore in Oita Prefecture."
+     "description": "A beach at the tip of the Saganoseki Peninsula, registered with Bishago Rock.",
+     "name": "Kurogahama"
     },
     "ja": {
-     "description": "大分県にある渚。"
+     "description": "佐賀関半島の先端、関崎にある海岸。沖のビシャゴ岩とともに国の登録記念物。"
     }
    }
   },
@@ -2458,22 +2514,23 @@
    "address": "大分県南海部郡蒲江町(佐伯市)",
    "lat": 32.79792,
    "lng": 131.92622,
-   "description": "位於大分縣的海濱。",
+   "description": "日豐海岸國定公園內的沙灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的海濱。"
+     "description": "日豐海岸國定公園內的沙灘。"
     },
     "zh-Hans": {
-     "description": "位于大分县的海滨。"
+     "description": "日丰海岸国定公园内的沙滩。"
     },
     "en": {
-     "description": "A shore in Oita Prefecture."
+     "description": "A shore in Nippo Kaigan Quasi-National Park.",
+     "name": "Motozaru Coast"
     },
     "ja": {
-     "description": "大分県にある渚。"
+     "description": "日豊海岸国定公園にある佐伯市蒲江の海岸。"
     }
    }
   },
@@ -2484,22 +2541,23 @@
    "address": "宮崎県日向市",
    "lat": 32.42289,
    "lng": 131.62392,
-   "description": "位於宮崎縣的海濱。",
+   "description": "日向市綿長的沙灘，為衝浪勝地。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的海濱。"
+     "description": "日向市綿長的沙灘，為衝浪勝地。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的海滨。"
+     "description": "日向市绵长的沙滩，为冲浪胜地。"
     },
     "en": {
-     "description": "A shore in Miyazaki Prefecture."
+     "description": "A long sandy beach in Hyuga on the Nippo coast.",
+     "name": "Nippo Coast, Okuragahama"
     },
     "ja": {
-     "description": "宮崎県にある渚。"
+     "description": "日向市に続く長い砂浜。"
     }
    }
   },
@@ -2510,23 +2568,23 @@
    "address": "宮崎県宮崎市、串間市",
    "lat": 31.75,
    "lng": 131.466667,
-   "description": "位於宮崎縣的海濱。",
+   "description": "自宮崎南部延續的國定公園海岸，海中景觀亦優美。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8D%97%E6%B5%B7%E5%B2%B8%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nichinan Coast",
-     "description": "A shore in Miyazaki Prefecture."
+     "description": "A quasi-national park coast in southern Miyazaki, lovely above and below water."
     },
     "zh-Hant": {
-     "description": "位於宮崎縣的海濱。"
+     "description": "自宮崎南部延續的國定公園海岸，海中景觀亦優美。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的海滨。"
+     "description": "自宫崎南部延续的国定公园海岸，海中景观亦优美。"
     },
     "ja": {
-     "description": "宮崎県にある渚。"
+     "description": "宮崎県の南部に続く国定公園の海岸。海中の美しさでも知られる。"
     }
    }
   },
@@ -2537,23 +2595,23 @@
    "address": "鹿児島県日置郡吹上町(日置市)",
    "lat": 31.45,
    "lng": 130.283333,
-   "description": "位於鹿兒島縣的海濱。",
+   "description": "南北綿延約47公里的沙丘海岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E4%B8%8A%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Fukiagehama",
-     "description": "A shore in Kagoshima Prefecture."
+     "description": "A coast of dunes stretching about 47 km."
     },
     "zh-Hant": {
-     "description": "位於鹿兒島縣的海濱。"
+     "description": "南北綿延約47公里的沙丘海岸。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的海滨。"
+     "description": "南北绵延约47公里的沙丘海岸。"
     },
     "ja": {
-     "description": "鹿児島県にある渚。"
+     "description": "約47kmにわたって続く長大な砂丘の海岸。"
     }
    }
   },
@@ -2564,23 +2622,23 @@
    "address": "鹿児島県名瀬市",
    "lat": 28.404927,
    "lng": 129.45487,
-   "description": "位於鹿兒島縣的海濱。",
+   "description": "以「東洋第一夕陽」聞名的珊瑚礁白沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%9C%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōhama Seaside Park",
-     "description": "A shore in Kagoshima Prefecture."
+     "description": "A coral-sand beach praised for the finest sunset in the East."
     },
     "zh-Hant": {
-     "description": "位於鹿兒島縣的海濱。"
+     "description": "以「東洋第一夕陽」聞名的珊瑚礁白沙灘。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的海滨。"
+     "description": "以「东洋第一夕阳」闻名的珊瑚礁白沙滩。"
     },
     "ja": {
-     "description": "鹿児島県にある渚。"
+     "description": "「東洋一のサンセット」といわれるサンゴ礁の白砂の浜。"
     }
    }
   },
@@ -2591,22 +2649,23 @@
    "address": "沖縄県島尻郡伊是名村",
    "lat": 26.92833,
    "lng": 127.94122,
-   "description": "位於沖繩縣的海濱。",
+   "description": "伊是名島南岸約1公里海岸，海中立有「海ギタラ」奇岩。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的海濱。"
+     "description": "伊是名島南岸約1公里海岸，海中立有「海ギタラ」奇岩。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的海滨。"
+     "description": "伊是名岛南岸约1公里海岸，海中立有「海ギタラ」奇岩。"
     },
     "en": {
-     "description": "A shore in Okinawa Prefecture."
+     "description": "A 1 km shore on Izena Island ending at the rock called Umi-gitara.",
+     "name": "Futamigaura Coast (Izena)"
     },
     "ja": {
-     "description": "沖縄県にある渚。"
+     "description": "伊是名島の南岸、城山から奇岩「海ギタラ」まで約1kmの海岸。"
     }
    }
   },
@@ -2617,22 +2676,23 @@
    "address": "沖縄県島尻郡仲里村(久米島町)",
    "lat": 26.34067,
    "lng": 126.80503,
-   "description": "位於沖繩縣的海濱。",
+   "description": "久米島東岸約2公里的白沙灘，退潮時可走向遠處。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的海濱。"
+     "description": "久米島東岸約2公里的白沙灘，退潮時可走向遠處。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的海滨。"
+     "description": "久米岛东岸约2公里的白沙滩，退潮时可走向远处。"
     },
     "en": {
-     "description": "A shore in Okinawa Prefecture."
+     "description": "About 2 km of white sand on Kume Island, walkable far out at low tide.",
+     "name": "Eef Beach"
     },
     "ja": {
-     "description": "沖縄県にある渚。"
+     "description": "久米島の東岸に約2km続く白い砂浜。干潮時は沖まで歩ける。"
     }
    }
   },
@@ -2643,23 +2703,23 @@
    "address": "沖縄県宮古郡伊良部町(宮古島市)",
    "lat": 24.837778,
    "lng": 125.1575,
-   "description": "位於沖繩縣的海濱。",
+   "description": "淺灘上散布大小巨岩，為夕陽名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%92%8C%E7%94%B0%E3%81%AE%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sawada Beach",
-     "description": "A shore in Okinawa Prefecture."
+     "description": "A shallow sea dotted with boulders, loved for its sunsets."
     },
     "zh-Hant": {
-     "description": "位於沖繩縣的海濱。"
+     "description": "淺灘上散布大小巨岩，為夕陽名勝。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的海滨。"
+     "description": "浅滩上散布大小巨岩，为夕阳名胜。"
     },
     "ja": {
-     "description": "沖縄県にある渚。"
+     "description": "遠浅の海に大小の岩が点在する夕日の名所。"
     }
    }
   }

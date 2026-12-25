@@ -30,22 +30,23 @@
    "address": "北海道美瑛町",
    "lat": 43.5883,
    "lng": 142.4669,
-   "description": "位於北海道的農村景觀。",
+   "description": "如拼布般的丘陵田園，為北海道代表性風景。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的農村景觀。"
+     "description": "如拼布般的丘陵田園，為北海道代表性風景。"
     },
     "zh-Hans": {
-     "description": "位于北海道的农村景观。"
+     "description": "如拼布般的丘陵田园，为北海道代表性风景。"
     },
     "en": {
-     "description": "A rural landscape in Hokkaido."
+     "description": "Rolling hills of patchwork fields, the classic view of rural Hokkaido.",
+     "name": "Biei"
     },
     "ja": {
-     "description": "北海道にある農村景観。"
+     "description": "なだらかな丘に畑が連なる、北海道を代表する農村風景。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道清里町",
    "lat": 43.83522,
    "lng": 144.59456,
-   "description": "位於北海道的農村景觀。",
+   "description": "斜里岳山麓、旱田廣布的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的農村景觀。"
+     "description": "斜里岳山麓、旱田廣布的農村。"
     },
     "zh-Hans": {
-     "description": "位于北海道的农村景观。"
+     "description": "斜里岳山麓、旱田广布的农村。"
     },
     "en": {
-     "description": "A rural landscape in Hokkaido."
+     "description": "Broad fields at the foot of Mt. Shari.",
+     "name": "Kiyosato"
     },
     "ja": {
-     "description": "北海道にある農村景観。"
+     "description": "斜里岳のふもとに広い畑が続く農村。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "北海道富良野市",
    "lat": 43.34203,
    "lng": 142.38319,
-   "description": "位於北海道的農村景觀。",
+   "description": "富良野的農村聚落，以電視劇《來自北國》外景地聞名。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的農村景觀。"
+     "description": "富良野的農村聚落，以電視劇《來自北國》外景地聞名。"
     },
     "zh-Hans": {
-     "description": "位于北海道的农村景观。"
+     "description": "富良野的农村聚落，以电视剧《来自北国》外景地闻名。"
     },
     "en": {
-     "description": "A rural landscape in Hokkaido."
+     "description": "The Furano farm village where the drama From the North was set.",
+     "name": "Rokugo"
     },
     "ja": {
-     "description": "北海道にある農村景観。"
+     "description": "ドラマ「北の国から」の舞台となった富良野の農村。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "北海道中標津町",
    "lat": 43.55522,
    "lng": 144.97136,
-   "description": "位於北海道的農村景觀。",
+   "description": "根釧台地上格子狀防風林與牧草地的雄偉景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的農村景觀。"
+     "description": "根釧台地上格子狀防風林與牧草地的雄偉景觀。"
     },
     "zh-Hans": {
-     "description": "位于北海道的农村景观。"
+     "description": "根钏台地上格子状防风林与牧草地的雄伟景观。"
     },
     "en": {
-     "description": "A rural landscape in Hokkaido."
+     "description": "Dairy pastures framed by a giant grid of windbreak forests.",
+     "name": "Kita-Kaiyo"
     },
     "ja": {
-     "description": "北海道にある農村景観。"
+     "description": "格子状の防風林に囲まれた牧草地が続く、根釧台地の酪農地帯。"
     }
    }
   },
@@ -134,22 +138,23 @@
    "address": "北海道東町",
    "lat": 43.700291,
    "lng": 142.516473,
-   "description": "位於北海道的農村景觀。",
+   "description": "大雪山雪融水滋養的稻田之鄉，全町使用地下水。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的農村景觀。"
+     "description": "大雪山雪融水滋養的稻田之鄉，全町使用地下水。"
     },
     "zh-Hans": {
-     "description": "位于北海道的农村景观。"
+     "description": "大雪山雪融水滋养的稻田之乡，全町使用地下水。"
     },
     "en": {
-     "description": "A rural landscape in Hokkaido."
+     "description": "Rice country fed by snowmelt from the Daisetsuzan mountains.",
+     "name": "Higashikawa"
     },
     "ja": {
-     "description": "北海道にある農村景観。"
+     "description": "大雪山の雪解け水で米をつくる、上水道のない町。"
     }
    }
   },
@@ -160,22 +165,23 @@
    "address": "青森県岩木市",
    "lat": 40.617355,
    "lng": 140.393844,
-   "description": "位於青森縣的農村景觀。",
+   "description": "岩木山麓的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的農村景觀。"
+     "description": "岩木山麓的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于青森县的农村景观。"
+     "description": "岩木山麓的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Aomori Prefecture."
+     "description": "Farmland at the foot of Mt. Iwaki.",
+     "name": "Miyaji"
     },
     "ja": {
-     "description": "青森県にある農村景観。"
+     "description": "岩木山のふもとに広がる農村。"
     }
    }
   },
@@ -186,22 +192,23 @@
    "address": "青森県南郷村",
    "lat": 40.40403,
    "lng": 141.43728,
-   "description": "位於青森縣的農村景觀。",
+   "description": "舊南鄉村丘陵上的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的農村景觀。"
+     "description": "舊南鄉村丘陵上的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于青森县的农村景观。"
+     "description": "旧南乡村丘陵上的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Aomori Prefecture."
+     "description": "A farm village in the low hills of Nango, now part of Hachinohe.",
+     "name": "Aozukuri"
     },
     "ja": {
-     "description": "青森県にある農村景観。"
+     "description": "旧南郷村の丘あいに開けた農村。"
     }
    }
   },
@@ -212,22 +219,23 @@
    "address": "青森県尾上村",
    "lat": 40.617367,
    "lng": 140.53964,
-   "description": "位於青森縣的農村景觀。",
+   "description": "津輕平原上的農村聚落，附近有繩文時代八幡崎遺跡。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的農村景觀。"
+     "description": "津輕平原上的農村聚落，附近有繩文時代八幡崎遺跡。"
     },
     "zh-Hans": {
-     "description": "位于青森县的农村景观。"
+     "description": "津轻平原上的农村聚落，附近有绳文时代八幡崎遗迹。"
     },
     "en": {
-     "description": "A rural landscape in Aomori Prefecture."
+     "description": "A Tsugaru Plain village near a late Jomon site.",
+     "name": "Yawatazaki"
     },
     "ja": {
-     "description": "青森県にある農村景観。"
+     "description": "津軽平野の農村。近くに縄文時代の八幡崎遺跡がある。"
     }
    }
   },
@@ -238,22 +246,23 @@
    "address": "岩手県丹沢",
    "lat": 39.049167,
    "lng": 141.09631,
-   "description": "位於岩手縣的農村景觀。",
+   "description": "胆澤扇狀地上，農家散布於水田中的散居景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的農村景觀。"
+     "description": "胆澤扇狀地上，農家散布於水田中的散居景觀。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的农村景观。"
+     "description": "胆泽扇状地上，农家散布于水田中的散居景观。"
     },
     "en": {
-     "description": "A rural landscape in Iwate Prefecture."
+     "description": "Farmhouses scattered in the paddies of the Isawa alluvial fan.",
+     "name": "Natsuta"
     },
     "ja": {
-     "description": "岩手県にある農村景観。"
+     "description": "胆沢の扇状地に、屋敷林に囲まれた家が点在する散居の里。"
     }
    }
   },
@@ -264,22 +273,23 @@
    "address": "宮城県蔵王町",
    "lat": 38.118916,
    "lng": 140.630146,
-   "description": "位於宮城縣的農村景觀。",
+   "description": "藏王連峰山麓的農村景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的農村景觀。"
+     "description": "藏王連峰山麓的農村景觀。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的农村景观。"
+     "description": "藏王连峰山麓的农村景观。"
     },
     "en": {
-     "description": "A rural landscape in Miyagi Prefecture."
+     "description": "Farmland at the foot of the Zao mountains.",
+     "name": "Zao"
     },
     "ja": {
-     "description": "宮城県にある農村景観。"
+     "description": "蔵王連峰のふもとに広がる農村。"
     }
    }
   },
@@ -290,22 +300,23 @@
    "address": "宮崎県国富町",
    "lat": 31.99064,
    "lng": 131.3235,
-   "description": "位於宮崎縣的農村景觀。",
+   "description": "宮崎縣國富町的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的農村景觀。"
+     "description": "宮崎縣國富町的田園聚落。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的农村景观。"
+     "description": "宫崎县国富町的田园聚落。"
     },
     "en": {
-     "description": "A rural landscape in Miyazaki Prefecture."
+     "description": "A farming hamlet in Kunitomi, Miyazaki.",
+     "name": "Takadahara"
     },
     "ja": {
-     "description": "宮崎県にある農村景観。"
+     "description": "宮崎県国富町の田園の集落。"
     }
    }
   },
@@ -316,22 +327,23 @@
    "address": "宮崎県日之影町",
    "lat": 32.65953,
    "lng": 131.38092,
-   "description": "位於宮崎縣的農村景觀。",
+   "description": "梯田與倉庫皆以石砌成的「石垣之村」。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的農村景觀。"
+     "description": "梯田與倉庫皆以石砌成的「石垣之村」。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的农村景观。"
+     "description": "梯田与仓库皆以石砌成的「石垣之村」。"
     },
     "en": {
-     "description": "A rural landscape in Miyazaki Prefecture."
+     "description": "A valley hamlet built almost entirely of dry stone walls.",
+     "name": "Togawa"
     },
     "ja": {
-     "description": "宮崎県にある農村景観。"
+     "description": "棚田も蔵も石で築かれた「石垣の村」。"
     }
    }
   },
@@ -342,22 +354,23 @@
    "address": "宮崎県西郷村",
    "lat": 32.44025,
    "lng": 131.42311,
-   "description": "位於宮崎縣的農村景觀。",
+   "description": "宮崎山間、今美鄉町的山村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的農村景觀。"
+     "description": "宮崎山間、今美鄉町的山村聚落。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的农村景观。"
+     "description": "宫崎山间、今美乡町的山村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Miyazaki Prefecture."
+     "description": "A mountain hamlet in what is now Misato, Miyazaki.",
+     "name": "Mine"
     },
     "ja": {
-     "description": "宮崎県にある農村景観。"
+     "description": "宮崎の山あい、いまの美郷町にある山里。"
     }
    }
   },
@@ -368,22 +381,23 @@
    "address": "秋田県仁賀保町",
    "lat": 39.219524,
    "lng": 139.998029,
-   "description": "位於秋田縣的農村景觀。",
+   "description": "鳥海山北麓的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的農村景觀。"
+     "description": "鳥海山北麓的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的农村景观。"
+     "description": "鸟海山北麓的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Akita Prefecture."
+     "description": "A farm village north of Mt. Chokai.",
+     "name": "Iseichi"
     },
     "ja": {
-     "description": "秋田県にある農村景観。"
+     "description": "鳥海山の北、旧仁賀保町の農村。"
     }
    }
   },
@@ -394,22 +408,23 @@
    "address": "秋田県尾利町",
    "lat": 39.383492,
    "lng": 140.07677,
-   "description": "位於秋田縣的農村景觀。",
+   "description": "鳥海山北方高原上的開拓農地。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的農村景觀。"
+     "description": "鳥海山北方高原上的開拓農地。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的农村景观。"
+     "description": "鸟海山北方高原上的开拓农地。"
     },
     "en": {
-     "description": "A rural landscape in Akita Prefecture."
+     "description": "Upland farms with Mt. Chokai on the skyline.",
+     "name": "Minami-Yurihara"
     },
     "ja": {
-     "description": "秋田県にある農村景観。"
+     "description": "鳥海山を望む、由利本荘市の高原の農地。"
     }
    }
   },
@@ -420,22 +435,23 @@
    "address": "秋田県東成瀬村",
    "lat": 39.180566,
    "lng": 140.715779,
-   "description": "位於秋田縣的農村景觀。",
+   "description": "奧羽山脈深處、成瀨川畔的山村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的農村景觀。"
+     "description": "奧羽山脈深處、成瀨川畔的山村聚落。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的农村景观。"
+     "description": "奥羽山脉深处、成濑川畔的山村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Akita Prefecture."
+     "description": "A village deep in the Ou Mountains of Akita.",
+     "name": "Iwaigawa"
     },
     "ja": {
-     "description": "秋田県にある農村景観。"
+     "description": "奥羽山脈のふところ、東成瀬村の集落。"
     }
    }
   },
@@ -446,22 +462,23 @@
    "address": "山形県長井市",
    "lat": 38.147164,
    "lng": 139.909476,
-   "description": "位於山形縣的農村景觀。",
+   "description": "長井盆地西側的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的農村景觀。"
+     "description": "長井盆地西側的田園聚落。"
     },
     "zh-Hans": {
-     "description": "位于山形县的农村景观。"
+     "description": "长井盆地西侧的田园聚落。"
     },
     "en": {
-     "description": "A rural landscape in Yamagata Prefecture."
+     "description": "Farmland on the edge of the Nagai Basin.",
+     "name": "Hirano"
     },
     "ja": {
-     "description": "山形県にある農村景観。"
+     "description": "長井市の西部に広がる田園の集落。"
     }
    }
   },
@@ -472,22 +489,23 @@
    "address": "山形県南陽市",
    "lat": 38.057612,
    "lng": 140.175366,
-   "description": "位於山形縣的農村景觀。",
+   "description": "溫泉町赤湯周邊的農村景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的農村景觀。"
+     "description": "溫泉町赤湯周邊的農村景觀。"
     },
     "zh-Hans": {
-     "description": "位于山形县的农村景观。"
+     "description": "温泉町赤汤周边的农村景观。"
     },
     "en": {
-     "description": "A rural landscape in Yamagata Prefecture."
+     "description": "Farmland around the hot-spring town of Akayu.",
+     "name": "Akayu"
     },
     "ja": {
-     "description": "山形県にある農村景観。"
+     "description": "温泉町・赤湯のまわりの農村。"
     }
    }
   },
@@ -498,22 +516,23 @@
    "address": "山形県金山町",
    "lat": 38.88344,
    "lng": 140.33939,
-   "description": "位於山形縣的農村景觀。",
+   "description": "金山杉與白牆金山型住宅構成的優美之町。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的農村景觀。"
+     "description": "金山杉與白牆金山型住宅構成的優美之町。"
     },
     "zh-Hans": {
-     "description": "位于山形县的农村景观。"
+     "description": "金山杉与白墙金山型住宅构成的优美之町。"
     },
     "en": {
-     "description": "A rural landscape in Yamagata Prefecture."
+     "description": "A town of cedar forests and white-walled local houses.",
+     "name": "Kaneyama"
     },
     "ja": {
-     "description": "山形県にある農村景観。"
+     "description": "金山杉の森と白壁の金山型住宅が美しい町。"
     }
    }
   },
@@ -524,22 +543,23 @@
    "address": "福島県大玉村",
    "lat": 37.53436,
    "lng": 140.37117,
-   "description": "位於福島縣的農村景觀。",
+   "description": "安達太良山麓的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的農村景觀。"
+     "description": "安達太良山麓的田園聚落。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的农村景观。"
+     "description": "安达太良山麓的田园聚落。"
     },
     "en": {
-     "description": "A rural landscape in Fukushima Prefecture."
+     "description": "A hamlet of Otama village at the foot of Mt. Adatara.",
+     "name": "Koshonai"
     },
     "ja": {
-     "description": "福島県にある農村景観。"
+     "description": "安達太良山のふもと、大玉村の集落。"
     }
    }
   },
@@ -550,22 +570,23 @@
    "address": "福島県新地町",
    "lat": 37.87631,
    "lng": 140.91961,
-   "description": "位於福島縣的農村景觀。",
+   "description": "福島縣北端、太平洋沿岸的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的農村景觀。"
+     "description": "福島縣北端、太平洋沿岸的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的农村景观。"
+     "description": "福岛县北端、太平洋沿岸的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Fukushima Prefecture."
+     "description": "A farm village at the northern tip of Fukushima's coast.",
+     "name": "Nakajima"
     },
     "ja": {
-     "description": "福島県にある農村景観。"
+     "description": "福島県の北の端、新地町の農村。"
     }
    }
   },
@@ -576,22 +597,23 @@
    "address": "福島県鹿島町",
    "lat": 37.7015,
    "lng": 140.96606,
-   "description": "位於福島縣的農村景觀。",
+   "description": "舊鹿島町（今南相馬市）的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的農村景觀。"
+     "description": "舊鹿島町（今南相馬市）的農村。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的农村景观。"
+     "description": "旧鹿岛町（今南相马市）的农村。"
     },
     "en": {
-     "description": "A rural landscape in Fukushima Prefecture."
+     "description": "A farm village in what is now Minamisoma.",
+     "name": "Minami-Yakata"
     },
     "ja": {
-     "description": "福島県にある農村景観。"
+     "description": "旧鹿島町（いまの南相馬市）の農村。"
     }
    }
   },
@@ -602,22 +624,23 @@
    "address": "茨城県水府村",
    "lat": 36.62417,
    "lng": 140.48142,
-   "description": "位於茨城縣的農村景觀。",
+   "description": "常陸太田山間的小聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的農村景觀。"
+     "description": "常陸太田山間的小聚落。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的农村景观。"
+     "description": "常陆太田山间的小聚落。"
     },
     "en": {
-     "description": "A rural landscape in Ibaraki Prefecture."
+     "description": "A hamlet in the hills of Hitachiota.",
+     "name": "Goshouchi"
     },
     "ja": {
-     "description": "茨城県にある農村景観。"
+     "description": "常陸太田市の山あいの集落。"
     }
    }
   },
@@ -628,22 +651,23 @@
    "address": "群馬県館林市",
    "lat": 36.24483,
    "lng": 139.54211,
-   "description": "位於群馬縣的農村景觀。",
+   "description": "館林市多多良沼一帶的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的農村景觀。"
+     "description": "館林市多多良沼一帶的農村。"
     },
     "zh-Hans": {
-     "description": "位于群马县的农村景观。"
+     "description": "馆林市多多良沼一带的农村。"
     },
     "en": {
-     "description": "A rural landscape in Gunma Prefecture."
+     "description": "Farmland near Lake Tatara in Tatebayashi.",
+     "name": "Tatara"
     },
     "ja": {
-     "description": "群馬県にある農村景観。"
+     "description": "館林市の多々良沼に近い農村。"
     }
    }
   },
@@ -654,22 +678,23 @@
    "address": "埼玉県本庄市",
    "lat": 36.258948,
    "lng": 139.174702,
-   "description": "位於埼玉縣的農村景觀。",
+   "description": "本庄市平原上的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的農村景觀。"
+     "description": "本庄市平原上的農村。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的农村景观。"
+     "description": "本庄市平原上的农村。"
     },
     "en": {
-     "description": "A rural landscape in Saitama Prefecture."
+     "description": "A farm village on the plain of Honjo, Saitama.",
+     "name": "Miyakojima"
     },
     "ja": {
-     "description": "埼玉県にある農村景観。"
+     "description": "本庄市の平野に広がる農村。"
     }
    }
   },
@@ -680,22 +705,23 @@
    "address": "埼玉県久喜市",
    "lat": 36.063577,
    "lng": 139.645351,
-   "description": "位於埼玉縣的農村景觀。",
+   "description": "久喜市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的農村景觀。"
+     "description": "久喜市的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的农村景观。"
+     "description": "久喜市的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Saitama Prefecture."
+     "description": "A farm village in Kuki, Saitama.",
+     "name": "Tokorokuki"
     },
     "ja": {
-     "description": "埼玉県にある農村景観。"
+     "description": "久喜市に残る農村。"
     }
    }
   },
@@ -706,22 +732,23 @@
    "address": "埼玉県蓮田市",
    "lat": 36.026283,
    "lng": 139.614556,
-   "description": "位於埼玉縣的農村景觀。",
+   "description": "蓮田市保留的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的農村景觀。"
+     "description": "蓮田市保留的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的农村景观。"
+     "description": "莲田市保留的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Saitama Prefecture."
+     "description": "A farm village in Hasuda, Saitama.",
+     "name": "Kami-Hirano"
     },
     "ja": {
-     "description": "埼玉県にある農村景観。"
+     "description": "蓮田市の上平野に残る農村。"
     }
    }
   },
@@ -732,23 +759,23 @@
    "address": "千葉県大多喜町",
    "lat": 35.27564,
    "lng": 140.24726,
-   "description": "位於千葉縣的農村景觀。",
+   "description": "房總丘陵間大多喜町的農村聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Uebara",
-     "description": "A rural landscape in Chiba Prefecture."
+     "name": "Uehara",
+     "description": "A hamlet in the Boso hills of Otaki."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的農村景觀。"
+     "description": "房總丘陵間大多喜町的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的农村景观。"
+     "description": "房总丘陵间大多喜町的农村聚落。"
     },
     "ja": {
-     "description": "千葉県にある農村景観。"
+     "description": "房総の丘陵、大多喜町の農村。"
     }
    }
   },
@@ -759,22 +786,23 @@
    "address": "東京都青梅市",
    "lat": 35.799858,
    "lng": 139.298342,
-   "description": "位於東京都的農村景觀。",
+   "description": "東京西部青梅市的農村聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AF%BA",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的農村景觀。"
+     "description": "東京西部青梅市的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于东京都的农村景观。"
+     "description": "东京西部青梅市的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Tokyo."
+     "description": "Farm hamlets in Ome, on the western edge of Tokyo.",
+     "name": "Imadera and Fujihashi"
     },
     "ja": {
-     "description": "東京都にある農村景観。"
+     "description": "東京の西、青梅市に残る農村。"
     }
    }
   },
@@ -785,23 +813,23 @@
    "address": "神奈川県相模原市",
    "lat": 35.555186,
    "lng": 139.339928,
-   "description": "位於神奈川縣的農村景觀。",
+   "description": "相模川河岸段丘上廣闊的農地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%90%8D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tana",
-     "description": "A rural landscape in Kanagawa Prefecture."
+     "description": "Farmland on the river terraces of the Sagami River."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的農村景觀。"
+     "description": "相模川河岸段丘上廣闊的農地。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的农村景观。"
+     "description": "相模川河岸段丘上广阔的农地。"
     },
     "ja": {
-     "description": "神奈川県にある農村景観。"
+     "description": "相模川の河岸段丘に広がる農地。"
     }
    }
   },
@@ -812,22 +840,23 @@
    "address": "神奈川県伊勢原市",
    "lat": 35.40294,
    "lng": 139.31497,
-   "description": "位於神奈川縣的農村景觀。",
+   "description": "大山山麓伊勢原市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的農村景觀。"
+     "description": "大山山麓伊勢原市的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的农村景观。"
+     "description": "大山山麓伊势原市的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Kanagawa Prefecture."
+     "description": "A farm village below Mt. Oyama in Isehara.",
+     "name": "Koyasu"
     },
     "ja": {
-     "description": "神奈川県にある農村景観。"
+     "description": "大山のふもと、伊勢原市の農村。"
     }
    }
   },
@@ -838,22 +867,23 @@
    "address": "新潟県津南町",
    "lat": 36.925655,
    "lng": 138.626272,
-   "description": "位於新潟縣的農村景觀。",
+   "description": "秋山鄉溪谷中，以石牆築成的「石垣田」。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的農村景觀。"
+     "description": "秋山鄉溪谷中，以石牆築成的「石垣田」。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的农村景观。"
+     "description": "秋山乡溪谷中，以石墙筑成的「石垣田」。"
     },
     "en": {
-     "description": "A rural landscape in Niigata Prefecture."
+     "description": "Stone-walled paddies in the deep valley of Akiyamago.",
+     "name": "Ketto"
     },
     "ja": {
-     "description": "新潟県にある農村景観。"
+     "description": "秋山郷の谷に、石を積んで築いた石垣田が残る。"
     }
    }
   },
@@ -864,22 +894,23 @@
    "address": "新潟県高柳町",
    "lat": 37.198611,
    "lng": 138.626944,
-   "description": "位於新潟縣的農村景觀。",
+   "description": "茅草屋頂民家環繞水田而建的環狀聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%BB%E3%83%8E%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的農村景觀。"
+     "description": "茅草屋頂民家環繞水田而建的環狀聚落。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的农村景观。"
+     "description": "茅草屋顶民家环绕水田而建的环状聚落。"
     },
     "en": {
-     "description": "A rural landscape in Niigata Prefecture."
+     "description": "Thatched farmhouses set in a ring around the paddies.",
+     "name": "Oginoshima"
     },
     "ja": {
-     "description": "新潟県にある農村景観。"
+     "description": "水田を囲んで茅ぶきの家が輪のように並ぶ環状集落。"
     }
    }
   },
@@ -890,22 +921,23 @@
    "address": "新潟県岩室村",
    "lat": 37.713693,
    "lng": 138.861223,
-   "description": "位於新潟縣的農村景觀。",
+   "description": "彌彥山麓、舊岩室村的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的農村景觀。"
+     "description": "彌彥山麓、舊岩室村的農村。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的农村景观。"
+     "description": "弥彦山麓、旧岩室村的农村。"
     },
     "en": {
-     "description": "A rural landscape in Niigata Prefecture."
+     "description": "A farm village of the Echigo Plain near Mt. Yahiko.",
+     "name": "Natsui"
     },
     "ja": {
-     "description": "新潟県にある農村景観。"
+     "description": "弥彦山のふもと、旧岩室村の農村。"
     }
    }
   },
@@ -916,23 +948,23 @@
    "address": "富山県平村",
    "lat": 36.425,
    "lng": 136.9333,
-   "description": "位於富山縣的農村景觀。",
+   "description": "世界遺產五箇山的合掌造聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E5%80%89",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Ainokura Village",
-     "description": "A rural landscape in Toyama Prefecture."
+     "name": "Ainokura",
+     "description": "A World Heritage hamlet of steep thatched gassho houses."
     },
     "zh-Hant": {
-     "description": "位於富山縣的農村景觀。"
+     "description": "世界遺產五箇山的合掌造聚落。"
     },
     "zh-Hans": {
-     "description": "位于富山县的农村景观。"
+     "description": "世界遗产五个山的合掌造聚落。"
     },
     "ja": {
-     "description": "富山県にある農村景観。"
+     "description": "世界遺産・五箇山の合掌造り集落。"
     }
    }
   },
@@ -943,22 +975,23 @@
    "address": "石川県小松市",
    "lat": 36.40833,
    "lng": 136.44553,
-   "description": "位於石川縣的農村景觀。",
+   "description": "杉林與青苔相映的「苔之里」。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的農村景觀。"
+     "description": "杉林與青苔相映的「苔之里」。"
     },
     "zh-Hans": {
-     "description": "位于石川县的农村景观。"
+     "description": "杉林与青苔相映的「苔之里」。"
     },
     "en": {
-     "description": "A rural landscape in Ishikawa Prefecture."
+     "description": "The Moss Village, where cedar groves stand over green carpets of moss.",
+     "name": "Hiyo"
     },
     "ja": {
-     "description": "石川県にある農村景観。"
+     "description": "杉林の下に苔が広がる「苔の里」。"
     }
    }
   },
@@ -969,22 +1002,23 @@
    "address": "福井県宮崎村",
    "lat": 35.94247,
    "lng": 136.07372,
-   "description": "位於福井縣的農村景觀。",
+   "description": "越前燒產地的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的農村景觀。"
+     "description": "越前燒產地的農村。"
     },
     "zh-Hans": {
-     "description": "位于福井县的农村景观。"
+     "description": "越前烧产地的农村。"
     },
     "en": {
-     "description": "A rural landscape in Fukui Prefecture."
+     "description": "A farm village in Echizen pottery country.",
+     "name": "Miyazaki (Echizen)"
     },
     "ja": {
-     "description": "福井県にある農村景観。"
+     "description": "越前焼の里として知られる旧宮崎村の農村。"
     }
    }
   },
@@ -995,22 +1029,23 @@
    "address": "福井県越前町",
    "lat": 35.97425,
    "lng": 136.12978,
-   "description": "位於福井縣的農村景觀。",
+   "description": "俯瞰日本海的水仙梯田。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的農村景觀。"
+     "description": "俯瞰日本海的水仙梯田。"
     },
     "zh-Hans": {
-     "description": "位于福井县的农村景观。"
+     "description": "俯瞰日本海的水仙梯田。"
     },
     "en": {
-     "description": "A rural landscape in Fukui Prefecture."
+     "description": "Terraces above the Sea of Japan, known for narcissus.",
+     "name": "Nashigadaira"
     },
     "ja": {
-     "description": "福井県にある農村景観。"
+     "description": "日本海を見下ろす、越前海岸の棚田とスイセンの里。"
     }
    }
   },
@@ -1021,22 +1056,23 @@
    "address": "山梨県都留市",
    "lat": 35.535367,
    "lng": 138.88529,
-   "description": "位於山梨縣的農村景觀。",
+   "description": "富士山湧水豐富的都留市聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的農村景觀。"
+     "description": "富士山湧水豐富的都留市聚落。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的农村景观。"
+     "description": "富士山涌水丰富的都留市聚落。"
     },
     "en": {
-     "description": "A rural landscape in Yamanashi Prefecture."
+     "description": "A Tsuru hamlet blessed with springs from Mt. Fuji.",
+     "name": "Tokaichiba"
     },
     "ja": {
-     "description": "山梨県にある農村景観。"
+     "description": "富士山の湧き水に恵まれた都留市の集落。"
     }
    }
   },
@@ -1047,22 +1083,23 @@
    "address": "山梨県上九一村",
    "lat": 35.414104,
    "lng": 138.626889,
-   "description": "位於山梨縣的農村景觀。",
+   "description": "富士山西麓的高原農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的農村景觀。"
+     "description": "富士山西麓的高原農村。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的农村景观。"
+     "description": "富士山西麓的高原农村。"
     },
     "en": {
-     "description": "A rural landscape in Yamanashi Prefecture."
+     "description": "Upland farms on the western skirts of Mt. Fuji.",
+     "name": "Fujigane"
     },
     "ja": {
-     "description": "山梨県にある農村景観。"
+     "description": "富士山の西のふもとに広がる高原の農村。"
     }
    }
   },
@@ -1073,22 +1110,23 @@
    "address": "山梨県忍野村",
    "lat": 35.461574,
    "lng": 138.870388,
-   "description": "位於山梨縣的農村景觀。",
+   "description": "可仰望富士山的忍野盆地田園。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的農村景觀。"
+     "description": "可仰望富士山的忍野盆地田園。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的农村景观。"
+     "description": "可仰望富士山的忍野盆地田园。"
     },
     "en": {
-     "description": "A rural landscape in Yamanashi Prefecture."
+     "description": "Farmland in the Oshino basin with Mt. Fuji close by.",
+     "name": "Uchino"
     },
     "ja": {
-     "description": "山梨県にある農村景観。"
+     "description": "富士山を間近に望む忍野の盆地の農村。"
     }
    }
   },
@@ -1099,22 +1137,23 @@
    "address": "長野県富士見町",
    "lat": 35.944188,
    "lng": 138.283352,
-   "description": "位於長野縣的農村景觀。",
+   "description": "八岳山麓高原上的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的農村景觀。"
+     "description": "八岳山麓高原上的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于长野县的农村景观。"
+     "description": "八岳山麓高原上的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Nagano Prefecture."
+     "description": "A farm village on the skirts of Yatsugatake.",
+     "name": "Tatsuzawa"
     },
     "ja": {
-     "description": "長野県にある農村景観。"
+     "description": "八ヶ岳のふもと、富士見町の農村。"
     }
    }
   },
@@ -1125,22 +1164,23 @@
    "address": "岐阜県白川村",
    "lat": 36.27094,
    "lng": 136.89856,
-   "description": "位於岐阜縣的農村景觀。",
+   "description": "世界遺產白川鄉的合掌造聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的農村景觀。"
+     "description": "世界遺產白川鄉的合掌造聚落。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的农村景观。"
+     "description": "世界遗产白川乡的合掌造聚落。"
     },
     "en": {
-     "description": "A rural landscape in Gifu Prefecture."
+     "description": "The World Heritage village of gassho farmhouses in Shirakawa-go.",
+     "name": "Ogimachi"
     },
     "ja": {
-     "description": "岐阜県にある農村景観。"
+     "description": "世界遺産・白川郷の合掌造り集落。"
     }
    }
   },
@@ -1151,22 +1191,23 @@
    "address": "岐阜県加子母村",
    "lat": 35.715,
    "lng": 137.3711,
-   "description": "位於岐阜縣的農村景觀。",
+   "description": "以東濃檜聞名的加子母山村，有國天然紀念物加子母大杉。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的農村景觀。"
+     "description": "以東濃檜聞名的加子母山村，有國天然紀念物加子母大杉。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的农村景观。"
+     "description": "以东浓桧闻名的加子母山村，有国天然纪念物加子母大杉。"
     },
     "en": {
-     "description": "A rural landscape in Gifu Prefecture."
+     "description": "A village in the cypress country of Kashimo, with its giant cedar.",
+     "name": "Ogo"
     },
     "ja": {
-     "description": "岐阜県にある農村景観。"
+     "description": "東濃ひのきの里・加子母の農村。加子母大杉が立つ。"
     }
    }
   },
@@ -1177,22 +1218,23 @@
    "address": "静岡県湖西市",
    "lat": 34.702109,
    "lng": 137.532735,
-   "description": "位於靜岡縣的農村景觀。",
+   "description": "湖西市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的農村景觀。"
+     "description": "湖西市的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的农村景观。"
+     "description": "湖西市的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Shizuoka Prefecture."
+     "description": "A farm village in Kosai, west of Lake Hamana.",
+     "name": "Yamaguchi (Kosai)"
     },
     "ja": {
-     "description": "静岡県にある農村景観。"
+     "description": "湖西市の農村。"
     }
    }
   },
@@ -1203,22 +1245,23 @@
    "address": "静岡県菊川町",
    "lat": 34.792802,
    "lng": 138.099743,
-   "description": "位於靜岡縣的農村景觀。",
+   "description": "靜岡縣菊川的茶鄉農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的農村景觀。"
+     "description": "靜岡縣菊川的茶鄉農村。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的农村景观。"
+     "description": "静冈县菊川的茶乡农村。"
     },
     "en": {
-     "description": "A rural landscape in Shizuoka Prefecture."
+     "description": "A farm village in the tea country of Kikugawa.",
+     "name": "Tomita (Kikugawa)"
     },
     "ja": {
-     "description": "静岡県にある農村景観。"
+     "description": "茶どころ・菊川の農村。"
     }
    }
   },
@@ -1229,22 +1272,23 @@
    "address": "静岡県富士宮市",
    "lat": 35.22211,
    "lng": 138.62161,
-   "description": "位於靜岡縣的農村景觀。",
+   "description": "富士山西麓、富士宮市的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的農村景觀。"
+     "description": "富士山西麓、富士宮市的農村。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的农村景观。"
+     "description": "富士山西麓、富士宫市的农村。"
     },
     "en": {
-     "description": "A rural landscape in Shizuoka Prefecture."
+     "description": "Farmland beneath the western slopes of Mt. Fuji.",
+     "name": "Nishi-Fuji"
     },
     "ja": {
-     "description": "静岡県にある農村景観。"
+     "description": "富士宮市、富士山の西のふもとの農村。"
     }
    }
   },
@@ -1255,23 +1299,23 @@
    "address": "愛知県安城市",
    "lat": 34.986556,
    "lng": 137.099972,
-   "description": "位於愛知縣的農村景觀。",
+   "description": "日本三大農業用水之一，供應西三河農業、工業與自來水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Meiji Irrigation",
-     "description": "A rural landscape in Aichi Prefecture."
+     "name": "Meiji Canal",
+     "description": "One of Japan's three great farm canals, serving western Mikawa."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的農村景觀。"
+     "description": "日本三大農業用水之一，供應西三河農業、工業與自來水。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的农村景观。"
+     "description": "日本三大农业用水之一，供应西三河农业、工业与自来水。"
     },
     "ja": {
-     "description": "愛知県にある農村景観。"
+     "description": "日本三大農業用水の一つ。西三河に農業・工業・上水道の水を届ける。"
     }
    }
   },
@@ -1282,22 +1326,23 @@
    "address": "三重県御浜町",
    "lat": 33.796111,
    "lng": 136.037778,
-   "description": "位於三重縣的農村景觀。",
+   "description": "面向熊野灘、以柑橘聞名的御濱町農村。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%B5%9C%E7%94%BA%E7%AB%8B%E9%98%BF%E7%94%B0%E5%92%8C%E5%B0%8F%E5%AD%A6%E6%A0%A1",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的農村景觀。"
+     "description": "面向熊野灘、以柑橘聞名的御濱町農村。"
     },
     "zh-Hans": {
-     "description": "位于三重县的农村景观。"
+     "description": "面向熊野滩、以柑橘闻名的御滨町农村。"
     },
     "en": {
-     "description": "A rural landscape in Mie Prefecture."
+     "description": "A mandarin-growing village facing the Kumano Sea.",
+     "name": "Atawa"
     },
     "ja": {
-     "description": "三重県にある農村景観。"
+     "description": "熊野灘に面したミカンの町・御浜の農村。"
     }
    }
   },
@@ -1308,22 +1353,23 @@
    "address": "滋賀県五個荘町",
    "lat": 35.15342,
    "lng": 136.19172,
-   "description": "位於滋賀縣的農村景觀。",
+   "description": "近江商人白牆宅邸與水路相映的重要傳統建築群。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的農村景觀。"
+     "description": "近江商人白牆宅邸與水路相映的重要傳統建築群。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的农村景观。"
+     "description": "近江商人白墙宅邸与水路相映的重要传统建筑群。"
     },
     "en": {
-     "description": "A rural landscape in Shiga Prefecture."
+     "description": "The home of Omi merchants, with white walls and carp-filled channels.",
+     "name": "Kondo"
     },
     "ja": {
-     "description": "滋賀県にある農村景観。"
+     "description": "近江商人の屋敷と水路が残る町並み。重要伝統的建造物群保存地区。"
     }
    }
   },
@@ -1334,22 +1380,23 @@
    "address": "滋賀県甲良町",
    "lat": 35.201458,
    "lng": 136.251594,
-   "description": "位於滋賀縣的農村景觀。",
+   "description": "善用水路水岸景觀的甲良町聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的農村景觀。"
+     "description": "善用水路水岸景觀的甲良町聚落。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的农村景观。"
+     "description": "善用水路水岸景观的甲良町聚落。"
     },
     "en": {
-     "description": "A rural landscape in Shiga Prefecture."
+     "description": "A Kora village known for its waterside channels.",
+     "name": "Shimonogo"
     },
     "ja": {
-     "description": "滋賀県にある農村景観。"
+     "description": "用水路の水辺を生かした、甲良町の集落。"
     }
    }
   },
@@ -1360,22 +1407,23 @@
    "address": "京都府京都市",
    "lat": 35.01161,
    "lng": 135.76811,
-   "description": "位於京都府的農村景觀。",
+   "description": "京都嵯峨野保留的田園風景。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的農村景觀。"
+     "description": "京都嵯峨野保留的田園風景。"
     },
     "zh-Hans": {
-     "description": "位于京都府的农村景观。"
+     "description": "京都嵯峨野保留的田园风景。"
     },
     "en": {
-     "description": "A rural landscape in Kyoto Prefecture."
+     "description": "Open farmland preserved on the edge of Kyoto.",
+     "name": "Kita-Saga"
     },
     "ja": {
-     "description": "京都府にある農村景観。"
+     "description": "京都の嵯峨野に残る田園。"
     }
    }
   },
@@ -1386,22 +1434,23 @@
    "address": "京都府亀岡市",
    "lat": 35.057674,
    "lng": 135.586228,
-   "description": "位於京都府的農村景觀。",
+   "description": "丹波國分寺遺址與出雲大神宮所在的田園。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的農村景觀。"
+     "description": "丹波國分寺遺址與出雲大神宮所在的田園。"
     },
     "zh-Hans": {
-     "description": "位于京都府的农村景观。"
+     "description": "丹波国分寺遗址与出云大神宫所在的田园。"
     },
     "en": {
-     "description": "A rural landscape in Kyoto Prefecture."
+     "description": "Kameoka farmland around the first shrine of old Tamba.",
+     "name": "Chitose"
     },
     "ja": {
-     "description": "京都府にある農村景観。"
+     "description": "丹波国の一宮・出雲大神宮のある亀岡の田園。"
     }
    }
   },
@@ -1412,23 +1461,23 @@
    "address": "京都府丹後町",
    "lat": 35.763333,
    "lng": 135.201583,
-   "description": "位於京都府的農村景觀。",
+   "description": "面向日本海的梯田聚落，經岬燈塔近在咫尺。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%96%E5%BF%97",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sodeshi",
-     "description": "A rural landscape in Kyoto Prefecture."
+     "description": "Rice terraces above the Sea of Japan near Cape Kyoga."
     },
     "zh-Hant": {
-     "description": "位於京都府的農村景觀。"
+     "description": "面向日本海的梯田聚落，經岬燈塔近在咫尺。"
     },
     "zh-Hans": {
-     "description": "位于京都府的农村景观。"
+     "description": "面向日本海的梯田聚落，经岬灯塔近在咫尺。"
     },
     "ja": {
-     "description": "京都府にある農村景観。"
+     "description": "日本海に面した棚田の里。経ヶ岬の灯台が近い。"
     }
    }
   },
@@ -1439,22 +1488,23 @@
    "address": "大阪府能勢町",
    "lat": 34.972353,
    "lng": 135.409517,
-   "description": "位於大阪府的農村景觀。",
+   "description": "能勢町的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的農村景觀。"
+     "description": "能勢町的田園聚落。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的农村景观。"
+     "description": "能势町的田园聚落。"
     },
     "en": {
-     "description": "A rural landscape in Osaka Prefecture."
+     "description": "Farmland in the green hills of Nose, Osaka.",
+     "name": "Osato"
     },
     "ja": {
-     "description": "大阪府にある農村景観。"
+     "description": "能勢町の中心に広がる田園。"
     }
    }
   },
@@ -1465,23 +1515,23 @@
    "address": "奈良県明日香村",
    "lat": 34.455556,
    "lng": 135.824722,
-   "description": "位於奈良縣的農村景觀。",
+   "description": "飛鳥川沿岸層層梯田的奧飛鳥之里。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E6%B8%95",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Inabuchi",
-     "description": "A rural landscape in Nara Prefecture."
+     "description": "Rice terraces along the Asuka River."
     },
     "zh-Hant": {
-     "description": "位於奈良縣的農村景觀。"
+     "description": "飛鳥川沿岸層層梯田的奧飛鳥之里。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的农村景观。"
+     "description": "飞鸟川沿岸层层梯田的奥飞鸟之里。"
     },
     "ja": {
-     "description": "奈良県にある農村景観。"
+     "description": "飛鳥川沿いに棚田が広がる、奥飛鳥の里。"
     }
    }
   },
@@ -1492,22 +1542,23 @@
    "address": "和歌山県桃山町",
    "lat": 34.23922,
    "lng": 135.35108,
-   "description": "位於和歌山縣的農村景觀。",
+   "description": "桃子產地桃山町的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的農村景觀。"
+     "description": "桃子產地桃山町的農村。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的农村景观。"
+     "description": "桃子产地桃山町的农村。"
     },
     "en": {
-     "description": "A rural landscape in Wakayama Prefecture."
+     "description": "A village in Momoyama, the land of peaches.",
+     "name": "Moto (Kinokawa)"
     },
     "ja": {
-     "description": "和歌山県にある農村景観。"
+     "description": "桃の産地・桃山町の農村。"
     }
    }
   },
@@ -1518,22 +1569,23 @@
    "address": "和歌山県清水町",
    "lat": 34.08417,
    "lng": 135.43133,
-   "description": "位於和歌山縣的農村景觀。",
+   "description": "有田川上游清水的山村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的農村景觀。"
+     "description": "有田川上游清水的山村聚落。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的农村景观。"
+     "description": "有田川上游清水的山村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Wakayama Prefecture."
+     "description": "A mountain village on the upper Arida River.",
+     "name": "Nishihara"
     },
     "ja": {
-     "description": "和歌山県にある農村景観。"
+     "description": "有田川の上流、清水の山里。"
     }
    }
   },
@@ -1544,22 +1596,23 @@
    "address": "和歌山県かつらぎ町",
    "lat": 34.29647,
    "lng": 135.50375,
-   "description": "位於和歌山縣的農村景觀。",
+   "description": "秋季家家戶戶懸掛串柿的山里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的農村景觀。"
+     "description": "秋季家家戶戶懸掛串柿的山里。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的农村景观。"
+     "description": "秋季家家户户悬挂串柿的山里。"
     },
     "en": {
-     "description": "A rural landscape in Wakayama Prefecture."
+     "description": "A hill village hung with curtains of drying persimmons in autumn.",
+     "name": "Shigo"
     },
     "ja": {
-     "description": "和歌山県にある農村景観。"
+     "description": "秋、家々の軒先に串柿がずらりと下がる山里。"
     }
    }
   },
@@ -1570,23 +1623,23 @@
    "address": "鳥取県東郷町",
    "lat": 35.476389,
    "lng": 133.893889,
-   "description": "位於鳥取縣的農村景觀。",
+   "description": "湖底湧出溫泉的東鄉池與周邊田園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%83%B7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Tōgō",
-     "description": "A rural landscape in Tottori Prefecture."
+     "description": "Farmland around a lagoon with hot springs in its bed."
     },
     "zh-Hant": {
-     "description": "位於鳥取縣的農村景觀。"
+     "description": "湖底湧出溫泉的東鄉池與周邊田園。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的农村景观。"
+     "description": "湖底涌出温泉的东乡池与周边田园。"
     },
     "ja": {
-     "description": "鳥取県にある農村景観。"
+     "description": "湖底から温泉が湧く汽水湖のまわりの農村。"
     }
    }
   },
@@ -1597,22 +1650,23 @@
    "address": "鳥取県岸本町",
    "lat": 35.382762,
    "lng": 133.455397,
-   "description": "位於鳥取縣的農村景觀。",
+   "description": "可遠眺大山的水田地帶，盛產八鄉米。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的農村景觀。"
+     "description": "可遠眺大山的水田地帶，盛產八鄉米。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的农村景观。"
+     "description": "可远眺大山的水田地带，盛产八乡米。"
     },
     "en": {
-     "description": "A rural landscape in Tottori Prefecture."
+     "description": "A sweep of rice paddies looking up at Mt. Daisen.",
+     "name": "Ohara Sencho"
     },
     "ja": {
-     "description": "鳥取県にある農村景観。"
+     "description": "大山を望み、八郷米をつくる水田地帯。"
     }
    }
   },
@@ -1623,22 +1677,23 @@
    "address": "鳥取県淀川町",
    "lat": 35.436317,
    "lng": 133.44001,
-   "description": "位於鳥取縣的農村景觀。",
+   "description": "鳥取縣山間的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的農村景觀。"
+     "description": "鳥取縣山間的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的农村景观。"
+     "description": "鸟取县山间的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Tottori Prefecture."
+     "description": "A hill hamlet in Tottori.",
+     "name": "Takaidani"
     },
     "ja": {
-     "description": "鳥取県にある農村景観。"
+     "description": "鳥取県の山あいの農村。"
     }
    }
   },
@@ -1649,22 +1704,23 @@
    "address": "島根県井斐川町",
    "lat": 35.413814,
    "lng": 132.860029,
-   "description": "位於島根縣的農村景觀。",
+   "description": "出雲平原上，以「築地松」環繞農家的散居景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的農村景觀。"
+     "description": "出雲平原上，以「築地松」環繞農家的散居景觀。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的农村景观。"
+     "description": "出云平原上，以「筑地松」环绕农家的散居景观。"
     },
     "en": {
-     "description": "A rural landscape in Shimane Prefecture."
+     "description": "Farmhouses on the Izumo Plain sheltered by clipped pines.",
+     "name": "Kurome"
     },
     "ja": {
-     "description": "島根県にある農村景観。"
+     "description": "築地松に囲まれた家が点在する出雲平野の農村。"
     }
    }
   },
@@ -1675,22 +1731,23 @@
    "address": "岡山県総社市",
    "lat": 34.668647,
    "lng": 133.768048,
-   "description": "位於岡山縣的農村景觀。",
+   "description": "作山古墳與備中國分寺所在的吉備路田園。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的農村景觀。"
+     "description": "作山古墳與備中國分寺所在的吉備路田園。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的农村景观。"
+     "description": "作山古坟与备中国分寺所在的吉备路田园。"
     },
     "en": {
-     "description": "A rural landscape in Okayama Prefecture."
+     "description": "Farmland around a great keyhole tomb on the old Kibi Road.",
+     "name": "Misu Tsukuriyama"
     },
     "ja": {
-     "description": "岡山県にある農村景観。"
+     "description": "作山古墳のある、吉備路の田園。"
     }
    }
   },
@@ -1701,22 +1758,23 @@
    "address": "広島県東広島市",
    "lat": 34.385688,
    "lng": 132.663212,
-   "description": "位於廣島縣的農村景觀。",
+   "description": "東廣島市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的農村景觀。"
+     "description": "東廣島市的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的农村景观。"
+     "description": "东广岛市的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Hiroshima Prefecture."
+     "description": "A farm village in Higashihiroshima.",
+     "name": "Yoshikawa"
     },
     "ja": {
-     "description": "広島県にある農村景観。"
+     "description": "東広島市の農村。"
     }
    }
   },
@@ -1727,22 +1785,23 @@
    "address": "広島県戸河内町",
    "lat": 34.601921,
    "lng": 132.256612,
-   "description": "位於廣島縣的農村景觀。",
+   "description": "太田川上游山間的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的農村景觀。"
+     "description": "太田川上游山間的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的农村景观。"
+     "description": "太田川上游山间的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Hiroshima Prefecture."
+     "description": "A mountain hamlet on the upper Ota River.",
+     "name": "Jiryo"
     },
     "ja": {
-     "description": "広島県にある農村景観。"
+     "description": "太田川の上流、安芸太田町の山里。"
     }
    }
   },
@@ -1753,22 +1812,23 @@
    "address": "山口県田布施町",
    "lat": 33.95469,
    "lng": 132.04142,
-   "description": "位於山口縣的農村景觀。",
+   "description": "山口縣田布施町的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的農村景觀。"
+     "description": "山口縣田布施町的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于山口县的农村景观。"
+     "description": "山口县田布施町的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Yamaguchi Prefecture."
+     "description": "A farm village in Tabuse, Yamaguchi.",
+     "name": "Sunada"
     },
     "ja": {
-     "description": "山口県にある農村景観。"
+     "description": "山口県田布施町の農村。"
     }
    }
   },
@@ -1779,22 +1839,23 @@
    "address": "山口県むつみ町",
    "lat": 34.43742,
    "lng": 131.57775,
-   "description": "位於山口縣的農村景觀。",
+   "description": "阿武高原上萩市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的農村景觀。"
+     "description": "阿武高原上萩市的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于山口县的农村景观。"
+     "description": "阿武高原上萩市的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Yamaguchi Prefecture."
+     "description": "An upland farm village in what is now Hagi City.",
+     "name": "Fushiuma"
     },
     "ja": {
-     "description": "山口県にある農村景観。"
+     "description": "旧むつみ村（いまの萩市）の高原の農村。"
     }
    }
   },
@@ -1805,22 +1866,23 @@
    "address": "山口県平生町",
    "lat": 33.93792,
    "lng": 132.07322,
-   "description": "位於山口縣的農村景觀。",
+   "description": "面向瀨戶內海的平生町農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的農村景觀。"
+     "description": "面向瀨戶內海的平生町農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于山口县的农村景观。"
+     "description": "面向濑户内海的平生町农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Yamaguchi Prefecture."
+     "description": "A farm village in Hirao, Yamaguchi.",
+     "name": "Nakiri"
     },
     "ja": {
-     "description": "山口県にある農村景観。"
+     "description": "山口県平生町の農村。"
     }
    }
   },
@@ -1831,22 +1893,23 @@
    "address": "徳島県日和佐町",
    "lat": 33.76781,
    "lng": 134.481044,
-   "description": "位於德島縣的農村景觀。",
+   "description": "秋季以吹筒煙火祭聞名的美波町山里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的農村景觀。"
+     "description": "秋季以吹筒煙火祭聞名的美波町山里。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的农村景观。"
+     "description": "秋季以吹筒烟火祭闻名的美波町山里。"
     },
     "en": {
-     "description": "A rural landscape in Tokushima Prefecture."
+     "description": "A hill village known for its hand-held fireworks festival in autumn.",
+     "name": "Akamatsu"
     },
     "ja": {
-     "description": "徳島県にある農村景観。"
+     "description": "秋の吹筒花火で知られる美波町の山里。"
     }
    }
   },
@@ -1857,22 +1920,23 @@
    "address": "香川県豊浜町",
    "lat": 34.0743,
    "lng": 133.6364,
-   "description": "位於香川縣的農村景觀。",
+   "description": "以梨子栽培聞名的觀音寺市農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的農村景觀。"
+     "description": "以梨子栽培聞名的觀音寺市農村。"
     },
     "zh-Hans": {
-     "description": "位于香川县的农村景观。"
+     "description": "以梨子栽培闻名的观音寺市农村。"
     },
     "en": {
-     "description": "A rural landscape in Kagawa Prefecture."
+     "description": "A pear-growing area of Kan'onji.",
+     "name": "Toyohama"
     },
     "ja": {
-     "description": "香川県にある農村景観。"
+     "description": "ナシづくりが盛んな観音寺市の農村。"
     }
    }
   },
@@ -1883,22 +1947,23 @@
    "address": "愛媛県宇和島市",
    "lat": 33.191879,
    "lng": 132.453354,
-   "description": "位於愛媛縣的農村景觀。",
+   "description": "自海岸直上90公尺的石砌段田。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的農村景觀。"
+     "description": "自海岸直上90公尺的石砌段田。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的农村景观。"
+     "description": "自海岸直上90公尺的石砌段田。"
     },
     "en": {
-     "description": "A rural landscape in Ehime Prefecture."
+     "description": "Stone-walled fields that climb 90 m straight up from the sea.",
+     "name": "Yusu"
     },
     "ja": {
-     "description": "愛媛県にある農村景観。"
+     "description": "海から標高90mまで石垣の段畑が続く。"
     }
    }
   },
@@ -1909,22 +1974,23 @@
    "address": "愛媛県中山町",
    "lat": 33.643,
    "lng": 132.71022,
-   "description": "位於愛媛縣的農村景觀。",
+   "description": "伊予市中山的山間聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的農村景觀。"
+     "description": "伊予市中山的山間聚落。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的农村景观。"
+     "description": "伊予市中山的山间聚落。"
     },
     "en": {
-     "description": "A rural landscape in Ehime Prefecture."
+     "description": "A hill hamlet in Nakayama, Iyo City.",
+     "name": "Tochidani"
     },
     "ja": {
-     "description": "愛媛県にある農村景観。"
+     "description": "伊予市の中山にある山里。"
     }
    }
   },
@@ -1935,22 +2001,23 @@
    "address": "愛媛県中山町",
    "lat": 33.643,
    "lng": 132.71022,
-   "description": "位於愛媛縣的農村景觀。",
+   "description": "伊予市中山的山間聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的農村景觀。"
+     "description": "伊予市中山的山間聚落。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的农村景观。"
+     "description": "伊予市中山的山间聚落。"
     },
     "en": {
-     "description": "A rural landscape in Ehime Prefecture."
+     "description": "A farm hamlet in Nakayama, Iyo City.",
+     "name": "Takaoka"
     },
     "ja": {
-     "description": "愛媛県にある農村景観。"
+     "description": "伊予市の中山にある農村。"
     }
    }
   },
@@ -1961,22 +2028,23 @@
    "address": "愛媛県内子町",
    "lat": 33.634296,
    "lng": 132.630641,
-   "description": "位於愛媛縣的農村景觀。",
+   "description": "水車與有頂橋的內子町山里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的農村景觀。"
+     "description": "水車與有頂橋的內子町山里。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的农村景观。"
+     "description": "水车与有顶桥的内子町山里。"
     },
     "en": {
-     "description": "A rural landscape in Ehime Prefecture."
+     "description": "A hill village of water wheels and a roofed bridge in Uchiko.",
+     "name": "Ishidatami"
     },
     "ja": {
-     "description": "愛媛県にある農村景観。"
+     "description": "水車小屋と屋根付き橋の残る、内子の山里。"
     }
    }
   },
@@ -1987,22 +2055,23 @@
    "address": "高知県梼原町",
    "lat": 33.393076,
    "lng": 132.954568,
-   "description": "位於高知縣的農村景觀。",
+   "description": "層層相疊的「千枚田」，梯田認養制度的發源地。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的農村景觀。"
+     "description": "層層相疊的「千枚田」，梯田認養制度的發源地。"
     },
     "zh-Hans": {
-     "description": "位于高知县的农村景观。"
+     "description": "层层相叠的「千枚田」，梯田认养制度的发源地。"
     },
     "en": {
-     "description": "A rural landscape in Kochi Prefecture."
+     "description": "The Thousand Paddies, stepped up a mountainside in Yusuhara.",
+     "name": "Kanzaiko"
     },
     "ja": {
-     "description": "高知県にある農村景観。"
+     "description": "「千枚田」と呼ばれる、山の斜面の棚田。"
     }
    }
   },
@@ -2013,22 +2082,23 @@
    "address": "福岡県苅田町",
    "lat": 33.77597,
    "lng": 130.98047,
-   "description": "位於福岡縣的農村景觀。",
+   "description": "山頂附近的梯田聚落，傳承修驗道「松會」神事。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的農村景觀。"
+     "description": "山頂附近的梯田聚落，傳承修驗道「松會」神事。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的农村景观。"
+     "description": "山顶附近的梯田聚落，传承修验道「松会」神事。"
     },
     "en": {
-     "description": "A rural landscape in Fukuoka Prefecture."
+     "description": "A mountaintop hamlet of terraces that keeps an ascetic spring rite.",
+     "name": "Tokakuji"
     },
     "ja": {
-     "description": "福岡県にある農村景観。"
+     "description": "山の上の棚田の里。修験の祭り「松会」が伝わる。"
     }
    }
   },
@@ -2039,22 +2109,23 @@
    "address": "佐賀県東背振村",
    "lat": 33.35158,
    "lng": 130.39817,
-   "description": "位於佐賀縣的農村景觀。",
+   "description": "背振山南麓、吉野里遺跡附近的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的農村景觀。"
+     "description": "背振山南麓、吉野里遺跡附近的農村。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的农村景观。"
+     "description": "背振山南麓、吉野里遗迹附近的农村。"
     },
     "en": {
-     "description": "A rural landscape in Saga Prefecture."
+     "description": "A farm village below the Sefuri hills in Yoshinogari.",
+     "name": "Shimo-Ishinari"
     },
     "ja": {
-     "description": "佐賀県にある農村景観。"
+     "description": "背振山地の南のふもと、吉野ヶ里町の農村。"
     }
    }
   },
@@ -2065,22 +2136,23 @@
    "address": "佐賀県小城町",
    "lat": 33.29403,
    "lng": 130.199,
-   "description": "位於佐賀縣的農村景觀。",
+   "description": "天山山腹的石砌梯田之里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的農村景觀。"
+     "description": "天山山腹的石砌梯田之里。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的农村景观。"
+     "description": "天山山腹的石砌梯田之里。"
     },
     "en": {
-     "description": "A rural landscape in Saga Prefecture."
+     "description": "Stone terraces on the slopes of Mt. Tenzan.",
+     "name": "Eriyama"
     },
     "ja": {
-     "description": "佐賀県にある農村景観。"
+     "description": "天山の山腹に開かれた石積みの棚田の里。"
     }
    }
   },
@@ -2091,23 +2163,23 @@
    "address": "佐賀県呼子町",
    "lat": 33.555556,
    "lng": 129.883333,
-   "description": "位於佐賀縣的農村景觀。",
+   "description": "呼子外海，以防風樹籬守護旱田之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E9%83%A8%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kabe Island",
-     "description": "A rural landscape in Saga Prefecture."
+     "description": "An island whose fields are sheltered by hedges and stone walls."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的農村景觀。"
+     "description": "呼子外海，以防風樹籬守護旱田之島。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的农村景观。"
+     "description": "呼子外海，以防风树篱守护旱田之岛。"
     },
     "ja": {
-     "description": "佐賀県にある農村景観。"
+     "description": "防風垣と石垣が畑を守る、呼子の沖の島。"
     }
    }
   },
@@ -2118,22 +2190,23 @@
    "address": "長崎県古浜町",
    "lat": 32.827347,
    "lng": 130.231597,
-   "description": "位於長崎縣的農村景觀。",
+   "description": "雲仙小濱面向橘灣的梯田聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的農村景觀。"
+     "description": "雲仙小濱面向橘灣的梯田聚落。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的农村景观。"
+     "description": "云仙小滨面向橘湾的梯田聚落。"
     },
     "en": {
-     "description": "A rural landscape in Nagasaki Prefecture."
+     "description": "A village above Tachibana Bay in Obama, Unzen.",
+     "name": "Kisashi"
     },
     "ja": {
-     "description": "長崎県にある農村景観。"
+     "description": "雲仙市小浜、橘湾を望む農村。"
     }
    }
   },
@@ -2144,22 +2217,23 @@
    "address": "長崎県厳原町",
    "lat": 34.212199,
    "lng": 129.206597,
-   "description": "位於長崎縣的農村景觀。",
+   "description": "以石板鋪屋頂的「石屋根」倉庫聞名。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的農村景觀。"
+     "description": "以石板鋪屋頂的「石屋根」倉庫聞名。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的农村景观。"
+     "description": "以石板铺屋顶的「石屋根」仓库闻名。"
     },
     "en": {
-     "description": "A rural landscape in Nagasaki Prefecture."
+     "description": "A Tsushima village with storehouses roofed in slabs of stone.",
+     "name": "Shiine"
     },
     "ja": {
-     "description": "長崎県にある農村景観。"
+     "description": "平たい石で葺いた「石屋根」の倉庫が残る、対馬の里。"
     }
    }
   },
@@ -2170,22 +2244,23 @@
    "address": "熊本県阿蘇町",
    "lat": 32.967681,
    "lng": 131.086651,
-   "description": "位於熊本縣的農村景觀。",
+   "description": "阿蘇火山口內、外輪山環繞的水田地帶。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的農村景觀。"
+     "description": "阿蘇火山口內、外輪山環繞的水田地帶。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的农村景观。"
+     "description": "阿苏火山口内、外轮山环绕的水田地带。"
     },
     "en": {
-     "description": "A rural landscape in Kumamoto Prefecture."
+     "description": "Rice paddies on the floor of the Aso caldera.",
+     "name": "Onoda"
     },
     "ja": {
-     "description": "熊本県にある農村景観。"
+     "description": "阿蘇のカルデラの中に広がる水田の里。"
     }
    }
   },
@@ -2196,22 +2271,23 @@
    "address": "熊本県矢部町",
    "lat": 32.68567,
    "lng": 130.98989,
-   "description": "位於熊本縣的農村景觀。",
+   "description": "通潤橋引水灌溉的白糸台地梯田，重要文化景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的農村景觀。"
+     "description": "通潤橋引水灌溉的白糸台地梯田，重要文化景觀。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的农村景观。"
+     "description": "通润桥引水灌溉的白糸台地梯田，重要文化景观。"
     },
     "en": {
-     "description": "A rural landscape in Kumamoto Prefecture."
+     "description": "Terraces watered by the Tsujun aqueduct, a protected cultural landscape.",
+     "name": "Shiraito"
     },
     "ja": {
-     "description": "熊本県にある農村景観。"
+     "description": "通潤橋の水が潤す棚田の台地。重要文化的景観。"
     }
    }
   },
@@ -2222,22 +2298,23 @@
    "address": "大分県緒方町",
    "lat": 32.969828,
    "lng": 131.453836,
-   "description": "位於大分縣的農村景觀。",
+   "description": "緒方平原的田園，水路縱橫。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的農村景觀。"
+     "description": "緒方平原的田園，水路縱橫。"
     },
     "zh-Hans": {
-     "description": "位于大分县的农村景观。"
+     "description": "绪方平原的田园，水路纵横。"
     },
     "en": {
-     "description": "A rural landscape in Oita Prefecture."
+     "description": "Well-watered farmland on the Ogata plain.",
+     "name": "Kami-Jizai"
     },
     "ja": {
-     "description": "大分県にある農村景観。"
+     "description": "緒方の平野に水路のめぐる田園。"
     }
    }
   },
@@ -2248,22 +2325,23 @@
    "address": "鹿児島県喜界町",
    "lat": 28.31708,
    "lng": 129.94008,
-   "description": "位於鹿兒島縣的農村景觀。",
+   "description": "珊瑚礁隆起之島喜界島的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的農村景觀。"
+     "description": "珊瑚礁隆起之島喜界島的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的农村景观。"
+     "description": "珊瑚礁隆起之岛喜界岛的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Kagoshima Prefecture."
+     "description": "A village on Kikai, an island raised from coral reefs.",
+     "name": "Kamo"
     },
     "ja": {
-     "description": "鹿児島県にある農村景観。"
+     "description": "サンゴ礁の島・喜界島の集落。"
     }
    }
   },
@@ -2274,22 +2352,23 @@
    "address": "沖縄県竹富町",
    "lat": 24.33967,
    "lng": 124.15436,
-   "description": "位於沖繩縣的農村景觀。",
+   "description": "西表島東部、仲間川附近的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的農村景觀。"
+     "description": "西表島東部、仲間川附近的農村。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的农村景观。"
+     "description": "西表岛东部、仲间川附近的农村。"
     },
     "en": {
-     "description": "A rural landscape in Okinawa Prefecture."
+     "description": "A farm village on eastern Iriomote, near the Nakama River.",
+     "name": "Otomi"
     },
     "ja": {
-     "description": "沖縄県にある農村景観。"
+     "description": "西表島の東部、仲間川に近い農村。"
     }
    }
   },
@@ -2300,22 +2379,23 @@
    "address": "沖縄県竹富町",
    "lat": 24.33967,
    "lng": 124.15436,
-   "description": "位於沖繩縣的農村景觀。",
+   "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的農村景觀。"
+     "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的农村景观。"
+     "description": "红瓦屋顶、珊瑚石墙与白沙小路的岛。"
     },
     "en": {
-     "description": "A rural landscape in Okinawa Prefecture."
+     "description": "An island of red-tiled roofs, coral walls and white-sand lanes.",
+     "name": "Taketomi"
     },
     "ja": {
-     "description": "沖縄県にある農村景観。"
+     "description": "赤瓦の家とサンゴの石垣、白砂の道が残る島。"
     }
    }
   },
@@ -2326,22 +2406,23 @@
    "address": "沖縄県伊平屋村",
    "lat": 27.03917,
    "lng": 127.96867,
-   "description": "位於沖繩縣的農村景觀。",
+   "description": "沖繩縣伊平屋島的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的農村景觀。"
+     "description": "沖繩縣伊平屋島的農村聚落。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的农村景观。"
+     "description": "冲绳县伊平屋岛的农村聚落。"
     },
     "en": {
-     "description": "A rural landscape in Okinawa Prefecture."
+     "description": "A farm village on the island of Iheya in northern Okinawa.",
+     "name": "Gakiya"
     },
     "ja": {
-     "description": "沖縄県にある農村景観。"
+     "description": "沖縄県の伊平屋島にある農村。"
     }
    }
   }

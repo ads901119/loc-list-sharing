@@ -30,22 +30,23 @@
    "address": "北海道オホーツク海沿岸",
    "lat": 44.001056,
    "lng": 144.239778,
-   "description": "位於北海道的聲音風景。",
-   "source_url": "https://j100s.com/otofuukei.html",
+   "description": "冬季流冰覆海，冰塊相擠發出的低鳴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%9B%E3%83%BC%E3%83%84%E3%82%AF%E6%B5%81%E6%B0%B7%E9%A4%A8",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的聲音風景。"
+     "description": "冬季流冰覆海，冰塊相擠發出的低鳴。"
     },
     "zh-Hans": {
-     "description": "位于北海道的声音风景。"
+     "description": "冬季流冰覆海，冰块相挤发出的低鸣。"
     },
     "en": {
-     "description": "A soundscape in Hokkaido."
+     "description": "The groan and creak of drift ice packed along a winter shore.",
+     "name": "Drift Ice of the Sea of Okhotsk"
     },
     "ja": {
-     "description": "北海道にある音風景。"
+     "description": "冬の海を埋める流氷が、きしみ合って鳴る音。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道札幌市",
    "lat": 43.0625,
    "lng": 141.353611,
-   "description": "位於北海道的聲音風景。",
+   "description": "自1881年起報時，日本現存最古老鐘樓的鐘聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%99%82%E8%A8%88%E5%8F%B0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的聲音風景。"
+     "description": "自1881年起報時，日本現存最古老鐘樓的鐘聲。"
     },
     "zh-Hans": {
-     "description": "位于北海道的声音风景。"
+     "description": "自1881年起报时，日本现存最古老钟楼的钟声。"
     },
     "en": {
-     "description": "A soundscape in Hokkaido."
+     "description": "The bell of Japan's oldest clock tower, striking since 1881.",
+     "name": "Sapporo Clock Tower Bell"
     },
     "ja": {
-     "description": "北海道にある音風景。"
+     "description": "1881年から時を告げる、日本最古の時計台の鐘。"
     }
    }
   },
@@ -82,23 +84,23 @@
    "address": "北海道函館市",
    "lat": 41.762778,
    "lng": 140.712222,
-   "description": "位於北海道的聲音風景。",
+   "description": "元町坡上，正教會節奏分明的連綿鐘聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E3%83%8F%E3%83%AA%E3%82%B9%E3%83%88%E3%82%B9%E6%AD%A3%E6%95%99%E4%BC%9A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hakodate Orthodox Church",
-     "description": "A soundscape in Hokkaido."
+     "description": "The rhythmic chimes of an Orthodox church on the slopes of Hakodate."
     },
     "zh-Hant": {
-     "description": "位於北海道的聲音風景。"
+     "description": "元町坡上，正教會節奏分明的連綿鐘聲。"
     },
     "zh-Hans": {
-     "description": "位于北海道的声音风景。"
+     "description": "元町坡上，正教会节奏分明的连绵钟声。"
     },
     "ja": {
-     "description": "北海道にある音風景。"
+     "description": "元町の坂に響く、正教会のリズミカルな鐘の音。"
     }
    }
   },
@@ -109,22 +111,23 @@
    "address": "北海道東川町",
    "lat": 43.65,
    "lng": 142.85,
-   "description": "位於北海道的聲音風景。",
+   "description": "北海道最高峰上，鳴兔與高山鳥類的聲音。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%9B%AA%E5%B1%B1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的聲音風景。"
+     "description": "北海道最高峰上，鳴兔與高山鳥類的聲音。"
     },
     "zh-Hans": {
-     "description": "位于北海道的声音风景。"
+     "description": "北海道最高峰上，鸣兔与高山鸟类的声音。"
     },
     "en": {
-     "description": "A soundscape in Hokkaido."
+     "description": "Pikas and mountain birds calling on Hokkaido's highest peak.",
+     "name": "Wildlife of Mt. Asahidake"
     },
     "ja": {
-     "description": "北海道にある音風景。"
+     "description": "北海道の最高峰にすむ、ナキウサギや高山の鳥の声。"
     }
    }
   },
@@ -135,22 +138,23 @@
    "address": "北海道鶴居村",
    "lat": 43.22994,
    "lng": 144.32108,
-   "description": "位於北海道的聲音風景。",
+   "description": "冬季聚集於釧路濕原畔的丹頂鶴齊鳴。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的聲音風景。"
+     "description": "冬季聚集於釧路濕原畔的丹頂鶴齊鳴。"
     },
     "zh-Hans": {
-     "description": "位于北海道的声音风景。"
+     "description": "冬季聚集于钏路湿原畔的丹顶鹤齐鸣。"
     },
     "en": {
-     "description": "A soundscape in Hokkaido."
+     "description": "Red-crowned cranes calling in duet beside the Kushiro marshes in winter.",
+     "name": "Tsurui Red-crowned Crane Sanctuary"
     },
     "ja": {
-     "description": "北海道にある音風景。"
+     "description": "冬、釧路湿原のほとりに集まるタンチョウの鳴き交わし。"
     }
    }
   },
@@ -161,22 +165,23 @@
    "address": "青森県八戸市",
    "lat": 40.542778,
    "lng": 141.531944,
-   "description": "位於青森縣的聲音風景。",
+   "description": "國天然紀念物黑尾鷗繁殖地，春夏鳴聲響徹全島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E6%B8%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的聲音風景。"
+     "description": "國天然紀念物黑尾鷗繁殖地，春夏鳴聲響徹全島。"
     },
     "zh-Hans": {
-     "description": "位于青森县的声音风景。"
+     "description": "国天然纪念物黑尾鸥繁殖地，春夏鸣声响彻全岛。"
     },
     "en": {
-     "description": "A soundscape in Aomori Prefecture."
+     "description": "The clamor of black-tailed gulls on their island breeding ground.",
+     "name": "Black-tailed Gulls of Kabushima"
     },
     "ja": {
-     "description": "青森県にある音風景。"
+     "description": "国の天然記念物の繁殖地。島を埋めるウミネコの声。"
     }
    }
   },
@@ -187,22 +192,23 @@
    "address": "青森県三沢市",
    "lat": 40.783333,
    "lng": 141.333333,
-   "description": "位於青森縣的聲音風景。",
+   "description": "青森最大湖泊的岸邊，野鳥聲此起彼落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B7%9D%E5%8E%9F%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的聲音風景。"
+     "description": "青森最大湖泊的岸邊，野鳥聲此起彼落。"
     },
     "zh-Hans": {
-     "description": "位于青森县的声音风景。"
+     "description": "青森最大湖泊的岸边，野鸟声此起彼落。"
     },
     "en": {
-     "description": "A soundscape in Aomori Prefecture."
+     "description": "Wild birds along the shore of Aomori's largest lake.",
+     "name": "Birds of Lake Ogawara"
     },
     "ja": {
-     "description": "青森県にある音風景。"
+     "description": "青森県最大の湖のほとりに響く野鳥の声。"
     }
    }
   },
@@ -213,22 +219,23 @@
    "address": "青森県十和田市",
    "lat": 40.605,
    "lng": 141.4633,
-   "description": "位於青森縣的聲音風景。",
+   "description": "自十和田湖流出，穿林而下的溪流水聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的聲音風景。"
+     "description": "自十和田湖流出，穿林而下的溪流水聲。"
     },
     "zh-Hans": {
-     "description": "位于青森县的声音风景。"
+     "description": "自十和田湖流出，穿林而下的溪流水声。"
     },
     "en": {
-     "description": "A soundscape in Aomori Prefecture."
+     "description": "The rush of the stream flowing from Lake Towada through deep forest.",
+     "name": "Oirase Gorge"
     },
     "ja": {
-     "description": "青森県にある音風景。"
+     "description": "十和田湖から流れ出し、森を下る渓流の水音。"
     }
    }
   },
@@ -239,22 +246,23 @@
    "address": "青森県青森市、弘前市",
    "lat": 40.6039,
    "lng": 140.4649,
-   "description": "位於青森縣的聲音風景。",
+   "description": "夏夜隨巨大燈籠行進的笛鼓囃子與吆喝聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E3%81%AD%E3%81%B7%E3%81%9F",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的聲音風景。"
+     "description": "夏夜隨巨大燈籠行進的笛鼓囃子與吆喝聲。"
     },
     "zh-Hans": {
-     "description": "位于青森县的声音风景。"
+     "description": "夏夜随巨大灯笼行进的笛鼓𠱞子与吆喝声。"
     },
     "en": {
-     "description": "A soundscape in Aomori Prefecture."
+     "description": "Flutes, drums and chants around giant lantern floats on summer nights.",
+     "name": "Nebuta and Neputa Festivals"
     },
     "ja": {
-     "description": "青森県にある音風景。"
+     "description": "夏の夜、大灯籠とともに進む笛と太鼓の囃子と掛け声。"
     }
    }
   },
@@ -265,22 +273,23 @@
    "address": "岩手県大船渡市",
    "lat": 38.98741,
    "lng": 141.74089,
-   "description": "位於岩手縣的聲音風景。",
+   "description": "海浪擊打岩石，發出雷鳴般的轟響。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%81%E7%9F%B3%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的聲音風景。"
+     "description": "海浪擊打岩石，發出雷鳴般的轟響。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的声音风景。"
+     "description": "海浪击打岩石，发出雷鸣般的轰响。"
     },
     "en": {
-     "description": "A soundscape in Iwate Prefecture."
+     "description": "Waves boom like thunder on the rocks of the Goishi Coast.",
+     "name": "Goishi Coast and Kaminari-iwa"
     },
     "ja": {
-     "description": "岩手県にある音風景。"
+     "description": "岩に波が打ちつけ、雷のようにとどろく。"
     }
    }
   },
@@ -291,22 +300,23 @@
    "address": "岩手県奥州市",
    "lat": 39.139091,
    "lng": 141.123617,
-   "description": "位於岩手縣的聲音風景。",
+   "description": "1962年起，夏季月臺掛滿南部鐵器風鈴。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的聲音風景。"
+     "description": "1962年起，夏季月臺掛滿南部鐵器風鈴。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的声音风景。"
+     "description": "1962年起，夏季月台挂满南部铁器风铃。"
     },
     "en": {
-     "description": "A soundscape in Iwate Prefecture."
+     "description": "Cast-iron wind chimes that have hung on the summer platforms since 1962.",
+     "name": "Nanbu Wind Chimes of Mizusawa Station"
     },
     "ja": {
-     "description": "岩手県にある音風景。"
+     "description": "1962年から続く、夏のホームを飾る南部鉄器の風鈴。"
     }
    }
   },
@@ -317,22 +327,23 @@
    "address": "岩手県滝沢村",
    "lat": 39.73469,
    "lng": 141.07706,
-   "description": "位於岩手縣的聲音風景。",
+   "description": "6月第二個週六，盛裝馬匹身上的鈴聲叮噹。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的聲音風景。"
+     "description": "6月第二個週六，盛裝馬匹身上的鈴聲叮噹。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的声音风景。"
+     "description": "6月第二个周六，盛装马匹身上的铃声叮当。"
     },
     "en": {
-     "description": "A soundscape in Iwate Prefecture."
+     "description": "The jingling bells of finely dressed horses parading in June.",
+     "name": "Chagu-Chagu Umakko Bells"
     },
     "ja": {
-     "description": "岩手県にある音風景。"
+     "description": "6月の第2土曜、着飾った馬が鳴らす鈴の音。"
     }
    }
   },
@@ -343,22 +354,23 @@
    "address": "宮城県仙台市",
    "lat": 38.26822,
    "lng": 140.86942,
-   "description": "位於宮城縣的聲音風景。",
+   "description": "伊達藩時代即受喜愛、曾獻予將軍家的鈴蟲之聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的聲音風景。"
+     "description": "伊達藩時代即受喜愛、曾獻予將軍家的鈴蟲之聲。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的声音风景。"
+     "description": "伊达藩时代即受喜爱、曾献予将军家的铃虫之声。"
     },
     "en": {
-     "description": "A soundscape in Miyagi Prefecture."
+     "description": "Bell crickets once prized by the Date lords and sent to the shogun.",
+     "name": "Bell Crickets of Miyagino"
     },
     "ja": {
-     "description": "宮城県にある音風景。"
+     "description": "伊達家が将軍家に献上したという、宮城野のスズムシ。"
     }
    }
   },
@@ -369,22 +381,23 @@
    "address": "宮城県仙台市",
    "lat": 38.26822,
    "lng": 140.86942,
-   "description": "位於宮城縣的聲音風景。",
+   "description": "仙台市區的清流，可聞河鹿蛙與野鳥鳴聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的聲音風景。"
+     "description": "仙台市區的清流，可聞河鹿蛙與野鳥鳴聲。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的声音风景。"
+     "description": "仙台市区的清流，可闻河鹿蛙与野鸟鸣声。"
     },
     "en": {
-     "description": "A soundscape in Miyagi Prefecture."
+     "description": "Singing frogs and birds along the clear river through Sendai.",
+     "name": "Kajika Frogs and Birds of the Hirose River"
     },
     "ja": {
-     "description": "宮城県にある音風景。"
+     "description": "仙台の町を流れる清流に、カジカガエルと野鳥の声。"
     }
    }
   },
@@ -395,22 +408,23 @@
    "address": "宮城県石巻市",
    "lat": 38.4105,
    "lng": 141.3131,
-   "description": "位於宮城縣的聲音風景。",
+   "description": "河口廣闊蘆葦原隨風沙沙作響。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B8%8A%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的聲音風景。"
+     "description": "河口廣闊蘆葦原隨風沙沙作響。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的声音风景。"
+     "description": "河口广阔芦苇原随风沙沙作响。"
     },
     "en": {
-     "description": "A soundscape in Miyagi Prefecture."
+     "description": "Wind rustling through vast reed beds at the river's mouth.",
+     "name": "Reed Beds of the Kitakami River Mouth"
     },
     "ja": {
-     "description": "宮城県にある音風景。"
+     "description": "河口に広がるヨシ原が風にそよぐ音。"
     }
    }
   },
@@ -421,22 +435,23 @@
    "address": "宮城県栗原市、登米市",
    "lat": 38.718889,
    "lng": 141.101389,
-   "description": "位於宮城縣的聲音風景。",
+   "description": "秋冬拂曉，成群白額雁齊飛的振翅與鳴聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E6%B2%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的聲音風景。"
+     "description": "秋冬拂曉，成群白額雁齊飛的振翅與鳴聲。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的声音风景。"
+     "description": "秋冬拂晓，成群白额雁齐飞的振翅与鸣声。"
     },
     "en": {
-     "description": "A soundscape in Miyagi Prefecture."
+     "description": "White-fronted geese taking off together at dawn.",
+     "name": "White-fronted Geese of Izunuma and Uchinuma"
     },
     "ja": {
-     "description": "宮城県にある音風景。"
+     "description": "秋から冬の夜明け、いっせいに飛び立つマガンの羽音と声。"
     }
    }
   },
@@ -445,24 +460,25 @@
    "name": "風の松原",
    "prefecture": "秋田県",
    "address": "秋田県能代市",
-   "lat": 40.21178,
-   "lng": 140.02708,
-   "description": "位於秋田縣的聲音風景。",
+   "lat": 40.21267,
+   "lng": 140.01872,
+   "description": "約700萬株黑松林間的松濤聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的聲音風景。"
+     "description": "約700萬株黑松林間的松濤聲。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的声音风景。"
+     "description": "约700万株黑松林间的松涛声。"
     },
     "en": {
-     "description": "A soundscape in Akita Prefecture."
+     "description": "Wind through some seven million black pines.",
+     "name": "Kaze-no-Matsubara"
     },
     "ja": {
-     "description": "秋田県にある音風景。"
+     "description": "約700万本のクロマツを渡る風の音。"
     }
    }
   },
@@ -473,22 +489,23 @@
    "address": "山形県山形市",
    "lat": 38.309795,
    "lng": 140.456248,
-   "description": "位於山形縣的聲音風景。",
+   "description": "芭蕉名句「閑靜啊，滲入岩石的蟬聲」誕生之地。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的聲音風景。"
+     "description": "芭蕉名句「閑靜啊，滲入岩石的蟬聲」誕生之地。"
     },
     "zh-Hans": {
-     "description": "位于山形县的声音风景。"
+     "description": "芭蕉名句「闲静啊，渗入岩石的蝉声」诞生之地。"
     },
     "en": {
-     "description": "A soundscape in Yamagata Prefecture."
+     "description": "The cicadas that inspired Basho's most famous summer haiku.",
+     "name": "Cicadas of Yamadera"
     },
     "ja": {
-     "description": "山形県にある音風景。"
+     "description": "芭蕉が「閑さや岩にしみ入る蝉の声」と詠んだ山寺の蝉。"
     }
    }
   },
@@ -499,22 +516,23 @@
    "address": "山形県鶴岡市",
    "lat": 38.7272,
    "lng": 139.8267,
-   "description": "位於山形縣的聲音風景。",
+   "description": "羽黑山修驗者為松例祭化緣時吹響的法螺聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的聲音風景。"
+     "description": "羽黑山修驗者為松例祭化緣時吹響的法螺聲。"
     },
     "zh-Hans": {
-     "description": "位于山形县的声音风景。"
+     "description": "羽黑山修验者为松例祭化缘时吹响的法螺声。"
     },
     "en": {
-     "description": "A soundscape in Yamagata Prefecture."
+     "description": "Conch shells blown by mountain ascetics making their winter rounds.",
+     "name": "Conch Shells of Matsu-no-Kanjin"
     },
     "ja": {
-     "description": "山形県にある音風景。"
+     "description": "羽黒山の松例祭を前に、山伏が吹いて回る法螺貝。"
     }
    }
   },
@@ -525,22 +543,23 @@
    "address": "山形県酒田市",
    "lat": 38.922222,
    "lng": 139.809167,
-   "description": "位於山形縣的聲音風景。",
+   "description": "冬季飛抵最上川河口的天鵝鳴聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E4%B8%8A%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的聲音風景。"
+     "description": "冬季飛抵最上川河口的天鵝鳴聲。"
     },
     "zh-Hans": {
-     "description": "位于山形县的声音风景。"
+     "description": "冬季飞抵最上川河口的天鹅鸣声。"
     },
     "en": {
-     "description": "A soundscape in Yamagata Prefecture."
+     "description": "Swans wintering at the mouth of the Mogami River.",
+     "name": "Swans of the Mogami River Mouth"
     },
     "ja": {
-     "description": "山形県にある音風景。"
+     "description": "冬、最上川の河口に渡ってくる白鳥の声。"
     }
    }
   },
@@ -551,23 +570,23 @@
    "address": "福島県福島市",
    "lat": 37.763528,
    "lng": 140.494167,
-   "description": "位於福島縣的聲音風景。",
+   "description": "可聞黃眉姬鶲與白頰山雀等鳥鳴的森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E5%B8%82%E5%B0%8F%E9%B3%A5%E3%81%AE%E6%A3%AE",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kotori No Mori",
-     "description": "A soundscape in Fukushima Prefecture."
+     "description": "Woods full of songbirds on the edge of Fukushima City."
     },
     "zh-Hant": {
-     "description": "位於福島縣的聲音風景。"
+     "description": "可聞黃眉姬鶲與白頰山雀等鳥鳴的森林。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的声音风景。"
+     "description": "可闻黄眉姬鹟与白颊山雀等鸟鸣的森林。"
     },
     "ja": {
-     "description": "福島県にある音風景。"
+     "description": "キビタキやシジュウカラなど、多くの小鳥が鳴く森。"
     }
    }
   },
@@ -578,22 +597,23 @@
    "address": "福島県下郷町",
    "lat": 37.334475,
    "lng": 139.857736,
-   "description": "位於福島縣的聲音風景。",
+   "description": "茅葺宿場街道兩側潺潺流動的水渠。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的聲音風景。"
+     "description": "茅葺宿場街道兩側潺潺流動的水渠。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的声音风景。"
+     "description": "茅葺宿场街道两侧潺潺流动的水渠。"
     },
     "en": {
-     "description": "A soundscape in Fukushima Prefecture."
+     "description": "Water running in channels on both sides of a thatched post town street.",
+     "name": "Waterways of Ouchi-juku"
     },
     "ja": {
-     "description": "福島県にある音風景。"
+     "description": "茅ぶきの宿場の、街道の両側を流れる水路の音。"
     }
    }
   },
@@ -604,22 +624,23 @@
    "address": "福島県昭和村",
    "lat": 37.33544,
    "lng": 139.61064,
-   "description": "位於福島縣的聲音風景。",
+   "description": "雪國昭和村織造苧麻布的織機聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的聲音風景。"
+     "description": "雪國昭和村織造苧麻布的織機聲。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的声音风景。"
+     "description": "雪国昭和村织造苎麻布的织机声。"
     },
     "en": {
-     "description": "A soundscape in Fukushima Prefecture."
+     "description": "The clack of looms weaving ramie cloth in a snowbound village.",
+     "name": "Karamushi Looms of Showa Village"
     },
     "ja": {
-     "description": "福島県にある音風景。"
+     "description": "雪国の昭和村に伝わる、からむし織の機の音。"
     }
    }
   },
@@ -630,22 +651,23 @@
    "address": "茨城県北茨城市",
    "lat": 36.80189,
    "lng": 140.75103,
-   "description": "位於茨城縣的聲音風景。",
+   "description": "岡倉天心所愛、「關東松島」的濤聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的聲音風景。"
+     "description": "岡倉天心所愛、「關東松島」的濤聲。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的声音风景。"
+     "description": "冈仓天心所爱、「关东松岛」的涛声。"
     },
     "en": {
-     "description": "A soundscape in Ibaraki Prefecture."
+     "description": "Waves on the cliffs beloved by the art scholar Okakura Tenshin.",
+     "name": "Waves of the Izura Coast"
     },
     "ja": {
-     "description": "茨城県にある音風景。"
+     "description": "岡倉天心が愛した「関東の松島」の波の音。"
     }
    }
   },
@@ -656,22 +678,23 @@
    "address": "栃木県栃木市",
    "lat": 36.365028,
    "lng": 139.690194,
-   "description": "位於栃木縣的聲音風景。",
+   "description": "6月約2,500株紫陽花盛開的石階參道，雨蛙聲聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%B1%B1_%28%E6%A0%83%E6%9C%A8%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的聲音風景。"
+     "description": "6月約2,500株紫陽花盛開的石階參道，雨蛙聲聲。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的声音风景。"
+     "description": "6月约2,500株紫阳花盛开的石阶参道，雨蛙声声。"
     },
     "en": {
-     "description": "A soundscape in Tochigi Prefecture."
+     "description": "Tree frogs calling along stone steps lined with 2,500 hydrangeas.",
+     "name": "Tree Frogs of Hydrangea Slope, Mt. Ohira"
     },
     "ja": {
-     "description": "栃木県にある音風景。"
+     "description": "6月、約2,500株のアジサイが咲く参道に雨蛙が鳴く。"
     }
    }
   },
@@ -682,22 +705,23 @@
    "address": "群馬県吉井町",
    "lat": 36.25417,
    "lng": 138.98894,
-   "description": "位於群馬縣的聲音風景。",
+   "description": "水滴落入地下甕中，迴盪如琴的清音。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的聲音風景。"
+     "description": "水滴落入地下甕中，迴盪如琴的清音。"
     },
     "zh-Hans": {
-     "description": "位于群马县的声音风景。"
+     "description": "水滴落入地下瓮中，回荡如琴的清音。"
     },
     "en": {
-     "description": "A soundscape in Gunma Prefecture."
+     "description": "Drops of water ringing like a koto in a buried jar.",
+     "name": "Suikintei Suikinkutsu"
     },
     "ja": {
-     "description": "群馬県にある音風景。"
+     "description": "しずくが地中の空洞に落ち、琴のように響く。"
     }
    }
   },
@@ -708,22 +732,23 @@
    "address": "埼玉県川越市",
    "lat": 35.92514,
    "lng": 139.48578,
-   "description": "位於埼玉縣的聲音風景。",
+   "description": "小江戶川越藏造街區，每日報時四次的鐘樓。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的聲音風景。"
+     "description": "小江戶川越藏造街區，每日報時四次的鐘樓。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的声音风景。"
+     "description": "小江户川越藏造街区，每日报时四次的钟楼。"
     },
     "en": {
-     "description": "A soundscape in Saitama Prefecture."
+     "description": "A wooden bell tower that rings four times a day over old Kawagoe.",
+     "name": "Kawagoe Bell of Time"
     },
     "ja": {
-     "description": "埼玉県にある音風景。"
+     "description": "蔵造りの町並みに、一日4回時を告げる鐘。"
     }
    }
   },
@@ -734,22 +759,23 @@
    "address": "埼玉県江南町",
    "lat": 36.136111,
    "lng": 139.368333,
-   "description": "位於埼玉縣的聲音風景。",
+   "description": "荒川河畔草叢中，秋夜的蟲鳴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D_%28%E9%96%A2%E6%9D%B1%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的聲音風景。"
+     "description": "荒川河畔草叢中，秋夜的蟲鳴。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的声音风景。"
+     "description": "荒川河畔草丛中，秋夜的虫鸣。"
     },
     "en": {
-     "description": "A soundscape in Saitama Prefecture."
+     "description": "Autumn insects singing in the grass beside the Arakawa.",
+     "name": "Insects of Oshikiri, Arakawa"
     },
     "ja": {
-     "description": "埼玉県にある音風景。"
+     "description": "荒川の河原に響く秋の虫の声。"
     }
    }
   },
@@ -760,22 +786,23 @@
    "address": "千葉県香取市",
    "lat": 35.89772,
    "lng": 140.49919,
-   "description": "位於千葉縣的聲音風景。",
+   "description": "水自橋側傾瀉入小野川，俗稱「嘩啦嘩啦橋」。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的聲音風景。"
+     "description": "水自橋側傾瀉入小野川，俗稱「嘩啦嘩啦橋」。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的声音风景。"
+     "description": "水自桥侧倾泻入小野川，俗称「哗啦哗啦桥」。"
     },
     "en": {
-     "description": "A soundscape in Chiba Prefecture."
+     "description": "Water spilling from a bridge in Sawara, nicknamed the Ja-Ja Bridge.",
+     "name": "Toyohashi Bridge Waterfall"
     },
     "ja": {
-     "description": "千葉県にある音風景。"
+     "description": "小野川へ水が流れ落ち、「ジャージャー橋」と呼ばれる。"
     }
    }
   },
@@ -786,22 +813,23 @@
    "address": "千葉県大多喜町",
    "lat": 35.28517,
    "lng": 140.24542,
-   "description": "位於千葉縣的聲音風景。",
+   "description": "房總深山中，姬春蟬在盛夏齊聲合唱。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的聲音風景。"
+     "description": "房總深山中，姬春蟬在盛夏齊聲合唱。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的声音风景。"
+     "description": "房总深山中，姬春蝉在盛夏齐声合唱。"
     },
     "en": {
-     "description": "A soundscape in Chiba Prefecture."
+     "description": "Small cicadas that sing in chorus deep in the Boso hills.",
+     "name": "Himeharu Cicadas of Mamenbara"
     },
     "ja": {
-     "description": "千葉県にある音風景。"
+     "description": "房総の山の奥で、盛夏に合唱するヒメハルゼミ。"
     }
    }
   },
@@ -812,23 +840,23 @@
    "address": "千葉県松戸市、東京都葛飾区",
    "lat": 35.7584,
    "lng": 139.8782,
-   "description": "位於千葉縣、東京都的聲音風景。",
+   "description": "庶民老街的叫賣聲與江戶川手搖渡船的櫓聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shibamata Taishakuten",
-     "description": "A soundscape in Chiba and Tokyo Prefectures."
+     "description": "The bustle of an old temple street and the creak of a hand-rowed ferry."
     },
     "zh-Hant": {
-     "description": "位於千葉縣、東京都的聲音風景。"
+     "description": "庶民老街的叫賣聲與江戶川手搖渡船的櫓聲。"
     },
     "zh-Hans": {
-     "description": "位于千叶县、东京都的声音风景。"
+     "description": "庶民老街的叫卖声与江户川手摇渡船的橹声。"
     },
     "ja": {
-     "description": "千葉県・東京都にある音風景。"
+     "description": "下町の参道のにぎわいと、江戸川を渡る舟の櫓の音。"
     }
    }
   },
@@ -839,22 +867,23 @@
    "address": "東京都台東区",
    "lat": 35.715876,
    "lng": 139.77926,
-   "description": "位於東京都的聲音風景。",
+   "description": "江戶時代起守護上野的報時鐘。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的聲音風景。"
+     "description": "江戶時代起守護上野的報時鐘。"
     },
     "zh-Hans": {
-     "description": "位于东京都的声音风景。"
+     "description": "江户时代起守护上野的报时钟。"
     },
     "en": {
-     "description": "A soundscape in Tokyo."
+     "description": "The bell that has marked the hours over Ueno since the Edo period.",
+     "name": "Ueno Bell of Time"
     },
     "ja": {
-     "description": "東京都にある音風景。"
+     "description": "江戸時代から上野の山で時を告げる鐘。"
     }
    }
   },
@@ -865,22 +894,23 @@
    "address": "東京都練馬区",
    "lat": 35.738889,
    "lng": 139.5975,
-   "description": "位於東京都的聲音風景。",
+   "description": "武藏野三大湧水池之一，鳥聲、水聲與樹聲交織。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的聲音風景。"
+     "description": "武藏野三大湧水池之一，鳥聲、水聲與樹聲交織。"
     },
     "zh-Hans": {
-     "description": "位于东京都的声音风景。"
+     "description": "武藏野三大涌水池之一，鸟声、水声与树声交织。"
     },
     "en": {
-     "description": "A soundscape in Tokyo."
+     "description": "Birds, water and leaves around one of old Musashino's great spring ponds.",
+     "name": "Sanpoji Pond"
     },
     "ja": {
-     "description": "東京都にある音風景。"
+     "description": "武蔵野三大湧水池のひとつに響く、鳥と水と木々の音。"
     }
    }
   },
@@ -891,22 +921,23 @@
    "address": "東京都武蔵野市",
    "lat": 35.71772,
    "lng": 139.56606,
-   "description": "位於東京都的聲音風景。",
+   "description": "吉祥寺校園前，風過櫸樹林蔭的聲音。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的聲音風景。"
+     "description": "吉祥寺校園前，風過櫸樹林蔭的聲音。"
     },
     "zh-Hans": {
-     "description": "位于东京都的声音风景。"
+     "description": "吉祥寺校园前，风过榉树林荫的声音。"
     },
     "en": {
-     "description": "A soundscape in Tokyo."
+     "description": "Wind in the zelkova avenue in front of a Kichijoji school.",
+     "name": "Seikei Gakuen Zelkova Avenue"
     },
     "ja": {
-     "description": "東京都にある音風景。"
+     "description": "吉祥寺の学園前のケヤキ並木を渡る風の音。"
     }
    }
   },
@@ -917,23 +948,23 @@
    "address": "神奈川県横浜市",
    "lat": 35.45,
    "lng": 139.6461,
-   "description": "位於神奈川縣的聲音風景。",
+   "description": "除夕午夜，港內船隻齊鳴汽笛迎接新年。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B8%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Port of Yokohama",
-     "description": "A soundscape in Kanagawa Prefecture."
+     "description": "Ships in harbor sounding their horns together at the stroke of the New Year."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的聲音風景。"
+     "description": "除夕午夜，港內船隻齊鳴汽笛迎接新年。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的声音风景。"
+     "description": "除夕午夜，港内船只齐鸣汽笛迎接新年。"
     },
     "ja": {
-     "description": "神奈川県にある音風景。"
+     "description": "大みそかの夜12時、港の船がいっせいに鳴らす汽笛。"
     }
    }
   },
@@ -944,22 +975,23 @@
    "address": "神奈川県川崎市",
    "lat": 35.533741,
    "lng": 139.729483,
-   "description": "位於神奈川縣的聲音風景。",
+   "description": "參道上切飴的節奏聲此起彼落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%96%93%E5%AF%BA",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的聲音風景。"
+     "description": "參道上切飴的節奏聲此起彼落。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的声音风景。"
+     "description": "参道上切饴的节奏声此起彼落。"
     },
     "en": {
-     "description": "A soundscape in Kanagawa Prefecture."
+     "description": "The rhythmic chop of candy makers on the temple approach.",
+     "name": "Kawasaki Daishi Temple Approach"
     },
     "ja": {
-     "description": "神奈川県にある音風景。"
+     "description": "参道の飴屋が飴を切る、軽快な包丁の音。"
     }
    }
   },
@@ -970,22 +1002,23 @@
    "address": "神奈川県相模原市",
    "lat": 35.547278,
    "lng": 139.374472,
-   "description": "位於神奈川縣的聲音風景。",
+   "description": "相模原丘陵下的湧水潺潺與鳥鳴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E4%BF%9D%E5%B7%9D%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的聲音風景。"
+     "description": "相模原丘陵下的湧水潺潺與鳥鳴。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的声音风景。"
+     "description": "相模原丘陵下的涌水潺潺与鸟鸣。"
     },
     "en": {
-     "description": "A soundscape in Kanagawa Prefecture."
+     "description": "A murmuring spring and birdsong under the Sagamihara bluffs.",
+     "name": "Dohogawa Park"
     },
     "ja": {
-     "description": "神奈川県にある音風景。"
+     "description": "相模原の丘のすそから湧く水のせせらぎと野鳥の声。"
     }
    }
   },
@@ -996,22 +1029,23 @@
    "address": "山梨県富士河口湖町",
    "lat": 35.498056,
    "lng": 138.686389,
-   "description": "位於山梨縣的聲音風景。",
-   "source_url": "https://j100s.com/otofuukei.html",
+   "description": "富士山麓、西湖畔森林中的野鳥鳴唱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96_%28%E5%AF%8C%E5%A3%AB%E4%BA%94%E6%B9%96%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的聲音風景。"
+     "description": "富士山麓、西湖畔森林中的野鳥鳴唱。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的声音风景。"
+     "description": "富士山麓、西湖畔森林中的野鸟鸣唱。"
     },
     "en": {
-     "description": "A soundscape in Yamanashi Prefecture."
+     "description": "Birdsong in the woods by Lake Saiko beneath Mt. Fuji.",
+     "name": "Lake Saiko Wild Bird Forest"
     },
     "ja": {
-     "description": "山梨県にある音風景。"
+     "description": "富士山のふもと、西湖のほとりの森に響く野鳥の声。"
     }
    }
   },
@@ -1022,23 +1056,23 @@
    "address": "長野県長野市",
    "lat": 36.661667,
    "lng": 138.187778,
-   "description": "位於長野縣的聲音風景。",
+   "description": "1632年鑄造的梵鐘，亦為長野冬奧揭開序幕。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Zenkō-ji Temple",
-     "description": "A soundscape in Nagano Prefecture."
+     "description": "A 17th-century bell that also opened the Nagano Winter Olympics."
     },
     "zh-Hant": {
-     "description": "位於長野縣的聲音風景。"
+     "description": "1632年鑄造的梵鐘，亦為長野冬奧揭開序幕。"
     },
     "zh-Hans": {
-     "description": "位于长野县的声音风景。"
+     "description": "1632年铸造的梵钟，亦为长野冬奥揭开序幕。"
     },
     "ja": {
-     "description": "長野県にある音風景。"
+     "description": "1632年発願の梵鐘。長野冬季五輪の開会を告げた。"
     }
    }
   },
@@ -1049,22 +1083,23 @@
    "address": "長野県岡谷市、塩尻市",
    "lat": 36.06711,
    "lng": 138.04931,
-   "description": "位於長野縣的聲音風景。",
+   "description": "初夏有「小鳥巴士」載客賞鳥的塩嶺森林。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的聲音風景。"
+     "description": "初夏有「小鳥巴士」載客賞鳥的塩嶺森林。"
     },
     "zh-Hans": {
-     "description": "位于长野县的声音风景。"
+     "description": "初夏有「小鸟巴士」载客赏鸟的塩岭森林。"
     },
     "en": {
-     "description": "A soundscape in Nagano Prefecture."
+     "description": "Pass woodlands so rich in birds that a special bus brings listeners.",
+     "name": "Birdsong of Enrei"
     },
     "ja": {
-     "description": "長野県にある音風景。"
+     "description": "初夏に「小鳥バス」が走る、野鳥の多い峠の森。"
     }
    }
   },
@@ -1075,22 +1110,23 @@
    "address": "長野県下諏訪町、諏訪市",
    "lat": 36.120278,
    "lng": 138.166389,
-   "description": "位於長野縣的聲音風景。",
+   "description": "霧峰的高層濕原，初夏蛙鳴遍野。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B6%E3%83%B6%E5%8E%9F%E6%B9%BF%E5%8E%9F",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的聲音風景。"
+     "description": "霧峰的高層濕原，初夏蛙鳴遍野。"
     },
     "zh-Hans": {
-     "description": "位于长野县的声音风景。"
+     "description": "雾峰的高层湿原，初夏蛙鸣遍野。"
     },
     "en": {
-     "description": "A soundscape in Nagano Prefecture."
+     "description": "A chorus of frogs on a high moor of Kirigamine.",
+     "name": "Frogs of Yashima Moor"
     },
     "ja": {
-     "description": "長野県にある音風景。"
+     "description": "霧ヶ峰の高層湿原に響くカエルの声。"
     }
    }
   },
@@ -1101,22 +1137,23 @@
    "address": "新潟県新潟市",
    "lat": 37.91619,
    "lng": 139.03639,
-   "description": "位於新潟縣的聲音風景。",
+   "description": "國天然紀念物大豆雁冬季於潟湖鳴叫。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的聲音風景。"
+     "description": "國天然紀念物大豆雁冬季於潟湖鳴叫。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的声音风景。"
+     "description": "国天然纪念物大豆雁冬季于潟湖鸣叫。"
     },
     "en": {
-     "description": "A soundscape in Niigata Prefecture."
+     "description": "Bean geese wintering on a lagoon near Niigata.",
+     "name": "Bean Geese of Fukushimagata"
     },
     "ja": {
-     "description": "新潟県にある音風景。"
+     "description": "国の天然記念物オオヒシクイが冬を越す潟。"
     }
    }
   },
@@ -1127,22 +1164,23 @@
    "address": "新潟県糸魚川市",
    "lat": 37.03903,
    "lng": 137.86267,
-   "description": "位於新潟縣的聲音風景。",
+   "description": "能生神社林中，盛夏齊鳴的姬春蟬。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的聲音風景。"
+     "description": "能生神社林中，盛夏齊鳴的姬春蟬。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的声音风景。"
+     "description": "能生神社林中，盛夏齐鸣的姬春蝉。"
     },
     "en": {
-     "description": "A soundscape in Niigata Prefecture."
+     "description": "Himeharu cicadas singing in unison in a shrine grove at Nou.",
+     "name": "Himeharu Cicadas of Oyama"
     },
     "ja": {
-     "description": "新潟県にある音風景。"
+     "description": "能生の社叢で、盛夏にいっせいに鳴くヒメハルゼミ。"
     }
    }
   },
@@ -1153,22 +1191,23 @@
    "address": "静岡県遠州灘",
    "lat": 34.660556,
    "lng": 137.739722,
-   "description": "位於靜岡縣的聲音風景。",
-   "source_url": "https://j100s.com/otofuukei.html",
+   "description": "遠州七大不可思議之一，以海鳴預告天氣的「波小僧」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%94%B0%E5%B3%B6%E7%A0%82%E4%B8%98",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的聲音風景。"
+     "description": "遠州七大不可思議之一，以海鳴預告天氣的「波小僧」。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的声音风景。"
+     "description": "远州七大不可思议之一，以海鸣预告天气的「波小僧」。"
     },
     "en": {
-     "description": "A soundscape in Shizuoka Prefecture."
+     "description": "The sea's rumble, said to be a wave imp foretelling the weather.",
+     "name": "Sea Roar of Enshu-nada: Nami-kozo"
     },
     "ja": {
-     "description": "静岡県にある音風景。"
+     "description": "遠州七不思議のひとつ、海鳴りで天気を知らせる「波小僧」。"
     }
    }
   },
@@ -1179,22 +1218,23 @@
    "address": "静岡県川根本町",
    "lat": 35.04689,
    "lng": 138.08161,
-   "description": "位於靜岡縣的聲音風景。",
+   "description": "1976年恢復行駛的蒸汽火車，汽笛響徹大井川畔。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的聲音風景。"
+     "description": "1976年恢復行駛的蒸汽火車，汽笛響徹大井川畔。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的声音风景。"
+     "description": "1976年恢复行驶的蒸汽火车，汽笛响彻大井川畔。"
     },
     "en": {
-     "description": "A soundscape in Shizuoka Prefecture."
+     "description": "Steam whistles along the Oi River, back in service since 1976.",
+     "name": "Oigawa Railway Steam Trains"
     },
     "ja": {
-     "description": "静岡県にある音風景。"
+     "description": "1976年に復活した蒸気機関車の汽笛が川沿いに響く。"
     }
    }
   },
@@ -1205,22 +1245,23 @@
    "address": "愛知県名古屋市",
    "lat": 35.158333,
    "lng": 136.977778,
-   "description": "位於愛知縣的聲音風景。",
+   "description": "1937年開園的植物園森林中的鳥鳴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的聲音風景。"
+     "description": "1937年開園的植物園森林中的鳥鳴。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的声音风景。"
+     "description": "1937年开园的植物园森林中的鸟鸣。"
     },
     "en": {
-     "description": "A soundscape in Aichi Prefecture."
+     "description": "Birds in the wooded botanical gardens opened in 1937.",
+     "name": "Birds of Higashiyama Botanical Gardens"
     },
     "ja": {
-     "description": "愛知県にある音風景。"
+     "description": "1937年開園の植物園の森に響く野鳥の声。"
     }
    }
   },
@@ -1231,23 +1272,23 @@
    "address": "愛知県田原市",
    "lat": 34.581186,
    "lng": 137.015375,
-   "description": "位於愛知縣的聲音風景。",
+   "description": "渥美半島尖端約1公里沙灘的潮聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E5%B2%AC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Cape Irago",
-     "description": "A soundscape in Aichi Prefecture."
+     "description": "The surf on a 1 km beach at the tip of the Atsumi Peninsula."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的聲音風景。"
+     "description": "渥美半島尖端約1公里沙灘的潮聲。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的声音风景。"
+     "description": "渥美半岛尖端约1公里沙滩的潮声。"
     },
     "ja": {
-     "description": "愛知県にある音風景。"
+     "description": "渥美半島の先、約1kmの砂浜に寄せる波の音。"
     }
    }
   },
@@ -1258,22 +1299,23 @@
    "address": "三重県鳥羽市、志摩市",
    "lat": 34.455,
    "lng": 136.725833,
-   "description": "位於三重縣的聲音風景。",
+   "description": "海女浮出水面換氣時吐出的哨聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%BF%97%E6%91%A9%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的聲音風景。"
+     "description": "海女浮出水面換氣時吐出的哨聲。"
     },
     "zh-Hans": {
-     "description": "位于三重县的声音风景。"
+     "description": "海女浮出水面换气时吐出的哨声。"
     },
     "en": {
-     "description": "A soundscape in Mie Prefecture."
+     "description": "The whistling breath of women divers as they surface.",
+     "name": "Ama Divers' Whistle of Ise-Shima"
     },
     "ja": {
-     "description": "三重県にある音風景。"
+     "description": "海女が海面に浮かんで息を吐くときの、笛のような音。"
     }
    }
   },
@@ -1284,22 +1326,23 @@
    "address": "岐阜県美濃市",
    "lat": 35.54475,
    "lng": 136.90756,
-   "description": "位於岐阜縣的聲音風景。",
+   "description": "卯建老街庭院中，地下傳來的水琴清音。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的聲音風景。"
+     "description": "卯建老街庭院中，地下傳來的水琴清音。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的声音风景。"
+     "description": "卯建老街庭院中，地下传来的水琴清音。"
     },
     "en": {
-     "description": "A soundscape in Gifu Prefecture."
+     "description": "A buried water jar chiming in a merchant garden of old Mino.",
+     "name": "Mino Suikinkutsu"
     },
     "ja": {
-     "description": "岐阜県にある音風景。"
+     "description": "うだつの上がる町並みの庭に響く水琴窟の音。"
     }
    }
   },
@@ -1310,22 +1353,23 @@
    "address": "岐阜県郡上市",
    "lat": 35.748748,
    "lng": 136.947695,
-   "description": "位於岐阜縣的聲音風景。",
+   "description": "夏日孩童自橋上躍入吉田川的水花與歡聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%B7%9D_%28%E9%83%A1%E4%B8%8A%E5%B8%82%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的聲音風景。"
+     "description": "夏日孩童自橋上躍入吉田川的水花與歡聲。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的声音风景。"
+     "description": "夏日孩童自桥上跃入吉田川的水花与欢声。"
     },
     "en": {
-     "description": "A soundscape in Gifu Prefecture."
+     "description": "Children leaping into the river from rocks and bridges all summer.",
+     "name": "River Play in the Yoshida River"
     },
     "ja": {
-     "description": "岐阜県にある音風景。"
+     "description": "夏、橋や岩から飛び込む子どもたちの水音と歓声。"
     }
    }
   },
@@ -1336,22 +1380,23 @@
    "address": "岐阜県岐阜市、関市",
    "lat": 35.450706,
    "lng": 136.781203,
-   "description": "位於岐阜縣的聲音風景。",
+   "description": "篝火下，鵜匠吆喝與敲擊船舷之聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的聲音風景。"
+     "description": "篝火下，鵜匠吆喝與敲擊船舷之聲。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的声音风景。"
+     "description": "篝火下，鹈匠吆喝与敲击船舷之声。"
     },
     "en": {
-     "description": "A soundscape in Gifu Prefecture."
+     "description": "Cormorant fishers calling and drumming on their boats by firelight.",
+     "name": "Cormorant Fishing on the Nagara River"
     },
     "ja": {
-     "description": "岐阜県にある音風景。"
+     "description": "かがり火のもと、鵜匠の掛け声と船べりをたたく音。"
     }
    }
   },
@@ -1362,23 +1407,23 @@
    "address": "富山県立山町",
    "lat": 36.575278,
    "lng": 137.523333,
-   "description": "位於富山縣的聲音風景。",
+   "description": "落差350公尺、日本第一的瀑布轟鳴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%B0%E5%90%8D%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shōmyō Falls",
-     "description": "A soundscape in Toyama Prefecture."
+     "description": "The roar of Japan's tallest waterfall, 350 m high."
     },
     "zh-Hant": {
-     "description": "位於富山縣的聲音風景。"
+     "description": "落差350公尺、日本第一的瀑布轟鳴。"
     },
     "zh-Hans": {
-     "description": "位于富山县的声音风景。"
+     "description": "落差350公尺、日本第一的瀑布轰鸣。"
     },
     "ja": {
-     "description": "富山県にある音風景。"
+     "description": "落差350m、日本一の滝のとどろき。"
     }
    }
   },
@@ -1389,22 +1434,23 @@
    "address": "富山県富山市",
    "lat": 36.69592,
    "lng": 137.21369,
-   "description": "位於富山縣的聲音風景。",
+   "description": "坡道老街的水渠聲與9月哀愁的胡弓旋律。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的聲音風景。"
+     "description": "坡道老街的水渠聲與9月哀愁的胡弓旋律。"
     },
     "zh-Hans": {
-     "description": "位于富山县的声音风景。"
+     "description": "坡道老街的水渠声与9月哀愁的胡弓旋律。"
     },
     "en": {
-     "description": "A soundscape in Toyama Prefecture."
+     "description": "Water in the street channels and the wistful songs of the September dance.",
+     "name": "Etchu-Yatsuo: Water Channels and Owara Kaze-no-Bon"
     },
     "ja": {
-     "description": "富山県にある音風景。"
+     "description": "坂の町を流れる水路の音と、9月のおわらの調べ。"
     }
    }
   },
@@ -1415,22 +1461,23 @@
    "address": "富山県南砺市",
    "lat": 36.564027,
    "lng": 136.976725,
-   "description": "位於富山縣的聲音風景。",
+   "description": "雕刻之鄉井波街道上，木槌與鑿子的聲響。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的聲音風景。"
+     "description": "雕刻之鄉井波街道上，木槌與鑿子的聲響。"
     },
     "zh-Hans": {
-     "description": "位于富山县的声音风景。"
+     "description": "雕刻之乡井波街道上，木槌与凿子的声响。"
     },
     "en": {
-     "description": "A soundscape in Toyama Prefecture."
+     "description": "Mallets and chisels ringing along a street of master woodcarvers.",
+     "name": "Woodcarving Sounds of Inami"
     },
     "ja": {
-     "description": "富山県にある音風景。"
+     "description": "彫刻の町の通りに響く、木づちとのみの音。"
     }
    }
   },
@@ -1441,22 +1488,23 @@
    "address": "石川県金沢市",
    "lat": 36.56106,
    "lng": 136.6565,
-   "description": "位於石川縣的聲音風景。",
+   "description": "兼六園旁森林中的盛夏蟬鳴。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的聲音風景。"
+     "description": "兼六園旁森林中的盛夏蟬鳴。"
     },
     "zh-Hans": {
-     "description": "位于石川县的声音风景。"
+     "description": "兼六园旁森林中的盛夏蝉鸣。"
     },
     "en": {
-     "description": "A soundscape in Ishikawa Prefecture."
+     "description": "A shower of cicada song in woods near Kenrokuen Garden.",
+     "name": "Cicadas of Honda Forest"
     },
     "ja": {
-     "description": "石川県にある音風景。"
+     "description": "兼六園に近い森に降る蝉しぐれ。"
     }
    }
   },
@@ -1467,22 +1515,23 @@
    "address": "石川県金沢市",
    "lat": 36.554878,
    "lng": 136.650721,
-   "description": "位於石川縣的聲音風景。",
+   "description": "近70座寺院交響的鐘聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的聲音風景。"
+     "description": "近70座寺院交響的鐘聲。"
     },
     "zh-Hans": {
-     "description": "位于石川县的声音风景。"
+     "description": "近70座寺院交响的钟声。"
     },
     "en": {
-     "description": "A soundscape in Ishikawa Prefecture."
+     "description": "Bells from a quarter of nearly seventy temples.",
+     "name": "Bells of the Teramachi Temples"
     },
     "ja": {
-     "description": "石川県にある音風景。"
+     "description": "70近い寺が並ぶ町に響く鐘。"
     }
    }
   },
@@ -1493,22 +1542,23 @@
    "address": "福井県越前市",
    "lat": 35.876846,
    "lng": 136.267509,
-   "description": "位於福井縣的聲音風景。",
+   "description": "定時湧出的間歇泉，樵夫以其水聲計時。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%99%82%E6%B0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的聲音風景。"
+     "description": "定時湧出的間歇泉，樵夫以其水聲計時。"
     },
     "zh-Hans": {
-     "description": "位于福井县的声音风景。"
+     "description": "定时涌出的间歇泉，樵夫以其水声计时。"
     },
     "en": {
-     "description": "A soundscape in Fukui Prefecture."
+     "description": "A spring that gushes at intervals, by which woodsmen once told the time.",
+     "name": "Tokimizu Spring of Minowaki"
     },
     "ja": {
-     "description": "福井県にある音風景。"
+     "description": "決まった間隔で湧く間欠冷泉。山仕事の人が水音で時を知った。"
     }
    }
   },
@@ -1519,22 +1569,23 @@
    "address": "滋賀県大津市",
    "lat": 35.017785,
    "lng": 135.854812,
-   "description": "位於滋賀縣的聲音風景。",
+   "description": "近江八景之一「三井晚鐘」，園城寺的鐘聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的聲音風景。"
+     "description": "近江八景之一「三井晚鐘」，園城寺的鐘聲。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的声音风景。"
+     "description": "近江八景之一「三井晚钟」，园城寺的钟声。"
     },
     "en": {
-     "description": "A soundscape in Shiga Prefecture."
+     "description": "The evening bell of Mii-dera, one of the Eight Views of Omi.",
+     "name": "Evening Bell of Mii-dera"
     },
     "ja": {
-     "description": "滋賀県にある音風景。"
+     "description": "近江八景「三井の晩鐘」で名高い園城寺の鐘。"
     }
    }
   },
@@ -1545,23 +1596,23 @@
    "address": "滋賀県彦根市",
    "lat": 35.276422,
    "lng": 136.251889,
-   "description": "位於滋賀縣的聲音風景。",
+   "description": "城上鐘聲與秋夜蟲鳴交織的彥根城。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hikone Castle",
-     "description": "A soundscape in Shiga Prefecture."
+     "description": "A castle bell that still tells the hours, with autumn insects in the moats."
     },
     "zh-Hant": {
-     "description": "位於滋賀縣的聲音風景。"
+     "description": "城上鐘聲與秋夜蟲鳴交織的彥根城。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的声音风景。"
+     "description": "城上钟声与秋夜虫鸣交织的彦根城。"
     },
     "ja": {
-     "description": "滋賀県にある音風景。"
+     "description": "城に響く時報の鐘と、秋の虫の声。"
     }
    }
   },
@@ -1572,22 +1623,23 @@
    "address": "京都府京都市",
    "lat": 35.01161,
    "lng": 135.76811,
-   "description": "位於京都府的聲音風景。",
+   "description": "嵯峨野竹林隨風搖曳的沙沙聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的聲音風景。"
+     "description": "嵯峨野竹林隨風搖曳的沙沙聲。"
     },
     "zh-Hans": {
-     "description": "位于京都府的声音风景。"
+     "description": "嵯峨野竹林随风摇曳的沙沙声。"
     },
     "en": {
-     "description": "A soundscape in Kyoto Prefecture."
+     "description": "Wind rustling through the bamboo groves of Sagano.",
+     "name": "Bamboo Groves of Kyoto"
     },
     "ja": {
-     "description": "京都府にある音風景。"
+     "description": "嵯峨野の竹林が風にそよぐ音。"
     }
    }
   },
@@ -1598,23 +1650,23 @@
    "address": "京都府南丹市",
    "lat": 35.035817,
    "lng": 135.404608,
-   "description": "位於京都府的聲音風景。",
+   "description": "全長4公里、設有十二勝的溪谷流水聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8B%E3%82%8A%E6%B8%93",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Rurikei",
-     "description": "A soundscape in Kyoto Prefecture."
+     "description": "A 4 km ravine of twelve scenic spots and running water."
     },
     "zh-Hant": {
-     "description": "位於京都府的聲音風景。"
+     "description": "全長4公里、設有十二勝的溪谷流水聲。"
     },
     "zh-Hans": {
-     "description": "位于京都府的声音风景。"
+     "description": "全长4公里、设有十二胜的溪谷流水声。"
     },
     "ja": {
-     "description": "京都府にある音風景。"
+     "description": "十二勝の名所が続く全長4kmの渓谷の水音。"
     }
    }
   },
@@ -1625,22 +1677,23 @@
    "address": "京都府京丹後市",
    "lat": 35.62414,
    "lng": 135.06094,
-   "description": "位於京都府的聲音風景。",
+   "description": "踏上去會「啾啾」作響的鳴沙海灘。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的聲音風景。"
+     "description": "踏上去會「啾啾」作響的鳴沙海灘。"
     },
     "zh-Hans": {
-     "description": "位于京都府的声音风景。"
+     "description": "踏上去会「啾啾」作响的鸣沙海滩。"
     },
     "en": {
-     "description": "A soundscape in Kyoto Prefecture."
+     "description": "A beach whose clean quartz sand squeaks underfoot.",
+     "name": "Singing Sands of Kotohikihama"
     },
     "ja": {
-     "description": "京都府にある音風景。"
+     "description": "歩くとキュッキュッと鳴る砂浜。"
     }
    }
   },
@@ -1651,22 +1704,23 @@
    "address": "大阪府大阪市",
    "lat": 34.69375,
    "lng": 135.50211,
-   "description": "位於大阪府的聲音風景。",
+   "description": "大都市河岸草叢中的松蟲鳴聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的聲音風景。"
+     "description": "大都市河岸草叢中的松蟲鳴聲。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的声音风景。"
+     "description": "大都市河岸草丛中的松虫鸣声。"
     },
     "en": {
-     "description": "A soundscape in Osaka Prefecture."
+     "description": "Pine crickets singing on the riverbanks of a great city.",
+     "name": "Pine Crickets of the Yodo River"
     },
     "ja": {
-     "description": "大阪府にある音風景。"
+     "description": "大都市の河川敷に残る、マツムシの声。"
     }
    }
   },
@@ -1677,22 +1731,23 @@
    "address": "大阪府八尾市",
    "lat": 34.62692,
    "lng": 135.60083,
-   "description": "位於大阪府的聲音風景。",
+   "description": "河內音頭發祥地，地藏盆時寺內響起的歌聲與鼓聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的聲音風景。"
+     "description": "河內音頭發祥地，地藏盆時寺內響起的歌聲與鼓聲。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的声音风景。"
+     "description": "河内音头发祥地，地藏盆时寺内响起的歌声与鼓声。"
     },
     "en": {
-     "description": "A soundscape in Osaka Prefecture."
+     "description": "The Bon songs of Kawachi, performed at the temple where they are said to have begun.",
+     "name": "Kawachi Ondo at Jokoji Temple"
     },
     "ja": {
-     "description": "大阪府にある音風景。"
+     "description": "河内音頭の発祥地とされる寺に、地蔵盆の夜に響く音頭。"
     }
    }
   },
@@ -1703,22 +1758,23 @@
    "address": "兵庫県神戸市",
    "lat": 34.69017,
    "lng": 135.19544,
-   "description": "位於兵庫縣的聲音風景。",
+   "description": "早春玉筋魚漁船進港的喧鬧聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的聲音風景。"
+     "description": "早春玉筋魚漁船進港的喧鬧聲。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的声音风景。"
+     "description": "早春玉筋鱼渔船进港的喧闹声。"
     },
     "en": {
-     "description": "A soundscape in Hyogo Prefecture."
+     "description": "A harbor busy with sand-lance boats in early spring.",
+     "name": "Sand Lance Fishing at Tarumi Harbor"
     },
     "ja": {
-     "description": "兵庫県にある音風景。"
+     "description": "早春、イカナゴ漁の船でにぎわう漁港の音。"
     }
    }
   },
@@ -1729,23 +1785,23 @@
    "address": "兵庫県姫路市",
    "lat": 34.7854,
    "lng": 134.7062,
-   "description": "位於兵庫縣的聲音風景。",
+   "description": "神轎相撞、屋台競練，太鼓聲震天的秋祭。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%81%98%E3%81%AE%E3%81%91%E3%82%93%E3%81%8B%E7%A5%AD%E3%82%8A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nada no kenka matsuri",
-     "description": "A soundscape in Hyogo Prefecture."
+     "description": "Thundering drums as floats and portable shrines clash in autumn."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的聲音風景。"
+     "description": "神轎相撞、屋台競練，太鼓聲震天的秋祭。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的声音风景。"
+     "description": "神轿相撞、屋台竞练，太鼓声震天的秋祭。"
     },
     "ja": {
-     "description": "兵庫県にある音風景。"
+     "description": "神輿をぶつけ合い、屋台が練る秋祭りの太鼓。"
     }
    }
   },
@@ -1756,22 +1812,23 @@
    "address": "奈良県奈良市",
    "lat": 34.685,
    "lng": 135.80478,
-   "description": "位於奈良縣的聲音風景。",
+   "description": "鹿鳴與奈良諸寺鐘聲交織的春日野。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的聲音風景。"
+     "description": "鹿鳴與奈良諸寺鐘聲交織的春日野。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的声音风景。"
+     "description": "鹿鸣与奈良诸寺钟声交织的春日野。"
     },
     "en": {
-     "description": "A soundscape in Nara Prefecture."
+     "description": "Calling deer and temple bells across the fields of old Nara.",
+     "name": "Deer and Temple Bells of Kasugano"
     },
     "ja": {
-     "description": "奈良県にある音風景。"
+     "description": "鹿の声と古寺の鐘が重なる春日野。"
     }
    }
   },
@@ -1782,22 +1839,23 @@
    "address": "和歌山県橋本市",
    "lat": 34.31464,
    "lng": 135.60522,
-   "description": "位於和歌山縣的聲音風景。",
+   "description": "山上巨石縫隙中，傳來遠方紀之川的水聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的聲音風景。"
+     "description": "山上巨石縫隙中，傳來遠方紀之川的水聲。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的声音风景。"
+     "description": "山上巨石缝隙中，传来远方纪之川的水声。"
     },
     "en": {
-     "description": "A soundscape in Wakayama Prefecture."
+     "description": "Put an ear to these hilltop boulders and hear the distant Kino River.",
+     "name": "Fudoyama Boulders and the Kino River"
     },
     "ja": {
-     "description": "和歌山県にある音風景。"
+     "description": "山の巨石のすき間から、遠い紀の川の流れが聞こえる。"
     }
    }
   },
@@ -1808,23 +1866,23 @@
    "address": "和歌山県那智勝浦町",
    "lat": 33.672,
    "lng": 135.891,
-   "description": "位於和歌山縣的聲音風景。",
+   "description": "世界遺產的神聖瀑布，水聲震響山林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E6%99%BA%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nachi Falls",
-     "description": "A soundscape in Wakayama Prefecture."
+     "description": "The thunder of a sacred waterfall in the World Heritage Kumano mountains."
     },
     "zh-Hant": {
-     "description": "位於和歌山縣的聲音風景。"
+     "description": "世界遺產的神聖瀑布，水聲震響山林。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的声音风景。"
+     "description": "世界遗产的神圣瀑布，水声震响山林。"
     },
     "ja": {
-     "description": "和歌山県にある音風景。"
+     "description": "熊野信仰の御神体、世界遺産の滝のとどろき。"
     }
    }
   },
@@ -1835,22 +1893,23 @@
    "address": "鳥取県米子市",
    "lat": 35.42817,
    "lng": 133.33089,
-   "description": "位於鳥取縣的聲音風景。",
+   "description": "西日本最大級小天鵝越冬地中海的水鳥聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的聲音風景。"
+     "description": "西日本最大級小天鵝越冬地中海的水鳥聲。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的声音风景。"
+     "description": "西日本最大级小天鹅越冬地中海的水鸟声。"
     },
     "en": {
-     "description": "A soundscape in Tottori Prefecture."
+     "description": "Tundra swans and waterfowl wintering on Lake Nakaumi.",
+     "name": "Migratory Birds of Yonago Waterbird Sanctuary"
     },
     "ja": {
-     "description": "鳥取県にある音風景。"
+     "description": "コハクチョウが冬を越す中海の水鳥の声。"
     }
    }
   },
@@ -1861,22 +1920,23 @@
    "address": "鳥取県三朝町",
    "lat": 35.405348,
    "lng": 133.964789,
-   "description": "位於鳥取縣的聲音風景。",
+   "description": "三朝溫泉旁溪流聲與河鹿蛙的清鳴。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的聲音風景。"
+     "description": "三朝溫泉旁溪流聲與河鹿蛙的清鳴。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的声音风景。"
+     "description": "三朝温泉旁溪流声与河鹿蛙的清鸣。"
     },
     "en": {
-     "description": "A soundscape in Tottori Prefecture."
+     "description": "A hot-spring river murmuring with the song of kajika frogs.",
+     "name": "Mitoku River and Kajika Frogs"
     },
     "ja": {
-     "description": "鳥取県にある音風景。"
+     "description": "三朝温泉を流れる川のせせらぎとカジカガエルの声。"
     }
    }
   },
@@ -1887,22 +1947,23 @@
    "address": "鳥取県鳥取市",
    "lat": 35.49439,
    "lng": 134.22161,
-   "description": "位於鳥取縣的聲音風景。",
+   "description": "書畫用紙產地因州，抄紙時的水聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的聲音風景。"
+     "description": "書畫用紙產地因州，抄紙時的水聲。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的声音风景。"
+     "description": "书画用纸产地因州，抄纸时的水声。"
     },
     "en": {
-     "description": "A soundscape in Tottori Prefecture."
+     "description": "The splash of papermakers at work in the home of Inshu washi.",
+     "name": "Inshu Washi Papermaking"
     },
     "ja": {
-     "description": "鳥取県にある音風景。"
+     "description": "書画用紙の産地に響く、紙をすく水の音。"
     }
    }
   },
@@ -1913,22 +1974,23 @@
    "address": "島根県大田市",
    "lat": 35.1325,
    "lng": 132.39,
-   "description": "位於島根縣的聲音風景。",
+   "description": "傳說因悼念公主而作琴鳴的沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E3%83%B6%E6%B5%9C",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的聲音風景。"
+     "description": "傳說因悼念公主而作琴鳴的沙灘。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的声音风景。"
+     "description": "传说因悼念公主而作琴鸣的沙滩。"
     },
     "en": {
-     "description": "A soundscape in Shimane Prefecture."
+     "description": "Sands said to sing like a koto in memory of a lost princess.",
+     "name": "Singing Sands of Kotogahama"
     },
     "ja": {
-     "description": "島根県にある音風景。"
+     "description": "亡くなった姫をしのび、琴のように鳴くと伝わる砂浜。"
     }
    }
   },
@@ -1939,22 +2001,23 @@
    "address": "島根県津和野町、山口県山口市",
    "lat": 34.541908,
    "lng": 131.835397,
-   "description": "位於島根縣、山口縣的聲音風景。",
+   "description": "1979年起奔馳山口線的蒸汽火車汽笛。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣、山口縣的聲音風景。"
+     "description": "1979年起奔馳山口線的蒸汽火車汽笛。"
     },
     "zh-Hans": {
-     "description": "位于岛根县、山口县的声音风景。"
+     "description": "1979年起奔驰山口线的蒸汽火车汽笛。"
     },
     "en": {
-     "description": "A soundscape in Shimane and Yamaguchi Prefectures."
+     "description": "The whistle of the steam train that has run the Yamaguchi Line since 1979.",
+     "name": "Yamaguchi Line Steam Train"
     },
     "ja": {
-     "description": "島根県・山口県にある音風景。"
+     "description": "1979年に走り始めたSLやまぐち号の汽笛。"
     }
    }
   },
@@ -1965,22 +2028,23 @@
    "address": "岡山県真庭市",
    "lat": 34.970406,
    "lng": 133.624144,
-   "description": "位於岡山縣的聲音風景。",
+   "description": "鐘乳洞湧出的水流與水車之聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B4%9E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的聲音風景。"
+     "description": "鐘乳洞湧出的水流與水車之聲。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的声音风景。"
+     "description": "钟乳洞涌出的水流与水车之声。"
     },
     "en": {
-     "description": "A soundscape in Okayama Prefecture."
+     "description": "Water flowing from a limestone cave and turning a mill wheel.",
+     "name": "Suwa Cave, Bitchu River and Water Wheel"
     },
     "ja": {
-     "description": "岡山県にある音風景。"
+     "description": "鍾乳洞から流れ出る水と、水車の音。"
     }
    }
   },
@@ -1991,22 +2055,23 @@
    "address": "岡山県新庄村",
    "lat": 35.17953,
    "lng": 133.56794,
-   "description": "位於岡山縣的聲音風景。",
+   "description": "出雲街道宿場，屋前水渠潺潺。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的聲音風景。"
+     "description": "出雲街道宿場，屋前水渠潺潺。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的声音风景。"
+     "description": "出云街道宿场，屋前水渠潺潺。"
     },
     "en": {
-     "description": "A soundscape in Okayama Prefecture."
+     "description": "Little streams running past the houses of an old post town.",
+     "name": "Streams of Shinjo-juku"
     },
     "ja": {
-     "description": "岡山県にある音風景。"
+     "description": "出雲街道の宿場の、家々の前を流れる小川の音。"
     }
    }
   },
@@ -2017,22 +2082,23 @@
    "address": "広島県広島市",
    "lat": 34.3914,
    "lng": 132.4519,
-   "description": "位於廣島縣的聲音風景。",
+   "description": "8月6日和平紀念儀式上敲響的鐘聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的聲音風景。"
+     "description": "8月6日和平紀念儀式上敲響的鐘聲。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的声音风景。"
+     "description": "8月6日和平纪念仪式上敲响的钟声。"
     },
     "en": {
-     "description": "A soundscape in Hiroshima Prefecture."
+     "description": "The bell rung each August 6 for the victims of the atomic bomb.",
+     "name": "Hiroshima Peace Bell"
     },
     "ja": {
-     "description": "広島県にある音風景。"
+     "description": "8月6日の平和記念式典で鳴らされる鐘。"
     }
    }
   },
@@ -2043,23 +2109,23 @@
    "address": "広島県尾道市",
    "lat": 34.410925,
    "lng": 133.198783,
-   "description": "位於廣島縣的聲音風景。",
+   "description": "俯瞰尾道水道的朱紅鐘樓「驚音樓」之鐘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_%28%E5%B0%BE%E9%81%93%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Senkō Temple",
-     "description": "A soundscape in Hiroshima Prefecture."
+     "description": "A bell in a vermilion tower above the Onomichi Channel."
     },
     "zh-Hant": {
-     "description": "位於廣島縣的聲音風景。"
+     "description": "俯瞰尾道水道的朱紅鐘樓「驚音樓」之鐘。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的声音风景。"
+     "description": "俯瞰尾道水道的朱红钟楼「惊音楼」之钟。"
     },
     "ja": {
-     "description": "広島県にある音風景。"
+     "description": "尾道水道を見下ろす朱塗りの鐘楼の鐘。"
     }
    }
   },
@@ -2070,23 +2136,23 @@
    "address": "山口県下関市、福岡県北九州市",
    "lat": 33.946944,
    "lng": 130.946667,
-   "description": "位於山口縣、福岡縣的聲音風景。",
+   "description": "本州與九州之間，急流潮聲與往來船笛。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%96%80%E6%B5%B7%E5%B3%A1",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kanmon Straits",
-     "description": "A soundscape in Yamaguchi and Fukuoka Prefectures."
+     "description": "Racing tides and ships' horns in the strait between Honshu and Kyushu."
     },
     "zh-Hant": {
-     "description": "位於山口縣、福岡縣的聲音風景。"
+     "description": "本州與九州之間，急流潮聲與往來船笛。"
     },
     "zh-Hans": {
-     "description": "位于山口县、福冈县的声音风景。"
+     "description": "本州与九州之间，急流潮声与往来船笛。"
     },
     "ja": {
-     "description": "山口県・福岡県にある音風景。"
+     "description": "本州と九州の間の、速い潮と行き交う船の汽笛。"
     }
    }
   },
@@ -2097,23 +2163,23 @@
    "address": "徳島県鳴門市",
    "lat": 34.238333,
    "lng": 134.651389,
-   "description": "位於德島縣的聲音風景。",
+   "description": "大潮時直徑可達30公尺的世界級漩渦轟鳴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E3%81%AE%E6%B8%A6%E6%BD%AE",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Naruto whirlpools",
-     "description": "A soundscape in Tokushima Prefecture."
+     "description": "The roar of tidal whirlpools said to reach 30 m across."
     },
     "zh-Hant": {
-     "description": "位於德島縣的聲音風景。"
+     "description": "大潮時直徑可達30公尺的世界級漩渦轟鳴。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的声音风景。"
+     "description": "大潮时直径可达30公尺的世界级漩涡轰鸣。"
     },
     "ja": {
-     "description": "徳島県にある音風景。"
+     "description": "大潮には直径30mにも達するという渦のとどろき。"
     }
    }
   },
@@ -2124,22 +2190,23 @@
    "address": "徳島県徳島市他",
    "lat": 34.07028,
    "lng": 134.55494,
-   "description": "位於德島縣的聲音風景。",
+   "description": "三味線、鉦、太鼓與笛的二拍子響徹夏夜。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的聲音風景。"
+     "description": "三味線、鉦、太鼓與笛的二拍子響徹夏夜。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的声音风景。"
+     "description": "三味线、钲、太鼓与笛的二拍子响彻夏夜。"
     },
     "en": {
-     "description": "A soundscape in Tokushima Prefecture."
+     "description": "Shamisen, gongs, drums and flutes in the swinging beat of summer.",
+     "name": "Awa Odori"
     },
     "ja": {
-     "description": "徳島県にある音風景。"
+     "description": "三味線、鉦、太鼓、笛の2拍子が夏の夜に響く。"
     }
    }
   },
@@ -2150,23 +2217,23 @@
    "address": "香川県さぬき市",
    "lat": 34.191417,
    "lng": 134.20675,
-   "description": "位於香川縣的聲音風景。",
+   "description": "四國遍路結願寺的鐘聲與巡禮者的鈴聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%AA%AA%E5%AF%BA",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōkubo-ji Temple",
-     "description": "A soundscape in Kagawa Prefecture."
+     "description": "The bells of pilgrims reaching the last of Shikoku's 88 temples."
     },
     "zh-Hant": {
-     "description": "位於香川縣的聲音風景。"
+     "description": "四國遍路結願寺的鐘聲與巡禮者的鈴聲。"
     },
     "zh-Hans": {
-     "description": "位于香川县的声音风景。"
+     "description": "四国遍路结愿寺的钟声与巡礼者的铃声。"
     },
     "ja": {
-     "description": "香川県にある音風景。"
+     "description": "四国八十八か所の結願の寺に響く鐘とお遍路の鈴。"
     }
    }
   },
@@ -2177,23 +2244,23 @@
    "address": "香川県まんのう町",
    "lat": 34.163056,
    "lng": 133.872222,
-   "description": "位於香川縣的聲音風景。",
+   "description": "日本最大灌溉蓄水池，插秧前開閘放水之聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E6%BF%83%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mannō Lake",
-     "description": "A soundscape in Kagawa Prefecture."
+     "description": "Water released from Japan's largest irrigation pond for rice planting."
     },
     "zh-Hant": {
-     "description": "位於香川縣的聲音風景。"
+     "description": "日本最大灌溉蓄水池，插秧前開閘放水之聲。"
     },
     "zh-Hans": {
-     "description": "位于香川县的声音风景。"
+     "description": "日本最大灌溉蓄水池，插秧前开闸放水之声。"
     },
     "ja": {
-     "description": "香川県にある音風景。"
+     "description": "日本最大の農業用ため池で、田植えを前に水を放つ音。"
     }
    }
   },
@@ -2204,23 +2271,23 @@
    "address": "愛媛県松山市",
    "lat": 33.851944,
    "lng": 132.786389,
-   "description": "位於愛媛縣的聲音風景。",
+   "description": "道後溫泉本館振鷺閣，清晨六時起一日三次的太鼓。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Dōgo Onsen",
-     "description": "A soundscape in Ehime Prefecture."
+     "description": "A drum beaten three times a day, from 6 a.m., atop the old bathhouse."
     },
     "zh-Hant": {
-     "description": "位於愛媛縣的聲音風景。"
+     "description": "道後溫泉本館振鷺閣，清晨六時起一日三次的太鼓。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的声音风景。"
+     "description": "道后温泉本馆振鹭阁，清晨六时起一日三次的太鼓。"
     },
     "ja": {
-     "description": "愛媛県にある音風景。"
+     "description": "本館の振鷺閣で、朝6時から一日3回打たれる太鼓。"
     }
    }
   },
@@ -2231,22 +2298,23 @@
    "address": "高知県室戸市",
    "lat": 33.251478,
    "lng": 134.180264,
-   "description": "位於高知縣的聲音風景。",
+   "description": "弘法大師修行的海蝕洞中迴盪的浪濤聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%8E%A8%E4%BA%BA%E7%AA%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的聲音風景。"
+     "description": "弘法大師修行的海蝕洞中迴盪的浪濤聲。"
     },
     "zh-Hans": {
-     "description": "位于高知县的声音风景。"
+     "description": "弘法大师修行的海蚀洞中回荡的浪涛声。"
     },
     "en": {
-     "description": "A soundscape in Kochi Prefecture."
+     "description": "Waves echoing in the sea cave where Kobo Daishi is said to have trained.",
+     "name": "Waves of Mikurodo Cave, Cape Muroto"
     },
     "ja": {
-     "description": "高知県にある音風景。"
+     "description": "弘法大師が修行したと伝わる海食洞に響く波音。"
     }
    }
   },
@@ -2257,22 +2325,23 @@
    "address": "福岡県福岡市",
    "lat": 33.59014,
    "lng": 130.40172,
-   "description": "位於福岡縣的聲音風景。",
+   "description": "7月15日破曉前，抬山笠的男人們疾奔的吆喝聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的聲音風景。"
+     "description": "7月15日破曉前，抬山笠的男人們疾奔的吆喝聲。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的声音风景。"
+     "description": "7月15日破晓前，抬山笠的男人们疾奔的吆喝声。"
     },
     "en": {
-     "description": "A soundscape in Fukuoka Prefecture."
+     "description": "Shouts of men racing great floats through Hakata before dawn.",
+     "name": "Hakata Gion Yamakasa"
     },
     "ja": {
-     "description": "福岡県にある音風景。"
+     "description": "7月15日の未明、男たちが山笠をかついで駆ける掛け声。"
     }
    }
   },
@@ -2283,23 +2352,23 @@
    "address": "福岡県太宰府市",
    "lat": 33.515,
    "lng": 130.521389,
-   "description": "位於福岡縣的聲音風景。",
+   "description": "日本最古老級的國寶梵鐘之聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E4%B8%96%E9%9F%B3%E5%AF%BA",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kanzeon-ji Temple",
-     "description": "A soundscape in Fukuoka Prefecture."
+     "description": "One of the oldest temple bells in Japan, a National Treasure."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的聲音風景。"
+     "description": "日本最古老級的國寶梵鐘之聲。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的声音风景。"
+     "description": "日本最古老级的国宝梵钟之声。"
     },
     "ja": {
-     "description": "福岡県にある音風景。"
+     "description": "日本最古級とされる国宝の梵鐘の音。"
     }
    }
   },
@@ -2310,23 +2379,23 @@
    "address": "佐賀県唐津市",
    "lat": 33.445171,
    "lng": 129.967404,
-   "description": "位於佐賀縣的聲音風景。",
+   "description": "伴隨巨大曳山的笛、鼓、鐘囃子。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B4%A5%E3%81%8F%E3%82%93%E3%81%A1",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Karatsu Kunchi",
-     "description": "A soundscape in Saga Prefecture."
+     "description": "Flutes, drums and shouts around giant lacquered floats."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的聲音風景。"
+     "description": "伴隨巨大曳山的笛、鼓、鐘囃子。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的声音风景。"
+     "description": "伴随巨大曳山的笛、鼓、钟𠱞子。"
     },
     "ja": {
-     "description": "佐賀県にある音風景。"
+     "description": "巨大な曳山をはやす、笛・太鼓・鐘と「エンヤ」の声。"
     }
    }
   },
@@ -2337,22 +2406,23 @@
    "address": "佐賀県伊万里市",
    "lat": 33.26475,
    "lng": 129.88081,
-   "description": "位於佐賀縣的聲音風景。",
+   "description": "瓷器之鄉傳來的清脆聲響。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的聲音風景。"
+     "description": "瓷器之鄉傳來的清脆聲響。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的声音风景。"
+     "description": "瓷器之乡传来的清脆声响。"
     },
     "en": {
-     "description": "A soundscape in Saga Prefecture."
+     "description": "The clear ring of porcelain in a town of potters.",
+     "name": "Porcelain Sounds of Imari"
     },
     "ja": {
-     "description": "佐賀県にある音風景。"
+     "description": "焼き物の里に響く、磁器の澄んだ音。"
     }
    }
   },
@@ -2363,23 +2433,23 @@
    "address": "長崎県長崎市",
    "lat": 32.767389,
    "lng": 129.868722,
-   "description": "位於長崎縣的聲音風景。",
+   "description": "遭原爆焚燒後重生的兩株楠樹，枝葉隨風作響。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%8E%8B%E7%A5%9E%E7%A4%BE_%28%E9%95%B7%E5%B4%8E%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sannō Shrine",
-     "description": "A soundscape in Nagasaki Prefecture."
+     "description": "Leaves of two camphor trees that revived after the atomic bomb."
     },
     "zh-Hant": {
-     "description": "位於長崎縣的聲音風景。"
+     "description": "遭原爆焚燒後重生的兩株楠樹，枝葉隨風作響。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的声音风景。"
+     "description": "遭原爆焚烧后重生的两株楠树，枝叶随风作响。"
     },
     "ja": {
-     "description": "長崎県にある音風景。"
+     "description": "原爆で焼かれながらよみがえった2本のクスノキの葉音。"
     }
    }
   },
@@ -2390,22 +2460,23 @@
    "address": "熊本県山都町",
    "lat": 32.681444,
    "lng": 130.991639,
-   "description": "位於熊本縣的聲音風景。",
+   "description": "石拱橋中央向兩側噴水、每次約15分鐘的放水聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%80%9A%E6%BD%A4%E6%A9%8B",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的聲音風景。"
+     "description": "石拱橋中央向兩側噴水、每次約15分鐘的放水聲。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的声音风景。"
+     "description": "石拱桥中央向两侧喷水、每次约15分钟的放水声。"
     },
     "en": {
-     "description": "A soundscape in Kumamoto Prefecture."
+     "description": "Water bursting from both sides of a great stone aqueduct.",
+     "name": "Water Release of Tsujunkyo Bridge"
     },
     "ja": {
-     "description": "熊本県にある音風景。"
+     "description": "石橋の中央から両側へ放たれる水の音。"
     }
    }
   },
@@ -2416,22 +2487,23 @@
    "address": "熊本県天草市",
    "lat": 32.45867,
    "lng": 130.193,
-   "description": "位於熊本縣的聲音風景。",
+   "description": "天草通詞島海域，野生海豚的呼吸與跳躍聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的聲音風景。"
+     "description": "天草通詞島海域，野生海豚的呼吸與跳躍聲。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的声音风景。"
+     "description": "天草通词岛海域，野生海豚的呼吸与跳跃声。"
     },
     "en": {
-     "description": "A soundscape in Kumamoto Prefecture."
+     "description": "Wild dolphins breathing and splashing off Amakusa.",
+     "name": "Dolphins of Itsuwa"
     },
     "ja": {
-     "description": "熊本県にある音風景。"
+     "description": "通詞島の沖に暮らす野生のイルカの声と水音。"
     }
    }
   },
@@ -2442,22 +2514,23 @@
    "address": "大分県日田市",
    "lat": 33.32131,
    "lng": 130.94114,
-   "description": "位於大分縣的聲音風景。",
+   "description": "以溪水驅動、搗碎陶土的唐臼咚咚聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的聲音風景。"
+     "description": "以溪水驅動、搗碎陶土的唐臼咚咚聲。"
     },
     "zh-Hans": {
-     "description": "位于大分县的声音风景。"
+     "description": "以溪水驱动、捣碎陶土的唐臼咚咚声。"
     },
     "en": {
-     "description": "A soundscape in Oita Prefecture."
+     "description": "Water-powered mortars thudding as they pound clay for Onta pottery.",
+     "name": "Karausu Mortars of Onta Sarayama"
     },
     "ja": {
-     "description": "大分県にある音風景。"
+     "description": "川の水で動き、陶土をつく唐臼の「ギィー、ゴトン」という音。"
     }
    }
   },
@@ -2468,22 +2541,23 @@
    "address": "大分県竹田市",
    "lat": 32.9736,
    "lng": 131.3978,
-   "description": "位於大分縣的聲音風景。",
+   "description": "〈荒城之月〉的靈感之地，城址松林的風聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的聲音風景。"
+     "description": "〈荒城之月〉的靈感之地，城址松林的風聲。"
     },
     "zh-Hans": {
-     "description": "位于大分县的声音风景。"
+     "description": "〈荒城之月〉的灵感之地，城址松林的风声。"
     },
     "en": {
-     "description": "A soundscape in Oita Prefecture."
+     "description": "Wind in the pines of the ruined castle linked to the song Kojo no Tsuki.",
+     "name": "Pine Winds of Oka Castle Ruins"
     },
     "ja": {
-     "description": "大分県にある音風景。"
+     "description": "「荒城の月」ゆかりの城跡に鳴る松風。"
     }
    }
   },
@@ -2494,22 +2568,23 @@
    "address": "宮崎県小林市",
    "lat": 31.99672,
    "lng": 130.97258,
-   "description": "位於宮崎縣的聲音風景。",
+   "description": "溶結凝灰岩峽谷中「櫓之轟」的水聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的聲音風景。"
+     "description": "溶結凝灰岩峽谷中「櫓之轟」的水聲。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的声音风景。"
+     "description": "溶结凝灰岩峡谷中「橹之轰」的水声。"
     },
     "en": {
-     "description": "A soundscape in Miyazaki Prefecture."
+     "description": "Water thundering through a gorge of welded volcanic rock.",
+     "name": "Yagura-no-Todoro, Sannomiya Gorge"
     },
     "ja": {
-     "description": "宮崎県にある音風景。"
+     "description": "溶結凝灰岩の峡谷にとどろく「櫓の轟」の水音。"
     }
    }
   },
@@ -2520,22 +2595,23 @@
    "address": "宮崎県えびの市",
    "lat": 32.04536,
    "lng": 130.81081,
-   "description": "位於宮崎縣的聲音風景。",
+   "description": "秋季雄鹿呼喚雌鹿的鳴聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的聲音風景。"
+     "description": "秋季雄鹿呼喚雌鹿的鳴聲。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的声音风景。"
+     "description": "秋季雄鹿呼唤雌鹿的鸣声。"
     },
     "en": {
-     "description": "A soundscape in Miyazaki Prefecture."
+     "description": "Wild stags calling for mates in the autumn highlands.",
+     "name": "Wild Deer of Ebino Highlands"
     },
     "ja": {
-     "description": "宮崎県にある音風景。"
+     "description": "秋、雄ジカが雌を呼ぶ声。"
     }
    }
   },
@@ -2546,23 +2622,23 @@
    "address": "鹿児島県出水市",
    "lat": 32.101111,
    "lng": 130.273333,
-   "description": "位於鹿兒島縣的聲音風景。",
+   "description": "10月至3月，約一萬隻鶴在此越冬齊鳴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E6%B0%B4%E3%83%84%E3%83%AB%E6%B8%A1%E6%9D%A5%E5%9C%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Izumi crane migration grounds",
-     "description": "A soundscape in Kagoshima Prefecture."
+     "description": "About ten thousand cranes calling through the winter."
     },
     "zh-Hant": {
-     "description": "位於鹿兒島縣的聲音風景。"
+     "description": "10月至3月，約一萬隻鶴在此越冬齊鳴。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的声音风景。"
+     "description": "10月至3月，约一万只鹤在此越冬齐鸣。"
     },
     "ja": {
-     "description": "鹿児島県にある音風景。"
+     "description": "10月から3月、約1万羽のツルが冬を越す。"
     }
    }
   },
@@ -2573,22 +2649,23 @@
    "address": "鹿児島県屋久町",
    "lat": 30.23653,
    "lng": 130.55589,
-   "description": "位於鹿兒島縣的聲音風景。",
+   "description": "屋久島溪流聲與日本唯一現役森林鐵道的車輪聲。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的聲音風景。"
+     "description": "屋久島溪流聲與日本唯一現役森林鐵道的車輪聲。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的声音风景。"
+     "description": "屋久岛溪流声与日本唯一现役森林铁道的车轮声。"
     },
     "en": {
-     "description": "A soundscape in Kagoshima Prefecture."
+     "description": "A Yakushima mountain stream and Japan's last working forest railway.",
+     "name": "Senzu River and Forest Railway, Yakushima"
     },
     "ja": {
-     "description": "鹿児島県にある音風景。"
+     "description": "屋久島の渓流と、今も現役の森林鉄道の音。"
     }
    }
   },
@@ -2599,22 +2676,23 @@
    "address": "沖縄県竹富町",
    "lat": 24.33967,
    "lng": 124.15436,
-   "description": "位於沖繩縣的聲音風景。",
+   "description": "西表島亞熱帶叢林中的生物合唱。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的聲音風景。"
+     "description": "西表島亞熱帶叢林中的生物合唱。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的声音风景。"
+     "description": "西表岛亚热带丛林中的生物合唱。"
     },
     "en": {
-     "description": "A soundscape in Okinawa Prefecture."
+     "description": "The living chorus of Iriomote's subtropical forest.",
+     "name": "Subtropical Forest of the Shiira River"
     },
     "ja": {
-     "description": "沖縄県にある音風景。"
+     "description": "西表島の亜熱帯の森に響く生きものの声。"
     }
    }
   },
@@ -2625,22 +2703,23 @@
    "address": "沖縄県うるま市",
    "lat": 26.37917,
    "lng": 127.85742,
-   "description": "位於沖繩縣的聲音風景。",
+   "description": "盂蘭盆時，擊鼓而舞的沖繩傳統藝能。",
    "source_url": "https://j100s.com/otofuukei.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的聲音風景。"
+     "description": "盂蘭盆時，擊鼓而舞的沖繩傳統藝能。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的声音风景。"
+     "description": "盂兰盆时，击鼓而舞的冲绳传统艺能。"
     },
     "en": {
-     "description": "A soundscape in Okinawa Prefecture."
+     "description": "Okinawa's Bon dancing, driven by drums and song.",
+     "name": "Eisa"
     },
     "ja": {
-     "description": "沖縄県にある音風景。"
+     "description": "お盆に太鼓を打ち鳴らして踊る沖縄の芸能。"
     }
    }
   }

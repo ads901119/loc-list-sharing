@@ -30,22 +30,23 @@
    "address": "北海道赤平市",
    "lat": 43.568388,
    "lng": 142.010779,
-   "description": "位於北海道的灌溉水路。",
+   "description": "滋潤空知平野的農業專用水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E5%B9%B9%E7%B7%9A%E7%94%A8%E6%B0%B4%E8%B7%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的灌溉水路。"
+     "description": "滋潤空知平野的農業專用水路。"
     },
     "zh-Hans": {
-     "description": "位于北海道的灌溉水路。"
+     "description": "滋润空知平野的农业专用水路。"
     },
     "en": {
-     "description": "An irrigation canal in Hokkaido."
+     "description": "A canal built purely for farming that waters the Sorachi Plain.",
+     "name": "Hokkai Trunk Canal"
     },
     "ja": {
-     "description": "北海道にある用水。"
+     "description": "空知平野を潤す農業専用の用水路。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道美瑛町",
    "lat": 43.611944,
    "lng": 142.524167,
-   "description": "位於北海道的灌溉水路。",
+   "description": "由美瑛的聖台水庫供水的灌溉水路，水源壩為土壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E5%8F%B0%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的灌溉水路。"
+     "description": "由美瑛的聖台水庫供水的灌溉水路，水源壩為土壩。"
     },
     "zh-Hans": {
-     "description": "位于北海道的灌溉水路。"
+     "description": "由美瑛的圣台水库供水的灌溉水路，水源坝为土坝。"
     },
     "en": {
-     "description": "An irrigation canal in Hokkaido."
+     "description": "Irrigation fed by the Seidai earth dam in Biei.",
+     "name": "Asahikawa Seidai Canal"
     },
     "ja": {
-     "description": "北海道にある用水。"
+     "description": "美瑛町の聖台ダムを水源とする農業用水。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "北海道江別市",
    "lat": 43.159322,
    "lng": 141.50803,
-   "description": "位於北海道的灌溉水路。",
+   "description": "石狩川下游右岸、自月形町至江別市的農業運河。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E6%B4%A5%E4%B8%AD%E5%A4%AE%E7%AF%A0%E6%B4%A5%E9%81%8B%E6%B2%B3%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的灌溉水路。"
+     "description": "石狩川下游右岸、自月形町至江別市的農業運河。"
     },
     "zh-Hans": {
-     "description": "位于北海道的灌溉水路。"
+     "description": "石狩川下游右岸、自月形町至江别市的农业运河。"
     },
     "en": {
-     "description": "An irrigation canal in Hokkaido."
+     "description": "A farm canal along the lower Ishikari River from Tsukigata to Ebetsu.",
+     "name": "Shinotsu Canal"
     },
     "ja": {
-     "description": "北海道にある用水。"
+     "description": "石狩川下流の右岸、月形町から江別市にかけて流れる農業用の用水路。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "青森県十和田市",
    "lat": 40.634044,
    "lng": 141.256741,
-   "description": "位於青森縣的灌溉水路。",
+   "description": "幕末為開拓三本木原而鑿穿隧道引水的人工河川。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%94%9F%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的灌溉水路。"
+     "description": "幕末為開拓三本木原而鑿穿隧道引水的人工河川。"
     },
     "zh-Hans": {
-     "description": "位于青森县的灌溉水路。"
+     "description": "幕末为开拓三本木原而凿穿隧道引水的人工河川。"
     },
     "en": {
-     "description": "An irrigation canal in Aomori Prefecture."
+     "description": "A man-made river tunnelled in the 1850s to open the Sanbongi plain to farming.",
+     "name": "Inaoi River Canal"
     },
     "ja": {
-     "description": "青森県にある用水。"
+     "description": "幕末に三本木原の開拓のため、穴堰を貫いて引かれた人工の川。"
     }
    }
   },
@@ -134,23 +138,23 @@
    "address": "青森県弘前市",
    "lat": 40.651667,
    "lng": 140.460556,
-   "description": "位於青森縣的灌溉水路。",
+   "description": "由弘前流經津輕平野各町的水路，已登錄世界灌溉設施遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B7%B5%E5%A0%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Tsuchibuchi Seki Dam",
-     "description": "An irrigation canal in Aomori Prefecture."
+     "name": "Dobuchi Canal",
+     "description": "A canal across the Tsugaru Plain, listed as a World Heritage Irrigation Structure."
     },
     "zh-Hant": {
-     "description": "位於青森縣的灌溉水路。"
+     "description": "由弘前流經津輕平野各町的水路，已登錄世界灌溉設施遺產。"
     },
     "zh-Hans": {
-     "description": "位于青森县的灌溉水路。"
+     "description": "由弘前流经津轻平野各町的水路，已登录世界灌溉设施遗产。"
     },
     "ja": {
-     "description": "青森県にある用水。"
+     "description": "弘前市から津軽平野の町々を流れる用水。世界かんがい施設遺産に登録されている。"
     }
    }
   },
@@ -161,22 +165,23 @@
    "address": "青森県五所川原市",
    "lat": 40.808725,
    "lng": 140.450439,
-   "description": "位於青森縣的灌溉水路。",
+   "description": "岩木川右岸、灌溉五所川原一帶農田的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的灌溉水路。"
+     "description": "岩木川右岸、灌溉五所川原一帶農田的水路。"
     },
     "zh-Hans": {
-     "description": "位于青森县的灌溉水路。"
+     "description": "岩木川右岸、灌溉五所川原一带农田的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Aomori Prefecture."
+     "description": "A canal on the right bank of the Iwaki River around Goshogawara.",
+     "name": "Iwaki River Right Bank Canal"
     },
     "ja": {
-     "description": "青森県にある用水。"
+     "description": "岩木川の右岸、五所川原市周辺の田を潤す用水。"
     }
    }
   },
@@ -187,22 +192,23 @@
    "address": "岩手県一関市",
    "lat": 38.951358,
    "lng": 141.020709,
-   "description": "位於岩手縣的灌溉水路。",
+   "description": "相傳由藤原秀衡家臣照井高春開鑿，流經平泉，總長64公里。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E4%BA%95%E5%A0%B0%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的灌溉水路。"
+     "description": "相傳由藤原秀衡家臣照井高春開鑿，流經平泉，總長64公里。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的灌溉水路。"
+     "description": "相传由藤原秀衡家臣照井高春开凿，流经平泉，总长64公里。"
     },
     "en": {
-     "description": "An irrigation canal in Iwate Prefecture."
+     "description": "A 64 km canal system through Hiraizumi, said to have been begun by a retainer of the Fujiwara lords.",
+     "name": "Terui Canal"
     },
     "ja": {
-     "description": "岩手県にある用水。"
+     "description": "藤原秀衡の家臣・照井高春が開いたと伝わる、一関と平泉を流れる総延長64kmの用水。"
     }
    }
   },
@@ -213,22 +219,23 @@
    "address": "岩手県盛岡市",
    "lat": 39.697757,
    "lng": 141.134102,
-   "description": "位於岩手縣的灌溉水路。",
+   "description": "為安定取水，鑿穿雫石川畔岩山而建的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的灌溉水路。"
+     "description": "為安定取水，鑿穿雫石川畔岩山而建的水路。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的灌溉水路。"
+     "description": "为安定取水，凿穿雫石川畔岩山而建的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Iwate Prefecture."
+     "description": "A canal whose intake was cut through a rocky ridge beside the Shizukuishi River.",
+     "name": "Kazuma Anazeki Canal"
     },
     "ja": {
-     "description": "岩手県にある用水。"
+     "description": "暴れ川だった雫石川に突き出た岩山を掘り抜いて取水口とした用水。"
     }
    }
   },
@@ -239,22 +246,23 @@
    "address": "岩手県奥州市",
    "lat": 39.11711,
    "lng": 141.06994,
-   "description": "位於岩手縣的灌溉水路。",
+   "description": "日本最大級沖積扇「膽澤扇狀地」上的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的灌溉水路。"
+     "description": "日本最大級沖積扇「膽澤扇狀地」上的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的灌溉水路。"
+     "description": "日本最大级冲积扇「胆泽扇状地」上的灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Iwate Prefecture."
+     "description": "Canals across the Isawa fan, one of the largest alluvial fans in Japan.",
+     "name": "Isawa Plain Canals"
     },
     "ja": {
-     "description": "岩手県にある用水。"
+     "description": "日本最大級の扇状地、胆沢扇状地に広がる田を潤す用水。"
     }
    }
   },
@@ -265,22 +273,23 @@
    "address": "岩手県北上市",
    "lat": 39.292403,
    "lng": 141.113605,
-   "description": "位於岩手縣的灌溉水路。",
+   "description": "北上市以立花頭首工取水的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的灌溉水路。"
+     "description": "北上市以立花頭首工取水的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的灌溉水路。"
+     "description": "北上市以立花头首工取水的灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Iwate Prefecture."
+     "description": "An irrigation canal in Kitakami, fed from the Tachibana headworks.",
+     "name": "Ozeki Canal and Tachibana Headworks"
     },
     "ja": {
-     "description": "岩手県にある用水。"
+     "description": "北上市の立花頭首工から水を引く用水路。"
     }
    }
   },
@@ -291,22 +300,23 @@
    "address": "岩手県北上市",
    "lat": 39.292403,
    "lng": 141.113605,
-   "description": "位於岩手縣的灌溉水路。",
+   "description": "流經北上市一帶的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的灌溉水路。"
+     "description": "流經北上市一帶的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的灌溉水路。"
+     "description": "流经北上市一带的灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Iwate Prefecture."
+     "description": "An irrigation canal around Kitakami, Iwate.",
+     "name": "Okudera Canal"
     },
     "ja": {
-     "description": "岩手県にある用水。"
+     "description": "北上市周辺を流れる農業用水。"
     }
    }
   },
@@ -314,25 +324,26 @@
    "id": "sosui-012",
    "name": "愛宕堰",
    "prefecture": "宮城県",
-   "address": "宮城県角田市",
-   "lat": 37.999142,
-   "lng": 140.78367,
-   "description": "位於宮城縣的灌溉水路。",
+   "address": "宮城県仙台市",
+   "lat": 38.246992,
+   "lng": 140.883368,
+   "description": "自仙台廣瀨川取水的水堰，七鄉堀與六鄉堀由此流出。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的灌溉水路。"
+     "description": "自仙台廣瀨川取水的水堰，七鄉堀與六鄉堀由此流出。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的灌溉水路。"
+     "description": "自仙台广濑川取水的水堰，七乡堀与六乡堀由此流出。"
     },
     "en": {
-     "description": "An irrigation canal in Miyagi Prefecture."
+     "description": "A weir on the Hirose River in Sendai that feeds the Shichigo and Rokugo canals.",
+     "name": "Atago Weir"
     },
     "ja": {
-     "description": "宮城県にある用水。"
+     "description": "仙台の広瀬川から水を取り入れる堰。七郷堀と六郷堀に農業用水を送る。"
     }
    }
   },
@@ -343,22 +354,23 @@
    "address": "宮城県大崎市",
    "lat": 38.684053,
    "lng": 140.847135,
-   "description": "位於宮城縣的灌溉水路。",
+   "description": "流經大崎市區的人工河川，設有深潭供魚棲息上溯。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%B7%9D_%28%E5%A4%A7%E5%B4%8E%E5%B8%82%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的灌溉水路。"
+     "description": "流經大崎市區的人工河川，設有深潭供魚棲息上溯。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的灌溉水路。"
+     "description": "流经大崎市区的人工河川，设有深潭供鱼栖息上溯。"
     },
     "en": {
-     "description": "An irrigation canal in Miyagi Prefecture."
+     "description": "A man-made river through Osaki, designed with pools so fish can rest.",
+     "name": "Ozeki (Uchi River)"
     },
     "ja": {
-     "description": "宮城県にある用水。"
+     "description": "大崎市の市街を流れる人工の川。魚が休めるよう深みを設けるなど工夫されている。"
     }
    }
   },
@@ -369,22 +381,23 @@
    "address": "秋田県にかほ市",
    "lat": 39.20306,
    "lng": 139.90764,
-   "description": "位於秋田縣的灌溉水路。",
+   "description": "為讓冰冷融雪水升溫而建的日本首座溫水路群，為土木遺產。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的灌溉水路。"
+     "description": "為讓冰冷融雪水升溫而建的日本首座溫水路群，為土木遺產。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的灌溉水路。"
+     "description": "为让冰冷融雪水升温而建的日本首座温水路群，为土木遗产。"
     },
     "en": {
-     "description": "An irrigation canal in Akita Prefecture."
+     "description": "Japan's first warming canals, which take the chill off snowmelt before it reaches the rice.",
+     "name": "Kamigo Warm-Water Canals"
     },
     "ja": {
-     "description": "秋田県にある用水。"
+     "description": "冷たい雪解け水を温めて田に引く、日本初の温水路群。土木学会選奨土木遺産。"
     }
    }
   },
@@ -395,22 +408,23 @@
    "address": "秋田県仙北市",
    "lat": 39.643917,
    "lng": 140.57788,
-   "description": "位於秋田縣的灌溉水路。",
+   "description": "引田澤湖一帶水源，進行綜合開拓而建的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的灌溉水路。"
+     "description": "引田澤湖一帶水源，進行綜合開拓而建的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的灌溉水路。"
+     "description": "引田泽湖一带水源，进行综合开拓而建的灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Akita Prefecture."
+     "description": "A canal built for one of Japan's first integrated land development projects.",
+     "name": "Tazawa Canal"
     },
     "ja": {
-     "description": "秋田県にある用水。"
+     "description": "仙北平野の開拓のために引かれた疏水。三本木原とともに日本初の総合的な開拓事業となった。"
     }
    }
   },
@@ -421,22 +435,23 @@
    "address": "山形県河北町",
    "lat": 38.38062,
    "lng": 140.32331,
-   "description": "位於山形縣的灌溉水路。",
+   "description": "由以清澈聞名的寒河江川引水的二之堰與高松堰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的灌溉水路。"
+     "description": "由以清澈聞名的寒河江川引水的二之堰與高松堰。"
     },
     "zh-Hans": {
-     "description": "位于山形县的灌溉水路。"
+     "description": "由以清澈闻名的寒河江川引水的二之堰与高松堰。"
     },
     "en": {
-     "description": "An irrigation canal in Yamagata Prefecture."
+     "description": "Two canals drawing on the Sagae River, once rated Japan's clearest.",
+     "name": "Sagae River Canals"
     },
     "ja": {
-     "description": "山形県にある用水。"
+     "description": "清流日本一に選ばれたこともある寒河江川から引く、二の堰と高松堰。"
     }
    }
   },
@@ -447,23 +462,23 @@
    "address": "山形県庄内町",
    "lat": 38.789778,
    "lng": 140.020417,
-   "description": "位於山形縣的灌溉水路。",
+   "description": "相傳每日動員7400人、僅4個月挖成約10公里的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%A5%AF%E5%A4%A7%E5%A0%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Kitadate Ozeki.",
-     "description": "An irrigation canal in Yamagata Prefecture."
+     "name": "Kitadate Canal",
+     "description": "Said to have been dug for 10 km in just four months by 7,400 workers a day."
     },
     "zh-Hant": {
-     "description": "位於山形縣的灌溉水路。"
+     "description": "相傳每日動員7400人、僅4個月挖成約10公里的水路。"
     },
     "zh-Hans": {
-     "description": "位于山形县的灌溉水路。"
+     "description": "相传每日动员7400人、仅4个月挖成约10公里的水路。"
     },
     "ja": {
-     "description": "山形県にある用水。"
+     "description": "1日7400人を動員し、わずか4か月で約10kmを完成させたと伝わる用水。"
     }
    }
   },
@@ -474,22 +489,23 @@
    "address": "山形県金山町",
    "lat": 38.886373,
    "lng": 140.329767,
-   "description": "位於山形縣的灌溉水路。",
+   "description": "流經金山町街區的石砌水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的灌溉水路。"
+     "description": "流經金山町街區的石砌水路。"
     },
     "zh-Hans": {
-     "description": "位于山形县的灌溉水路。"
+     "description": "流经金山町街区的石砌水路。"
     },
     "en": {
-     "description": "An irrigation canal in Yamagata Prefecture."
+     "description": "A channel running through the town of Kaneyama.",
+     "name": "Kaneyama Canal"
     },
     "ja": {
-     "description": "山形県にある用水。"
+     "description": "金山町の町なかを流れる水路。"
     }
    }
   },
@@ -500,22 +516,23 @@
    "address": "山形県山形市",
    "lat": 38.242763,
    "lng": 140.3795,
-   "description": "位於山形縣的灌溉水路。",
+   "description": "山形市內五條水堰與其分出水路的總稱，仍流淌於市街。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E4%BA%94%E5%A0%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的灌溉水路。"
+     "description": "山形市內五條水堰與其分出水路的總稱，仍流淌於市街。"
     },
     "zh-Hans": {
-     "description": "位于山形县的灌溉水路。"
+     "description": "山形市内五条水堰与其分出水路的总称，仍流淌于市街。"
     },
     "en": {
-     "description": "An irrigation canal in Yamagata Prefecture."
+     "description": "Five historic channels that still thread through Yamagata City.",
+     "name": "Five Canals of Yamagata"
     },
     "ja": {
-     "description": "山形県にある用水。"
+     "description": "山形市にある五つの堰と、そこから流れる用水の総称。中心街にも流れる。"
     }
    }
   },
@@ -526,23 +543,23 @@
    "address": "福島県郡山市",
    "lat": 37.47007,
    "lng": 140.29611,
-   "description": "位於福島縣的灌溉水路。",
+   "description": "引豬苗代湖水灌溉郡山一帶，為日本三大疏水之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%A9%8D%E7%96%8F%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Asaka Canal",
-     "description": "An irrigation canal in Fukushima Prefecture."
+     "description": "One of Japan's three great canals, carrying Lake Inawashiro's water to Koriyama."
     },
     "zh-Hant": {
-     "description": "位於福島縣的灌溉水路。"
+     "description": "引豬苗代湖水灌溉郡山一帶，為日本三大疏水之一。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的灌溉水路。"
+     "description": "引猪苗代湖水灌溉郡山一带，为日本三大疏水之一。"
     },
     "ja": {
-     "description": "福島県にある用水。"
+     "description": "猪苗代湖の水を郡山一帯の安積原野へ引く、日本三大疏水の一つ。"
     }
    }
   },
@@ -553,22 +570,23 @@
    "address": "福島県会津若松市",
    "lat": 37.498665,
    "lng": 139.922182,
-   "description": "位於福島縣的灌溉水路。",
+   "description": "由阿賀川（大川）引水、灌溉會津盆地的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的灌溉水路。"
+     "description": "由阿賀川（大川）引水、灌溉會津盆地的水路。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的灌溉水路。"
+     "description": "由阿贺川（大川）引水、灌溉会津盆地的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Fukushima Prefecture."
+     "description": "A canal irrigating the rice fields of the Aizu basin.",
+     "name": "Aizu Okawa Canal"
     },
     "ja": {
-     "description": "福島県にある用水。"
+     "description": "会津盆地の田を潤す用水。"
     }
    }
   },
@@ -579,22 +597,23 @@
    "address": "茨城県水戸市",
    "lat": 36.32036,
    "lng": 140.560627,
-   "description": "位於茨城縣的灌溉水路。",
+   "description": "流經水戶市區、連接櫻川與涸沼川的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%A0%80_%28%E8%8C%A8%E5%9F%8E%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的灌溉水路。"
+     "description": "流經水戶市區、連接櫻川與涸沼川的水路。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的灌溉水路。"
+     "description": "流经水户市区、连接樱川与涸沼川的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Ibaraki Prefecture."
+     "description": "A canal through Mito linking the Sakura and Hinuma rivers.",
+     "name": "Bizenbori Canal"
     },
     "ja": {
-     "description": "茨城県にある用水。"
+     "description": "水戸市を流れ、桜川と涸沼川を結ぶ用水路。"
     }
    }
   },
@@ -605,23 +624,23 @@
    "address": "茨城県つくばみらい市",
    "lat": 36.042778,
    "lng": 140.026667,
-   "description": "位於茨城縣的灌溉水路。",
+   "description": "關東三大堰之一，堤上約1.8公里有550株櫻花。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%A0%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Fukuoka Dam",
-     "description": "An irrigation canal in Ibaraki Prefecture."
+     "name": "Fukuoka Weir",
+     "description": "One of the three great weirs of Kanto, with about 550 cherry trees along 1.8 km."
     },
     "zh-Hant": {
-     "description": "位於茨城縣的灌溉水路。"
+     "description": "關東三大堰之一，堤上約1.8公里有550株櫻花。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的灌溉水路。"
+     "description": "关东三大堰之一，堤上约1.8公里有550株樱花。"
     },
     "ja": {
-     "description": "茨城県にある用水。"
+     "description": "関東三大堰の一つ。堤の約1.8kmに550本ほどの桜が並ぶ。"
     }
    }
   },
@@ -632,22 +651,23 @@
    "address": "栃木県那須塩原市",
    "lat": 37.03827,
    "lng": 139.986645,
-   "description": "位於栃木縣的灌溉水路。",
+   "description": "日本三大疏水之一，舊取水設施為國家重要文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E7%96%8F%E6%B0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的灌溉水路。"
+     "description": "日本三大疏水之一，舊取水設施為國家重要文化財。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的灌溉水路。"
+     "description": "日本三大疏水之一，旧取水设施为国家重要文化财。"
     },
     "en": {
-     "description": "An irrigation canal in Tochigi Prefecture."
+     "description": "One of Japan's three great canals; its old intake is an Important Cultural Property.",
+     "name": "Nasunogahara Canal (Nasu Canal)"
     },
     "ja": {
-     "description": "栃木県にある用水。"
+     "description": "日本三大疏水の一つ。旧取水施設は国の重要文化財。"
     }
    }
   },
@@ -658,22 +678,22 @@
    "address": "栃木県市貝町",
    "lat": 36.57414,
    "lng": 140.108346,
-   "description": "位於栃木縣的灌溉水路。",
+   "description": "五行川田園中樹木環繞的湧泉地，小魚群游。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的灌溉水路。"
+     "description": "五行川田園中樹木環繞的湧泉地，小魚群游。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的灌溉水路。"
+     "description": "五行川田园中树木环绕的涌泉地，小鱼群游。"
     },
     "en": {
-     "description": "An irrigation canal in Tochigi Prefecture."
+     "description": "A tree-shaded spring among the rice fields of the Gogyo River."
     },
     "ja": {
-     "description": "栃木県にある用水。"
+     "description": "五行川の田園に残る湧水地。木立に包まれた水に小魚が泳ぐ。"
     }
    }
   },
@@ -684,22 +704,23 @@
    "address": "群馬県",
    "lat": 36.6852,
    "lng": 139.3535,
-   "description": "位於群馬縣的灌溉水路。",
+   "description": "由渡良瀨川引水、灌溉群馬與栃木農田的水路群。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%89%AF%E7%80%AC%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的灌溉水路。"
+     "description": "由渡良瀨川引水、灌溉群馬與栃木農田的水路群。"
     },
     "zh-Hans": {
-     "description": "位于群马县的灌溉水路。"
+     "description": "由渡良濑川引水、灌溉群马与栃木农田的水路群。"
     },
     "en": {
-     "description": "An irrigation canal in Gunma Prefecture."
+     "description": "Canals drawn from the Watarase River for the farms along its course.",
+     "name": "Watarase River Canals"
     },
     "ja": {
-     "description": "群馬県にある用水。"
+     "description": "渡良瀬川から引かれ、流域の田を潤す用水群。"
     }
    }
   },
@@ -710,22 +731,23 @@
    "address": "群馬県伊勢崎市",
    "lat": 36.2525,
    "lng": 139.26468,
-   "description": "位於群馬縣的灌溉水路。",
+   "description": "流經前橋市街與伊勢崎的廣瀨川，兼作灌溉水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的灌溉水路。"
+     "description": "流經前橋市街與伊勢崎的廣瀨川，兼作灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于群马县的灌溉水路。"
+     "description": "流经前桥市街与伊势崎的广濑川，兼作灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Gunma Prefecture."
+     "description": "A river through Maebashi and Isesaki that also serves as an irrigation canal.",
+     "name": "Hirose Canal"
     },
     "ja": {
-     "description": "群馬県にある用水。"
+     "description": "前橋市や伊勢崎市を流れる利根川水系の川を利用した用水。"
     }
    }
   },
@@ -736,22 +758,23 @@
    "address": "群馬県甘楽町",
    "lat": 36.23075,
    "lng": 138.913944,
-   "description": "位於群馬縣的灌溉水路。",
+   "description": "流經城下町小幡的水渠，由雄川取水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%84%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的灌溉水路。"
+     "description": "流經城下町小幡的水渠，由雄川取水。"
     },
     "zh-Hans": {
-     "description": "位于群马县的灌溉水路。"
+     "description": "流经城下町小幡的水渠，由雄川取水。"
     },
     "en": {
-     "description": "An irrigation canal in Gunma Prefecture."
+     "description": "A canal drawn from the Ogawa River through the castle town of Obata.",
+     "name": "Ogawa Canal"
     },
     "ja": {
-     "description": "群馬県にある用水。"
+     "description": "雄川から取水し、城下町小幡を流れる用水。"
     }
    }
   },
@@ -762,23 +785,23 @@
    "address": "群馬県高崎市",
    "lat": 36.357116,
    "lng": 138.946963,
-   "description": "位於群馬縣的灌溉水路。",
+   "description": "供應高崎市中部農業用水的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%A0%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Naganozeki canal",
-     "description": "An irrigation canal in Gunma Prefecture."
+     "name": "Nagano Canal",
+     "description": "A canal supplying farms in central Takasaki."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的灌溉水路。"
+     "description": "供應高崎市中部農業用水的水路。"
     },
     "zh-Hans": {
-     "description": "位于群马县的灌溉水路。"
+     "description": "供应高崎市中部农业用水的水路。"
     },
     "ja": {
-     "description": "群馬県にある用水。"
+     "description": "高崎市中部に農業用水を届ける用水路。"
     }
    }
   },
@@ -789,22 +812,23 @@
    "address": "群馬県渋川市",
    "lat": 36.53444,
    "lng": 139.03522,
-   "description": "位於群馬縣的灌溉水路。",
+   "description": "引利根川水，灌溉赤城山南麓與榛名山東麓。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的灌溉水路。"
+     "description": "引利根川水，灌溉赤城山南麓與榛名山東麓。"
     },
     "zh-Hans": {
-     "description": "位于群马县的灌溉水路。"
+     "description": "引利根川水，灌溉赤城山南麓与榛名山东麓。"
     },
     "en": {
-     "description": "An irrigation canal in Gunma Prefecture."
+     "description": "A canal carrying Tone River water to the slopes of Mt. Akagi and Mt. Haruna.",
+     "name": "Gunma Canal"
     },
     "ja": {
-     "description": "群馬県にある用水。"
+     "description": "利根川の水を赤城山の南麓と榛名山の東麓へ引く用水路。"
     }
    }
   },
@@ -815,23 +839,23 @@
    "address": "埼玉県行田市",
    "lat": 36.181874,
    "lng": 139.472943,
-   "description": "位於埼玉縣的灌溉水路。",
+   "description": "灌溉埼玉至東京的水路，日本三大農業用水之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Minuma Substitute Irrigation Canal",
-     "description": "An irrigation canal in Saitama Prefecture."
+     "name": "Minuma-dai Canal",
+     "description": "One of Japan's three great farm canals, serving Saitama and Tokyo."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的灌溉水路。"
+     "description": "灌溉埼玉至東京的水路，日本三大農業用水之一。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的灌溉水路。"
+     "description": "灌溉埼玉至东京的水路，日本三大农业用水之一。"
     },
     "ja": {
-     "description": "埼玉県にある用水。"
+     "description": "埼玉と東京を潤してきた、日本三大農業用水の一つ。"
     }
    }
   },
@@ -842,23 +866,23 @@
    "address": "埼玉県",
    "lat": 35.769278,
    "lng": 139.845042,
-   "description": "位於埼玉縣的灌溉水路。",
+   "description": "流經埼玉東部與東京東部，日本三大農業用水之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E7%94%A8%E6%B0%B4%E8%B7%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kasai Canal",
-     "description": "An irrigation canal in Saitama Prefecture."
+     "description": "One of Japan's three great farm canals, in eastern Saitama and Tokyo."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的灌溉水路。"
+     "description": "流經埼玉東部與東京東部，日本三大農業用水之一。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的灌溉水路。"
+     "description": "流经埼玉东部与东京东部，日本三大农业用水之一。"
     },
     "ja": {
-     "description": "埼玉県にある用水。"
+     "description": "埼玉県東部と東京都東部を流れる、日本三大農業用水の一つ。"
     }
    }
   },
@@ -869,23 +893,23 @@
    "address": "埼玉県熊谷市",
    "lat": 36.20179,
    "lng": 139.40463,
-   "description": "位於埼玉縣的灌溉水路。",
+   "description": "埼玉縣最古老的農業水路，全長約23公里。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E6%B8%A0%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Bizenkyo Canal",
-     "description": "An irrigation canal in Saitama Prefecture."
+     "description": "The oldest farm canal in Saitama, about 23 km long."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的灌溉水路。"
+     "description": "埼玉縣最古老的農業水路，全長約23公里。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的灌溉水路。"
+     "description": "埼玉县最古老的农业水路，全长约23公里。"
     },
     "ja": {
-     "description": "埼玉県にある用水。"
+     "description": "埼玉県最古の農業用水路。総延長は約23km。"
     }
    }
   },
@@ -896,23 +920,23 @@
    "address": "千葉県佐倉市",
    "lat": 35.747222,
    "lng": 140.191667,
-   "description": "位於千葉縣的灌溉水路。",
+   "description": "利根川下游南岸的湖沼，為周邊農田水源。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E6%97%9B%E6%B2%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Inba",
-     "description": "An irrigation canal in Chiba Prefecture."
+     "description": "A marsh lake south of the lower Tone River that supplies the farms around it."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的灌溉水路。"
+     "description": "利根川下游南岸的湖沼，為周邊農田水源。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的灌溉水路。"
+     "description": "利根川下游南岸的湖沼，为周边农田水源。"
     },
     "ja": {
-     "description": "千葉県にある用水。"
+     "description": "利根川下流の南岸にある湖沼。周辺の田を潤す。"
     }
    }
   },
@@ -923,22 +947,23 @@
    "address": "千葉県東庄町",
    "lat": 35.806182,
    "lng": 140.670594,
-   "description": "位於千葉縣的灌溉水路。",
+   "description": "將利根川水引至九十九里平野北部的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的灌溉水路。"
+     "description": "將利根川水引至九十九里平野北部的水路。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的灌溉水路。"
+     "description": "将利根川水引至九十九里平野北部的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Chiba Prefecture."
+     "description": "A canal sending Tone River water to the northern Kujukuri Plain.",
+     "name": "Otone Canal"
     },
     "ja": {
-     "description": "千葉県にある用水。"
+     "description": "利根川の水を九十九里平野の北部へ送る用水路。"
     }
    }
   },
@@ -949,23 +974,23 @@
    "address": "千葉県香取市",
    "lat": 35.906773,
    "lng": 140.489353,
-   "description": "位於千葉縣的灌溉水路。",
+   "description": "將利根川水引至九十九里平野南部的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E7%B7%8F%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Ryoso Aqueduct",
-     "description": "An irrigation canal in Chiba Prefecture."
+     "name": "Ryoso Canal",
+     "description": "A canal sending Tone River water to the southern Kujukuri Plain."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的灌溉水路。"
+     "description": "將利根川水引至九十九里平野南部的水路。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的灌溉水路。"
+     "description": "将利根川水引至九十九里平野南部的水路。"
     },
     "ja": {
-     "description": "千葉県にある用水。"
+     "description": "利根川の水を九十九里平野の南部へ送る用水路。"
     }
    }
   },
@@ -976,23 +1001,23 @@
    "address": "東京都調布市",
    "lat": 35.63637,
    "lng": 139.5542,
-   "description": "位於東京都的灌溉水路。",
+   "description": "由多摩川引水，流經國立、府中與調布的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Fuchū Yōsui",
-     "description": "An irrigation canal in Tokyo."
+     "name": "Fuchu Canal",
+     "description": "A canal from the Tama River through Kunitachi, Fuchu and Chofu."
     },
     "zh-Hant": {
-     "description": "位於東京都的灌溉水路。"
+     "description": "由多摩川引水，流經國立、府中與調布的水路。"
     },
     "zh-Hans": {
-     "description": "位于东京都的灌溉水路。"
+     "description": "由多摩川引水，流经国立、府中与调布的水路。"
     },
     "ja": {
-     "description": "東京都にある用水。"
+     "description": "多摩川から取水し、国立市・府中市・調布市を流れる用水路。"
     }
    }
   },
@@ -1003,22 +1028,23 @@
    "address": "神奈川県小田原市",
    "lat": 35.272973,
    "lng": 139.165551,
-   "description": "位於神奈川縣的灌溉水路。",
+   "description": "由箱根早川取水、流至小田原荻窪，全長約10.3公里。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的灌溉水路。"
+     "description": "由箱根早川取水、流至小田原荻窪，全長約10.3公里。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的灌溉水路。"
+     "description": "由箱根早川取水、流至小田原荻洼，全长约10.3公里。"
     },
     "en": {
-     "description": "An irrigation canal in Kanagawa Prefecture."
+     "description": "A 10.3 km canal from the Haya River in Hakone to Ogikubo in Odawara.",
+     "name": "Ogikubo Canal"
     },
     "ja": {
-     "description": "神奈川県にある用水。"
+     "description": "箱根町の早川から小田原市荻窪へ流れる、全長約10.3kmの用水路。"
     }
    }
   },
@@ -1029,22 +1055,23 @@
    "address": "神奈川県開成町",
    "lat": 35.327166,
    "lng": 139.127223,
-   "description": "位於神奈川縣的灌溉水路。",
+   "description": "灌溉足柄平野開成町一帶水田的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的灌溉水路。"
+     "description": "灌溉足柄平野開成町一帶水田的水路。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的灌溉水路。"
+     "description": "灌溉足柄平野开成町一带水田的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Kanagawa Prefecture."
+     "description": "A canal irrigating the rice fields around Kaisei in the Ashigara Plain.",
+     "name": "Bunmei Canal"
     },
     "ja": {
-     "description": "神奈川県にある用水。"
+     "description": "足柄平野の開成町一帯の田を潤す用水。"
     }
    }
   },
@@ -1055,23 +1082,23 @@
    "address": "山梨県北杜市",
    "lat": 35.911329,
    "lng": 138.419575,
-   "description": "位於山梨縣的灌溉水路。",
+   "description": "流經八岳南麓北杜市的灌溉水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B1%B1%E5%85%AD%E3%83%B6%E6%9D%91%E5%A0%B0%E7%96%8F%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Murayama Rokkamura-segi Irrigation Canal",
-     "description": "An irrigation canal in Yamanashi Prefecture."
+     "name": "Murayama Rokkason Canal",
+     "description": "An irrigation canal in Hokuto, on the southern side of Yatsugatake."
     },
     "zh-Hant": {
-     "description": "位於山梨縣的灌溉水路。"
+     "description": "流經八岳南麓北杜市的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的灌溉水路。"
+     "description": "流经八岳南麓北杜市的灌溉水路。"
     },
     "ja": {
-     "description": "山梨県にある用水。"
+     "description": "八ヶ岳南麓の北杜市を流れる農業用水。"
     }
    }
   },
@@ -1082,22 +1109,23 @@
    "address": "山梨県山梨市",
    "lat": 35.697083,
    "lng": 138.685056,
-   "description": "位於山梨縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "由笛吹川引水的水堰，附近的差出之磯自平安時代入歌。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%AE%E5%87%BA%E3%81%AE%E7%A3%AF",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的灌溉水路。"
+     "description": "由笛吹川引水的水堰，附近的差出之磯自平安時代入歌。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的灌溉水路。"
+     "description": "由笛吹川引水的水堰，附近的差出之矶自平安时代入歌。"
     },
     "en": {
-     "description": "An irrigation canal in Yamanashi Prefecture."
+     "description": "A canal from the Fuefuki River, beside a riverbank long praised in poetry.",
+     "name": "Sashide Canal"
     },
     "ja": {
-     "description": "山梨県にある用水。"
+     "description": "笛吹川から取水する堰。近くの差出の磯は古くから歌に詠まれた景勝地。"
     }
    }
   },
@@ -1108,23 +1136,23 @@
    "address": "長野県佐久市",
    "lat": 36.228835,
    "lng": 138.358437,
-   "description": "位於長野縣的灌溉水路。",
+   "description": "引蓼科山湧泉至佐久平野的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E9%83%8E%E5%85%B5%E8%A1%9B%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Gorobē Yōsui",
-     "description": "An irrigation canal in Nagano Prefecture."
+     "name": "Gorobei Canal",
+     "description": "A canal carrying spring water from Mt. Tateshina to the fields of Saku."
     },
     "zh-Hant": {
-     "description": "位於長野縣的灌溉水路。"
+     "description": "引蓼科山湧泉至佐久平野的水路。"
     },
     "zh-Hans": {
-     "description": "位于长野县的灌溉水路。"
+     "description": "引蓼科山涌泉至佐久平野的水路。"
     },
     "ja": {
-     "description": "長野県にある用水。"
+     "description": "蓼科山の湧き水を水源とし、佐久市を流れる用水路。"
     }
    }
   },
@@ -1135,22 +1163,23 @@
    "address": "長野県立科町",
    "lat": 36.136483,
    "lng": 138.268283,
-   "description": "位於長野縣的灌溉水路。",
+   "description": "流經立科町的灌溉水路，為「蓼科三堰」之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E7%A5%9E%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的灌溉水路。"
+     "description": "流經立科町的灌溉水路，為「蓼科三堰」之一。"
     },
     "zh-Hans": {
-     "description": "位于长野县的灌溉水路。"
+     "description": "流经立科町的灌溉水路，为「蓼科三堰」之一。"
     },
     "en": {
-     "description": "An irrigation canal in Nagano Prefecture."
+     "description": "A farm canal in Tateshina, one of the area's three historic canals.",
+     "name": "Shiozawa Canal"
     },
     "ja": {
-     "description": "長野県にある用水。"
+     "description": "立科町を流れる農業用水路。「蓼科三堰」の一つ。"
     }
    }
   },
@@ -1161,23 +1190,23 @@
    "address": "長野県中野市",
    "lat": 36.75889,
    "lng": 138.39675,
-   "description": "位於長野縣的灌溉水路。",
+   "description": "匯集志賀高原水源，流入中野市田地的疏水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E3%83%B6%E9%83%B7%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Hakkagō Canal",
-     "description": "An irrigation canal in Nagano Prefecture."
+     "name": "Yakago Canal",
+     "description": "A canal gathering streams from Shiga Kogen for the fields of Nakano."
     },
     "zh-Hant": {
-     "description": "位於長野縣的灌溉水路。"
+     "description": "匯集志賀高原水源，流入中野市田地的疏水。"
     },
     "zh-Hans": {
-     "description": "位于长野县的灌溉水路。"
+     "description": "汇集志贺高原水源，流入中野市田地的疏水。"
     },
     "ja": {
-     "description": "長野県にある用水。"
+     "description": "志賀高原の沢水を集め、中野市の田を潤す疎水。"
     }
    }
   },
@@ -1188,22 +1217,23 @@
    "address": "長野県長野市",
    "lat": 36.624444,
    "lng": 138.181667,
-   "description": "位於長野縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "由裾花川等引水、灌溉長野盆地的水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A3%BE%E8%8A%B1%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的灌溉水路。"
+     "description": "由裾花川等引水、灌溉長野盆地的水路。"
     },
     "zh-Hans": {
-     "description": "位于长野县的灌溉水路。"
+     "description": "由裾花川等引水、灌溉长野盆地的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Nagano Prefecture."
+     "description": "Canals watering the Nagano basin around Zenko-ji.",
+     "name": "Zenkojidaira Canal"
     },
     "ja": {
-     "description": "長野県にある用水。"
+     "description": "裾花川などの水で善光寺平の田を潤す用水。"
     }
    }
   },
@@ -1214,22 +1244,23 @@
    "address": "長野県松本市",
    "lat": 36.253986,
    "lng": 137.950056,
-   "description": "位於長野縣的灌溉水路。",
+   "description": "橫越梓川、流經安曇野約15公里，為當地規模最大的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%8B%BE%E3%83%B6%E5%A0%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的灌溉水路。"
+     "description": "橫越梓川、流經安曇野約15公里，為當地規模最大的水路。"
     },
     "zh-Hans": {
-     "description": "位于长野县的灌溉水路。"
+     "description": "横越梓川、流经安昙野约15公里，为当地规模最大的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Nagano Prefecture."
+     "description": "The largest canal in Azumino, running 15 km and crossing the Azusa River.",
+     "name": "Jikka Canal"
     },
     "ja": {
-     "description": "長野県にある用水。"
+     "description": "奈良井川から取水し、梓川を横断して安曇野を約15km流れる、この地で最大の用水路。"
     }
    }
   },
@@ -1237,25 +1268,26 @@
    "id": "sosui-047",
    "name": "大井川用水(大井川右岸用水)",
    "prefecture": "静岡県",
-   "address": "静岡県静岡市葵区",
-   "lat": 35.6334,
-   "lng": 138.2196,
-   "description": "位於靜岡縣的灌溉水路。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E5%B7%9D",
+   "address": "静岡県島田市",
+   "lat": 34.83409,
+   "lng": 138.165511,
+   "description": "由大井川引水、灌溉右岸平野的水路。",
+   "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的灌溉水路。"
+     "description": "由大井川引水、灌溉右岸平野的水路。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的灌溉水路。"
+     "description": "由大井川引水、灌溉右岸平野的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Shizuoka Prefecture."
+     "description": "A canal bringing water from the Oi River to the plain on its right bank.",
+     "name": "Oigawa Canal"
     },
     "ja": {
-     "description": "静岡県にある用水。"
+     "description": "大井川の水で下流の平野を潤す用水。"
     }
    }
   },
@@ -1266,22 +1298,23 @@
    "address": "静岡県三島市",
    "lat": 35.1075,
    "lng": 138.917222,
-   "description": "位於靜岡縣的灌溉水路。",
+   "description": "源自樂壽園小濱池富士湧水、流經三島市區的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%83%B7%E6%B8%A9%E6%B0%B4%E6%B1%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的灌溉水路。"
+     "description": "源自樂壽園小濱池富士湧水、流經三島市區的水路。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的灌溉水路。"
+     "description": "源自乐寿园小滨池富士涌水、流经三岛市区的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Shizuoka Prefecture."
+     "description": "A channel of Mt. Fuji spring water running through the city of Mishima.",
+     "name": "Genbei River"
     },
     "ja": {
-     "description": "静岡県にある用水。"
+     "description": "楽寿園の小浜池に湧く富士山の水を引き、三島の町を流れる。"
     }
    }
   },
@@ -1292,23 +1325,23 @@
    "address": "静岡県裾野市",
    "lat": 35.21667,
    "lng": 138.95,
-   "description": "位於靜岡縣的灌溉水路。",
+   "description": "鑿穿箱根山，將蘆之湖水引至裾野市的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E8%89%AF%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Fukara Irrigation Canal",
-     "description": "An irrigation canal in Shizuoka Prefecture."
+     "name": "Fukara Canal",
+     "description": "A canal tunnelled through the Hakone mountains to bring Lake Ashi's water to Susono."
     },
     "zh-Hant": {
-     "description": "位於靜岡縣的灌溉水路。"
+     "description": "鑿穿箱根山，將蘆之湖水引至裾野市的水路。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的灌溉水路。"
+     "description": "凿穿箱根山，将芦之湖水引至裾野市的水路。"
     },
     "ja": {
-     "description": "静岡県にある用水。"
+     "description": "箱根の山をトンネルで貫き、芦ノ湖の水を裾野市へ引いた用水路。"
     }
    }
   },
@@ -1319,22 +1352,23 @@
    "address": "新潟県新発田市",
    "lat": 37.814722,
    "lng": 139.4925,
-   "description": "位於新潟縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "由加治川引水、灌溉新發田一帶的水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%B2%BB%E5%B7%9D%E6%B2%BB%E6%B0%B4%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的灌溉水路。"
+     "description": "由加治川引水、灌溉新發田一帶的水路。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的灌溉水路。"
+     "description": "由加治川引水、灌溉新发田一带的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Niigata Prefecture."
+     "description": "A canal from the Kaji River serving farms around Shibata.",
+     "name": "Kajikawa Canal"
     },
     "ja": {
-     "description": "新潟県にある用水。"
+     "description": "加治川の水で新発田市一帯の田を潤す用水。"
     }
    }
   },
@@ -1345,23 +1379,23 @@
    "address": "新潟県新潟市江南区",
    "lat": 37.89,
    "lng": 139.1,
-   "description": "位於新潟縣的灌溉水路。",
+   "description": "信濃川、阿賀野川與小阿賀野川環繞的低地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E7%94%B0%E9%83%B7",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kamedago",
-     "description": "An irrigation canal in Niigata Prefecture."
+     "description": "Waterways of the lowland enclosed by the Shinano, Agano and Koagano rivers."
     },
     "zh-Hant": {
-     "description": "位於新潟縣的灌溉水路。"
+     "description": "信濃川、阿賀野川與小阿賀野川環繞的低地。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的灌溉水路。"
+     "description": "信浓川、阿贺野川与小阿贺野川环绕的低地。"
     },
     "ja": {
-     "description": "新潟県にある用水。"
+     "description": "信濃川・阿賀野川・小阿賀野川に囲まれた低地の用水。"
     }
    }
   },
@@ -1372,22 +1406,23 @@
    "address": "富山県黒部市",
    "lat": 36.85725,
    "lng": 137.55531,
-   "description": "位於富山縣的灌溉水路。",
+   "description": "1841年由椎名道三完成、長約24公里的山間水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的灌溉水路。"
+     "description": "1841年由椎名道三完成、長約24公里的山間水路。"
     },
     "zh-Hans": {
-     "description": "位于富山县的灌溉水路。"
+     "description": "1841年由椎名道三完成、长约24公里的山间水路。"
     },
     "en": {
-     "description": "An irrigation canal in Toyama Prefecture."
+     "description": "A 24 km mountain canal completed in 1841 by the engineer Shiina Dozo.",
+     "name": "Junikanno Canal"
     },
     "ja": {
-     "description": "富山県にある用水。"
+     "description": "加賀藩の命で椎名道三が1841年に完成させた、総延長約24kmの用水路。"
     }
    }
   },
@@ -1398,23 +1433,23 @@
    "address": "富山県富山市",
    "lat": 36.603765,
    "lng": 137.312842,
-   "description": "位於富山縣的灌溉水路。",
+   "description": "流經富山市、灌溉常願寺川左岸的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E8%A5%BF%E5%90%88%E5%8F%A3%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Jōsai Gōguchi Yōsui",
-     "description": "An irrigation canal in Toyama Prefecture."
+     "name": "Josai Gokuchi Canal",
+     "description": "A canal in Toyama City on the left bank of the Joganji River."
     },
     "zh-Hant": {
-     "description": "位於富山縣的灌溉水路。"
+     "description": "流經富山市、灌溉常願寺川左岸的水路。"
     },
     "zh-Hans": {
-     "description": "位于富山县的灌溉水路。"
+     "description": "流经富山市、灌溉常愿寺川左岸的水路。"
     },
     "ja": {
-     "description": "富山県にある用水。"
+     "description": "富山市を流れ、常願寺川の左岸を潤す用水路。"
     }
    }
   },
@@ -1425,22 +1460,23 @@
    "address": "富山県砺波市",
    "lat": 36.636508,
    "lng": 136.972346,
-   "description": "位於富山縣的灌溉水路。",
+   "description": "流經砺波平野散居村的水路群之一。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的灌溉水路。"
+     "description": "流經砺波平野散居村的水路群之一。"
     },
     "zh-Hans": {
-     "description": "位于富山县的灌溉水路。"
+     "description": "流经砺波平野散居村的水路群之一。"
     },
     "en": {
-     "description": "An irrigation canal in Toyama Prefecture."
+     "description": "One of the canals that cross the Tonami Plain.",
+     "name": "Takanosuguchi Canal"
     },
     "ja": {
-     "description": "富山県にある用水。"
+     "description": "砺波平野を流れる用水群の一つ。"
     }
    }
   },
@@ -1451,22 +1487,23 @@
    "address": "富山県富山市",
    "lat": 36.57986,
    "lng": 137.20489,
-   "description": "位於富山縣的灌溉水路。",
+   "description": "江戶時代引長棟川水，灌溉缺水的船峅台地。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的灌溉水路。"
+     "description": "江戶時代引長棟川水，灌溉缺水的船峅台地。"
     },
     "zh-Hans": {
-     "description": "位于富山县的灌溉水路。"
+     "description": "江户时代引长栋川水，灌溉缺水的船峅台地。"
     },
     "en": {
-     "description": "An irrigation canal in Toyama Prefecture."
+     "description": "An Edo-period canal that brought water to the dry Funakura plateau.",
+     "name": "Funakura Canal"
     },
     "ja": {
-     "description": "富山県にある用水。"
+     "description": "江戸時代に長棟川の水を引き、水に乏しい船峅台地を潤した用水。"
     }
    }
   },
@@ -1477,23 +1514,23 @@
    "address": "石川県金沢市",
    "lat": 36.559167,
    "lng": 136.666389,
-   "description": "位於石川縣的灌溉水路。",
+   "description": "流經金澤市、供水兼六園的約11公里水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%BE%B0%E5%B7%B3%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tatsumi Canal",
-     "description": "An irrigation canal in Ishikawa Prefecture."
+     "description": "An 11 km canal in Kanazawa that also feeds Kenrokuen Garden."
     },
     "zh-Hant": {
-     "description": "位於石川縣的灌溉水路。"
+     "description": "流經金澤市、供水兼六園的約11公里水路。"
     },
     "zh-Hans": {
-     "description": "位于石川县的灌溉水路。"
+     "description": "流经金泽市、供水兼六园的约11公里水路。"
     },
     "ja": {
-     "description": "石川県にある用水。"
+     "description": "金沢市を流れる約11kmの用水路。兼六園へも水を送る。"
     }
    }
   },
@@ -1504,22 +1541,23 @@
    "address": "石川県金沢市",
    "lat": 36.564157,
    "lng": 136.650872,
-   "description": "位於石川縣的灌溉水路。",
+   "description": "流經金澤武家屋敷與街區的大野庄、鞍月、長坂等用水。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的灌溉水路。"
+     "description": "流經金澤武家屋敷與街區的大野庄、鞍月、長坂等用水。"
     },
     "zh-Hans": {
-     "description": "位于石川县的灌溉水路。"
+     "description": "流经金泽武家屋敷与街区的大野庄、鞍月、长坂等用水。"
     },
     "en": {
-     "description": "An irrigation canal in Ishikawa Prefecture."
+     "description": "A group of canals flowing past samurai houses and streets in Kanazawa.",
+     "name": "Kanazawa Canals"
     },
     "ja": {
-     "description": "石川県にある用水。"
+     "description": "金沢の町を流れる大野庄用水・鞍月用水・長坂用水などの総称。"
     }
    }
   },
@@ -1530,22 +1568,23 @@
    "address": "石川県白山市",
    "lat": 36.437184,
    "lng": 136.632419,
-   "description": "位於石川縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "由手取川引水，灌溉白山市一帶平野，為世界灌溉設施遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E3%83%B6%E7%94%A8%E6%B0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的灌溉水路。"
+     "description": "由手取川引水，灌溉白山市一帶平野，為世界灌溉設施遺產。"
     },
     "zh-Hans": {
-     "description": "位于石川县的灌溉水路。"
+     "description": "由手取川引水，灌溉白山市一带平野，为世界灌溉设施遗产。"
     },
     "en": {
-     "description": "An irrigation canal in Ishikawa Prefecture."
+     "description": "Canals from the Tedori River; the Shichika Canal is a World Heritage Irrigation Structure.",
+     "name": "Tedori River Canals"
     },
     "ja": {
-     "description": "石川県にある用水。"
+     "description": "手取川から水を引き、白山市などの平野を潤す用水。七ヶ用水は世界かんがい施設遺産。"
     }
    }
   },
@@ -1553,25 +1592,26 @@
    "id": "sosui-059",
    "name": "九頭竜川下流",
    "prefecture": "福井県",
-   "address": "福井県大野市",
-   "lat": 35.8635,
-   "lng": 136.8224,
-   "description": "位於福井縣的灌溉水路。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%A0%AD%E7%AB%9C%E5%B7%9D",
+   "address": "福井県永平寺町",
+   "lat": 36.090991,
+   "lng": 136.301597,
+   "description": "由九頭龍川引水、灌溉福井平野的水路。",
+   "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的灌溉水路。"
+     "description": "由九頭龍川引水、灌溉福井平野的水路。"
     },
     "zh-Hans": {
-     "description": "位于福井县的灌溉水路。"
+     "description": "由九头龙川引水、灌溉福井平野的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Fukui Prefecture."
+     "description": "Canals from the Kuzuryu River that water the plain downstream.",
+     "name": "Lower Kuzuryu River Canals"
     },
     "ja": {
-     "description": "福井県にある用水。"
+     "description": "福井県を代表する川、九頭竜川の水で下流の平野を潤す用水。"
     }
    }
   },
@@ -1582,22 +1622,23 @@
    "address": "福井県福井市",
    "lat": 36.020263,
    "lng": 136.296509,
-   "description": "位於福井縣的灌溉水路。",
+   "description": "福井縣首個世界灌溉設施遺產，灌溉近2000公頃農地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%BE%BD%E5%B7%9D%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的灌溉水路。"
+     "description": "福井縣首個世界灌溉設施遺產，灌溉近2000公頃農地。"
     },
     "zh-Hans": {
-     "description": "位于福井县的灌溉水路。"
+     "description": "福井县首个世界灌溉设施遗产，灌溉近2000公顷农地。"
     },
     "en": {
-     "description": "An irrigation canal in Fukui Prefecture."
+     "description": "Fukui's first World Heritage Irrigation Structure, serving nearly 2,000 hectares.",
+     "name": "Asuwa River Canal"
     },
     "ja": {
-     "description": "福井県にある用水。"
+     "description": "福井県で初めて世界かんがい施設遺産に登録された用水。約2000haの農地を潤す。"
     }
    }
   },
@@ -1608,23 +1649,23 @@
    "address": "岐阜県飛騨市",
    "lat": 36.237556,
    "lng": 137.186917,
-   "description": "位於岐阜縣的灌溉水路。",
+   "description": "流經飛驒古川白壁土藏街旁的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%B7%9D%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Setogawa Canal",
-     "description": "An irrigation canal in Gifu Prefecture."
+     "name": "Seto River Canal",
+     "description": "A canal flowing through the old town of Hida-Furukawa."
     },
     "zh-Hant": {
-     "description": "位於岐阜縣的灌溉水路。"
+     "description": "流經飛驒古川白壁土藏街旁的水路。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的灌溉水路。"
+     "description": "流经飞驒古川白壁土藏街旁的水路。"
     },
     "ja": {
-     "description": "岐阜県にある用水。"
+     "description": "飛騨古川の町なかを流れる用水。"
     }
    }
   },
@@ -1632,25 +1673,26 @@
    "id": "sosui-062",
    "name": "席田用水",
    "prefecture": "岐阜県",
-   "address": "岐阜県大野町",
+   "address": "岐阜県本巣市",
    "lat": 35.493334,
    "lng": 136.654911,
-   "description": "位於岐阜縣的灌溉水路。",
+   "description": "由根尾川取水，灌溉本巢市一帶。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的灌溉水路。"
+     "description": "由根尾川取水，灌溉本巢市一帶。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的灌溉水路。"
+     "description": "由根尾川取水，灌溉本巢市一带。"
     },
     "en": {
-     "description": "An irrigation canal in Gifu Prefecture."
+     "description": "A canal from the Neo River for the farms around Motosu.",
+     "name": "Mushiroda Canal"
     },
     "ja": {
-     "description": "岐阜県にある用水。"
+     "description": "根尾川から取水し、本巣市一帯の田を潤す用水。"
     }
    }
   },
@@ -1661,23 +1703,23 @@
    "address": "愛知県南知多町",
    "lat": 34.7147,
    "lng": 136.9433,
-   "description": "位於愛知縣的灌溉水路。",
+   "description": "由木曾川引水至知多半島的大型多目的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Aichi Canal",
-     "description": "An irrigation canal in Aichi Prefecture."
+     "description": "A large multipurpose canal carrying water to the Chita Peninsula."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的灌溉水路。"
+     "description": "由木曾川引水至知多半島的大型多目的水路。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的灌溉水路。"
+     "description": "由木曾川引水至知多半岛的大型多目的水路。"
     },
     "ja": {
-     "description": "愛知県にある用水。"
+     "description": "尾張丘陵から知多半島にかけて、農業・工業・上水道の水を届ける用水。"
     }
    }
   },
@@ -1688,22 +1730,23 @@
    "address": "愛知県新城市",
    "lat": 34.943653,
    "lng": 137.599956,
-   "description": "位於愛知縣的灌溉水路。",
+   "description": "灌溉東三河與渥美半島的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的灌溉水路。"
+     "description": "灌溉東三河與渥美半島的水路。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的灌溉水路。"
+     "description": "灌溉东三河与渥美半岛的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Aichi Prefecture."
+     "description": "A canal supplying eastern Mikawa, the Atsumi Peninsula and Kosai.",
+     "name": "Toyogawa Canal"
     },
     "ja": {
-     "description": "愛知県にある用水。"
+     "description": "東三河地域や渥美半島、静岡県湖西市を潤す用水路。"
     }
    }
   },
@@ -1714,23 +1757,23 @@
    "address": "愛知県安城市",
    "lat": 34.986556,
    "lng": 137.099972,
-   "description": "位於愛知縣的灌溉水路。",
+   "description": "日本三大農業用水之一，供應西三河農業、工業與自來水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Meiji Irrigation",
-     "description": "An irrigation canal in Aichi Prefecture."
+     "name": "Meiji Canal",
+     "description": "One of Japan's three great farm canals, serving western Mikawa."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的灌溉水路。"
+     "description": "日本三大農業用水之一，供應西三河農業、工業與自來水。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的灌溉水路。"
+     "description": "日本三大农业用水之一，供应西三河农业、工业与自来水。"
     },
     "ja": {
-     "description": "愛知県にある用水。"
+     "description": "日本三大農業用水の一つ。西三河に農業・工業・上水道の水を届ける。"
     }
    }
   },
@@ -1741,22 +1784,23 @@
    "address": "愛知県",
    "lat": 35.388111,
    "lng": 136.934917,
-   "description": "位於愛知縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "以犬山頭首工自木曾川取水，灌溉濃尾平野。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E9%A0%AD%E9%A6%96%E5%B7%A5%E3%83%A9%E3%82%A4%E3%83%B3%E5%A4%A7%E6%A9%8B",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的灌溉水路。"
+     "description": "以犬山頭首工自木曾川取水，灌溉濃尾平野。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的灌溉水路。"
+     "description": "以犬山头首工自木曾川取水，灌溉浓尾平野。"
     },
     "en": {
-     "description": "An irrigation canal in Aichi Prefecture."
+     "description": "A canal taking water from the Kiso River at Inuyama for the Nobi Plain.",
+     "name": "Nobi Canal"
     },
     "ja": {
-     "description": "愛知県にある用水。"
+     "description": "犬山頭首工で木曽川から取水し、濃尾平野を潤す用水。"
     }
    }
   },
@@ -1767,22 +1811,23 @@
    "address": "愛知県豊田市",
    "lat": 35.084399,
    "lng": 137.163358,
-   "description": "位於愛知縣的灌溉水路。",
+   "description": "由西澤真藏投入私財完成的豐田市水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的灌溉水路。"
+     "description": "由西澤真藏投入私財完成的豐田市水路。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的灌溉水路。"
+     "description": "由西泽真藏投入私财完成的丰田市水路。"
     },
     "en": {
-     "description": "An irrigation canal in Aichi Prefecture."
+     "description": "A Toyota canal completed with the private fortune of Nishizawa Shinzo.",
+     "name": "Shidare Canal"
     },
     "ja": {
-     "description": "愛知県にある用水。"
+     "description": "西澤真蔵が私財を投じて開いた、豊田市の用水。"
     }
    }
   },
@@ -1793,22 +1838,23 @@
    "address": "三重県松阪市",
    "lat": 34.6082,
    "lng": 136.5687,
-   "description": "位於三重縣的灌溉水路。",
+   "description": "櫛田川水系的水路，由西村彥左衛門推動，為世界灌溉設施遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%AB%9B%E7%94%B0%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的灌溉水路。"
+     "description": "櫛田川水系的水路，由西村彥左衛門推動，為世界灌溉設施遺產。"
     },
     "zh-Hans": {
-     "description": "位于三重县的灌溉水路。"
+     "description": "栉田川水系的水路，由西村彦左卫门推动，为世界灌溉设施遗产。"
     },
     "en": {
-     "description": "An irrigation canal in Mie Prefecture."
+     "description": "A canal championed by Nishimura Hikozaemon, now a World Heritage Irrigation Structure.",
+     "name": "Tachibai Canal"
     },
     "ja": {
-     "description": "三重県にある用水。"
+     "description": "西村彦左衛門が力を尽くした櫛田川水系の用水。世界かんがい施設遺産。"
     }
    }
   },
@@ -1819,23 +1865,23 @@
    "address": "三重県津市",
    "lat": 34.614791,
    "lng": 136.318668,
-   "description": "位於三重縣的灌溉水路。",
+   "description": "相傳1190年開鑿的水路，為世界灌溉設施遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%AE%B6%E5%9F%8E%E5%B7%9D%E5%8F%A3%E4%BA%95%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Minamiieki-kawaguchi-yusui Irrigation System",
-     "description": "An irrigation canal in Mie Prefecture."
+     "name": "Minami-Ieki Kawaguchi Canal",
+     "description": "A canal said to date from 1190, now a World Heritage Irrigation Structure."
     },
     "zh-Hant": {
-     "description": "位於三重縣的灌溉水路。"
+     "description": "相傳1190年開鑿的水路，為世界灌溉設施遺產。"
     },
     "zh-Hans": {
-     "description": "位于三重县的灌溉水路。"
+     "description": "相传1190年开凿的水路，为世界灌溉设施遗产。"
     },
     "ja": {
-     "description": "三重県にある用水。"
+     "description": "1190年に開かれたと伝わる、川口地区の田を潤す用水。世界かんがい施設遺産。"
     }
    }
   },
@@ -1846,22 +1892,23 @@
    "address": "滋賀県東近江市",
    "lat": 35.2157,
    "lng": 136.11363,
-   "description": "位於滋賀縣的灌溉水路。",
+   "description": "由愛知川引水，灌溉湖東平野的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的灌溉水路。"
+     "description": "由愛知川引水，灌溉湖東平野的水路。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的灌溉水路。"
+     "description": "由爱知川引水，灌溉湖东平野的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Shiga Prefecture."
+     "description": "A canal from the Echi River watering the plain east of Lake Biwa.",
+     "name": "Echigawa Canal"
     },
     "ja": {
-     "description": "滋賀県にある用水。"
+     "description": "愛知川の水で湖東の平野を潤す用水。"
     }
    }
   },
@@ -1872,22 +1919,23 @@
    "address": "滋賀県甲賀市",
    "lat": 35.0067,
    "lng": 136.398,
-   "description": "位於滋賀縣的灌溉水路。",
+   "description": "由野洲川引水，灌溉甲賀至湖南平野。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%B4%B2%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的灌溉水路。"
+     "description": "由野洲川引水，灌溉甲賀至湖南平野。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的灌溉水路。"
+     "description": "由野洲川引水，灌溉甲贺至湖南平野。"
     },
     "en": {
-     "description": "An irrigation canal in Shiga Prefecture."
+     "description": "Canals drawn from the Yasu River in southern Shiga.",
+     "name": "Yasu River Canals"
     },
     "ja": {
-     "description": "滋賀県にある用水。"
+     "description": "野洲川の水で流域の田を潤す用水。"
     }
    }
   },
@@ -1898,22 +1946,23 @@
    "address": "滋賀県彦根市",
    "lat": 35.264694,
    "lng": 136.218573,
-   "description": "位於滋賀縣的灌溉水路。",
+   "description": "由犬上川引水，灌溉彥根一帶水田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E4%B8%8A%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的灌溉水路。"
+     "description": "由犬上川引水，灌溉彥根一帶水田。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的灌溉水路。"
+     "description": "由犬上川引水，灌溉彦根一带水田。"
     },
     "en": {
-     "description": "An irrigation canal in Shiga Prefecture."
+     "description": "Canals from the Inukami River for the fields around Hikone.",
+     "name": "Inukami River Canals"
     },
     "ja": {
-     "description": "滋賀県にある用水。"
+     "description": "犬上川の水で彦根市周辺の田を潤す用水。"
     }
    }
   },
@@ -1924,22 +1973,23 @@
    "address": "滋賀県長浜市",
    "lat": 35.43874,
    "lng": 136.258766,
-   "description": "位於滋賀縣的灌溉水路。",
+   "description": "灌溉琵琶湖北岸長濱一帶平野的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的灌溉水路。"
+     "description": "灌溉琵琶湖北岸長濱一帶平野的水路。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的灌溉水路。"
+     "description": "灌溉琵琶湖北岸长滨一带平野的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Shiga Prefecture."
+     "description": "A canal irrigating the plain north of Lake Biwa.",
+     "name": "Kohoku Canal"
     },
     "ja": {
-     "description": "滋賀県にある用水。"
+     "description": "琵琶湖の北、長浜市一帯の田を潤す用水。"
     }
    }
   },
@@ -1950,22 +2000,23 @@
    "address": "京都府京都市右京区",
    "lat": 35.012806,
    "lng": 135.677722,
-   "description": "位於京都府的灌溉水路。",
+   "description": "於嵐山渡月橋一帶由桂川取水的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E6%9C%88%E6%A9%8B",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的灌溉水路。"
+     "description": "於嵐山渡月橋一帶由桂川取水的水路。"
     },
     "zh-Hans": {
-     "description": "位于京都府的灌溉水路。"
+     "description": "于岚山渡月桥一带由桂川取水的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Kyoto Prefecture."
+     "description": "A canal that draws from the Katsura River near Togetsukyo Bridge in Arashiyama.",
+     "name": "Rakusai Canal"
     },
     "ja": {
-     "description": "京都府にある用水。"
+     "description": "嵐山の渡月橋付近で桂川から取水し、京都の西郊を潤す用水。"
     }
    }
   },
@@ -1976,23 +2027,23 @@
    "address": "京都府",
    "lat": 35.01125,
    "lng": 135.85575,
-   "description": "位於京都府的灌溉水路。",
+   "description": "明治時代將琵琶湖水引至京都的水路，設施為國寶與重要文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E7%96%8F%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Biwa Canal",
-     "description": "An irrigation canal in Kyoto Prefecture."
+     "description": "The Meiji-era canal that brought Lake Biwa's water to Kyoto; its structures are National Treasures."
     },
     "zh-Hant": {
-     "description": "位於京都府的灌溉水路。"
+     "description": "明治時代將琵琶湖水引至京都的水路，設施為國寶與重要文化財。"
     },
     "zh-Hans": {
-     "description": "位于京都府的灌溉水路。"
+     "description": "明治时代将琵琶湖水引至京都的水路，设施为国宝与重要文化财。"
     },
     "ja": {
-     "description": "京都府にある用水。"
+     "description": "明治時代に琵琶湖の水を京都へ引いた水路。施設は国宝・国の重要文化財。"
     }
    }
   },
@@ -2000,25 +2051,26 @@
    "id": "sosui-076",
    "name": "大和川分水 築留掛かり",
    "prefecture": "大阪府",
-   "address": "大阪府大阪市城東区",
-   "lat": 34.686749,
-   "lng": 135.563965,
-   "description": "位於大阪府的灌溉水路。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%80%AC%E5%B7%9D_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
+   "address": "大阪府柏原市",
+   "lat": 34.584503,
+   "lng": 135.630064,
+   "description": "自大和川分水、流經八尾與東大阪的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的灌溉水路。"
+     "description": "自大和川分水、流經八尾與東大阪的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的灌溉水路。"
+     "description": "自大和川分水、流经八尾与东大阪的灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Osaka Prefecture."
+     "description": "A canal branching from the Yamato River through Yao and Higashiosaka.",
+     "name": "Yamato River Canal at Tsukidome"
     },
     "ja": {
-     "description": "大阪府にある用水。"
+     "description": "大和川から分水し、八尾市や東大阪市を流れる農業用水。"
     }
    }
   },
@@ -2029,22 +2081,23 @@
    "address": "兵庫県三木市",
    "lat": 34.773333,
    "lng": 135.071667,
-   "description": "位於兵庫縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "以吞吐水庫為水源，灌溉東播磨台地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%8F%E3%81%AF%E3%82%89%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的灌溉水路。"
+     "description": "以吞吐水庫為水源，灌溉東播磨台地。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的灌溉水路。"
+     "description": "以吞吐水库为水源，灌溉东播磨台地。"
     },
     "en": {
-     "description": "An irrigation canal in Hyogo Prefecture."
+     "description": "A canal carrying water from Donto Dam to the Higashi-Harima plateau.",
+     "name": "Toban Canal"
     },
     "ja": {
-     "description": "兵庫県にある用水。"
+     "description": "呑吐ダムの水を東播磨の台地へ送る用水。"
     }
    }
   },
@@ -2055,23 +2108,23 @@
    "address": "兵庫県三木市",
    "lat": 34.790278,
    "lng": 135.055806,
-   "description": "位於兵庫縣的灌溉水路。",
+   "description": "淡河川與山田川疏水的總稱，御坂虹吸橋為日本首座近代虹吸水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E5%B1%B1%E7%96%8F%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Tanzansosui Irrigation System",
-     "description": "An irrigation canal in Hyogo Prefecture."
+     "name": "Tanzan Canal",
+     "description": "Two joined canals known for the Misaka Siphon Bridge, Japan's first modern siphon."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的灌溉水路。"
+     "description": "淡河川與山田川疏水的總稱，御坂虹吸橋為日本首座近代虹吸水路。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的灌溉水路。"
+     "description": "淡河川与山田川疏水的总称，御坂虹吸桥为日本首座近代虹吸水路。"
     },
     "ja": {
-     "description": "兵庫県にある用水。"
+     "description": "淡河川疏水と山田川疏水の総称。御坂サイフォン橋は日本初の近代的サイフォンで知られる。"
     }
    }
   },
@@ -2082,22 +2135,23 @@
    "address": "兵庫県加東市",
    "lat": 34.880351,
    "lng": 134.929844,
-   "description": "位於兵庫縣的灌溉水路。",
+   "description": "由東條川引水，灌溉加東與小野一帶。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%9D%A1%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的灌溉水路。"
+     "description": "由東條川引水，灌溉加東與小野一帶。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的灌溉水路。"
+     "description": "由东条川引水，灌溉加东与小野一带。"
     },
     "en": {
-     "description": "An irrigation canal in Hyogo Prefecture."
+     "description": "A canal from the Tojo River for the fields of Kato and Ono.",
+     "name": "Tojo River Canal"
     },
     "ja": {
-     "description": "兵庫県にある用水。"
+     "description": "東条川の水で加東市や小野市の田を潤す用水。"
     }
    }
   },
@@ -2108,22 +2162,23 @@
    "address": "奈良県三宅町",
    "lat": 34.5763,
    "lng": 135.7831,
-   "description": "位於奈良縣的灌溉水路。",
+   "description": "灌溉少雨的奈良盆地的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E7%9B%86%E5%9C%B0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的灌溉水路。"
+     "description": "灌溉少雨的奈良盆地的水路。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的灌溉水路。"
+     "description": "灌溉少雨的奈良盆地的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Nara Prefecture."
+     "description": "Waterways that irrigate the Nara basin.",
+     "name": "Yamato Plain Canals"
     },
     "ja": {
-     "description": "奈良県にある用水。"
+     "description": "雨の少ない奈良盆地の田を潤す用水。"
     }
    }
   },
@@ -2134,22 +2189,23 @@
    "address": "和歌山県橋本市",
    "lat": 34.328534,
    "lng": 135.611025,
-   "description": "位於和歌山縣的灌溉水路。",
+   "description": "江戶時代由大畑才藏開鑿，三座紅磚拱形渡槽留存至今。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的灌溉水路。"
+     "description": "江戶時代由大畑才藏開鑿，三座紅磚拱形渡槽留存至今。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的灌溉水路。"
+     "description": "江户时代由大畑才藏开凿，三座红砖拱形渡槽留存至今。"
     },
     "en": {
-     "description": "An irrigation canal in Wakayama Prefecture."
+     "description": "An Edo-period canal by Ohata Saizo, with three surviving brick aqueducts.",
+     "name": "Odai Canal"
     },
     "ja": {
-     "description": "和歌山県にある用水。"
+     "description": "江戸時代に大畑才蔵が開いた用水。れんが造りアーチの水路橋が三つ残る。"
     }
    }
   },
@@ -2160,22 +2216,23 @@
    "address": "鳥取県鳥取市",
    "lat": 35.487536,
    "lng": 134.214499,
-   "description": "位於鳥取縣的灌溉水路。",
+   "description": "鹿野藩主龜井茲矩開鑿，引千代川水灌溉。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的灌溉水路。"
+     "description": "鹿野藩主龜井茲矩開鑿，引千代川水灌溉。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的灌溉水路。"
+     "description": "鹿野藩主龟井兹矩开凿，引千代川水灌溉。"
     },
     "en": {
-     "description": "An irrigation canal in Tottori Prefecture."
+     "description": "A canal opened by the lord Kamei Korenori to water farms from the Sendai River.",
+     "name": "Oide Canal"
     },
     "ja": {
-     "description": "鳥取県にある用水。"
+     "description": "鹿野藩主・亀井茲矩が千代川から引いた灌漑用水。"
     }
    }
   },
@@ -2186,22 +2243,23 @@
    "address": "島根県海士町",
    "lat": 36.096967,
    "lng": 133.107473,
-   "description": "位於島根縣的灌溉水路。",
+   "description": "隱岐中之島海士町的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的灌溉水路。"
+     "description": "隱岐中之島海士町的灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的灌溉水路。"
+     "description": "隐岐中之岛海士町的灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Shimane Prefecture."
+     "description": "A small irrigation channel in Ama, on Nakanoshima in the Oki Islands.",
+     "name": "Tengawa Canal, Ama"
     },
     "ja": {
-     "description": "島根県にある用水。"
+     "description": "隠岐・中ノ島の海士町を流れる用水。"
     }
    }
   },
@@ -2212,22 +2270,23 @@
    "address": "島根県出雲市",
    "lat": 35.36944,
    "lng": 132.757567,
-   "description": "位於島根縣的灌溉水路。",
+   "description": "由大梶七兵衛開鑿、流經出雲市區的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的灌溉水路。"
+     "description": "由大梶七兵衛開鑿、流經出雲市區的水路。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的灌溉水路。"
+     "description": "由大梶七兵卫开凿、流经出云市区的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Shimane Prefecture."
+     "description": "A canal through Izumo opened by the engineer Okaji Shichibei.",
+     "name": "Takase River, Izumo"
     },
     "ja": {
-     "description": "島根県にある用水。"
+     "description": "大梶七兵衛が開いた、出雲市街を流れる用水。"
     }
    }
   },
@@ -2238,22 +2297,23 @@
    "address": "岡山県倉敷市",
    "lat": 34.611378,
    "lng": 133.75016,
-   "description": "位於岡山縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "於高梁川笠井堰取水，在酒津公園配水至倉敷平野。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%85%92%E6%B4%A5%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的灌溉水路。"
+     "description": "於高梁川笠井堰取水，在酒津公園配水至倉敷平野。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的灌溉水路。"
+     "description": "于高梁川笠井堰取水，在酒津公园配水至仓敷平野。"
     },
     "en": {
-     "description": "An irrigation canal in Okayama Prefecture."
+     "description": "A canal from the Takahashi River, divided at Sakazu Park for the Kurashiki plain.",
+     "name": "Tozai Canal"
     },
     "ja": {
-     "description": "岡山県にある用水。"
+     "description": "高梁川の笠井堰で取水し、酒津公園の配水池から倉敷の平野へ流れる用水。"
     }
    }
   },
@@ -2264,22 +2324,23 @@
    "address": "岡山県岡山市北区",
    "lat": 34.660806,
    "lng": 133.922833,
-   "description": "位於岡山縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "流經岡山市中心的水路，兩岸闢為西川綠道公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B7%9D%E7%B7%91%E9%81%93%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的灌溉水路。"
+     "description": "流經岡山市中心的水路，兩岸闢為西川綠道公園。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的灌溉水路。"
+     "description": "流经冈山市中心的水路，两岸辟为西川绿道公园。"
     },
     "en": {
-     "description": "An irrigation canal in Okayama Prefecture."
+     "description": "A canal through central Okayama, lined by the Nishigawa greenway.",
+     "name": "Nishigawa Canal"
     },
     "ja": {
-     "description": "岡山県にある用水。"
+     "description": "岡山市の中心部を流れる用水路。両岸は西川緑道公園となっている。"
     }
    }
   },
@@ -2290,22 +2351,23 @@
    "address": "広島県福山市",
    "lat": 34.491733,
    "lng": 133.370767,
-   "description": "位於廣島縣的灌溉水路。",
+   "description": "由蘆田川引水，灌溉福山平野。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的灌溉水路。"
+     "description": "由蘆田川引水，灌溉福山平野。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的灌溉水路。"
+     "description": "由芦田川引水，灌溉福山平野。"
     },
     "en": {
-     "description": "An irrigation canal in Hiroshima Prefecture."
+     "description": "A canal from the Ashida River for the Fukuyama plain.",
+     "name": "Ashida River Canal"
     },
     "ja": {
-     "description": "広島県にある用水。"
+     "description": "芦田川の水で福山の平野を潤す用水。"
     }
    }
   },
@@ -2316,22 +2378,23 @@
    "address": "山口県山陽小野田市",
    "lat": 34.053278,
    "lng": 131.159806,
-   "description": "位於山口縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "厚狹地區的水堰，與「三年寢太郎」民話相關。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E7%8B%AD%E9%A7%85",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的灌溉水路。"
+     "description": "厚狹地區的水堰，與「三年寢太郎」民話相關。"
     },
     "zh-Hans": {
-     "description": "位于山口县的灌溉水路。"
+     "description": "厚狭地区的水堰，与「三年寝太郎」民话相关。"
     },
     "en": {
-     "description": "An irrigation canal in Yamaguchi Prefecture."
+     "description": "A weir and canal in Asa tied to the folk tale of the man who slept three years.",
+     "name": "Netaro Weir and Canal"
     },
     "ja": {
-     "description": "山口県にある用水。"
+     "description": "「三年寝太郎」の民話で知られる厚狭の堰と用水。"
     }
    }
   },
@@ -2342,22 +2405,23 @@
    "address": "山口県萩市",
    "lat": 34.416,
    "lng": 131.401978,
-   "description": "位於山口縣的灌溉水路。",
+   "description": "18世紀流經萩城下町的人工河川，由藩主毛利宗廣開鑿。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的灌溉水路。"
+     "description": "18世紀流經萩城下町的人工河川，由藩主毛利宗廣開鑿。"
     },
     "zh-Hans": {
-     "description": "位于山口县的灌溉水路。"
+     "description": "18世纪流经萩城下町的人工河川，由藩主毛利宗广开凿。"
     },
     "en": {
-     "description": "An irrigation canal in Yamaguchi Prefecture."
+     "description": "An 18th-century man-made stream through the castle town of Hagi.",
+     "name": "Aiba River"
     },
     "ja": {
-     "description": "山口県にある用水。"
+     "description": "18世紀に藩主・毛利宗広が開かせた、萩の町を流れる人工の川。"
     }
    }
   },
@@ -2368,22 +2432,23 @@
    "address": "徳島県阿南市",
    "lat": 33.9436,
    "lng": 134.6987,
-   "description": "位於德島縣的灌溉水路。",
+   "description": "由那賀川引水，灌溉阿南平野。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%B3%80%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的灌溉水路。"
+     "description": "由那賀川引水，灌溉阿南平野。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的灌溉水路。"
+     "description": "由那贺川引水，灌溉阿南平野。"
     },
     "en": {
-     "description": "An irrigation canal in Tokushima Prefecture."
+     "description": "A canal from the Naka River for the fields around Anan.",
+     "name": "Nakagawa Canal"
     },
     "ja": {
-     "description": "徳島県にある用水。"
+     "description": "那賀川の水で阿南市一帯の田を潤す用水。"
     }
    }
   },
@@ -2394,23 +2459,23 @@
    "address": "香川県観音寺市",
    "lat": 34.08333,
    "lng": 133.71667,
-   "description": "位於香川縣的灌溉水路。",
+   "description": "為解決香川縣長年缺水而興建的多目的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Kagawa Waterworks",
-     "description": "An irrigation canal in Kagawa Prefecture."
+     "name": "Kagawa Canal",
+     "description": "A multipurpose canal built to end Kagawa's chronic water shortages."
     },
     "zh-Hant": {
-     "description": "位於香川縣的灌溉水路。"
+     "description": "為解決香川縣長年缺水而興建的多目的水路。"
     },
     "zh-Hans": {
-     "description": "位于香川县的灌溉水路。"
+     "description": "为解决香川县长年缺水而兴建的多目的水路。"
     },
     "ja": {
-     "description": "香川県にある用水。"
+     "description": "香川県の慢性的な水不足を解消するために造られた多目的水路。"
     }
    }
   },
@@ -2421,22 +2486,23 @@
    "address": "愛媛県四国中央市",
    "lat": 33.936667,
    "lng": 133.571111,
-   "description": "位於愛媛縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "將銅山川的水引至四國中央市的水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E7%80%AC%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的灌溉水路。"
+     "description": "將銅山川的水引至四國中央市的水路。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的灌溉水路。"
+     "description": "将铜山川的水引至四国中央市的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Ehime Prefecture."
+     "description": "A canal carrying water from the Dozan River to Shikokuchuo.",
+     "name": "Dozan River Canal"
     },
     "ja": {
-     "description": "愛媛県にある用水。"
+     "description": "銅山川の水を四国中央市へ引く疏水。"
     }
    }
   },
@@ -2447,22 +2513,23 @@
    "address": "愛媛県久万高原町",
    "lat": 33.717778,
    "lng": 133.0325,
-   "description": "位於愛媛縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "以面河水庫為水源，灌溉道前與道後平野。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%A2%E6%B2%B3%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的灌溉水路。"
+     "description": "以面河水庫為水源，灌溉道前與道後平野。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的灌溉水路。"
+     "description": "以面河水库为水源，灌溉道前与道后平野。"
     },
     "en": {
-     "description": "An irrigation canal in Ehime Prefecture."
+     "description": "A canal from Omogo Dam to the Dozen and Dogo plains.",
+     "name": "Dozen-Dogo Canal"
     },
     "ja": {
-     "description": "愛媛県にある用水。"
+     "description": "面河ダムを水源に、道前・道後の平野を潤す用水。"
     }
    }
   },
@@ -2473,22 +2540,23 @@
    "address": "高知県香美市",
    "lat": 33.60386,
    "lng": 133.68625,
-   "description": "位於高知縣的灌溉水路。",
+   "description": "野中兼山於江戶初期築堰引物部川水的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的灌溉水路。"
+     "description": "野中兼山於江戶初期築堰引物部川水的水路。"
     },
     "zh-Hans": {
-     "description": "位于高知县的灌溉水路。"
+     "description": "野中兼山于江户初期筑堰引物部川水的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Kochi Prefecture."
+     "description": "Channels from the Yamada Weir, built by Nonaka Kenzan in the early Edo period.",
+     "name": "Yamada Weir Canals"
     },
     "ja": {
-     "description": "高知県にある用水。"
+     "description": "江戸初期に野中兼山が物部川に築いた山田堰から流れる用水。"
     }
    }
   },
@@ -2499,22 +2567,23 @@
    "address": "福岡県うきは市",
    "lat": 33.341479,
    "lng": 130.772707,
-   "description": "位於福岡縣的灌溉水路。",
+   "description": "17世紀由五位庄屋推動建成的大石堰所引水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的灌溉水路。"
+     "description": "17世紀由五位庄屋推動建成的大石堰所引水路。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的灌溉水路。"
+     "description": "17世纪由五位庄屋推动建成的大石堰所引水路。"
     },
     "en": {
-     "description": "An irrigation canal in Fukuoka Prefecture."
+     "description": "A canal from the Oishi Weir, built in the 17th century by five village heads.",
+     "name": "Oishi Canal"
     },
     "ja": {
-     "description": "福岡県にある用水。"
+     "description": "17世紀に五人の庄屋が力を合わせて築いた大石堰から引く用水。"
     }
    }
   },
@@ -2525,22 +2594,22 @@
    "address": "福岡県那珂川市",
    "lat": 33.510781,
    "lng": 130.424429,
-   "description": "位於福岡縣的灌溉水路。",
+   "description": "《日本書紀》中亦有記載的古老灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的灌溉水路。"
+     "description": "《日本書紀》中亦有記載的古老灌溉水路。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的灌溉水路。"
+     "description": "《日本书纪》中亦有记载的古老灌溉水路。"
     },
     "en": {
-     "description": "An irrigation canal in Fukuoka Prefecture."
+     "description": "An ancient irrigation channel mentioned in the Nihon Shoki chronicle."
     },
     "ja": {
-     "description": "福岡県にある用水。"
+     "description": "『日本書紀』にも記述のある古い灌漑用水路。"
     }
    }
   },
@@ -2551,23 +2620,23 @@
    "address": "福岡県朝倉市",
    "lat": 33.365371,
    "lng": 130.759267,
-   "description": "位於福岡縣的灌溉水路。",
+   "description": "以三連水車聞名，為日本最古老的實際運轉水車。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%B7%9D%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Horikawa Aqueduct",
-     "description": "An irrigation canal in Fukuoka Prefecture."
+     "name": "Horikawa Canal",
+     "description": "A canal with Japan's oldest working waterwheels, the triple wheel of Asakura."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的灌溉水路。"
+     "description": "以三連水車聞名，為日本最古老的實際運轉水車。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的灌溉水路。"
+     "description": "以三连水车闻名，为日本最古老的实际运转水车。"
     },
     "ja": {
-     "description": "福岡県にある用水。"
+     "description": "日本最古の実働する水車「朝倉の三連水車」がある用水路。"
     }
    }
   },
@@ -2578,22 +2647,23 @@
    "address": "福岡県柳川市",
    "lat": 33.164594,
    "lng": 130.408688,
-   "description": "位於福岡縣的灌溉水路。",
+   "description": "柳川城下町縱橫的水渠，以泛舟遊船聞名。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的灌溉水路。"
+     "description": "柳川城下町縱橫的水渠，以泛舟遊船聞名。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的灌溉水路。"
+     "description": "柳川城下町纵横的水渠，以泛舟游船闻名。"
     },
     "en": {
-     "description": "An irrigation canal in Fukuoka Prefecture."
+     "description": "The web of waterways in the castle town of Yanagawa, famous for its punts.",
+     "name": "Yanagawa Canals"
     },
     "ja": {
-     "description": "福岡県にある用水。"
+     "description": "城下町柳川に巡らされた掘割。川下りで知られる。"
     }
    }
   },
@@ -2604,22 +2674,23 @@
    "address": "佐賀県佐賀市",
    "lat": 33.260353,
    "lng": 130.291124,
-   "description": "位於佐賀縣的灌溉水路。",
+   "description": "成富兵庫茂安於江戶初期築石井樋，引水至佐賀城下。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的灌溉水路。"
+     "description": "成富兵庫茂安於江戶初期築石井樋，引水至佐賀城下。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的灌溉水路。"
+     "description": "成富兵库茂安于江户初期筑石井樋，引水至佐贺城下。"
     },
     "en": {
-     "description": "An irrigation canal in Saga Prefecture."
+     "description": "An early Edo-period system by Naritomi Shigeyasu that brought water to Saga Castle.",
+     "name": "Oide Weir (Ishiibi and Tafuse River)"
     },
     "ja": {
-     "description": "佐賀県にある用水。"
+     "description": "江戸初期に成富兵庫茂安が石井樋を築き、佐賀城下へ水を引いた。"
     }
    }
   },
@@ -2630,22 +2701,23 @@
    "address": "長崎県諫早市",
    "lat": 32.84797,
    "lng": 130.058617,
-   "description": "位於長崎縣的灌溉水路。",
+   "description": "灌溉諫早平野小野地區的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的灌溉水路。"
+     "description": "灌溉諫早平野小野地區的水路。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的灌溉水路。"
+     "description": "灌溉谏早平野小野地区的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Nagasaki Prefecture."
+     "description": "A canal irrigating the Ono district of Isahaya.",
+     "name": "Ono Canal"
     },
     "ja": {
-     "description": "長崎県にある用水。"
+     "description": "諫早市の小野地区の田を潤す用水。"
     }
    }
   },
@@ -2653,25 +2725,26 @@
    "id": "sosui-101",
    "name": "上井手用水",
    "prefecture": "熊本県",
-   "address": "熊本県南阿蘇村",
-   "lat": 32.848353,
-   "lng": 131.055208,
-   "description": "位於熊本縣的灌溉水路。",
+   "address": "熊本県大津町",
+   "lat": 32.882718,
+   "lng": 130.887339,
+   "description": "由白川取水的水路，1637年由細川忠利完成。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的灌溉水路。"
+     "description": "由白川取水的水路，1637年由細川忠利完成。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的灌溉水路。"
+     "description": "由白川取水的水路，1637年由细川忠利完成。"
     },
     "en": {
-     "description": "An irrigation canal in Kumamoto Prefecture."
+     "description": "A canal from the Shira River, completed in 1637 under Hosokawa Tadatoshi.",
+     "name": "Uwaide Canal"
     },
     "ja": {
-     "description": "熊本県にある用水。"
+     "description": "白川から取水し、細川忠利が1637年に完成させた用水。"
     }
    }
   },
@@ -2682,22 +2755,23 @@
    "address": "熊本県多良木町",
    "lat": 32.281153,
    "lng": 130.960282,
-   "description": "位於熊本縣的灌溉水路。",
+   "description": "開墾上球磨地方的兩條水路，百太郎溝相傳有人柱傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E5%A4%AA%E9%83%8E%E6%BA%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的灌溉水路。"
+     "description": "開墾上球磨地方的兩條水路，百太郎溝相傳有人柱傳說。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的灌溉水路。"
+     "description": "开垦上球磨地方的两条水路，百太郎沟相传有人柱传说。"
     },
     "en": {
-     "description": "An irrigation canal in Kumamoto Prefecture."
+     "description": "Two canals that opened the upper Kuma area to rice; one keeps a legend of human sacrifice.",
+     "name": "Kono and Hyakutaro Canals"
     },
     "ja": {
-     "description": "熊本県にある用水。"
+     "description": "上球磨地方の開田を進めた二つの用水。百太郎溝には人柱の伝説が残る。"
     }
    }
   },
@@ -2708,22 +2782,23 @@
    "address": "熊本県南阿蘇村",
    "lat": 32.848353,
    "lng": 131.055208,
-   "description": "位於熊本縣的灌溉水路。",
+   "description": "引阿蘇南麓湧泉灌溉水田的水路群。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的灌溉水路。"
+     "description": "引阿蘇南麓湧泉灌溉水田的水路群。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的灌溉水路。"
+     "description": "引阿苏南麓涌泉灌溉水田的水路群。"
     },
     "en": {
-     "description": "An irrigation canal in Kumamoto Prefecture."
+     "description": "Canals that carry spring water to the fields of Minamiaso.",
+     "name": "Minamiaso Canals"
     },
     "ja": {
-     "description": "熊本県にある用水。"
+     "description": "阿蘇南麓の湧き水などで南阿蘇村の田を潤す用水群。"
     }
    }
   },
@@ -2734,23 +2809,23 @@
    "address": "熊本県山都町",
    "lat": 32.681667,
    "lng": 130.993611,
-   "description": "位於熊本縣的灌溉水路。",
+   "description": "以石造水道橋「通潤橋」送水的山都町水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E6%BD%A4%E7%94%A8%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Tsūjun Irrigation Canal",
-     "description": "An irrigation canal in Kumamoto Prefecture."
+     "name": "Tsujun Canal",
+     "description": "The canal in Yamato that crosses a valley on the stone Tsujun Bridge."
     },
     "zh-Hant": {
-     "description": "位於熊本縣的灌溉水路。"
+     "description": "以石造水道橋「通潤橋」送水的山都町水路。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的灌溉水路。"
+     "description": "以石造水道桥「通润桥」送水的山都町水路。"
     },
     "ja": {
-     "description": "熊本県にある用水。"
+     "description": "石造りの水道橋・通潤橋で水を渡す、山都町の用水路。"
     }
    }
   },
@@ -2761,22 +2836,23 @@
    "address": "大分県豊後大野市",
    "lat": 32.963889,
    "lng": 131.451111,
-   "description": "位於大分縣的灌溉水路。",
+   "description": "灌溉緒方盆地的水路，附近有原尻瀑布。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%B0%BB%E3%81%AE%E6%BB%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的灌溉水路。"
+     "description": "灌溉緒方盆地的水路，附近有原尻瀑布。"
     },
     "zh-Hans": {
-     "description": "位于大分县的灌溉水路。"
+     "description": "灌溉绪方盆地的水路，附近有原尻瀑布。"
     },
     "en": {
-     "description": "An irrigation canal in Oita Prefecture."
+     "description": "Canals watering the Ogata basin, near the Harajiri Falls.",
+     "name": "Ogata Canal"
     },
     "ja": {
-     "description": "大分県にある用水。"
+     "description": "緒方の田園を潤す用水。近くに原尻の滝がある。"
     }
    }
   },
@@ -2787,22 +2863,23 @@
    "address": "大分県竹田市",
    "lat": 32.958863,
    "lng": 131.329677,
-   "description": "位於大分縣的灌溉水路。",
+   "description": "第3代藩主中川久清延攬熊澤蕃山開鑿的竹田水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的灌溉水路。"
+     "description": "第3代藩主中川久清延攬熊澤蕃山開鑿的竹田水路。"
     },
     "zh-Hans": {
-     "description": "位于大分县的灌溉水路。"
+     "description": "第3代藩主中川久清延揽熊泽蕃山开凿的竹田水路。"
     },
     "en": {
-     "description": "An irrigation canal in Oita Prefecture."
+     "description": "A Taketa canal built by the lord Nakagawa Hisakiyo with the scholar Kumazawa Banzan.",
+     "name": "Kibaru Canal"
     },
     "ja": {
-     "description": "大分県にある用水。"
+     "description": "岡藩主・中川久清が熊沢蕃山を招いて築いた、竹田市の農業用水。"
     }
    }
   },
@@ -2813,22 +2890,23 @@
    "address": "宮崎県西都市",
    "lat": 32.108636,
    "lng": 131.404677,
-   "description": "位於宮崎縣的灌溉水路。",
+   "description": "灌溉西都市平野的水堰與水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的灌溉水路。"
+     "description": "灌溉西都市平野的水堰與水路。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的灌溉水路。"
+     "description": "灌溉西都市平野的水堰与水路。"
     },
     "en": {
-     "description": "An irrigation canal in Miyazaki Prefecture."
+     "description": "A weir and canal irrigating the plain of Saito.",
+     "name": "Sugiyasu Weir"
     },
     "ja": {
-     "description": "宮崎県にある用水。"
+     "description": "西都市の平野を潤す堰と用水。"
     }
    }
   },
@@ -2836,25 +2914,26 @@
    "id": "sosui-108",
    "name": "清水篠井手用水",
    "prefecture": "鹿児島県",
-   "address": "鹿児島県霧島市",
-   "lat": 31.751119,
-   "lng": 130.75916,
-   "description": "位於鹿兒島縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "address": "鹿児島県南九州市",
+   "lat": 31.417778,
+   "lng": 130.424722,
+   "description": "以清水岩屋公園湧泉為水源的水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B2%A9%E5%B1%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的灌溉水路。"
+     "description": "以清水岩屋公園湧泉為水源的水路。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的灌溉水路。"
+     "description": "以清水岩屋公园涌泉为水源的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Kagoshima Prefecture."
+     "description": "A canal fed by the springs of Kiyomizu Iwaya Park.",
+     "name": "Kiyomizu Shinoide Canal"
     },
     "ja": {
-     "description": "鹿児島県にある用水。"
+     "description": "清水岩屋公園の湧き水を水源とする用水。"
     }
    }
   },
@@ -2865,22 +2944,23 @@
    "address": "鹿児島県湧水町",
    "lat": 32.01478,
    "lng": 130.74461,
-   "description": "位於鹿兒島縣的灌溉水路。",
+   "description": "以丸池湧泉為水源，灌溉90公頃農田。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的灌溉水路。"
+     "description": "以丸池湧泉為水源，灌溉90公頃農田。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的灌溉水路。"
+     "description": "以丸池涌泉为水源，灌溉90公顷农田。"
     },
     "en": {
-     "description": "An irrigation canal in Kagoshima Prefecture."
+     "description": "A canal from the Maruike Spring that irrigates 90 hectares.",
+     "name": "Tsutsuhano Canal"
     },
     "ja": {
-     "description": "鹿児島県にある用水。"
+     "description": "丸池湧水を水源に、90haの田を潤す疏水。"
     }
    }
   },
@@ -2891,22 +2971,23 @@
    "address": "沖縄県宮古島市",
    "lat": 24.804722,
    "lng": 125.281111,
-   "description": "位於沖繩縣的灌溉水路。",
-   "source_url": "https://j100s.com/sosui.html",
+   "description": "以地下水壩蓄水、灌溉宮古島農地的水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的灌溉水路。"
+     "description": "以地下水壩蓄水、灌溉宮古島農地的水路。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的灌溉水路。"
+     "description": "以地下水坝蓄水、灌溉宫古岛农地的水路。"
     },
     "en": {
-     "description": "An irrigation canal in Okinawa Prefecture."
+     "description": "A system that waters Miyako Island's farms from underground dams.",
+     "name": "Miyako Canal"
     },
     "ja": {
-     "description": "沖縄県にある用水。"
+     "description": "地下ダムにためた水で宮古島の畑を潤す用水。"
     }
    }
   }

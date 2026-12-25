@@ -30,22 +30,23 @@
    "address": "北海道七飯町",
    "lat": 41.89569,
    "lng": 140.69439,
-   "description": "位於北海道的行道樹。",
+   "description": "舊國道5號沿線約14公里、1200株的赤松行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的行道樹。"
+     "description": "舊國道5號沿線約14公里、1200株的赤松行道樹。"
     },
     "zh-Hans": {
-     "description": "位于北海道的行道树。"
+     "description": "旧国道5号沿线约14公里、1200株的赤松行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Hokkaido."
+     "description": "Some 1,200 red pines line 14 km of the old Route 5 near Hakodate.",
+     "name": "Akamatsu Kaido (Red Pine Road)"
     },
     "ja": {
-     "description": "北海道にある街路樹。"
+     "description": "旧国道5号沿いに約14km、1200本ほどのアカマツが続く。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道静内町",
    "lat": 42.34128,
    "lng": 142.36858,
-   "description": "位於北海道的行道樹。",
+   "description": "被譽為「日本第一櫻花行道」的筆直大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的行道樹。"
+     "description": "被譽為「日本第一櫻花行道」的筆直大道。"
     },
     "zh-Hans": {
-     "description": "位于北海道的行道树。"
+     "description": "被誉为「日本第一樱花行道」的笔直大道。"
     },
     "en": {
-     "description": "A tree-lined street in Hokkaido."
+     "description": "A straight avenue praised as Japan's finest cherry-tree road.",
+     "name": "Nijukken Road Cherry Avenue"
     },
     "ja": {
-     "description": "北海道にある街路樹。"
+     "description": "「日本一の桜並木」とたたえられる、まっすぐな桜の道。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "青森県十和田湖町",
    "lat": 40.58636,
    "lng": 141.10906,
-   "description": "位於青森縣的行道樹。",
+   "description": "十和田市的染井吉野櫻大道，又稱「駒街道」。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的行道樹。"
+     "description": "十和田市的染井吉野櫻大道，又稱「駒街道」。"
     },
     "zh-Hans": {
-     "description": "位于青森县的行道树。"
+     "description": "十和田市的染井吉野樱大道，又称「驹街道」。"
     },
     "en": {
-     "description": "A tree-lined street in Aomori Prefecture."
+     "description": "A Towada street of cherry trees, also called the Horse Road.",
+     "name": "Kanchogai-dori"
     },
     "ja": {
-     "description": "青森県にある街路樹。"
+     "description": "十和田市のソメイヨシノが並ぶ通り。「駒街道」とも呼ばれる。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "青森県弘前市",
    "lat": 40.823611,
    "lng": 140.741278,
-   "description": "位於青森縣的行道樹。",
+   "description": "弘前市內國道7號旁道的行道樹。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%937%E5%8F%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的行道樹。"
+     "description": "弘前市內國道7號旁道的行道樹。"
     },
     "zh-Hans": {
-     "description": "位于青森县的行道树。"
+     "description": "弘前市内国道7号旁道的行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Aomori Prefecture."
+     "description": "Roadside trees on the Route 7 bypass in Hirosaki.",
+     "name": "Route 7 Bypass (Hirosaki)"
     },
     "ja": {
-     "description": "青森県にある街路樹。"
+     "description": "弘前市を通る国道7号バイパスの街路樹。"
     }
    }
   },
@@ -134,22 +138,23 @@
    "address": "岩手県平泉町",
    "lat": 39.001528,
    "lng": 141.102722,
-   "description": "位於岩手縣的行道樹。",
+   "description": "通往世界遺產中尊寺的參道，老杉夾道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B0%8A%E5%AF%BA",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的行道樹。"
+     "description": "通往世界遺產中尊寺的參道，老杉夾道。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的行道树。"
+     "description": "通往世界遗产中尊寺的参道，老杉夹道。"
     },
     "en": {
-     "description": "A tree-lined street in Iwate Prefecture."
+     "description": "The cedar-lined approach to the World Heritage temple Chuson-ji.",
+     "name": "Tsukimizaka Cedar Avenue, Chuson-ji"
     },
     "ja": {
-     "description": "岩手県にある街路樹。"
+     "description": "世界遺産・中尊寺へ登る参道の杉並木。"
     }
    }
   },
@@ -160,22 +165,23 @@
    "address": "岩手県盛岡市",
    "lat": 39.70208,
    "lng": 141.1545,
-   "description": "位於岩手縣的行道樹。",
+   "description": "盛岡市北部的松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的行道樹。"
+     "description": "盛岡市北部的松樹行道。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的行道树。"
+     "description": "盛冈市北部的松树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Iwate Prefecture."
+     "description": "A row of old pines at Nabeyashiki in Morioka.",
+     "name": "Nabeyashiki Pine Avenue"
     },
     "ja": {
-     "description": "岩手県にある街路樹。"
+     "description": "盛岡市の鍋屋敷に残る松並木。"
     }
    }
   },
@@ -186,22 +192,23 @@
    "address": "岩手県盛岡市",
    "lat": 39.70208,
    "lng": 141.1545,
-   "description": "位於岩手縣的行道樹。",
+   "description": "岩手縣廳前的日本七葉樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的行道樹。"
+     "description": "岩手縣廳前的日本七葉樹行道。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的行道树。"
+     "description": "岩手县厅前的日本七叶树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Iwate Prefecture."
+     "description": "Japanese horse-chestnut trees in front of Iwate's prefectural office.",
+     "name": "Horse-Chestnut Avenue (Morioka)"
     },
     "ja": {
-     "description": "岩手県にある街路樹。"
+     "description": "岩手県庁の前に続くトチノキの並木。"
     }
    }
   },
@@ -212,22 +219,23 @@
    "address": "宮城県仙台市",
    "lat": 38.26822,
    "lng": 140.86942,
-   "description": "位於宮城縣的行道樹。",
+   "description": "「杜之都」仙台代表性的欅木林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的行道樹。"
+     "description": "「杜之都」仙台代表性的欅木林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的行道树。"
+     "description": "「杜之都」仙台代表性的榉木林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Miyagi Prefecture."
+     "description": "The zelkova avenue that stands for Sendai, City of Trees.",
+     "name": "Jozenji-dori Avenue"
     },
     "ja": {
-     "description": "宮城県にある街路樹。"
+     "description": "「杜の都」仙台を代表するケヤキ並木の通り。"
     }
    }
   },
@@ -238,22 +246,23 @@
    "address": "宮城県大河原町、柴田町",
    "lat": 38.0675,
    "lng": 140.813056,
-   "description": "位於宮城縣的行道樹。",
+   "description": "白石川堤防上約1200株的櫻花行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的行道樹。"
+     "description": "白石川堤防上約1200株的櫻花行道。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的行道树。"
+     "description": "白石川堤防上约1200株的樱花行道。"
     },
     "en": {
-     "description": "A tree-lined street in Miyagi Prefecture."
+     "description": "About 1,200 cherry trees along the banks of the Shiroishi River.",
+     "name": "Hitome Senbon-zakura"
     },
     "ja": {
-     "description": "宮城県にある街路樹。"
+     "description": "白石川の堤防に約1200本の桜が続く。"
     }
    }
   },
@@ -264,22 +273,23 @@
    "address": "秋田県角館町",
    "lat": 39.59628,
    "lng": 140.56203,
-   "description": "位於秋田縣的行道樹。",
+   "description": "黑板牆與垂枝櫻相映的武家町大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的行道樹。"
+     "description": "黑板牆與垂枝櫻相映的武家町大道。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的行道树。"
+     "description": "黑板墙与垂枝樱相映的武家町大道。"
     },
     "en": {
-     "description": "A tree-lined street in Akita Prefecture."
+     "description": "Weeping cherries over the black fences of Kakunodate's samurai street.",
+     "name": "Samurai Residence Street, Kakunodate"
     },
     "ja": {
-     "description": "秋田県にある街路樹。"
+     "description": "角館の武家屋敷が並ぶ通り。シダレザクラの名所。"
     }
    }
   },
@@ -290,22 +300,23 @@
    "address": "秋田県千畑町",
    "lat": 39.46164,
    "lng": 140.58214,
-   "description": "位於秋田縣的行道樹。",
+   "description": "千畑地區與坂本理一郎有關的松杉行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的行道樹。"
+     "description": "千畑地區與坂本理一郎有關的松杉行道。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的行道树。"
+     "description": "千畑地区与坂本理一郎有关的松杉行道。"
     },
     "en": {
-     "description": "A tree-lined street in Akita Prefecture."
+     "description": "A pine and cedar avenue linked to the Meiji statesman Sakamoto Riichiro.",
+     "name": "Pine and Cedar Avenue (Misato)"
     },
     "ja": {
-     "description": "秋田県にある街路樹。"
+     "description": "千畑の坂本理一郎ゆかりの松と杉の並木。"
     }
    }
   },
@@ -316,22 +327,23 @@
    "address": "山形県羽黒町",
    "lat": 38.7008,
    "lng": 139.9825,
-   "description": "位於山形縣的行道樹。",
+   "description": "羽黑山參道旁的杉樹行道，附近有國寶五重塔。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%BB%92%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的行道樹。"
+     "description": "羽黑山參道旁的杉樹行道，附近有國寶五重塔。"
     },
     "zh-Hans": {
-     "description": "位于山形县的行道树。"
+     "description": "羽黑山参道旁的杉树行道，附近有国宝五重塔。"
     },
     "en": {
-     "description": "A tree-lined street in Yamagata Prefecture."
+     "description": "Giant cedars on the pilgrims' path up Mt. Haguro, near a National Treasure pagoda.",
+     "name": "Cedar Avenue of Mt. Haguro"
     },
     "ja": {
-     "description": "山形県にある街路樹。"
+     "description": "羽黒山の参道に続く杉並木。国宝の五重塔が近くに立つ。"
     }
    }
   },
@@ -342,22 +354,23 @@
    "address": "山形県高畠町",
    "lat": 38.00275,
    "lng": 140.18908,
-   "description": "位於山形縣的行道樹。",
+   "description": "舊山形交通高畠線廢線遺跡改建的綠道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的行道樹。"
+     "description": "舊山形交通高畠線廢線遺跡改建的綠道。"
     },
     "zh-Hans": {
-     "description": "位于山形县的行道树。"
+     "description": "旧山形交通高畠线废线遗迹改建的绿道。"
     },
     "en": {
-     "description": "A tree-lined street in Yamagata Prefecture."
+     "description": "A green path on the bed of the old Takahata railway.",
+     "name": "Mahoroba Green Path"
     },
     "ja": {
-     "description": "山形県にある街路樹。"
+     "description": "鉄道・高畠線の廃線跡を生かした緑道。"
     }
    }
   },
@@ -368,23 +381,23 @@
    "address": "福島県白河市",
    "lat": 37.11,
    "lng": 140.22,
-   "description": "位於福島縣的行道樹。",
+   "description": "日本最古老公園南湖畔的赤松。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nanko Park",
-     "description": "A tree-lined street in Fukushima Prefecture."
+     "description": "Red pines beside Lake Nanko, in what is called Japan's oldest park."
     },
     "zh-Hant": {
-     "description": "位於福島縣的行道樹。"
+     "description": "日本最古老公園南湖畔的赤松。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的行道树。"
+     "description": "日本最古老公园南湖畔的赤松。"
     },
     "ja": {
-     "description": "福島県にある街路樹。"
+     "description": "日本最古の公園といわれる南湖のほとりのアカマツ。"
     }
    }
   },
@@ -395,22 +408,23 @@
    "address": "茨城県つくば市",
    "lat": 36.08347,
    "lng": 140.07644,
-   "description": "位於茨城縣的行道樹。",
+   "description": "筑波研究學園都市中，長9公里的三角楓行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的行道樹。"
+     "description": "筑波研究學園都市中，長9公里的三角楓行道。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的行道树。"
+     "description": "筑波研究学园都市中，长9公里的三角枫行道。"
     },
     "en": {
-     "description": "A tree-lined street in Ibaraki Prefecture."
+     "description": "Nine kilometres of trident maples through Tsukuba Science City.",
+     "name": "Gakuen-Higashi Odori"
     },
     "ja": {
-     "description": "茨城県にある街路樹。"
+     "description": "筑波研究学園都市を貫く、長さ9kmのトウカエデ並木。"
     }
    }
   },
@@ -421,22 +435,23 @@
    "address": "茨城県ひたちなか市",
    "lat": 36.39669,
    "lng": 140.53467,
-   "description": "位於茨城縣的行道樹。",
+   "description": "常陸那珂市中心街道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的行道樹。"
+     "description": "常陸那珂市中心街道的行道樹。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的行道树。"
+     "description": "常陆那珂市中心街道的行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Ibaraki Prefecture."
+     "description": "A tree-lined street in the city of Hitachinaka.",
+     "name": "Showa-dori (Hitachinaka)"
     },
     "ja": {
-     "description": "茨城県にある街路樹。"
+     "description": "ひたちなか市の市街を通る昭和通りの並木。"
     }
    }
   },
@@ -447,23 +462,23 @@
    "address": "栃木県今市市、日光市",
    "lat": 36.72,
    "lng": 139.69,
-   "description": "位於栃木縣的行道樹。",
+   "description": "日光街道等三條街道的杉樹行道，特別史跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%89%E4%B8%A6%E6%9C%A8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Cedar Avenue of Nikkō",
-     "description": "A tree-lined street in Tochigi Prefecture."
+     "description": "Cedar avenues on three old highways to Nikko, protected as a Special Historic Site."
     },
     "zh-Hant": {
-     "description": "位於栃木縣的行道樹。"
+     "description": "日光街道等三條街道的杉樹行道，特別史跡。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的行道树。"
+     "description": "日光街道等三条街道的杉树行道，特别史迹。"
     },
     "ja": {
-     "description": "栃木県にある街路樹。"
+     "description": "三つの街道にまたがる杉並木。国の特別史跡と特別天然記念物。"
     }
    }
   },
@@ -474,22 +489,23 @@
    "address": "栃木県宇都宮市",
    "lat": 36.55511,
    "lng": 139.88256,
-   "description": "位於栃木縣的行道樹。",
+   "description": "栃木縣廳前的日本七葉樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的行道樹。"
+     "description": "栃木縣廳前的日本七葉樹行道。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的行道树。"
+     "description": "栃木县厅前的日本七叶树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Tochigi Prefecture."
+     "description": "Horse-chestnut trees leading to Tochigi's prefectural office.",
+     "name": "Horse-Chestnut Avenue (Utsunomiya)"
     },
     "ja": {
-     "description": "栃木県にある街路樹。"
+     "description": "栃木県庁の前に続くトチノキの並木。"
     }
    }
   },
@@ -500,22 +516,23 @@
    "address": "群馬県前橋市",
    "lat": 36.3895,
    "lng": 139.06344,
-   "description": "位於群馬縣的行道樹。",
+   "description": "前橋車站前筆直延伸的欅木行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的行道樹。"
+     "description": "前橋車站前筆直延伸的欅木行道。"
     },
     "zh-Hans": {
-     "description": "位于群马县的行道树。"
+     "description": "前桥车站前笔直延伸的榉木行道。"
     },
     "en": {
-     "description": "A tree-lined street in Gunma Prefecture."
+     "description": "A straight line of zelkovas from Maebashi Station.",
+     "name": "Maebashi Station Zelkova Avenue"
     },
     "ja": {
-     "description": "群馬県にある街路樹。"
+     "description": "前橋駅の前からまっすぐのびるケヤキ並木。"
     }
    }
   },
@@ -526,22 +543,23 @@
    "address": "群馬県大泉町",
    "lat": 36.264062,
    "lng": 139.40532,
-   "description": "位於群馬縣的行道樹。",
+   "description": "西小泉車站前延伸的步道，點綴雕刻與水路。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的行道樹。"
+     "description": "西小泉車站前延伸的步道，點綴雕刻與水路。"
     },
     "zh-Hans": {
-     "description": "位于群马县的行道树。"
+     "description": "西小泉车站前延伸的步道，点缀雕刻与水路。"
     },
     "en": {
-     "description": "A tree-lined street in Gunma Prefecture."
+     "description": "A promenade with water channels and sculptures in Oizumi.",
+     "name": "Izumi Green Path"
     },
     "ja": {
-     "description": "群馬県にある街路樹。"
+     "description": "西小泉駅の前から続く遊歩道。噴水や水路、彫刻がある。"
     }
    }
   },
@@ -552,22 +570,23 @@
    "address": "埼玉県浦和市～所沢市",
    "lat": 35.896878,
    "lng": 139.767919,
-   "description": "位於埼玉縣的行道樹。",
+   "description": "約17公里、日本最長的欅木行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93463%E5%8F%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的行道樹。"
+     "description": "約17公里、日本最長的欅木行道。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的行道树。"
+     "description": "约17公里、日本最长的榉木行道。"
     },
     "en": {
-     "description": "A tree-lined street in Saitama Prefecture."
+     "description": "At about 17 km, Japan's longest avenue of zelkova trees.",
+     "name": "National Route 463 Zelkova Avenue"
     },
     "ja": {
-     "description": "埼玉県にある街路樹。"
+     "description": "約17km続く、日本最長のケヤキ並木。"
     }
    }
   },
@@ -578,22 +597,23 @@
    "address": "埼玉県三郷市～和光市",
    "lat": 35.83014,
    "lng": 139.87233,
-   "description": "位於埼玉縣的行道樹。",
+   "description": "東京外環道路兩側保護環境的綠帶。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的行道樹。"
+     "description": "東京外環道路兩側保護環境的綠帶。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的行道树。"
+     "description": "东京外环道路两侧保护环境的绿带。"
     },
     "en": {
-     "description": "A tree-lined street in Saitama Prefecture."
+     "description": "A green belt planted along Tokyo's outer ring road.",
+     "name": "Tokyo Gaikan Expressway Green Belt"
     },
     "ja": {
-     "description": "埼玉県にある街路樹。"
+     "description": "東京外かく環状道路に沿って設けられた緑の帯。"
     }
    }
   },
@@ -604,22 +624,23 @@
    "address": "千葉県千葉市",
    "lat": 35.60728,
    "lng": 140.10636,
-   "description": "位於千葉縣的行道樹。",
+   "description": "橫貫千葉市Asumigaoka住宅區的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的行道樹。"
+     "description": "橫貫千葉市Asumigaoka住宅區的林蔭大道。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的行道树。"
+     "description": "横贯千叶市Asumigaoka住宅区的林荫大道。"
     },
     "en": {
-     "description": "A tree-lined street in Chiba Prefecture."
+     "description": "A broad avenue through Chiba's Asumigaoka district.",
+     "name": "Asumi Odori"
     },
     "ja": {
-     "description": "千葉県にある街路樹。"
+     "description": "千葉市のあすみが丘を東西に横切る並木の大通り。"
     }
    }
   },
@@ -630,22 +651,23 @@
    "address": "千葉県松戸市",
    "lat": 35.78764,
    "lng": 139.90317,
-   "description": "位於千葉縣的行道樹。",
+   "description": "松戶市常盤平住宅區的欅木隧道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的行道樹。"
+     "description": "松戶市常盤平住宅區的欅木隧道。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的行道树。"
+     "description": "松户市常盘平住宅区的榉木隧道。"
     },
     "en": {
-     "description": "A tree-lined street in Chiba Prefecture."
+     "description": "A tunnel of zelkovas in the Tokiwadaira district of Matsudo.",
+     "name": "Tokiwadaira Keyaki-dori"
     },
     "ja": {
-     "description": "千葉県にある街路樹。"
+     "description": "松戸市の団地の町・常盤平のケヤキ並木。"
     }
    }
   },
@@ -656,22 +678,23 @@
    "address": "東京都千代田区",
    "lat": 35.69,
    "lng": 139.75,
-   "description": "位於東京都的行道樹。",
+   "description": "自櫻田門延伸、穿越霞關官廳街的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的行道樹。"
+     "description": "自櫻田門延伸、穿越霞關官廳街的林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于东京都的行道树。"
+     "description": "自樱田门延伸、穿越霞关官厅街的林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Tokyo."
+     "description": "A tree-lined stretch of Route 1 through Tokyo's government district.",
+     "name": "Sakurada-dori"
     },
     "ja": {
-     "description": "東京都にある街路樹。"
+     "description": "桜田門から霞が関の官庁街を通る国道1号の並木。"
     }
    }
   },
@@ -682,22 +705,23 @@
    "address": "東京都港区、渋谷区",
    "lat": 35.65803,
    "lng": 139.75153,
-   "description": "位於東京都的行道樹。",
+   "description": "明治神宮的參道，欅木林蔭的時尚街。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的行道樹。"
+     "description": "明治神宮的參道，欅木林蔭的時尚街。"
     },
     "zh-Hans": {
-     "description": "位于东京都的行道树。"
+     "description": "明治神宫的参道，榉木林荫的时尚街。"
     },
     "en": {
-     "description": "A tree-lined street in Tokyo."
+     "description": "The zelkova-shaded approach to Meiji Shrine, now a fashion street.",
+     "name": "Omotesando Zelkova Avenue"
     },
     "ja": {
-     "description": "東京都にある街路樹。"
+     "description": "明治神宮の参道。ケヤキ並木とファッションの街。"
     }
    }
   },
@@ -708,22 +732,23 @@
    "address": "東京都港区",
    "lat": 35.65803,
    "lng": 139.75153,
-   "description": "位於東京都的行道樹。",
+   "description": "通往聖德記念繪畫館的銀杏行道，秋季一片金黃。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的行道樹。"
+     "description": "通往聖德記念繪畫館的銀杏行道，秋季一片金黃。"
     },
     "zh-Hans": {
-     "description": "位于东京都的行道树。"
+     "description": "通往圣德记念绘画馆的银杏行道，秋季一片金黄。"
     },
     "en": {
-     "description": "A tree-lined street in Tokyo."
+     "description": "Ginkgo trees that turn gold on the way to the Memorial Picture Gallery.",
+     "name": "Meiji Jingu Gaien Ginkgo Avenue"
     },
     "ja": {
-     "description": "東京都にある街路樹。"
+     "description": "聖徳記念絵画館へ続くイチョウ並木。秋には金色に染まる。"
     }
    }
   },
@@ -734,22 +759,23 @@
    "address": "東京都府中市",
    "lat": 35.6694,
    "lng": 139.4775,
-   "description": "位於東京都的行道樹。",
+   "description": "大國魂神社參道，國家天然紀念物。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的行道樹。"
+     "description": "大國魂神社參道，國家天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于东京都的行道树。"
+     "description": "大国魂神社参道，国家天然纪念物。"
     },
     "en": {
-     "description": "A tree-lined street in Tokyo."
+     "description": "The zelkova-lined approach to Okunitama Shrine, a Natural Monument.",
+     "name": "Baba-Daimon Zelkova Avenue"
     },
     "ja": {
-     "description": "東京都にある街路樹。"
+     "description": "大國魂神社の参道のケヤキ並木。国の天然記念物。"
     }
    }
   },
@@ -760,22 +786,23 @@
    "address": "神奈川県横浜市",
    "lat": 35.45033,
    "lng": 139.63422,
-   "description": "位於神奈川縣的行道樹。",
+   "description": "山下公園旁的銀杏行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的行道樹。"
+     "description": "山下公園旁的銀杏行道。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的行道树。"
+     "description": "山下公园旁的银杏行道。"
     },
     "en": {
-     "description": "A tree-lined street in Kanagawa Prefecture."
+     "description": "A ginkgo-lined street beside Yokohama's Yamashita Park.",
+     "name": "Yamashita Koen-dori"
     },
     "ja": {
-     "description": "神奈川県にある街路樹。"
+     "description": "山下公園に沿ってのびるイチョウ並木の通り。"
     }
    }
   },
@@ -786,22 +813,23 @@
    "address": "神奈川県相模原市",
    "lat": 35.459442,
    "lng": 139.623516,
-   "description": "位於神奈川縣的行道樹。",
+   "description": "相模原市區國道16號的林蔭道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%9316%E5%8F%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的行道樹。"
+     "description": "相模原市區國道16號的林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的行道树。"
+     "description": "相模原市区国道16号的林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Kanagawa Prefecture."
+     "description": "A tree-lined stretch of Route 16 in Sagamihara.",
+     "name": "National Route 16 (Sagamihara)"
     },
     "ja": {
-     "description": "神奈川県にある街路樹。"
+     "description": "相模原の市街地を通る国道16号の並木道。"
     }
    }
   },
@@ -812,22 +840,23 @@
    "address": "神奈川県大磯町",
    "lat": 35.30689,
    "lng": 139.31131,
-   "description": "位於神奈川縣的行道樹。",
+   "description": "大磯町保留江戶時代風貌的東海道松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的行道樹。"
+     "description": "大磯町保留江戶時代風貌的東海道松樹行道。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的行道树。"
+     "description": "大矶町保留江户时代风貌的东海道松树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Kanagawa Prefecture."
+     "description": "Old pines in Oiso that recall the Edo-period Tokaido.",
+     "name": "Tokaido Pine Avenue (Oiso)"
     },
     "ja": {
-     "description": "神奈川県にある街路樹。"
+     "description": "大磯に残る、江戸時代の東海道をしのばせる松並木。"
     }
    }
   },
@@ -838,22 +867,23 @@
    "address": "新潟県中之口町",
    "lat": 37.71736,
    "lng": 138.968,
-   "description": "位於新潟縣的行道樹。",
+   "description": "曬稻用的「稻架木」行道，越後平原的象徵。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的行道樹。"
+     "description": "曬稻用的「稻架木」行道，越後平原的象徵。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的行道树。"
+     "description": "晒稻用的「稻架木」行道，越后平原的象征。"
     },
     "en": {
-     "description": "A tree-lined street in Niigata Prefecture."
+     "description": "Trees once used as racks for drying rice, a sight of the Echigo plain.",
+     "name": "Kadota Haza-tree Avenue"
     },
     "ja": {
-     "description": "新潟県にある街路樹。"
+     "description": "稲を干すための木が並ぶ、越後平野の農村らしい並木。"
     }
    }
   },
@@ -864,22 +894,23 @@
    "address": "新潟県豊栄市",
    "lat": 37.918613,
    "lng": 139.22574,
-   "description": "位於新潟縣的行道樹。",
+   "description": "新潟市北區朝日町的水杉行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的行道樹。"
+     "description": "新潟市北區朝日町的水杉行道。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的行道树。"
+     "description": "新潟市北区朝日町的水杉行道。"
     },
     "en": {
-     "description": "A tree-lined street in Niigata Prefecture."
+     "description": "Dawn redwoods in the Asahimachi district of old Toyosaka.",
+     "name": "Asahimachi Dawn Redwoods"
     },
     "ja": {
-     "description": "新潟県にある街路樹。"
+     "description": "旧豊栄市朝日町のメタセコイア並木。"
     }
    }
   },
@@ -890,22 +921,22 @@
    "address": "富山県富山市",
    "lat": 36.69592,
    "lng": 137.21369,
-   "description": "位於富山縣的行道樹。",
+   "description": "富山市市道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的行道樹。"
+     "description": "富山市市道的行道樹。"
     },
     "zh-Hans": {
-     "description": "位于富山县的行道树。"
+     "description": "富山市市道的行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Toyama Prefecture."
+     "description": "A tree-lined city street in Toyama."
     },
     "ja": {
-     "description": "富山県にある街路樹。"
+     "description": "富山市の市道に続く並木。"
     }
    }
   },
@@ -916,23 +947,23 @@
    "address": "富山県高岡市",
    "lat": 36.736167,
    "lng": 137.016472,
-   "description": "位於富山縣的行道樹。",
+   "description": "連接瑞龍寺與前田利長墓所的參道，長八町。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%81%E9%81%93",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hatchō-michi",
-     "description": "A tree-lined street in Toyama Prefecture."
+     "description": "The avenue linking Zuiryu-ji and the grave of Maeda Toshinaga."
     },
     "zh-Hant": {
-     "description": "位於富山縣的行道樹。"
+     "description": "連接瑞龍寺與前田利長墓所的參道，長八町。"
     },
     "zh-Hans": {
-     "description": "位于富山县的行道树。"
+     "description": "连接瑞龙寺与前田利长墓所的参道，长八町。"
     },
     "ja": {
-     "description": "富山県にある街路樹。"
+     "description": "瑞龍寺と前田利長の墓所を結ぶ、八町の参道。"
     }
    }
   },
@@ -943,22 +974,23 @@
    "address": "石川県金沢市",
    "lat": 36.56106,
    "lng": 136.6565,
-   "description": "位於石川縣的行道樹。",
+   "description": "位於金澤城與兼六園之間的舊護城河道路。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的行道樹。"
+     "description": "位於金澤城與兼六園之間的舊護城河道路。"
     },
     "zh-Hans": {
-     "description": "位于石川县的行道树。"
+     "description": "位于金泽城与兼六园之间的旧护城河道路。"
     },
     "en": {
-     "description": "A tree-lined street in Ishikawa Prefecture."
+     "description": "A road in the old moat between Kanazawa Castle and Kenrokuen.",
+     "name": "Hyakkenbori-dori"
     },
     "ja": {
-     "description": "石川県にある街路樹。"
+     "description": "金沢城の堀跡、城と兼六園の間を通る道。"
     }
    }
   },
@@ -969,22 +1001,23 @@
    "address": "石川県金沢市",
    "lat": 36.560745,
    "lng": 136.6578,
-   "description": "位於石川縣的行道樹。",
+   "description": "金澤廣坂一帶的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的行道樹。"
+     "description": "金澤廣坂一帶的林蔭大道。"
     },
     "zh-Hans": {
-     "description": "位于石川县的行道树。"
+     "description": "金泽广坂一带的林荫大道。"
     },
     "en": {
-     "description": "A tree-lined street in Ishikawa Prefecture."
+     "description": "A tree-lined avenue in Kanazawa's Hirosaka district.",
+     "name": "Hirosaka Odori"
     },
     "ja": {
-     "description": "石川県にある街路樹。"
+     "description": "金沢の広坂を通る並木の大通り。"
     }
    }
   },
@@ -995,22 +1028,23 @@
    "address": "福井県勝山市",
    "lat": 36.043917,
    "lng": 136.542111,
-   "description": "位於福井縣的行道樹。",
+   "description": "室町時代石板鋪成的1.2公里老杉參道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B3%89%E5%AF%BA%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的行道樹。"
+     "description": "室町時代石板鋪成的1.2公里老杉參道。"
     },
     "zh-Hans": {
-     "description": "位于福井县的行道树。"
+     "description": "室町时代石板铺成的1.2公里老杉参道。"
     },
     "en": {
-     "description": "A tree-lined street in Fukui Prefecture."
+     "description": "A 1.2 km cedar-lined path paved with stones in the Muromachi period.",
+     "name": "Approach to Heisen-ji"
     },
     "ja": {
-     "description": "福井県にある街路樹。"
+     "description": "室町時代の石畳が残る、約1.2kmの杉の参道。"
     }
    }
   },
@@ -1021,22 +1055,23 @@
    "address": "山梨県甲府市",
    "lat": 35.66214,
    "lng": 138.56822,
-   "description": "位於山梨縣的行道樹。",
+   "description": "貫穿甲府市中心的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的行道樹。"
+     "description": "貫穿甲府市中心的林蔭大道。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的行道树。"
+     "description": "贯穿甲府市中心的林荫大道。"
     },
     "en": {
-     "description": "A tree-lined street in Yamanashi Prefecture."
+     "description": "The tree-lined main avenue of Kofu.",
+     "name": "Heiwa-dori (Kofu)"
     },
     "ja": {
-     "description": "山梨県にある街路樹。"
+     "description": "甲府の中心をのびる大通りの並木。"
     }
    }
   },
@@ -1047,22 +1082,23 @@
    "address": "山梨県河口湖町",
    "lat": 35.50125,
    "lng": 138.76511,
-   "description": "位於山梨縣的行道樹。",
+   "description": "河口湖町的赤松行道，富士山麓風景。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的行道樹。"
+     "description": "河口湖町的赤松行道，富士山麓風景。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的行道树。"
+     "description": "河口湖町的赤松行道，富士山麓风景。"
     },
     "en": {
-     "description": "A tree-lined street in Yamanashi Prefecture."
+     "description": "Red pines near Lake Kawaguchi at the foot of Mt. Fuji.",
+     "name": "Red Pine Avenue (Kawaguchiko)"
     },
     "ja": {
-     "description": "山梨県にある街路樹。"
+     "description": "富士山のふもと、河口湖町のアカマツ並木。"
     }
    }
   },
@@ -1073,23 +1109,23 @@
    "address": "長野県松本市",
    "lat": 36.238889,
    "lng": 137.969167,
-   "description": "位於長野縣的行道樹。",
+   "description": "國寶松本城北側的連香樹行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Matsumoto Castle",
-     "description": "A tree-lined street in Nagano Prefecture."
+     "description": "Katsura trees on the north side of Matsumoto Castle."
     },
     "zh-Hant": {
-     "description": "位於長野縣的行道樹。"
+     "description": "國寶松本城北側的連香樹行道。"
     },
     "zh-Hans": {
-     "description": "位于长野县的行道树。"
+     "description": "国宝松本城北侧的连香树行道。"
     },
     "ja": {
-     "description": "長野県にある街路樹。"
+     "description": "国宝・松本城の北側に続くカツラの並木。"
     }
    }
   },
@@ -1100,22 +1136,23 @@
    "address": "長野県軽井沢町",
    "lat": 36.34842,
    "lng": 138.59703,
-   "description": "位於長野縣的行道樹。",
+   "description": "舊輕井澤別墅區的落葉松行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的行道樹。"
+     "description": "舊輕井澤別墅區的落葉松行道。"
     },
     "zh-Hans": {
-     "description": "位于长野县的行道树。"
+     "description": "旧轻井泽别墅区的落叶松行道。"
     },
     "en": {
-     "description": "A tree-lined street in Nagano Prefecture."
+     "description": "Larch trees along a road in the old resort of Karuizawa.",
+     "name": "Larch Avenue of Kyu-Karuizawa"
     },
     "ja": {
-     "description": "長野県にある街路樹。"
+     "description": "旧軽井沢の別荘地に続くカラマツの並木。"
     }
    }
   },
@@ -1126,22 +1163,23 @@
    "address": "岐阜県岐阜市",
    "lat": 35.421587,
    "lng": 136.751166,
-   "description": "位於岐阜縣的行道樹。",
+   "description": "岐阜市約600公尺的欅木行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的行道樹。"
+     "description": "岐阜市約600公尺的欅木行道。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的行道树。"
+     "description": "岐阜市约600公尺的榉木行道。"
     },
     "en": {
-     "description": "A tree-lined street in Gifu Prefecture."
+     "description": "A 600 m avenue of zelkovas in central Gifu.",
+     "name": "Hongomachi-dori"
     },
     "ja": {
-     "description": "岐阜県にある街路樹。"
+     "description": "岐阜市の中心に約600m続くケヤキ並木。"
     }
    }
   },
@@ -1152,23 +1190,23 @@
    "address": "岐阜県海津町",
    "lat": 35.138889,
    "lng": 136.668889,
-   "description": "位於岐阜縣的行道樹。",
+   "description": "薩摩藩士治水工程後所植的松樹堤防。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%9C%AC%E6%9D%BE%E5%8E%9F_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Senbonmatsubara",
-     "description": "A tree-lined street in Gifu Prefecture."
+     "description": "Pines on a river dyke built at great cost by Satsuma samurai."
     },
     "zh-Hant": {
-     "description": "位於岐阜縣的行道樹。"
+     "description": "薩摩藩士治水工程後所植的松樹堤防。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的行道树。"
+     "description": "萨摩藩士治水工程后所植的松树堤防。"
     },
     "ja": {
-     "description": "岐阜県にある街路樹。"
+     "description": "薩摩藩士が苦労して築いた治水の堤に続く松並木。"
     }
    }
   },
@@ -1179,22 +1217,23 @@
    "address": "静岡県沼津市",
    "lat": 35.122894,
    "lng": 138.86152,
-   "description": "位於靜岡縣的行道樹。",
+   "description": "沼津市東熊堂線的烏桕行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的行道樹。"
+     "description": "沼津市東熊堂線的烏桕行道。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的行道树。"
+     "description": "沼津市东熊堂线的乌桕行道。"
     },
     "en": {
-     "description": "A tree-lined street in Shizuoka Prefecture."
+     "description": "Chinese tallow trees along a street in Numazu.",
+     "name": "Chinese Tallow Avenue (Numazu)"
     },
     "ja": {
-     "description": "静岡県にある街路樹。"
+     "description": "沼津市の東熊堂線に続くナンキンハゼの並木。"
     }
    }
   },
@@ -1205,22 +1244,23 @@
    "address": "静岡県舞阪町",
    "lat": 34.68742,
    "lng": 137.60794,
-   "description": "位於靜岡縣的行道樹。",
+   "description": "舞坂宿入口處保留的東海道松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的行道樹。"
+     "description": "舞坂宿入口處保留的東海道松樹行道。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的行道树。"
+     "description": "舞坂宿入口处保留的东海道松树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Shizuoka Prefecture."
+     "description": "Pines that still line the Tokaido near Maisaka post town.",
+     "name": "Old Tokaido Pine Avenue (Maisaka)"
     },
     "ja": {
-     "description": "静岡県にある街路樹。"
+     "description": "東海道の舞坂宿の手前に残る松並木。"
     }
    }
   },
@@ -1231,23 +1271,23 @@
    "address": "愛知県名古屋市",
    "lat": 35.173791,
    "lng": 136.908165,
-   "description": "位於愛知縣的行道樹。",
+   "description": "名古屋中心的百米道路，以樟樹等綠意聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%B1%8B%E5%A4%A7%E9%80%9A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hisaya-odori Avenue",
-     "description": "A tree-lined street in Aichi Prefecture."
+     "description": "Nagoya's 100-metre-wide boulevard, green with camphor trees."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的行道樹。"
+     "description": "名古屋中心的百米道路，以樟樹等綠意聞名。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的行道树。"
+     "description": "名古屋中心的百米道路，以樟树等绿意闻名。"
     },
     "ja": {
-     "description": "愛知県にある街路樹。"
+     "description": "名古屋の中心を貫く100m道路。クスノキなどの緑が豊か。"
     }
    }
   },
@@ -1258,22 +1298,23 @@
    "address": "愛知県豊橋市",
    "lat": 34.76917,
    "lng": 137.39153,
-   "description": "位於愛知縣的行道樹。",
+   "description": "豐橋市的樟樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的行道樹。"
+     "description": "豐橋市的樟樹行道。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的行道树。"
+     "description": "丰桥市的樟树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Aichi Prefecture."
+     "description": "A street of camphor trees in Toyohashi.",
+     "name": "Kusunoki-dori (Toyohashi)"
     },
     "ja": {
-     "description": "愛知県にある街路樹。"
+     "description": "豊橋市のクスノキの並木道。"
     }
    }
   },
@@ -1284,22 +1325,23 @@
    "address": "三重県四日市市",
    "lat": 34.971084,
    "lng": 136.612216,
-   "description": "位於三重縣的行道樹。",
+   "description": "四日市市中心大道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的行道樹。"
+     "description": "四日市市中心大道的行道樹。"
     },
     "zh-Hans": {
-     "description": "位于三重县的行道树。"
+     "description": "四日市市中心大道的行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Mie Prefecture."
+     "description": "The tree-lined main avenue of Yokkaichi.",
+     "name": "Chuo-dori (Yokkaichi)"
     },
     "ja": {
-     "description": "三重県にある街路樹。"
+     "description": "四日市市の中心をのびる大通りの並木。"
     }
    }
   },
@@ -1310,22 +1352,23 @@
    "address": "三重県四日市市",
    "lat": 34.929366,
    "lng": 136.61742,
-   "description": "位於三重縣的行道樹。",
+   "description": "四日市工業區塩濱的工廠行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的行道樹。"
+     "description": "四日市工業區塩濱的工廠行道樹。"
     },
     "zh-Hans": {
-     "description": "位于三重县的行道树。"
+     "description": "四日市工业区塩滨的工厂行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Mie Prefecture."
+     "description": "Trees along the factories of Yokkaichi's Shiohama district.",
+     "name": "Shiohama Factory Avenue"
     },
     "ja": {
-     "description": "三重県にある街路樹。"
+     "description": "四日市の工業地帯・塩浜の工場沿いの街路樹。"
     }
    }
   },
@@ -1336,22 +1379,23 @@
    "address": "三重県美杉村",
    "lat": 34.521944,
    "lng": 136.224406,
-   "description": "位於三重縣的行道樹。",
+   "description": "美杉山村中的山櫻行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的行道樹。"
+     "description": "美杉山村中的山櫻行道。"
     },
     "zh-Hans": {
-     "description": "位于三重县的行道树。"
+     "description": "美杉山村中的山樱行道。"
     },
     "en": {
-     "description": "A tree-lined street in Mie Prefecture."
+     "description": "Wild cherry trees along a mountain road in Misugi.",
+     "name": "Mitake Wild Cherry Avenue"
     },
     "ja": {
-     "description": "三重県にある街路樹。"
+     "description": "美杉の山里に続くヤマザクラの並木。"
     }
    }
   },
@@ -1362,22 +1406,23 @@
    "address": "滋賀県八日市市",
    "lat": 35.110433,
    "lng": 136.201874,
-   "description": "位於滋賀縣的行道樹。",
+   "description": "舊八日市市官廳街的樟樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的行道樹。"
+     "description": "舊八日市市官廳街的樟樹行道。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的行道树。"
+     "description": "旧八日市市官厅街的樟树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Shiga Prefecture."
+     "description": "Camphor trees in the civic quarter of old Yokaichi.",
+     "name": "Camphor Avenue (Higashiomi)"
     },
     "ja": {
-     "description": "滋賀県にある街路樹。"
+     "description": "旧八日市市の官庁街に続くクスノキの並木。"
     }
    }
   },
@@ -1388,23 +1433,23 @@
    "address": "滋賀県マキノ町",
    "lat": 35.496222,
    "lng": 136.033556,
-   "description": "位於滋賀縣的行道樹。",
+   "description": "通往牧野高原、長2.4公里的水杉行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AD%E3%83%8E%E9%AB%98%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Makino-kogen",
-     "description": "A tree-lined street in Shiga Prefecture."
+     "description": "A 2.4 km avenue of dawn redwoods leading to Makino Highland."
     },
     "zh-Hant": {
-     "description": "位於滋賀縣的行道樹。"
+     "description": "通往牧野高原、長2.4公里的水杉行道。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的行道树。"
+     "description": "通往牧野高原、长2.4公里的水杉行道。"
     },
     "ja": {
-     "description": "滋賀県にある街路樹。"
+     "description": "マキノ高原へ向かう、長さ2.4kmのメタセコイア並木。"
     }
    }
   },
@@ -1415,22 +1460,23 @@
    "address": "京都府京都市",
    "lat": 35.01161,
    "lng": 135.76811,
-   "description": "位於京都府的行道樹。",
+   "description": "貫穿京都南北的主要街道之一。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的行道樹。"
+     "description": "貫穿京都南北的主要街道之一。"
     },
     "zh-Hans": {
-     "description": "位于京都府的行道树。"
+     "description": "贯穿京都南北的主要街道之一。"
     },
     "en": {
-     "description": "A tree-lined street in Kyoto Prefecture."
+     "description": "A tree-lined main street running north to south through Kyoto.",
+     "name": "Karasuma-dori"
     },
     "ja": {
-     "description": "京都府にある街路樹。"
+     "description": "京都の中心を南北に通る大通りの並木。"
     }
    }
   },
@@ -1441,23 +1487,23 @@
    "address": "京都府京都市",
    "lat": 35.05474,
    "lng": 135.752822,
-   "description": "位於京都府的行道樹。",
+   "description": "賀茂川堤防上的綠色隧道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%8C%82%E8%A1%97%E9%81%93",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kamo Kaidō",
-     "description": "A tree-lined street in Kyoto Prefecture."
+     "description": "A green tunnel of trees along the bank of the Kamo River."
     },
     "zh-Hant": {
-     "description": "位於京都府的行道樹。"
+     "description": "賀茂川堤防上的綠色隧道。"
     },
     "zh-Hans": {
-     "description": "位于京都府的行道树。"
+     "description": "贺茂川堤防上的绿色隧道。"
     },
     "ja": {
-     "description": "京都府にある街路樹。"
+     "description": "賀茂川の堤防の上、木々が緑のトンネルをつくる道。"
     }
    }
   },
@@ -1468,22 +1514,23 @@
    "address": "大阪府大阪市",
    "lat": 34.69375,
    "lng": 135.50211,
-   "description": "位於大阪府的行道樹。",
+   "description": "約970株銀杏的大阪主幹道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的行道樹。"
+     "description": "約970株銀杏的大阪主幹道。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的行道树。"
+     "description": "约970株银杏的大阪主干道。"
     },
     "en": {
-     "description": "A tree-lined street in Osaka Prefecture."
+     "description": "Osaka's main street, lined with some 970 ginkgo trees.",
+     "name": "Midosuji Boulevard"
     },
     "ja": {
-     "description": "大阪府にある街路樹。"
+     "description": "約970本のイチョウが並ぶ、大阪のメインストリート。"
     }
    }
   },
@@ -1494,22 +1541,23 @@
    "address": "大阪府大阪市",
    "lat": 34.692845,
    "lng": 135.505432,
-   "description": "位於大阪府的行道樹。",
+   "description": "沿大阪中之島北緣延伸的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的行道樹。"
+     "description": "沿大阪中之島北緣延伸的林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的行道树。"
+     "description": "沿大阪中之岛北缘延伸的林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Osaka Prefecture."
+     "description": "A tree-lined road along the north edge of Osaka's Nakanoshima island.",
+     "name": "Nakanoshima-dori"
     },
     "ja": {
-     "description": "大阪府にある街路樹。"
+     "description": "大阪・中之島の北の縁を通る並木道。"
     }
    }
   },
@@ -1520,22 +1568,23 @@
    "address": "大阪府堺市",
    "lat": 34.57333,
    "lng": 135.483,
-   "description": "位於大阪府的行道樹。",
+   "description": "中央分隔帶種植125株加拿利海棗的大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的行道樹。"
+     "description": "中央分隔帶種植125株加拿利海棗的大道。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的行道树。"
+     "description": "中央分隔带种植125株加拿利海枣的大道。"
     },
     "en": {
-     "description": "A tree-lined street in Osaka Prefecture."
+     "description": "A Sakai avenue named for the 125 palms down its middle.",
+     "name": "Phoenix-dori"
     },
     "ja": {
-     "description": "大阪府にある街路樹。"
+     "description": "中央分離帯に125本のフェニックスが植えられた通り。"
     }
    }
   },
@@ -1546,22 +1595,23 @@
    "address": "兵庫県神戸市",
    "lat": 34.69017,
    "lng": 135.19544,
-   "description": "位於兵庫縣的行道樹。",
+   "description": "1981年完成的神戶港灣人工島大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的行道樹。"
+     "description": "1981年完成的神戶港灣人工島大道。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的行道树。"
+     "description": "1981年完成的神户港湾人工岛大道。"
     },
     "en": {
-     "description": "A tree-lined street in Hyogo Prefecture."
+     "description": "The main avenue of Kobe's Port Island, finished in 1981.",
+     "name": "Portopia Odori"
     },
     "ja": {
-     "description": "兵庫県にある街路樹。"
+     "description": "1981年に完成した、神戸の人工島の大通り。"
     }
    }
   },
@@ -1572,22 +1622,23 @@
    "address": "兵庫県姫路市",
    "lat": 34.81517,
    "lng": 134.68539,
-   "description": "位於兵庫縣的行道樹。",
+   "description": "姬路車站通往姬路城，樟樹與銀杏夾道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的行道樹。"
+     "description": "姬路車站通往姬路城，樟樹與銀杏夾道。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的行道树。"
+     "description": "姬路车站通往姬路城，樟树与银杏夹道。"
     },
     "en": {
-     "description": "A tree-lined street in Hyogo Prefecture."
+     "description": "Camphor and ginkgo trees from Himeji Station to the castle.",
+     "name": "Otemae-dori"
     },
     "ja": {
-     "description": "兵庫県にある街路樹。"
+     "description": "姫路駅から姫路城へ。クスノキとイチョウの並木が続く。"
     }
    }
   },
@@ -1598,22 +1649,23 @@
    "address": "兵庫県尼崎市",
    "lat": 34.73383,
    "lng": 135.40633,
-   "description": "位於兵庫縣的行道樹。",
+   "description": "尼崎市與公園一體整備的欅木行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的行道樹。"
+     "description": "尼崎市與公園一體整備的欅木行道。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的行道树。"
+     "description": "尼崎市与公园一体整备的榉木行道。"
     },
     "en": {
-     "description": "A tree-lined street in Hyogo Prefecture."
+     "description": "A zelkova-lined street in Amagasaki, laid out together with its parks.",
+     "name": "Tachibana-dori (Amagasaki)"
     },
     "ja": {
-     "description": "兵庫県にある街路樹。"
+     "description": "公園や公共施設と一体に整備された、尼崎のケヤキ並木。"
     }
    }
   },
@@ -1624,23 +1676,23 @@
    "address": "奈良県斑鳩町",
    "lat": 34.614444,
    "lng": 135.734167,
-   "description": "位於奈良縣的行道樹。",
+   "description": "通往世界遺產法隆寺的松樹參道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E9%9A%86%E5%AF%BA",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hōryū-ji Temple",
-     "description": "A tree-lined street in Nara Prefecture."
+     "description": "The pine-lined approach to the World Heritage temple Horyu-ji."
     },
     "zh-Hant": {
-     "description": "位於奈良縣的行道樹。"
+     "description": "通往世界遺產法隆寺的松樹參道。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的行道树。"
+     "description": "通往世界遗产法隆寺的松树参道。"
     },
     "ja": {
-     "description": "奈良県にある街路樹。"
+     "description": "世界遺産・法隆寺へ続く松並木の参道。"
     }
    }
   },
@@ -1651,23 +1703,23 @@
    "address": "奈良県橿原市",
    "lat": 34.488333,
    "lng": 135.786111,
-   "description": "位於奈良縣的行道樹。",
+   "description": "通往橿原神宮的寬闊參道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A9%BF%E5%8E%9F%E7%A5%9E%E5%AE%AE",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kashihara Jingū",
-     "description": "A tree-lined street in Nara Prefecture."
+     "description": "The leafy approach to Kashihara Shrine."
     },
     "zh-Hant": {
-     "description": "位於奈良縣的行道樹。"
+     "description": "通往橿原神宮的寬闊參道。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的行道树。"
+     "description": "通往橿原神宫的宽阔参道。"
     },
     "ja": {
-     "description": "奈良県にある街路樹。"
+     "description": "橿原神宮へ続く緑の参道。"
     }
    }
   },
@@ -1678,22 +1730,23 @@
    "address": "和歌山県和歌山市",
    "lat": 34.23036,
    "lng": 135.17075,
-   "description": "位於和歌山縣的行道樹。",
+   "description": "和歌山市的欅木大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的行道樹。"
+     "description": "和歌山市的欅木大道。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的行道树。"
+     "description": "和歌山市的榉木大道。"
     },
     "en": {
-     "description": "A tree-lined street in Wakayama Prefecture."
+     "description": "The zelkova avenue of Wakayama City.",
+     "name": "Keyaki Odori (Wakayama)"
     },
     "ja": {
-     "description": "和歌山県にある街路樹。"
+     "description": "和歌山市のケヤキ並木の大通り。"
     }
    }
   },
@@ -1704,22 +1757,23 @@
    "address": "和歌山県和歌山市",
    "lat": 34.23036,
    "lng": 135.17075,
-   "description": "位於和歌山縣的行道樹。",
+   "description": "和歌山市中心街道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的行道樹。"
+     "description": "和歌山市中心街道的行道樹。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的行道树。"
+     "description": "和歌山市中心街道的行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Wakayama Prefecture."
+     "description": "A tree-lined street in Wakayama City.",
+     "name": "Tsukiji-dori (Wakayama)"
     },
     "ja": {
-     "description": "和歌山県にある街路樹。"
+     "description": "和歌山市の築地通りの並木。"
     }
    }
   },
@@ -1730,22 +1784,23 @@
    "address": "鳥取県大山町",
    "lat": 35.51069,
    "lng": 133.49606,
-   "description": "位於鳥取縣的行道樹。",
+   "description": "大山町的松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的行道樹。"
+     "description": "大山町的松樹行道。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的行道树。"
+     "description": "大山町的松树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Tottori Prefecture."
+     "description": "A pine-lined road in Daisen, Tottori.",
+     "name": "Tokimeki Line Pine Avenue"
     },
     "ja": {
-     "description": "鳥取県にある街路樹。"
+     "description": "大山町にある松並木の道。"
     }
    }
   },
@@ -1756,22 +1811,23 @@
    "address": "鳥取県羽合町",
    "lat": 35.48992,
    "lng": 133.86469,
-   "description": "位於鳥取縣的行道樹。",
+   "description": "羽合溫泉附近、500多株唐棕櫚行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的行道樹。"
+     "description": "羽合溫泉附近、500多株唐棕櫚行道。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的行道树。"
+     "description": "羽合温泉附近、500多株唐棕榈行道。"
     },
     "en": {
-     "description": "A tree-lined street in Tottori Prefecture."
+     "description": "More than 500 windmill palms on the road to Hawai Onsen.",
+     "name": "Palm Avenue (Yurihama)"
     },
     "ja": {
-     "description": "鳥取県にある街路樹。"
+     "description": "はわい温泉へ向かう道に500本以上のトウジュロが並ぶ。"
     }
    }
   },
@@ -1782,23 +1838,23 @@
    "address": "島根県松江市",
    "lat": 35.478303,
    "lng": 133.050678,
-   "description": "位於島根縣的行道樹。",
+   "description": "松江城護城河旁、武家屋敷與老松的街道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E8%A6%8B%E7%B8%84%E6%89%8B",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shiomi Nawate",
-     "description": "A tree-lined street in Shimane Prefecture."
+     "description": "Old pines and samurai houses along the moat of Matsue Castle."
     },
     "zh-Hant": {
-     "description": "位於島根縣的行道樹。"
+     "description": "松江城護城河旁、武家屋敷與老松的街道。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的行道树。"
+     "description": "松江城护城河旁、武家屋敷与老松的街道。"
     },
     "ja": {
-     "description": "島根県にある街路樹。"
+     "description": "松江城の堀に沿う、武家屋敷と老松の通り。"
     }
    }
   },
@@ -1809,22 +1865,23 @@
    "address": "島根県島根町",
    "lat": 35.56375,
    "lng": 133.06267,
-   "description": "位於島根縣的行道樹。",
+   "description": "島根半島海岸線的櫻花道路。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的行道樹。"
+     "description": "島根半島海岸線的櫻花道路。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的行道树。"
+     "description": "岛根半岛海岸线的樱花道路。"
     },
     "en": {
-     "description": "A tree-lined street in Shimane Prefecture."
+     "description": "A road of cherry trees along the Shimane coast.",
+     "name": "Cherry Road (Shimane)"
     },
     "ja": {
-     "description": "島根県にある街路樹。"
+     "description": "島根町の海沿いに続く桜の道。"
     }
    }
   },
@@ -1835,22 +1892,23 @@
    "address": "岡山県岡山市",
    "lat": 34.65511,
    "lng": 133.91958,
-   "description": "位於岡山縣的行道樹。",
+   "description": "岡山市中心，沿西川用水延伸的綠道公園。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的行道樹。"
+     "description": "岡山市中心，沿西川用水延伸的綠道公園。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的行道树。"
+     "description": "冈山市中心，沿西川用水延伸的绿道公园。"
     },
     "en": {
-     "description": "A tree-lined street in Okayama Prefecture."
+     "description": "A green path along a canal in central Okayama.",
+     "name": "Nishigawa Green Path"
     },
     "ja": {
-     "description": "岡山県にある街路樹。"
+     "description": "岡山市の中心、西川用水に沿う緑道。"
     }
    }
   },
@@ -1861,22 +1919,23 @@
    "address": "岡山県倉敷市",
    "lat": 34.58508,
    "lng": 133.77211,
-   "description": "位於岡山縣的行道樹。",
+   "description": "倉敷川畔白牆倉庫與垂柳的風景。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的行道樹。"
+     "description": "倉敷川畔白牆倉庫與垂柳的風景。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的行道树。"
+     "description": "仓敷川畔白墙仓库与垂柳的风景。"
     },
     "en": {
-     "description": "A tree-lined street in Okayama Prefecture."
+     "description": "Willows beside the canal and white walls of old Kurashiki.",
+     "name": "Willow Avenue of Kurashiki"
     },
     "ja": {
-     "description": "岡山県にある街路樹。"
+     "description": "倉敷川のほとり、白壁の町並みに揺れる柳並木。"
     }
    }
   },
@@ -1887,22 +1946,23 @@
    "address": "広島県広島市",
    "lat": 34.3914,
    "lng": 132.4519,
-   "description": "位於廣島縣的行道樹。",
+   "description": "貫穿廣島中心、寬100公尺的和平象徵大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的行道樹。"
+     "description": "貫穿廣島中心、寬100公尺的和平象徵大道。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的行道树。"
+     "description": "贯穿广岛中心、宽100公尺的和平象征大道。"
     },
     "en": {
-     "description": "A tree-lined street in Hiroshima Prefecture."
+     "description": "Hiroshima's 100-metre-wide, 4 km Peace Boulevard.",
+     "name": "Peace Boulevard"
     },
     "ja": {
-     "description": "広島県にある街路樹。"
+     "description": "広島の中心を東西に貫く、約4kmの100m道路。"
     }
    }
   },
@@ -1913,22 +1973,23 @@
    "address": "広島県呉市",
    "lat": 34.24922,
    "lng": 132.56572,
-   "description": "位於廣島縣的行道樹。",
+   "description": "吳市中心的林蔭街道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的行道樹。"
+     "description": "吳市中心的林蔭街道。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的行道树。"
+     "description": "吴市中心的林荫街道。"
     },
     "en": {
-     "description": "A tree-lined street in Hiroshima Prefecture."
+     "description": "A tree-lined street in central Kure.",
+     "name": "Kuramoto-dori"
     },
     "ja": {
-     "description": "広島県にある街路樹。"
+     "description": "呉市の中心を通る蔵本通りの並木。"
     }
    }
   },
@@ -1939,22 +2000,23 @@
    "address": "山口県山口市",
    "lat": 34.17803,
    "lng": 131.47378,
-   "description": "位於山口縣的行道樹。",
+   "description": "美術館、圖書館林立的山口市林蔭道，日本道百選。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的行道樹。"
+     "description": "美術館、圖書館林立的山口市林蔭道，日本道百選。"
     },
     "zh-Hans": {
-     "description": "位于山口县的行道树。"
+     "description": "美术馆、图书馆林立的山口市林荫道，日本道百选。"
     },
     "en": {
-     "description": "A tree-lined street in Yamaguchi Prefecture."
+     "description": "A leafy road of museums in Yamaguchi, one of Japan's 100 best roads.",
+     "name": "Park Road"
     },
     "ja": {
-     "description": "山口県にある街路樹。"
+     "description": "美術館や図書館が並ぶ緑豊かな道。日本の道100選。"
     }
    }
   },
@@ -1965,22 +2027,23 @@
    "address": "山口県宇部市",
    "lat": 33.95158,
    "lng": 131.24672,
-   "description": "位於山口縣的行道樹。",
+   "description": "宇部市中心的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的行道樹。"
+     "description": "宇部市中心的林蔭大道。"
     },
     "zh-Hans": {
-     "description": "位于山口县的行道树。"
+     "description": "宇部市中心的林荫大道。"
     },
     "en": {
-     "description": "A tree-lined street in Yamaguchi Prefecture."
+     "description": "A tree-lined main street in Ube.",
+     "name": "Tokiwa-dori (Ube)"
     },
     "ja": {
-     "description": "山口県にある街路樹。"
+     "description": "宇部市の中心を通る並木の通り。"
     }
    }
   },
@@ -1991,22 +2054,23 @@
    "address": "徳島県徳島市",
    "lat": 34.07028,
    "lng": 134.55494,
-   "description": "位於德島縣的行道樹。",
+   "description": "德島市的華盛頓棕櫚行道，充滿南國風情。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的行道樹。"
+     "description": "德島市的華盛頓棕櫚行道，充滿南國風情。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的行道树。"
+     "description": "德岛市的华盛顿棕榈行道，充满南国风情。"
     },
     "en": {
-     "description": "A tree-lined street in Tokushima Prefecture."
+     "description": "Washington palms that give Tokushima a southern air.",
+     "name": "Washington Palm Avenue (Tokushima)"
     },
     "ja": {
-     "description": "徳島県にある街路樹。"
+     "description": "徳島市に南国の雰囲気をつくるワシントンヤシの並木。"
     }
    }
   },
@@ -2017,22 +2081,23 @@
    "address": "徳島県脇町",
    "lat": 34.07061,
    "lng": 134.14928,
-   "description": "位於德島縣的行道樹。",
+   "description": "脇町卯建街道旁大谷川畔的柳樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的行道樹。"
+     "description": "脇町卯建街道旁大谷川畔的柳樹行道。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的行道树。"
+     "description": "脇町卯建街道旁大谷川畔的柳树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Tokushima Prefecture."
+     "description": "Willows by a stream in Wakimachi, a town of old merchant houses.",
+     "name": "Willow Avenue of Wakimachi"
     },
     "ja": {
-     "description": "徳島県にある街路樹。"
+     "description": "うだつの町・脇町の大谷川沿いの柳並木。"
     }
    }
   },
@@ -2043,23 +2108,23 @@
    "address": "香川県高松市",
    "lat": 34.341389,
    "lng": 134.047778,
-   "description": "位於香川縣的行道樹。",
+   "description": "中央分隔帶214株大樟樹，為高松市象徵。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A_%28%E9%AB%98%E6%9D%BE%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Chūō-dōri (Takamatsu)",
-     "description": "A tree-lined street in Kagawa Prefecture."
+     "description": "A line of 214 great camphor trees down the middle of Takamatsu's main street."
     },
     "zh-Hant": {
-     "description": "位於香川縣的行道樹。"
+     "description": "中央分隔帶214株大樟樹，為高松市象徵。"
     },
     "zh-Hans": {
-     "description": "位于香川县的行道树。"
+     "description": "中央分隔带214株大樟树，为高松市象征。"
     },
     "ja": {
-     "description": "香川県にある街路樹。"
+     "description": "中央分離帯に214本のクスノキの大木が並ぶ。"
     }
    }
   },
@@ -2070,22 +2135,23 @@
    "address": "香川県高松市、香南町",
    "lat": 34.229944,
    "lng": 134.028306,
-   "description": "位於香川縣的行道樹。",
+   "description": "連接高松市區與高松機場的林蔭道路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%9C%8C%E9%81%9345%E5%8F%B7%E9%AB%98%E6%9D%BE%E7%A9%BA%E6%B8%AF%E7%B7%9A",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的行道樹。"
+     "description": "連接高松市區與高松機場的林蔭道路。"
     },
     "zh-Hans": {
-     "description": "位于香川县的行道树。"
+     "description": "连接高松市区与高松机场的林荫道路。"
     },
     "en": {
-     "description": "A tree-lined street in Kagawa Prefecture."
+     "description": "The tree-lined road between Takamatsu and its airport.",
+     "name": "Takamatsu Airport Road"
     },
     "ja": {
-     "description": "香川県にある街路樹。"
+     "description": "高松の市街と空港を結ぶ、街路樹の美しい道。"
     }
    }
   },
@@ -2096,22 +2162,23 @@
    "address": "愛媛県宇和島市",
    "lat": 33.22331,
    "lng": 132.56056,
-   "description": "位於愛媛縣的行道樹。",
+   "description": "宇和島市的華盛頓棕櫚行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的行道樹。"
+     "description": "宇和島市的華盛頓棕櫚行道。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的行道树。"
+     "description": "宇和岛市的华盛顿棕榈行道。"
     },
     "en": {
-     "description": "A tree-lined street in Ehime Prefecture."
+     "description": "A street of Washington palms in Uwajima.",
+     "name": "Washington Palm Street (Uwajima)"
     },
     "ja": {
-     "description": "愛媛県にある街路樹。"
+     "description": "宇和島市のワシントンヤシの並木。"
     }
    }
   },
@@ -2122,22 +2189,23 @@
    "address": "愛媛県内子町",
    "lat": 33.53303,
    "lng": 132.65828,
-   "description": "位於愛媛縣的行道樹。",
+   "description": "內子車站前短短的楊梅行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的行道樹。"
+     "description": "內子車站前短短的楊梅行道。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的行道树。"
+     "description": "内子车站前短短的杨梅行道。"
     },
     "en": {
-     "description": "A tree-lined street in Ehime Prefecture."
+     "description": "A short street of bayberry trees from Uchiko Station.",
+     "name": "Yamamomo-dori"
     },
     "ja": {
-     "description": "愛媛県にある街路樹。"
+     "description": "内子駅の前から続くヤマモモの並木。"
     }
    }
   },
@@ -2148,23 +2216,23 @@
    "address": "高知県高知市",
    "lat": 33.56216,
    "lng": 133.53747,
-   "description": "位於高知縣的行道樹。",
+   "description": "通往高知城追手門，每週日舉行日曜市。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%BD%E6%89%8B%E7%AD%8B",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Outesuji",
-     "description": "A tree-lined street in Kochi Prefecture."
+     "description": "The street to Kochi Castle's main gate, home of the Sunday Market."
     },
     "zh-Hant": {
-     "description": "位於高知縣的行道樹。"
+     "description": "通往高知城追手門，每週日舉行日曜市。"
     },
     "zh-Hans": {
-     "description": "位于高知县的行道树。"
+     "description": "通往高知城追手门，每周日举行日曜市。"
     },
     "ja": {
-     "description": "高知県にある街路樹。"
+     "description": "高知城の追手門へまっすぐのびる通り。日曜市が立つ。"
     }
    }
   },
@@ -2175,23 +2243,23 @@
    "address": "福岡県福岡市",
    "lat": 33.585556,
    "lng": 130.394444,
-   "description": "位於福岡縣的行道樹。",
+   "description": "福岡市警固至赤坂的欅木行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%82%84%E3%81%8D%E9%80%9A%E3%82%8A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kokutai Dōro",
-     "description": "A tree-lined street in Fukuoka Prefecture."
+     "description": "A zelkova-lined street between Kego and Akasaka in Fukuoka."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的行道樹。"
+     "description": "福岡市警固至赤坂的欅木行道。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的行道树。"
+     "description": "福冈市警固至赤坂的榉木行道。"
     },
     "ja": {
-     "description": "福岡県にある街路樹。"
+     "description": "福岡市の警固から赤坂へ続くケヤキ並木。"
     }
    }
   },
@@ -2202,22 +2270,23 @@
    "address": "福岡県久留米市",
    "lat": 33.31925,
    "lng": 130.50833,
-   "description": "位於福岡縣的行道樹。",
+   "description": "耳納連山麓的野漆樹行道，秋季火紅。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的行道樹。"
+     "description": "耳納連山麓的野漆樹行道，秋季火紅。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的行道树。"
+     "description": "耳纳连山麓的野漆树行道，秋季火红。"
     },
     "en": {
-     "description": "A tree-lined street in Fukuoka Prefecture."
+     "description": "Wax trees that turn deep red in autumn, near Kurume.",
+     "name": "Yanagisaka-Sone Wax Tree Avenue"
     },
     "ja": {
-     "description": "福岡県にある街路樹。"
+     "description": "久留米市の耳納連山のふもと、秋に赤く染まるハゼ並木。"
     }
    }
   },
@@ -2228,22 +2297,23 @@
    "address": "福岡県北九州市",
    "lat": 33.88342,
    "lng": 130.87519,
-   "description": "位於福岡縣的行道樹。",
+   "description": "北九州市中原至日明的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的行道樹。"
+     "description": "北九州市中原至日明的林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的行道树。"
+     "description": "北九州市中原至日明的林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Fukuoka Prefecture."
+     "description": "A tree-lined road in Kitakyushu.",
+     "name": "Nakabaru-Hiagari-dori"
     },
     "ja": {
-     "description": "福岡県にある街路樹。"
+     "description": "北九州市の中原と日明を結ぶ道の並木。"
     }
    }
   },
@@ -2254,22 +2324,23 @@
    "address": "佐賀県唐津市",
    "lat": 33.450884,
    "lng": 129.98092,
-   "description": "位於佐賀縣的行道樹。",
+   "description": "唐津市東唐津至久里的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的行道樹。"
+     "description": "唐津市東唐津至久里的林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的行道树。"
+     "description": "唐津市东唐津至久里的林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Saga Prefecture."
+     "description": "A tree-lined road in Karatsu.",
+     "name": "Higashi-Karatsu-Kuri Line"
     },
     "ja": {
-     "description": "佐賀県にある街路樹。"
+     "description": "唐津市の東唐津と久里を結ぶ道の並木。"
     }
    }
   },
@@ -2280,23 +2351,23 @@
    "address": "佐賀県唐津市、浜玉町",
    "lat": 33.444056,
    "lng": 130.013556,
-   "description": "位於佐賀縣的行道樹。",
+   "description": "日本三大松原之一，國家特別名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%81%AE%E6%9D%BE%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nijinomatsubara",
-     "description": "A tree-lined street in Saga Prefecture."
+     "description": "One of Japan's three great pine groves, a Special Place of Scenic Beauty."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的行道樹。"
+     "description": "日本三大松原之一，國家特別名勝。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的行道树。"
+     "description": "日本三大松原之一，国家特别名胜。"
     },
     "ja": {
-     "description": "佐賀県にある街路樹。"
+     "description": "日本三大松原の一つ。国の特別名勝。"
     }
    }
   },
@@ -2307,22 +2378,23 @@
    "address": "長崎県長崎市",
    "lat": 32.74953,
    "lng": 129.87964,
-   "description": "位於長崎縣的行道樹。",
+   "description": "長崎市的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的行道樹。"
+     "description": "長崎市的林蔭道。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的行道树。"
+     "description": "长崎市的林荫道。"
     },
     "en": {
-     "description": "A tree-lined street in Nagasaki Prefecture."
+     "description": "A tree-lined street in Nagasaki City.",
+     "name": "St. Paul Street"
     },
     "ja": {
-     "description": "長崎県にある街路樹。"
+     "description": "長崎市のセントポール通りの並木。"
     }
    }
   },
@@ -2333,22 +2405,23 @@
    "address": "長崎県小値賀町",
    "lat": 33.191,
    "lng": 129.05886,
-   "description": "位於長崎縣的行道樹。",
+   "description": "五島列島北方、小值賀島上的松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的行道樹。"
+     "description": "五島列島北方、小值賀島上的松樹行道。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的行道树。"
+     "description": "五岛列岛北方、小值贺岛上的松树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Nagasaki Prefecture."
+     "description": "A pine avenue on Ojika, an island north of the Goto chain.",
+     "name": "Hime-no-Matsubara"
     },
     "ja": {
-     "description": "長崎県にある街路樹。"
+     "description": "五島列島の北、小値賀島の松並木。"
     }
    }
   },
@@ -2359,22 +2432,23 @@
    "address": "熊本県熊本市、益城町",
    "lat": 32.803,
    "lng": 130.70786,
-   "description": "位於熊本縣的行道樹。",
+   "description": "連接熊本市區與機場的林蔭道路。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的行道樹。"
+     "description": "連接熊本市區與機場的林蔭道路。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的行道树。"
+     "description": "连接熊本市区与机场的林荫道路。"
     },
     "en": {
-     "description": "A tree-lined street in Kumamoto Prefecture."
+     "description": "A tree-lined road toward Kumamoto Airport.",
+     "name": "Second Airport Line (Kumamoto)"
     },
     "ja": {
-     "description": "熊本県にある街路樹。"
+     "description": "熊本市街と空港方面を結ぶ道の並木。"
     }
    }
   },
@@ -2385,22 +2459,23 @@
    "address": "熊本県熊本市、菊陽町",
    "lat": 32.803,
    "lng": 130.70786,
-   "description": "位於熊本縣的行道樹。",
+   "description": "熊本與菊陽之間保留的舊街道行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的行道樹。"
+     "description": "熊本與菊陽之間保留的舊街道行道樹。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的行道树。"
+     "description": "熊本与菊阳之间保留的旧街道行道树。"
     },
     "en": {
-     "description": "A tree-lined street in Kumamoto Prefecture."
+     "description": "Old roadside trees between Kumamoto and Kikuyo.",
+     "name": "Ozu Kaido"
     },
     "ja": {
-     "description": "熊本県にある街路樹。"
+     "description": "熊本と菊陽の間に残る、旧街道の並木。"
     }
    }
   },
@@ -2411,22 +2486,23 @@
    "address": "大分県大分市",
    "lat": 33.245389,
    "lng": 131.584972,
-   "description": "位於大分縣的行道樹。",
+   "description": "大分臨海工業區的樟樹行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%9C%8C%E9%81%9322%E5%8F%B7%E5%A4%A7%E5%9C%A8%E5%A4%A7%E5%88%86%E6%B8%AF%E7%B7%9A",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的行道樹。"
+     "description": "大分臨海工業區的樟樹行道。"
     },
     "zh-Hans": {
-     "description": "位于大分县的行道树。"
+     "description": "大分临海工业区的樟树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Oita Prefecture."
+     "description": "Camphor trees through Oita's seaside industrial zone.",
+     "name": "Coastal Industrial Road (Oita)"
     },
     "ja": {
-     "description": "大分県にある街路樹。"
+     "description": "大分の臨海工業地帯を通る道のクスノキ並木。"
     }
    }
   },
@@ -2437,22 +2513,23 @@
    "address": "大分県大分市",
    "lat": 33.23956,
    "lng": 131.60936,
-   "description": "位於大分縣的行道樹。",
+   "description": "大分市的美國楓香行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的行道樹。"
+     "description": "大分市的美國楓香行道。"
     },
     "zh-Hans": {
-     "description": "位于大分县的行道树。"
+     "description": "大分市的美国枫香行道。"
     },
     "en": {
-     "description": "A tree-lined street in Oita Prefecture."
+     "description": "Sweetgum trees along a street in Oita.",
+     "name": "Sweetgum Avenue (Oita)"
     },
     "ja": {
-     "description": "大分県にある街路樹。"
+     "description": "大分市のアメリカフウの並木。"
     }
    }
   },
@@ -2463,22 +2540,23 @@
    "address": "宮崎県宮崎市",
    "lat": 31.90772,
    "lng": 131.42019,
-   "description": "位於宮崎縣的行道樹。",
+   "description": "宮崎縣廳前的樟樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的行道樹。"
+     "description": "宮崎縣廳前的樟樹行道。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的行道树。"
+     "description": "宫崎县厅前的樟树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Miyazaki Prefecture."
+     "description": "Camphor trees in front of Miyazaki's prefectural office.",
+     "name": "Kencho Kusunoki-dori"
     },
     "ja": {
-     "description": "宮崎県にある街路樹。"
+     "description": "宮崎県庁の前に続くクスノキの並木。"
     }
    }
   },
@@ -2489,22 +2567,23 @@
    "address": "宮崎県宮崎市",
    "lat": 31.916628,
    "lng": 131.423272,
-   "description": "位於宮崎縣的行道樹。",
+   "description": "象徵南國宮崎的椰樹與加拿利海棗大道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93220%E5%8F%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的行道樹。"
+     "description": "象徵南國宮崎的椰樹與加拿利海棗大道。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的行道树。"
+     "description": "象征南国宫崎的椰树与加拿利海枣大道。"
     },
     "en": {
-     "description": "A tree-lined street in Miyazaki Prefecture."
+     "description": "The palms that give Miyazaki its southern look.",
+     "name": "Phoenix and Washington Palm Avenue"
     },
     "ja": {
-     "description": "宮崎県にある街路樹。"
+     "description": "南国宮崎を印象づけるヤシの並木。"
     }
    }
   },
@@ -2515,22 +2594,23 @@
    "address": "鹿児島県鹿児島市",
    "lat": 31.59681,
    "lng": 130.55714,
-   "description": "位於鹿兒島縣的行道樹。",
+   "description": "鶴丸城遺址前，瓦斯燈照明的歷史街道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的行道樹。"
+     "description": "鶴丸城遺址前，瓦斯燈照明的歷史街道。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的行道树。"
+     "description": "鹤丸城遗址前，瓦斯灯照明的历史街道。"
     },
     "en": {
-     "description": "A tree-lined street in Kagoshima Prefecture."
+     "description": "A gas-lit street in front of Kagoshima's old castle.",
+     "name": "Street of History and Culture"
     },
     "ja": {
-     "description": "鹿児島県にある街路樹。"
+     "description": "鶴丸城跡の前、ガス灯のともる通り。"
     }
    }
   },
@@ -2541,22 +2621,23 @@
    "address": "鹿児島県鹿児島市",
    "lat": 31.59681,
    "lng": 130.55714,
-   "description": "位於鹿兒島縣的行道樹。",
+   "description": "自鹿兒島中央車站延伸，以姊妹市拿坡里命名。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的行道樹。"
+     "description": "自鹿兒島中央車站延伸，以姊妹市拿坡里命名。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的行道树。"
+     "description": "自鹿儿岛中央车站延伸，以姊妹市拿坡里命名。"
     },
     "en": {
-     "description": "A tree-lined street in Kagoshima Prefecture."
+     "description": "An avenue from Kagoshima-Chuo Station named for sister city Naples.",
+     "name": "Napoli-dori"
     },
     "ja": {
-     "description": "鹿児島県にある街路樹。"
+     "description": "鹿児島中央駅からのびる大通り。姉妹都市ナポリにちなむ。"
     }
    }
   },
@@ -2567,23 +2648,23 @@
    "address": "沖縄県那覇市",
    "lat": 26.195833,
    "lng": 127.645833,
-   "description": "位於沖繩縣的行道樹。",
+   "description": "那霸機場前的南國風情行道樹。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%A6%87%E7%A9%BA%E6%B8%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Naha Airport",
-     "description": "A tree-lined street in Okinawa Prefecture."
+     "description": "The tree-lined road to Naha Airport, gateway to Okinawa."
     },
     "zh-Hant": {
-     "description": "位於沖繩縣的行道樹。"
+     "description": "那霸機場前的南國風情行道樹。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的行道树。"
+     "description": "那霸机场前的南国风情行道树。"
     },
     "ja": {
-     "description": "沖縄県にある街路樹。"
+     "description": "沖縄の空の玄関口、那覇空港へ続く道の並木。"
     }
    }
   },
@@ -2594,22 +2675,23 @@
    "address": "沖縄県糸満市",
    "lat": 26.1235,
    "lng": 127.66578,
-   "description": "位於沖繩縣的行道樹。",
+   "description": "沖繩糸滿市的鳳凰木行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的行道樹。"
+     "description": "沖繩糸滿市的鳳凰木行道。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的行道树。"
+     "description": "冲绳糸满市的凤凰木行道。"
     },
     "en": {
-     "description": "A tree-lined street in Okinawa Prefecture."
+     "description": "Royal poinciana trees in Itoman, Okinawa.",
+     "name": "Royal Poinciana Avenue"
     },
     "ja": {
-     "description": "沖縄県にある街路樹。"
+     "description": "糸満市のホウオウボクの並木。"
     }
    }
   },
@@ -2620,22 +2702,23 @@
    "address": "沖縄県北谷町、嘉手納町",
    "lat": 26.32003,
    "lng": 127.76386,
-   "description": "位於沖繩縣的行道樹。",
+   "description": "嘉手納基地旁國道58號的椰樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的行道樹。"
+     "description": "嘉手納基地旁國道58號的椰樹行道。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的行道树。"
+     "description": "嘉手纳基地旁国道58号的椰树行道。"
     },
     "en": {
-     "description": "A tree-lined street in Okinawa Prefecture."
+     "description": "Palm trees along Route 58 beside Kadena Air Base.",
+     "name": "Palm Avenue (Kadena)"
     },
     "ja": {
-     "description": "沖縄県にある街路樹。"
+     "description": "嘉手納基地沿いの国道58号に続くヤシ並木。"
     }
    }
   }

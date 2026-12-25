@@ -30,22 +30,23 @@
    "address": "北海道厚岸郡",
    "lat": 43.157494,
    "lng": 145.088922,
-   "description": "位於北海道的鄉里。",
+   "description": "以霧多布岬與濕原聞名的海岸之町。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的鄉里。"
+     "description": "以霧多布岬與濕原聞名的海岸之町。"
     },
     "zh-Hans": {
-     "description": "位于北海道的乡里。"
+     "description": "以雾多布岬与湿原闻名的海岸之町。"
     },
     "en": {
-     "description": "A village in Hokkaido."
+     "description": "A Pacific coast town known for Cape Kiritappu and its marsh.",
+     "name": "Hamanaka"
     },
     "ja": {
-     "description": "北海道にある里。"
+     "description": "霧多布岬と湿原で知られる、太平洋に面した町。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道寿都郡",
    "lat": 42.68561,
    "lng": 140.325674,
-   "description": "位於北海道的鄉里。",
+   "description": "山毛櫸自生林的北限之地。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的鄉里。"
+     "description": "山毛櫸自生林的北限之地。"
     },
     "zh-Hans": {
-     "description": "位于北海道的乡里。"
+     "description": "山毛榉自生林的北限之地。"
     },
     "en": {
-     "description": "A village in Hokkaido."
+     "description": "The northern limit of Japan's natural beech forests.",
+     "name": "Kuromatsunai"
     },
     "ja": {
-     "description": "北海道にある里。"
+     "description": "ブナの森の北限として知られる里。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "青森県下北郡佐井村",
    "lat": 41.42967,
    "lng": 140.85911,
-   "description": "位於青森縣的鄉里。",
+   "description": "下北半島漁村，傳承明治時代開始的「福浦歌舞伎」。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的鄉里。"
+     "description": "下北半島漁村，傳承明治時代開始的「福浦歌舞伎」。"
     },
     "zh-Hans": {
-     "description": "位于青森县的乡里。"
+     "description": "下北半岛渔村，传承明治时代开始的「福浦歌舞伎」。"
     },
     "en": {
-     "description": "A village in Aomori Prefecture."
+     "description": "A fishing village that has kept its own kabuki since the 1880s.",
+     "name": "Fukuura"
     },
     "ja": {
-     "description": "青森県にある里。"
+     "description": "明治から伝わる福浦歌舞伎を守る、下北の漁村。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "青森県三戸郡田子町",
    "lat": 40.33994,
    "lng": 141.152,
-   "description": "位於青森縣的鄉里。",
+   "description": "每年10月舉行蕎麥祭的山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的鄉里。"
+     "description": "每年10月舉行蕎麥祭的山里。"
     },
     "zh-Hans": {
-     "description": "位于青森县的乡里。"
+     "description": "每年10月举行荞麦祭的山里。"
     },
     "en": {
-     "description": "A village in Aomori Prefecture."
+     "description": "A hill village known for its autumn soba festival.",
+     "name": "Shinden (Takko)"
     },
     "ja": {
-     "description": "青森県にある里。"
+     "description": "秋にそば祭りが開かれる山里。"
     }
    }
   },
@@ -134,22 +138,23 @@
    "address": "岩手県久慈市",
    "lat": 40.19047,
    "lng": 141.77567,
-   "description": "位於岩手縣的鄉里。",
+   "description": "鹽之道旁的山里，保留水車小屋與茅草民家。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的鄉里。"
+     "description": "鹽之道旁的山里，保留水車小屋與茅草民家。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的乡里。"
+     "description": "盐之道旁的山里，保留水车小屋与茅草民家。"
     },
     "en": {
-     "description": "A village in Iwate Prefecture."
+     "description": "A valley on an old salt road, with watermills and farmhouses.",
+     "name": "Yamane Rokugo"
     },
     "ja": {
-     "description": "岩手県にある里。"
+     "description": "塩の道沿いの山里。水車小屋や古い民家が残る。"
     }
    }
   },
@@ -160,22 +165,23 @@
    "address": "岩手県遠野市",
    "lat": 39.476521,
    "lng": 141.523172,
-   "description": "位於岩手縣的鄉里。",
+   "description": "遠野早池峰山麓，可見南部曲家。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的鄉里。"
+     "description": "遠野早池峰山麓，可見南部曲家。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的乡里。"
+     "description": "远野早池峰山麓，可见南部曲家。"
     },
     "en": {
-     "description": "A village in Iwate Prefecture."
+     "description": "A Tono valley with L-shaped farmhouses once shared with horses.",
+     "name": "Kami-Tsukimoushi and Oide"
     },
     "ja": {
-     "description": "岩手県にある里。"
+     "description": "遠野の奥、早池峰山のふもとの里。南部曲り家が伝わる。"
     }
    }
   },
@@ -186,22 +192,23 @@
    "address": "岩手県一関市",
    "lat": 38.911183,
    "lng": 141.032561,
-   "description": "位於岩手縣的鄉里。",
+   "description": "保留中世稻作景觀與無數蓄水池的農村。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E8%8D%98",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的鄉里。"
+     "description": "保留中世稻作景觀與無數蓄水池的農村。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的乡里。"
+     "description": "保留中世稻作景观与无数蓄水池的农村。"
     },
     "en": {
-     "description": "A village in Iwate Prefecture."
+     "description": "Farmland that keeps its medieval rice landscape and hundreds of ponds.",
+     "name": "Farmlands of Hagisho and Genbi"
     },
     "ja": {
-     "description": "岩手県にある里。"
+     "description": "中世の稲作の景観と多くのため池が残る農村。"
     }
    }
   },
@@ -212,22 +219,23 @@
    "address": "宮城県大崎市",
    "lat": 38.57711,
    "lng": 140.95558,
-   "description": "位於宮城縣的鄉里。",
+   "description": "雁鴨類大量越冬的沼澤，水田成為候鳥覓食地。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的鄉里。"
+     "description": "雁鴨類大量越冬的沼澤，水田成為候鳥覓食地。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的乡里。"
+     "description": "雁鸭类大量越冬的沼泽，水田成为候鸟觅食地。"
     },
     "en": {
-     "description": "A village in Miyagi Prefecture."
+     "description": "A marsh where wintering geese feed in the surrounding rice fields.",
+     "name": "Kabukuri Marsh"
     },
     "ja": {
-     "description": "宮城県にある里。"
+     "description": "渡り鳥が冬を越す沼。まわりの水田がえさ場になる。"
     }
    }
   },
@@ -238,23 +246,23 @@
    "address": "宮城県牡鹿郡女川町",
    "lat": 38.39859,
    "lng": 141.59416,
-   "description": "位於宮城縣的鄉里。",
+   "description": "女川外海的漁村之島，漁場豐饒。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B3%B6_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Enoshima",
-     "description": "A village in Miyagi Prefecture."
+     "description": "A fishing island off Onagawa in rich waters."
     },
     "zh-Hant": {
-     "description": "位於宮城縣的鄉里。"
+     "description": "女川外海的漁村之島，漁場豐饒。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的乡里。"
+     "description": "女川外海的渔村之岛，渔场丰饶。"
     },
     "ja": {
-     "description": "宮城県にある里。"
+     "description": "女川の沖に浮かぶ、豊かな漁場の島。"
     }
    }
   },
@@ -265,22 +273,23 @@
    "address": "秋田県山本郡八峰町",
    "lat": 40.396356,
    "lng": 140.03869,
-   "description": "位於秋田縣的鄉里。",
+   "description": "白神山地與日本海之間的漁業與林業之鄉。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的鄉里。"
+     "description": "白神山地與日本海之間的漁業與林業之鄉。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的乡里。"
+     "description": "白神山地与日本海之间的渔业与林业之乡。"
     },
     "en": {
-     "description": "A village in Akita Prefecture."
+     "description": "A village of fishers and foresters beside the Shirakami Mountains.",
+     "name": "Hachimori"
     },
     "ja": {
-     "description": "秋田県にある里。"
+     "description": "白神山地と日本海にはさまれた、漁業と林業の里。"
     }
    }
   },
@@ -291,22 +300,23 @@
    "address": "秋田県北秋田市",
    "lat": 40.22603,
    "lng": 140.37072,
-   "description": "位於秋田縣的鄉里。",
+   "description": "被稱為「獵人Matagi發祥地」，傳承根子番樂。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的鄉里。"
+     "description": "被稱為「獵人Matagi發祥地」，傳承根子番樂。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的乡里。"
+     "description": "被称为「猎人Matagi发祥地」，传承根子番乐。"
     },
     "en": {
-     "description": "A village in Akita Prefecture."
+     "description": "Said to be the cradle of the matagi hunters, with its own folk dance.",
+     "name": "Ani-Nekko"
     },
     "ja": {
-     "description": "秋田県にある里。"
+     "description": "マタギ発祥の地ともいわれる山里。根子番楽が伝わる。"
     }
    }
   },
@@ -317,22 +327,23 @@
    "address": "山形県最上郡鮭川村",
    "lat": 38.841891,
    "lng": 140.147018,
-   "description": "位於山形縣的鄉里。",
+   "description": "冬季積雪達2至3公尺，約十戶人家互助生活。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的鄉里。"
+     "description": "冬季積雪達2至3公尺，約十戶人家互助生活。"
     },
     "zh-Hans": {
-     "description": "位于山形县的乡里。"
+     "description": "冬季积雪达2至3公尺，约十户人家互助生活。"
     },
     "en": {
-     "description": "A village in Yamagata Prefecture."
+     "description": "About ten households helping one another through two metres of snow.",
+     "name": "Magarikawa Kinonesaka"
     },
     "ja": {
-     "description": "山形県にある里。"
+     "description": "冬は2〜3mの雪が積もる、10軒ほどの助け合いの里。"
     }
    }
   },
@@ -343,22 +354,23 @@
    "address": "山形県西置賜郡小国町",
    "lat": 37.967944,
    "lng": 139.677468,
-   "description": "位於山形縣的鄉里。",
+   "description": "飯豐連峰山麓、傳承Matagi狩獵文化之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的鄉里。"
+     "description": "飯豐連峰山麓、傳承Matagi狩獵文化之里。"
     },
     "zh-Hans": {
-     "description": "位于山形县的乡里。"
+     "description": "饭丰连峰山麓、传承Matagi狩猎文化之里。"
     },
     "en": {
-     "description": "A village in Yamagata Prefecture."
+     "description": "A village at the foot of the Iide range that keeps its hunting traditions.",
+     "name": "Kotamagawa"
     },
     "ja": {
-     "description": "山形県にある里。"
+     "description": "飯豊のふもと、マタギの文化を伝える里。"
     }
    }
   },
@@ -369,23 +381,23 @@
    "address": "福島県耶麻郡猪苗代町",
    "lat": 37.483333,
    "lng": 140.1,
-   "description": "位於福島縣的鄉里。",
+   "description": "倒映磐梯山的大湖，周邊為福島代表性的里山風光。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E8%8B%97%E4%BB%A3%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Inawashiro",
-     "description": "A village in Fukushima Prefecture."
+     "description": "Farm villages around a great lake that mirrors Mt. Bandai."
     },
     "zh-Hant": {
-     "description": "位於福島縣的鄉里。"
+     "description": "倒映磐梯山的大湖，周邊為福島代表性的里山風光。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的乡里。"
+     "description": "倒映磐梯山的大湖，周边为福岛代表性的里山风光。"
     },
     "ja": {
-     "description": "福島県にある里。"
+     "description": "磐梯山を映す湖のまわりに広がる、福島を代表する里の風景。"
     }
    }
   },
@@ -396,22 +408,23 @@
    "address": "福島県大沼郡金山町",
    "lat": 37.488017,
    "lng": 139.522787,
-   "description": "位於福島縣的鄉里。",
+   "description": "四季景色優美的奧會津之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的鄉里。"
+     "description": "四季景色優美的奧會津之里。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的乡里。"
+     "description": "四季景色优美的奥会津之里。"
     },
     "en": {
-     "description": "A village in Fukushima Prefecture."
+     "description": "A village in Oku-Aizu known for its four seasons.",
+     "name": "Nakagawa (Kaneyama)"
     },
     "ja": {
-     "description": "福島県にある里。"
+     "description": "四季の景色が美しい、奥会津の里。"
     }
    }
   },
@@ -422,22 +435,23 @@
    "address": "茨城県常陸太田市",
    "lat": 36.53828,
    "lng": 140.53092,
-   "description": "位於茨城縣的鄉里。",
+   "description": "常陸太田山間歷史悠久的小聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的鄉里。"
+     "description": "常陸太田山間歷史悠久的小聚落。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的乡里。"
+     "description": "常陆太田山间历史悠久的小聚落。"
     },
     "en": {
-     "description": "A village in Ibaraki Prefecture."
+     "description": "A small, old hamlet in the hills of Hitachiota.",
+     "name": "Mochikata"
     },
     "ja": {
-     "description": "茨城県にある里。"
+     "description": "常陸太田の山あい、歴史ある小さな集落。"
     }
    }
   },
@@ -448,22 +462,23 @@
    "address": "茨城県石岡市",
    "lat": 36.1908,
    "lng": 140.2872,
-   "description": "位於茨城縣的鄉里。",
+   "description": "筑波山麓盆地，保留許多茅草屋頂民家。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的鄉里。"
+     "description": "筑波山麓盆地，保留許多茅草屋頂民家。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的乡里。"
+     "description": "筑波山麓盆地，保留许多茅草屋顶民家。"
     },
     "en": {
-     "description": "A village in Ibaraki Prefecture."
+     "description": "Thatched farmhouses in a basin below Mt. Tsukuba.",
+     "name": "Yasato"
     },
     "ja": {
-     "description": "茨城県にある里。"
+     "description": "筑波山のふもとの盆地に、茅ぶきの民家が残る。"
     }
    }
   },
@@ -474,22 +489,23 @@
    "address": "栃木県芳賀郡",
    "lat": 36.548477,
    "lng": 140.187034,
-   "description": "位於栃木縣的鄉里。",
+   "description": "雜木林與梯田交織的里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的鄉里。"
+     "description": "雜木林與梯田交織的里山。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的乡里。"
+     "description": "杂木林与梯田交织的里山。"
     },
     "en": {
-     "description": "A village in Tochigi Prefecture."
+     "description": "A patchwork of woodland and rice terraces.",
+     "name": "Northern Motegi"
     },
     "ja": {
-     "description": "栃木県にある里。"
+     "description": "雑木林と棚田が織りなす里山。"
     }
    }
   },
@@ -500,22 +516,23 @@
    "address": "栃木県宇都宮市",
    "lat": 36.55511,
    "lng": 139.88256,
-   "description": "位於栃木縣的鄉里。",
+   "description": "多種生物棲息的稻作地帶。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的鄉里。"
+     "description": "多種生物棲息的稻作地帶。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的乡里。"
+     "description": "多种生物栖息的稻作地带。"
     },
     "en": {
-     "description": "A village in Tochigi Prefecture."
+     "description": "Rice country alive with frogs, fish and insects.",
+     "name": "Nishi-Sagehashi"
     },
     "ja": {
-     "description": "栃木県にある里。"
+     "description": "多くの生き物がすむ稲作の里。"
     }
    }
   },
@@ -526,22 +543,23 @@
    "address": "群馬県前橋市",
    "lat": 36.451982,
    "lng": 139.206536,
-   "description": "位於群馬縣的鄉里。",
+   "description": "赤城山南麓的梯田地帶。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的鄉里。"
+     "description": "赤城山南麓的梯田地帶。"
     },
     "zh-Hans": {
-     "description": "位于群马县的乡里。"
+     "description": "赤城山南麓的梯田地带。"
     },
     "en": {
-     "description": "A village in Gunma Prefecture."
+     "description": "Rice terraces on the southern slopes of Mt. Akagi.",
+     "name": "Kasukawa Murozawa"
     },
     "ja": {
-     "description": "群馬県にある里。"
+     "description": "赤城山の南のふもとに広がる棚田の里。"
     }
    }
   },
@@ -552,22 +570,23 @@
    "address": "群馬県甘楽郡甘楽町",
    "lat": 36.185447,
    "lng": 138.874489,
-   "description": "位於群馬縣的鄉里。",
+   "description": "陡坡上石牆與梯田相連的山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的鄉里。"
+     "description": "陡坡上石牆與梯田相連的山里。"
     },
     "zh-Hans": {
-     "description": "位于群马县的乡里。"
+     "description": "陡坡上石墙与梯田相连的山里。"
     },
     "en": {
-     "description": "A village in Gunma Prefecture."
+     "description": "Stone walls and stepped fields on steep mountain slopes.",
+     "name": "Akihata Nasu"
     },
     "ja": {
-     "description": "群馬県にある里。"
+     "description": "急な斜面に石垣と段々畑が続く山里。"
     }
    }
   },
@@ -578,22 +597,23 @@
    "address": "埼玉県大里郡寄居町",
    "lat": 36.101259,
    "lng": 139.149317,
-   "description": "位於埼玉縣的鄉里。",
+   "description": "山椒魚棲息、宛如桃花源的谷地之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的鄉里。"
+     "description": "山椒魚棲息、宛如桃花源的谷地之里。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的乡里。"
+     "description": "山椒鱼栖息、宛如桃花源的谷地之里。"
     },
     "en": {
-     "description": "A village in Saitama Prefecture."
+     "description": "A hidden valley where salamanders live.",
+     "name": "Fuppu"
     },
     "ja": {
-     "description": "埼玉県にある里。"
+     "description": "サンショウウオのすむ、桃源郷のような谷あいの里。"
     }
    }
   },
@@ -604,22 +624,23 @@
    "address": "埼玉県所沢市・入間郡三芳町",
    "lat": 35.7994,
    "lng": 139.4689,
-   "description": "位於埼玉縣的鄉里。",
+   "description": "江戶元祿時期開墾，細長地塊上宅地、田地與雜木林並列。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的鄉里。"
+     "description": "江戶元祿時期開墾，細長地塊上宅地、田地與雜木林並列。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的乡里。"
+     "description": "江户元禄时期开垦，细长地块上宅地、田地与杂木林并列。"
     },
     "en": {
-     "description": "A village in Saitama Prefecture."
+     "description": "Long, narrow farm plots of house, field and wood, laid out in the 1690s.",
+     "name": "Santome Shinden"
     },
     "ja": {
-     "description": "埼玉県にある里。"
+     "description": "江戸の元禄期に開かれた、屋敷・畑・雑木林が並ぶ細長い区画の里。"
     }
    }
   },
@@ -630,23 +651,23 @@
    "address": "千葉県印西市",
    "lat": 35.790333,
    "lng": 140.135056,
-   "description": "位於千葉縣的鄉里。",
+   "description": "寺院、田地與蓄水池相連的水邊里山。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E7%B8%81%E5%AF%BA_%28%E5%8D%B0%E8%A5%BF%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ketsuen-ji Temple",
-     "description": "A village in Chiba Prefecture."
+     "description": "Paddies and ponds around an old temple."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的鄉里。"
+     "description": "寺院、田地與蓄水池相連的水邊里山。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的乡里。"
+     "description": "寺院、田地与蓄水池相连的水边里山。"
     },
     "ja": {
-     "description": "千葉県にある里。"
+     "description": "古い寺を中心に、田やため池が広がる水辺の里。"
     }
    }
   },
@@ -657,22 +678,23 @@
    "address": "千葉県南房総市",
    "lat": 35.090132,
    "lng": 139.911508,
-   "description": "位於千葉縣的鄉里。",
+   "description": "守護丘陵共有林的房總之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的鄉里。"
+     "description": "守護丘陵共有林的房總之里。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的乡里。"
+     "description": "守护丘陵共有林的房总之里。"
     },
     "en": {
-     "description": "A village in Chiba Prefecture."
+     "description": "A Boso hill village that tends its shared woodland.",
+     "name": "Heguri-shita"
     },
     "ja": {
-     "description": "千葉県にある里。"
+     "description": "丘陵の共有林を守る、南房総の里。"
     }
    }
   },
@@ -683,22 +705,23 @@
    "address": "東京都町田市",
    "lat": 35.5467,
    "lng": 139.4386,
-   "description": "位於東京都的鄉里。",
+   "description": "保留舊宿場風情的多摩丘陵里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的鄉里。"
+     "description": "保留舊宿場風情的多摩丘陵里山。"
     },
     "zh-Hans": {
-     "description": "位于东京都的乡里。"
+     "description": "保留旧宿场风情的多摩丘陵里山。"
     },
     "en": {
-     "description": "A village in Tokyo."
+     "description": "An old post town in the green Tama Hills of Tokyo.",
+     "name": "Onoji"
     },
     "ja": {
-     "description": "東京都にある里。"
+     "description": "かつての宿場の面影が残る、多摩丘陵の里。"
     }
    }
   },
@@ -709,23 +732,23 @@
    "address": "神奈川県三浦郡葉山町",
    "lat": 35.267944,
    "lng": 139.616083,
-   "description": "位於神奈川縣的鄉里。",
+   "description": "以湧水灌溉的葉山梯田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%8F%A3_%28%E8%91%89%E5%B1%B1%E7%94%BA%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kami-yamaguchi",
-     "description": "A village in Kanagawa Prefecture."
+     "description": "Spring-fed rice terraces in the hills of Hayama."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的鄉里。"
+     "description": "以湧水灌溉的葉山梯田。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的乡里。"
+     "description": "以涌水灌溉的叶山梯田。"
     },
     "ja": {
-     "description": "神奈川県にある里。"
+     "description": "湧き水で米をつくる葉山の棚田。"
     }
    }
   },
@@ -736,22 +759,23 @@
    "address": "神奈川県相模原市緑区佐野川",
    "lat": 35.655872,
    "lng": 139.140333,
-   "description": "位於神奈川縣的鄉里。",
+   "description": "山坡茶園與土藏相映的山里。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E9%87%8E%E5%B7%9D_%28%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的鄉里。"
+     "description": "山坡茶園與土藏相映的山里。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的乡里。"
+     "description": "山坡茶园与土藏相映的山里。"
     },
     "en": {
-     "description": "A village in Kanagawa Prefecture."
+     "description": "Hillside tea fields dotted with old storehouses.",
+     "name": "Sanogawa"
     },
     "ja": {
-     "description": "神奈川県にある里。"
+     "description": "斜面の茶畑と土蔵が美しい里。"
     }
    }
   },
@@ -762,22 +786,23 @@
    "address": "新潟県佐渡市",
    "lat": 38.054238,
    "lng": 138.554478,
-   "description": "位於新潟縣的鄉里。",
+   "description": "朱鷺飛舞的佐渡沿海村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的鄉里。"
+     "description": "朱鷺飛舞的佐渡沿海村落。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的乡里。"
+     "description": "朱鹭飞舞的佐渡沿海村落。"
     },
     "en": {
-     "description": "A village in Niigata Prefecture."
+     "description": "Sado villages where crested ibises fly.",
+     "name": "Katanoo, Tsukifuse and Noura"
     },
     "ja": {
-     "description": "新潟県にある里。"
+     "description": "トキの舞う、佐渡の海辺の里。"
     }
    }
   },
@@ -788,22 +813,23 @@
    "address": "新潟県十日町市",
    "lat": 37.082774,
    "lng": 138.601122,
-   "description": "位於新潟縣的鄉里。",
+   "description": "豪雪地帶，以星峠等梯田景觀聞名。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的鄉里。"
+     "description": "豪雪地帶，以星峠等梯田景觀聞名。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的乡里。"
+     "description": "豪雪地带，以星峠等梯田景观闻名。"
     },
     "en": {
-     "description": "A village in Niigata Prefecture."
+     "description": "Deep-snow country famous for its mirror-like rice terraces.",
+     "name": "Matsunoyama and Matsudai"
     },
     "ja": {
-     "description": "新潟県にある里。"
+     "description": "星峠の棚田などで知られる、豪雪地帯の里山。"
     }
    }
   },
@@ -814,22 +840,23 @@
    "address": "富山県黒部市",
    "lat": 36.886631,
    "lng": 137.417947,
-   "description": "位於富山縣的鄉里。",
+   "description": "黑部川扇狀地上，自噴湧泉「清水」遍布的漁港町。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的鄉里。"
+     "description": "黑部川扇狀地上，自噴湧泉「清水」遍布的漁港町。"
     },
     "zh-Hans": {
-     "description": "位于富山县的乡里。"
+     "description": "黑部川扇状地上，自喷涌泉「清水」遍布的渔港町。"
     },
     "en": {
-     "description": "A village in Toyama Prefecture."
+     "description": "A harbour town where Kurobe's spring water bubbles up everywhere.",
+     "name": "Ikuji"
     },
     "ja": {
-     "description": "富山県にある里。"
+     "description": "黒部川の扇状地に「清水」が湧く、名水の港町。"
     }
    }
   },
@@ -840,22 +867,23 @@
    "address": "富山県砺波市・南砺市",
    "lat": 36.666667,
    "lng": 136.95,
-   "description": "位於富山縣的鄉里。",
+   "description": "散布於水田中的農家，為日本代表性散村。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%BA%E6%B3%A2%E5%B9%B3%E9%87%8E",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的鄉里。"
+     "description": "散布於水田中的農家，為日本代表性散村。"
     },
     "zh-Hans": {
-     "description": "位于富山县的乡里。"
+     "description": "散布于水田中的农家，为日本代表性散村。"
     },
     "en": {
-     "description": "A village in Toyama Prefecture."
+     "description": "Farmhouses scattered like islands in a sea of rice paddies.",
+     "name": "Tonami Plain Scattered Village"
     },
     "ja": {
-     "description": "富山県にある里。"
+     "description": "水田の中に農家が点在する、日本を代表する散居村。"
     }
    }
   },
@@ -866,22 +894,23 @@
    "address": "石川県輪島市",
    "lat": 37.406066,
    "lng": 137.073984,
-   "description": "位於石川縣的鄉里。",
+   "description": "能登山間保留寺院與梯田的隱世之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的鄉里。"
+     "description": "能登山間保留寺院與梯田的隱世之里。"
     },
     "zh-Hans": {
-     "description": "位于石川县的乡里。"
+     "description": "能登山间保留寺院与梯田的隐世之里。"
     },
     "en": {
-     "description": "A village in Ishikawa Prefecture."
+     "description": "A hidden Noto village of temples and rice terraces.",
+     "name": "Kanakura"
     },
     "ja": {
-     "description": "石川県にある里。"
+     "description": "棚田と寺が残る、能登の隠れ里。"
     }
    }
   },
@@ -892,22 +921,23 @@
    "address": "石川県白山市",
    "lat": 36.51442,
    "lng": 136.56558,
-   "description": "位於石川縣的鄉里。",
+   "description": "白山山麓，以優美屋舍景觀聞名的村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的鄉里。"
+     "description": "白山山麓，以優美屋舍景觀聞名的村落。"
     },
     "zh-Hans": {
-     "description": "位于石川县的乡里。"
+     "description": "白山山麓，以优美屋舍景观闻名的村落。"
     },
     "en": {
-     "description": "A village in Ishikawa Prefecture."
+     "description": "A snow-country village of handsome old houses below Mt. Hakusan.",
+     "name": "Shiramine"
     },
     "ja": {
-     "description": "石川県にある里。"
+     "description": "白山のふもと、家並みの美しさで知られる里。"
     }
    }
   },
@@ -918,23 +948,23 @@
    "address": "石川県加賀市",
    "lat": 36.350768,
    "lng": 136.310155,
-   "description": "位於石川縣的鄉里。",
+   "description": "江戶末期北前船主豪邸林立的村落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%B3%80%E6%A9%8B%E7%AB%8B",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kaga Hashitate",
-     "description": "A village in Ishikawa Prefecture."
+     "description": "A village of mansions built by rich Kitamaebune shipowners."
     },
     "zh-Hant": {
-     "description": "位於石川縣的鄉里。"
+     "description": "江戶末期北前船主豪邸林立的村落。"
     },
     "zh-Hans": {
-     "description": "位于石川县的乡里。"
+     "description": "江户末期北前船主豪邸林立的村落。"
     },
     "ja": {
-     "description": "石川県にある里。"
+     "description": "北前船の船主たちの屋敷が残る集落。"
     }
    }
   },
@@ -945,22 +975,23 @@
    "address": "福井県越前市",
    "lat": 35.9035,
    "lng": 136.16875,
-   "description": "位於福井縣的鄉里。",
+   "description": "瀕危的阿部山椒魚棲息之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的鄉里。"
+     "description": "瀕危的阿部山椒魚棲息之里。"
     },
     "zh-Hans": {
-     "description": "位于福井县的乡里。"
+     "description": "濒危的阿部山椒鱼栖息之里。"
     },
     "en": {
-     "description": "A village in Fukui Prefecture."
+     "description": "A woodland village that shelters the rare Abe's salamander.",
+     "name": "Shirayama and Sakaguchi"
     },
     "ja": {
-     "description": "福井県にある里。"
+     "description": "希少なアベサンショウウオがすむ里山。"
     }
    }
   },
@@ -971,23 +1002,23 @@
    "address": "福井県三方上中郡若狭町",
    "lat": 35.559972,
    "lng": 135.894833,
-   "description": "位於福井縣的鄉里。",
+   "description": "五湖相連，自江戶時代栽培梅子的水鄉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E4%B8%89%E6%96%B9%E4%BA%94%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Roadside station Mikatagoko",
-     "description": "A village in Fukui Prefecture."
+     "description": "Five lakes whose shores have grown plums since the Edo period."
     },
     "zh-Hant": {
-     "description": "位於福井縣的鄉里。"
+     "description": "五湖相連，自江戶時代栽培梅子的水鄉。"
     },
     "zh-Hans": {
-     "description": "位于福井县的乡里。"
+     "description": "五湖相连，自江户时代栽培梅子的水乡。"
     },
     "ja": {
-     "description": "福井県にある里。"
+     "description": "五つの湖のほとり、江戸時代から梅を育てる里。"
     }
    }
   },
@@ -998,22 +1029,23 @@
    "address": "山梨県山梨市",
    "lat": 35.69344,
    "lng": 138.68689,
-   "description": "位於山梨縣的鄉里。",
+   "description": "甲府盆地邊緣廣闊的葡萄園景觀。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的鄉里。"
+     "description": "甲府盆地邊緣廣闊的葡萄園景觀。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的乡里。"
+     "description": "甲府盆地边缘广阔的葡萄园景观。"
     },
     "en": {
-     "description": "A village in Yamanashi Prefecture."
+     "description": "Vineyard-covered slopes above the Kofu Basin.",
+     "name": "Makioka and Yahata"
     },
     "ja": {
-     "description": "山梨県にある里。"
+     "description": "甲府盆地を見下ろす斜面にぶどう畑が広がる。"
     }
    }
   },
@@ -1024,22 +1056,23 @@
    "address": "山梨県北杜市",
    "lat": 35.77647,
    "lng": 138.42364,
-   "description": "位於山梨縣的鄉里。",
+   "description": "讓休耕農地重生的瑞牆山麓山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的鄉里。"
+     "description": "讓休耕農地重生的瑞牆山麓山里。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的乡里。"
+     "description": "让休耕农地重生的瑞墙山麓山里。"
     },
     "en": {
-     "description": "A village in Yamanashi Prefecture."
+     "description": "A mountain village that brought abandoned fields back to life.",
+     "name": "Masutomi"
     },
     "ja": {
-     "description": "山梨県にある里。"
+     "description": "使われなくなった農地をよみがえらせた山里。"
     }
    }
   },
@@ -1050,22 +1083,23 @@
    "address": "長野県下水内郡",
    "lat": 36.643995,
    "lng": 137.981441,
-   "description": "位於長野縣的鄉里。",
+   "description": "包含秘境秋山鄉的豪雪山村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的鄉里。"
+     "description": "包含秘境秋山鄉的豪雪山村。"
     },
     "zh-Hans": {
-     "description": "位于长野县的乡里。"
+     "description": "包含秘境秋山乡的豪雪山村。"
     },
     "en": {
-     "description": "A village in Nagano Prefecture."
+     "description": "A deep-snow village that includes the remote Akiyamago valley.",
+     "name": "Sakae"
     },
     "ja": {
-     "description": "長野県にある里。"
+     "description": "秘境・秋山郷などを抱える豪雪の山村。"
     }
    }
   },
@@ -1076,22 +1110,23 @@
    "address": "長野県上水内郡",
    "lat": 36.643995,
    "lng": 137.981441,
-   "description": "位於長野縣的鄉里。",
+   "description": "可遠眺北阿爾卑斯山的「日本最美村莊」之一。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的鄉里。"
+     "description": "可遠眺北阿爾卑斯山的「日本最美村莊」之一。"
     },
     "zh-Hans": {
-     "description": "位于长野县的乡里。"
+     "description": "可远眺北阿尔卑斯山的「日本最美村庄」之一。"
     },
     "en": {
-     "description": "A village in Nagano Prefecture."
+     "description": "A farming village facing the Northern Alps.",
+     "name": "Ogawa"
     },
     "ja": {
-     "description": "長野県にある里。"
+     "description": "北アルプスを望む農村。「日本で最も美しい村」連合の一つ。"
     }
    }
   },
@@ -1102,22 +1137,23 @@
    "address": "長野県飯田市",
    "lat": 35.321333,
    "lng": 137.930972,
-   "description": "位於長野縣的鄉里。",
+   "description": "攀附於南阿爾卑斯陡坡上的天空村落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%81%A0%E5%B1%B1%E9%83%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的鄉里。"
+     "description": "攀附於南阿爾卑斯陡坡上的天空村落。"
     },
     "zh-Hans": {
-     "description": "位于长野县的乡里。"
+     "description": "攀附于南阿尔卑斯陡坡上的天空村落。"
     },
     "en": {
-     "description": "A village in Nagano Prefecture."
+     "description": "A hamlet clinging to a steep slope high above a V-shaped valley.",
+     "name": "Shimoguri, Toyama-go"
     },
     "ja": {
-     "description": "長野県にある里。"
+     "description": "南アルプスの深い谷、急斜面にはりつく集落。"
     }
    }
   },
@@ -1128,22 +1164,23 @@
    "address": "長野県下伊那郡",
    "lat": 35.253355,
    "lng": 137.587776,
-   "description": "位於長野縣的鄉里。",
+   "description": "矢作川源流的林業之村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的鄉里。"
+     "description": "矢作川源流的林業之村。"
     },
     "zh-Hans": {
-     "description": "位于长野县的乡里。"
+     "description": "矢作川源流的林业之村。"
     },
     "en": {
-     "description": "A village in Nagano Prefecture."
+     "description": "A forestry village at the source of the Yahagi River.",
+     "name": "Neba"
     },
     "ja": {
-     "description": "長野県にある里。"
+     "description": "矢作川の源流にある林業の村。"
     }
    }
   },
@@ -1154,22 +1191,23 @@
    "address": "岐阜県飛騨市",
    "lat": 36.23814,
    "lng": 137.18622,
-   "description": "位於岐阜縣的鄉里。",
+   "description": "保留板倉、稱為「地圖上沒有的村」的高原村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的鄉里。"
+     "description": "保留板倉、稱為「地圖上沒有的村」的高原村落。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的乡里。"
+     "description": "保留板仓、称为「地图上没有的村」的高原村落。"
     },
     "en": {
-     "description": "A village in Gifu Prefecture."
+     "description": "A snowy upland of old plank storehouses, nicknamed the village not on the map.",
+     "name": "Yamanomura"
     },
     "ja": {
-     "description": "岐阜県にある里。"
+     "description": "板倉が残り、「地図に無い村」と呼ばれる豪雪の里。"
     }
    }
   },
@@ -1180,22 +1218,23 @@
    "address": "静岡県賀茂郡松崎町",
    "lat": 34.723796,
    "lng": 138.763088,
-   "description": "位於靜岡縣的鄉里。",
+   "description": "面海山坡上的石砌梯田之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的鄉里。"
+     "description": "面海山坡上的石砌梯田之里。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的乡里。"
+     "description": "面海山坡上的石砌梯田之里。"
     },
     "en": {
-     "description": "A village in Shizuoka Prefecture."
+     "description": "Stone-walled rice terraces looking out to sea.",
+     "name": "Ishibu"
     },
     "ja": {
-     "description": "静岡県にある里。"
+     "description": "海を望む斜面に石を組んで築いた棚田の里。"
     }
    }
   },
@@ -1206,22 +1245,23 @@
    "address": "静岡県榛原郡",
    "lat": 35.086945,
    "lng": 138.120772,
-   "description": "位於靜岡縣的鄉里。",
+   "description": "大井川上游的茶葉與林業之町。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的鄉里。"
+     "description": "大井川上游的茶葉與林業之町。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的乡里。"
+     "description": "大井川上游的茶叶与林业之町。"
     },
     "en": {
-     "description": "A village in Shizuoka Prefecture."
+     "description": "A town of tea and timber on the upper Oi River.",
+     "name": "Kawanehon"
     },
     "ja": {
-     "description": "静岡県にある里。"
+     "description": "大井川の上流、茶と林業の町。"
     }
    }
   },
@@ -1232,22 +1272,23 @@
    "address": "愛知県新城市",
    "lat": 34.89894,
    "lng": 137.49772,
-   "description": "位於愛知縣的鄉里。",
+   "description": "三月時約1500株梅花環抱聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的鄉里。"
+     "description": "三月時約1500株梅花環抱聚落。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的乡里。"
+     "description": "三月时约1500株梅花环抱聚落。"
     },
     "en": {
-     "description": "A village in Aichi Prefecture."
+     "description": "A hamlet wrapped in the blossom of some 1,500 plum trees each March.",
+     "name": "Kaore"
     },
     "ja": {
-     "description": "愛知県にある里。"
+     "description": "3月、約1500本の梅が集落を包む桃源郷。"
     }
    }
   },
@@ -1258,23 +1299,23 @@
    "address": "愛知県西尾市",
    "lat": 34.729444,
    "lng": 137.0425,
-   "description": "位於愛知縣的鄉里。",
+   "description": "三河灣中黑壁民家密集的藝術之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sakushima",
-     "description": "A village in Aichi Prefecture."
+     "description": "An island of black-walled houses and art in Mikawa Bay."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的鄉里。"
+     "description": "三河灣中黑壁民家密集的藝術之島。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的乡里。"
+     "description": "三河湾中黑壁民家密集的艺术之岛。"
     },
     "ja": {
-     "description": "愛知県にある里。"
+     "description": "三河湾に浮かぶ、黒壁の家並みの島。"
     }
    }
   },
@@ -1285,22 +1326,23 @@
    "address": "三重県尾鷲市",
    "lat": 34.097469,
    "lng": 136.284181,
-   "description": "位於三重縣的鄉里。",
+   "description": "保留昔日街景的尾鷲小漁村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的鄉里。"
+     "description": "保留昔日街景的尾鷲小漁村。"
     },
     "zh-Hans": {
-     "description": "位于三重县的乡里。"
+     "description": "保留昔日街景的尾鹫小渔村。"
     },
     "en": {
-     "description": "A village in Mie Prefecture."
+     "description": "An old-fashioned fishing village on a quiet Kumano inlet.",
+     "name": "Sugari"
     },
     "ja": {
-     "description": "三重県にある里。"
+     "description": "昔ながらの家並みが残る、尾鷲の小さな漁村。"
     }
    }
   },
@@ -1311,22 +1353,23 @@
    "address": "三重県南牟婁郡紀宝町",
    "lat": 33.768214,
    "lng": 135.931014,
-   "description": "位於三重縣的鄉里。",
+   "description": "熊野川畔、石牆與飛雪瀑布之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的鄉里。"
+     "description": "熊野川畔、石牆與飛雪瀑布之里。"
     },
     "zh-Hans": {
-     "description": "位于三重县的乡里。"
+     "description": "熊野川畔、石墙与飞雪瀑布之里。"
     },
     "en": {
-     "description": "A village in Mie Prefecture."
+     "description": "A stone-walled hamlet by the Kumano River, near Hisetsu Falls.",
+     "name": "Asari"
     },
     "ja": {
-     "description": "三重県にある里。"
+     "description": "熊野川に面した石垣の集落。飛雪の滝がある。"
     }
    }
   },
@@ -1337,22 +1380,23 @@
    "address": "滋賀県近江八幡市",
    "lat": 35.1283,
    "lng": 136.0981,
-   "description": "位於滋賀縣的鄉里。",
+   "description": "近江八幡水鄉，蘆葦原與水路交錯。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的鄉里。"
+     "description": "近江八幡水鄉，蘆葦原與水路交錯。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的乡里。"
+     "description": "近江八幡水乡，芦苇原与水路交错。"
     },
     "en": {
-     "description": "A village in Shiga Prefecture."
+     "description": "Reed beds and waterways of Omihachiman's lake country.",
+     "name": "Shirao and Maruyama"
     },
     "ja": {
-     "description": "滋賀県にある里。"
+     "description": "ヨシ原と水路の続く、近江八幡の水郷。"
     }
    }
   },
@@ -1363,22 +1407,23 @@
    "address": "滋賀県甲賀市",
    "lat": 34.908198,
    "lng": 136.12876,
-   "description": "位於滋賀縣的鄉里。",
+   "description": "田埂優美的三重縣境小村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的鄉里。"
+     "description": "田埂優美的三重縣境小村落。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的乡里。"
+     "description": "田埂优美的三重县境小村落。"
     },
     "en": {
-     "description": "A village in Shiga Prefecture."
+     "description": "A border hamlet known for the beauty of its paddy banks.",
+     "name": "Sugitani Shinden"
     },
     "ja": {
-     "description": "滋賀県にある里。"
+     "description": "あぜ道の美しい、三重との県境の集落。"
     }
    }
   },
@@ -1389,22 +1434,23 @@
    "address": "京都府与謝郡伊根町",
    "lat": 35.67522,
    "lng": 135.27269,
-   "description": "位於京都府的鄉里。",
+   "description": "約230間舟屋環繞海灣，一樓為船庫。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的鄉里。"
+     "description": "約230間舟屋環繞海灣，一樓為船庫。"
     },
     "zh-Hans": {
-     "description": "位于京都府的乡里。"
+     "description": "约230间舟屋环绕海湾，一楼为船库。"
     },
     "en": {
-     "description": "A village in Kyoto Prefecture."
+     "description": "About 230 boathouses standing at the water's edge around Ine Bay.",
+     "name": "Boathouses of Ine Bay"
     },
     "ja": {
-     "description": "京都府にある里。"
+     "description": "伊根湾をぐるりと囲む約230軒の舟屋。"
     }
    }
   },
@@ -1415,22 +1461,23 @@
    "address": "京都府宮津市",
    "lat": 35.53556,
    "lng": 135.1955,
-   "description": "位於京都府的鄉里。",
+   "description": "笹葺屋頂民家與梯田，傳承藤織技術。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的鄉里。"
+     "description": "笹葺屋頂民家與梯田，傳承藤織技術。"
     },
     "zh-Hans": {
-     "description": "位于京都府的乡里。"
+     "description": "笹葺屋顶民家与梯田，传承藤织技术。"
     },
     "en": {
-     "description": "A village in Kyoto Prefecture."
+     "description": "A snowy hamlet of bamboo-grass roofs, terraces and wisteria weaving.",
+     "name": "Kamiseya"
     },
     "ja": {
-     "description": "京都府にある里。"
+     "description": "笹ぶきの民家と棚田の里。藤織りの技が伝わる。"
     }
    }
   },
@@ -1441,22 +1488,23 @@
    "address": "京都府京都市右京区",
    "lat": 35.01161,
    "lng": 135.76811,
-   "description": "位於京都府的鄉里。",
+   "description": "愛宕山後方約800枚梯田的京都山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的鄉里。"
+     "description": "愛宕山後方約800枚梯田的京都山里。"
     },
     "zh-Hans": {
-     "description": "位于京都府的乡里。"
+     "description": "爱宕山后方约800枚梯田的京都山里。"
     },
     "en": {
-     "description": "A village in Kyoto Prefecture."
+     "description": "Rice terraces hidden in the mountains of Kyoto City.",
+     "name": "Koshihata and Shikimigahara"
     },
     "ja": {
-     "description": "京都府にある里。"
+     "description": "愛宕山の裏手、京都市内とは思えない棚田の里。"
     }
    }
   },
@@ -1467,22 +1515,23 @@
    "address": "大阪府能勢町",
    "lat": 34.967024,
    "lng": 135.361331,
-   "description": "位於大阪府的鄉里。",
+   "description": "致力於蝴蝶保育的能勢梯田之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的鄉里。"
+     "description": "致力於蝴蝶保育的能勢梯田之里。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的乡里。"
+     "description": "致力于蝴蝶保育的能势梯田之里。"
     },
     "en": {
-     "description": "A village in Osaka Prefecture."
+     "description": "Rice terraces in Nose where villagers also protect butterflies.",
+     "name": "Nagatani"
     },
     "ja": {
-     "description": "大阪府にある里。"
+     "description": "チョウの保全にも取り組む、能勢の棚田の里。"
     }
    }
   },
@@ -1493,22 +1542,23 @@
    "address": "大阪府枚方市",
    "lat": 34.793933,
    "lng": 135.729376,
-   "description": "位於大阪府的鄉里。",
+   "description": "枚方市東部的梯田與雜木林。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的鄉里。"
+     "description": "枚方市東部的梯田與雜木林。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的乡里。"
+     "description": "枚方市东部的梯田与杂木林。"
     },
     "en": {
-     "description": "A village in Osaka Prefecture."
+     "description": "Terraces and woodland on the edge of Hirakata City.",
+     "name": "Hotani"
     },
     "ja": {
-     "description": "大阪府にある里。"
+     "description": "枚方市の東に残る、棚田と雑木林の里山。"
     }
    }
   },
@@ -1519,22 +1569,23 @@
    "address": "兵庫県豊岡市",
    "lat": 35.6557,
    "lng": 134.8435,
-   "description": "位於兵庫縣的鄉里。",
-   "source_url": "https://j100s.com/nihonnosato.html",
+   "description": "東方白鸛重返天空的豐岡盆地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%B1%B1%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的鄉里。"
+     "description": "東方白鸛重返天空的豐岡盆地。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的乡里。"
+     "description": "东方白鹳重返天空的丰冈盆地。"
     },
     "en": {
-     "description": "A village in Hyogo Prefecture."
+     "description": "The Toyooka farmland where wild storks were brought back.",
+     "name": "Maruyama River Basin"
     },
     "ja": {
-     "description": "兵庫県にある里。"
+     "description": "コウノトリのえさ場を守る、豊岡盆地の田園。"
     }
    }
   },
@@ -1545,22 +1596,23 @@
    "address": "兵庫県川西市",
    "lat": 34.928663,
    "lng": 135.44593,
-   "description": "位於兵庫縣的鄉里。",
+   "description": "以茶道用菊炭產地聞名的里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的鄉里。"
+     "description": "以茶道用菊炭產地聞名的里山。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的乡里。"
+     "description": "以茶道用菊炭产地闻名的里山。"
     },
     "en": {
-     "description": "A village in Hyogo Prefecture."
+     "description": "A woodland village that makes charcoal for the tea ceremony.",
+     "name": "Kurokawa"
     },
     "ja": {
-     "description": "兵庫県にある里。"
+     "description": "茶の湯に使う菊炭の産地として知られる里山。"
     }
    }
   },
@@ -1571,22 +1623,23 @@
    "address": "奈良県宇陀市",
    "lat": 34.52797,
    "lng": 135.95225,
-   "description": "位於奈良縣的鄉里。",
+   "description": "山腹上廣闊的宇陀梯田。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的鄉里。"
+     "description": "山腹上廣闊的宇陀梯田。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的乡里。"
+     "description": "山腹上广阔的宇陀梯田。"
     },
     "en": {
-     "description": "A village in Nara Prefecture."
+     "description": "Rice terraces spread across a hillside in Uda.",
+     "name": "Fukano"
     },
     "ja": {
-     "description": "奈良県にある里。"
+     "description": "山の中腹に広がる宇陀の棚田。"
     }
    }
   },
@@ -1597,22 +1650,23 @@
    "address": "奈良県高市郡明日香村",
    "lat": 34.471306,
    "lng": 135.820722,
-   "description": "位於奈良縣的鄉里。",
+   "description": "飛鳥川源流的梯田與聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的鄉里。"
+     "description": "飛鳥川源流的梯田與聚落。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的乡里。"
+     "description": "飞鸟川源流的梯田与聚落。"
     },
     "en": {
-     "description": "A village in Nara Prefecture."
+     "description": "Terraced hamlets at the source of the Asuka River.",
+     "name": "Oku-Asuka"
     },
     "ja": {
-     "description": "奈良県にある里。"
+     "description": "飛鳥川の源流、棚田と集落の続く里。"
     }
    }
   },
@@ -1623,22 +1677,23 @@
    "address": "奈良県吉野郡十津川村",
    "lat": 33.920231,
    "lng": 135.760913,
-   "description": "位於奈良縣的鄉里。",
+   "description": "世界遺產熊野古道小邊路穿越的山上小聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的鄉里。"
+     "description": "世界遺產熊野古道小邊路穿越的山上小聚落。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的乡里。"
+     "description": "世界遗产熊野古道小边路穿越的山上小聚落。"
     },
     "en": {
-     "description": "A village in Nara Prefecture."
+     "description": "A tiny ridge-top hamlet right on the Kumano pilgrimage trail.",
+     "name": "Hatenashi"
     },
     "ja": {
-     "description": "奈良県にある里。"
+     "description": "熊野古道・小辺路が通り抜ける山上の小集落。"
     }
    }
   },
@@ -1649,22 +1704,23 @@
    "address": "和歌山県伊都郡かつらぎ町",
    "lat": 34.29647,
    "lng": 135.50375,
-   "description": "位於和歌山縣的鄉里。",
+   "description": "高野山麓盆地，世界遺產丹生都比賣神社所在。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的鄉里。"
+     "description": "高野山麓盆地，世界遺產丹生都比賣神社所在。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的乡里。"
+     "description": "高野山麓盆地，世界遗产丹生都比卖神社所在。"
     },
     "en": {
-     "description": "A village in Wakayama Prefecture."
+     "description": "A basin below Mt. Koya, home of a World Heritage shrine.",
+     "name": "Amano"
     },
     "ja": {
-     "description": "和歌山県にある里。"
+     "description": "世界遺産・丹生都比売神社のある、高野山ろくの里。"
     }
    }
   },
@@ -1675,22 +1731,23 @@
    "address": "和歌山県東牟婁郡那智勝浦町",
    "lat": 33.695647,
    "lng": 135.849445,
-   "description": "位於和歌山縣的鄉里。",
+   "description": "那智山深處的色川茶產地。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的鄉里。"
+     "description": "那智山深處的色川茶產地。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的乡里。"
+     "description": "那智山深处的色川茶产地。"
     },
     "en": {
-     "description": "A village in Wakayama Prefecture."
+     "description": "A tea-growing hamlet deep in the hills behind Nachi.",
+     "name": "Kuchi-Irokawa"
     },
     "ja": {
-     "description": "和歌山県にある里。"
+     "description": "那智勝浦の山ふところにある、色川茶の里。"
     }
    }
   },
@@ -1701,22 +1758,23 @@
    "address": "鳥取県東伯郡湯梨浜町",
    "lat": 35.440608,
    "lng": 133.922538,
-   "description": "位於鳥取縣的鄉里。",
+   "description": "土藏與綠籬相連的家屋景觀。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的鄉里。"
+     "description": "土藏與綠籬相連的家屋景觀。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的乡里。"
+     "description": "土藏与绿篱相连的家屋景观。"
     },
     "en": {
-     "description": "A village in Tottori Prefecture."
+     "description": "Lanes of white storehouses and green hedges in Yurihama.",
+     "name": "Bessho and Kuninobu"
     },
     "ja": {
-     "description": "鳥取県にある里。"
+     "description": "土蔵と生け垣の家並みが続く、東郷池の近くの里。"
     }
    }
   },
@@ -1727,22 +1785,23 @@
    "address": "鳥取県八頭郡智頭町",
    "lat": 35.216812,
    "lng": 134.271922,
-   "description": "位於鳥取縣的鄉里。",
+   "description": "智頭杉林環繞的林業之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的鄉里。"
+     "description": "智頭杉林環繞的林業之里。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的乡里。"
+     "description": "智头杉林环绕的林业之里。"
     },
     "en": {
-     "description": "A village in Tottori Prefecture."
+     "description": "A hamlet surrounded by the famous cedar forests of Chizu.",
+     "name": "Nishidani Shinden"
     },
     "ja": {
-     "description": "鳥取県にある里。"
+     "description": "杉の美林に囲まれた、智頭の里。"
     }
    }
   },
@@ -1753,23 +1812,23 @@
    "address": "島根県隠岐郡西ノ島町",
    "lat": 36.1,
    "lng": 132.983333,
-   "description": "位於島根縣的鄉里。",
+   "description": "牛馬放牧形成廣闊草地的隱岐之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%83%8E%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nishinoshima Island",
-     "description": "A village in Shimane Prefecture."
+     "description": "An Oki island of clifftop pastures grazed by cattle and horses."
     },
     "zh-Hant": {
-     "description": "位於島根縣的鄉里。"
+     "description": "牛馬放牧形成廣闊草地的隱岐之島。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的乡里。"
+     "description": "牛马放牧形成广阔草地的隐岐之岛。"
     },
     "ja": {
-     "description": "島根県にある里。"
+     "description": "牛や馬の放牧がつくる草地の広がる隠岐の島。"
     }
    }
   },
@@ -1780,22 +1839,23 @@
    "address": "島根県簸川郡、現・出雲市",
    "lat": 35.36703,
    "lng": 132.75467,
-   "description": "位於島根縣的鄉里。",
+   "description": "以黑松高籬「築地松」環繞農家的出雲平原。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的鄉里。"
+     "description": "以黑松高籬「築地松」環繞農家的出雲平原。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的乡里。"
+     "description": "以黑松高篱「筑地松」环绕农家的出云平原。"
     },
     "en": {
-     "description": "A village in Shimane Prefecture."
+     "description": "Izumo farmhouses sheltered by tall clipped pine hedges.",
+     "name": "Hikawa"
     },
     "ja": {
-     "description": "島根県にある里。"
+     "description": "屋敷を囲むクロマツの高い生け垣「築地松」の里。"
     }
    }
   },
@@ -1806,22 +1866,23 @@
    "address": "岡山県津山市",
    "lat": 35.262959,
    "lng": 134.119141,
-   "description": "位於岡山縣的鄉里。",
+   "description": "大山椒魚棲息的岡山北端盆地。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的鄉里。"
+     "description": "大山椒魚棲息的岡山北端盆地。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的乡里。"
+     "description": "大山椒鱼栖息的冈山北端盆地。"
     },
     "en": {
-     "description": "A village in Okayama Prefecture."
+     "description": "A mountain basin where giant salamanders live.",
+     "name": "Aba"
     },
     "ja": {
-     "description": "岡山県にある里。"
+     "description": "オオサンショウウオがすむ、津山の北のはずれの盆地。"
     }
    }
   },
@@ -1832,23 +1893,23 @@
    "address": "岡山県笠岡市",
    "lat": 34.354012,
    "lng": 133.577785,
-   "description": "位於岡山縣的鄉里。",
+   "description": "黑壁民家相連的瀨戶內海漁村之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%8D%8B%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Manabeshima",
-     "description": "A village in Okayama Prefecture."
+     "description": "An Inland Sea island of dark-walled fishing houses."
     },
     "zh-Hant": {
-     "description": "位於岡山縣的鄉里。"
+     "description": "黑壁民家相連的瀨戶內海漁村之島。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的乡里。"
+     "description": "黑壁民家相连的濑户内海渔村之岛。"
     },
     "ja": {
-     "description": "岡山県にある里。"
+     "description": "黒壁の家並みが残る、瀬戸内の漁村の島。"
     }
    }
   },
@@ -1859,22 +1920,23 @@
    "address": "広島県尾道市",
    "lat": 34.338084,
    "lng": 133.151291,
-   "description": "位於廣島縣的鄉里。",
+   "description": "白瀧山上有五百羅漢石佛群。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的鄉里。"
+     "description": "白瀧山上有五百羅漢石佛群。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的乡里。"
+     "description": "白泷山上有五百罗汉石佛群。"
     },
     "en": {
-     "description": "A village in Hiroshima Prefecture."
+     "description": "An Innoshima village below a hill lined with 500 stone Buddhas.",
+     "name": "Shigei"
     },
     "ja": {
-     "description": "広島県にある里。"
+     "description": "白滝山に五百羅漢の石仏が並ぶ因島の里。"
     }
    }
   },
@@ -1885,22 +1947,23 @@
    "address": "広島県山県郡北広島町",
    "lat": 34.67456,
    "lng": 132.53844,
-   "description": "位於廣島縣的鄉里。",
+   "description": "西日本最大級的濕原群。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的鄉里。"
+     "description": "西日本最大級的濕原群。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的乡里。"
+     "description": "西日本最大级的湿原群。"
     },
     "en": {
-     "description": "A village in Hiroshima Prefecture."
+     "description": "One of western Japan's largest groups of upland bogs.",
+     "name": "Yawata Marshes"
     },
     "ja": {
-     "description": "広島県にある里。"
+     "description": "西日本で最大級の湿原群が広がる高原。"
     }
    }
   },
@@ -1911,23 +1974,23 @@
    "address": "山口県熊毛郡上関町",
    "lat": 33.784083,
    "lng": 131.990611,
-   "description": "位於山口縣的鄉里。",
+   "description": "以無農藥枇杷栽培聞名的周防灘之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9D%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Iwaishima",
-     "description": "A village in Yamaguchi Prefecture."
+     "description": "An island of fishers and organic loquat growers."
     },
     "zh-Hant": {
-     "description": "位於山口縣的鄉里。"
+     "description": "以無農藥枇杷栽培聞名的周防灘之島。"
     },
     "zh-Hans": {
-     "description": "位于山口县的乡里。"
+     "description": "以无农药枇杷栽培闻名的周防滩之岛。"
     },
     "ja": {
-     "description": "山口県にある里。"
+     "description": "無農薬のビワづくりなどで知られる、周防灘の島。"
     }
    }
   },
@@ -1938,22 +2001,23 @@
    "address": "山口県下松市",
    "lat": 34.01497,
    "lng": 131.87033,
-   "description": "位於山口縣的鄉里。",
+   "description": "與生物共生的下松市山間地區。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的鄉里。"
+     "description": "與生物共生的下松市山間地區。"
     },
     "zh-Hans": {
-     "description": "位于山口县的乡里。"
+     "description": "与生物共生的下松市山间地区。"
     },
     "en": {
-     "description": "A village in Yamaguchi Prefecture."
+     "description": "A Kudamatsu valley that cares for its people and wildlife alike.",
+     "name": "Eastern Yonekawa"
     },
     "ja": {
-     "description": "山口県にある里。"
+     "description": "人と生き物を大切にする、下松の山あいの里。"
     }
    }
   },
@@ -1964,22 +2028,23 @@
    "address": "山口県山口市",
    "lat": 34.190658,
    "lng": 131.718373,
-   "description": "位於山口縣的鄉里。",
+   "description": "德地山間的安靜田園。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的鄉里。"
+     "description": "德地山間的安靜田園。"
     },
     "zh-Hans": {
-     "description": "位于山口县的乡里。"
+     "description": "德地山间的安静田园。"
     },
     "en": {
-     "description": "A village in Yamaguchi Prefecture."
+     "description": "Quiet farmland in the hills of Tokuji.",
+     "name": "Tokuji Kushi"
     },
     "ja": {
-     "description": "山口県にある里。"
+     "description": "徳地の山あいに広がる田園の里。"
     }
    }
   },
@@ -1990,22 +2055,23 @@
    "address": "徳島県勝浦郡上勝町",
    "lat": 33.88914,
    "lng": 134.40208,
-   "description": "位於德島縣的鄉里。",
+   "description": "以「葉片事業」聞名的上勝町深山村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的鄉里。"
+     "description": "以「葉片事業」聞名的上勝町深山村落。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的乡里。"
+     "description": "以「叶片事业」闻名的上胜町深山村落。"
     },
     "en": {
-     "description": "A village in Tokushima Prefecture."
+     "description": "A mountain hamlet in the town that sells leaves to restaurants.",
+     "name": "Yaeji"
     },
     "ja": {
-     "description": "徳島県にある里。"
+     "description": "料理に添える葉を売る「葉っぱビジネス」の町の山里。"
     }
    }
   },
@@ -2016,22 +2082,23 @@
    "address": "徳島県吉野川市",
    "lat": 34.06633,
    "lng": 134.35861,
-   "description": "位於德島縣的鄉里。",
+   "description": "以石牆開墾急坡而成的梯田，重要文化景觀。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的鄉里。"
+     "description": "以石牆開墾急坡而成的梯田，重要文化景觀。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的乡里。"
+     "description": "以石墙开垦急坡而成的梯田，重要文化景观。"
     },
     "en": {
-     "description": "A village in Tokushima Prefecture."
+     "description": "Dry-stone terraces on a steep slope, a protected cultural landscape.",
+     "name": "Takagai Terraces"
     },
     "ja": {
-     "description": "徳島県にある里。"
+     "description": "急斜面を石積みで開いた段々畑。重要文化的景観。"
     }
    }
   },
@@ -2042,22 +2109,23 @@
    "address": "香川県小豆郡小豆島町",
    "lat": 34.479812,
    "lng": 134.30885,
-   "description": "位於香川縣的鄉里。",
+   "description": "以湧水灌溉的小豆島梯田，亦有螢火蟲。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的鄉里。"
+     "description": "以湧水灌溉的小豆島梯田，亦有螢火蟲。"
     },
     "zh-Hans": {
-     "description": "位于香川县的乡里。"
+     "description": "以涌水灌溉的小豆岛梯田，亦有萤火虫。"
     },
     "en": {
-     "description": "A village in Kagawa Prefecture."
+     "description": "Spring-fed terraces, fireflies and village kabuki on Shodoshima.",
+     "name": "Nakayama"
     },
     "ja": {
-     "description": "香川県にある里。"
+     "description": "湧き水の棚田と蛍、農村歌舞伎の小豆島の里。"
     }
    }
   },
@@ -2068,22 +2136,23 @@
    "address": "愛媛県上浮穴郡久万高原町",
    "lat": 33.70471,
    "lng": 132.917589,
-   "description": "位於愛媛縣的鄉里。",
+   "description": "細心維護的久萬高原里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的鄉里。"
+     "description": "細心維護的久萬高原里山。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的乡里。"
+     "description": "细心维护的久万高原里山。"
     },
     "en": {
-     "description": "A village in Ehime Prefecture."
+     "description": "A well-tended woodland village in the Kuma highlands.",
+     "name": "Kami-Hatanokawa"
     },
     "ja": {
-     "description": "愛媛県にある里。"
+     "description": "手入れの行き届いた久万高原の里山。"
     }
    }
   },
@@ -2094,22 +2163,23 @@
    "address": "愛媛県西予市",
    "lat": 33.367892,
    "lng": 132.682867,
-   "description": "位於愛媛縣的鄉里。",
+   "description": "梯田間點綴「茶堂」小屋的里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的鄉里。"
+     "description": "梯田間點綴「茶堂」小屋的里。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的乡里。"
+     "description": "梯田间点缀「茶堂」小屋的里。"
     },
     "en": {
-     "description": "A village in Ehime Prefecture."
+     "description": "Rice terraces dotted with little open-sided tea halls.",
+     "name": "Tao"
     },
     "ja": {
-     "description": "愛媛県にある里。"
+     "description": "棚田の中に「茶堂」が点在する里。"
     }
    }
   },
@@ -2120,22 +2190,23 @@
    "address": "愛媛県宇和島市",
    "lat": 33.191879,
    "lng": 132.453354,
-   "description": "位於愛媛縣的鄉里。",
+   "description": "自海岸直上的石砌段田，高達60餘層。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的鄉里。"
+     "description": "自海岸直上的石砌段田，高達60餘層。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的乡里。"
+     "description": "自海岸直上的石砌段田，高达60余层。"
     },
     "en": {
-     "description": "A village in Ehime Prefecture."
+     "description": "More than 60 stone-walled steps of fields rising straight from the sea.",
+     "name": "Yusu Mizugaura"
     },
     "ja": {
-     "description": "愛媛県にある里。"
+     "description": "海際から60段以上も続く石垣の段々畑。"
     }
    }
   },
@@ -2146,22 +2217,23 @@
    "address": "高知県高岡郡四万十町",
    "lat": 33.185783,
    "lng": 132.94258,
-   "description": "位於高知縣的鄉里。",
+   "description": "四萬十川流域的石牆聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的鄉里。"
+     "description": "四萬十川流域的石牆聚落。"
     },
     "zh-Hans": {
-     "description": "位于高知县的乡里。"
+     "description": "四万十川流域的石墙聚落。"
     },
     "en": {
-     "description": "A village in Kochi Prefecture."
+     "description": "A stone-walled hamlet in the Shimanto River valley.",
+     "name": "Satogawa"
     },
     "ja": {
-     "description": "高知県にある里。"
+     "description": "四万十川流域の石垣の集落。"
     }
    }
   },
@@ -2172,22 +2244,23 @@
    "address": "高知県安芸郡馬路村",
    "lat": 33.55544,
    "lng": 134.04828,
-   "description": "位於高知縣的鄉里。",
+   "description": "石牆與土堤優美的馬路村聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的鄉里。"
+     "description": "石牆與土堤優美的馬路村聚落。"
     },
     "zh-Hans": {
-     "description": "位于高知县的乡里。"
+     "description": "石墙与土堤优美的马路村聚落。"
     },
     "en": {
-     "description": "A village in Kochi Prefecture."
+     "description": "A hamlet of neat stone walls and banks in Umaji.",
+     "name": "Aina"
     },
     "ja": {
-     "description": "高知県にある里。"
+     "description": "石垣や土手の美しい、馬路村の集落。"
     }
    }
   },
@@ -2198,23 +2271,23 @@
    "address": "福岡県福岡市東区",
    "lat": 33.681556,
    "lng": 130.4235,
-   "description": "位於福岡縣的鄉里。",
+   "description": "博多灣中殘存的約80公頃潮間帶。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%99%BD%E5%B9%B2%E6%BD%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Wajiro Higata",
-     "description": "A village in Fukuoka Prefecture."
+     "description": "An 80 ha tidal flat, a last refuge for shorebirds in Hakata Bay."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的鄉里。"
+     "description": "博多灣中殘存的約80公頃潮間帶。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的乡里。"
+     "description": "博多湾中残存的约80公顷潮间带。"
     },
     "ja": {
-     "description": "福岡県にある里。"
+     "description": "博多湾に残る約80haの干潟。"
     }
    }
   },
@@ -2225,22 +2298,23 @@
    "address": "福岡県八女市",
    "lat": 33.249598,
    "lng": 130.761118,
-   "description": "位於福岡縣的鄉里。",
+   "description": "石砌梯田與高級玉露產地，星空優美。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的鄉里。"
+     "description": "石砌梯田與高級玉露產地，星空優美。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的乡里。"
+     "description": "石砌梯田与高级玉露产地，星空优美。"
     },
     "en": {
-     "description": "A village in Fukuoka Prefecture."
+     "description": "A valley of stone terraces, fine gyokuro tea and starry skies.",
+     "name": "Hoshino"
     },
     "ja": {
-     "description": "福岡県にある里。"
+     "description": "石積みの棚田と玉露、星空の美しい里。"
     }
    }
   },
@@ -2251,23 +2325,23 @@
    "address": "佐賀県唐津市",
    "lat": 33.555556,
    "lng": 129.883333,
-   "description": "位於佐賀縣的鄉里。",
+   "description": "呼子外海，以防風樹籬守護旱田之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E9%83%A8%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kabe Island",
-     "description": "A village in Saga Prefecture."
+     "description": "An island whose fields are sheltered by hedges and stone walls."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的鄉里。"
+     "description": "呼子外海，以防風樹籬守護旱田之島。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的乡里。"
+     "description": "呼子外海，以防风树篱守护旱田之岛。"
     },
     "ja": {
-     "description": "佐賀県にある里。"
+     "description": "防風垣と石垣が畑を守る、呼子の沖の島。"
     }
    }
   },
@@ -2278,22 +2352,23 @@
    "address": "佐賀県杵島郡白石町",
    "lat": 33.173409,
    "lng": 130.103035,
-   "description": "位於佐賀縣的鄉里。",
+   "description": "乾涸40年後湧水復活的「縫之池」。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的鄉里。"
+     "description": "乾涸40年後湧水復活的「縫之池」。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的乡里。"
+     "description": "干涸40年后涌水复活的「缝之池」。"
     },
     "en": {
-     "description": "A village in Saga Prefecture."
+     "description": "A village whose dried-up pond began to flow again after 40 years.",
+     "name": "Yuzaki"
     },
     "ja": {
-     "description": "佐賀県にある里。"
+     "description": "40年ぶりに湧き水が戻った「縫ノ池」の里。"
     }
    }
   },
@@ -2304,23 +2379,23 @@
    "address": "長崎県雲仙市",
    "lat": 32.868792,
    "lng": 130.267442,
-   "description": "位於長崎縣的鄉里。",
+   "description": "江戶後期武家屋敷與石牆水路之町。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E4%BB%A3%E5%B0%8F%E8%B7%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kōjirokūji",
-     "description": "A village in Nagasaki Prefecture."
+     "description": "A samurai quarter of stone walls, hedges and channels."
     },
     "zh-Hant": {
-     "description": "位於長崎縣的鄉里。"
+     "description": "江戶後期武家屋敷與石牆水路之町。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的乡里。"
+     "description": "江户后期武家屋敷与石墙水路之町。"
     },
     "ja": {
-     "description": "長崎県にある里。"
+     "description": "江戸後期の武家屋敷の景観を残す町並み。"
     }
    }
   },
@@ -2331,22 +2406,23 @@
    "address": "長崎県対馬市",
    "lat": 34.123214,
    "lng": 129.18754,
-   "description": "位於長崎縣的鄉里。",
+   "description": "對馬南端，傳承赤米神事之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的鄉里。"
+     "description": "對馬南端，傳承赤米神事之里。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的乡里。"
+     "description": "对马南端，传承赤米神事之里。"
     },
     "en": {
-     "description": "A village in Nagasaki Prefecture."
+     "description": "A village at Tsushima's southern tip with an ancient red-rice rite.",
+     "name": "Tsutsu"
     },
     "ja": {
-     "description": "長崎県にある里。"
+     "description": "赤米の神事など古い文化を伝える、対馬の南端の里。"
     }
    }
   },
@@ -2357,22 +2433,23 @@
    "address": "長崎県五島市",
    "lat": 32.69556,
    "lng": 128.84081,
-   "description": "位於長崎縣的鄉里。",
+   "description": "以石牆與樹籬防風的五島聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的鄉里。"
+     "description": "以石牆與樹籬防風的五島聚落。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的乡里。"
+     "description": "以石墙与树篱防风的五岛聚落。"
     },
     "en": {
-     "description": "A village in Nagasaki Prefecture."
+     "description": "A Goto village sheltered by stone walls and hedges.",
+     "name": "Sakiyama"
     },
     "ja": {
-     "description": "長崎県にある里。"
+     "description": "防風のための石垣と生け垣が続く、五島の集落。"
     }
    }
   },
@@ -2383,22 +2460,23 @@
    "address": "熊本県阿蘇市",
    "lat": 32.95206,
    "lng": 131.12128,
-   "description": "位於熊本縣的鄉里。",
+   "description": "日本最大級草原廣布的火山口之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的鄉里。"
+     "description": "日本最大級草原廣布的火山口之里。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的乡里。"
+     "description": "日本最大级草原广布的火山口之里。"
     },
     "en": {
-     "description": "A village in Kumamoto Prefecture."
+     "description": "Farm life and vast grasslands inside a giant volcanic caldera.",
+     "name": "Aso Caldera"
     },
     "ja": {
-     "description": "熊本県にある里。"
+     "description": "日本最大級の草原が広がる、火山のカルデラの里。"
     }
    }
   },
@@ -2409,22 +2487,23 @@
    "address": "熊本県天草市",
    "lat": 32.539286,
    "lng": 130.13489,
-   "description": "位於熊本縣的鄉里。",
+   "description": "全年可觀賞野生海豚的天草漁村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的鄉里。"
+     "description": "全年可觀賞野生海豚的天草漁村。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的乡里。"
+     "description": "全年可观赏野生海豚的天草渔村。"
     },
     "en": {
-     "description": "A village in Kumamoto Prefecture."
+     "description": "An Amakusa village with wild dolphins offshore all year.",
+     "name": "Itsuwa Futae"
     },
     "ja": {
-     "description": "熊本県にある里。"
+     "description": "一年中イルカが見られる天草の海辺の里。"
     }
    }
   },
@@ -2435,22 +2514,23 @@
    "address": "大分県日田市",
    "lat": 33.32131,
    "lng": 130.94114,
-   "description": "位於大分縣的鄉里。",
+   "description": "不用機械、代代手作的小鹿田燒之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的鄉里。"
+     "description": "不用機械、代代手作的小鹿田燒之里。"
     },
     "zh-Hans": {
-     "description": "位于大分县的乡里。"
+     "description": "不用机械、代代手作的小鹿田烧之里。"
     },
     "en": {
-     "description": "A village in Oita Prefecture."
+     "description": "A potters' hamlet that still makes Onta ware entirely by hand.",
+     "name": "Sarayama"
     },
     "ja": {
-     "description": "大分県にある里。"
+     "description": "機械を使わず手づくりを続ける、小鹿田焼の里。"
     }
    }
   },
@@ -2461,22 +2541,23 @@
    "address": "大分県佐伯市",
    "lat": 32.9597,
    "lng": 131.9,
-   "description": "位於大分縣的鄉里。",
+   "description": "佐伯市山間的安靜聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的鄉里。"
+     "description": "佐伯市山間的安靜聚落。"
     },
     "zh-Hans": {
-     "description": "位于大分县的乡里。"
+     "description": "佐伯市山间的安静聚落。"
     },
     "en": {
-     "description": "A village in Oita Prefecture."
+     "description": "A quiet hamlet in the hills of Saiki.",
+     "name": "Ogoe"
     },
     "ja": {
-     "description": "大分県にある里。"
+     "description": "佐伯市の山あいの静かな集落。"
     }
    }
   },
@@ -2487,22 +2568,23 @@
    "address": "宮崎県延岡市",
    "lat": 32.58228,
    "lng": 131.66489,
-   "description": "位於宮崎縣的鄉里。",
+   "description": "谷灣海岸與白沙灘的漁村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的鄉里。"
+     "description": "谷灣海岸與白沙灘的漁村。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的乡里。"
+     "description": "谷湾海岸与白沙滩的渔村。"
     },
     "en": {
-     "description": "A village in Miyazaki Prefecture."
+     "description": "A coast of deep inlets and fine beaches.",
+     "name": "Kitaura"
     },
     "ja": {
-     "description": "宮崎県にある里。"
+     "description": "入り組んだ海岸と美しい砂浜の里。"
     }
    }
   },
@@ -2513,22 +2595,23 @@
    "address": "宮崎県都城市",
    "lat": 31.7195,
    "lng": 131.06169,
-   "description": "位於宮崎縣的鄉里。",
+   "description": "循環型農林業的都城盆地農村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的鄉里。"
+     "description": "循環型農林業的都城盆地農村。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的乡里。"
+     "description": "循环型农林业的都城盆地农村。"
     },
     "en": {
-     "description": "A village in Miyazaki Prefecture."
+     "description": "Basin farmland where crops, livestock and woods feed one another.",
+     "name": "Farmlands around Miyakonojo"
     },
     "ja": {
-     "description": "宮崎県にある里。"
+     "description": "循環型の農林業が営まれる盆地の農村。"
     }
    }
   },
@@ -2539,22 +2622,23 @@
    "address": "鹿児島県南さつま市",
    "lat": 31.41664,
    "lng": 130.32339,
-   "description": "位於鹿兒島縣的鄉里。",
+   "description": "石牆與石板巷道相連的笠沙海邊聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的鄉里。"
+     "description": "石牆與石板巷道相連的笠沙海邊聚落。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的乡里。"
+     "description": "石墙与石板巷道相连的笠沙海边聚落。"
     },
     "en": {
-     "description": "A village in Kagoshima Prefecture."
+     "description": "A seaside hamlet of stone walls and paved lanes.",
+     "name": "Odo"
     },
     "ja": {
-     "description": "鹿児島県にある里。"
+     "description": "石垣と石畳の路地が続く、笠沙の海辺の集落。"
     }
    }
   },
@@ -2565,23 +2649,23 @@
    "address": "鹿児島県大島郡瀬戸内町",
    "lat": 28.124722,
    "lng": 129.244722,
-   "description": "位於鹿兒島縣的鄉里。",
+   "description": "保留珊瑚石牆的奄美離島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kakeromajima",
-     "description": "A village in Kagoshima Prefecture."
+     "description": "An island of coral-stone walls just south of Amami Oshima."
     },
     "zh-Hant": {
-     "description": "位於鹿兒島縣的鄉里。"
+     "description": "保留珊瑚石牆的奄美離島。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的乡里。"
+     "description": "保留珊瑚石墙的奄美离岛。"
     },
     "ja": {
-     "description": "鹿児島県にある里。"
+     "description": "サンゴの石垣が残る、奄美大島の南の島。"
     }
    }
   },
@@ -2592,22 +2676,23 @@
    "address": "沖縄県国頭郡国頭村",
    "lat": 26.74569,
    "lng": 128.17803,
-   "description": "位於沖繩縣的鄉里。",
+   "description": "山原水雞等稀有生物棲息的亞熱帶森林。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的鄉里。"
+     "description": "山原水雞等稀有生物棲息的亞熱帶森林。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的乡里。"
+     "description": "山原水鸡等稀有生物栖息的亚热带森林。"
     },
     "en": {
-     "description": "A village in Okinawa Prefecture."
+     "description": "A subtropical forest full of animals found nowhere else.",
+     "name": "Yanbaru Forest"
     },
     "ja": {
-     "description": "沖縄県にある里。"
+     "description": "希少な動物がすむ亜熱帯の森。"
     }
    }
   },
@@ -2618,23 +2703,23 @@
    "address": "沖縄県島尻郡久米島町",
    "lat": 26.354444,
    "lng": 126.770833,
-   "description": "位於沖繩縣的鄉里。",
+   "description": "稻田濕地列入拉姆薩爾公約的島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kume Island",
-     "description": "A village in Okinawa Prefecture."
+     "description": "An island whose wetland is protected under the Ramsar Convention."
     },
     "zh-Hant": {
-     "description": "位於沖繩縣的鄉里。"
+     "description": "稻田濕地列入拉姆薩爾公約的島。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的乡里。"
+     "description": "稻田湿地列入拉姆萨尔公约的岛。"
     },
     "ja": {
-     "description": "沖縄県にある里。"
+     "description": "ラムサール条約に登録された湿地のある島。"
     }
    }
   }

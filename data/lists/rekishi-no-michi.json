@@ -1,24 +1,25 @@
 {
  "id": "rekishi-no-michi",
  "name": "歴史の道百選",
- "description": "文化廳選定，具歷史文化淵源的古道與運河。座標為路線上的代表地點。",
+ "description": "文化廳於1996年選定78處、2019年增加至114處，具歷史文化淵源的古道與運河。座標為路線上的代表地點。",
  "source_urls": [
   "https://ja.wikipedia.org/wiki/%E6%AD%B4%E5%8F%B2%E3%81%AE%E9%81%93%E7%99%BE%E9%81%B8",
-  "https://j100s.com/rekishinomichi.html"
+  "https://j100s.com/rekishinomichi.html",
+  "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html"
  ],
  "i18n": {
   "zh-Hant": {
-   "description": "文化廳選定，具歷史文化淵源的古道與運河。座標為路線上的代表地點。"
+   "description": "文化廳於1996年選定78處、2019年增加至114處，具歷史文化淵源的古道與運河。座標為路線上的代表地點。"
   },
   "zh-Hans": {
-   "description": "文化厅选定，具历史文化渊源的古道与运河。座标为路线上的代表地点。"
+   "description": "文化厅于1996年选定78处、2019年增加至114处，具历史文化渊源的古道与运河。座标为路线上的代表地点。"
   },
   "en": {
    "name": "100 Historic Roads",
-   "description": "Historic roads and canals chosen by the Agency for Cultural Affairs. Points mark one representative place on each route."
+   "description": "Historic roads and canals chosen by the Agency for Cultural Affairs: 78 in 1996, extended to 114 in 2019. Points mark one representative place on each route."
   },
   "ja": {
-   "description": "文化庁が選定した、歴史的・文化的に重要な古道や運河。座標は道筋の代表地点。",
+   "description": "文化庁が1996年に78件を選定し、2019年の追加で114件となった、歴史的・文化的に重要な古道や運河。座標は道筋の代表地点。",
    "name": "歴史の道百選"
   }
  },
@@ -30,22 +31,23 @@
    "address": "北海道函館市",
    "lat": 41.789464,
    "lng": 140.731883,
-   "description": "位於北海道的古道。",
+   "description": "自中世城館「勝山館」一帶通過的上之國町古道，松前藩主亦曾行經。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93228%E5%8F%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的古道。"
+     "description": "自中世城館「勝山館」一帶通過的上之國町古道，松前藩主亦曾行經。"
     },
     "zh-Hans": {
-     "description": "位于北海道的古道。"
+     "description": "自中世城馆「胜山馆」一带通过的上之国町古道，松前藩主亦曾行经。"
     },
     "en": {
-     "description": "A historic road in Hokkaido."
+     "description": "A Hokkaido road past the medieval fort of Katsuyama-date, used by the Matsumae lords.",
+     "name": "Fukuyama Kaido"
     },
     "ja": {
-     "description": "北海道にある古道。"
+     "description": "上ノ国の勝山館跡や上國寺を結ぶ道。松前藩主の参拝にも使われた。"
     }
    }
   },
@@ -56,22 +58,23 @@
    "address": "青森県三戸町",
    "lat": 40.380224,
    "lng": 141.255849,
-   "description": "位於青森縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "日本最長街道，自江戶日本橋通往津輕半島，沿途留有一里塚。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的古道。"
+     "description": "日本最長街道，自江戶日本橋通往津輕半島，沿途留有一里塚。"
     },
     "zh-Hans": {
-     "description": "位于青森县的古道。"
+     "description": "日本最长街道，自江户日本桥通往津轻半岛，沿途留有一里冢。"
     },
     "en": {
-     "description": "A historic road in Aomori Prefecture."
+     "description": "Japan's longest highway, from Edo to the tip of Tsugaru, with old distance mounds.",
+     "name": "Oshu Kaido: Minogazaka, Nagasaka and Takayama"
     },
     "ja": {
-     "description": "青森県にある古道。"
+     "description": "日本橋から津軽の外ヶ浜まで続く、日本最長の街道。一里塚が残る。"
     }
    }
   },
@@ -82,22 +85,23 @@
    "address": "秋田県大館市",
    "lat": 40.4211,
    "lng": 140.6264,
-   "description": "位於青森縣、秋田縣的古道。",
+   "description": "秋田與津輕交界、昔日巨大秋田杉林立的山路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E7%AB%8B%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣、秋田縣的古道。"
+     "description": "秋田與津輕交界、昔日巨大秋田杉林立的山路。"
     },
     "zh-Hans": {
-     "description": "位于青森县、秋田县的古道。"
+     "description": "秋田与津轻交界、昔日巨大秋田杉林立的山路。"
     },
     "en": {
-     "description": "A historic road in Aomori and Akita Prefectures."
+     "description": "A pass between Akita and Tsugaru through forests of great cedars.",
+     "name": "Ushu Kaido: Yatate Pass"
     },
     "ja": {
-     "description": "青森県・秋田県にある古道。"
+     "description": "秋田と津軽の境、秋田杉の森を越えた峠道。"
     }
    }
   },
@@ -108,22 +112,23 @@
    "address": "岩手県八幡平市",
    "lat": 40.10206,
    "lng": 141.05231,
-   "description": "位於秋田縣、岩手縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接盛岡與鹿角的古道，尚存梨木峠至湯谷峽谷的舊道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣、岩手縣的古道。"
+     "description": "連接盛岡與鹿角的古道，尚存梨木峠至湯谷峽谷的舊道。"
     },
     "zh-Hans": {
-     "description": "位于秋田县、岩手县的古道。"
+     "description": "连接盛冈与鹿角的古道，尚存梨木峠至汤谷峡谷的旧道。"
     },
     "en": {
-     "description": "A historic road in Akita and Iwate Prefectures."
+     "description": "The old road from Morioka to Kazuno over the Nashinoki Pass.",
+     "name": "Kazuno Kaido: Nashinoki Pass"
     },
     "ja": {
-     "description": "秋田県・岩手県にある古道。"
+     "description": "盛岡と鹿角を結んだ道。梨ノ木峠から湯谷峡谷に旧道が残る。"
     }
    }
   },
@@ -134,22 +139,23 @@
    "address": "岩手県雫石町",
    "lat": 39.719722,
    "lng": 140.788333,
-   "description": "位於秋田縣、岩手縣的古道。",
+   "description": "江戶時代連結盛岡與秋田、翻越奧羽山脈的道路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%A6%8B%E5%B3%A0_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%E3%83%BB%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣、岩手縣的古道。"
+     "description": "江戶時代連結盛岡與秋田、翻越奧羽山脈的道路。"
     },
     "zh-Hans": {
-     "description": "位于秋田县、岩手县的古道。"
+     "description": "江户时代连结盛冈与秋田、翻越奥羽山脉的道路。"
     },
     "en": {
-     "description": "A historic road in Akita and Iwate Prefectures."
+     "description": "The Edo-period road between Morioka and Akita across the mountains.",
+     "name": "Akita Kaido: Kunimi Pass"
     },
     "ja": {
-     "description": "秋田県・岩手県にある古道。"
+     "description": "江戸時代、盛岡と秋田を結んで奥羽山脈を越えた道。"
     }
    }
   },
@@ -160,22 +166,23 @@
    "address": "秋田県にかほ市",
    "lat": 39.12029,
    "lng": 139.87131,
-   "description": "位於秋田縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "日本海岬角上的險峻舊街道，芭蕉亦曾走過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B4%8E%E5%85%AC%E5%9C%92_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%E3%83%BB%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的古道。"
+     "description": "日本海岬角上的險峻舊街道，芭蕉亦曾走過。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的古道。"
+     "description": "日本海岬角上的险峻旧街道，芭蕉亦曾走过。"
     },
     "en": {
-     "description": "A historic road in Akita Prefecture."
+     "description": "A hard coastal stretch above the Sea of Japan, walked by Basho.",
+     "name": "Hokkoku Kaido: Misaki-yama"
     },
     "ja": {
-     "description": "秋田県にある古道。"
+     "description": "日本海に突き出た三崎の難所。芭蕉も通った旧街道が残る。"
     }
    }
   },
@@ -186,22 +193,23 @@
    "address": "山形県最上町",
    "lat": 38.761212,
    "lng": 140.512569,
-   "description": "位於宮城縣、山形縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "松尾芭蕉《奧之細道》中所行的山路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣、山形縣的古道。"
+     "description": "松尾芭蕉《奧之細道》中所行的山路。"
     },
     "zh-Hans": {
-     "description": "位于宫城县、山形县的古道。"
+     "description": "松尾芭蕉《奥之细道》中所行的山路。"
     },
     "en": {
-     "description": "A historic road in Miyagi and Yamagata Prefectures."
+     "description": "The mountain road Basho crossed on his Narrow Road to the Deep North.",
+     "name": "Dewa Sendai Kaido: Nakayama and Natagiri Passes"
     },
     "ja": {
-     "description": "宮城県・山形県にある古道。"
+     "description": "松尾芭蕉が「おくのほそ道」の旅で越えた峠道。"
     }
    }
   },
@@ -212,22 +220,23 @@
    "address": "宮城県大崎市",
    "lat": 38.65197,
    "lng": 140.87669,
-   "description": "位於宮城縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "1689年芭蕉走過的街道，約4.5公里已整備。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的古道。"
+     "description": "1689年芭蕉走過的街道，約4.5公里已整備。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的古道。"
+     "description": "1689年芭蕉走过的街道，约4.5公里已整备。"
     },
     "en": {
-     "description": "A historic road in Miyagi Prefecture."
+     "description": "A road Basho took in 1689, with some 4.5 km restored.",
+     "name": "Mutsu Kami-kaido (Osaki)"
     },
     "ja": {
-     "description": "宮城県にある古道。"
+     "description": "1689年に芭蕉が通った道。約4.5kmが整備されている。"
     }
    }
   },
@@ -238,22 +247,23 @@
    "address": "山形県上山市",
    "lat": 38.15317,
    "lng": 140.281287,
-   "description": "位於宮城縣、山形縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "羽州街道翻越奧羽山脈的山口，路旁有名泉「鏡清水」。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣、山形縣的古道。"
+     "description": "羽州街道翻越奧羽山脈的山口，路旁有名泉「鏡清水」。"
     },
     "zh-Hans": {
-     "description": "位于宫城县、山形县的古道。"
+     "description": "羽州街道翻越奥羽山脉的山口，路旁有名泉「镜清水」。"
     },
     "en": {
-     "description": "A historic road in Miyagi and Yamagata Prefectures."
+     "description": "Where the Ushu Kaido crossed the Ou Mountains, beside a famous spring.",
+     "name": "Ushu Kaido: Kanayama Pass"
     },
     "ja": {
-     "description": "宮城県・山形県にある古道。"
+     "description": "羽州街道が奥羽山脈を越える峠。道ばたに鏡清水が湧く。"
     }
    }
   },
@@ -264,22 +274,23 @@
    "address": "宮城県岩沼市",
    "lat": 38.05,
    "lng": 140.91667,
-   "description": "位於宮城縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "仙台灣沿岸的運河，以伊達政宗諡號命名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B2%9E%E5%B1%B1%E9%81%8B%E6%B2%B3",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的古道。"
+     "description": "仙台灣沿岸的運河，以伊達政宗諡號命名。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的古道。"
+     "description": "仙台湾沿岸的运河，以伊达政宗谥号命名。"
     },
     "en": {
-     "description": "A historic road in Miyagi Prefecture."
+     "description": "A canal along Sendai Bay named after the lord Date Masamune.",
+     "name": "Teizan Canal"
     },
     "ja": {
-     "description": "宮城県にある古道。"
+     "description": "仙台湾に沿う運河。名は伊達政宗の諡にちなむ。"
     }
    }
   },
@@ -290,22 +301,23 @@
    "address": "山形県米沢市",
    "lat": 37.809583,
    "lng": 140.250806,
-   "description": "位於山形縣、福島縣的古道。",
+   "description": "米澤藩參勤交代所經、標高755公尺的山口。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E8%B0%B7%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣、福島縣的古道。"
+     "description": "米澤藩參勤交代所經、標高755公尺的山口。"
     },
     "zh-Hans": {
-     "description": "位于山形县、福岛县的古道。"
+     "description": "米泽藩参勤交代所经、标高755公尺的山口。"
     },
     "en": {
-     "description": "A historic road in Yamagata and Fukushima Prefectures."
+     "description": "A 755 m pass used by the Yonezawa lords on their journeys to Edo.",
+     "name": "Yonezawa-Fukushima Kaido: Itaya Pass"
     },
     "ja": {
-     "description": "山形県・福島県にある古道。"
+     "description": "米沢藩の参勤交代の道だった、標高755mの峠。"
     }
    }
   },
@@ -316,22 +328,23 @@
    "address": "山形県米沢市",
    "lat": 37.84,
    "lng": 140.26,
-   "description": "位於山形縣、福島縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "1881年開通，由明治天皇命名的近代山路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E5%AD%90%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣、福島縣的古道。"
+     "description": "1881年開通，由明治天皇命名的近代山路。"
     },
     "zh-Hans": {
-     "description": "位于山形县、福岛县的古道。"
+     "description": "1881年开通，由明治天皇命名的近代山路。"
     },
     "en": {
-     "description": "A historic road in Yamagata and Fukushima Prefectures."
+     "description": "A mountain road opened in 1881 and named by Emperor Meiji.",
+     "name": "Banse Tairo: Kuriko Pass"
     },
     "ja": {
-     "description": "山形県・福島県にある古道。"
+     "description": "1881年に開通し、明治天皇が名づけた近代の山越えの道。"
     }
    }
   },
@@ -342,22 +355,23 @@
    "address": "山形県小国町",
    "lat": 38.057893,
    "lng": 139.749134,
-   "description": "位於山形縣、新潟縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接米澤與新潟，翻越13座山口，又稱「十三峠」。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣、新潟縣的古道。"
+     "description": "連接米澤與新潟，翻越13座山口，又稱「十三峠」。"
     },
     "zh-Hans": {
-     "description": "位于山形县、新潟县的古道。"
+     "description": "连接米泽与新潟，翻越13座山口，又称「十三峠」。"
     },
     "en": {
-     "description": "A historic road in Yamagata and Niigata Prefectures."
+     "description": "A road over thirteen passes between Yonezawa and Niigata.",
+     "name": "Echigo-Yonezawa Kaido: Kurosawa, Ori and Takanosu Passes"
     },
     "ja": {
-     "description": "山形県・新潟県にある古道。"
+     "description": "米沢と新潟を結び、13の峠を越えることから「十三峠」とも呼ばれる。"
     }
    }
   },
@@ -368,22 +382,23 @@
    "address": "山形県鶴岡市",
    "lat": 38.7008,
    "lng": 139.9825,
-   "description": "位於山形縣的古道。",
+   "description": "通往羽黑山、月山、湯殿山的修驗參拜之路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%BB%92%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的古道。"
+     "description": "通往羽黑山、月山、湯殿山的修驗參拜之路。"
     },
     "zh-Hans": {
-     "description": "位于山形县的古道。"
+     "description": "通往羽黑山、月山、汤殿山的修验参拜之路。"
     },
     "en": {
-     "description": "A historic road in Yamagata Prefecture."
+     "description": "The pilgrims' path up the three sacred mountains of Dewa.",
+     "name": "Dewa Sanzan Pilgrimage Path"
     },
     "ja": {
-     "description": "山形県にある古道。"
+     "description": "羽黒山・月山・湯殿山へ登る信仰の道。"
     }
    }
   },
@@ -394,22 +409,23 @@
    "address": "福島県西会津町",
    "lat": 37.5775,
    "lng": 139.725556,
-   "description": "位於福島縣的古道。",
+   "description": "自會津若松通往越後的街道，1611年地震後改行此峠。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%9F%E6%9D%BE%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的古道。"
+     "description": "自會津若松通往越後的街道，1611年地震後改行此峠。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的古道。"
+     "description": "自会津若松通往越后的街道，1611年地震后改行此峠。"
     },
     "en": {
-     "description": "A historic road in Fukushima Prefecture."
+     "description": "The road from Aizu to Echigo over the Tabanematsu and Takizawa Passes.",
+     "name": "Aizu Kaido: Tabanematsu and Takizawa Passes"
     },
     "ja": {
-     "description": "福島県にある古道。"
+     "description": "会津若松と越後を結ぶ街道。1611年の地震のあと束松峠を通るようになった。"
     }
    }
   },
@@ -420,22 +436,23 @@
    "address": "新潟県魚沼市",
    "lat": 37.396667,
    "lng": 139.2075,
-   "description": "位於福島縣、新潟縣的古道。",
+   "description": "幕末長岡藩家老河井繼之助生涯最後翻越之路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%81%E9%87%8C%E8%B6%8A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣、新潟縣的古道。"
+     "description": "幕末長岡藩家老河井繼之助生涯最後翻越之路。"
     },
     "zh-Hans": {
-     "description": "位于福岛县、新潟县的古道。"
+     "description": "幕末长冈藩家老河井继之助生涯最后翻越之路。"
     },
     "en": {
-     "description": "A historic road in Fukushima and Niigata Prefectures."
+     "description": "The last pass crossed by the samurai Kawai Tsugunosuke in 1868.",
+     "name": "Hachijuri-goe"
     },
     "ja": {
-     "description": "福島県・新潟県にある古道。"
+     "description": "幕末の長岡藩家老・河井継之助が最後に越えた峠道。"
     }
    }
   },
@@ -446,22 +463,23 @@
    "address": "福島県下郷町",
    "lat": 37.262207,
    "lng": 139.884792,
-   "description": "位於福島縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "會津通往今市的街道，途中有茅草屋宿場大內宿。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的古道。"
+     "description": "會津通往今市的街道，途中有茅草屋宿場大內宿。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的古道。"
+     "description": "会津通往今市的街道，途中有茅草屋宿场大内宿。"
     },
     "en": {
-     "description": "A historic road in Fukushima Prefecture."
+     "description": "The road from Aizu to Imaichi, with the thatched post town of Ouchi-juku.",
+     "name": "Shimotsuke Kaido"
     },
     "ja": {
-     "description": "福島県にある古道。"
+     "description": "会津若松と今市を結ぶ街道。大内宿が往時の姿を伝える。"
     }
    }
   },
@@ -472,22 +490,23 @@
    "address": "群馬県みなかみ町",
    "lat": 36.766111,
    "lng": 138.8225,
-   "description": "位於新潟縣、群馬縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "標高1244公尺，連接關東與越後的三國街道山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E5%B3%A0_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%E3%83%BB%E6%96%B0%E6%BD%9F%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣、群馬縣的古道。"
+     "description": "標高1244公尺，連接關東與越後的三國街道山口。"
     },
     "zh-Hans": {
-     "description": "位于新潟县、群马县的古道。"
+     "description": "标高1244公尺，连接关东与越后的三国街道山口。"
     },
     "en": {
-     "description": "A historic road in Niigata and Gunma Prefectures."
+     "description": "A 1,244 m pass linking the Kanto plain with Echigo.",
+     "name": "Mikuni Kaido: Mikuni Pass"
     },
     "ja": {
-     "description": "新潟県・群馬県にある古道。"
+     "description": "関東と越後を結ぶ三国街道が越える、標高1244mの峠。"
     }
    }
   },
@@ -498,22 +517,23 @@
    "address": "新潟県南魚沼市",
    "lat": 36.894444,
    "lng": 138.9475,
-   "description": "位於新潟縣、群馬縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "明治時期開鑿、連接群馬與新潟的山岳新道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣、群馬縣的古道。"
+     "description": "明治時期開鑿、連接群馬與新潟的山岳新道。"
     },
     "zh-Hans": {
-     "description": "位于新潟县、群马县的古道。"
+     "description": "明治时期开凿、连接群马与新潟的山岳新道。"
     },
     "en": {
-     "description": "A historic road in Niigata and Gunma Prefectures."
+     "description": "A Meiji mountain road between Gunma and Niigata.",
+     "name": "Shimizu Pass New Road"
     },
     "ja": {
-     "description": "新潟県・群馬県にある古道。"
+     "description": "群馬と新潟を結ぶため明治に開かれた山岳道路。"
     }
    }
   },
@@ -524,22 +544,23 @@
    "address": "新潟県十日町市",
    "lat": 37.082774,
    "lng": 138.601122,
-   "description": "位於新潟縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接高田與鹽澤，相傳為上杉謙信的軍用道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的古道。"
+     "description": "連接高田與鹽澤，相傳為上杉謙信的軍用道路。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的古道。"
+     "description": "连接高田与盐泽，相传为上杉谦信的军用道路。"
     },
     "en": {
-     "description": "A historic road in Niigata Prefecture."
+     "description": "An old road known as the war road of Uesugi Kenshin.",
+     "name": "Matsunoyama Kaido"
     },
     "ja": {
-     "description": "新潟県にある古道。"
+     "description": "高田と塩沢を結ぶ古道。上杉謙信の軍用道として知られる。"
     }
    }
   },
@@ -550,22 +571,23 @@
    "address": "長野県小谷村",
    "lat": 36.760884,
    "lng": 137.883424,
-   "description": "位於新潟縣、長野縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "將日本海的鹽運往信州的「鹽之道」。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣、長野縣的古道。"
+     "description": "將日本海的鹽運往信州的「鹽之道」。"
     },
     "zh-Hans": {
-     "description": "位于新潟县、长野县的古道。"
+     "description": "将日本海的盐运往信州的「盐之道」。"
     },
     "en": {
-     "description": "A historic road in Niigata and Nagano Prefectures."
+     "description": "The Salt Road that carried sea salt inland to Matsumoto.",
+     "name": "Chikuni Kaido (Salt Road)"
     },
     "ja": {
-     "description": "新潟県・長野県にある古道。"
+     "description": "糸魚川から信州へ塩を運んだ「塩の道」。"
     }
    }
   },
@@ -576,22 +598,23 @@
    "address": "茨城県日立市",
    "lat": 36.67817,
    "lng": 140.68344,
-   "description": "位於茨城縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "水戶通往磐城的太平洋沿岸街道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的古道。"
+     "description": "水戶通往磐城的太平洋沿岸街道。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的古道。"
+     "description": "水户通往磐城的太平洋沿岸街道。"
     },
     "en": {
-     "description": "A historic road in Ibaraki Prefecture."
+     "description": "A hill crossing on the Pacific coast road north of Mito.",
+     "name": "Rikuzenhama Kaido: Juo-zaka"
     },
     "ja": {
-     "description": "茨城県にある古道。"
+     "description": "水戸から太平洋側を北へ向かう街道の坂越え。"
     }
    }
   },
@@ -602,23 +625,23 @@
    "address": "栃木県日光市",
    "lat": 36.72,
    "lng": 139.69,
-   "description": "位於栃木縣的古道。",
+   "description": "日光街道等三條街道的杉樹行道，特別史跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%89%E4%B8%A6%E6%9C%A8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Cedar Avenue of Nikkō",
-     "description": "A historic road in Tochigi Prefecture."
+     "description": "Cedar avenues on three old highways to Nikko, protected as a Special Historic Site."
     },
     "zh-Hant": {
-     "description": "位於栃木縣的古道。"
+     "description": "日光街道等三條街道的杉樹行道，特別史跡。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的古道。"
+     "description": "日光街道等三条街道的杉树行道，特别史迹。"
     },
     "ja": {
-     "description": "栃木県にある古道。"
+     "description": "三つの街道にまたがる杉並木。国の特別史跡と特別天然記念物。"
     }
    }
   },
@@ -629,22 +652,23 @@
    "address": "群馬県安中市",
    "lat": 36.34,
    "lng": 138.65,
-   "description": "位於群馬縣、長野縣的古道。",
+   "description": "中山道上最險峻的山口之一，關東與信濃的門戶。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%93%E6%B0%B7%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣、長野縣的古道。"
+     "description": "中山道上最險峻的山口之一，關東與信濃的門戶。"
     },
     "zh-Hans": {
-     "description": "位于群马县、长野县的古道。"
+     "description": "中山道上最险峻的山口之一，关东与信浓的门户。"
     },
     "en": {
-     "description": "A historic road in Gunma and Nagano Prefectures."
+     "description": "A steep pass on the Nakasendo between Kanto and Shinano.",
+     "name": "Nakasendo: Usui Pass"
     },
     "ja": {
-     "description": "群馬県・長野県にある古道。"
+     "description": "中山道の難所で、関東と信濃を分ける峠。"
     }
    }
   },
@@ -655,22 +679,23 @@
    "address": "群馬県下仁田町",
    "lat": 36.210705,
    "lng": 138.767375,
-   "description": "位於群馬縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "中山道的脇往還，自本莊通往下仁田、信州。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的古道。"
+     "description": "中山道的脇往還，自本莊通往下仁田、信州。"
     },
     "zh-Hans": {
-     "description": "位于群马县的古道。"
+     "description": "中山道的脇往还，自本庄通往下仁田、信州。"
     },
     "en": {
-     "description": "A historic road in Gunma Prefecture."
+     "description": "A side road of the Nakasendo from Honjo toward Shimonita.",
+     "name": "Shimonita Kaido"
     },
     "ja": {
-     "description": "群馬県にある古道。"
+     "description": "本庄宿で中山道から分かれ、下仁田へ向かう脇街道。"
     }
    }
   },
@@ -681,22 +706,23 @@
    "address": "長野県下諏訪町",
    "lat": 36.145,
    "lng": 138.143889,
-   "description": "位於長野縣的古道。",
+   "description": "和田峠標高1531公尺，自古產黑曜石的中山道險處。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%B3%A0_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的古道。"
+     "description": "和田峠標高1531公尺，自古產黑曜石的中山道險處。"
     },
     "zh-Hans": {
-     "description": "位于长野县的古道。"
+     "description": "和田峠标高1531公尺，自古产黑曜石的中山道险处。"
     },
     "en": {
-     "description": "A historic road in Nagano Prefecture."
+     "description": "The Nakasendo's high crossing at Wada Pass, an ancient source of obsidian.",
+     "name": "Nakasendo: Shinano Road"
     },
     "ja": {
-     "description": "長野県にある古道。"
+     "description": "標高1531mの和田峠を越える中山道の難所。黒曜石の産地でもある。"
     }
    }
   },
@@ -707,22 +733,23 @@
    "address": "",
    "lat": 36.051944,
    "lng": 137.605278,
-   "description": "位於長野縣的古道。",
+   "description": "明治時代飛驒女工們前往岡谷製絲廠所越之峠。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E9%BA%A6%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的古道。"
+     "description": "明治時代飛驒女工們前往岡谷製絲廠所越之峠。"
     },
     "zh-Hans": {
-     "description": "位于长野县的古道。"
+     "description": "明治时代飞驒女工们前往冈谷制丝厂所越之峠。"
     },
     "en": {
-     "description": "A historic road in Nagano Prefecture."
+     "description": "The pass that Hida's young silk workers crossed to the mills of Okaya.",
+     "name": "Nomugi Road"
     },
     "ja": {
-     "description": "長野県にある古道。"
+     "description": "明治のころ、飛騨の娘たちが岡谷の製糸工場へ向かった峠道。"
     }
    }
   },
@@ -733,22 +760,23 @@
    "address": "埼玉県鳩山町",
    "lat": 36.00842,
    "lng": 139.32939,
-   "description": "位於埼玉縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "自鎌倉通往上野的中世武士之道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%9B%E5%90%B9%E5%B3%A0_%28%E5%9F%BC%E7%8E%89%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的古道。"
+     "description": "自鎌倉通往上野的中世武士之道。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的古道。"
+     "description": "自镰仓通往上野的中世武士之道。"
     },
     "en": {
-     "description": "A historic road in Saitama Prefecture."
+     "description": "A medieval road to Kamakura, over the Fuefuki Pass.",
+     "name": "Kamakura Kaido: Kamitsu-michi"
     },
     "ja": {
-     "description": "埼玉県にある古道。"
+     "description": "鎌倉へ通じた中世の道。笛吹峠を越える。"
     }
    }
   },
@@ -759,23 +787,23 @@
    "address": "埼玉県さいたま市緑区",
    "lat": 35.863892,
    "lng": 139.713814,
-   "description": "位於埼玉縣的古道。",
+   "description": "連結見沼代用水與芝川的閘門式運河，為日本最古老者之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Minuma Tsūsen-bori",
-     "description": "A historic road in Saitama Prefecture."
+     "description": "One of Japan's oldest lock canals."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的古道。"
+     "description": "連結見沼代用水與芝川的閘門式運河，為日本最古老者之一。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的古道。"
+     "description": "连结见沼代用水与芝川的闸门式运河，为日本最古老者之一。"
     },
     "ja": {
-     "description": "埼玉県にある古道。"
+     "description": "見沼代用水と芝川を結ぶ、日本最古級の閘門式運河。"
     }
    }
   },
@@ -786,22 +814,23 @@
    "address": "千葉県袖ケ浦市",
    "lat": 35.43,
    "lng": 139.95442,
-   "description": "位於千葉縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "袖浦市保留的鎌倉時代通往鎌倉的道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的古道。"
+     "description": "袖浦市保留的鎌倉時代通往鎌倉的道路。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的古道。"
+     "description": "袖浦市保留的镰仓时代通往镰仓的道路。"
     },
     "en": {
-     "description": "A historic road in Chiba Prefecture."
+     "description": "A stretch of medieval road to Kamakura in Sodegaura.",
+     "name": "Kamakura Kaido: Kazusa-michi"
     },
     "ja": {
-     "description": "千葉県にある古道。"
+     "description": "袖ケ浦市に残る、鎌倉へ通じた中世の道。"
     }
    }
   },
@@ -812,22 +841,23 @@
    "address": "東京都八王子市",
    "lat": 35.618361,
    "lng": 139.354694,
-   "description": "位於東京都的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "幕末以後將八王子生絲運往橫濱的「絲綢之路」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B5%B9%E3%81%AE%E9%81%93%E8%B3%87%E6%96%99%E9%A4%A8",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的古道。"
+     "description": "幕末以後將八王子生絲運往橫濱的「絲綢之路」。"
     },
     "zh-Hans": {
-     "description": "位于东京都的古道。"
+     "description": "幕末以后将八王子生丝运往横滨的「丝绸之路」。"
     },
     "en": {
-     "description": "A historic road in Tokyo."
+     "description": "The Silk Road that carried raw silk from Hachioji to Yokohama.",
+     "name": "Kanagawa Okan: Yarimizu Pass"
     },
     "ja": {
-     "description": "東京都にある古道。"
+     "description": "開港後、八王子から横浜へ生糸を運んだ「絹の道」。"
     }
    }
   },
@@ -838,22 +868,23 @@
    "address": "神奈川県箱根町",
    "lat": 35.209083,
    "lng": 139.062417,
-   "description": "位於神奈川縣、靜岡縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "「箱根八里」的石板路與一里塚，國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%95%91%E5%AE%BF",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣、靜岡縣的古道。"
+     "description": "「箱根八里」的石板路與一里塚，國家史跡。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县、静冈县的古道。"
+     "description": "「箱根八里」的石板路与一里冢，国家史迹。"
     },
     "en": {
-     "description": "A historic road in Kanagawa and Shizuoka Prefectures."
+     "description": "Stone paving on the Tokaido's famous Hakone crossing.",
+     "name": "Tokaido: Old Hakone Road"
     },
     "ja": {
-     "description": "神奈川県・静岡県にある古道。"
+     "description": "「箱根八里」の石畳や一里塚が残る東海道。国の史跡。"
     }
    }
   },
@@ -864,22 +895,23 @@
    "address": "神奈川県横浜市金沢区",
    "lat": 35.327094,
    "lng": 139.591059,
-   "description": "位於神奈川縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "鑿山而成的鎌倉七大出入口，朝夷奈切通最具代表。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E5%A4%B7%E5%A5%88%E5%88%87%E9%80%9A",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的古道。"
+     "description": "鑿山而成的鎌倉七大出入口，朝夷奈切通最具代表。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的古道。"
+     "description": "凿山而成的镰仓七大出入口，朝夷奈切通最具代表。"
     },
     "en": {
-     "description": "A historic road in Kanagawa Prefecture."
+     "description": "The seven cuttings through the hills that guarded Kamakura.",
+     "name": "Kamakura Kaido: The Seven Entrances"
     },
     "ja": {
-     "description": "神奈川県にある古道。"
+     "description": "山を切り開いた鎌倉の七つの入口。朝夷奈切通などが残る。"
     }
    }
   },
@@ -890,22 +922,23 @@
    "address": "静岡県島田市",
    "lat": 34.831583,
    "lng": 138.155556,
-   "description": "位於靜岡縣的古道。",
+   "description": "「夜泣石」傳說的山路與大井川渡涉遺跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%AE%BF%E5%A4%A7%E4%BA%95%E5%B7%9D%E5%B7%9D%E8%B6%8A%E9%81%BA%E8%B7%A1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的古道。"
+     "description": "「夜泣石」傳說的山路與大井川渡涉遺跡。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的古道。"
+     "description": "「夜泣石」传说的山路与大井川渡涉遗迹。"
     },
     "en": {
-     "description": "A historic road in Shizuoka Prefecture."
+     "description": "A legendary pass and the place where porters carried travellers over the Oi River.",
+     "name": "Tokaido: Sayo-no-Nakayama and Oi River Crossing"
     },
     "ja": {
-     "description": "静岡県にある古道。"
+     "description": "夜泣石の伝説の峠と、大井川を人が担いで渡した川越の遺跡。"
     }
    }
   },
@@ -916,22 +949,23 @@
    "address": "愛知県豊橋市",
    "lat": 34.757711,
    "lng": 137.393729,
-   "description": "位於靜岡縣、愛知縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "避開濱名湖渡口的東海道脇道，又稱「姬街道」。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣、愛知縣的古道。"
+     "description": "避開濱名湖渡口的東海道脇道，又稱「姬街道」。"
     },
     "zh-Hans": {
-     "description": "位于静冈县、爱知县的古道。"
+     "description": "避开滨名湖渡口的东海道脇道，又称「姬街道」。"
     },
     "en": {
-     "description": "A historic road in Shizuoka and Aichi Prefectures."
+     "description": "A side road around Lake Hamana, known as the Princess Road.",
+     "name": "Honzaka-dori"
     },
     "ja": {
-     "description": "静岡県・愛知県にある古道。"
+     "description": "浜名湖の北を回る東海道の脇道。「姫街道」とも呼ばれる。"
     }
    }
   },
@@ -942,22 +976,23 @@
    "address": "静岡県河津町",
    "lat": 34.830679,
    "lng": 138.93465,
-   "description": "位於靜岡縣的古道。",
+   "description": "川端康成《伊豆的舞孃》舞台。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9F%8E%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的古道。"
+     "description": "川端康成《伊豆的舞孃》舞台。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的古道。"
+     "description": "川端康成《伊豆的舞娘》舞台。"
     },
     "en": {
-     "description": "A historic road in Shizuoka Prefecture."
+     "description": "The road of Kawabata Yasunari's story The Dancing Girl of Izu.",
+     "name": "Shimoda Kaido: Amagi Pass"
     },
     "ja": {
-     "description": "静岡県にある古道。"
+     "description": "川端康成「伊豆の踊子」の舞台となった峠道。"
     }
    }
   },
@@ -968,22 +1003,23 @@
    "address": "富山県小矢部市",
    "lat": 36.66175,
    "lng": 136.816694,
-   "description": "位於富山縣、石川縣的古道。",
+   "description": "越中與加賀國境的山口，以源平古戰場聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%80%B6%E5%88%A9%E4%BC%BD%E7%BE%85%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣、石川縣的古道。"
+     "description": "越中與加賀國境的山口，以源平古戰場聞名。"
     },
     "zh-Hans": {
-     "description": "位于富山县、石川县的古道。"
+     "description": "越中与加贺国境的山口，以源平古战场闻名。"
     },
     "en": {
-     "description": "A historic road in Toyama and Ishikawa Prefectures."
+     "description": "A pass between Etchu and Kaga, famous as a Genpei War battlefield.",
+     "name": "Hokurikudo: Kurikara Pass"
     },
     "ja": {
-     "description": "富山県・石川県にある古道。"
+     "description": "源平の古戦場として知られる、越中と加賀の境の峠。"
     }
    }
   },
@@ -994,22 +1030,23 @@
    "address": "富山県氷見市",
    "lat": 36.85488,
    "lng": 136.964154,
-   "description": "位於富山縣、石川縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接越中與能登的古道，相傳大伴家持亦曾越過。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣、石川縣的古道。"
+     "description": "連接越中與能登的古道，相傳大伴家持亦曾越過。"
     },
     "zh-Hans": {
-     "description": "位于富山县、石川县的古道。"
+     "description": "连接越中与能登的古道，相传大伴家持亦曾越过。"
     },
     "en": {
-     "description": "A historic road in Toyama and Ishikawa Prefectures."
+     "description": "An ancient road between Etchu and Noto, thought to have been crossed by the poet Yakamochi.",
+     "name": "Usugamine Road"
     },
     "ja": {
-     "description": "富山県・石川県にある古道。"
+     "description": "越中と能登を結ぶ古代からの道。大伴家持も越えたと考えられている。"
     }
    }
   },
@@ -1020,22 +1057,23 @@
    "address": "富山県氷見市",
    "lat": 36.85488,
    "lng": 136.964154,
-   "description": "位於富山縣、石川縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "通往修驗靈山石動山的參拜之路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣、石川縣的古道。"
+     "description": "通往修驗靈山石動山的參拜之路。"
     },
     "zh-Hans": {
-     "description": "位于富山县、石川县的古道。"
+     "description": "通往修验灵山石动山的参拜之路。"
     },
     "en": {
-     "description": "A historic road in Toyama and Ishikawa Prefectures."
+     "description": "The pilgrims' path to the holy mountain of Sekidosan.",
+     "name": "Sekidosan Path"
     },
     "ja": {
-     "description": "富山県・石川県にある古道。"
+     "description": "修験の山・石動山へ登る参詣の道。"
     }
    }
   },
@@ -1046,22 +1084,23 @@
    "address": "石川県白山市",
    "lat": 36.155,
    "lng": 136.771389,
-   "description": "位於石川縣、福井縣、岐阜縣的古道。",
+   "description": "717年泰澄開山的白山，三方登拜之道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣、福井縣、岐阜縣的古道。"
+     "description": "717年泰澄開山的白山，三方登拜之道。"
     },
     "zh-Hans": {
-     "description": "位于石川县、福井县、岐阜县的古道。"
+     "description": "717年泰澄开山的白山，三方登拜之道。"
     },
     "en": {
-     "description": "A historic road in Ishikawa and Fukui and Gifu Prefectures."
+     "description": "Three pilgrim routes up Mt. Hakusan, opened by tradition in 717.",
+     "name": "Hakusan Zenjodo"
     },
     "ja": {
-     "description": "石川県・福井県・岐阜県にある古道。"
+     "description": "717年に泰澄が開いたと伝わる白山への、三方からの登拝道。"
     }
    }
   },
@@ -1072,22 +1111,23 @@
    "address": "福井県敦賀市",
    "lat": 35.716889,
    "lng": 136.140583,
-   "description": "位於福井縣的古道。",
+   "description": "分隔嶺北與嶺南的山口，留有道元禪師遺跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E3%83%8E%E8%8A%BD%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的古道。"
+     "description": "分隔嶺北與嶺南的山口，留有道元禪師遺跡。"
     },
     "zh-Hans": {
-     "description": "位于福井县的古道。"
+     "description": "分隔岭北与岭南的山口，留有道元禅师遗迹。"
     },
     "en": {
-     "description": "A historic road in Fukui Prefecture."
+     "description": "A pass dividing Fukui in two, with memories of the Zen master Dogen.",
+     "name": "Hokurikudo: Kinome and Yunoo Passes"
     },
     "ja": {
-     "description": "福井県にある古道。"
+     "description": "福井県を南北に分ける峠。道元ゆかりの地でもある。"
     }
    }
   },
@@ -1098,22 +1138,23 @@
    "address": "岐阜県瑞浪市",
    "lat": 35.433861,
    "lng": 137.295083,
-   "description": "位於岐阜縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "途經大湫宿的東美濃中山道山路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B9%AB%E5%AE%BF",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的古道。"
+     "description": "途經大湫宿的東美濃中山道山路。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的古道。"
+     "description": "途经大湫宿的东美浓中山道山路。"
     },
     "en": {
-     "description": "A historic road in Gifu Prefecture."
+     "description": "A hilly stretch of the Nakasendo between the post towns of eastern Mino.",
+     "name": "Nakasendo: Eastern Mino"
     },
     "ja": {
-     "description": "岐阜県にある古道。"
+     "description": "大湫宿などの宿場を結ぶ、東美濃の中山道。"
     }
    }
   },
@@ -1124,22 +1165,23 @@
    "address": "山梨県富士吉田市",
    "lat": 35.490722,
    "lng": 138.805591,
-   "description": "位於山梨縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "江戶時代富士講信徒最常使用的登山道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的古道。"
+     "description": "江戶時代富士講信徒最常使用的登山道。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的古道。"
+     "description": "江户时代富士讲信徒最常使用的登山道。"
     },
     "en": {
-     "description": "A historic road in Yamanashi Prefecture."
+     "description": "The route that Edo's Fuji pilgrims climbed.",
+     "name": "Fuji Yoshidaguchi Climbing Trail"
     },
     "ja": {
-     "description": "山梨県にある古道。"
+     "description": "江戸時代、富士講の人々でにぎわった富士登山の道。"
     }
    }
   },
@@ -1150,22 +1192,23 @@
    "address": "山梨県富士河口湖町",
    "lat": 35.556467,
    "lng": 138.763647,
-   "description": "位於山梨縣的古道。",
+   "description": "連接甲斐與鎌倉的古道，太宰治曾寄居山上茶屋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9D%82%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的古道。"
+     "description": "連接甲斐與鎌倉的古道，太宰治曾寄居山上茶屋。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的古道。"
+     "description": "连接甲斐与镰仓的古道，太宰治曾寄居山上茶屋。"
     },
     "en": {
-     "description": "A historic road in Yamanashi Prefecture."
+     "description": "A road from Kai to Kamakura over a pass loved by the novelist Dazai.",
+     "name": "Kamakura Kaido: Misaka Road"
     },
     "ja": {
-     "description": "山梨県にある古道。"
+     "description": "甲斐と鎌倉を結んだ道。太宰治が過ごした天下茶屋で知られる。"
     }
    }
   },
@@ -1176,22 +1219,23 @@
    "address": "山梨県北杜市",
    "lat": 35.86244,
    "lng": 138.31894,
-   "description": "位於山梨縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "相傳武田信玄所闢、筆直如棒的軍用道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的古道。"
+     "description": "相傳武田信玄所闢、筆直如棒的軍用道路。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的古道。"
+     "description": "相传武田信玄所辟、笔直如棒的军用道路。"
     },
     "en": {
-     "description": "A historic road in Yamanashi Prefecture."
+     "description": "The straight war road attributed to Takeda Shingen.",
+     "name": "Bomichi"
     },
     "ja": {
-     "description": "山梨県にある古道。"
+     "description": "武田信玄が開いたと伝わる、棒のようにまっすぐな軍用道路。"
     }
    }
   },
@@ -1202,22 +1246,23 @@
    "address": "三重県亀山市",
    "lat": 34.894167,
    "lng": 136.337222,
-   "description": "位於三重縣、滋賀縣的古道。",
+   "description": "分隔伊勢與近江的東海道險路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣、滋賀縣的古道。"
+     "description": "分隔伊勢與近江的東海道險路。"
     },
     "zh-Hans": {
-     "description": "位于三重县、滋贺县的古道。"
+     "description": "分隔伊势与近江的东海道险路。"
     },
     "en": {
-     "description": "A historic road in Mie and Shiga Prefectures."
+     "description": "A hard pass on the Tokaido between Ise and Omi.",
+     "name": "Tokaido: Suzuka Pass"
     },
     "ja": {
-     "description": "三重県・滋賀県にある古道。"
+     "description": "伊勢と近江の境にある東海道の難所。"
     }
    }
   },
@@ -1228,22 +1273,23 @@
    "address": "三重県津市",
    "lat": 34.55569,
    "lng": 136.26369,
-   "description": "位於三重縣、奈良縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "自大和通往伊勢神宮的參拜道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣、奈良縣的古道。"
+     "description": "自大和通往伊勢神宮的參拜道路。"
     },
     "zh-Hans": {
-     "description": "位于三重县、奈良县的古道。"
+     "description": "自大和通往伊势神宫的参拜道路。"
     },
     "en": {
-     "description": "A historic road in Mie and Nara Prefectures."
+     "description": "A mountain crossing on the pilgrim road from Yamato to Ise.",
+     "name": "Ise Hon-kaido: Kaisaka Pass"
     },
     "ja": {
-     "description": "三重県・奈良県にある古道。"
+     "description": "大和から伊勢神宮へ向かう参宮の道の峠越え。"
     }
    }
   },
@@ -1254,22 +1300,23 @@
    "address": "三重県伊勢市",
    "lat": 34.452464,
    "lng": 136.721304,
-   "description": "位於三重縣、和歌山縣的古道。",
+   "description": "通往熊野三山的參拜道路總稱，世界遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣、和歌山縣的古道。"
+     "description": "通往熊野三山的參拜道路總稱，世界遺產。"
     },
     "zh-Hans": {
-     "description": "位于三重县、和歌山县的古道。"
+     "description": "通往熊野三山的参拜道路总称，世界遗产。"
     },
     "en": {
-     "description": "A historic road in Mie and Wakayama Prefectures."
+     "description": "The pilgrim roads to the three shrines of Kumano, a World Heritage Site.",
+     "name": "Kumano Pilgrimage Routes"
     },
     "ja": {
-     "description": "三重県・和歌山県にある古道。"
+     "description": "熊野三山へ通じる参詣道の総称。世界遺産。"
     }
    }
   },
@@ -1280,22 +1327,23 @@
    "address": "奈良県奈良市",
    "lat": 34.685472,
    "lng": 135.80656,
-   "description": "位於奈良縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "奈良通往柳生之里，沿途石佛林立的石板路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的古道。"
+     "description": "奈良通往柳生之里，沿途石佛林立的石板路。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的古道。"
+     "description": "奈良通往柳生之里，沿途石佛林立的石板路。"
     },
     "en": {
-     "description": "A historic road in Nara Prefecture."
+     "description": "From Nara to the swordsmen's village of Yagyu, past carved Buddhas.",
+     "name": "Yagyu Kaido"
     },
     "ja": {
-     "description": "奈良県にある古道。"
+     "description": "奈良から柳生の里へ。石畳の滝坂の道に石仏が残る。"
     }
    }
   },
@@ -1306,22 +1354,23 @@
    "address": "和歌山県かつらぎ町",
    "lat": 34.2553,
    "lng": 135.5258,
-   "description": "位於和歌山縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "每町立一石塔、通往高野山的表參道，世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%B1%B1%E7%94%BA%E7%9F%B3%E9%81%93",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的古道。"
+     "description": "每町立一石塔、通往高野山的表參道，世界遺產。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的古道。"
+     "description": "每町立一石塔、通往高野山的表参道，世界遗产。"
     },
     "en": {
-     "description": "A historic road in Wakayama Prefecture."
+     "description": "The main path to Mt. Koya, marked by stone pillars, a World Heritage Site.",
+     "name": "Koyasan Choishi-michi"
     },
     "ja": {
-     "description": "和歌山県にある古道。"
+     "description": "一町ごとに石の塔婆が立つ、高野山の表参道。世界遺産。"
     }
    }
   },
@@ -1332,22 +1381,23 @@
    "address": "京都府宮津市",
    "lat": 35.539397,
    "lng": 135.19652,
-   "description": "位於京都府的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "翻越大江山山地、連接宮津與京都方向的山路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的古道。"
+     "description": "翻越大江山山地、連接宮津與京都方向的山路。"
     },
     "zh-Hans": {
-     "description": "位于京都府的古道。"
+     "description": "翻越大江山山地、连接宫津与京都方向的山路。"
     },
     "en": {
-     "description": "A historic road in Kyoto Prefecture."
+     "description": "A mountain road to the castle town of Miyazu.",
+     "name": "Miyazu Kaido: Fuko Pass"
     },
     "ja": {
-     "description": "京都府にある古道。"
+     "description": "大江山の山地を越えて宮津へ向かう峠道。"
     }
    }
   },
@@ -1358,22 +1408,23 @@
    "address": "京都府京丹波町",
    "lat": 35.213061,
    "lng": 135.387922,
-   "description": "位於京都府的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "京丹波町保留的山陰道山路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的古道。"
+     "description": "京丹波町保留的山陰道山路。"
     },
     "zh-Hans": {
-     "description": "位于京都府的古道。"
+     "description": "京丹波町保留的山阴道山路。"
     },
     "en": {
-     "description": "A historic road in Kyoto Prefecture."
+     "description": "A pass on the old San'in Road in Kyotamba.",
+     "name": "San'indo: Hosono Pass"
     },
     "ja": {
-     "description": "京都府にある古道。"
+     "description": "京丹波町に残る山陰道の峠越え。"
     }
    }
   },
@@ -1384,22 +1435,23 @@
    "address": "大阪府太子町",
    "lat": 34.522092,
    "lng": 135.639621,
-   "description": "位於大阪府的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接河內與大和、日本最古老的官道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的古道。"
+     "description": "連接河內與大和、日本最古老的官道。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的古道。"
+     "description": "连接河内与大和、日本最古老的官道。"
     },
     "en": {
-     "description": "A historic road in Osaka Prefecture."
+     "description": "Japan's oldest government road, between Osaka and Nara.",
+     "name": "Takenouchi Kaido"
     },
     "ja": {
-     "description": "大阪府にある古道。"
+     "description": "河内と大和を結ぶ、日本最古の官道。"
     }
    }
   },
@@ -1410,22 +1462,23 @@
    "address": "兵庫県新温泉町",
    "lat": 35.518556,
    "lng": 134.413861,
-   "description": "位於兵庫縣、鳥取縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "但馬與因幡國境的古代官道，國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E7%94%9F%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣、鳥取縣的古道。"
+     "description": "但馬與因幡國境的古代官道，國家史跡。"
     },
     "zh-Hans": {
-     "description": "位于兵库县、鸟取县的古道。"
+     "description": "但马与因幡国境的古代官道，国家史迹。"
     },
     "en": {
-     "description": "A historic road in Hyogo and Tottori Prefectures."
+     "description": "An ancient San'in Road crossing, now a National Historic Site.",
+     "name": "San'indo: Gamo Pass"
     },
     "ja": {
-     "description": "兵庫県・鳥取県にある古道。"
+     "description": "但馬と因幡の境を越える古代からの山陰道。国の史跡。"
     }
    }
   },
@@ -1436,22 +1489,23 @@
    "address": "鳥取県大山町",
    "lat": 35.48168,
    "lng": 133.501691,
-   "description": "位於鳥取縣、岡山縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "通往伯耆大山大山寺的參拜道，也曾為牛馬市之路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣、岡山縣的古道。"
+     "description": "通往伯耆大山大山寺的參拜道，也曾為牛馬市之路。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县、冈山县的古道。"
+     "description": "通往伯耆大山大山寺的参拜道，也曾为牛马市之路。"
     },
     "en": {
-     "description": "A historic road in Tottori and Okayama Prefectures."
+     "description": "Pilgrim roads to Daisen-ji, also busy with traders bound for its cattle fair.",
+     "name": "Daisen Road"
     },
     "ja": {
-     "description": "鳥取県・岡山県にある古道。"
+     "description": "大山寺への参詣道。牛馬市へ向かう人でもにぎわった。"
     }
    }
   },
@@ -1462,22 +1516,23 @@
    "address": "岡山県西粟倉村",
    "lat": 35.209819,
    "lng": 134.330017,
-   "description": "位於鳥取縣、岡山縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "因幡與美作國境的古代官道，後為鳥取藩參勤之路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%88%B8%E5%9D%82%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣、岡山縣的古道。"
+     "description": "因幡與美作國境的古代官道，後為鳥取藩參勤之路。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县、冈山县的古道。"
+     "description": "因幡与美作国境的古代官道，后为鸟取藩参勤之路。"
     },
     "en": {
-     "description": "A historic road in Tottori and Okayama Prefectures."
+     "description": "An ancient government road later used by the lords of Tottori.",
+     "name": "Chizu Orai: Shitosaka Pass"
     },
     "ja": {
-     "description": "鳥取県・岡山県にある古道。"
+     "description": "因幡と美作の境を越える古代の官道。鳥取藩の参勤交代の道だった。"
     }
    }
   },
@@ -1488,22 +1543,23 @@
    "address": "島根県大田市",
    "lat": 35.144868,
    "lng": 132.474764,
-   "description": "位於島根縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "將石見銀山的銀運往港口之路，世界遺產的一部分。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的古道。"
+     "description": "將石見銀山的銀運往港口之路，世界遺產的一部分。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的古道。"
+     "description": "将石见银山的银运往港口之路，世界遗产的一部分。"
     },
     "en": {
-     "description": "A historic road in Shimane Prefecture."
+     "description": "The roads that carried Iwami's silver to port, partly World Heritage.",
+     "name": "Iwami Ginzan Kaido"
     },
     "ja": {
-     "description": "島根県にある古道。"
+     "description": "石見銀山の銀を港へ運んだ道。一部は世界遺産。"
     }
    }
   },
@@ -1514,22 +1570,23 @@
    "address": "島根県安来市",
    "lat": 35.36528,
    "lng": 133.17244,
-   "description": "位於島根縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接安來廣瀨與清水寺方面的街道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的古道。"
+     "description": "連接安來廣瀨與清水寺方面的街道。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的古道。"
+     "description": "连接安来广濑与清水寺方面的街道。"
     },
     "en": {
-     "description": "A historic road in Shimane Prefecture."
+     "description": "An old road between Hirose and Kiyomizu in Yasugi.",
+     "name": "Hirose-Kiyomizu Kaido"
     },
     "ja": {
-     "description": "島根県にある古道。"
+     "description": "安来の広瀬と清水を結ぶ街道。"
     }
    }
   },
@@ -1540,22 +1597,23 @@
    "address": "広島県広島市安芸区",
    "lat": 34.436434,
    "lng": 132.6512,
-   "description": "位於廣島縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "西國街道上安藝國的大山峠等山路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E9%87%8E%E5%85%AB",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的古道。"
+     "description": "西國街道上安藝國的大山峠等山路。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的古道。"
+     "description": "西国街道上安艺国的大山峠等山路。"
     },
     "en": {
-     "description": "A historic road in Hiroshima Prefecture."
+     "description": "Old stretches of the San'yo Road through Aki Province.",
+     "name": "San'yodo: Oyama Pass and Kuba"
     },
     "ja": {
-     "description": "広島県にある古道。"
+     "description": "安芸の大山峠などを越える、山陽道の旧道。"
     }
    }
   },
@@ -1566,22 +1624,23 @@
    "address": "山口県山口市",
    "lat": 34.166415,
    "lng": 131.473828,
-   "description": "位於山口縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "毛利氏於1604年起整備、連接萩與瀨戶內海側的參勤之道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的古道。"
+     "description": "毛利氏於1604年起整備、連接萩與瀨戶內海側的參勤之道。"
     },
     "zh-Hans": {
-     "description": "位于山口县的古道。"
+     "description": "毛利氏于1604年起整备、连接萩与濑户内海侧的参勤之道。"
     },
     "en": {
-     "description": "A historic road in Yamaguchi Prefecture."
+     "description": "The road the Mori lords built from Hagi toward the Inland Sea.",
+     "name": "Hagi Okan"
     },
     "ja": {
-     "description": "山口県にある古道。"
+     "description": "毛利氏が1604年から整えた、萩と瀬戸内側を結ぶ参勤交代の道。"
     }
    }
   },
@@ -1592,22 +1651,23 @@
    "address": "山口県萩市",
    "lat": 34.416,
    "lng": 131.401978,
-   "description": "位於山口縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接萩與下關的內陸最短路線，吉田松陰曾行經。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的古道。"
+     "description": "連接萩與下關的內陸最短路線，吉田松陰曾行經。"
     },
     "zh-Hans": {
-     "description": "位于山口县的古道。"
+     "description": "连接萩与下关的内陆最短路线，吉田松阴曾行经。"
     },
     "en": {
-     "description": "A historic road in Yamaguchi Prefecture."
+     "description": "The shortest inland route from Hagi to Shimonoseki, travelled by Yoshida Shoin.",
+     "name": "Akamagaseki Kaido: Nakamichi-suji"
     },
     "ja": {
-     "description": "山口県にある古道。"
+     "description": "萩と下関を結ぶ内陸の最短路。吉田松陰も旅した。"
     }
    }
   },
@@ -1618,22 +1678,23 @@
    "address": "徳島県板野町",
    "lat": 34.19183,
    "lng": 134.44394,
-   "description": "位於德島縣、香川縣的古道。",
+   "description": "讚岐與阿波國境的山路，石板路猶存。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣、香川縣的古道。"
+     "description": "讚岐與阿波國境的山路，石板路猶存。"
     },
     "zh-Hans": {
-     "description": "位于德岛县、香川县的古道。"
+     "description": "赞岐与阿波国境的山路，石板路犹存。"
     },
     "en": {
-     "description": "A historic road in Tokushima and Kagawa Prefectures."
+     "description": "A border crossing between Sanuki and Awa where stone paving survives.",
+     "name": "Sanuki Kaido: Osaka Pass"
     },
     "ja": {
-     "description": "徳島県・香川県にある古道。"
+     "description": "讃岐と阿波の境を越える峠道。石畳が残る。"
     }
    }
   },
@@ -1644,22 +1705,23 @@
    "address": "愛媛県四国中央市",
    "lat": 33.882778,
    "lng": 133.642222,
-   "description": "位於愛媛縣、高知縣的古道。",
+   "description": "土佐藩參勤交代所行、標高1027公尺的山口。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E3%83%B6%E5%B3%B0%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣、高知縣的古道。"
+     "description": "土佐藩參勤交代所行、標高1027公尺的山口。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县、高知县的古道。"
+     "description": "土佐藩参勤交代所行、标高1027公尺的山口。"
     },
     "en": {
-     "description": "A historic road in Ehime and Kochi Prefectures."
+     "description": "A 1,027 m pass once used by the lords of Tosa.",
+     "name": "Tosa Kita-kaido: Sasagamine Pass"
     },
     "ja": {
-     "description": "愛媛県・高知県にある古道。"
+     "description": "土佐藩の参勤交代にも使われた、標高1027mの峠。"
     }
    }
   },
@@ -1670,22 +1732,23 @@
    "address": "愛媛県西予市",
    "lat": 33.474167,
    "lng": 132.838333,
-   "description": "位於愛媛縣、高知縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "1862年坂本龍馬脫藩時越過的國境。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9F%AE%E3%83%B6%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣、高知縣的古道。"
+     "description": "1862年坂本龍馬脫藩時越過的國境。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县、高知县的古道。"
+     "description": "1862年坂本龙马脱藩时越过的国境。"
     },
     "en": {
-     "description": "A historic road in Ehime and Kochi Prefectures."
+     "description": "The border pass Sakamoto Ryoma crossed when he fled his clan in 1862.",
+     "name": "Yusuhara Kaido: Niragatoge Pass"
     },
     "ja": {
-     "description": "愛媛県・高知県にある古道。"
+     "description": "1862年、坂本龍馬が脱藩のときに越えた国境の峠。"
     }
    }
   },
@@ -1696,22 +1759,23 @@
    "address": "高知県奈半利町",
    "lat": 33.42695,
    "lng": 134.060088,
-   "description": "位於高知縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "奈良時代開闢、沿山脊而行的官道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的古道。"
+     "description": "奈良時代開闢、沿山脊而行的官道。"
     },
     "zh-Hans": {
-     "description": "位于高知县的古道。"
+     "description": "奈良时代开辟、沿山脊而行的官道。"
     },
     "en": {
-     "description": "A historic road in Kochi Prefecture."
+     "description": "A ridge-top government road opened in the Nara period.",
+     "name": "Noneyama Kaido"
     },
     "ja": {
-     "description": "高知県にある古道。"
+     "description": "奈良時代に開かれた、尾根伝いの官道。"
     }
    }
   },
@@ -1722,22 +1786,23 @@
    "address": "福岡県筑紫野市",
    "lat": 33.48635,
    "lng": 130.528352,
-   "description": "位於福岡縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "長崎街道最大難所，山家宿與內野宿位於兩側。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的古道。"
+     "description": "長崎街道最大難所，山家宿與內野宿位於兩側。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的古道。"
+     "description": "长崎街道最大难所，山家宿与内野宿位于两侧。"
     },
     "en": {
-     "description": "A historic road in Fukuoka Prefecture."
+     "description": "The hardest pass on the Nagasaki Kaido, with a post town at each foot.",
+     "name": "Nagasaki Kaido: Hiyamizu Pass"
     },
     "ja": {
-     "description": "福岡県にある古道。"
+     "description": "長崎街道の難所。ふもとに山家宿と内野宿が開かれた。"
     }
    }
   },
@@ -1748,22 +1813,23 @@
    "address": "佐賀県神埼市",
    "lat": 33.389038,
    "lng": 130.330861,
-   "description": "位於福岡縣、佐賀縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "翻越背振山地、連接博多與神埼的中世道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣、佐賀縣的古道。"
+     "description": "翻越背振山地、連接博多與神埼的中世道路。"
     },
     "zh-Hans": {
-     "description": "位于福冈县、佐贺县的古道。"
+     "description": "翻越背振山地、连接博多与神埼的中世道路。"
     },
     "en": {
-     "description": "A historic road in Fukuoka and Saga Prefectures."
+     "description": "A 12th-century road over the Sefuri hills between Hakata and Kanzaki.",
+     "name": "Hizen-Chikuzen Kaido: Sefurizaka"
     },
     "ja": {
-     "description": "福岡県・佐賀県にある古道。"
+     "description": "背振の山を越えて博多と神埼を結ぶ、12世紀からの道。"
     }
    }
   },
@@ -1774,22 +1840,23 @@
    "address": "佐賀県玄海町",
    "lat": 33.474964,
    "lng": 129.868125,
-   "description": "位於佐賀縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "通往豐臣秀吉名護屋城的道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的古道。"
+     "description": "通往豐臣秀吉名護屋城的道路。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的古道。"
+     "description": "通往丰臣秀吉名护屋城的道路。"
     },
     "en": {
-     "description": "A historic road in Saga Prefecture."
+     "description": "The road that led to Hideyoshi's Nagoya Castle.",
+     "name": "Taiko-michi (Karatsu Kaido)"
     },
     "ja": {
-     "description": "佐賀県にある古道。"
+     "description": "豊臣秀吉の名護屋城へ通じる道。"
     }
    }
   },
@@ -1800,22 +1867,23 @@
    "address": "長崎県長崎市",
    "lat": 32.751111,
    "lng": 129.923611,
-   "description": "位於長崎縣的古道。",
+   "description": "進入長崎前的要衝，號稱「西之箱根」。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E8%A6%8B%E5%B3%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的古道。"
+     "description": "進入長崎前的要衝，號稱「西之箱根」。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的古道。"
+     "description": "进入长崎前的要冲，号称「西之箱根」。"
     },
     "en": {
-     "description": "A historic road in Nagasaki Prefecture."
+     "description": "The gateway to Nagasaki, called the Hakone of the West.",
+     "name": "Nagasaki Kaido: Himi Pass"
     },
     "ja": {
-     "description": "長崎県にある古道。"
+     "description": "長崎への入口の要衝。「西の箱根」と呼ばれた。"
     }
    }
   },
@@ -1826,22 +1894,23 @@
    "address": "熊本県大津町",
    "lat": 32.882718,
    "lng": 130.887339,
-   "description": "位於熊本縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "加藤清正開闢、自熊本通往鶴崎的參勤之道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的古道。"
+     "description": "加藤清正開闢、自熊本通往鶴崎的參勤之道。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的古道。"
+     "description": "加藤清正开辟、自熊本通往鹤崎的参勤之道。"
     },
     "en": {
-     "description": "A historic road in Kumamoto Prefecture."
+     "description": "The 124 km road across Kyushu opened by Kato Kiyomasa.",
+     "name": "Bungo Kaido: Tsurusaki Road"
     },
     "ja": {
-     "description": "熊本県にある古道。"
+     "description": "加藤清正が開いた、熊本と鶴崎を結ぶ約124kmの道。"
     }
    }
   },
@@ -1852,22 +1921,23 @@
    "address": "熊本県山鹿市",
    "lat": 33.013268,
    "lng": 130.704342,
-   "description": "位於熊本縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "熊本經山鹿、南關通往小倉的參勤交代之道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的古道。"
+     "description": "熊本經山鹿、南關通往小倉的參勤交代之道。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的古道。"
+     "description": "熊本经山鹿、南关通往小仓的参勤交代之道。"
     },
     "en": {
-     "description": "A historic road in Kumamoto Prefecture."
+     "description": "The lords' road from Kumamoto to Kokura by way of Yamaga.",
+     "name": "Buzen Kaido: Kokura Road"
     },
     "ja": {
-     "description": "熊本県にある古道。"
+     "description": "熊本から山鹿、南関を経て小倉へ向かう参勤交代の道。"
     }
    }
   },
@@ -1878,22 +1948,23 @@
    "address": "鹿児島県さつま町",
    "lat": 31.96423,
    "lng": 130.55072,
-   "description": "位於熊本縣、鹿兒島縣的古道。",
+   "description": "薩摩與肥後之間的街道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣、鹿兒島縣的古道。"
+     "description": "薩摩與肥後之間的街道。"
     },
     "zh-Hans": {
-     "description": "位于熊本县、鹿儿岛县的古道。"
+     "description": "萨摩与肥后之间的街道。"
     },
     "en": {
-     "description": "A historic road in Kumamoto and Kagoshima Prefectures."
+     "description": "The old road between Satsuma and Higo.",
+     "name": "Satsuma-Higo Kaido"
     },
     "ja": {
-     "description": "熊本県・鹿児島県にある古道。"
+     "description": "薩摩と肥後を結ぶ街道。"
     }
    }
   },
@@ -1904,22 +1975,23 @@
    "address": "熊本県玉名市",
    "lat": 32.92265,
    "lng": 130.560281,
-   "description": "位於熊本縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "將流域稻米集中至高瀨、運往大坂的水路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的古道。"
+     "description": "將流域稻米集中至高瀨、運往大坂的水路。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的古道。"
+     "description": "将流域稻米集中至高濑、运往大坂的水路。"
     },
     "en": {
-     "description": "A historic road in Kumamoto Prefecture."
+     "description": "The river route that sent the region's rice from Takase to Osaka.",
+     "name": "Kikuchi River Waterway"
     },
     "ja": {
-     "description": "熊本県にある古道。"
+     "description": "流域の米を高瀬に集め、大坂へ送り出した川の道。"
     }
    }
   },
@@ -1930,22 +2002,23 @@
    "address": "鹿児島県姶良市",
    "lat": 31.73828,
    "lng": 130.6615,
-   "description": "位於鹿兒島縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "薩摩藩的街道，保留龍門司坂與白銀坂的石板路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的古道。"
+     "description": "薩摩藩的街道，保留龍門司坂與白銀坂的石板路。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的古道。"
+     "description": "萨摩藩的街道，保留龙门司坂与白银坂的石板路。"
     },
     "en": {
-     "description": "A historic road in Kagoshima Prefecture."
+     "description": "Satsuma clan highways with stone-paved slopes such as Tatsumonji-zaka.",
+     "name": "Higashime-suji and Okuchi-suji"
     },
     "ja": {
-     "description": "鹿児島県にある古道。"
+     "description": "薩摩藩の街道。龍門司坂や白銀坂の石畳が残る。"
     }
    }
   },
@@ -1956,22 +2029,23 @@
    "address": "大分県中津市",
    "lat": 33.55448,
    "lng": 131.192718,
-   "description": "位於大分縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接幕府領日田與中津的街道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的古道。"
+     "description": "連接幕府領日田與中津的街道。"
     },
     "zh-Hans": {
-     "description": "位于大分县的古道。"
+     "description": "连接幕府领日田与中津的街道。"
     },
     "en": {
-     "description": "A historic road in Oita Prefecture."
+     "description": "The road from the shogun's town of Hita to Nakatsu.",
+     "name": "Hita-Nakatsu Kaido"
     },
     "ja": {
-     "description": "大分県にある古道。"
+     "description": "幕府領の日田と中津を結ぶ街道。"
     }
    }
   },
@@ -1982,22 +2056,23 @@
    "address": "大分県竹田市",
    "lat": 33.02072,
    "lng": 131.29447,
-   "description": "位於大分縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "連接天領日田與岡藩竹田的街道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的古道。"
+     "description": "連接天領日田與岡藩竹田的街道。"
     },
     "zh-Hans": {
-     "description": "位于大分县的古道。"
+     "description": "连接天领日田与冈藩竹田的街道。"
     },
     "en": {
-     "description": "A historic road in Oita Prefecture."
+     "description": "The road from Hita to the castle town of Taketa.",
+     "name": "Hita-Taketa Kaido"
     },
     "ja": {
-     "description": "大分県にある古道。"
+     "description": "幕府領の日田と、城下町・竹田を結ぶ街道。"
     }
    }
   },
@@ -2008,22 +2083,23 @@
    "address": "宮崎県日南市",
    "lat": 31.624384,
    "lng": 131.357482,
-   "description": "位於宮崎縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "飫肥藩的幹線道路，連接飫肥與清武。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的古道。"
+     "description": "飫肥藩的幹線道路，連接飫肥與清武。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的古道。"
+     "description": "饫肥藩的干线道路，连接饫肥与清武。"
     },
     "en": {
-     "description": "A historic road in Miyazaki Prefecture."
+     "description": "The main road of the Obi domain, from Obi to Kiyotake.",
+     "name": "Obi Kaido"
     },
     "ja": {
-     "description": "宮崎県にある古道。"
+     "description": "飫肥の城下と清武を結ぶ、飫肥藩の幹線道路。"
     }
    }
   },
@@ -2034,22 +2110,994 @@
    "address": "沖縄県浦添市",
    "lat": 26.248315,
    "lng": 127.713305,
-   "description": "位於沖繩縣的古道。",
-   "source_url": "https://j100s.com/rekishinomichi.html",
+   "description": "自首里通往北方的琉球王國宿道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的古道。"
+     "description": "自首里通往北方的琉球王國宿道。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的古道。"
+     "description": "自首里通往北方的琉球王国宿道。"
     },
     "en": {
-     "description": "A historic road in Okinawa Prefecture."
+     "description": "The royal roads that ran north from Shuri in the Ryukyu Kingdom.",
+     "name": "Kunigami and Nakagami Ho-saikaido"
     },
     "ja": {
-     "description": "沖縄県にある古道。"
+     "description": "首里から北へ向かう琉球王国の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-079",
+   "name": "様似山道、猿留山道",
+   "prefecture": "北海道",
+   "address": "北海道様似町・えりも町",
+   "lat": 42.12783,
+   "lng": 142.93367,
+   "description": "1799年江戶幕府為北方警備所開的北海道首批山道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "1799年江戶幕府為北方警備所開的北海道首批山道。"
+    },
+    "zh-Hans": {
+     "description": "1799年江户幕府为北方警备所开的北海道首批山道。"
+    },
+    "en": {
+     "description": "The shogunate's first mountain roads in Hokkaido, cut in 1799.",
+     "name": "Samani and Saruru Mountain Roads"
+    },
+    "ja": {
+     "description": "1799年、北方警備のため幕府が蝦夷地で初めて開いた山道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-080",
+   "name": "久慈・野田街道",
+   "prefecture": "岩手県",
+   "address": "岩手県野田村・久慈市・葛巻町",
+   "lat": 40.08325,
+   "lng": 141.52017,
+   "description": "以牛背運送野田海鹽至內陸的「鹽之道」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%BA%AD%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "以牛背運送野田海鹽至內陸的「鹽之道」。"
+    },
+    "zh-Hans": {
+     "description": "以牛背运送野田海盐至内陆的「盐之道」。"
+    },
+    "en": {
+     "description": "A salt road where cattle carried sea salt to the inland towns.",
+     "name": "Kuji-Noda Kaido"
+    },
+    "ja": {
+     "description": "野田の塩を牛の背で内陸へ運んだ「塩の道」。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-081",
+   "name": "浜街道",
+   "prefecture": "岩手県",
+   "address": "岩手県田野畑村・釜石市・大船渡市・陸前高田市",
+   "lat": 39.202008,
+   "lng": 141.796257,
+   "description": "縱貫三陸海岸的舊街道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "縱貫三陸海岸的舊街道。"
+    },
+    "zh-Hans": {
+     "description": "纵贯三陆海岸的旧街道。"
+    },
+    "en": {
+     "description": "The old road that follows the Sanriku coast.",
+     "name": "Hama-kaido"
+    },
+    "ja": {
+     "description": "三陸海岸を縦に貫く旧街道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-082",
+   "name": "仙北街道",
+   "prefecture": "岩手県・秋田県",
+   "address": "岩手県奥州市、秋田県東成瀬村",
+   "lat": 39.100823,
+   "lng": 140.70999,
+   "description": "自水澤翻越奧羽山脈至秋田仙北的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8C%97%E8%A1%97%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "自水澤翻越奧羽山脈至秋田仙北的古道。"
+    },
+    "zh-Hans": {
+     "description": "自水泽翻越奥羽山脉至秋田仙北的古道。"
+    },
+    "en": {
+     "description": "An old trail across the Ou Mountains from Mizusawa to Akita.",
+     "name": "Senboku Kaido"
+    },
+    "ja": {
+     "description": "水沢から奥羽山脈を越えて秋田の仙北へ向かう道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-083",
+   "name": "陸奥上街道",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市萩荘",
+   "lat": 38.911182,
+   "lng": 141.032568,
+   "description": "一關往岩出山方向、芭蕉所行的上街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%99%B8%E5%A5%A5%E4%B8%8A%E8%A1%97%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "一關往岩出山方向、芭蕉所行的上街道。"
+    },
+    "zh-Hans": {
+     "description": "一关往岩出山方向、芭蕉所行的上街道。"
+    },
+    "en": {
+     "description": "The upper road from Ichinoseki, also walked by Basho.",
+     "name": "Mutsu Kami-kaido (Ichinoseki)"
+    },
+    "ja": {
+     "description": "一関から岩出山へ向かう、芭蕉も歩いた道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-084",
+   "name": "会津・米沢街道―桧原峠越",
+   "prefecture": "福島県",
+   "address": "福島県北塩原村桧原",
+   "lat": 37.771111,
+   "lng": 140.056389,
+   "description": "會津與米澤國境的山路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%A7%E5%8E%9F%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "會津與米澤國境的山路。"
+    },
+    "zh-Hans": {
+     "description": "会津与米泽国境的山路。"
+    },
+    "en": {
+     "description": "A pass on the border between Aizu and Yonezawa.",
+     "name": "Aizu-Yonezawa Kaido: Hibara Pass"
+    },
+    "ja": {
+     "description": "会津と米沢の境を越える峠道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-085",
+   "name": "白河・会津街道",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市・郡山市・須賀川市・天栄村・白河市",
+   "lat": 37.3317,
+   "lng": 140.1256,
+   "description": "相傳豐臣秀吉命伊達政宗整備的勢至堂峠之路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%A2%E8%87%B3%E5%A0%82%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "相傳豐臣秀吉命伊達政宗整備的勢至堂峠之路。"
+    },
+    "zh-Hans": {
+     "description": "相传丰臣秀吉命伊达政宗整备的势至堂峠之路。"
+    },
+    "en": {
+     "description": "A road over Seishido Pass said to go back to an order of Hideyoshi.",
+     "name": "Shirakawa-Aizu Kaido"
+    },
+    "ja": {
+     "description": "秀吉が伊達政宗に造らせたと伝わる道をもとにした街道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-086",
+   "name": "南郷道",
+   "prefecture": "茨城県",
+   "address": "茨城県常陸大宮市盛金",
+   "lat": 36.680048,
+   "lng": 140.377944,
+   "description": "自水戶北上久慈川流域的脇往還。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "自水戶北上久慈川流域的脇往還。"
+    },
+    "zh-Hans": {
+     "description": "自水户北上久慈川流域的脇往还。"
+    },
+    "en": {
+     "description": "A side road from Mito up the Kuji River valley.",
+     "name": "Nango-michi"
+    },
+    "ja": {
+     "description": "水戸から久慈川に沿って北へ向かう脇往還。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-087",
+   "name": "利根運河",
+   "prefecture": "千葉県",
+   "address": "千葉県野田市・流山市・柏市",
+   "lat": 35.916062,
+   "lng": 139.905741,
+   "description": "荷蘭技師穆德設計，1890年竣工的日本首座西式運河。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E6%A0%B9%E9%81%8B%E6%B2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "荷蘭技師穆德設計，1890年竣工的日本首座西式運河。"
+    },
+    "zh-Hans": {
+     "description": "荷兰技师穆德设计，1890年竣工的日本首座西式运河。"
+    },
+    "en": {
+     "description": "Japan's first Western-style canal, finished in 1890 by a Dutch engineer."
+    },
+    "ja": {
+     "description": "オランダ人技師ムルデルの指揮で1890年に完成した、日本初の西洋式運河。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-088",
+   "name": "西五十里道・鶴子道",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市沢根五十里",
+   "lat": 38.024351,
+   "lng": 138.280653,
+   "description": "佐渡鶴子銀山與相川金銀山的運送道路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%AD%90%E9%8A%80%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "佐渡鶴子銀山與相川金銀山的運送道路。"
+    },
+    "zh-Hans": {
+     "description": "佐渡鹤子银山与相川金银山的运送道路。"
+    },
+    "en": {
+     "description": "The roads to Sado's gold and silver mines.",
+     "name": "Nishi-Ikari Road and Tsurushi Road"
+    },
+    "ja": {
+     "description": "佐渡の鶴子銀山や相川の金銀山に通じる道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-089",
+   "name": "会津街道―六十里越",
+   "prefecture": "新潟県",
+   "address": "新潟県魚沼市大倉沢",
+   "lat": 37.309352,
+   "lng": 139.005613,
+   "description": "越後與會津之間、豪雪地帶的險峻山路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "越後與會津之間、豪雪地帶的險峻山路。"
+    },
+    "zh-Hans": {
+     "description": "越后与会津之间、豪雪地带的险峻山路。"
+    },
+    "en": {
+     "description": "A hard road through deep-snow country between Echigo and Aizu.",
+     "name": "Aizu Kaido: Rokujuri-goe"
+    },
+    "ja": {
+     "description": "越後と会津南部を結ぶ、豪雪地帯の難所の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-090",
+   "name": "田近越・小原越・二俣越（朴坂越・三ノ坂越）",
+   "prefecture": "富山県・石川県",
+   "address": "富山県小矢部市・南砺市、石川県津幡町・金沢市",
+   "lat": 36.616233,
+   "lng": 136.783483,
+   "description": "加賀與越中國境的古道，沿途有松根城等城址。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "加賀與越中國境的古道，沿途有松根城等城址。"
+    },
+    "zh-Hans": {
+     "description": "加贺与越中国境的古道，沿途有松根城等城址。"
+    },
+    "en": {
+     "description": "Border roads between Kaga and Etchu, past warring-states forts.",
+     "name": "Tajika-goe, Ohara-goe and Futamata-goe"
+    },
+    "ja": {
+     "description": "加賀と越中の境を越える道。松根城などの城跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-091",
+   "name": "青梅街道",
+   "prefecture": "山梨県",
+   "address": "山梨県甲州市",
+   "lat": 35.735833,
+   "lng": 138.853333,
+   "description": "越過中里介山小說舞台大菩薩峠的道路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%8F%A9%E8%96%A9%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "越過中里介山小說舞台大菩薩峠的道路。"
+    },
+    "zh-Hans": {
+     "description": "越过中里介山小说舞台大菩萨峠的道路。"
+    },
+    "en": {
+     "description": "The road over Daibosatsu Pass, setting of a famous epic novel.",
+     "name": "Ome Kaido"
+    },
+    "ja": {
+     "description": "中里介山の小説で知られる大菩薩峠を越える道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-092",
+   "name": "甲州街道―笹子峠越",
+   "prefecture": "山梨県",
+   "address": "山梨県大月市・甲州市",
+   "lat": 35.612944,
+   "lng": 138.779944,
+   "description": "甲州街道最高處，北齋曾繪路旁「矢立之杉」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%AD%90%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "甲州街道最高處，北齋曾繪路旁「矢立之杉」。"
+    },
+    "zh-Hans": {
+     "description": "甲州街道最高处，北斋曾绘路旁「矢立之杉」。"
+    },
+    "en": {
+     "description": "The Koshu Kaido's steepest pass, with a cedar drawn by Hokusai.",
+     "name": "Koshu Kaido: Sasago Pass"
+    },
+    "ja": {
+     "description": "甲州街道の難所。北斎も描いた「矢立の杉」が立つ。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-093",
+   "name": "みのぶ道",
+   "prefecture": "山梨県・静岡県",
+   "address": "山梨県身延町・早川町・南部町、静岡県富士市・静岡市",
+   "lat": 35.3975,
+   "lng": 138.4164,
+   "description": "自駿河經日蓮宗總本山久遠寺至甲府的80公里道路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "自駿河經日蓮宗總本山久遠寺至甲府的80公里道路。"
+    },
+    "zh-Hans": {
+     "description": "自骏河经日莲宗总本山久远寺至甲府的80公里道路。"
+    },
+    "en": {
+     "description": "An 80 km road from the coast to Kofu by way of holy Mt. Minobu.",
+     "name": "Minobu Road"
+    },
+    "ja": {
+     "description": "駿河から身延山久遠寺を経て甲府へ至る、約80kmの道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-094",
+   "name": "戸隠道",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.742389,
+   "lng": 138.085,
+   "description": "自善光寺通往戶隱神社的信仰之道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E9%9A%A0%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "自善光寺通往戶隱神社的信仰之道。"
+    },
+    "zh-Hans": {
+     "description": "自善光寺通往户隐神社的信仰之道。"
+    },
+    "en": {
+     "description": "The pilgrim road from Zenko-ji to Togakushi Shrine.",
+     "name": "Togakushi Road"
+    },
+    "ja": {
+     "description": "善光寺から戸隠神社へ向かう信仰の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-095",
+   "name": "北国脇往還（善光寺道）",
+   "prefecture": "長野県",
+   "address": "長野県長野市・千曲市・麻績村・筑北村・松本市・塩尻市",
+   "lat": 36.489964,
+   "lng": 138.065942,
+   "description": "經猿馬場峠通往善光寺的參拜街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E3%83%B6%E9%A6%AC%E5%A0%B4%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "經猿馬場峠通往善光寺的參拜街道。"
+    },
+    "zh-Hans": {
+     "description": "经猿马场峠通往善光寺的参拜街道。"
+    },
+    "en": {
+     "description": "The pilgrim road to Zenko-ji over the Sarugababa Pass.",
+     "name": "Hokkoku Waki-okan (Zenkoji Road)"
+    },
+    "ja": {
+     "description": "猿ヶ馬場峠を越えて善光寺へ向かう参詣の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-096",
+   "name": "信州飯田街道",
+   "prefecture": "愛知県",
+   "address": "愛知県瀬戸市上品野町",
+   "lat": 35.253966,
+   "lng": 137.144301,
+   "description": "馬匹運鹽至山間的「中馬街道」。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "馬匹運鹽至山間的「中馬街道」。"
+    },
+    "zh-Hans": {
+     "description": "马匹运盐至山间的「中马街道」。"
+    },
+    "en": {
+     "description": "A packhorse road that took salt into the mountains.",
+     "name": "Shinshu Iida Kaido"
+    },
+    "ja": {
+     "description": "馬で塩などを山国へ運んだ、中馬の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-097",
+   "name": "保津川水運",
+   "prefecture": "京都府",
+   "address": "京都府京都市・亀岡市",
+   "lat": 35.024583,
+   "lng": 135.643333,
+   "description": "角倉了以開鑿，將丹波物資運往京都的水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E6%B4%A5%E5%B3%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "角倉了以開鑿，將丹波物資運往京都的水路。"
+    },
+    "zh-Hans": {
+     "description": "角仓了以开凿，将丹波物资运往京都的水路。"
+    },
+    "en": {
+     "description": "The river route opened by the merchant Suminokura Ryoi to supply Kyoto.",
+     "name": "Hozu River Waterway"
+    },
+    "ja": {
+     "description": "角倉了以が開いた、丹波の物資を京へ運ぶ川の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-098",
+   "name": "山陰道―唐櫃越・老ノ坂",
+   "prefecture": "京都府",
+   "address": "京都府京都市・亀岡市",
+   "lat": 34.980278,
+   "lng": 135.640556,
+   "description": "明智光秀前往本能寺時所行經的京都門戶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9E%9D%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "明智光秀前往本能寺時所行經的京都門戶。"
+    },
+    "zh-Hans": {
+     "description": "明智光秀前往本能寺时所行经的京都门户。"
+    },
+    "en": {
+     "description": "The western gateway of Kyoto, crossed by Akechi Mitsuhide in 1582.",
+     "name": "San'indo: Karato-goe and Oinosaka"
+    },
+    "ja": {
+     "description": "明智光秀も通った、京都から丹波へ抜ける山陰道の峠。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-099",
+   "name": "葛城修験の道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県橋本市・かつらぎ町・紀の川市・岩出市・和歌山市",
+   "lat": 34.348056,
+   "lng": 135.434167,
+   "description": "沿和泉山脈而行的修驗者修行之道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%B3%89%E8%91%9B%E5%9F%8E%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "沿和泉山脈而行的修驗者修行之道。"
+    },
+    "zh-Hans": {
+     "description": "沿和泉山脉而行的修验者修行之道。"
+    },
+    "en": {
+     "description": "The mountain ascetics' trail along the Izumi range.",
+     "name": "Katsuragi Shugen Trail"
+    },
+    "ja": {
+     "description": "和泉山脈をたどる修験者の修行の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-100",
+   "name": "古座街道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県古座川町相瀬",
+   "lat": 33.547139,
+   "lng": 135.720556,
+   "description": "沿古座川、經巨岩「一枚岩」通往熊野的道路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%BA%A7%E5%B7%9D%E3%81%AE%E4%B8%80%E6%9E%9A%E5%B2%A9",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "沿古座川、經巨岩「一枚岩」通往熊野的道路。"
+    },
+    "zh-Hans": {
+     "description": "沿古座川、经巨岩「一枚岩」通往熊野的道路。"
+    },
+    "en": {
+     "description": "A road up the Koza River past a gigantic monolith.",
+     "name": "Koza Kaido"
+    },
+    "ja": {
+     "description": "古座川に沿い、巨大な一枚岩のそばを通る道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-101",
+   "name": "山陰道―鎌手峠越・徳城峠越・野坂峠越",
+   "prefecture": "島根県",
+   "address": "島根県益田市・津和野町",
+   "lat": 34.435472,
+   "lng": 131.766278,
+   "description": "連接益田與津和野的山陰道，野坂峠為幕末談判之地。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "連接益田與津和野的山陰道，野坂峠為幕末談判之地。"
+    },
+    "zh-Hans": {
+     "description": "连接益田与津和野的山阴道，野坂峠为幕末谈判之地。"
+    },
+    "en": {
+     "description": "The San'in Road near Tsuwano, where two domains talked to avoid war in the 1860s.",
+     "name": "San'indo: Kamate, Tokujo and Nosaka Passes"
+    },
+    "ja": {
+     "description": "益田と津和野を通る山陰道。野坂峠は幕末に両藩が交渉した地。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-102",
+   "name": "岩国往来",
+   "prefecture": "山口県",
+   "address": "山口県岩国市本郷町本郷",
+   "lat": 34.290528,
+   "lng": 132.043276,
+   "description": "將山代地區和紙等運往岩國城下的道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "將山代地區和紙等運往岩國城下的道路。"
+    },
+    "zh-Hans": {
+     "description": "将山代地区和纸等运往岩国城下的道路。"
+    },
+    "en": {
+     "description": "The road that brought paper from the hills to the castle town of Iwakuni.",
+     "name": "Iwakuni Orai"
+    },
+    "ja": {
+     "description": "山代の紙などを岩国の城下へ運んだ道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-103",
+   "name": "四国遍路道",
+   "prefecture": "徳島県・香川県・愛媛県・高知県",
+   "address": "徳島県・高知県・愛媛県・香川県",
+   "lat": 33.882528,
+   "lng": 134.521889,
+   "description": "巡禮弘法大師88靈場的四國遍路之道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%BE%8D%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "巡禮弘法大師88靈場的四國遍路之道。"
+    },
+    "zh-Hans": {
+     "description": "巡礼弘法大师88灵场的四国遍路之道。"
+    },
+    "en": {
+     "description": "The pilgrimage road around Shikoku's 88 temples linked to Kobo Daishi.",
+     "name": "Shikoku Henro Path"
+    },
+    "ja": {
+     "description": "弘法大師ゆかりの八十八か所を巡る遍路の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-104",
+   "name": "八幡浜街道―夜昼峠越・笠置峠越・三机往還道",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市・八幡浜市・西予市・伊方町",
+   "lat": 33.467945,
+   "lng": 132.479206,
+   "description": "宇和島藩主參勤與九州遍路者所行之道。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "宇和島藩主參勤與九州遍路者所行之道。"
+    },
+    "zh-Hans": {
+     "description": "宇和岛藩主参勤与九州遍路者所行之道。"
+    },
+    "en": {
+     "description": "A road used by the Uwajima lords and by pilgrims from Kyushu.",
+     "name": "Yawatahama Kaido"
+    },
+    "ja": {
+     "description": "宇和島藩主の参勤交代や、九州から来る遍路が通った道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-105",
+   "name": "土佐塩の道",
+   "prefecture": "高知県",
+   "address": "高知県香美市物部町",
+   "lat": 33.728836,
+   "lng": 133.917152,
+   "description": "自土佐灣鹽田將鹽運往物部山村的約30公里道路。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "自土佐灣鹽田將鹽運往物部山村的約30公里道路。"
+    },
+    "zh-Hans": {
+     "description": "自土佐湾盐田将盐运往物部山村的约30公里道路。"
+    },
+    "en": {
+     "description": "A 30 km road that took salt from Tosa Bay to the mountain villages.",
+     "name": "Tosa Salt Road"
+    },
+    "ja": {
+     "description": "土佐湾の塩を物部の山里へ運んだ、約30kmの道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-106",
+   "name": "堀川",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市・中間市・水巻町",
+   "lat": 33.863719,
+   "lng": 130.713861,
+   "description": "1762年開通，明治時期運送筑豐煤炭的運河。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "1762年開通，明治時期運送筑豐煤炭的運河。"
+    },
+    "zh-Hans": {
+     "description": "1762年开通，明治时期运送筑丰煤炭的运河。"
+    },
+    "en": {
+     "description": "A canal opened in 1762 that later carried Chikuho coal.",
+     "name": "Horikawa Canal"
+    },
+    "ja": {
+     "description": "1762年に開通し、明治には筑豊の石炭を運んだ運河。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-107",
+   "name": "秋月街道",
+   "prefecture": "福岡県",
+   "address": "福岡県嘉麻市・朝倉市",
+   "lat": 33.467917,
+   "lng": 130.686417,
+   "description": "連接小倉與久留米，途經秋月城下的街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E6%9C%88%E7%9B%AE%E9%8F%A1%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "連接小倉與久留米，途經秋月城下的街道。"
+    },
+    "zh-Hans": {
+     "description": "连接小仓与久留米，途经秋月城下的街道。"
+    },
+    "en": {
+     "description": "The road from Kokura to Kurume by way of the castle town of Akizuki.",
+     "name": "Akizuki Kaido"
+    },
+    "ja": {
+     "description": "小倉と久留米を結び、秋月の城下と八丁峠を通る道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-108",
+   "name": "筑後川水運",
+   "prefecture": "福岡県・佐賀県",
+   "address": "福岡県大川市、佐賀県佐賀市",
+   "lat": 33.209465,
+   "lng": 130.360851,
+   "description": "禁止架橋的時代起發達的筑後川水運。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "禁止架橋的時代起發達的筑後川水運。"
+    },
+    "zh-Hans": {
+     "description": "禁止架桥的时代起发达的筑后川水运。"
+    },
+    "en": {
+     "description": "River transport that flourished when bridges were forbidden.",
+     "name": "Chikugo River Waterway"
+    },
+    "ja": {
+     "description": "橋を架けることが禁じられた時代から栄えた川の道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-109",
+   "name": "日向往還",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町・御船町",
+   "lat": 32.68142,
+   "lng": 131.162816,
+   "description": "連接熊本與延岡，八勢眼鏡橋等石橋猶存。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "連接熊本與延岡，八勢眼鏡橋等石橋猶存。"
+    },
+    "zh-Hans": {
+     "description": "连接熊本与延冈，八势眼镜桥等石桥犹存。"
+    },
+    "en": {
+     "description": "The road from Kumamoto to Nobeoka, with fine old stone bridges.",
+     "name": "Hyuga Okan"
+    },
+    "ja": {
+     "description": "熊本と延岡を結ぶ道。八勢眼鏡橋などの石橋が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-110",
+   "name": "緑川水運",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町・美里町・甲佐町・熊本市・宇土市",
+   "lat": 32.65156,
+   "lng": 130.81139,
+   "description": "運送年貢米等的緑川水路，留有川尻米倉遺跡。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "運送年貢米等的緑川水路，留有川尻米倉遺跡。"
+    },
+    "zh-Hans": {
+     "description": "运送年贡米等的绿川水路，留有川尻米仓遗迹。"
+    },
+    "en": {
+     "description": "A river route for tax rice, with storehouse remains at Kawashiri.",
+     "name": "Midori River Waterway"
+    },
+    "ja": {
+     "description": "年貢米などを運んだ川の道。川尻に米蔵の跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-111",
+   "name": "六郷満山の峯入りの道",
+   "prefecture": "大分県",
+   "address": "大分県宇佐市・豊後高田市・国東市",
+   "lat": 33.578583,
+   "lng": 131.540667,
+   "description": "國東半島六鄉滿山僧侶的修行之道，相傳仁聞開山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%BF%B5%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "國東半島六鄉滿山僧侶的修行之道，相傳仁聞開山。"
+    },
+    "zh-Hans": {
+     "description": "国东半岛六乡满山僧侣的修行之道，相传仁闻开山。"
+    },
+    "en": {
+     "description": "The monks' training trail among the temples of the Kunisaki Peninsula.",
+     "name": "Rokugo Manzan Mineiri Trail"
+    },
+    "ja": {
+     "description": "国東半島の寺々を巡る僧の修行の道。仁聞の開山と伝わる。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-112",
+   "name": "日向道―三国峠越",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市・佐伯市",
+   "lat": 32.913056,
+   "lng": 131.611667,
+   "description": "西南戰爭激戰地三國峠所在的山路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E5%B3%A0_%28%E5%A4%A7%E5%88%86%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "西南戰爭激戰地三國峠所在的山路。"
+    },
+    "zh-Hans": {
+     "description": "西南战争激战地三国峠所在的山路。"
+    },
+    "en": {
+     "description": "A mountain road over Mikuni Pass, fought over in the 1877 rebellion.",
+     "name": "Hyuga Road: Mikuni Pass"
+    },
+    "ja": {
+     "description": "西南戦争の激戦地となった三国峠を越える道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-113",
+   "name": "薩摩街道―東目筋",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市高岡町・都城市",
+   "lat": 31.936666,
+   "lng": 131.28095,
+   "description": "薩摩藩東行的高岡筋，設有去川關所。",
+   "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "薩摩藩東行的高岡筋，設有去川關所。"
+    },
+    "zh-Hans": {
+     "description": "萨摩藩东行的高冈筋，设有去川关所。"
+    },
+    "en": {
+     "description": "The Satsuma clan's eastern highway, guarded by the Sarukawa checkpoint.",
+     "name": "Satsuma Kaido: Higashime-suji"
+    },
+    "ja": {
+     "description": "薩摩藩の東への街道。去川の関所が置かれた。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-114",
+   "name": "中城ハンタ道",
+   "prefecture": "沖縄県",
+   "address": "沖縄県中城村",
+   "lat": 26.284194,
+   "lng": 127.801361,
+   "description": "俯瞰沖繩本島東海岸、連接城寨與聚落的丘陵道路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9F%8E%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "俯瞰沖繩本島東海岸、連接城寨與聚落的丘陵道路。"
+    },
+    "zh-Hans": {
+     "description": "俯瞰冲绳本岛东海岸、连接城寨与聚落的丘陵道路。"
+    },
+    "en": {
+     "description": "A hilltop road linking castles and villages above Okinawa's east coast.",
+     "name": "Nakagusuku Hanta Road"
+    },
+    "ja": {
+     "description": "グスクや集落を結び、東海岸を見渡す丘の道。"
     }
    }
   }

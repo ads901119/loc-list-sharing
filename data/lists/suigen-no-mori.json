@@ -30,22 +30,23 @@
    "address": "北海道札幌市",
    "lat": 43.0619,
    "lng": 141.3544,
-   "description": "位於北海道的水源森林。",
+   "description": "札幌近郊的天然林，庫頁冷杉茂密，環繞定山湖。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水源森林。"
+     "description": "札幌近郊的天然林，庫頁冷杉茂密，環繞定山湖。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水源森林。"
+     "description": "札幌近郊的天然林，库页冷杉茂密，环绕定山湖。"
     },
     "en": {
-     "description": "A water source forest in Hokkaido."
+     "description": "A natural forest of Sakhalin fir above Jozankei that feeds Lake Jozan.",
+     "name": "Oku-Jozankei National Forest"
     },
     "ja": {
-     "description": "北海道にある水源の森。"
+     "description": "定山渓の奥に広がるトドマツなどの天然林。定山湖の水を育む。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道函館市",
    "lat": 41.76867,
    "lng": 140.72892,
-   "description": "位於北海道的水源森林。",
+   "description": "供應函館自來水的水源林，笹流水庫以櫻花與紅葉聞名。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水源森林。"
+     "description": "供應函館自來水的水源林，笹流水庫以櫻花與紅葉聞名。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水源森林。"
+     "description": "供应函馆自来水的水源林，笹流水库以樱花与红叶闻名。"
     },
     "en": {
-     "description": "A water source forest in Hokkaido."
+     "description": "The forest behind Hakodate's tap water, with cherry trees at Sasanagare Dam.",
+     "name": "Kameda River Forest"
     },
     "ja": {
-     "description": "北海道にある水源の森。"
+     "description": "函館の水道を支える森。笹流ダムは桜と紅葉の名所。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "北海道石狩郡当別町",
    "lat": 43.22367,
    "lng": 141.517,
-   "description": "位於北海道的水源森林。",
+   "description": "以水楢與冷杉為主的道民之森。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水源森林。"
+     "description": "以水楢與冷杉為主的道民之森。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水源森林。"
+     "description": "以水楢与冷杉为主的道民之森。"
     },
     "en": {
-     "description": "A water source forest in Hokkaido."
+     "description": "A forest of oak and fir enjoyed as the Hokkaido People's Forest.",
+     "name": "Tobetsu Dominno-mori Forest"
     },
     "ja": {
-     "description": "北海道にある水源の森。"
+     "description": "ミズナラやトドマツが茂り、「道民の森」として親しまれる。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "青森県東津軽郡平内町",
    "lat": 40.92606,
    "lng": 140.95589,
-   "description": "位於青森縣的水源森林。",
+   "description": "羅漢柏與山毛櫸之森，供應約1.2萬人飲水，有不動瀑布。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的水源森林。"
+     "description": "羅漢柏與山毛櫸之森，供應約1.2萬人飲水，有不動瀑布。"
     },
     "zh-Hans": {
-     "description": "位于青森县的水源森林。"
+     "description": "罗汉柏与山毛榉之森，供应约1.2万人饮水，有不动瀑布。"
     },
     "en": {
-     "description": "A water source forest in Aomori Prefecture."
+     "description": "A forest of hiba cypress and beech that supplies some 12,000 people.",
+     "name": "Aogaki-no-yama"
     },
     "ja": {
-     "description": "青森県にある水源の森。"
+     "description": "ヒバとブナの森。約1万2千人の水道を支え、不動滝が落ちる。"
     }
    }
   },
@@ -134,22 +138,23 @@
    "address": "青森県三戸郡田子町",
    "lat": 40.33994,
    "lng": 141.152,
-   "description": "位於青森縣的水源森林。",
+   "description": "自大黑森可360度眺望，6月山杜鵑盛開。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的水源森林。"
+     "description": "自大黑森可360度眺望，6月山杜鵑盛開。"
     },
     "zh-Hans": {
-     "description": "位于青森县的水源森林。"
+     "description": "自大黑森可360度眺望，6月山杜鹃盛开。"
     },
     "en": {
-     "description": "A water source forest in Aomori Prefecture."
+     "description": "Panoramic views from Daikokumori, and wild azaleas in June.",
+     "name": "Chomin-no-mori"
     },
     "ja": {
-     "description": "青森県にある水源の森。"
+     "description": "大黒森から360度の眺めが広がり、6月には山ツツジが咲く。"
     }
    }
   },
@@ -160,22 +165,23 @@
    "address": "岩手県奥州市",
    "lat": 39.14447,
    "lng": 141.13914,
-   "description": "位於岩手縣的水源森林。",
+   "description": "山毛櫸與橡樹覆蓋的膽澤川源頭。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的水源森林。"
+     "description": "山毛櫸與橡樹覆蓋的膽澤川源頭。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的水源森林。"
+     "description": "山毛榉与橡树覆盖的胆泽川源头。"
     },
     "en": {
-     "description": "A water source forest in Iwate Prefecture."
+     "description": "Beech and oak woods at the source of the Isawa River.",
+     "name": "Yakeishi Mountains"
     },
     "ja": {
-     "description": "岩手県にある水源の森。"
+     "description": "標高350〜950m、ブナやナラに覆われた胆沢川の源流。"
     }
    }
   },
@@ -186,22 +192,23 @@
    "address": "岩手県遠野市、稗貫郡大迫町、下閉伊郡川井村",
    "lat": 39.33203,
    "lng": 141.53289,
-   "description": "位於岩手縣的水源森林。",
+   "description": "北上山地最高峰早池峰山的原生林，高山植物的寶庫。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的水源森林。"
+     "description": "北上山地最高峰早池峰山的原生林，高山植物的寶庫。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的水源森林。"
+     "description": "北上山地最高峰早池峰山的原生林，高山植物的宝库。"
     },
     "en": {
-     "description": "A water source forest in Iwate Prefecture."
+     "description": "Virgin forest on the highest peak of the Kitakami range, rich in alpine flowers.",
+     "name": "Mt. Hayachine"
     },
     "ja": {
-     "description": "岩手県にある水源の森。"
+     "description": "北上山地の最高峰に残る原生林。高山植物でも知られる。"
     }
    }
   },
@@ -212,22 +219,23 @@
    "address": "宮城県栗原市",
    "lat": 38.73011,
    "lng": 141.02147,
-   "description": "位於宮城縣的水源森林。",
+   "description": "以柳杉林為主，經栗駒水庫灌溉約2700公頃農田。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的水源森林。"
+     "description": "以柳杉林為主，經栗駒水庫灌溉約2700公頃農田。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的水源森林。"
+     "description": "以柳杉林为主，经栗驹水库灌溉约2700公顷农田。"
     },
     "en": {
-     "description": "A water source forest in Miyagi Prefecture."
+     "description": "Cedar woods that water about 2,700 hectares of fields through Kurikoma Dam.",
+     "name": "Numagamori"
     },
     "ja": {
-     "description": "宮城県にある水源の森。"
+     "description": "スギの森が栗駒ダムを通して約2700haの田を潤す。"
     }
    }
   },
@@ -238,22 +246,23 @@
    "address": "宮城県柴田郡村田町",
    "lat": 38.11853,
    "lng": 140.72242,
-   "description": "位於宮城縣的水源森林。",
+   "description": "赤松與日本山毛櫸林，為村田水庫的水源。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的水源森林。"
+     "description": "赤松與日本山毛櫸林，為村田水庫的水源。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的水源森林。"
+     "description": "赤松与日本山毛榉林，为村田水库的水源。"
     },
     "en": {
-     "description": "A water source forest in Miyagi Prefecture."
+     "description": "Pine and beech woods that feed Murata Dam and its farms.",
+     "name": "Taniyama Water-Source Forest"
     },
     "ja": {
-     "description": "宮城県にある水源の森。"
+     "description": "アカマツやイヌブナの森。村田ダムを通して農地を潤す。"
     }
    }
   },
@@ -264,22 +273,23 @@
    "address": "秋田県湯沢市",
    "lat": 39.1644,
    "lng": 140.4958,
-   "description": "位於秋田縣的水源森林。",
+   "description": "天然山毛櫸林中有蓄水池與瀑布。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的水源森林。"
+     "description": "天然山毛櫸林中有蓄水池與瀑布。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的水源森林。"
+     "description": "天然山毛榉林中有蓄水池与瀑布。"
     },
     "en": {
-     "description": "A water source forest in Akita Prefecture."
+     "description": "A natural beech forest with ponds and waterfalls.",
+     "name": "Otakizawa Forest"
     },
     "ja": {
-     "description": "秋田県にある水源の森。"
+     "description": "天然のブナ林に、ため池や滝が点在する。"
     }
    }
   },
@@ -290,22 +300,23 @@
    "address": "秋田県山本郡峰浜村",
    "lat": 40.31872,
    "lng": 140.03861,
-   "description": "位於秋田縣的水源森林。",
+   "description": "三分之二為百年以上山毛櫸，日本髮羚與獼猴棲息。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的水源森林。"
+     "description": "三分之二為百年以上山毛櫸，日本髮羚與獼猴棲息。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的水源森林。"
+     "description": "三分之二为百年以上山毛榉，日本发羚与猕猴栖息。"
     },
     "en": {
-     "description": "A water source forest in Akita Prefecture."
+     "description": "Two thirds of its beeches are over a century old; serows and monkeys live here.",
+     "name": "Shirakami Mizusawa River Forest"
     },
     "ja": {
-     "description": "秋田県にある水源の森。"
+     "description": "3分の2が樹齢100年を超えるブナ。カモシカやサルがすむ。"
     }
    }
   },
@@ -316,22 +327,23 @@
    "address": "秋田県仙北郡美郷町",
    "lat": 39.46158,
    "lng": 140.58214,
-   "description": "位於秋田縣的水源森林。",
+   "description": "柳杉與山毛櫸的山，孕育六鄉湧水群。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的水源森林。"
+     "description": "柳杉與山毛櫸的山，孕育六鄉湧水群。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的水源森林。"
+     "description": "柳杉与山毛榉的山，孕育六乡涌水群。"
     },
     "en": {
-     "description": "A water source forest in Akita Prefecture."
+     "description": "A mountain of cedar and beech that feeds the Rokugo springs.",
+     "name": "Nanataki-yama"
     },
     "ja": {
-     "description": "秋田県にある水源の森。"
+     "description": "スギとブナの山。ふもとの六郷湧水群と農地を潤す。"
     }
    }
   },
@@ -342,22 +354,23 @@
    "address": "山形県山形市",
    "lat": 38.25542,
    "lng": 140.33961,
-   "description": "位於山形縣的水源森林。",
+   "description": "每日供水8700立方公尺的水源林，流向馬見崎川。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的水源森林。"
+     "description": "每日供水8700立方公尺的水源林，流向馬見崎川。"
     },
     "zh-Hans": {
-     "description": "位于山形县的水源森林。"
+     "description": "每日供水8700立方公尺的水源林，流向马见崎川。"
     },
     "en": {
-     "description": "A water source forest in Yamagata Prefecture."
+     "description": "It yields 8,700 m³ of tap water a day for the Mamigasaki River valley.",
+     "name": "Fudosawa Water-Source Forest"
     },
     "ja": {
-     "description": "山形県にある水源の森。"
+     "description": "日量8700m³の水道水を生む森。下流の馬見ヶ崎川は桜と芋煮会で知られる。"
     }
    }
   },
@@ -368,22 +381,23 @@
    "address": "山形県西村山郡西川町",
    "lat": 38.4265,
    "lng": 140.14761,
-   "description": "位於山形縣的水源森林。",
+   "description": "月山信仰登山道旁的森林，湧水製成月山自然水與啤酒。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的水源森林。"
+     "description": "月山信仰登山道旁的森林，湧水製成月山自然水與啤酒。"
     },
     "zh-Hans": {
-     "description": "位于山形县的水源森林。"
+     "description": "月山信仰登山道旁的森林，涌水制成月山自然水与啤酒。"
     },
     "en": {
-     "description": "A water source forest in Yamagata Prefecture."
+     "description": "A forest on the pilgrim path to Mt. Gassan; its spring is bottled and brewed.",
+     "name": "Gyonin Shimizu Forest, Mt. Gassan"
     },
     "ja": {
-     "description": "山形県にある水源の森。"
+     "description": "出羽三山信仰の道が通る森。湧水は月山自然水や地ビールになる。"
     }
    }
   },
@@ -394,22 +408,23 @@
    "address": "福島県南会津郡南郷村",
    "lat": 37.22328,
    "lng": 139.53819,
-   "description": "位於福島縣的水源森林。",
+   "description": "枹櫟林的清水用於釀酒，姬早百合群生。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的水源森林。"
+     "description": "枹櫟林的清水用於釀酒，姬早百合群生。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的水源森林。"
+     "description": "枹栎林的清水用于酿酒，姬早百合群生。"
     },
     "en": {
-     "description": "A water source forest in Fukushima Prefecture."
+     "description": "Its spring water is used for sake, and wild pink lilies bloom here.",
+     "name": "Takashimizu Nature Park"
     },
     "ja": {
-     "description": "福島県にある水源の森。"
+     "description": "コナラの森の清水は酒の仕込み水になる。ヒメサユリの群生地。"
     }
    }
   },
@@ -420,22 +435,23 @@
    "address": "福島県大沼郡会津高田町",
    "lat": 37.45983,
    "lng": 139.84114,
-   "description": "位於福島縣的水源森林。",
+   "description": "蓋沼以浮島與野鳥聞名的森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的水源森林。"
+     "description": "蓋沼以浮島與野鳥聞名的森林。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的水源森林。"
+     "description": "盖沼以浮岛与野鸟闻名的森林。"
     },
     "en": {
-     "description": "A water source forest in Fukushima Prefecture."
+     "description": "A forest around Futanuma, a marsh known for floating islands and birds.",
+     "name": "Futanuma Forest Park"
     },
     "ja": {
-     "description": "福島県にある水源の森。"
+     "description": "浮島と野鳥で知られる蓋沼を抱く森。"
     }
    }
   },
@@ -446,22 +462,23 @@
    "address": "福島県安達郡大玉村",
    "lat": 37.53436,
    "lng": 140.37117,
-   "description": "位於福島縣的水源森林。",
+   "description": "溪谷中有大小48座瀑布。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的水源森林。"
+     "description": "溪谷中有大小48座瀑布。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的水源森林。"
+     "description": "溪谷中有大小48座瀑布。"
     },
     "en": {
-     "description": "A water source forest in Fukushima Prefecture."
+     "description": "A gorge forest with 48 waterfalls large and small.",
+     "name": "Endogataki Forest"
     },
     "ja": {
-     "description": "福島県にある水源の森。"
+     "description": "大小48の滝が連なる渓谷の森。農地と暮らしを潤す。"
     }
    }
   },
@@ -472,22 +489,23 @@
    "address": "茨城県久慈郡大子町",
    "lat": 36.764167,
    "lng": 140.363611,
-   "description": "位於茨城縣的水源森林。",
+   "description": "八溝山原生山毛櫸林，有名水「八溝五水」。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的水源森林。"
+     "description": "八溝山原生山毛櫸林，有名水「八溝五水」。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的水源森林。"
+     "description": "八沟山原生山毛榉林，有名水「八沟五水」。"
     },
     "en": {
-     "description": "A water source forest in Ibaraki Prefecture."
+     "description": "Virgin beech forest with five noted springs on Mt. Yamizo.",
+     "name": "Mt. Yamizo Water-Source Forest"
     },
     "ja": {
-     "description": "茨城県にある水源の森。"
+     "description": "ブナの原生林が残り、名水「八溝五水」が湧く。"
     }
    }
   },
@@ -498,22 +516,23 @@
    "address": "栃木県宇都宮市",
    "lat": 36.55511,
    "lng": 139.88256,
-   "description": "位於栃木縣的水源森林。",
+   "description": "柳杉與扁柏林孕育赤川水庫，適合健行。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的水源森林。"
+     "description": "柳杉與扁柏林孕育赤川水庫，適合健行。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的水源森林。"
+     "description": "柳杉与扁柏林孕育赤川水库，适合健行。"
     },
     "en": {
-     "description": "A water source forest in Tochigi Prefecture."
+     "description": "Cedar and cypress woods above Akagawa Dam, with hiking trails.",
+     "name": "Iriyama and Hosono Forest"
     },
     "ja": {
-     "description": "栃木県にある水源の森。"
+     "description": "スギとヒノキの森が赤川ダムを育む。ハイキングも楽しめる。"
     }
    }
   },
@@ -524,22 +543,23 @@
    "address": "栃木県塩谷郡塩谷町、矢板市",
    "lat": 36.7789,
    "lng": 139.8569,
-   "description": "位於栃木縣的水源森林。",
+   "description": "標高600至1795公尺的山林，名水尚仁澤湧水由此湧出。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的水源森林。"
+     "description": "標高600至1795公尺的山林，名水尚仁澤湧水由此湧出。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的水源森林。"
+     "description": "标高600至1795公尺的山林，名水尚仁泽涌水由此涌出。"
     },
     "en": {
-     "description": "A water source forest in Tochigi Prefecture."
+     "description": "A mountain forest where the famous Shojinzawa spring rises.",
+     "name": "Mt. Takahara Water-Source Forest"
     },
     "ja": {
-     "description": "栃木県にある水源の森。"
+     "description": "標高600〜1795mの森。名水「尚仁沢湧水」が湧く。"
     }
    }
   },
@@ -550,22 +570,23 @@
    "address": "栃木県那須塩原市",
    "lat": 36.96172,
    "lng": 140.04606,
-   "description": "位於栃木縣的水源森林。",
+   "description": "山毛櫸與水楢之森，10月上旬紅葉最美。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的水源森林。"
+     "description": "山毛櫸與水楢之森，10月上旬紅葉最美。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的水源森林。"
+     "description": "山毛榉与水楢之森，10月上旬红叶最美。"
     },
     "en": {
-     "description": "A water source forest in Tochigi Prefecture."
+     "description": "Beech and oak woods, brilliant in early October and good for stream fishing.",
+     "name": "Shichisenzan"
     },
     "ja": {
-     "description": "栃木県にある水源の森。"
+     "description": "ブナとミズナラの森。10月上旬の紅葉と渓流釣りで知られる。"
     }
    }
   },
@@ -576,22 +597,23 @@
    "address": "群馬県桐生市",
    "lat": 36.40533,
    "lng": 139.33047,
-   "description": "位於群馬縣的水源森林。",
+   "description": "桐生川源頭，以紅葉與友禪流水洗聞名。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的水源森林。"
+     "description": "桐生川源頭，以紅葉與友禪流水洗聞名。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水源森林。"
+     "description": "桐生川源头，以红叶与友禅流水洗闻名。"
     },
     "en": {
-     "description": "A water source forest in Gunma Prefecture."
+     "description": "The source of the Kiryu River, known for autumn colour and kimono-silk rinsing.",
+     "name": "Kiryu River Source Forest"
     },
     "ja": {
-     "description": "群馬県にある水源の森。"
+     "description": "桐生川の源流。紅葉と友禅流しで知られる。"
     }
    }
   },
@@ -602,22 +624,23 @@
    "address": "群馬県沼田市",
    "lat": 36.643928,
    "lng": 139.042753,
-   "description": "位於群馬縣的水源森林。",
+   "description": "落葉松林間設有步道，山麓有南鄉溫泉。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的水源森林。"
+     "description": "落葉松林間設有步道，山麓有南鄉溫泉。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水源森林。"
+     "description": "落叶松林间设有步道，山麓有南乡温泉。"
     },
     "en": {
-     "description": "A water source forest in Gunma Prefecture."
+     "description": "Larch woods with walking trails on Mt. Akagi and hot springs below.",
+     "name": "Akagi Water-Source Forest"
     },
     "ja": {
-     "description": "群馬県にある水源の森。"
+     "description": "カラマツの森に遊歩道が通り、ふもとに温泉がある。"
     }
    }
   },
@@ -628,22 +651,23 @@
    "address": "群馬県利根郡みなかみ町",
    "lat": 36.67856,
    "lng": 138.99914,
-   "description": "位於群馬縣的水源森林。",
+   "description": "利根川上游的山毛櫸林，照葉峽瀑布連綿。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的水源森林。"
+     "description": "利根川上游的山毛櫸林，照葉峽瀑布連綿。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水源森林。"
+     "description": "利根川上游的山毛榉林，照叶峡瀑布连绵。"
     },
     "en": {
-     "description": "A water source forest in Gunma Prefecture."
+     "description": "Beech forest on the upper Tone, with the waterfalls of Shoyo Gorge.",
+     "name": "Oku-Tone Water-Source Forest"
     },
     "ja": {
-     "description": "群馬県にある水源の森。"
+     "description": "利根川上流のブナの森。照葉峡には滝が連なる。"
     }
    }
   },
@@ -654,22 +678,23 @@
    "address": "埼玉県大里郡寄居町",
    "lat": 36.11833,
    "lng": 139.19297,
-   "description": "位於埼玉縣的水源森林。",
+   "description": "名水「日本水」湧出，流傳日本武尊傳說。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的水源森林。"
+     "description": "名水「日本水」湧出，流傳日本武尊傳說。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的水源森林。"
+     "description": "名水「日本水」涌出，流传日本武尊传说。"
     },
     "en": {
-     "description": "A water source forest in Saitama Prefecture."
+     "description": "Home of the Yamato-mizu spring, tied to the legend of Prince Yamato Takeru.",
+     "name": "Yamato-mizu Forest"
     },
     "ja": {
-     "description": "埼玉県にある水源の森。"
+     "description": "日本武尊の伝説が残る名水「日本水」が湧く。"
     }
    }
   },
@@ -680,22 +705,23 @@
    "address": "埼玉県児玉郡神泉村",
    "lat": 36.14942,
    "lng": 139.05567,
-   "description": "位於埼玉縣的水源森林。",
+   "description": "城峰山的森林，可遠眺日光連山，有湧泉「神乃泉水」。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的水源森林。"
+     "description": "城峰山的森林，可遠眺日光連山，有湧泉「神乃泉水」。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的水源森林。"
+     "description": "城峰山的森林，可远眺日光连山，有涌泉「神乃泉水」。"
     },
     "en": {
-     "description": "A water source forest in Saitama Prefecture."
+     "description": "Woods on Mt. Jomine with views to Nikko and a spring called the gods' water.",
+     "name": "Jomine Kami-no-izumi Forest"
     },
     "ja": {
-     "description": "埼玉県にある水源の森。"
+     "description": "城峯山の森。日光の山々を望み、「神乃泉水」が湧く。"
     }
    }
   },
@@ -706,23 +732,23 @@
    "address": "千葉県君津市",
    "lat": 35.176111,
    "lng": 140.011667,
-   "description": "位於千葉縣的水源森林。",
+   "description": "三島水庫與豐英水庫的水源林，每年約30萬人造訪。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%B8%85%E5%92%8C%E7%9C%8C%E6%B0%91%E3%81%AE%E6%A3%AE",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Seiwa Kenmon no Mori",
-     "description": "A water source forest in Chiba Prefecture."
+     "name": "Seiwa Citizens' Forest",
+     "description": "Woods above two dams in Kimitsu, visited by some 300,000 people a year."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的水源森林。"
+     "description": "三島水庫與豐英水庫的水源林，每年約30萬人造訪。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的水源森林。"
+     "description": "三岛水库与丰英水库的水源林，每年约30万人造访。"
     },
     "ja": {
-     "description": "千葉県にある水源の森。"
+     "description": "三島ダムと豊英ダムの水源林。年に約30万人が訪れる。"
     }
    }
   },
@@ -733,22 +759,23 @@
    "address": "山梨県甲州市、北都留郡丹波山村、小菅村、東京都西多摩郡奥多摩町",
    "lat": 35.70433,
    "lng": 138.72942,
-   "description": "位於山梨縣、東京都的水源森林。",
+   "description": "守護多摩川水源的東京都水源林，內有「水干」源頭。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣、東京都的水源森林。"
+     "description": "守護多摩川水源的東京都水源林，內有「水干」源頭。"
     },
     "zh-Hans": {
-     "description": "位于山梨县、东京都的水源森林。"
+     "description": "守护多摩川水源的东京都水源林，内有「水干」源头。"
     },
     "en": {
-     "description": "A water source forest in Yamanashi and Tokyo Prefectures."
+     "description": "Tokyo's own forest at the head of the Tama River, where its first drops fall.",
+     "name": "Tokyo Waterworks Forest"
     },
     "ja": {
-     "description": "山梨県・東京都にある水源の森。"
+     "description": "多摩川の水を守る東京都の森。最初の一滴が落ちる「水干」がある。"
     }
    }
   },
@@ -759,22 +786,23 @@
    "address": "山梨県南都留郡道志村",
    "lat": 35.5281,
    "lng": 139.0336,
-   "description": "位於山梨縣的水源森林。",
+   "description": "橫濱市的水源林，供應約31萬戶。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的水源森林。"
+     "description": "橫濱市的水源林，供應約31萬戶。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的水源森林。"
+     "description": "横滨市的水源林，供应约31万户。"
     },
     "en": {
-     "description": "A water source forest in Yamanashi Prefecture."
+     "description": "Yokohama's water-source forest, supplying about 310,000 homes.",
+     "name": "Doshi Water-Source Forest"
     },
     "ja": {
-     "description": "山梨県にある水源の森。"
+     "description": "横浜市の水道水源林。約31万戸に水を届ける。"
     }
    }
   },
@@ -785,22 +813,23 @@
    "address": "山梨県甲府市",
    "lat": 35.66214,
    "lng": 138.56822,
-   "description": "位於山梨縣的水源森林。",
+   "description": "昇仙峽上游的落葉松與白檜林，供應24萬人飲水。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的水源森林。"
+     "description": "昇仙峽上游的落葉松與白檜林，供應24萬人飲水。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的水源森林。"
+     "description": "升仙峡上游的落叶松与白桧林，供应24万人饮水。"
     },
     "en": {
-     "description": "A water source forest in Yamanashi Prefecture."
+     "description": "Larch and fir above Shosenkyo Gorge, supplying 240,000 people.",
+     "name": "Shosenkyo Water-Source Forest"
     },
     "ja": {
-     "description": "山梨県にある水源の森。"
+     "description": "昇仙峡の上流、カラマツやシラビソの森。24万人の水道を支える。"
     }
    }
   },
@@ -811,22 +840,23 @@
    "address": "山梨県山梨市",
    "lat": 35.55293,
    "lng": 138.47659,
-   "description": "位於山梨縣的水源森林。",
+   "description": "笛吹川源頭，西澤溪谷等瀑布與溪谷相連。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%9B%E5%90%B9%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的水源森林。"
+     "description": "笛吹川源頭，西澤溪谷等瀑布與溪谷相連。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的水源森林。"
+     "description": "笛吹川源头，西泽溪谷等瀑布与溪谷相连。"
     },
     "en": {
-     "description": "A water source forest in Yamanashi Prefecture."
+     "description": "The source of the Fuefuki River, with Nishizawa Gorge and its waterfalls.",
+     "name": "Fuefuki River Water-Source Forest"
     },
     "ja": {
-     "description": "山梨県にある水源の森。"
+     "description": "笛吹川の源流。西沢渓谷など滝と渓谷が続く。"
     }
    }
   },
@@ -837,22 +867,23 @@
    "address": "山梨県大月市",
    "lat": 35.6106,
    "lng": 138.94,
-   "description": "位於山梨縣的水源森林。",
+   "description": "落葉松與山毛櫸之森，保留約140年的鹽地林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的水源森林。"
+     "description": "落葉松與山毛櫸之森，保留約140年的鹽地林。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的水源森林。"
+     "description": "落叶松与山毛榉之森，保留约140年的盐地林。"
     },
     "en": {
-     "description": "A water source forest in Yamanashi Prefecture."
+     "description": "Larch and beech, with a stand of ash trees about 140 years old.",
+     "name": "Kogane-zawa Shioji Forest"
     },
     "ja": {
-     "description": "山梨県にある水源の森。"
+     "description": "カラマツやブナの森。樹齢約140年のシオジ林が残る。"
     }
    }
   },
@@ -863,22 +894,23 @@
    "address": "東京都西多摩郡奥多摩町",
    "lat": 35.80956,
    "lng": 139.09619,
-   "description": "位於東京都的水源森林。",
+   "description": "川苔山的森林，有名瀑「百尋瀑布」。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的水源森林。"
+     "description": "川苔山的森林，有名瀑「百尋瀑布」。"
     },
     "zh-Hans": {
-     "description": "位于东京都的水源森林。"
+     "description": "川苔山的森林，有名瀑「百寻瀑布」。"
     },
     "en": {
-     "description": "A water source forest in Tokyo."
+     "description": "Woods on Mt. Kawanori with the tall Hyakuhiro Falls.",
+     "name": "Kawanori Water-Source Forest"
     },
     "ja": {
-     "description": "東京都にある水源の森。"
+     "description": "川乗山に広がる森。名瀑「百尋の滝」が落ちる。"
     }
    }
   },
@@ -889,22 +921,23 @@
    "address": "東京都西多摩郡檜原村",
    "lat": 35.72681,
    "lng": 139.14889,
-   "description": "位於東京都的水源森林。",
+   "description": "三頭山的山毛櫸林，有落差35公尺的三頭大瀑布。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的水源森林。"
+     "description": "三頭山的山毛櫸林，有落差35公尺的三頭大瀑布。"
     },
     "zh-Hans": {
-     "description": "位于东京都的水源森林。"
+     "description": "三头山的山毛榉林，有落差35公尺的三头大瀑布。"
     },
     "en": {
-     "description": "A water source forest in Tokyo."
+     "description": "Beech woods on Mt. Mito with the 35 m Mito Otaki Falls.",
+     "name": "Hinohara Tomin-no-mori"
     },
     "ja": {
-     "description": "東京都にある水源の森。"
+     "description": "三頭山のブナ林と、落差35mの三頭大滝がある。"
     }
    }
   },
@@ -915,22 +948,23 @@
    "address": "神奈川県愛甲郡清川村",
    "lat": 35.48236,
    "lng": 139.27639,
-   "description": "位於神奈川縣的水源森林。",
+   "description": "冷杉與山毛櫸林，為宮瀨水庫水源，熊鷹棲息。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的水源森林。"
+     "description": "冷杉與山毛櫸林，為宮瀨水庫水源，熊鷹棲息。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的水源森林。"
+     "description": "冷杉与山毛榉林，为宫濑水库水源，熊鹰栖息。"
     },
     "en": {
-     "description": "A water source forest in Kanagawa Prefecture."
+     "description": "Fir and beech above Miyagase Dam, home to mountain hawk-eagles.",
+     "name": "East Tanzawa Water-Source Forest"
     },
     "ja": {
-     "description": "神奈川県にある水源の森。"
+     "description": "モミやブナの森が宮ヶ瀬ダムを育む。クマタカがすむ。"
     }
    }
   },
@@ -941,22 +975,23 @@
    "address": "神奈川県南足柄市",
    "lat": 35.32072,
    "lng": 139.09964,
-   "description": "位於神奈川縣的水源森林。",
+   "description": "狩川上游的森林，為南足柄市水源。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的水源森林。"
+     "description": "狩川上游的森林，為南足柄市水源。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的水源森林。"
+     "description": "狩川上游的森林，为南足柄市水源。"
     },
     "en": {
-     "description": "A water source forest in Kanagawa Prefecture."
+     "description": "A forest on the upper Kari River that supplies Minamiashigara.",
+     "name": "Ashigara Hinokiyama Forest"
     },
     "ja": {
-     "description": "神奈川県にある水源の森。"
+     "description": "狩川の上流にあり、南足柄市の水道を支える森。"
     }
    }
   },
@@ -967,22 +1002,23 @@
    "address": "新潟県岩船郡朝日村",
    "lat": 38.479282,
    "lng": 139.607231,
-   "description": "位於新潟縣的水源森林。",
+   "description": "全為闊葉樹的山林，有鳴海金山遺跡與鈴瀑。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的水源森林。"
+     "description": "全為闊葉樹的山林，有鳴海金山遺跡與鈴瀑。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的水源森林。"
+     "description": "全为阔叶树的山林，有鸣海金山遗迹与铃瀑。"
     },
     "en": {
-     "description": "A water source forest in Niigata Prefecture."
+     "description": "Broadleaf forest with an old gold mine and the 55 m Suzugataki Falls.",
+     "name": "Asahi Super Line Forest"
     },
     "ja": {
-     "description": "新潟県にある水源の森。"
+     "description": "ブナやナラなど広葉樹の森。鳴海金山の跡と鈴ヶ滝がある。"
     }
    }
   },
@@ -993,22 +1029,23 @@
    "address": "富山県富山市",
    "lat": 36.69592,
    "lng": 137.21369,
-   "description": "位於富山縣的水源森林。",
+   "description": "環繞有峰湖的廣大森林，折立為藥師岳登山口。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的水源森林。"
+     "description": "環繞有峰湖的廣大森林，折立為藥師岳登山口。"
     },
     "zh-Hans": {
-     "description": "位于富山县的水源森林。"
+     "description": "环绕有峰湖的广大森林，折立为药师岳登山口。"
     },
     "en": {
-     "description": "A water source forest in Toyama Prefecture."
+     "description": "A high forest around Lake Arimine, gateway to the Northern Alps.",
+     "name": "Arimine Forest"
     },
     "ja": {
-     "description": "富山県にある水源の森。"
+     "description": "有峰湖を囲む標高1100〜2000mの森。登山口の折立がある。"
     }
    }
   },
@@ -1019,22 +1056,23 @@
    "address": "富山県南砺市",
    "lat": 36.55744,
    "lng": 136.87547,
-   "description": "位於富山縣的水源森林。",
+   "description": "庄川水系的山村森林，有名為「鸛之貴水」的湧泉。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的水源森林。"
+     "description": "庄川水系的山村森林，有名為「鸛之貴水」的湧泉。"
     },
     "zh-Hans": {
-     "description": "位于富山县的水源森林。"
+     "description": "庄川水系的山村森林，有名为「鹳之贵水」的涌泉。"
     },
     "en": {
-     "description": "A water source forest in Toyama Prefecture."
+     "description": "Woods of the Sho River valley with a spring named for storks.",
+     "name": "Toga Water-Source Forest"
     },
     "ja": {
-     "description": "富山県にある水源の森。"
+     "description": "庄川水系の山里の森。湧水「鸛の貴水」がある。"
     }
    }
   },
@@ -1045,22 +1083,23 @@
    "address": "富山県南砺市",
    "lat": 36.5082,
    "lng": 136.9688,
-   "description": "位於富山縣的水源森林。",
+   "description": "山毛櫸與水楢林，福壽草自生。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A5%96%E7%88%B6%E5%B1%B1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的水源森林。"
+     "description": "山毛櫸與水楢林，福壽草自生。"
     },
     "zh-Hans": {
-     "description": "位于富山县的水源森林。"
+     "description": "山毛榉与水楢林，福寿草自生。"
     },
     "en": {
-     "description": "A water source forest in Toyama Prefecture."
+     "description": "Beech and oak woods where amur adonis grows wild.",
+     "name": "Akasofu Water-Source Forest"
     },
     "ja": {
-     "description": "富山県にある水源の森。"
+     "description": "ブナとミズナラの森。福寿草が自生する。"
     }
    }
   },
@@ -1071,22 +1110,23 @@
    "address": "石川県白山市",
    "lat": 36.51442,
    "lng": 136.56558,
-   "description": "位於石川縣的水源森林。",
+   "description": "位於白山國立公園，經手取川水庫供應金澤等地。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的水源森林。"
+     "description": "位於白山國立公園，經手取川水庫供應金澤等地。"
     },
     "zh-Hans": {
-     "description": "位于石川县的水源森林。"
+     "description": "位于白山国立公园，经手取川水库供应金泽等地。"
     },
     "en": {
-     "description": "A water source forest in Ishikawa Prefecture."
+     "description": "In Hakusan National Park, it supplies Kanazawa and other towns.",
+     "name": "Mt. Ohara Forest"
     },
     "ja": {
-     "description": "石川県にある水源の森。"
+     "description": "白山国立公園の森。手取川ダムを通して金沢などへ水を送る。"
     }
    }
   },
@@ -1097,22 +1137,23 @@
    "address": "石川県羽咋郡宝達志水町",
    "lat": 36.797566,
    "lng": 136.816364,
-   "description": "位於石川縣的水源森林。",
+   "description": "標高500至637公尺的山林，可眺望白山與立山。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的水源森林。"
+     "description": "標高500至637公尺的山林，可眺望白山與立山。"
     },
     "zh-Hans": {
-     "description": "位于石川县的水源森林。"
+     "description": "标高500至637公尺的山林，可眺望白山与立山。"
     },
     "en": {
-     "description": "A water source forest in Ishikawa Prefecture."
+     "description": "Woods near the top of Mt. Hodatsu, with views of Hakusan and Tateyama.",
+     "name": "Hodatsu Water-Source Forest"
     },
     "ja": {
-     "description": "石川県にある水源の森。"
+     "description": "白山や立山を望む山の森。標高500〜637m。"
     }
    }
   },
@@ -1123,22 +1164,23 @@
    "address": "福井県遠敷郡名田庄村",
    "lat": 35.40003,
    "lng": 135.68211,
-   "description": "位於福井縣的水源森林。",
+   "description": "南川源頭，稜線上保留山毛櫸與橡樹原生林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的水源森林。"
+     "description": "南川源頭，稜線上保留山毛櫸與橡樹原生林。"
     },
     "zh-Hans": {
-     "description": "位于福井县的水源森林。"
+     "description": "南川源头，棱线上保留山毛榉与橡树原生林。"
     },
     "en": {
-     "description": "A water source forest in Fukui Prefecture."
+     "description": "The source of the Minami River, with virgin beech along the ridge.",
+     "name": "Hachigamine"
     },
     "ja": {
-     "description": "福井県にある水源の森。"
+     "description": "南川の源流。稜線にブナやナラの原生林が残る。"
     }
    }
   },
@@ -1149,22 +1191,23 @@
    "address": "福井県大野郡和泉村",
    "lat": 35.90536,
    "lng": 136.66689,
-   "description": "位於福井縣的水源森林。",
+   "description": "九頭龍川源頭，新綠與紅葉時節舉辦活動。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的水源森林。"
+     "description": "九頭龍川源頭，新綠與紅葉時節舉辦活動。"
     },
     "zh-Hans": {
-     "description": "位于福井县的水源森林。"
+     "description": "九头龙川源头，新绿与红叶时节举办活动。"
     },
     "en": {
-     "description": "A water source forest in Fukui Prefecture."
+     "description": "The source of the Kuzuryu River, with events in spring and autumn.",
+     "name": "Kuzuryu National Recreation Forest"
     },
     "ja": {
-     "description": "福井県にある水源の森。"
+     "description": "九頭竜川の源流。新緑と紅葉の季節に催しがある。"
     }
    }
   },
@@ -1175,22 +1218,23 @@
    "address": "福井県小浜市",
    "lat": 35.403958,
    "lng": 135.795766,
-   "description": "位於福井縣的水源森林。",
+   "description": "百里岳山麓、遠敷川源頭的森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的水源森林。"
+     "description": "百里岳山麓、遠敷川源頭的森林。"
     },
     "zh-Hans": {
-     "description": "位于福井县的水源森林。"
+     "description": "百里岳山麓、远敷川源头的森林。"
     },
     "en": {
-     "description": "A water source forest in Fukui Prefecture."
+     "description": "Woods at the head of the Onyu River below Mt. Hyakuri.",
+     "name": "Kaminegori Water-Source Forest"
     },
     "ja": {
-     "description": "福井県にある水源の森。"
+     "description": "百里ヶ岳のふもと、遠敷川の源流の森。"
     }
    }
   },
@@ -1201,22 +1245,23 @@
    "address": "長野県岡谷市",
    "lat": 36.06711,
    "lng": 138.04931,
-   "description": "位於長野縣的水源森林。",
+   "description": "落葉松與雲杉林，每日供岡谷市6000噸水。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的水源森林。"
+     "description": "落葉松與雲杉林，每日供岡谷市6000噸水。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水源森林。"
+     "description": "落叶松与云杉林，每日供冈谷市6000吨水。"
     },
     "en": {
-     "description": "A water source forest in Nagano Prefecture."
+     "description": "Larch and spruce woods that send Okaya 6,000 tonnes of water a day.",
+     "name": "Mt. Yokokawa"
     },
     "ja": {
-     "description": "長野県にある水源の森。"
+     "description": "カラマツやトウヒの森。岡谷市へ1日6000tの水を送る。"
     }
    }
   },
@@ -1227,22 +1272,23 @@
    "address": "長野県南佐久郡川上村",
    "lat": 35.97542,
    "lng": 138.57833,
-   "description": "位於長野縣的水源森林。",
+   "description": "日本最長河川千曲川（信濃川）的源頭森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的水源森林。"
+     "description": "日本最長河川千曲川（信濃川）的源頭森林。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水源森林。"
+     "description": "日本最长河川千曲川（信浓川）的源头森林。"
     },
     "en": {
-     "description": "A water source forest in Nagano Prefecture."
+     "description": "The forest where Japan's longest river, the Chikuma-Shinano, begins.",
+     "name": "Chikuma River Source Forest"
     },
     "ja": {
-     "description": "長野県にある水源の森。"
+     "description": "日本一長い川、千曲川（信濃川）の源流の森。"
     }
    }
   },
@@ -1253,22 +1299,23 @@
    "address": "長野県長野市",
    "lat": 36.64867,
    "lng": 138.19469,
-   "description": "位於長野縣的水源森林。",
+   "description": "奧裾花自然園有本州最大規模的水芭蕉群落。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的水源森林。"
+     "description": "奧裾花自然園有本州最大規模的水芭蕉群落。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水源森林。"
+     "description": "奥裾花自然园有本州最大规模的水芭蕉群落。"
     },
     "en": {
-     "description": "A water source forest in Nagano Prefecture."
+     "description": "Oku-Susobana has Honshu's largest colony of white skunk cabbage.",
+     "name": "Oku-Susobana"
     },
     "ja": {
-     "description": "長野県にある水源の森。"
+     "description": "奥裾花自然園のミズバショウは本州最大規模の群落。"
     }
    }
   },
@@ -1279,22 +1326,23 @@
    "address": "岐阜県山県市",
    "lat": 35.50611,
    "lng": 136.78136,
-   "description": "位於岐阜縣的水源森林。",
+   "description": "伊自良湖畔的森林，冬季可釣公魚。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的水源森林。"
+     "description": "伊自良湖畔的森林，冬季可釣公魚。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的水源森林。"
+     "description": "伊自良湖畔的森林，冬季可钓公鱼。"
     },
     "en": {
-     "description": "A water source forest in Gifu Prefecture."
+     "description": "Woods by Lake Ijira, known for winter smelt fishing.",
+     "name": "Seishonen-no-mori (Youth Forest)"
     },
     "ja": {
-     "description": "岐阜県にある水源の森。"
+     "description": "ワカサギ釣りで知られる伊自良湖のほとりの森。"
     }
    }
   },
@@ -1305,22 +1353,23 @@
    "address": "岐阜県下呂市",
    "lat": 35.928329,
    "lng": 137.137786,
-   "description": "位於岐阜縣的水源森林。",
+   "description": "馬瀨川流域的森林，以香魚聞名，亦供水給名古屋。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的水源森林。"
+     "description": "馬瀨川流域的森林，以香魚聞名，亦供水給名古屋。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的水源森林。"
+     "description": "马濑川流域的森林，以香鱼闻名，亦供水给名古屋。"
     },
     "en": {
-     "description": "A water source forest in Gifu Prefecture."
+     "description": "Woods of the Maze River, famed for sweetfish, that also supply Nagoya.",
+     "name": "Maze Kuroishi National Forest"
     },
     "ja": {
-     "description": "岐阜県にある水源の森。"
+     "description": "アユで知られる馬瀬川の森。岩屋ダムを通して名古屋へも水を送る。"
     }
    }
   },
@@ -1331,22 +1380,23 @@
    "address": "岐阜県郡上市",
    "lat": 35.74856,
    "lng": 136.96433,
-   "description": "位於岐阜縣的水源森林。",
+   "description": "長良川流域的柳杉與扁柏人工林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的水源森林。"
+     "description": "長良川流域的柳杉與扁柏人工林。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的水源森林。"
+     "description": "长良川流域的柳杉与扁柏人工林。"
     },
     "en": {
-     "description": "A water source forest in Gifu Prefecture."
+     "description": "Cedar and cypress plantations that supply Gujo Hachiman's waters.",
+     "name": "Mt. Oasagara"
     },
     "ja": {
-     "description": "岐阜県にある水源の森。"
+     "description": "長良川流域のスギとヒノキの森。八幡町の水を支える。"
     }
    }
   },
@@ -1357,22 +1407,23 @@
    "address": "静岡県富士宮市",
    "lat": 35.22211,
    "lng": 138.62161,
-   "description": "位於靜岡縣的水源森林。",
+   "description": "富士山西側的森林，附近田貫湖以鑽石富士聞名。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的水源森林。"
+     "description": "富士山西側的森林，附近田貫湖以鑽石富士聞名。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的水源森林。"
+     "description": "富士山西侧的森林，附近田贯湖以钻石富士闻名。"
     },
     "en": {
-     "description": "A water source forest in Shizuoka Prefecture."
+     "description": "Woods facing Mt. Fuji, near Lake Tanuki and its Diamond Fuji sunrise.",
+     "name": "Tenshi Forest"
     },
     "ja": {
-     "description": "静岡県にある水源の森。"
+     "description": "富士山を望む天子山地の森。近くの田貫湖はダイヤモンド富士で知られる。"
     }
    }
   },
@@ -1383,22 +1434,23 @@
    "address": "静岡県賀茂郡河津町",
    "lat": 34.757,
    "lng": 138.98761,
-   "description": "位於靜岡縣的水源森林。",
+   "description": "保留天然山毛櫸林的伊豆水源，孕育山葵田。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的水源森林。"
+     "description": "保留天然山毛櫸林的伊豆水源，孕育山葵田。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的水源森林。"
+     "description": "保留天然山毛榉林的伊豆水源，孕育山葵田。"
     },
     "en": {
-     "description": "A water source forest in Shizuoka Prefecture."
+     "description": "Natural beech forest at the source of Izu's rivers and wasabi fields.",
+     "name": "Amagi Water-Source Forest"
     },
     "ja": {
-     "description": "静岡県にある水源の森。"
+     "description": "天然のブナ林が残る伊豆の水源。わさびを育てる。"
     }
    }
   },
@@ -1409,22 +1461,23 @@
    "address": "静岡県田方郡函南町",
    "lat": 35.08894,
    "lng": 138.95339,
-   "description": "位於靜岡縣的水源森林。",
+   "description": "自藩政時期禁伐至今，巨木林立。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的水源森林。"
+     "description": "自藩政時期禁伐至今，巨木林立。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的水源森林。"
+     "description": "自藩政时期禁伐至今，巨木林立。"
     },
     "en": {
-     "description": "A water source forest in Shizuoka Prefecture."
+     "description": "Protected from felling since feudal days, it is full of giant trees.",
+     "name": "Kannami Virgin Forest"
     },
     "ja": {
-     "description": "静岡県にある水源の森。"
+     "description": "藩政時代から伐採が禁じられ、カシやヒメシャラの大木が立つ。"
     }
    }
   },
@@ -1435,22 +1488,23 @@
    "address": "愛知県北設楽郡設楽町",
    "lat": 35.0972,
    "lng": 137.5714,
-   "description": "位於愛知縣的水源森林。",
+   "description": "又稱「閃亮之森」，東海自然步道穿過。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的水源森林。"
+     "description": "又稱「閃亮之森」，東海自然步道穿過。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的水源森林。"
+     "description": "又称「闪亮之森」，东海自然步道穿过。"
     },
     "en": {
-     "description": "A water source forest in Aichi Prefecture."
+     "description": "Known as Kirara-no-mori, crossed by the Tokai Nature Trail.",
+     "name": "Dando Uradani Virgin Forest"
     },
     "ja": {
-     "description": "愛知県にある水源の森。"
+     "description": "「きららの森」と呼ばれ、東海自然歩道が通る。"
     }
    }
   },
@@ -1461,22 +1515,23 @@
    "address": "愛知県新城市",
    "lat": 34.994639,
    "lng": 137.626453,
-   "description": "位於愛知縣的水源森林。",
+   "description": "位於新城市、供縣民休憩的森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E7%9C%8C%E6%B0%91%E3%81%AE%E6%A3%AE",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的水源森林。"
+     "description": "位於新城市、供縣民休憩的森林。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的水源森林。"
+     "description": "位于新城市、供县民休憩的森林。"
     },
     "en": {
-     "description": "A water source forest in Aichi Prefecture."
+     "description": "A recreation forest for the people of Aichi in Shinshiro.",
+     "name": "Aichi Prefectural Forest"
     },
     "ja": {
-     "description": "愛知県にある水源の森。"
+     "description": "新城市にある県民の憩いの森。"
     }
    }
   },
@@ -1487,22 +1542,23 @@
    "address": "三重県伊賀市",
    "lat": 34.74986,
    "lng": 136.14228,
-   "description": "位於三重縣的水源森林。",
+   "description": "伊賀的里山，山頂可眺望田園。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的水源森林。"
+     "description": "伊賀的里山，山頂可眺望田園。"
     },
     "zh-Hans": {
-     "description": "位于三重县的水源森林。"
+     "description": "伊贺的里山，山顶可眺望田园。"
     },
     "en": {
-     "description": "A water source forest in Mie Prefecture."
+     "description": "A hill forest in Iga with farm country spread below its summit.",
+     "name": "Mt. Saikyo"
     },
     "ja": {
-     "description": "三重県にある水源の森。"
+     "description": "伊賀市の里山。山頂から田園の風景が広がる。"
     }
    }
   },
@@ -1513,22 +1569,23 @@
    "address": "滋賀県大津市",
    "lat": 35.066667,
    "lng": 135.838333,
-   "description": "位於滋賀縣的水源森林。",
+   "description": "環繞世界遺產延曆寺的森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%94%E5%8F%A1%E5%B1%B1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的水源森林。"
+     "description": "環繞世界遺產延曆寺的森林。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的水源森林。"
+     "description": "环绕世界遗产延历寺的森林。"
     },
     "en": {
-     "description": "A water source forest in Shiga Prefecture."
+     "description": "The mountain forest around Enryaku-ji, a World Heritage temple.",
+     "name": "Mt. Hiei"
     },
     "ja": {
-     "description": "滋賀県にある水源の森。"
+     "description": "世界遺産・延暦寺を包む山の森。"
     }
    }
   },
@@ -1539,22 +1596,23 @@
    "address": "滋賀県伊香郡西浅井町",
    "lat": 35.55698,
    "lng": 136.12676,
-   "description": "位於滋賀縣的水源森林。",
+   "description": "擁有滋賀縣內最大濕原的水源林，面積約5.6公頃。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%96%80%E6%B0%B4%E6%BA%90%E3%81%AE%E6%A3%AE",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的水源森林。"
+     "description": "擁有滋賀縣內最大濕原的水源林，面積約5.6公頃。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的水源森林。"
+     "description": "拥有滋贺县内最大湿原的水源林，面积约5.6公顷。"
     },
     "en": {
-     "description": "A water source forest in Shiga Prefecture."
+     "description": "A water-source forest around a marsh in northern Shiga.",
+     "name": "Yamakado Water-Source Forest (Kami-no-sho Forest)"
     },
     "ja": {
-     "description": "滋賀県にある水源の森。"
+     "description": "滋賀県内で最大、約5.6haの湿原を抱く水源の森。"
     }
    }
   },
@@ -1565,22 +1623,23 @@
    "address": "京都府舞鶴市",
    "lat": 35.47475,
    "lng": 135.38597,
-   "description": "位於京都府的水源森林。",
+   "description": "曾為舊海軍水道水源的舞鶴森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的水源森林。"
+     "description": "曾為舊海軍水道水源的舞鶴森林。"
     },
     "zh-Hans": {
-     "description": "位于京都府的水源森林。"
+     "description": "曾为旧海军水道水源的舞鹤森林。"
     },
     "en": {
-     "description": "A water source forest in Kyoto Prefecture."
+     "description": "The Maizuru forest that once supplied the navy's waterworks.",
+     "name": "Yohoro Water-Source Forest"
     },
     "ja": {
-     "description": "京都府にある水源の森。"
+     "description": "旧海軍の水道の水源となった舞鶴の森。"
     }
    }
   },
@@ -1591,22 +1650,23 @@
    "address": "京都府京都市",
    "lat": 35.01161,
    "lng": 135.76811,
-   "description": "位於京都府的水源森林。",
+   "description": "京都市右京區灰屋川支流上的森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的水源森林。"
+     "description": "京都市右京區灰屋川支流上的森林。"
     },
     "zh-Hans": {
-     "description": "位于京都府的水源森林。"
+     "description": "京都市右京区灰屋川支流上的森林。"
     },
     "en": {
-     "description": "A water source forest in Kyoto Prefecture."
+     "description": "Woods on a side stream of the Haiya River in northern Kyoto.",
+     "name": "Takejidani"
     },
     "ja": {
-     "description": "京都府にある水源の森。"
+     "description": "京都市右京区、灰屋川の支流にある森。"
     }
    }
   },
@@ -1617,22 +1677,23 @@
    "address": "京都府京都市",
    "lat": 35.1167,
    "lng": 135.765,
-   "description": "位於京都府的水源森林。",
+   "description": "牛若丸傳說與水神貴船神社所在的山林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9E%8D%E9%A6%AC%E5%B1%B1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的水源森林。"
+     "description": "牛若丸傳說與水神貴船神社所在的山林。"
     },
     "zh-Hans": {
-     "description": "位于京都府的水源森林。"
+     "description": "牛若丸传说与水神贵船神社所在的山林。"
     },
     "en": {
-     "description": "A water source forest in Kyoto Prefecture."
+     "description": "Woods of Kurama Temple and Kifune Shrine, dedicated to the god of water.",
+     "name": "Mt. Kurama and Mt. Kibune"
     },
     "ja": {
-     "description": "京都府にある水源の森。"
+     "description": "牛若丸の伝説が残る鞍馬寺と、水の神・貴船神社の森。"
     }
    }
   },
@@ -1643,22 +1704,23 @@
    "address": "大阪府高槻市",
    "lat": 34.909513,
    "lng": 135.623579,
-   "description": "位於大阪府的水源森林。",
+   "description": "供水給約1萬戶的森林，古老的昔蜻蜓棲息。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的水源森林。"
+     "description": "供水給約1萬戶的森林，古老的昔蜻蜓棲息。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的水源森林。"
+     "description": "供水给约1万户的森林，古老的昔蜻蜓栖息。"
     },
     "en": {
-     "description": "A water source forest in Osaka Prefecture."
+     "description": "It supplies about 10,000 homes and shelters a relict dragonfly.",
+     "name": "Kawakubo Water-Source Forest"
     },
     "ja": {
-     "description": "大阪府にある水源の森。"
+     "description": "約1万世帯の水道を支える森。ムカシトンボがすむ。"
     }
    }
   },
@@ -1669,22 +1731,23 @@
    "address": "大阪府泉南郡熊取町",
    "lat": 34.4014,
    "lng": 135.3558,
-   "description": "位於大阪府的水源森林。",
+   "description": "九成為天然林，自山上可眺望關西機場。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的水源森林。"
+     "description": "九成為天然林，自山上可眺望關西機場。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的水源森林。"
+     "description": "九成为天然林，自山上可眺望关西机场。"
     },
     "en": {
-     "description": "A water source forest in Osaka Prefecture."
+     "description": "Mostly natural forest, with views of Kansai Airport.",
+     "name": "Okuyama Ameyama Nature Park"
     },
     "ja": {
-     "description": "大阪府にある水源の森。"
+     "description": "9割が天然林。永楽ダムの桜と、関西空港を望む眺めがよい。"
     }
    }
   },
@@ -1695,22 +1758,23 @@
    "address": "兵庫県宍粟市",
    "lat": 35.00439,
    "lng": 134.54939,
-   "description": "位於兵庫縣的水源森林。",
+   "description": "天然林環繞的音水溪谷，設有步道。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的水源森林。"
+     "description": "天然林環繞的音水溪谷，設有步道。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的水源森林。"
+     "description": "天然林环绕的音水溪谷，设有步道。"
     },
     "en": {
-     "description": "A water source forest in Hyogo Prefecture."
+     "description": "Natural forest around Onzui Gorge, with a walking path.",
+     "name": "Onzui Water-Source Forest"
     },
     "ja": {
-     "description": "兵庫県にある水源の森。"
+     "description": "天然林に包まれた音水渓谷に遊歩道が通る。"
     }
    }
   },
@@ -1721,22 +1785,23 @@
    "address": "奈良県宇陀市室生区",
    "lat": 34.534545,
    "lng": 136.040403,
-   "description": "位於奈良縣的水源森林。",
+   "description": "明治時期築成的池塘，為森青蛙棲息地。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的水源森林。"
+     "description": "明治時期築成的池塘，為森青蛙棲息地。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的水源森林。"
+     "description": "明治时期筑成的池塘，为森青蛙栖息地。"
     },
     "en": {
-     "description": "A water source forest in Nara Prefecture."
+     "description": "A Meiji-era pond in the woods where forest tree frogs breed.",
+     "name": "Tsurugaike"
     },
     "ja": {
-     "description": "奈良県にある水源の森。"
+     "description": "明治期に築かれた池。モリアオガエルの大生息地。"
     }
    }
   },
@@ -1747,22 +1812,23 @@
    "address": "和歌山県田辺市",
    "lat": 33.72797,
    "lng": 135.37772,
-   "description": "位於和歌山縣的水源森林。",
+   "description": "山毛櫸大樹林立，流傳平維盛焚護摩占卜的傳說。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的水源森林。"
+     "description": "山毛櫸大樹林立，流傳平維盛焚護摩占卜的傳說。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的水源森林。"
+     "description": "山毛榉大树林立，流传平维盛焚护摩占卜的传说。"
     },
     "en": {
-     "description": "A water source forest in Wakayama Prefecture."
+     "description": "Great beeches grow where a Heike lord is said to have burned sacred fires to read his fate.",
+     "name": "Mt. Gomadan Forest"
     },
     "ja": {
-     "description": "和歌山県にある水源の森。"
+     "description": "ブナの大木が立ち、平氏が護摩木を焚いて占ったと伝わる。"
     }
    }
   },
@@ -1773,22 +1839,23 @@
    "address": "鳥取県八頭郡智頭町",
    "lat": 35.276148,
    "lng": 134.313257,
-   "description": "位於鳥取縣的水源森林。",
+   "description": "智頭町蘆津溪谷的森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E6%B4%A5%E6%B8%93%E8%B0%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的水源森林。"
+     "description": "智頭町蘆津溪谷的森林。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的水源森林。"
+     "description": "智头町芦津溪谷的森林。"
     },
     "en": {
-     "description": "A water source forest in Tottori Prefecture."
+     "description": "The forest of Ashizu Gorge in Chizu.",
+     "name": "Ashizu Water-Source Forest"
     },
     "ja": {
-     "description": "鳥取県にある水源の森。"
+     "description": "芦津渓谷に広がる智頭の森。"
     }
    }
   },
@@ -1799,22 +1866,23 @@
    "address": "鳥取県日野郡日南町",
    "lat": 35.16325,
    "lng": 133.30619,
-   "description": "位於鳥取縣的水源森林。",
+   "description": "昔日供製鐵用水，今灌溉農田。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的水源森林。"
+     "description": "昔日供製鐵用水，今灌溉農田。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的水源森林。"
+     "description": "昔日供制铁用水，今灌溉农田。"
     },
     "en": {
-     "description": "A water source forest in Tottori Prefecture."
+     "description": "Its water once served iron smelting and now feeds farms.",
+     "name": "Mt. Idetachi"
     },
     "ja": {
-     "description": "鳥取県にある水源の森。"
+     "description": "水はかつてたたら製鉄に使われ、今は農地を潤す。"
     }
    }
   },
@@ -1825,22 +1893,23 @@
    "address": "島根県仁多郡奥出雲町",
    "lat": 35.19733,
    "lng": 133.00231,
-   "description": "位於島根縣的水源森林。",
+   "description": "《出雲國風土記》所載、玉造之神居住的山。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的水源森林。"
+     "description": "《出雲國風土記》所載、玉造之神居住的山。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的水源森林。"
+     "description": "《出云国风土记》所载、玉造之神居住的山。"
     },
     "en": {
-     "description": "A water source forest in Shimane Prefecture."
+     "description": "A sacred mountain named in the ancient Izumo chronicle.",
+     "name": "Mt. Tamamine"
     },
     "ja": {
-     "description": "島根県にある水源の森。"
+     "description": "『出雲国風土記』に登場する信仰の山。"
     }
    }
   },
@@ -1851,22 +1920,23 @@
    "address": "島根県仁多郡奥出雲町",
    "lat": 35.116014,
    "lng": 133.111283,
-   "description": "位於島根縣的水源森林。",
+   "description": "八岐大蛇傳說的舞台，以柳杉與扁柏為主。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的水源森林。"
+     "description": "八岐大蛇傳說的舞台，以柳杉與扁柏為主。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的水源森林。"
+     "description": "八岐大蛇传说的舞台，以柳杉与扁柏为主。"
     },
     "en": {
-     "description": "A water source forest in Shimane Prefecture."
+     "description": "Woods in the land of the eight-headed serpent legend.",
+     "name": "Yakawa"
     },
     "ja": {
-     "description": "島根県にある水源の森。"
+     "description": "八岐大蛇伝説の舞台とされる地の森。"
     }
    }
   },
@@ -1877,22 +1947,23 @@
    "address": "岡山県苫田郡鏡野町",
    "lat": 35.09181,
    "lng": 133.93303,
-   "description": "位於岡山縣的水源森林。",
+   "description": "山毛櫸天然林中，春有野花、秋有紅葉。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的水源森林。"
+     "description": "山毛櫸天然林中，春有野花、秋有紅葉。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的水源森林。"
+     "description": "山毛榉天然林中，春有野花、秋有红叶。"
     },
     "en": {
-     "description": "A water source forest in Okayama Prefecture."
+     "description": "Natural beech forest with spring wildflowers and autumn colour.",
+     "name": "Okayama Prefectural Forest Park"
     },
     "ja": {
-     "description": "岡山県にある水源の森。"
+     "description": "ブナの天然林に、春の山野草と秋の紅葉が映える。"
     }
    }
   },
@@ -1903,22 +1974,23 @@
    "address": "岡山県真庭郡新庄村",
    "lat": 35.235683,
    "lng": 133.514694,
-   "description": "位於岡山縣的水源森林。",
+   "description": "標高1218公尺，山毛櫸林廣布。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E7%84%A1%E5%B1%B1_%28%E9%B3%A5%E5%8F%96%E7%9C%8C%E3%83%BB%E5%B2%A1%E5%B1%B1%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的水源森林。"
+     "description": "標高1218公尺，山毛櫸林廣布。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的水源森林。"
+     "description": "标高1218公尺，山毛榉林广布。"
     },
     "en": {
-     "description": "A water source forest in Okayama Prefecture."
+     "description": "Beech forest on a 1,218 m mountain in Okayama.",
+     "name": "Kenashi-yama Forest"
     },
     "ja": {
-     "description": "岡山県にある水源の森。"
+     "description": "標高1218mの山に広がるブナの森。"
     }
    }
   },
@@ -1929,22 +2001,23 @@
    "address": "広島県廿日市市",
    "lat": 34.34822,
    "lng": 132.33158,
-   "description": "位於廣島縣的水源森林。",
+   "description": "太田川源頭，山毛櫸林與蓮華杜鵑聞名。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的水源森林。"
+     "description": "太田川源頭，山毛櫸林與蓮華杜鵑聞名。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的水源森林。"
+     "description": "太田川源头，山毛榉林与莲华杜鹃闻名。"
     },
     "en": {
-     "description": "A water source forest in Hiroshima Prefecture."
+     "description": "The source of the Ota River, with beech woods and azaleas.",
+     "name": "Kanmuriyama Forest"
     },
     "ja": {
-     "description": "広島県にある水源の森。"
+     "description": "太田川の源流。ブナ林とレンゲツツジで知られる。"
     }
    }
   },
@@ -1955,22 +2028,23 @@
    "address": "広島県庄原市",
    "lat": 34.85775,
    "lng": 133.01728,
-   "description": "位於廣島縣的水源森林。",
+   "description": "山毛櫸純林為天然紀念物，相傳為伊邪那美之陵。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的水源森林。"
+     "description": "山毛櫸純林為天然紀念物，相傳為伊邪那美之陵。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的水源森林。"
+     "description": "山毛榉纯林为天然纪念物，相传为伊邪那美之陵。"
     },
     "en": {
-     "description": "A water source forest in Hiroshima Prefecture."
+     "description": "Its beeches are a Natural Monument; legend calls it the tomb of the goddess Izanami.",
+     "name": "Mt. Hiba Natural Beech Forest"
     },
     "ja": {
-     "description": "広島県にある水源の森。"
+     "description": "ブナ林は国の天然記念物。イザナミの御陵と伝わる山。"
     }
    }
   },
@@ -1981,22 +2055,23 @@
    "address": "山口県玖珂郡錦町",
    "lat": 34.26431,
    "lng": 131.95986,
-   "description": "位於山口縣的水源森林。",
+   "description": "舊長州藩御用林，木谷峽新綠與紅葉優美。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的水源森林。"
+     "description": "舊長州藩御用林，木谷峽新綠與紅葉優美。"
     },
     "zh-Hans": {
-     "description": "位于山口县的水源森林。"
+     "description": "旧长州藩御用林，木谷峡新绿与红叶优美。"
     },
     "en": {
-     "description": "A water source forest in Yamaguchi Prefecture."
+     "description": "Once the Choshu lords' own forest, with the colours of Kitani Gorge.",
+     "name": "Mt. Kitani"
     },
     "ja": {
-     "description": "山口県にある水源の森。"
+     "description": "旧長州藩の御立山。木谷峡の新緑と紅葉が美しい。"
     }
    }
   },
@@ -2007,22 +2082,23 @@
    "address": "山口県阿武郡阿東町",
    "lat": 34.42353,
    "lng": 131.39988,
-   "description": "位於山口縣的水源森林。",
+   "description": "標高989公尺的山林，設有露營場與滑雪場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%AD%A6%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的水源森林。"
+     "description": "標高989公尺的山林，設有露營場與滑雪場。"
     },
     "zh-Hans": {
-     "description": "位于山口县的水源森林。"
+     "description": "标高989公尺的山林，设有露营场与滑雪场。"
     },
     "en": {
-     "description": "A water source forest in Yamaguchi Prefecture."
+     "description": "Woods on a 989 m mountain with camping and skiing.",
+     "name": "Mt. Tokusagamine"
     },
     "ja": {
-     "description": "山口県にある水源の森。"
+     "description": "標高989mの山の森。キャンプやスキーが楽しめる。"
     }
    }
   },
@@ -2033,22 +2109,23 @@
    "address": "徳島県三好市",
    "lat": 34.026028,
    "lng": 133.807167,
-   "description": "位於德島縣的水源森林。",
+   "description": "四國第二高峰的四國白檜林，為祖谷川源頭。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的水源森林。"
+     "description": "四國第二高峰的四國白檜林，為祖谷川源頭。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的水源森林。"
+     "description": "四国第二高峰的四国白桧林，为祖谷川源头。"
     },
     "en": {
-     "description": "A water source forest in Tokushima Prefecture."
+     "description": "Shikoku fir woods on the island's second-highest mountain.",
+     "name": "Mt. Tsurugi"
     },
     "ja": {
-     "description": "徳島県にある水源の森。"
+     "description": "シコクシラベが茂る四国第二の高峰。祖谷川の源流。"
     }
    }
   },
@@ -2059,22 +2136,23 @@
    "address": "徳島県海部郡海南町",
    "lat": 33.60206,
    "lng": 134.35186,
-   "description": "位於德島縣的水源森林。",
+   "description": "德島縣山間的水源林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的水源森林。"
+     "description": "德島縣山間的水源林。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的水源森林。"
+     "description": "德岛县山间的水源林。"
     },
     "en": {
-     "description": "A water source forest in Tokushima Prefecture."
+     "description": "A water-source forest in the hills of Tokushima.",
+     "name": "Mt. Todoro"
     },
     "ja": {
-     "description": "徳島県にある水源の森。"
+     "description": "徳島県の山あいにある水源の森。"
     }
    }
   },
@@ -2085,22 +2163,23 @@
    "address": "香川県高松市",
    "lat": 34.34281,
    "lng": 134.04661,
-   "description": "位於香川縣的水源森林。",
+   "description": "保留百年以上天然林，為內場水庫水源。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的水源森林。"
+     "description": "保留百年以上天然林，為內場水庫水源。"
     },
     "zh-Hans": {
-     "description": "位于香川县的水源森林。"
+     "description": "保留百年以上天然林，为内场水库水源。"
     },
     "en": {
-     "description": "A water source forest in Kagawa Prefecture."
+     "description": "Forest over a century old that feeds Naiba Dam.",
+     "name": "Mt. Otaki"
     },
     "ja": {
-     "description": "香川県にある水源の森。"
+     "description": "樹齢100年を超す天然林が残り、内場ダムの水を育む。"
     }
    }
   },
@@ -2111,22 +2190,23 @@
    "address": "香川県綾歌郡綾上町",
    "lat": 34.33598,
    "lng": 133.86739,
-   "description": "位於香川縣的水源森林。",
+   "description": "奇岩綿延4公里的溪谷森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的水源森林。"
+     "description": "奇岩綿延4公里的溪谷森林。"
     },
     "zh-Hans": {
-     "description": "位于香川县的水源森林。"
+     "description": "奇岩绵延4公里的溪谷森林。"
     },
     "en": {
-     "description": "A water source forest in Kagawa Prefecture."
+     "description": "A gorge forest with 4 km of odd-shaped rocks.",
+     "name": "Kashiwabara Gorge"
     },
     "ja": {
-     "description": "香川県にある水源の森。"
+     "description": "4kmにわたって奇岩が続く渓谷の森。"
     }
    }
   },
@@ -2137,22 +2217,23 @@
    "address": "愛媛県今治市",
    "lat": 34.06617,
    "lng": 132.99778,
-   "description": "位於愛媛縣的水源森林。",
+   "description": "今治的水源，蒼社川上游與鈍川溪谷。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的水源森林。"
+     "description": "今治的水源，蒼社川上游與鈍川溪谷。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的水源森林。"
+     "description": "今治的水源，苍社川上游与钝川溪谷。"
     },
     "en": {
-     "description": "A water source forest in Ehime Prefecture."
+     "description": "Woods of the Soja River and Nibukawa Gorge that supply Imabari.",
+     "name": "Imabari-Ochi Water-Source Forest"
     },
     "ja": {
-     "description": "愛媛県にある水源の森。"
+     "description": "今治の水を育む蒼社川と鈍川渓谷の森。"
     }
    }
   },
@@ -2163,22 +2244,23 @@
    "address": "愛媛県上浮穴郡面河村",
    "lat": 33.69036,
    "lng": 133.03486,
-   "description": "位於愛媛縣的水源森林。",
+   "description": "石鎚山腳下、仁淀川源頭的溪谷森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的水源森林。"
+     "description": "石鎚山腳下、仁淀川源頭的溪谷森林。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的水源森林。"
+     "description": "石锤山脚下、仁淀川源头的溪谷森林。"
     },
     "en": {
-     "description": "A water source forest in Ehime Prefecture."
+     "description": "The forest around Omogo Gorge below Mt. Ishizuchi.",
+     "name": "Omogo Water-Source Forest"
     },
     "ja": {
-     "description": "愛媛県にある水源の森。"
+     "description": "石鎚山のふもと、面河渓を包む森。"
     }
    }
   },
@@ -2189,22 +2271,23 @@
    "address": "愛媛県宇和島市",
    "lat": 33.22331,
    "lng": 132.56056,
-   "description": "位於愛媛縣的水源森林。",
+   "description": "滑床溪谷的森林，以雪輪瀑布聞名。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的水源森林。"
+     "description": "滑床溪谷的森林，以雪輪瀑布聞名。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的水源森林。"
+     "description": "滑床溪谷的森林，以雪轮瀑布闻名。"
     },
     "en": {
-     "description": "A water source forest in Ehime Prefecture."
+     "description": "The forest of Nametoko Gorge, known for the Yukiwa Falls.",
+     "name": "Nametoko Water-Source Forest"
     },
     "ja": {
-     "description": "愛媛県にある水源の森。"
+     "description": "雪輪の滝で知られる滑床渓谷を包む森。"
     }
    }
   },
@@ -2215,22 +2298,23 @@
    "address": "高知県吾川郡いの町",
    "lat": 33.54869,
    "lng": 133.42778,
-   "description": "位於高知縣的水源森林。",
+   "description": "瓶森山麓，吉野川最初一滴的源頭。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的水源森林。"
+     "description": "瓶森山麓，吉野川最初一滴的源頭。"
     },
     "zh-Hans": {
-     "description": "位于高知县的水源森林。"
+     "description": "瓶森山麓，吉野川最初一滴的源头。"
     },
     "en": {
-     "description": "A water source forest in Kochi Prefecture."
+     "description": "Woods below Mt. Kamegamori where the Yoshino River begins.",
+     "name": "Yoshino River Source Forest"
     },
     "ja": {
-     "description": "高知県にある水源の森。"
+     "description": "瓶ヶ森のふもと、吉野川の源流の森。"
     }
    }
   },
@@ -2241,22 +2325,23 @@
    "address": "高知県高岡郡津野町",
    "lat": 33.44658,
    "lng": 133.19931,
-   "description": "位於高知縣的水源森林。",
+   "description": "四萬十川的源頭森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的水源森林。"
+     "description": "四萬十川的源頭森林。"
     },
     "zh-Hans": {
-     "description": "位于高知县的水源森林。"
+     "description": "四万十川的源头森林。"
     },
     "en": {
-     "description": "A water source forest in Kochi Prefecture."
+     "description": "The forest where the Shimanto River begins.",
+     "name": "Shimanto River Source Forest"
     },
     "ja": {
-     "description": "高知県にある水源の森。"
+     "description": "四万十川の源流の森。"
     }
    }
   },
@@ -2267,22 +2352,23 @@
    "address": "福岡県うきは市",
    "lat": 33.34744,
    "lng": 130.75503,
-   "description": "位於福岡縣的水源森林。",
+   "description": "耳納山地東端、巨瀨川畔有清水湧泉的森林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的水源森林。"
+     "description": "耳納山地東端、巨瀨川畔有清水湧泉的森林。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的水源森林。"
+     "description": "耳纳山地东端、巨濑川畔有清水涌泉的森林。"
     },
     "en": {
-     "description": "A water source forest in Fukuoka Prefecture."
+     "description": "A waterfall forest at the east end of the Mino hills.",
+     "name": "Taki-no-aru Water-Source Forest"
     },
     "ja": {
-     "description": "福岡県にある水源の森。"
+     "description": "耳納山地の東の端、巨瀬川の源流にある滝の森。"
     }
    }
   },
@@ -2293,22 +2379,23 @@
    "address": "福岡県直方市",
    "lat": 33.74414,
    "lng": 130.72967,
-   "description": "位於福岡縣的水源森林。",
+   "description": "福智山與福地川的水源林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的水源森林。"
+     "description": "福智山與福地川的水源林。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的水源森林。"
+     "description": "福智山与福地川的水源林。"
     },
     "en": {
-     "description": "A water source forest in Fukuoka Prefecture."
+     "description": "Woods on Mt. Fukuchi that feed the Fukuchi River.",
+     "name": "Mt. Fukuchi Water-Source Forest"
     },
     "ja": {
-     "description": "福岡県にある水源の森。"
+     "description": "福智山のふもと、福地川の水を育む森。"
     }
    }
   },
@@ -2319,22 +2406,23 @@
    "address": "佐賀県西松浦郡西有田町",
    "lat": 33.2127,
    "lng": 129.8583,
-   "description": "位於佐賀縣的水源森林。",
+   "description": "流傳源為朝降伏大蛇傳說的山，龍門峽溪谷優美。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的水源森林。"
+     "description": "流傳源為朝降伏大蛇傳說的山，龍門峽溪谷優美。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的水源森林。"
+     "description": "流传源为朝降伏大蛇传说的山，龙门峡溪谷优美。"
     },
     "en": {
-     "description": "A water source forest in Saga Prefecture."
+     "description": "Woods of Mt. Kurokami, where legend says an archer slew a great serpent.",
+     "name": "Ryumon-Kurokami Water-Source Forest"
     },
     "ja": {
-     "description": "佐賀県にある水源の森。"
+     "description": "源為朝の大蛇退治の伝説が残る黒髪山と龍門峡の森。"
     }
    }
   },
@@ -2345,22 +2433,23 @@
    "address": "佐賀県藤津郡太良町",
    "lat": 33.007711,
    "lng": 130.123232,
-   "description": "位於佐賀縣的水源森林。",
+   "description": "多良岳山麓、流入有明海諸河的源頭。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的水源森林。"
+     "description": "多良岳山麓、流入有明海諸河的源頭。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的水源森林。"
+     "description": "多良岳山麓、流入有明海诸河的源头。"
     },
     "en": {
-     "description": "A water source forest in Saga Prefecture."
+     "description": "Woods on Mt. Tara at the head of rivers that reach the Ariake Sea.",
+     "name": "Mt. Tara Water-Source Forest"
     },
     "ja": {
-     "description": "佐賀県にある水源の森。"
+     "description": "多良岳のふもと、有明海へ注ぐ川の源流の森。"
     }
    }
   },
@@ -2371,22 +2460,23 @@
    "address": "長崎県諫早市",
    "lat": 32.896947,
    "lng": 130.143812,
-   "description": "位於長崎縣的水源森林。",
+   "description": "日本睡鼠棲息的森林，有轟溪谷瀑布群。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E5%B7%9D_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的水源森林。"
+     "description": "日本睡鼠棲息的森林，有轟溪谷瀑布群。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的水源森林。"
+     "description": "日本睡鼠栖息的森林，有轰溪谷瀑布群。"
     },
     "en": {
-     "description": "A water source forest in Nagasaki Prefecture."
+     "description": "A forest home of the Japanese dormouse, around Todoroki Falls.",
+     "name": "Todoroki Forest"
     },
     "ja": {
-     "description": "長崎県にある水源の森。"
+     "description": "ニホンヤマネがすむ、轟の滝の森。"
     }
    }
   },
@@ -2397,22 +2487,23 @@
    "address": "長崎県対馬市",
    "lat": 34.20278,
    "lng": 129.28753,
-   "description": "位於長崎縣的水源森林。",
+   "description": "對馬雞知水庫上游的針葉林。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的水源森林。"
+     "description": "對馬雞知水庫上游的針葉林。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的水源森林。"
+     "description": "对马鸡知水库上游的针叶林。"
     },
     "en": {
-     "description": "A water source forest in Nagasaki Prefecture."
+     "description": "Conifer woods above Keichi Dam on Tsushima.",
+     "name": "Keimei Water-Source Forest"
     },
     "ja": {
-     "description": "長崎県にある水源の森。"
+     "description": "対馬・鶏知ダムの上流に広がる針葉樹の森。"
     }
    }
   },
@@ -2423,22 +2514,23 @@
    "address": "熊本県菊池市",
    "lat": 32.97944,
    "lng": 130.81325,
-   "description": "位於熊本縣的水源森林。",
+   "description": "闊葉林環抱、瀑布連綿的菊池溪谷。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的水源森林。"
+     "description": "闊葉林環抱、瀑布連綿的菊池溪谷。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的水源森林。"
+     "description": "阔叶林环抱、瀑布连绵的菊池溪谷。"
     },
     "en": {
-     "description": "A water source forest in Kumamoto Prefecture."
+     "description": "Broadleaf woods around the falls and pools of Kikuchi Gorge.",
+     "name": "Kikuchi Gorge Water-Source Forest"
     },
     "ja": {
-     "description": "熊本県にある水源の森。"
+     "description": "広葉樹に包まれ、滝と淵が続く菊池渓谷の森。"
     }
    }
   },
@@ -2449,22 +2541,23 @@
    "address": "大分県由布市",
    "lat": 33.18008,
    "lng": 131.42678,
-   "description": "位於大分縣的水源森林。",
+   "description": "九重山系黑岳的原生林，孕育阿蘇野川與名水。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的水源森林。"
+     "description": "九重山系黑岳的原生林，孕育阿蘇野川與名水。"
     },
     "zh-Hans": {
-     "description": "位于大分县的水源森林。"
+     "description": "九重山系黑岳的原生林，孕育阿苏野川与名水。"
     },
     "en": {
-     "description": "A water source forest in Oita Prefecture."
+     "description": "Virgin forest on Mt. Kuro in the Kuju range.",
+     "name": "Mt. Kuro Water-Source Forest"
     },
     "ja": {
-     "description": "大分県にある水源の森。"
+     "description": "くじゅうの黒岳に残る原生林。阿蘇野川の水を育む。"
     }
    }
   },
@@ -2475,22 +2568,23 @@
    "address": "大分県由布市",
    "lat": 33.201389,
    "lng": 131.295278,
-   "description": "位於大分縣的水源森林。",
+   "description": "由布市山下湖周邊的森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的水源森林。"
+     "description": "由布市山下湖周邊的森林。"
     },
     "zh-Hans": {
-     "description": "位于大分县的水源森林。"
+     "description": "由布市山下湖周边的森林。"
     },
     "en": {
-     "description": "A water source forest in Oita Prefecture."
+     "description": "The forest around Lake Yamashita in Yufu.",
+     "name": "Yamashita-ike Water-Source Forest"
     },
     "ja": {
-     "description": "大分県にある水源の森。"
+     "description": "由布市の山下湖を囲む森。"
     }
    }
   },
@@ -2501,23 +2595,23 @@
    "address": "宮崎県東諸県郡綾町",
    "lat": 32.0567,
    "lng": 131.1906,
-   "description": "位於宮崎縣的水源森林。",
+   "description": "日本最大級、約2000公頃的照葉樹林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E3%81%AE%E7%85%A7%E8%91%89%E6%A8%B9%E6%9E%97",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Aya",
-     "description": "A water source forest in Miyazaki Prefecture."
+     "name": "Aya Evergreen Forest",
+     "description": "About 2,000 hectares of evergreen broadleaf forest, among Japan's largest."
     },
     "zh-Hant": {
-     "description": "位於宮崎縣的水源森林。"
+     "description": "日本最大級、約2000公頃的照葉樹林。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的水源森林。"
+     "description": "日本最大级、约2000公顷的照叶树林。"
     },
     "ja": {
-     "description": "宮崎県にある水源の森。"
+     "description": "日本最大級、約2000haの照葉樹林。"
     }
    }
   },
@@ -2528,22 +2622,23 @@
    "address": "宮崎県東臼杵郡東郷町",
    "lat": 32.423009,
    "lng": 131.630396,
-   "description": "位於宮崎縣的水源森林。",
+   "description": "尾鈴山系的柳杉與扁柏林，流向神武天皇傳說之港美美津。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的水源森林。"
+     "description": "尾鈴山系的柳杉與扁柏林，流向神武天皇傳說之港美美津。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的水源森林。"
+     "description": "尾铃山系的柳杉与扁柏林，流向神武天皇传说之港美美津。"
     },
     "en": {
-     "description": "A water source forest in Miyazaki Prefecture."
+     "description": "Woods whose waters flow to Mimitsu, the legendary port of Emperor Jinmu.",
+     "name": "Niwada Water-Source Forest"
     },
     "ja": {
-     "description": "宮崎県にある水源の森。"
+     "description": "スギとヒノキの森。下流に神武天皇の船出が伝わる美々津がある。"
     }
    }
   },
@@ -2554,22 +2649,23 @@
    "address": "鹿児島県大口市",
    "lat": 32.05717,
    "lng": 130.61294,
-   "description": "位於鹿兒島縣的水源森林。",
+   "description": "蚊母樹與米櫧原生林中瀑布散布，有600年的江戶彼岸櫻。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的水源森林。"
+     "description": "蚊母樹與米櫧原生林中瀑布散布，有600年的江戶彼岸櫻。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的水源森林。"
+     "description": "蚊母树与米槠原生林中瀑布散布，有600年的江户彼岸樱。"
     },
     "en": {
-     "description": "A water source forest in Kagoshima Prefecture."
+     "description": "Virgin evergreen forest with waterfalls and a 600-year-old cherry tree.",
+     "name": "Oku-Jusso Forest"
     },
     "ja": {
-     "description": "鹿児島県にある水源の森。"
+     "description": "照葉樹の原生林に滝が点在し、樹齢600年のエドヒガンが立つ。"
     }
    }
   },
@@ -2580,22 +2676,23 @@
    "address": "鹿児島県熊毛郡上尾久町",
    "lat": 30.42549,
    "lng": 130.565584,
-   "description": "位於鹿兒島縣的水源森林。",
+   "description": "屋久杉與照葉樹林廣布，巨岩與瀑布交織。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的水源森林。"
+     "description": "屋久杉與照葉樹林廣布，巨岩與瀑布交織。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的水源森林。"
+     "description": "屋久杉与照叶树林广布，巨岩与瀑布交织。"
     },
     "en": {
-     "description": "A water source forest in Kagoshima Prefecture."
+     "description": "Ancient Yaku cedars, evergreen woods and gorges of granite and falls.",
+     "name": "Mt. Miyanoura Forest"
     },
     "ja": {
-     "description": "鹿児島県にある水源の森。"
+     "description": "屋久杉と照葉樹の森。巨岩と滝の渓谷が続く。"
     }
    }
   },
@@ -2606,22 +2703,23 @@
    "address": "沖縄県国頭郡国頭村",
    "lat": 26.74569,
    "lng": 128.17803,
-   "description": "位於沖繩縣的水源森林。",
+   "description": "經邊野喜水庫供水給沖繩本島，野口啄木鳥棲息。",
    "source_url": "https://j100s.com/suigennomori.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的水源森林。"
+     "description": "經邊野喜水庫供水給沖繩本島，野口啄木鳥棲息。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的水源森林。"
+     "description": "经边野喜水库供水给冲绳本岛，野口啄木鸟栖息。"
     },
     "en": {
-     "description": "A water source forest in Okinawa Prefecture."
+     "description": "It supplies Okinawa's main island and shelters the Okinawa woodpecker.",
+     "name": "Okawa Forest"
     },
     "ja": {
-     "description": "沖縄県にある水源の森。"
+     "description": "辺野喜ダムを通して沖縄本島へ水を送る。ノグチゲラがすむ。"
     }
    }
   }

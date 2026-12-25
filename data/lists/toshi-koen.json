@@ -30,23 +30,23 @@
    "address": "北海道旭川市",
    "lat": 43.776778,
    "lng": 142.359667,
-   "description": "位於北海道的都市公園。",
+   "description": "旭川市最早開設的公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%A3%90%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Tokiwa Park",
-     "description": "An urban park in Hokkaido."
+     "name": "Tokiwa Park (Asahikawa)",
+     "description": "The first public park in Asahikawa."
     },
     "zh-Hant": {
-     "description": "位於北海道的都市公園。"
+     "description": "旭川市最早開設的公園。"
     },
     "zh-Hans": {
-     "description": "位于北海道的都市公园。"
+     "description": "旭川市最早开设的公园。"
     },
     "ja": {
-     "description": "北海道にある都市公園。"
+     "description": "旭川市で最初に開かれた公園。"
     }
    }
   },
@@ -55,24 +55,25 @@
    "name": "北海道子供の国",
    "prefecture": "北海道",
    "address": "北海道砂川市",
-   "lat": 43.49483,
-   "lng": 141.90347,
-   "description": "位於北海道的都市公園。",
+   "lat": 43.521667,
+   "lng": 141.932222,
+   "description": "1974年開設的兒童公園，有約255種樹木與野花。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的都市公園。"
+     "description": "1974年開設的兒童公園，有約255種樹木與野花。"
     },
     "zh-Hans": {
-     "description": "位于北海道的都市公园。"
+     "description": "1974年开设的儿童公园，有约255种树木与野花。"
     },
     "en": {
-     "description": "An urban park in Hokkaido."
+     "description": "A children's park opened in 1974, with some 255 kinds of trees and plants.",
+     "name": "Hokkaido Children's Land"
     },
     "ja": {
-     "description": "北海道にある都市公園。"
+     "description": "1974年に設けられた子どもの公園。約255種の樹木が茂る。"
     }
    }
   },
@@ -83,23 +84,23 @@
    "address": "北海道札幌市中央区",
    "lat": 43.059722,
    "lng": 141.346389,
-   "description": "位於北海道的都市公園。",
+   "description": "貫穿札幌市中心的帶狀公園，雪祭會場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Odori Park",
-     "description": "An urban park in Hokkaido."
+     "description": "A green belt through central Sapporo and home of the Snow Festival."
     },
     "zh-Hant": {
-     "description": "位於北海道的都市公園。"
+     "description": "貫穿札幌市中心的帶狀公園，雪祭會場。"
     },
     "zh-Hans": {
-     "description": "位于北海道的都市公园。"
+     "description": "贯穿札幌市中心的带状公园，雪祭会场。"
     },
     "ja": {
-     "description": "北海道にある都市公園。"
+     "description": "札幌の中心を東西に貫く公園。雪まつりの会場でもある。"
     }
    }
   },
@@ -110,23 +111,23 @@
    "address": "北海道札幌市中央区",
    "lat": 43.047346,
    "lng": 141.354378,
-   "description": "位於北海道的都市公園。",
+   "description": "豐平館、八窗庵與音樂廳Kitara所在的公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nakajima Park",
-     "description": "An urban park in Hokkaido."
+     "description": "A Sapporo park with the Hoheikan mansion, a teahouse and a concert hall."
     },
     "zh-Hant": {
-     "description": "位於北海道的都市公園。"
+     "description": "豐平館、八窗庵與音樂廳Kitara所在的公園。"
     },
     "zh-Hans": {
-     "description": "位于北海道的都市公园。"
+     "description": "丰平馆、八窗庵与音乐厅Kitara所在的公园。"
     },
     "ja": {
-     "description": "北海道にある都市公園。"
+     "description": "豊平館や八窓庵、コンサートホールKitaraがある水辺の公園。"
     }
    }
   },
@@ -137,22 +138,23 @@
    "address": "青森県弘前市",
    "lat": 40.608028,
    "lng": 140.463806,
-   "description": "位於青森縣的都市公園。",
+   "description": "弘前城遺址，以櫻花聞名，江戶時代天守留存。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的都市公園。"
+     "description": "弘前城遺址，以櫻花聞名，江戶時代天守留存。"
     },
     "zh-Hans": {
-     "description": "位于青森县的都市公园。"
+     "description": "弘前城遗址，以樱花闻名，江户时代天守留存。"
     },
     "en": {
-     "description": "An urban park in Aomori Prefecture."
+     "description": "The grounds of Hirosaki Castle, famous for cherry blossoms.",
+     "name": "Oyo Park (Hirosaki Park)"
     },
     "ja": {
-     "description": "青森県にある都市公園。"
+     "description": "桜の名所として名高い弘前城跡。江戸時代の天守が残る。"
     }
    }
   },
@@ -163,23 +165,23 @@
    "address": "青森県青森市",
    "lat": 40.83,
    "lng": 140.779167,
-   "description": "位於青森縣的都市公園。",
+   "description": "青森縣最古老的公園，櫻花與松樹環抱海灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%88%E6%B5%A6%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Gappo Park",
-     "description": "An urban park in Aomori Prefecture."
+     "description": "Aomori's oldest park, with cherry trees and pines beside the sea."
     },
     "zh-Hant": {
-     "description": "位於青森縣的都市公園。"
+     "description": "青森縣最古老的公園，櫻花與松樹環抱海灘。"
     },
     "zh-Hans": {
-     "description": "位于青森县的都市公园。"
+     "description": "青森县最古老的公园，樱花与松树环抱海滩。"
     },
     "ja": {
-     "description": "青森県にある都市公園。"
+     "description": "青森県で最も古い公園。桜と松が海辺に茂る。"
     }
    }
   },
@@ -190,22 +192,23 @@
    "address": "岩手県盛岡市",
    "lat": 39.69995,
    "lng": 141.15011,
-   "description": "位於岩手縣的都市公園。",
+   "description": "盛岡城遺址，由長岡安平設計、1906年開園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%9F%8E",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的都市公園。"
+     "description": "盛岡城遺址，由長岡安平設計、1906年開園。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的都市公园。"
+     "description": "盛冈城遗址，由长冈安平设计、1906年开园。"
     },
     "en": {
-     "description": "An urban park in Iwate Prefecture."
+     "description": "The ruins of Morioka Castle, laid out as a park in 1906.",
+     "name": "Iwate Park (Morioka Castle Site)"
     },
     "ja": {
-     "description": "岩手県にある都市公園。"
+     "description": "盛岡城跡。長岡安平の設計で1906年に開園した。"
     }
    }
   },
@@ -216,22 +219,23 @@
    "address": "岩手県陸前高田市",
    "lat": 39.00714,
    "lng": 141.62692,
-   "description": "位於岩手縣的都市公園。",
+   "description": "東日本大震災後僅存「奇蹟的一本松」，現為復興祈念之地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%AB%98%E7%94%B0%E6%9D%BE%E5%8E%9F",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的都市公園。"
+     "description": "東日本大震災後僅存「奇蹟的一本松」，現為復興祈念之地。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的都市公园。"
+     "description": "东日本大震灾后仅存「奇迹的一本松」，现为复兴祈念之地。"
     },
     "en": {
-     "description": "An urban park in Iwate Prefecture."
+     "description": "The site of a pine shore lost in 2011, where the Miracle Pine stands.",
+     "name": "Takata Matsubara Park"
     },
     "ja": {
-     "description": "岩手県にある都市公園。"
+     "description": "震災で失われた松原の跡。「奇跡の一本松」が立つ。"
     }
    }
   },
@@ -242,22 +246,23 @@
    "address": "宮城県松島町、塩竃町、七ヶ浜町、利府町、鳴瀬町",
    "lat": 38.369278,
    "lng": 141.058,
-   "description": "位於宮城縣的都市公園。",
+   "description": "日本三景松島，有瑞巖寺與圓通院。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6_%28%E6%9D%BE%E5%B3%B6%E7%94%BA%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的都市公園。"
+     "description": "日本三景松島，有瑞巖寺與圓通院。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的都市公园。"
+     "description": "日本三景松岛，有瑞岩寺与圆通院。"
     },
     "en": {
-     "description": "An urban park in Miyagi Prefecture."
+     "description": "The parkland of Matsushima, one of the Three Views of Japan.",
+     "name": "Matsushima Park"
     },
     "ja": {
-     "description": "宮城県にある都市公園。"
+     "description": "日本三景・松島の公園。瑞巌寺や円通院がある。"
     }
    }
   },
@@ -268,23 +273,23 @@
    "address": "宮城県仙台市宮城野区",
    "lat": 38.260611,
    "lng": 140.896972,
-   "description": "位於宮城縣的都市公園。",
+   "description": "仙台藩主伊達綱村植櫻開放，自江戶時代即為賞櫻地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A6%B4%E5%B2%A1%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tsutsujigaoka Park",
-     "description": "An urban park in Miyagi Prefecture."
+     "description": "A cherry-viewing spot since a Date lord opened it to townspeople in the Edo period."
     },
     "zh-Hant": {
-     "description": "位於宮城縣的都市公園。"
+     "description": "仙台藩主伊達綱村植櫻開放，自江戶時代即為賞櫻地。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的都市公园。"
+     "description": "仙台藩主伊达纲村植樱开放，自江户时代即为赏樱地。"
     },
     "ja": {
-     "description": "宮城県にある都市公園。"
+     "description": "仙台藩主・伊達綱村が桜を植えて開放した、江戸時代からの花見の名所。"
     }
    }
   },
@@ -295,22 +300,23 @@
    "address": "秋田県秋田市",
    "lat": 39.723481,
    "lng": 140.123242,
-   "description": "位於秋田縣的都市公園。",
+   "description": "久保田城遺址，護城河蓮花與櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E7%94%B0%E5%9F%8E",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的都市公園。"
+     "description": "久保田城遺址，護城河蓮花與櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的都市公园。"
+     "description": "久保田城遗址，护城河莲花与樱花闻名。"
     },
     "en": {
-     "description": "An urban park in Akita Prefecture."
+     "description": "The former Kubota Castle, a city-designated scenic place in Akita.",
+     "name": "Senshu Park"
     },
     "ja": {
-     "description": "秋田県にある都市公園。"
+     "description": "久保田城の跡。秋田市指定の名勝。"
     }
    }
   },
@@ -321,23 +327,23 @@
    "address": "山形県山形市",
    "lat": 38.255417,
    "lng": 140.328056,
-   "description": "位於山形縣的都市公園。",
+   "description": "山形城遺址，內有重要文化財舊濟生館本館。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E5%9F%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kajō Park",
-     "description": "An urban park in Yamagata Prefecture."
+     "description": "The site of Yamagata Castle, with a rare Meiji-era hospital building."
     },
     "zh-Hant": {
-     "description": "位於山形縣的都市公園。"
+     "description": "山形城遺址，內有重要文化財舊濟生館本館。"
     },
     "zh-Hans": {
-     "description": "位于山形县的都市公园。"
+     "description": "山形城遗址，内有重要文化财旧济生馆本馆。"
     },
     "ja": {
-     "description": "山形県にある都市公園。"
+     "description": "山形城の跡。重要文化財の旧済生館本館がある。"
     }
    }
   },
@@ -348,23 +354,23 @@
    "address": "山形県酒田市",
    "lat": 38.919139,
    "lng": 139.828,
-   "description": "位於山形縣的都市公園。",
+   "description": "日本最古老的木造燈塔所在，亦為賞櫻地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%92%8C%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%85%92%E7%94%B0%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hiyoriyama Park",
-     "description": "An urban park in Yamagata Prefecture."
+     "description": "A cherry-blossom park with what is said to be Japan's oldest wooden lighthouse."
     },
     "zh-Hant": {
-     "description": "位於山形縣的都市公園。"
+     "description": "日本最古老的木造燈塔所在，亦為賞櫻地。"
     },
     "zh-Hans": {
-     "description": "位于山形县的都市公园。"
+     "description": "日本最古老的木造灯塔所在，亦为赏樱地。"
     },
     "ja": {
-     "description": "山形県にある都市公園。"
+     "description": "日本最古とされる木造灯台が立つ、桜の名所。"
     }
    }
   },
@@ -375,22 +381,23 @@
    "address": "福島県須賀川市",
    "lat": 37.291583,
    "lng": 140.381167,
-   "description": "位於福島縣的都市公園。",
+   "description": "日本三大火祭之一「松明明」的會場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BF%A0%E3%83%B6%E4%B8%98%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的都市公園。"
+     "description": "日本三大火祭之一「松明明」的會場。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的都市公园。"
+     "description": "日本三大火祭之一「松明明」的会场。"
     },
     "en": {
-     "description": "An urban park in Fukushima Prefecture."
+     "description": "The setting of the Taimatsu Akashi fire festival.",
+     "name": "Midorigaoka Park"
     },
     "ja": {
-     "description": "福島県にある都市公園。"
+     "description": "日本三大火祭りの一つ「松明あかし」の会場。"
     }
    }
   },
@@ -401,23 +408,23 @@
    "address": "茨城県水戸市",
    "lat": 36.37306,
    "lng": 140.456214,
-   "description": "位於茨城縣的都市公園。",
+   "description": "1842年德川齊昭開闢，日本三名園之一，以梅聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kairaku-en",
-     "description": "An urban park in Ibaraki Prefecture."
+     "description": "One of Japan's Three Great Gardens, famous for plum blossom."
     },
     "zh-Hant": {
-     "description": "位於茨城縣的都市公園。"
+     "description": "1842年德川齊昭開闢，日本三名園之一，以梅聞名。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的都市公园。"
+     "description": "1842年德川齐昭开辟，日本三名园之一，以梅闻名。"
     },
     "ja": {
-     "description": "茨城県にある都市公園。"
+     "description": "徳川斉昭が開いた日本三名園の一つ。梅の名所。"
     }
    }
   },
@@ -428,22 +435,23 @@
    "address": "栃木県矢板市",
    "lat": 36.80672,
    "lng": 139.92411,
-   "description": "位於栃木縣的都市公園。",
+   "description": "矢板市以杜鵑聞名的公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的都市公園。"
+     "description": "矢板市以杜鵑聞名的公園。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的都市公园。"
+     "description": "矢板市以杜鹃闻名的公园。"
     },
     "en": {
-     "description": "An urban park in Tochigi Prefecture."
+     "description": "A park in Yaita known for its azaleas.",
+     "name": "Nagamine Park"
     },
     "ja": {
-     "description": "栃木県にある都市公園。"
+     "description": "矢板市にある、ツツジで知られる公園。"
     }
    }
   },
@@ -454,23 +462,23 @@
    "address": "栃木県真岡市",
    "lat": 36.490333,
    "lng": 140.000917,
-   "description": "位於栃木縣的都市公園。",
+   "description": "設有大型造浪泳池的縣立公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E9%A0%AD%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Igashira Park",
-     "description": "An urban park in Tochigi Prefecture."
+     "description": "A prefectural park with a pool that makes 90 cm waves."
     },
     "zh-Hant": {
-     "description": "位於栃木縣的都市公園。"
+     "description": "設有大型造浪泳池的縣立公園。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的都市公园。"
+     "description": "设有大型造浪泳池的县立公园。"
     },
     "ja": {
-     "description": "栃木県にある都市公園。"
+     "description": "最大90cmの波が立つプールがある県立公園。"
     }
    }
   },
@@ -481,23 +489,23 @@
    "address": "群馬県伊勢崎市",
    "lat": 36.342222,
    "lng": 139.198889,
-   "description": "位於群馬縣的都市公園。",
+   "description": "櫻花與杜鵑名勝，附設遊樂園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E8%94%B5%E5%AF%BA%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kezōji Park",
-     "description": "An urban park in Gunma Prefecture."
+     "description": "Known for cherry trees and azaleas, with an amusement park."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的都市公園。"
+     "description": "櫻花與杜鵑名勝，附設遊樂園。"
     },
     "zh-Hans": {
-     "description": "位于群马县的都市公园。"
+     "description": "樱花与杜鹃名胜，附设游乐园。"
     },
     "ja": {
-     "description": "群馬県にある都市公園。"
+     "description": "桜とツツジの名所。遊園地がある。"
     }
    }
   },
@@ -508,23 +516,23 @@
    "address": "群馬県前橋市",
    "lat": 36.417278,
    "lng": 139.051853,
-   "description": "位於群馬縣的都市公園。",
+   "description": "本多靜六曾提出設計案，園內玫瑰園聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%95%B7%E5%B3%B6%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shikishima Park",
-     "description": "An urban park in Gunma Prefecture."
+     "description": "A pine-shaded park with a rose garden, first planned by Honda Seiroku."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的都市公園。"
+     "description": "本多靜六曾提出設計案，園內玫瑰園聞名。"
     },
     "zh-Hans": {
-     "description": "位于群马县的都市公园。"
+     "description": "本多静六曾提出设计案，园内玫瑰园闻名。"
     },
     "ja": {
-     "description": "群馬県にある都市公園。"
+     "description": "本多静六が設計案を示した公園。ばら園がある。"
     }
    }
   },
@@ -535,23 +543,23 @@
    "address": "埼玉県大宮市",
    "lat": 35.919,
    "lng": 139.631,
-   "description": "位於埼玉縣的都市公園。",
+   "description": "冰川神社旁的埼玉縣營公園，以櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōmiya Park",
-     "description": "An urban park in Saitama Prefecture."
+     "description": "A large prefectural park next to Hikawa Shrine."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的都市公園。"
+     "description": "冰川神社旁的埼玉縣營公園，以櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的都市公园。"
+     "description": "冰川神社旁的埼玉县营公园，以樱花闻名。"
     },
     "ja": {
-     "description": "埼玉県にある都市公園。"
+     "description": "氷川神社に隣り合う埼玉県営の公園。"
     }
    }
   },
@@ -560,24 +568,25 @@
    "name": "国営武蔵丘森林公園",
    "prefecture": "埼玉県",
    "address": "埼玉県比企郡滑川町",
-   "lat": 36.066,
-   "lng": 139.36097,
-   "description": "位於埼玉縣的都市公園。",
+   "lat": 36.0863,
+   "lng": 139.37,
+   "description": "為紀念明治百年而建、廣布於丘陵雜木林的國營公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的都市公園。"
+     "description": "為紀念明治百年而建、廣布於丘陵雜木林的國營公園。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的都市公园。"
+     "description": "为纪念明治百年而建、广布于丘陵杂木林的国营公园。"
     },
     "en": {
-     "description": "An urban park in Saitama Prefecture."
+     "description": "A national park of wooded hills opened to mark the Meiji centenary.",
+     "name": "Musashi Kyuryo National Government Park"
     },
     "ja": {
-     "description": "埼玉県にある都市公園。"
+     "description": "明治百年を記念して造られた、丘陵の雑木林に広がる国営公園。"
     }
    }
   },
@@ -588,23 +597,23 @@
    "address": "埼玉県行田市",
    "lat": 36.128333,
    "lng": 139.479444,
-   "description": "位於埼玉縣的都市公園。",
+   "description": "出土金錯銘鐵劍的稻荷山古墳等大型古墳群所在。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8D%E3%81%9F%E3%81%BE%E5%8F%A4%E5%A2%B3%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sakitama Kofun Park",
-     "description": "An urban park in Saitama Prefecture."
+     "description": "A field of great burial mounds, one of which yielded a famous inscribed sword."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的都市公園。"
+     "description": "出土金錯銘鐵劍的稻荷山古墳等大型古墳群所在。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的都市公园。"
+     "description": "出土金错铭铁剑的稻荷山古坟等大型古坟群所在。"
     },
     "ja": {
-     "description": "埼玉県にある都市公園。"
+     "description": "金錯銘鉄剣が見つかった稲荷山古墳などの大古墳群がある。"
     }
    }
   },
@@ -615,23 +624,23 @@
    "address": "埼玉県川口市",
    "lat": 35.845833,
    "lng": 139.726389,
-   "description": "位於埼玉縣的都市公園。",
+   "description": "1967年開園的植物園，有溫室與四季花卉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kawaguchi Green Center",
-     "description": "An urban park in Saitama Prefecture."
+     "description": "A botanical garden opened in 1967."
     },
     "zh-Hant": {
-     "description": "位於埼玉縣的都市公園。"
+     "description": "1967年開園的植物園，有溫室與四季花卉。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的都市公园。"
+     "description": "1967年开园的植物园，有温室与四季花卉。"
     },
     "ja": {
-     "description": "埼玉県にある都市公園。"
+     "description": "1967年に開かれた植物園。"
     }
    }
   },
@@ -642,23 +651,23 @@
    "address": "千葉県千葉市緑区",
    "lat": 35.515556,
    "lng": 140.281333,
-   "description": "位於千葉縣的都市公園。",
+   "description": "約100公頃，為千葉市內最大規模的公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E6%98%AD%E5%92%8C%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shōwa no Mori",
-     "description": "An urban park in Chiba Prefecture."
+     "description": "About 100 hectares, the largest park in Chiba City."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的都市公園。"
+     "description": "約100公頃，為千葉市內最大規模的公園。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的都市公园。"
+     "description": "约100公顷，为千叶市内最大规模的公园。"
     },
     "ja": {
-     "description": "千葉県にある都市公園。"
+     "description": "約100ha、千葉市内で最大規模の公園。"
     }
    }
   },
@@ -669,23 +678,23 @@
    "address": "千葉県富津市",
    "lat": 35.311944,
    "lng": 139.799167,
-   "description": "位於千葉縣的都市公園。",
+   "description": "突出東京灣的富津岬公園，海濱植物為天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E5%AF%8C%E6%B4%A5%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Futtsu Park",
-     "description": "An urban park in Chiba Prefecture."
+     "description": "A park on a sandy cape in Tokyo Bay with protected seaside plants."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的都市公園。"
+     "description": "突出東京灣的富津岬公園，海濱植物為天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的都市公园。"
+     "description": "突出东京湾的富津岬公园，海滨植物为天然纪念物。"
     },
     "ja": {
-     "description": "千葉県にある都市公園。"
+     "description": "東京湾に突き出た富津岬の公園。海浜植物の群落がある。"
     }
    }
   },
@@ -696,23 +705,23 @@
    "address": "東京都北区",
    "lat": 35.752531,
    "lng": 139.736018,
-   "description": "位於東京都的都市公園。",
+   "description": "將石神井川舊河道整修而成，昔為浮世繪名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E7%84%A1%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Otonashi Water Park",
-     "description": "An urban park in Tokyo."
+     "description": "A streamside park on a gorge that Edo artists loved to draw."
     },
     "zh-Hant": {
-     "description": "位於東京都的都市公園。"
+     "description": "將石神井川舊河道整修而成，昔為浮世繪名勝。"
     },
     "zh-Hans": {
-     "description": "位于东京都的都市公园。"
+     "description": "将石神井川旧河道整修而成，昔为浮世绘名胜。"
     },
     "ja": {
-     "description": "東京都にある都市公園。"
+     "description": "江戸時代から親しまれた渓流の地を整えた水辺の公園。"
     }
    }
   },
@@ -723,23 +732,23 @@
    "address": "東京都日比谷区",
    "lat": 35.67148,
    "lng": 139.755387,
-   "description": "位於東京都的都市公園。",
+   "description": "日本首座近代洋風公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%AF%94%E8%B0%B7%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hibiya Park",
-     "description": "An urban park in Tokyo."
+     "description": "Japan's first modern Western-style park."
     },
     "zh-Hant": {
-     "description": "位於東京都的都市公園。"
+     "description": "日本首座近代洋風公園。"
     },
     "zh-Hans": {
-     "description": "位于东京都的都市公园。"
+     "description": "日本首座近代洋风公园。"
     },
     "ja": {
-     "description": "東京都にある都市公園。"
+     "description": "日本初の近代的な洋風公園。"
     }
    }
   },
@@ -750,23 +759,23 @@
    "address": "東京都台東区",
    "lat": 35.714167,
    "lng": 139.7725,
-   "description": "位於東京都的都市公園。",
+   "description": "美術館、博物館與動物園雲集的賞櫻名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ueno Imperial Grant Park",
-     "description": "An urban park in Tokyo."
+     "description": "Cherry blossoms, museums and a zoo in the heart of Tokyo."
     },
     "zh-Hant": {
-     "description": "位於東京都的都市公園。"
+     "description": "美術館、博物館與動物園雲集的賞櫻名勝。"
     },
     "zh-Hans": {
-     "description": "位于东京都的都市公园。"
+     "description": "美术馆、博物馆与动物园云集的赏樱名胜。"
     },
     "ja": {
-     "description": "東京都にある都市公園。"
+     "description": "美術館や博物館、動物園が集まる桜の名所。"
     }
    }
   },
@@ -777,23 +786,23 @@
    "address": "東京都葛飾区",
    "lat": 35.786408,
    "lng": 139.869253,
-   "description": "位於東京都的都市公園。",
+   "description": "水鄉風情、水岸廣闊的都立公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mizumoto Park",
-     "description": "An urban park in Tokyo."
+     "description": "A riverside Tokyo park with the feel of old water country."
     },
     "zh-Hant": {
-     "description": "位於東京都的都市公園。"
+     "description": "水鄉風情、水岸廣闊的都立公園。"
     },
     "zh-Hans": {
-     "description": "位于东京都的都市公园。"
+     "description": "水乡风情、水岸广阔的都立公园。"
     },
     "ja": {
-     "description": "東京都にある都市公園。"
+     "description": "水郷の趣をもつ、水辺の広い都立公園。"
     }
    }
   },
@@ -804,23 +813,23 @@
    "address": "東京都代々木区",
    "lat": 35.671975,
    "lng": 139.697685,
-   "description": "位於東京都的都市公園。",
+   "description": "明治神宮旁廣闊的森林公園，舊為奧運選手村。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Yoyogi Park",
-     "description": "An urban park in Tokyo."
+     "description": "Lawns and woods next to Meiji Shrine."
     },
     "zh-Hant": {
-     "description": "位於東京都的都市公園。"
+     "description": "明治神宮旁廣闊的森林公園，舊為奧運選手村。"
     },
     "zh-Hans": {
-     "description": "位于东京都的都市公园。"
+     "description": "明治神宫旁广阔的森林公园，旧为奥运选手村。"
     },
     "ja": {
-     "description": "東京都にある都市公園。"
+     "description": "明治神宮の隣に広がる森と芝生の公園。"
     }
    }
   },
@@ -831,23 +840,23 @@
    "address": "東京都立川市、昭島市",
    "lat": 35.707417,
    "lng": 139.394306,
-   "description": "位於東京都的都市公園。",
+   "description": "橫跨立川與昭島的大型國營公園，花田與草原廣闊。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%98%AD%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shōwa Memorial Park",
-     "description": "An urban park in Tokyo."
+     "description": "A vast national government park in western Tokyo."
     },
     "zh-Hant": {
-     "description": "位於東京都的都市公園。"
+     "description": "橫跨立川與昭島的大型國營公園，花田與草原廣闊。"
     },
     "zh-Hans": {
-     "description": "位于东京都的都市公园。"
+     "description": "横跨立川与昭岛的大型国营公园，花田与草原广阔。"
     },
     "ja": {
-     "description": "東京都にある都市公園。"
+     "description": "立川市と昭島市にまたがる広大な国営公園。"
     }
    }
   },
@@ -858,23 +867,23 @@
    "address": "神奈川県川崎市宮前区",
    "lat": 35.604444,
    "lng": 139.586389,
-   "description": "位於神奈川縣的都市公園。",
+   "description": "川崎市內唯一的縣立公園，保存谷戶與櫟樹林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E6%9D%B1%E9%AB%98%E6%A0%B9%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Higashitakane Site",
-     "description": "An urban park in Kanagawa Prefecture."
+     "description": "The only prefectural park in Kawasaki, keeping its old woods."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的都市公園。"
+     "description": "川崎市內唯一的縣立公園，保存谷戶與櫟樹林。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的都市公园。"
+     "description": "川崎市内唯一的县立公园，保存谷户与栎树林。"
     },
     "ja": {
-     "description": "神奈川県にある都市公園。"
+     "description": "川崎市で唯一の県立公園。森と谷戸の景色が残る。"
     }
    }
   },
@@ -885,23 +894,23 @@
    "address": "神奈川県横浜市中区",
    "lat": 35.445778,
    "lng": 139.64975,
-   "description": "位於神奈川縣的都市公園。",
+   "description": "以關東大震災瓦礫填海而成，1930年開園的港邊公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Yamashita Park",
-     "description": "An urban park in Kanagawa Prefecture."
+     "description": "A harbour park built on rubble from the 1923 earthquake."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的都市公園。"
+     "description": "以關東大震災瓦礫填海而成，1930年開園的港邊公園。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的都市公园。"
+     "description": "以关东大震灾瓦砾填海而成，1930年开园的港边公园。"
     },
     "ja": {
-     "description": "神奈川県にある都市公園。"
+     "description": "関東大震災の瓦礫で海を埋め立て、1930年に開園した港の公園。"
     }
    }
   },
@@ -912,23 +921,23 @@
    "address": "神奈川県横浜市中区",
    "lat": 35.439889,
    "lng": 139.655,
-   "description": "位於神奈川縣的都市公園。",
+   "description": "俯瞰橫濱港的高台公園，玫瑰園聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Harbor View Park",
-     "description": "An urban park in Kanagawa Prefecture."
+     "description": "A hilltop park overlooking Yokohama's harbour."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的都市公園。"
+     "description": "俯瞰橫濱港的高台公園，玫瑰園聞名。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的都市公园。"
+     "description": "俯瞰横滨港的高台公园，玫瑰园闻名。"
     },
     "ja": {
-     "description": "神奈川県にある都市公園。"
+     "description": "横浜港を見下ろす高台の公園。"
     }
    }
   },
@@ -939,23 +948,23 @@
    "address": "神奈川県横須賀市",
    "lat": 35.285194,
    "lng": 139.673806,
-   "description": "位於神奈川縣的都市公園。",
+   "description": "保存日俄戰爭旗艦「三笠」的港邊公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%AC%A0%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mikasa Park",
-     "description": "An urban park in Kanagawa Prefecture."
+     "description": "Home of the preserved battleship Mikasa."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的都市公園。"
+     "description": "保存日俄戰爭旗艦「三笠」的港邊公園。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的都市公园。"
+     "description": "保存日俄战争旗舰「三笠」的港边公园。"
     },
     "ja": {
-     "description": "神奈川県にある都市公園。"
+     "description": "日露戦争の戦艦「三笠」が保存されている。"
     }
    }
   },
@@ -964,24 +973,25 @@
    "name": "秦野中央運動公園",
    "prefecture": "神奈川県",
    "address": "神奈川県秦野市",
-   "lat": 35.37472,
-   "lng": 139.22011,
-   "description": "位於神奈川縣的都市公園。",
+   "lat": 35.38,
+   "lng": 139.202222,
+   "description": "秦野盆地中的運動公園，可望丹澤山地。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的都市公園。"
+     "description": "秦野盆地中的運動公園，可望丹澤山地。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的都市公园。"
+     "description": "秦野盆地中的运动公园，可望丹泽山地。"
     },
     "en": {
-     "description": "An urban park in Kanagawa Prefecture."
+     "description": "A sports park with views of Tanzawa, now called Culture Park.",
+     "name": "Hadano Central Sports Park"
     },
     "ja": {
-     "description": "神奈川県にある都市公園。"
+     "description": "丹沢の山々を望む運動公園。現在は秦野市カルチャーパーク。"
     }
    }
   },
@@ -992,22 +1002,23 @@
    "address": "神奈川県厚木市",
    "lat": 35.44807,
    "lng": 139.3016,
-   "description": "位於神奈川縣的都市公園。",
+   "description": "保留雜木林的丘陵公園，可賞丹澤山麓風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E4%B8%83%E6%B2%A2%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的都市公園。"
+     "description": "保留雜木林的丘陵公園，可賞丹澤山麓風景。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的都市公园。"
+     "description": "保留杂木林的丘陵公园，可赏丹泽山麓风景。"
     },
     "en": {
-     "description": "An urban park in Kanagawa Prefecture."
+     "description": "A hill park of old coppice woodland.",
+     "name": "Nanasawa Forest Park"
     },
     "ja": {
-     "description": "神奈川県にある都市公園。"
+     "description": "里山の雑木林が残る丘の公園。"
     }
    }
   },
@@ -1018,23 +1029,23 @@
    "address": "新潟県新発田市",
    "lat": 37.939444,
    "lng": 139.355278,
-   "description": "位於新潟縣的都市公園。",
+   "description": "結合自然與運動設施的新發田市綜合公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8D%81%E5%85%AC%E9%87%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ijimino Park",
-     "description": "An urban park in Niigata Prefecture."
+     "description": "Shibata's big park of woods and sports grounds."
     },
     "zh-Hant": {
-     "description": "位於新潟縣的都市公園。"
+     "description": "結合自然與運動設施的新發田市綜合公園。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的都市公园。"
+     "description": "结合自然与运动设施的新发田市综合公园。"
     },
     "ja": {
-     "description": "新潟県にある都市公園。"
+     "description": "自然と運動施設がそろう新発田市の総合公園。"
     }
    }
   },
@@ -1045,23 +1056,23 @@
    "address": "新潟県新潟市",
    "lat": 37.914722,
    "lng": 139.039167,
-   "description": "位於新潟縣的都市公園。",
+   "description": "新潟市中心的老公園，有葫蘆池與古石燈籠。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%96%B0%E6%BD%9F%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hakusan Park",
-     "description": "An urban park in Niigata Prefecture."
+     "description": "An old city park in Niigata with a gourd-shaped pond."
     },
     "zh-Hant": {
-     "description": "位於新潟縣的都市公園。"
+     "description": "新潟市中心的老公園，有葫蘆池與古石燈籠。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的都市公园。"
+     "description": "新潟市中心的老公园，有葫芦池与古石灯笼。"
     },
     "ja": {
-     "description": "新潟県にある都市公園。"
+     "description": "新潟市の中心にある古い公園。ひょうたん池と石灯籠が残る。"
     }
    }
   },
@@ -1072,23 +1083,23 @@
    "address": "新潟県長岡市",
    "lat": 37.4303,
    "lng": 138.8825,
-   "description": "位於新潟縣的都市公園。",
+   "description": "1919年開園的長岡市民公園，以櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%82%A0%E4%B9%85%E5%B1%B1%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Yūkyūzan Park",
-     "description": "An urban park in Niigata Prefecture."
+     "description": "Opened in 1919 to mark 300 years of Nagaoka."
     },
     "zh-Hant": {
-     "description": "位於新潟縣的都市公園。"
+     "description": "1919年開園的長岡市民公園，以櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的都市公园。"
+     "description": "1919年开园的长冈市民公园，以樱花闻名。"
     },
     "ja": {
-     "description": "新潟県にある都市公園。"
+     "description": "長岡開府300年を機に造られ、1919年に開園した。"
     }
    }
   },
@@ -1099,23 +1110,23 @@
    "address": "富山県射水郡小杉町",
    "lat": 36.696667,
    "lng": 137.105,
-   "description": "位於富山縣的都市公園。",
+   "description": "1983年開園的富山縣立大型公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%96%A4%E5%B1%B1%E3%83%A9%E3%83%B3%E3%83%89",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Taikouyama Land",
-     "description": "An urban park in Toyama Prefecture."
+     "description": "A large prefectural park in Imizu, Toyama."
     },
     "zh-Hant": {
-     "description": "位於富山縣的都市公園。"
+     "description": "1983年開園的富山縣立大型公園。"
     },
     "zh-Hans": {
-     "description": "位于富山县的都市公园。"
+     "description": "1983年开园的富山县立大型公园。"
     },
     "ja": {
-     "description": "富山県にある都市公園。"
+     "description": "射水市にある広い富山県立公園。"
     }
    }
   },
@@ -1126,22 +1137,23 @@
    "address": "富山県高岡市",
    "lat": 36.749167,
    "lng": 137.020556,
-   "description": "位於富山縣的都市公園。",
+   "description": "高岡城遺址，水濠環繞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%9F%8E",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的都市公園。"
+     "description": "高岡城遺址，水濠環繞。"
     },
     "zh-Hans": {
-     "description": "位于富山县的都市公园。"
+     "description": "高冈城遗址，水濠环绕。"
     },
     "en": {
-     "description": "An urban park in Toyama Prefecture."
+     "description": "The moated site of Takaoka Castle.",
+     "name": "Takaoka Kojo Park"
     },
     "ja": {
-     "description": "富山県にある都市公園。"
+     "description": "水濠に囲まれた高岡城の跡。日本100名城の一つ。"
     }
    }
   },
@@ -1152,23 +1164,23 @@
    "address": "石川県金沢市",
    "lat": 36.561944,
    "lng": 136.6625,
-   "description": "位於石川縣的都市公園。",
+   "description": "日本三名園之一，加賀藩主前田家營造的林泉庭園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%BC%E5%85%AD%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kenroku-en",
-     "description": "An urban park in Ishikawa Prefecture."
+     "description": "One of Japan's Three Great Gardens, in Kanazawa."
     },
     "zh-Hant": {
-     "description": "位於石川縣的都市公園。"
+     "description": "日本三名園之一，加賀藩主前田家營造的林泉庭園。"
     },
     "zh-Hans": {
-     "description": "位于石川县的都市公园。"
+     "description": "日本三名园之一，加贺藩主前田家营造的林泉庭园。"
     },
     "ja": {
-     "description": "石川県にある都市公園。"
+     "description": "日本三名園の一つ。"
     }
    }
   },
@@ -1179,22 +1191,23 @@
    "address": "福井県丹生郡宮崎村",
    "lat": 35.94247,
    "lng": 136.07372,
-   "description": "位於福井縣的都市公園。",
+   "description": "日本六古窯之一越前燒的故鄉所設公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的都市公園。"
+     "description": "日本六古窯之一越前燒的故鄉所設公園。"
     },
     "zh-Hans": {
-     "description": "位于福井县的都市公园。"
+     "description": "日本六古窑之一越前烧的故乡所设公园。"
     },
     "en": {
-     "description": "An urban park in Fukui Prefecture."
+     "description": "A pottery park in the home of Echizen ware.",
+     "name": "Echizen Pottery Park"
     },
     "ja": {
-     "description": "福井県にある都市公園。"
+     "description": "越前焼の里にある、陶芸をテーマにした公園。"
     }
    }
   },
@@ -1205,23 +1218,23 @@
    "address": "山梨県甲府市",
    "lat": 35.622778,
    "lng": 138.586667,
-   "description": "位於山梨縣的都市公園。",
+   "description": "甲府市的大型運動公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E5%B0%8F%E7%80%AC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kose Sports Park",
-     "description": "An urban park in Yamanashi Prefecture."
+     "description": "A large sports park in Kofu."
     },
     "zh-Hant": {
-     "description": "位於山梨縣的都市公園。"
+     "description": "甲府市的大型運動公園。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的都市公园。"
+     "description": "甲府市的大型运动公园。"
     },
     "ja": {
-     "description": "山梨県にある都市公園。"
+     "description": "甲府市にある大きな運動公園。"
     }
    }
   },
@@ -1232,23 +1245,23 @@
    "address": "長野県岡谷市",
    "lat": 36.069444,
    "lng": 138.031389,
-   "description": "位於長野縣的都市公園。",
+   "description": "岡谷市的山間公園，可俯瞰諏訪湖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%B1%85%E5%B9%B3%E3%82%84%E3%81%BE%E3%81%B3%E3%81%93%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Toriidaira Yamabiko Park",
-     "description": "An urban park in Nagano Prefecture."
+     "description": "A hillside park in Okaya with gardens and lookouts."
     },
     "zh-Hant": {
-     "description": "位於長野縣的都市公園。"
+     "description": "岡谷市的山間公園，可俯瞰諏訪湖。"
     },
     "zh-Hans": {
-     "description": "位于长野县的都市公园。"
+     "description": "冈谷市的山间公园，可俯瞰诹访湖。"
     },
     "ja": {
-     "description": "長野県にある都市公園。"
+     "description": "諏訪湖と町を見下ろす岡谷市の総合公園。"
     }
    }
   },
@@ -1257,24 +1270,25 @@
    "name": "中央公園",
    "prefecture": "長野県",
    "address": "長野県松本市",
-   "lat": 36.238,
-   "lng": 137.97197,
-   "description": "位於長野縣的都市公園。",
-   "source_url": "https://j100s.com/toshikouen.html",
+   "lat": 36.2391,
+   "lng": 137.969119,
+   "description": "國寶松本城周邊的公園，現稱松本城公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的都市公園。"
+     "description": "國寶松本城周邊的公園，現稱松本城公園。"
     },
     "zh-Hans": {
-     "description": "位于长野县的都市公园。"
+     "description": "国宝松本城周边的公园，现称松本城公园。"
     },
     "en": {
-     "description": "An urban park in Nagano Prefecture."
+     "description": "The park around Matsumoto Castle, a National Treasure.",
+     "name": "Chuo Park (Matsumoto Castle Park)"
     },
     "ja": {
-     "description": "長野県にある都市公園。"
+     "description": "国宝・松本城を囲む公園。現在は松本城公園と呼ばれる。"
     }
    }
   },
@@ -1285,23 +1299,23 @@
    "address": "岐阜県海津郡海津町",
    "lat": 35.146747,
    "lng": 136.667972,
-   "description": "位於岐阜縣的都市公園。",
+   "description": "跨越三縣、日本最大的國營公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%9C%A8%E6%9B%BD%E4%B8%89%E5%B7%9D%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kiso Sansen Park",
-     "description": "An urban park in Gifu Prefecture."
+     "description": "Japan's largest national government park, spread over three prefectures."
     },
     "zh-Hant": {
-     "description": "位於岐阜縣的都市公園。"
+     "description": "跨越三縣、日本最大的國營公園。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的都市公园。"
+     "description": "跨越三县、日本最大的国营公园。"
     },
     "ja": {
-     "description": "岐阜県にある都市公園。"
+     "description": "愛知・岐阜・三重にまたがる日本最大の国営公園。"
     }
    }
   },
@@ -1312,23 +1326,23 @@
    "address": "岐阜県高山市",
    "lat": 36.137,
    "lng": 137.263833,
-   "description": "位於岐阜縣的都市公園。",
+   "description": "高山市最大的公園，約1000株櫻花綻放於城跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%AB%98%E5%B1%B1%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shiroyama Park",
-     "description": "An urban park in Gifu Prefecture."
+     "description": "Takayama's largest park, with about 1,000 cherry trees."
     },
     "zh-Hant": {
-     "description": "位於岐阜縣的都市公園。"
+     "description": "高山市最大的公園，約1000株櫻花綻放於城跡。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的都市公园。"
+     "description": "高山市最大的公园，约1000株樱花绽放于城迹。"
     },
     "ja": {
-     "description": "岐阜県にある都市公園。"
+     "description": "高山市で最大の公園。約1000本の桜が咲く。"
     }
    }
   },
@@ -1339,23 +1353,23 @@
    "address": "静岡県熱海市",
    "lat": 35.117647,
    "lng": 139.050497,
-   "description": "位於靜岡縣的都市公園。",
+   "description": "108公頃山林中四季花開的熱海花卉名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E3%81%AE%E6%B2%A2%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Himenosawa Park",
-     "description": "An urban park in Shizuoka Prefecture."
+     "description": "A 108-hectare hillside of flowers above Atami."
     },
     "zh-Hant": {
-     "description": "位於靜岡縣的都市公園。"
+     "description": "108公頃山林中四季花開的熱海花卉名勝。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的都市公园。"
+     "description": "108公顷山林中四季花开的热海花卉名胜。"
     },
     "ja": {
-     "description": "静岡県にある都市公園。"
+     "description": "108haの山に四季の花が咲く、熱海の花の名所。"
     }
    }
   },
@@ -1366,23 +1380,23 @@
    "address": "静岡県静岡市",
    "lat": 34.989361,
    "lng": 138.378611,
-   "description": "位於靜岡縣的都市公園。",
+   "description": "舊靜岡大學校址，1985年開園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%8C%97%E5%85%AC%E5%9C%92_%28%E9%9D%99%E5%B2%A1%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Johoku Park",
-     "description": "An urban park in Shizuoka Prefecture."
+     "description": "Opened in 1985 on a former university campus."
     },
     "zh-Hant": {
-     "description": "位於靜岡縣的都市公園。"
+     "description": "舊靜岡大學校址，1985年開園。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的都市公园。"
+     "description": "旧静冈大学校址，1985年开园。"
     },
     "ja": {
-     "description": "静岡県にある都市公園。"
+     "description": "静岡大学の跡地に1985年に開園した。"
     }
    }
   },
@@ -1391,24 +1405,25 @@
    "name": "館山寺総合公園",
    "prefecture": "静岡県",
    "address": "静岡県浜松市",
-   "lat": 34.71089,
-   "lng": 137.72619,
-   "description": "位於靜岡縣的都市公園。",
+   "lat": 34.761111,
+   "lng": 137.613333,
+   "description": "濱名湖畔、館山寺溫泉旁的公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的都市公園。"
+     "description": "濱名湖畔、館山寺溫泉旁的公園。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的都市公园。"
+     "description": "滨名湖畔、馆山寺温泉旁的公园。"
     },
     "en": {
-     "description": "An urban park in Shizuoka Prefecture."
+     "description": "A park near Kanzanji on the shore of Lake Hamana.",
+     "name": "Kanzanji Sogo Park"
     },
     "ja": {
-     "description": "静岡県にある都市公園。"
+     "description": "浜名湖畔、館山寺の近くの公園。"
     }
    }
   },
@@ -1419,22 +1434,23 @@
    "address": "愛知県岡崎市",
    "lat": 34.956539,
    "lng": 137.159331,
-   "description": "位於愛知縣的都市公園。",
+   "description": "德川家康誕生的岡崎城遺址，以櫻花與紫藤聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的都市公園。"
+     "description": "德川家康誕生的岡崎城遺址，以櫻花與紫藤聞名。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的都市公园。"
+     "description": "德川家康诞生的冈崎城遗址，以樱花与紫藤闻名。"
     },
     "en": {
-     "description": "An urban park in Aichi Prefecture."
+     "description": "The park of Okazaki Castle, birthplace of Tokugawa Ieyasu.",
+     "name": "Okazaki Park"
     },
     "ja": {
-     "description": "愛知県にある都市公園。"
+     "description": "家康ゆかりの岡崎城の公園。桜と藤の名所。"
     }
    }
   },
@@ -1445,23 +1461,23 @@
    "address": "愛知県名古屋市",
    "lat": 35.156889,
    "lng": 136.981225,
-   "description": "位於愛知縣的都市公園。",
+   "description": "以東山動植物園聞名，連成都市內最大級綠地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Higashiyama Park",
-     "description": "An urban park in Aichi Prefecture."
+     "description": "Part of one of the largest urban green spaces in Japan."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的都市公園。"
+     "description": "以東山動植物園聞名，連成都市內最大級綠地。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的都市公园。"
+     "description": "以东山动植物园闻名，连成都市内最大级绿地。"
     },
     "ja": {
-     "description": "愛知県にある都市公園。"
+     "description": "「なごや東山の森」の一部をなす、都市の中では国内最大級の緑地。"
     }
    }
   },
@@ -1472,23 +1488,23 @@
    "address": "愛知県名古屋市",
    "lat": 35.063532,
    "lng": 136.954451,
-   "description": "位於愛知縣的都市公園。",
+   "description": "1963年開園的愛知縣營大型綠地公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%AB%98%E7%B7%91%E5%9C%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōdaka Ryokuchi",
-     "description": "An urban park in Aichi Prefecture."
+     "description": "A broad prefectural green space opened in 1963."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的都市公園。"
+     "description": "1963年開園的愛知縣營大型綠地公園。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的都市公园。"
+     "description": "1963年开园的爱知县营大型绿地公园。"
     },
     "ja": {
-     "description": "愛知県にある都市公園。"
+     "description": "1963年に開園した愛知県営の広い緑地。"
     }
    }
   },
@@ -1499,23 +1515,23 @@
    "address": "愛知県名古屋市",
    "lat": 35.186,
    "lng": 136.9,
-   "description": "位於愛知縣的都市公園。",
+   "description": "環繞名古屋城的城址公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%9F%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Meijō Park",
-     "description": "An urban park in Aichi Prefecture."
+     "description": "The park surrounding Nagoya Castle."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的都市公園。"
+     "description": "環繞名古屋城的城址公園。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的都市公园。"
+     "description": "环绕名古屋城的城址公园。"
     },
     "ja": {
-     "description": "愛知県にある都市公園。"
+     "description": "名古屋城を中心とした城址公園。"
     }
    }
   },
@@ -1526,23 +1542,23 @@
    "address": "愛知県春日井市",
    "lat": 35.271267,
    "lng": 136.989633,
-   "description": "位於愛知縣的都市公園。",
+   "description": "約1000株櫻花的賞櫻名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%90%BD%E5%90%88%E5%85%AC%E5%9C%92_%28%E6%98%A5%E6%97%A5%E4%BA%95%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ochiai Park",
-     "description": "An urban park in Aichi Prefecture."
+     "description": "A cherry-blossom park with about 1,000 trees."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的都市公園。"
+     "description": "約1000株櫻花的賞櫻名勝。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的都市公园。"
+     "description": "约1000株樱花的赏樱名胜。"
     },
     "ja": {
-     "description": "愛知県にある都市公園。"
+     "description": "約1000本の桜が咲く名所。"
     }
    }
   },
@@ -1553,22 +1569,23 @@
    "address": "三重県松阪市",
    "lat": 34.57794,
    "lng": 136.52758,
-   "description": "位於三重縣的都市公園。",
+   "description": "松阪市的運動公園，設有縣營棒球場。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的都市公園。"
+     "description": "松阪市的運動公園，設有縣營棒球場。"
     },
     "zh-Hans": {
-     "description": "位于三重县的都市公园。"
+     "description": "松阪市的运动公园，设有县营棒球场。"
     },
     "en": {
-     "description": "An urban park in Mie Prefecture."
+     "description": "A sports park in Matsusaka with a prefectural baseball stadium.",
+     "name": "Chubudai Sports Park"
     },
     "ja": {
-     "description": "三重県にある都市公園。"
+     "description": "松阪市の運動公園。県営の野球場がある。"
     }
    }
   },
@@ -1579,22 +1596,23 @@
    "address": "滋賀県彦根市",
    "lat": 35.276422,
    "lng": 136.251889,
-   "description": "位於滋賀縣的都市公園。",
+   "description": "國寶彥根城所在的公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的都市公園。"
+     "description": "國寶彥根城所在的公園。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的都市公园。"
+     "description": "国宝彦根城所在的公园。"
     },
     "en": {
-     "description": "An urban park in Shiga Prefecture."
+     "description": "The park of Hikone Castle, a National Treasure.",
+     "name": "Konki Park (Hikone Castle)"
     },
     "ja": {
-     "description": "滋賀県にある都市公園。"
+     "description": "国宝・彦根城のある公園。"
     }
    }
   },
@@ -1605,22 +1623,23 @@
    "address": "滋賀県大津市ほか",
    "lat": 35.017785,
    "lng": 135.854812,
-   "description": "位於滋賀縣的都市公園。",
+   "description": "沿琵琶湖岸散布的滋賀縣營綠地。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的都市公園。"
+     "description": "沿琵琶湖岸散布的滋賀縣營綠地。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的都市公园。"
+     "description": "沿琵琶湖岸散布的滋贺县营绿地。"
     },
     "en": {
-     "description": "An urban park in Shiga Prefecture."
+     "description": "Lakeside parks strung along Lake Biwa.",
+     "name": "Lakeshore Green Spaces"
     },
     "ja": {
-     "description": "滋賀県にある都市公園。"
+     "description": "琵琶湖の岸に沿って点在する滋賀県の公園。"
     }
    }
   },
@@ -1631,23 +1650,23 @@
    "address": "京都府京都市",
    "lat": 35.003333,
    "lng": 135.781389,
-   "description": "位於京都府的都市公園。",
+   "description": "京都市最早的公園，以「祇園枝垂櫻」聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Maruyama Park",
-     "description": "An urban park in Kyoto Prefecture."
+     "description": "Kyoto's first city park, famous for its great weeping cherry."
     },
     "zh-Hant": {
-     "description": "位於京都府的都市公園。"
+     "description": "京都市最早的公園，以「祇園枝垂櫻」聞名。"
     },
     "zh-Hans": {
-     "description": "位于京都府的都市公园。"
+     "description": "京都市最早的公园，以「祇园枝垂樱」闻名。"
     },
     "ja": {
-     "description": "京都府にある都市公園。"
+     "description": "京都市初の都市公園。「祇園枝垂桜」で知られる。"
     }
    }
   },
@@ -1658,23 +1677,23 @@
    "address": "京都府京都市",
    "lat": 35.058278,
    "lng": 135.783,
-   "description": "位於京都府的都市公園。",
+   "description": "寶池周邊設有櫻花林、梅林與兒童樂園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E3%81%8C%E6%B1%A0%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Takaragaike Park",
-     "description": "An urban park in Kyoto Prefecture."
+     "description": "Woods of cherry and plum around Takaragaike Pond."
     },
     "zh-Hant": {
-     "description": "位於京都府的都市公園。"
+     "description": "寶池周邊設有櫻花林、梅林與兒童樂園。"
     },
     "zh-Hans": {
-     "description": "位于京都府的都市公园。"
+     "description": "宝池周边设有樱花林、梅林与儿童乐园。"
     },
     "ja": {
-     "description": "京都府にある都市公園。"
+     "description": "宝が池の周りに「桜の森」や「梅林園」が広がる。"
     }
    }
   },
@@ -1685,23 +1704,23 @@
    "address": "京都府宇治市",
    "lat": 34.869722,
    "lng": 135.803889,
-   "description": "位於京都府的都市公園。",
+   "description": "宇治市的大型運動公園，亦為音樂節會場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BA%9C%E7%AB%8B%E5%B1%B1%E5%9F%8E%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Yamashiro Park Taiyogaoka Stadium",
-     "description": "An urban park in Kyoto Prefecture."
+     "description": "A large sports park in Uji that also hosts a music festival."
     },
     "zh-Hant": {
-     "description": "位於京都府的都市公園。"
+     "description": "宇治市的大型運動公園，亦為音樂節會場。"
     },
     "zh-Hans": {
-     "description": "位于京都府的都市公园。"
+     "description": "宇治市的大型运动公园，亦为音乐节会场。"
     },
     "ja": {
-     "description": "京都府にある都市公園。"
+     "description": "宇治市の大きな運動公園。音楽イベントの会場としても知られる。"
     }
    }
   },
@@ -1712,23 +1731,23 @@
    "address": "大阪府大阪市",
    "lat": 34.687378,
    "lng": 135.525844,
-   "description": "位於大阪府的都市公園。",
+   "description": "大阪城所在的歷史公園，梅林、桃園與櫻花接連綻放。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Osaka Castle Park",
-     "description": "An urban park in Osaka Prefecture."
+     "description": "The historical park around Osaka Castle, full of plum, peach and cherry blossom."
     },
     "zh-Hant": {
-     "description": "位於大阪府的都市公園。"
+     "description": "大阪城所在的歷史公園，梅林、桃園與櫻花接連綻放。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的都市公园。"
+     "description": "大阪城所在的历史公园，梅林、桃园与樱花接连绽放。"
     },
     "ja": {
-     "description": "大阪府にある都市公園。"
+     "description": "大阪城を囲む歴史公園。梅林や桃園、桜でにぎわう。"
     }
    }
   },
@@ -1739,23 +1758,23 @@
    "address": "大阪府大阪市",
    "lat": 34.693056,
    "lng": 135.506417,
-   "description": "位於大阪府的都市公園。",
+   "description": "大阪市首座市營公園，1891年開設於河中沙洲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nakanoshima Park",
-     "description": "An urban park in Osaka Prefecture."
+     "description": "Osaka's first city park, opened in 1891 on a river island."
     },
     "zh-Hant": {
-     "description": "位於大阪府的都市公園。"
+     "description": "大阪市首座市營公園，1891年開設於河中沙洲。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的都市公园。"
+     "description": "大阪市首座市营公园，1891年开设于河中沙洲。"
     },
     "ja": {
-     "description": "大阪府にある都市公園。"
+     "description": "川の中州に1891年に開かれた、大阪市初の市営公園。"
     }
    }
   },
@@ -1766,23 +1785,23 @@
    "address": "大阪府豊中市",
    "lat": 34.776536,
    "lng": 135.484964,
-   "description": "位於大阪府的都市公園。",
+   "description": "大阪四大綠地之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E7%B7%91%E5%9C%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hattori Ryokuchi Park",
-     "description": "An urban park in Osaka Prefecture."
+     "description": "One of Osaka's four great green spaces."
     },
     "zh-Hant": {
-     "description": "位於大阪府的都市公園。"
+     "description": "大阪四大綠地之一。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的都市公园。"
+     "description": "大阪四大绿地之一。"
     },
     "ja": {
-     "description": "大阪府にある都市公園。"
+     "description": "大阪四大緑地の一つ。"
     }
    }
   },
@@ -1793,22 +1812,23 @@
    "address": "大阪府池田市",
    "lat": 34.830386,
    "lng": 135.426033,
-   "description": "位於大阪府的都市公園。",
+   "description": "池田市的山麓公園，附設小型動物園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E5%B1%B1%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的都市公園。"
+     "description": "池田市的山麓公園，附設小型動物園。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的都市公园。"
+     "description": "池田市的山麓公园，附设小型动物园。"
     },
     "en": {
-     "description": "An urban park in Osaka Prefecture."
+     "description": "A hillside park in Ikeda with a small zoo.",
+     "name": "Satsukiyama Green Park"
     },
     "ja": {
-     "description": "大阪府にある都市公園。"
+     "description": "池田市の五月山のふもとの公園。小さな動物園がある。"
     }
    }
   },
@@ -1819,23 +1839,23 @@
    "address": "大阪府堺市",
    "lat": 34.558639,
    "lng": 135.482333,
-   "description": "位於大阪府的都市公園。",
+   "description": "仁德天皇陵旁的公園，有日本庭園與茶室。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Daisen Park",
-     "description": "An urban park in Osaka Prefecture."
+     "description": "A park beside the great Mozu burial mounds, with teahouses."
     },
     "zh-Hant": {
-     "description": "位於大阪府的都市公園。"
+     "description": "仁德天皇陵旁的公園，有日本庭園與茶室。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的都市公园。"
+     "description": "仁德天皇陵旁的公园，有日本庭园与茶室。"
     },
     "ja": {
-     "description": "大阪府にある都市公園。"
+     "description": "百舌鳥古墳群のそばの公園。日本庭園や茶室がある。"
     }
    }
   },
@@ -1844,24 +1864,25 @@
    "name": "中央公園",
    "prefecture": "大阪府",
    "address": "大阪府岸和田市",
-   "lat": 34.46053,
-   "lng": 135.37092,
-   "description": "位於大阪府的都市公園。",
+   "lat": 34.470083,
+   "lng": 135.39425,
+   "description": "岸和田市民公園，復原當地最早的小學校舍。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的都市公園。"
+     "description": "岸和田市民公園，復原當地最早的小學校舍。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的都市公园。"
+     "description": "岸和田市民公园，复原当地最早的小学校舍。"
     },
     "en": {
-     "description": "An urban park in Osaka Prefecture."
+     "description": "A Kishiwada park with the city's first schoolhouse rebuilt in its maple valley.",
+     "name": "Chuo Park (Kishiwada)"
     },
     "ja": {
-     "description": "大阪府にある都市公園。"
+     "description": "岸和田市の公園。市内初の小学校建築が復元されている。"
     }
    }
   },
@@ -1872,23 +1893,23 @@
    "address": "兵庫県西宮市",
    "lat": 34.772389,
    "lng": 135.334556,
-   "description": "位於兵庫縣的都市公園。",
+   "description": "六甲山東側、甲山山麓83公頃森林公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E7%94%B2%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hyogo prefectural Kabutoyama Forest Park",
-     "description": "An urban park in Hyogo Prefecture."
+     "description": "83 hectares of woodland below Mt. Kabuto."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的都市公園。"
+     "description": "六甲山東側、甲山山麓83公頃森林公園。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的都市公园。"
+     "description": "六甲山东侧、甲山山麓83公顷森林公园。"
     },
     "ja": {
-     "description": "兵庫県にある都市公園。"
+     "description": "甲山のふもとに広がる83haの森林公園。"
     }
    }
   },
@@ -1899,23 +1920,23 @@
    "address": "兵庫県神戸市",
    "lat": 34.653889,
    "lng": 135.1175,
-   "description": "位於兵庫縣的都市公園。",
+   "description": "舊離宮遺址上的公園，有歐式噴水庭園與玫瑰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E9%9B%A2%E5%AE%AE%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Suma Rikyu Park",
-     "description": "An urban park in Hyogo Prefecture."
+     "description": "An 82-hectare park on the site of an imperial villa."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的都市公園。"
+     "description": "舊離宮遺址上的公園，有歐式噴水庭園與玫瑰。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的都市公园。"
+     "description": "旧离宫遗址上的公园，有欧式喷水庭园与玫瑰。"
     },
     "ja": {
-     "description": "兵庫県にある都市公園。"
+     "description": "かつての離宮の跡に広がる、82haの公園。"
     }
    }
   },
@@ -1926,23 +1947,23 @@
    "address": "兵庫県明石市",
    "lat": 34.653611,
    "lng": 134.989167,
-   "description": "位於兵庫縣的都市公園。",
+   "description": "明石城遺址，兩座櫓為國家重要文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E6%98%8E%E7%9F%B3%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Akashi Park",
-     "description": "An urban park in Hyogo Prefecture."
+     "description": "The site of Akashi Castle, with two protected turrets."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的都市公園。"
+     "description": "明石城遺址，兩座櫓為國家重要文化財。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的都市公园。"
+     "description": "明石城遗址，两座橹为国家重要文化财。"
     },
     "ja": {
-     "description": "兵庫県にある都市公園。"
+     "description": "明石城の跡。二つの櫓が国の重要文化財。"
     }
    }
   },
@@ -1953,23 +1974,23 @@
    "address": "奈良県奈良市",
    "lat": 34.685556,
    "lng": 135.843333,
-   "description": "位於奈良縣的都市公園。",
+   "description": "鹿群悠遊、寺社與國寶雲集的國家名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nara Park",
-     "description": "An urban park in Nara Prefecture."
+     "description": "Deer wander among temples and National Treasures."
     },
     "zh-Hant": {
-     "description": "位於奈良縣的都市公園。"
+     "description": "鹿群悠遊、寺社與國寶雲集的國家名勝。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的都市公园。"
+     "description": "鹿群悠游、寺社与国宝云集的国家名胜。"
     },
     "ja": {
-     "description": "奈良県にある都市公園。"
+     "description": "鹿が遊び、寺社と国宝が集まる国の名勝。"
     }
    }
   },
@@ -1980,22 +2001,23 @@
    "address": "和歌山県西牟婁郡白浜町",
    "lat": 33.67814,
    "lng": 135.34811,
-   "description": "位於和歌山縣的都市公園。",
+   "description": "可俯瞰白濱的高台公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的都市公園。"
+     "description": "可俯瞰白濱的高台公園。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的都市公园。"
+     "description": "可俯瞰白滨的高台公园。"
     },
     "en": {
-     "description": "An urban park in Wakayama Prefecture."
+     "description": "A hilltop park in Shirahama with cherry trees and roses.",
+     "name": "Heisogen Park"
     },
     "ja": {
-     "description": "和歌山県にある都市公園。"
+     "description": "白浜町の高台にある公園。桜やバラが咲く。"
     }
    }
   },
@@ -2006,23 +2028,23 @@
    "address": "鳥取県倉吉市",
    "lat": 35.429917,
    "lng": 133.821972,
-   "description": "位於鳥取縣的都市公園。",
+   "description": "打吹山麓的公園，為皇太子行啟而闢建。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%89%93%E5%90%B9%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Utsubuki Park",
-     "description": "An urban park in Tottori Prefecture."
+     "description": "Laid out in 1904 at the foot of Mt. Utsubuki for a visit by the crown prince."
     },
     "zh-Hant": {
-     "description": "位於鳥取縣的都市公園。"
+     "description": "打吹山麓的公園，為皇太子行啟而闢建。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的都市公园。"
+     "description": "打吹山麓的公园，为皇太子行启而辟建。"
     },
     "ja": {
-     "description": "鳥取県にある都市公園。"
+     "description": "皇太子の行啓に合わせ、1904年に打吹山のふもとに開かれた。"
     }
    }
   },
@@ -2033,22 +2055,23 @@
    "address": "島根県出雲市ほか",
    "lat": 35.36703,
    "lng": 132.75467,
-   "description": "位於島根縣的都市公園。",
+   "description": "出雲市的綜合運動公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的都市公園。"
+     "description": "出雲市的綜合運動公園。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的都市公园。"
+     "description": "出云市的综合运动公园。"
     },
     "en": {
-     "description": "An urban park in Shimane Prefecture."
+     "description": "A sports park on the pine-clad dunes of Izumo.",
+     "name": "Hamayama Park"
     },
     "ja": {
-     "description": "島根県にある都市公園。"
+     "description": "出雲市の浜山にある、運動施設のそろった公園。"
     }
    }
   },
@@ -2059,23 +2082,23 @@
    "address": "岡山県岡山市",
    "lat": 34.667664,
    "lng": 133.935056,
-   "description": "位於岡山縣的都市公園。",
+   "description": "岡山藩主營造的日本三名園之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%A5%BD%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kōraku-en",
-     "description": "An urban park in Okayama Prefecture."
+     "description": "One of Japan's Three Great Gardens, in Okayama."
     },
     "zh-Hant": {
-     "description": "位於岡山縣的都市公園。"
+     "description": "岡山藩主營造的日本三名園之一。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的都市公园。"
+     "description": "冈山藩主营造的日本三名园之一。"
     },
     "ja": {
-     "description": "岡山県にある都市公園。"
+     "description": "日本三名園の一つ。"
     }
    }
   },
@@ -2086,23 +2109,23 @@
    "address": "広島県広島市",
    "lat": 34.392728,
    "lng": 132.452374,
-   "description": "位於廣島縣的都市公園。",
+   "description": "祈求和平的公園，原爆圓頂館為世界遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hiroshima Peace Memorial Park",
-     "description": "An urban park in Hiroshima Prefecture."
+     "description": "A park dedicated to peace, home of the Atomic Bomb Dome."
     },
     "zh-Hant": {
-     "description": "位於廣島縣的都市公園。"
+     "description": "祈求和平的公園，原爆圓頂館為世界遺產。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的都市公园。"
+     "description": "祈求和平的公园，原爆圆顶馆为世界遗产。"
     },
     "ja": {
-     "description": "広島県にある都市公園。"
+     "description": "平和を祈る公園。原爆ドームは世界遺産。"
     }
    }
   },
@@ -2113,22 +2136,23 @@
    "address": "広島県呉市",
    "lat": 34.249055,
    "lng": 132.56446,
-   "description": "位於廣島縣的都市公園。",
+   "description": "吳市中心街區的公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的都市公園。"
+     "description": "吳市中心街區的公園。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的都市公园。"
+     "description": "吴市中心街区的公园。"
     },
     "en": {
-     "description": "An urban park in Hiroshima Prefecture."
+     "description": "A park in central Kure.",
+     "name": "Chuo Park (Kure)"
     },
     "ja": {
-     "description": "広島県にある都市公園。"
+     "description": "呉市の中心部にある公園。"
     }
    }
   },
@@ -2137,24 +2161,25 @@
    "name": "維新百年忌年公園",
    "prefecture": "山口県",
    "address": "山口県山口市",
-   "lat": 34.17803,
-   "lng": 131.47378,
-   "description": "位於山口縣的都市公園。",
+   "lat": 34.154306,
+   "lng": 131.437556,
+   "description": "1973年為紀念明治維新百年開園的山口市公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的都市公園。"
+     "description": "1973年為紀念明治維新百年開園的山口市公園。"
     },
     "zh-Hans": {
-     "description": "位于山口县的都市公园。"
+     "description": "1973年为纪念明治维新百年开园的山口市公园。"
     },
     "en": {
-     "description": "An urban park in Yamaguchi Prefecture."
+     "description": "Opened in 1973 to mark 100 years since the Meiji Restoration.",
+     "name": "Ishin Centenary Park"
     },
     "ja": {
-     "description": "山口県にある都市公園。"
+     "description": "明治維新100年を記念して1973年に開園した。"
     }
    }
   },
@@ -2163,24 +2188,25 @@
    "name": "常磐公園",
    "prefecture": "山口県",
    "address": "山口県宇部市",
-   "lat": 33.95158,
-   "lng": 131.24672,
-   "description": "位於山口縣的都市公園。",
-   "source_url": "https://j100s.com/toshikouen.html",
+   "lat": 33.945778,
+   "lng": 131.283083,
+   "description": "常盤湖畔的公園，有動物園與戶外雕刻展。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9B%A4%E5%85%AC%E5%9C%92_%28%E5%AE%87%E9%83%A8%E5%B8%82%29",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的都市公園。"
+     "description": "常盤湖畔的公園，有動物園與戶外雕刻展。"
     },
     "zh-Hans": {
-     "description": "位于山口县的都市公园。"
+     "description": "常盘湖畔的公园，有动物园与户外雕刻展。"
     },
     "en": {
-     "description": "An urban park in Yamaguchi Prefecture."
+     "description": "A lakeside park in Ube with a zoo of natural habitats.",
+     "name": "Tokiwa Park (Ube)"
     },
     "ja": {
-     "description": "山口県にある都市公園。"
+     "description": "常盤湖を中心とする公園。生息環境展示の動物園がある。"
     }
    }
   },
@@ -2191,23 +2217,23 @@
    "address": "徳島県徳島市",
    "lat": 34.075222,
    "lng": 134.555083,
-   "description": "位於德島縣的都市公園。",
+   "description": "德島城遺址，復原了鷲之門。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tokushima Central Park",
-     "description": "An urban park in Tokushima Prefecture."
+     "description": "The site of Tokushima Castle, with its Eagle Gate rebuilt."
     },
     "zh-Hant": {
-     "description": "位於德島縣的都市公園。"
+     "description": "德島城遺址，復原了鷲之門。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的都市公园。"
+     "description": "德岛城遗址，复原了鹫之门。"
     },
     "ja": {
-     "description": "徳島県にある都市公園。"
+     "description": "徳島城の跡。鷲の門が復元されている。"
     }
    }
   },
@@ -2218,23 +2244,23 @@
    "address": "香川県高松市",
    "lat": 34.329583,
    "lng": 134.043889,
-   "description": "位於香川縣的都市公園。",
+   "description": "江戶初期築成，為日本文化財庭園中面積最大者。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ritsurin Garden",
-     "description": "An urban park in Kagawa Prefecture."
+     "description": "An Edo-period lord's garden, the largest among Japan's protected gardens."
     },
     "zh-Hant": {
-     "description": "位於香川縣的都市公園。"
+     "description": "江戶初期築成，為日本文化財庭園中面積最大者。"
     },
     "zh-Hans": {
-     "description": "位于香川县的都市公园。"
+     "description": "江户初期筑成，为日本文化财庭园中面积最大者。"
     },
     "ja": {
-     "description": "香川県にある都市公園。"
+     "description": "江戸時代の大名庭園。文化財庭園では国内最大の広さ。"
     }
    }
   },
@@ -2245,23 +2271,23 @@
    "address": "愛媛県松山市",
    "lat": 33.84475,
    "lng": 132.765361,
-   "description": "位於愛媛縣的都市公園。",
+   "description": "松山城所在的城山與山麓公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%9D%BE%E5%B1%B1%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shiroyama Park",
-     "description": "An urban park in Ehime Prefecture."
+     "description": "The hill of Matsuyama Castle and the park below it."
     },
     "zh-Hant": {
-     "description": "位於愛媛縣的都市公園。"
+     "description": "松山城所在的城山與山麓公園。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的都市公园。"
+     "description": "松山城所在的城山与山麓公园。"
     },
     "ja": {
-     "description": "愛媛県にある都市公園。"
+     "description": "松山城の立つ城山とそのふもとの公園。"
     }
    }
   },
@@ -2272,22 +2298,23 @@
    "address": "愛媛県北宇和郡津島町",
    "lat": 33.133306,
    "lng": 132.504833,
-   "description": "位於愛媛縣的都市公園。",
+   "description": "1985年開園的大型日本庭園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%A5%BD%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的都市公園。"
+     "description": "1985年開園的大型日本庭園。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的都市公园。"
+     "description": "1985年开园的大型日本庭园。"
     },
     "en": {
-     "description": "An urban park in Ehime Prefecture."
+     "description": "A large Japanese garden opened in 1985 near Uwajima.",
+     "name": "Nanrakuen"
     },
     "ja": {
-     "description": "愛媛県にある都市公園。"
+     "description": "1985年に開園した宇和島市の日本庭園。"
     }
    }
   },
@@ -2298,23 +2325,22 @@
    "address": "高知県高知市",
    "lat": 33.509667,
    "lng": 133.501306,
-   "description": "位於高知縣的都市公園。",
+   "description": "高知縣的綜合運動公園，亦為職棒春訓地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E7%9C%8C%E7%AB%8B%E6%98%A5%E9%87%8E%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
-   "coord_precision": "exact",
+   "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
-    "en": {
-     "name": "Kochi Athletic Recreation Park",
-     "description": "An urban park in Kochi Prefecture."
-    },
     "zh-Hant": {
-     "description": "位於高知縣的都市公園。"
+     "description": "高知縣的綜合運動公園，亦為職棒春訓地。"
     },
     "zh-Hans": {
-     "description": "位于高知县的都市公园。"
+     "description": "高知县的综合运动公园，亦为职棒春训地。"
+    },
+    "en": {
+     "description": "A large sports park in Haruno, Kochi."
     },
     "ja": {
-     "description": "高知県にある都市公園。"
+     "description": "高知市春野町にある総合運動公園。"
     }
    }
   },
@@ -2325,23 +2351,23 @@
    "address": "福岡県北九州市",
    "lat": 33.918167,
    "lng": 130.727222,
-   "description": "位於福岡縣的都市公園。",
+   "description": "頓田蓄水池周邊、北九州市最大的公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E3%83%BB%E9%9F%BF%E7%81%98%E7%B7%91%E5%9C%B0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hibikinada Green Park",
-     "description": "An urban park in Fukuoka Prefecture."
+     "description": "Kitakyushu's largest park, around the Tonda reservoir."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的都市公園。"
+     "description": "頓田蓄水池周邊、北九州市最大的公園。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的都市公园。"
+     "description": "顿田蓄水池周边、北九州市最大的公园。"
     },
     "ja": {
-     "description": "福岡県にある都市公園。"
+     "description": "頓田貯水池を囲む、北九州市で最大の公園。"
     }
    }
   },
@@ -2352,22 +2378,23 @@
    "address": "福岡県豊前市",
    "lat": 33.6115,
    "lng": 131.13019,
-   "description": "位於福岡縣的都市公園。",
+   "description": "豐前市的天地山公園。",
    "source_url": "https://j100s.com/toshikouen.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的都市公園。"
+     "description": "豐前市的天地山公園。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的都市公园。"
+     "description": "丰前市的天地山公园。"
     },
     "en": {
-     "description": "An urban park in Fukuoka Prefecture."
+     "description": "A general park in Buzen.",
+     "name": "Tenchiyama Park"
     },
     "ja": {
-     "description": "福岡県にある都市公園。"
+     "description": "豊前市にある総合公園。"
     }
    }
   },
@@ -2378,23 +2405,23 @@
    "address": "福岡県福岡市",
    "lat": 33.659222,
    "lng": 130.353472,
-   "description": "位於福岡縣的都市公園。",
+   "description": "沙洲「海之中道」上的廣闊國營公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%B5%B7%E3%81%AE%E4%B8%AD%E9%81%93%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Uminonakamichi Seaside Park",
-     "description": "An urban park in Fukuoka Prefecture."
+     "description": "A national government park on the Uminonakamichi sandbar."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的都市公園。"
+     "description": "沙洲「海之中道」上的廣闊國營公園。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的都市公园。"
+     "description": "沙洲「海之中道」上的广阔国营公园。"
     },
     "ja": {
-     "description": "福岡県にある都市公園。"
+     "description": "砂州「海の中道」に広がる国営公園。"
     }
    }
   },
@@ -2405,23 +2432,23 @@
    "address": "福岡県福岡市",
    "lat": 33.575222,
    "lng": 130.389167,
-   "description": "位於福岡縣的都市公園。",
+   "description": "福岡市動植物園與周邊的賞花公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mount Ōyasumi",
-     "description": "An urban park in Fukuoka Prefecture."
+     "description": "The hill of Fukuoka's zoo and botanical garden, known for cherry trees."
     },
     "zh-Hant": {
-     "description": "位於福岡縣的都市公園。"
+     "description": "福岡市動植物園與周邊的賞花公園。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的都市公园。"
+     "description": "福冈市动植物园与周边的赏花公园。"
     },
     "ja": {
-     "description": "福岡県にある都市公園。"
+     "description": "福岡市動植物園とその周りの公園。桜の名所。"
     }
    }
   },
@@ -2432,23 +2459,23 @@
    "address": "佐賀県佐賀市",
    "lat": 33.2444,
    "lng": 130.3015,
-   "description": "位於佐賀縣的都市公園。",
+   "description": "佐賀城遺址，護城河畔櫻花與樟樹並立。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%9F%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Saga Castle Park",
-     "description": "An urban park in Saga Prefecture."
+     "description": "The moated site of Saga Castle with cherry and great camphor trees."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的都市公園。"
+     "description": "佐賀城遺址，護城河畔櫻花與樟樹並立。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的都市公园。"
+     "description": "佐贺城遗址，护城河畔樱花与樟树并立。"
     },
     "ja": {
-     "description": "佐賀県にある都市公園。"
+     "description": "佐賀城の跡。濠の周りは桜の名所で、楠の大木が残る。"
     }
    }
   },
@@ -2459,22 +2486,23 @@
    "address": "長崎県諫早市",
    "lat": 32.840278,
    "lng": 130.043889,
-   "description": "位於長崎縣的都市公園。",
+   "description": "諫早城遺址在內的120公頃森林公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的都市公園。"
+     "description": "諫早城遺址在內的120公頃森林公園。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的都市公园。"
+     "description": "谏早城遗址在内的120公顷森林公园。"
     },
     "en": {
-     "description": "An urban park in Nagasaki Prefecture."
+     "description": "A 120-hectare park that includes the site of Isahaya Castle.",
+     "name": "Uwayama Park"
     },
     "ja": {
-     "description": "長崎県にある都市公園。"
+     "description": "諫早城の本丸跡を含む120haの公園。"
     }
    }
   },
@@ -2485,23 +2513,23 @@
    "address": "熊本県熊本市",
    "lat": 32.768333,
    "lng": 130.756667,
-   "description": "位於熊本縣的都市公園。",
+   "description": "湧泉匯成的江津湖畔公園，5至6月有螢火蟲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%89%8D%E5%AF%BA%E6%B1%9F%E6%B4%A5%E6%B9%96%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Suizenji Ezuko Park",
-     "description": "An urban park in Kumamoto Prefecture."
+     "description": "A park around spring-fed Lake Ezu, with fireflies in early summer."
     },
     "zh-Hant": {
-     "description": "位於熊本縣的都市公園。"
+     "description": "湧泉匯成的江津湖畔公園，5至6月有螢火蟲。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的都市公园。"
+     "description": "涌泉汇成的江津湖畔公园，5至6月有萤火虫。"
     },
     "ja": {
-     "description": "熊本県にある都市公園。"
+     "description": "湧水の江津湖を中心とする公園。初夏にはホタルが舞う。"
     }
    }
   },
@@ -2512,23 +2540,23 @@
    "address": "熊本県牛深市",
    "lat": 32.19879,
    "lng": 130.02035,
-   "description": "位於熊本縣的都市公園。",
+   "description": "天草下島南端牛深的公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%81%B6%E3%81%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ushibuka Park",
-     "description": "An urban park in Kumamoto Prefecture."
+     "description": "A park in Ushibuka at the southern tip of Amakusa."
     },
     "zh-Hant": {
-     "description": "位於熊本縣的都市公園。"
+     "description": "天草下島南端牛深的公園。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的都市公园。"
+     "description": "天草下岛南端牛深的公园。"
     },
     "ja": {
-     "description": "熊本県にある都市公園。"
+     "description": "天草下島の南端、牛深にある公園。"
     }
    }
   },
@@ -2539,22 +2567,23 @@
    "address": "大分県大分市",
    "lat": 33.211667,
    "lng": 131.655556,
-   "description": "位於大分縣的都市公園。",
+   "description": "約60公頃的大分縣營自然公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%B1%B1%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的都市公園。"
+     "description": "約60公頃的大分縣營自然公園。"
     },
     "zh-Hans": {
-     "description": "位于大分县的都市公园。"
+     "description": "约60公顷的大分县营自然公园。"
     },
     "en": {
-     "description": "An urban park in Oita Prefecture."
+     "description": "A 60-hectare prefectural nature park in Oita.",
+     "name": "Takaosan Nature Park"
     },
     "ja": {
-     "description": "大分県にある都市公園。"
+     "description": "約60haの広さをもつ大分県営の公園。"
     }
    }
   },
@@ -2565,23 +2594,23 @@
    "address": "宮崎県宮崎市",
    "lat": 31.82575,
    "lng": 131.449528,
-   "description": "位於宮崎縣的都市公園。",
+   "description": "宮崎縣的大型運動公園，職棒春訓聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Miyazaki Prefectural Comprehensive Sports Park",
-     "description": "An urban park in Miyazaki Prefecture."
+     "description": "A leafy sports complex in Miyazaki."
     },
     "zh-Hant": {
-     "description": "位於宮崎縣的都市公園。"
+     "description": "宮崎縣的大型運動公園，職棒春訓聞名。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的都市公园。"
+     "description": "宫崎县的大型运动公园，职棒春训闻名。"
     },
     "ja": {
-     "description": "宮崎県にある都市公園。"
+     "description": "緑の多い宮崎県の総合運動公園。"
     }
    }
   },
@@ -2592,23 +2621,23 @@
    "address": "宮崎県西都市",
    "lat": 32.117778,
    "lng": 131.389444,
-   "description": "位於宮崎縣的都市公園。",
+   "description": "日本最早正式學術調查的大古墳群。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%BD%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Saitobaru Kofun Cluster",
-     "description": "An urban park in Miyazaki Prefecture."
+     "description": "A great field of burial mounds, the first in Japan to be scientifically excavated."
     },
     "zh-Hant": {
-     "description": "位於宮崎縣的都市公園。"
+     "description": "日本最早正式學術調查的大古墳群。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的都市公园。"
+     "description": "日本最早正式学术调查的大古坟群。"
     },
     "ja": {
-     "description": "宮崎県にある都市公園。"
+     "description": "日本で初めて本格的な学術調査が行われた古墳群。"
     }
    }
   },
@@ -2619,23 +2648,23 @@
    "address": "鹿児島県鹿児島市",
    "lat": 31.633583,
    "lng": 130.594778,
-   "description": "位於鹿兒島縣的都市公園。",
+   "description": "可遠眺櫻島的鹿兒島縣立公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%90%89%E9%87%8E%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kagoshima Prefectural Yoshino Park",
-     "description": "An urban park in Kagoshima Prefecture."
+     "description": "A prefectural park with a view across the bay to Sakurajima."
     },
     "zh-Hant": {
-     "description": "位於鹿兒島縣的都市公園。"
+     "description": "可遠眺櫻島的鹿兒島縣立公園。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的都市公园。"
+     "description": "可远眺樱岛的鹿儿岛县立公园。"
     },
     "ja": {
-     "description": "鹿児島県にある都市公園。"
+     "description": "錦江湾の向こうに桜島を望む鹿児島県立の公園。"
     }
    }
   },
@@ -2646,23 +2675,23 @@
    "address": "沖縄県国頭郡本部町",
    "lat": 26.690972,
    "lng": 127.877917,
-   "description": "位於沖繩縣的都市公園。",
+   "description": "美麗海水族館所在的海洋博公園，首里城亦為其一部分。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%B2%96%E7%B8%84%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Okinawa Commemorative National Government Park",
-     "description": "An urban park in Okinawa Prefecture."
+     "description": "A national park with the Churaumi Aquarium; Shuri Castle Park is its other half."
     },
     "zh-Hant": {
-     "description": "位於沖繩縣的都市公園。"
+     "description": "美麗海水族館所在的海洋博公園，首里城亦為其一部分。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的都市公园。"
+     "description": "美丽海水族馆所在的海洋博公园，首里城亦为其一部分。"
     },
     "ja": {
-     "description": "沖縄県にある都市公園。"
+     "description": "沖縄美ら海水族館のある海洋博公園と、首里城公園からなる。"
     }
    }
   },
@@ -2673,22 +2702,23 @@
    "address": "沖縄県宮古郡城辺町",
    "lat": 24.719167,
    "lng": 125.468611,
-   "description": "位於沖繩縣的都市公園。",
+   "description": "長約2公里、寬約250公尺的細長海岬。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%AE%89%E5%90%8D%E5%B2%AC",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的都市公園。"
+     "description": "長約2公里、寬約250公尺的細長海岬。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的都市公园。"
+     "description": "长约2公里、宽约250公尺的细长海岬。"
     },
     "en": {
-     "description": "An urban park in Okinawa Prefecture."
+     "description": "A slender cape 2 km long on the south-eastern tip of Miyako Island.",
+     "name": "Cape Higashi-Hennazaki Park"
     },
     "ja": {
-     "description": "沖縄県にある都市公園。"
+     "description": "長さ約2km、最大幅250mの細長い岬。"
     }
    }
   }

@@ -30,22 +30,23 @@
    "address": "北海道北見市",
    "lat": 43.855278,
    "lng": 143.753056,
-   "description": "位於北海道的水庫湖。",
+   "description": "北見市的水壩湖，位於常呂川水系仁頃川。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E9%87%8C%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水庫湖。"
+     "description": "北見市的水壩湖，位於常呂川水系仁頃川。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水库湖。"
+     "description": "北见市的水坝湖，位于常吕川水系仁顷川。"
     },
     "en": {
-     "description": "A dam lake in Hokkaido."
+     "description": "A reservoir in Kitami, formed by the Tomisato Dam on the Nikoro River.",
+     "name": "Lake Tomisato"
     },
     "ja": {
-     "description": "北海道にあるダム湖。"
+     "description": "北見市にある富里ダムの湖。常呂川水系の仁頃川をせき止めてできた。"
     }
    }
   },
@@ -56,23 +57,23 @@
    "address": "北海道上川郡美瑛町",
    "lat": 43.611944,
    "lng": 142.524167,
-   "description": "位於北海道的水庫湖。",
+   "description": "美瑛町的灌溉用土壩，為土木學會選獎土木遺產，春櫻、夏薰衣草、秋楓各有風情。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E5%8F%B0%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Seidai Dam",
-     "description": "A dam lake in Hokkaido."
+     "description": "A park around a heritage irrigation dam in Biei, with cherry blossoms, lavender and autumn leaves."
     },
     "zh-Hant": {
-     "description": "位於北海道的水庫湖。"
+     "description": "美瑛町的灌溉用土壩，為土木學會選獎土木遺產，春櫻、夏薰衣草、秋楓各有風情。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水库湖。"
+     "description": "美瑛町的灌溉用土坝，为土木学会选奖土木遗产，春樱、夏薰衣草、秋枫各有风情。"
     },
     "ja": {
-     "description": "北海道にあるダム湖。"
+     "description": "美瑛町にある灌漑用ダムの公園。土木遺産に選ばれ、春の桜、初夏のラベンダー、秋の紅葉が楽しめる。"
     }
    }
   },
@@ -83,22 +84,23 @@
    "address": "北海道空知郡南富良野町",
    "lat": 43.129722,
    "lng": 142.443083,
-   "description": "位於北海道的水庫湖。",
+   "description": "富良野南方的水壩湖，金山水壩為北海道唯一的中空重力式水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水庫湖。"
+     "description": "富良野南方的水壩湖，金山水壩為北海道唯一的中空重力式水壩。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水库湖。"
+     "description": "富良野南方的水坝湖，金山水坝为北海道唯一的中空重力式水坝。"
     },
     "en": {
-     "description": "A dam lake in Hokkaido."
+     "description": "The lake of Kanayama Dam on the Sorachi River, Hokkaido's only hollow gravity dam.",
+     "name": "Lake Kanayama"
     },
     "ja": {
-     "description": "北海道にあるダム湖。"
+     "description": "空知川の金山ダムがつくる湖。ダムは道内唯一の中空重力式コンクリートダム。"
     }
    }
   },
@@ -109,22 +111,23 @@
    "address": "北海道札幌市",
    "lat": 42.915833,
    "lng": 141.153611,
-   "description": "位於北海道的水庫湖。",
+   "description": "定山溪上游的豐平峽水壩湖，位於支笏洞爺國立公園內，為著名賞楓地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B9%B3%E5%B3%A1%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水庫湖。"
+     "description": "定山溪上游的豐平峽水壩湖，位於支笏洞爺國立公園內，為著名賞楓地。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水库湖。"
+     "description": "定山溪上游的丰平峡水坝湖，位于支笏洞爷国立公园内，为著名赏枫地。"
     },
     "en": {
-     "description": "A dam lake in Hokkaido."
+     "description": "The lake of Hoheikyo Dam above Jozankei, one of Sapporo's best places for autumn leaves.",
+     "name": "Lake Jozan"
     },
     "ja": {
-     "description": "北海道にあるダム湖。"
+     "description": "定山渓の上流、豊平峡ダムの湖。支笏洞爺国立公園内にあり、紅葉の名所として知られる。"
     }
    }
   },
@@ -135,22 +138,23 @@
    "address": "北海道函館市",
    "lat": 41.835,
    "lng": 140.773333,
-   "description": "位於北海道的水庫湖。",
+   "description": "函館的水道專用水庫，笹流水壩為日本最早的扶壁式水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E6%B5%81%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的水庫湖。"
+     "description": "函館的水道專用水庫，笹流水壩為日本最早的扶壁式水壩。"
     },
     "zh-Hans": {
-     "description": "位于北海道的水库湖。"
+     "description": "函馆的水道专用水库，笹流水坝为日本最早的扶壁式水坝。"
     },
     "en": {
-     "description": "A dam lake in Hokkaido."
+     "description": "A water supply reservoir in Hakodate, held by Japan's first buttress dam.",
+     "name": "Sasanagare Reservoir"
     },
     "ja": {
-     "description": "北海道にあるダム湖。"
+     "description": "函館市の水道専用貯水池。笹流ダムは日本初のバットレスダム。"
     }
    }
   },
@@ -161,23 +165,23 @@
    "address": "青森県むつ市",
    "lat": 41.270361,
    "lng": 140.888167,
-   "description": "位於青森縣的水庫湖。",
+   "description": "下北半島川內川上的水壩湖，湖畔有本州最北的公路休息站。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%81%8B%E3%82%8F%E3%81%86%E3%81%A1%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Roadside station Kawauchiko",
-     "description": "A dam lake in Aomori Prefecture."
+     "description": "A reservoir on the Shimokita Peninsula, with Honshu's northernmost roadside station."
     },
     "zh-Hant": {
-     "description": "位於青森縣的水庫湖。"
+     "description": "下北半島川內川上的水壩湖，湖畔有本州最北的公路休息站。"
     },
     "zh-Hans": {
-     "description": "位于青森县的水库湖。"
+     "description": "下北半岛川内川上的水坝湖，湖畔有本州最北的公路休息站。"
     },
     "ja": {
-     "description": "青森県にあるダム湖。"
+     "description": "下北半島の川内川にあるダム湖。湖畔に本州最北の道の駅がある。"
     }
    }
   },
@@ -188,22 +192,23 @@
    "address": "岩手県盛岡市",
    "lat": 39.8269,
    "lng": 141.3733,
-   "description": "位於岩手縣的水庫湖。",
+   "description": "盛岡市藪川的水壩湖，為當地人氣休閒地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%B4%9E%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的水庫湖。"
+     "description": "盛岡市藪川的水壩湖，為當地人氣休閒地。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的水库湖。"
+     "description": "盛冈市薮川的水坝湖，为当地人气休闲地。"
     },
     "en": {
-     "description": "A dam lake in Iwate Prefecture."
+     "description": "A popular recreation lake in Yabukawa, Morioka, formed by the Gando Dam.",
+     "name": "Lake Gando"
     },
     "ja": {
-     "description": "岩手県にあるダム湖。"
+     "description": "盛岡市薮川の岩洞ダムがつくる湖。地域のレクリエーションの場として親しまれる。"
     }
    }
   },
@@ -214,23 +219,23 @@
    "address": "岩手県盛岡市",
    "lat": 39.675033,
    "lng": 141.008953,
-   "description": "位於岩手縣的水庫湖。",
+   "description": "盛岡市西方雫石川上的水壩湖，可遠眺岩手山，湖畔有繫溫泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%80%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Gosho",
-     "description": "A dam lake in Iwate Prefecture."
+     "description": "A reservoir west of Morioka on the Shizukuishi River, formed by the Gosho Dam."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的水庫湖。"
+     "description": "盛岡市西方雫石川上的水壩湖，可遠眺岩手山，湖畔有繫溫泉。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的水库湖。"
+     "description": "盛冈市西方雫石川上的水坝湖，可远眺岩手山，湖畔有系温泉。"
     },
     "ja": {
-     "description": "岩手県にあるダム湖。"
+     "description": "盛岡市と雫石町にまたがる、雫石川の御所ダムがつくる湖。"
     }
    }
   },
@@ -241,22 +246,23 @@
    "address": "岩手県花巻市",
    "lat": 39.3431,
    "lng": 141.3186,
-   "description": "位於岩手縣的水庫湖。",
+   "description": "花卷市猿石川上的水壩湖，田瀨水壩為高81.5公尺的重力式水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%80%AC%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的水庫湖。"
+     "description": "花卷市猿石川上的水壩湖，田瀨水壩為高81.5公尺的重力式水壩。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的水库湖。"
+     "description": "花卷市猿石川上的水坝湖，田濑水坝为高81.5公尺的重力式水坝。"
     },
     "en": {
-     "description": "A dam lake in Iwate Prefecture."
+     "description": "A reservoir in Hanamaki formed by the 81.5 m Tase Dam.",
+     "name": "Lake Tase"
     },
     "ja": {
-     "description": "岩手県にあるダム湖。"
+     "description": "花巻市の猿ヶ石川にある、高さ81.5mの田瀬ダムがつくる湖。"
     }
    }
   },
@@ -267,23 +273,23 @@
    "address": "岩手県和賀郡西和賀町",
    "lat": 39.300361,
    "lng": 140.875611,
-   "description": "位於岩手縣的水庫湖。",
+   "description": "西和賀町和賀川上的水壩湖，湖畔有公路休息站與溫泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%8C%A6%E7%A7%8B%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Roadside station Kinshuko",
-     "description": "A dam lake in Iwate Prefecture."
+     "description": "A reservoir in Nishiwaga formed by the Yuda Dam, with a roadside station on its shore."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的水庫湖。"
+     "description": "西和賀町和賀川上的水壩湖，湖畔有公路休息站與溫泉。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的水库湖。"
+     "description": "西和贺町和贺川上的水坝湖，湖畔有公路休息站与温泉。"
     },
     "ja": {
-     "description": "岩手県にあるダム湖。"
+     "description": "西和賀町にある湯田ダムの湖。湖畔に道の駅がある。"
     }
    }
   },
@@ -294,22 +300,23 @@
    "address": "宮城県黒川郡大和町",
    "lat": 38.4344,
    "lng": 140.8217,
-   "description": "位於宮城縣的水庫湖。",
+   "description": "大和町的南川水壩湖，因鄰近七森群山而得名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%B7%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的水庫湖。"
+     "description": "大和町的南川水壩湖，因鄰近七森群山而得名。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的水库湖。"
+     "description": "大和町的南川水坝湖，因邻近七森群山而得名。"
     },
     "en": {
-     "description": "A dam lake in Miyagi Prefecture."
+     "description": "A reservoir in Taiwa at the foot of the seven Nanatsumori hills.",
+     "name": "Lake Nanatsumori"
     },
     "ja": {
-     "description": "宮城県にあるダム湖。"
+     "description": "大和町の南川ダムがつくる湖。七ツ森の山々のふもとにある。"
     }
    }
   },
@@ -320,22 +327,23 @@
    "address": "宮城県黒川郡大和町",
    "lat": 38.387222,
    "lng": 140.822222,
-   "description": "位於宮城縣的水庫湖。",
+   "description": "大和町的宮床水壩湖，為吉田川治水與供水而建。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%BA%8A%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的水庫湖。"
+     "description": "大和町的宮床水壩湖，為吉田川治水與供水而建。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的水库湖。"
+     "description": "大和町的宫床水坝湖，为吉田川治水与供水而建。"
     },
     "en": {
-     "description": "A dam lake in Miyagi Prefecture."
+     "description": "A reservoir in Taiwa formed by the Miyatoko Dam for flood control and water supply.",
+     "name": "Lake Asahina"
     },
     "ja": {
-     "description": "宮城県にあるダム湖。"
+     "description": "大和町の宮床ダムがつくる湖。吉田川の治水と水道のために造られた。"
     }
    }
   },
@@ -346,22 +354,23 @@
    "address": "宮城県柴田郡川崎町",
    "lat": 38.2022,
    "lng": 140.6975,
-   "description": "位於宮城縣的水庫湖。",
+   "description": "川崎町的水壩湖，為名取川水系碁石川上的釜房水壩所形成，供應仙台用水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E6%88%BF%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的水庫湖。"
+     "description": "川崎町的水壩湖，為名取川水系碁石川上的釜房水壩所形成，供應仙台用水。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的水库湖。"
+     "description": "川崎町的水坝湖，为名取川水系碁石川上的釜房水坝所形成，供应仙台用水。"
     },
     "en": {
-     "description": "A dam lake in Miyagi Prefecture."
+     "description": "A reservoir in Kawasaki, Miyagi, formed by the Kamafusa Dam.",
+     "name": "Lake Kamafusa"
     },
     "ja": {
-     "description": "宮城県にあるダム湖。"
+     "description": "川崎町の碁石川にある釜房ダムの湖。仙台圏の水がめの一つ。"
     }
    }
   },
@@ -372,22 +381,23 @@
    "address": "宮城県刈田郡七ヶ宿町",
    "lat": 37.959444,
    "lng": 140.513056,
-   "description": "位於宮城縣的水庫湖。",
+   "description": "白石川上的水壩湖，為仙台都市圈的重要水源。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E3%83%B6%E5%AE%BF%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的水庫湖。"
+     "description": "白石川上的水壩湖，為仙台都市圈的重要水源。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的水库湖。"
+     "description": "白石川上的水坝湖，为仙台都市圈的重要水源。"
     },
     "en": {
-     "description": "A dam lake in Miyagi Prefecture."
+     "description": "A reservoir on the Shiroishi River that supplies water to greater Sendai.",
+     "name": "Lake Shichikashuku"
     },
     "ja": {
-     "description": "宮城県にあるダム湖。"
+     "description": "白石川の七ヶ宿ダムがつくる湖。仙台都市圏の発展を支える水源となっている。"
     }
    }
   },
@@ -398,22 +408,23 @@
    "address": "秋田県仙北市",
    "lat": 39.8309,
    "lng": 140.64026,
-   "description": "位於秋田縣的水庫湖。",
+   "description": "玉川上的水壩湖，水壩高100公尺，上游有玉川溫泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E3%83%80%E3%83%A0_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的水庫湖。"
+     "description": "玉川上的水壩湖，水壩高100公尺，上游有玉川溫泉。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的水库湖。"
+     "description": "玉川上的水坝湖，水坝高100公尺，上游有玉川温泉。"
     },
     "en": {
-     "description": "A dam lake in Akita Prefecture."
+     "description": "A reservoir on the Tama River behind a 100 m dam, downstream of Tamagawa Onsen.",
+     "name": "Lake Hosen"
     },
     "ja": {
-     "description": "秋田県にあるダム湖。"
+     "description": "玉川にある高さ100mの玉川ダムがつくる湖。上流に玉川温泉がある。"
     }
    }
   },
@@ -424,22 +435,23 @@
    "address": "山形県西村山郡西川町",
    "lat": 38.455278,
    "lng": 140.038611,
-   "description": "位於山形縣的水庫湖。",
+   "description": "寒河江水壩形成的湖，水壩高112公尺，為山形縣最大。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的水庫湖。"
+     "description": "寒河江水壩形成的湖，水壩高112公尺，為山形縣最大。"
     },
     "zh-Hans": {
-     "description": "位于山形县的水库湖。"
+     "description": "寒河江水坝形成的湖，水坝高112公尺，为山形县最大。"
     },
     "en": {
-     "description": "A dam lake in Yamagata Prefecture."
+     "description": "The lake of the 112 m Sagae Dam, the largest dam in Yamagata.",
+     "name": "Lake Gassan"
     },
     "ja": {
-     "description": "山形県にあるダム湖。"
+     "description": "高さ112mで山形県最大の寒河江ダムがつくる湖。"
     }
    }
   },
@@ -450,22 +462,23 @@
    "address": "福島県岩瀬郡天栄村",
    "lat": 37.271667,
    "lng": 140.076111,
-   "description": "位於福島縣的水庫湖。",
+   "description": "羽鳥水壩的蓄水量居日本土壩之冠，湖底沉有舊羽鳥村聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%B3%A5%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的水庫湖。"
+     "description": "羽鳥水壩的蓄水量居日本土壩之冠，湖底沉有舊羽鳥村聚落。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的水库湖。"
+     "description": "羽鸟水坝的蓄水量居日本土坝之冠，湖底沉有旧羽鸟村聚落。"
     },
     "en": {
-     "description": "A dam lake in Fukushima Prefecture."
+     "description": "The lake of one of Japan's largest earth dams; the old village of Hatori lies beneath it.",
+     "name": "Lake Hatori"
     },
     "ja": {
-     "description": "福島県にあるダム湖。"
+     "description": "アースダムとして国内最大級の羽鳥ダムの湖。湖底には旧羽鳥村の集落が沈む。"
     }
    }
   },
@@ -476,22 +489,23 @@
    "address": "福島県南会津郡只見町",
    "lat": 37.3106,
    "lng": 139.287,
-   "description": "位於福島縣的水庫湖。",
+   "description": "只見川上的水壩湖，水壩高145公尺，為日本屈指可數的大型水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%AD%90%E5%80%89%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的水庫湖。"
+     "description": "只見川上的水壩湖，水壩高145公尺，為日本屈指可數的大型水壩。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的水库湖。"
+     "description": "只见川上的水坝湖，水坝高145公尺，为日本屈指可数的大型水坝。"
     },
     "en": {
-     "description": "A dam lake in Fukushima Prefecture."
+     "description": "A lake on the Tadami River behind the 145 m Tagokura Dam, one of Japan's largest.",
+     "name": "Lake Tagokura"
     },
     "ja": {
-     "description": "福島県にあるダム湖。"
+     "description": "只見川にある高さ145mの田子倉ダムがつくる湖。日本有数の規模を誇る。"
     }
    }
   },
@@ -502,22 +516,23 @@
    "address": "福島県南会津郡桧枝岐村、新潟県魚沼市",
    "lat": 37.1536,
    "lng": 139.2497,
-   "description": "位於福島縣、新潟縣的水庫湖。",
+   "description": "只見川最上游的大型水壩湖，為三島由紀夫小說《沉落的瀑布》的舞台。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%8F%AA%E8%A6%8B%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣、新潟縣的水庫湖。"
+     "description": "只見川最上游的大型水壩湖，為三島由紀夫小說《沉落的瀑布》的舞台。"
     },
     "zh-Hans": {
-     "description": "位于福岛县、新潟县的水库湖。"
+     "description": "只见川最上游的大型水坝湖，为三岛由纪夫小说《沉落的瀑布》的舞台。"
     },
     "en": {
-     "description": "A dam lake in Fukushima and Niigata Prefectures."
+     "description": "A vast lake at the head of the Tadami River, the setting for Yukio Mishima's novel \"The Sunken Waterfall\".",
+     "name": "Lake Okutadami"
     },
     "ja": {
-     "description": "福島県・新潟県にあるダム湖。"
+     "description": "只見川最上流部の奥只見ダムがつくる巨大な湖。三島由紀夫の小説『沈める滝』の舞台となった。"
     }
    }
   },
@@ -528,22 +543,23 @@
    "address": "群馬県利根郡みなかみ町",
    "lat": 36.9114,
    "lng": 139.056,
-   "description": "位於群馬縣的水庫湖。",
+   "description": "利根川最上游的水壩湖，矢木澤水壩為高131公尺的拱壩，供應首都圈用水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E6%9C%A8%E6%B2%A2%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的水庫湖。"
+     "description": "利根川最上游的水壩湖，矢木澤水壩為高131公尺的拱壩，供應首都圈用水。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水库湖。"
+     "description": "利根川最上游的水坝湖，矢木泽水坝为高131公尺的拱坝，供应首都圈用水。"
     },
     "en": {
-     "description": "A dam lake in Gunma Prefecture."
+     "description": "A lake at the head of the Tone River behind the 131 m Yagisawa arch dam, a key source of Tokyo's water.",
+     "name": "Lake Okutone"
     },
     "ja": {
-     "description": "群馬県にあるダム湖。"
+     "description": "利根川最上流部の湖。高さ131mのアーチ式・矢木沢ダムが首都圏の水を支える。"
     }
    }
   },
@@ -554,23 +570,23 @@
    "address": "群馬県利根郡みなかみ町",
    "lat": 36.891944,
    "lng": 139.091111,
-   "description": "位於群馬縣的水庫湖。",
+   "description": "水上町的水壩湖，奈良俁水壩為利根川水系最高的水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E4%BF%A3%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Naramata",
-     "description": "A dam lake in Gunma Prefecture."
+     "description": "A lake in Minakami behind the Naramata Dam, the tallest in the Tone River system."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的水庫湖。"
+     "description": "水上町的水壩湖，奈良俁水壩為利根川水系最高的水壩。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水库湖。"
+     "description": "水上町的水坝湖，奈良俣水坝为利根川水系最高的水坝。"
     },
     "ja": {
-     "description": "群馬県にあるダム湖。"
+     "description": "みなかみ町にある奈良俣ダムの湖。ダムの高さは利根川水系で最も高い。"
     }
    }
   },
@@ -581,22 +597,23 @@
    "address": "群馬県吾妻郡六合村",
    "lat": 36.718611,
    "lng": 138.641389,
-   "description": "位於群馬縣的水庫湖。",
+   "description": "標高約1500公尺的高原湖，水壩為日本最早的發電用堆石壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%8D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的水庫湖。"
+     "description": "標高約1500公尺的高原湖，水壩為日本最早的發電用堆石壩。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水库湖。"
+     "description": "标高约1500公尺的高原湖，水坝为日本最早的发电用堆石坝。"
     },
     "en": {
-     "description": "A dam lake in Gunma Prefecture."
+     "description": "A highland lake at about 1,500 m, formed by Japan's first rockfill dam for power generation.",
+     "name": "Lake Nozori"
     },
     "ja": {
-     "description": "群馬県にあるダム湖。"
+     "description": "標高約1500mの高原にある湖。野反ダムは発電用では日本初のロックフィルダム。"
     }
    }
   },
@@ -607,22 +624,23 @@
    "address": "群馬県利根郡みなかみ町",
    "lat": 36.7125,
    "lng": 138.892778,
-   "description": "位於群馬縣的水庫湖。",
+   "description": "相俁水壩形成的湖，湖畔有猿京溫泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E4%BF%A3%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的水庫湖。"
+     "description": "相俁水壩形成的湖，湖畔有猿京溫泉。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水库湖。"
+     "description": "相俣水坝形成的湖，湖畔有猿京温泉。"
     },
     "en": {
-     "description": "A dam lake in Gunma Prefecture."
+     "description": "A lake formed by the Aimata Dam, with Sarugakyo Onsen on its shore.",
+     "name": "Lake Akaya"
     },
     "ja": {
-     "description": "群馬県にあるダム湖。"
+     "description": "相俣ダムがつくる湖。湖畔に猿ヶ京温泉がある。"
     }
    }
   },
@@ -633,23 +651,23 @@
    "address": "群馬県みどり市",
    "lat": 36.557778,
    "lng": 139.377778,
-   "description": "位於群馬縣的水庫湖。",
+   "description": "渡良瀨川上游的水壩湖，下游溪谷為賞楓名所。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%9C%A8%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Kusaki",
-     "description": "A dam lake in Gunma Prefecture."
+     "description": "A reservoir on the upper Watarase River, in a valley known for autumn colour."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的水庫湖。"
+     "description": "渡良瀨川上游的水壩湖，下游溪谷為賞楓名所。"
     },
     "zh-Hans": {
-     "description": "位于群马县的水库湖。"
+     "description": "渡良濑川上游的水坝湖，下游溪谷为赏枫名所。"
     },
     "ja": {
-     "description": "群馬県にあるダム湖。"
+     "description": "渡良瀬川の上流にある草木ダムの湖。流域は紅葉の名所として知られる。"
     }
    }
   },
@@ -660,22 +678,23 @@
    "address": "群馬県藤岡市、多野郡神流町、埼玉県秩父市、児玉郡神川町",
    "lat": 36.1325,
    "lng": 139.0225,
-   "description": "位於群馬縣、埼玉縣的水庫湖。",
+   "description": "群馬與埼玉交界的水壩湖，下游為國家名勝暨天然紀念物三波石峽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E4%B9%85%E4%BF%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣、埼玉縣的水庫湖。"
+     "description": "群馬與埼玉交界的水壩湖，下游為國家名勝暨天然紀念物三波石峽。"
     },
     "zh-Hans": {
-     "description": "位于群马县、埼玉县的水库湖。"
+     "description": "群马与埼玉交界的水坝湖，下游为国家名胜暨天然纪念物三波石峡。"
     },
     "en": {
-     "description": "A dam lake in Gunma and Saitama Prefectures."
+     "description": "A lake on the Gunma-Saitama border; just below lies the scenic Sanbaseki gorge.",
+     "name": "Lake Kanna"
     },
     "ja": {
-     "description": "群馬県・埼玉県にあるダム湖。"
+     "description": "群馬・埼玉県境の下久保ダムがつくる湖。直下には国の名勝・天然記念物の三波石峡がある。"
     }
    }
   },
@@ -686,22 +705,23 @@
    "address": "埼玉県所沢市、入間市",
    "lat": 35.777778,
    "lng": 139.415278,
-   "description": "位於埼玉縣的水庫湖。",
+   "description": "1934年完成的東京都水道水庫，春天櫻花與杜鵑盛開，正式名稱為山口貯水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E8%B2%AF%E6%B0%B4%E6%B1%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的水庫湖。"
+     "description": "1934年完成的東京都水道水庫，春天櫻花與杜鵑盛開，正式名稱為山口貯水池。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的水库湖。"
+     "description": "1934年完成的东京都水道水库，春天樱花与杜鹃盛开，正式名称为山口贮水池。"
     },
     "en": {
-     "description": "A dam lake in Saitama Prefecture."
+     "description": "A Tokyo water reservoir completed in 1934, lovely in spring with cherry blossoms and azaleas.",
+     "name": "Lake Sayama (Yamaguchi Reservoir)"
     },
     "ja": {
-     "description": "埼玉県にあるダム湖。"
+     "description": "1934年に完成した東京都の水道用貯水池。正式名は山口貯水池で、桜とツツジの名所。"
     }
    }
   },
@@ -712,23 +732,23 @@
    "address": "東京都東大和市",
    "lat": 35.7631,
    "lng": 139.4197,
-   "description": "位於東京都的水庫湖。",
+   "description": "東大和市的東京都水道水庫，正式名稱為村山貯水池，以取水塔景觀聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E6%B9%96_%28%E6%9D%B1%E5%A4%A7%E5%92%8C%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
-     "name": "Tamako",
-     "description": "A dam lake in Tokyo."
+     "name": "Lake Tama (Murayama Reservoir)",
+     "description": "A Tokyo water reservoir in Higashiyamato, officially the Murayama Reservoir."
     },
     "zh-Hant": {
-     "description": "位於東京都的水庫湖。"
+     "description": "東大和市的東京都水道水庫，正式名稱為村山貯水池，以取水塔景觀聞名。"
     },
     "zh-Hans": {
-     "description": "位于东京都的水库湖。"
+     "description": "东大和市的东京都水道水库，正式名称为村山贮水池，以取水塔景观闻名。"
     },
     "ja": {
-     "description": "東京都にあるダム湖。"
+     "description": "東大和市にある東京都の水道用貯水池。正式名は村山貯水池。"
     }
    }
   },
@@ -739,23 +759,23 @@
    "address": "東京都西多摩郡奥多摩町",
    "lat": 35.7774,
    "lng": 139.0114,
-   "description": "位於東京都的水庫湖。",
+   "description": "小河內水壩形成的東京水源湖，環湖櫻花與浮橋聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Okutama",
-     "description": "A dam lake in Tokyo."
+     "description": "Tokyo's mountain reservoir behind the Ogouchi Dam, known for cherry blossoms and its floating bridges."
     },
     "zh-Hant": {
-     "description": "位於東京都的水庫湖。"
+     "description": "小河內水壩形成的東京水源湖，環湖櫻花與浮橋聞名。"
     },
     "zh-Hans": {
-     "description": "位于东京都的水库湖。"
+     "description": "小河内水坝形成的东京水源湖，环湖樱花与浮桥闻名。"
     },
     "ja": {
-     "description": "東京都にあるダム湖。"
+     "description": "小河内ダムがつくる東京の水がめ。周辺の桜や湖面の浮橋で知られる。"
     }
    }
   },
@@ -766,23 +786,23 @@
    "address": "神奈川県相模原市、愛甲郡愛川町、愛甲郡清川村",
    "lat": 35.529444,
    "lng": 139.229167,
-   "description": "位於神奈川縣的水庫湖。",
+   "description": "東丹澤的水壩湖，12月以天然冷杉裝飾的巨大聖誕樹聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Miyagase",
-     "description": "A dam lake in Kanagawa Prefecture."
+     "description": "A lake in the eastern Tanzawa hills, where a living fir becomes a giant Christmas tree each December."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的水庫湖。"
+     "description": "東丹澤的水壩湖，12月以天然冷杉裝飾的巨大聖誕樹聞名。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的水库湖。"
+     "description": "东丹泽的水坝湖，12月以天然冷杉装饰的巨大圣诞树闻名。"
     },
     "ja": {
-     "description": "神奈川県にあるダム湖。"
+     "description": "東丹沢の宮ヶ瀬ダムがつくる湖。12月には自生のモミの木が巨大なクリスマスツリーになる。"
     }
    }
   },
@@ -793,23 +813,23 @@
    "address": "神奈川県足柄上郡山北町",
    "lat": 35.412778,
    "lng": 139.047778,
-   "description": "位於神奈川縣的水庫湖。",
+   "description": "1978年因三保水壩誕生的湖，可眺望富士山，春櫻秋楓優美。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B2%A2%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Tanzawa",
-     "description": "A dam lake in Kanagawa Prefecture."
+     "description": "A lake created in 1978 by the Miho Dam, with views of Mt. Fuji and fine seasonal scenery."
     },
     "zh-Hant": {
-     "description": "位於神奈川縣的水庫湖。"
+     "description": "1978年因三保水壩誕生的湖，可眺望富士山，春櫻秋楓優美。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的水库湖。"
+     "description": "1978年因三保水坝诞生的湖，可眺望富士山，春樱秋枫优美。"
     },
     "ja": {
-     "description": "神奈川県にあるダム湖。"
+     "description": "1978年に三保ダムで生まれた湖。富士山を望み、桜や紅葉など四季の景観が美しい。"
     }
    }
   },
@@ -820,22 +840,23 @@
    "address": "富山県上新川郡立山町",
    "lat": 36.56642,
    "lng": 137.66212,
-   "description": "位於富山縣的水庫湖。",
+   "description": "日本最高的水壩黑部水壩所形成的湖，位於立山與後立山連峰之間。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的水庫湖。"
+     "description": "日本最高的水壩黑部水壩所形成的湖，位於立山與後立山連峰之間。"
     },
     "zh-Hans": {
-     "description": "位于富山县的水库湖。"
+     "description": "日本最高的水坝黑部水坝所形成的湖，位于立山与后立山连峰之间。"
     },
     "en": {
-     "description": "A dam lake in Toyama Prefecture."
+     "description": "The lake behind Kurobe Dam, the tallest dam in Japan, deep in the Northern Alps.",
+     "name": "Lake Kurobe"
     },
     "ja": {
-     "description": "富山県にあるダム湖。"
+     "description": "日本一の高さを誇る黒部ダムがつくる湖。北アルプスの山々に囲まれる。"
     }
    }
   },
@@ -846,22 +867,23 @@
    "address": "富山県富山市",
    "lat": 36.489444,
    "lng": 137.448611,
-   "description": "位於富山縣的水庫湖。",
+   "description": "標高約1089公尺的水壩湖，水壩高140公尺，供水力發電。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E5%B3%B0%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的水庫湖。"
+     "description": "標高約1089公尺的水壩湖，水壩高140公尺，供水力發電。"
     },
     "zh-Hans": {
-     "description": "位于富山县的水库湖。"
+     "description": "标高约1089公尺的水坝湖，水坝高140公尺，供水力发电。"
     },
     "en": {
-     "description": "A dam lake in Toyama Prefecture."
+     "description": "A high lake behind the 140 m Arimine Dam, used for hydroelectric power.",
+     "name": "Lake Arimine"
     },
     "ja": {
-     "description": "富山県にあるダム湖。"
+     "description": "標高1089m付近にある、高さ140mの有峰ダムがつくる湖。水力発電に使われる。"
     }
    }
   },
@@ -872,23 +894,23 @@
    "address": "長野県大町市",
    "lat": 36.473889,
    "lng": 137.690278,
-   "description": "位於長野縣的水庫湖。",
+   "description": "大町市的水壩湖，高瀨水壩的高度僅次於黑部水壩，為日本第二。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%80%AC%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Takase Dam",
-     "description": "A dam lake in Nagano Prefecture."
+     "description": "The lake of Takase Dam in Omachi, second in height only to Kurobe Dam."
     },
     "zh-Hant": {
-     "description": "位於長野縣的水庫湖。"
+     "description": "大町市的水壩湖，高瀨水壩的高度僅次於黑部水壩，為日本第二。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水库湖。"
+     "description": "大町市的水坝湖，高濑水坝的高度仅次于黑部水坝，为日本第二。"
     },
     "ja": {
-     "description": "長野県にあるダム湖。"
+     "description": "大町市の高瀬ダムがつくる湖。ダムの高さは黒部ダムに次ぐ日本第2位。"
     }
    }
   },
@@ -899,22 +921,23 @@
    "address": "長野県木曽郡木祖村",
    "lat": 35.977222,
    "lng": 137.77,
-   "description": "位於長野縣的水庫湖。",
+   "description": "木曾川源頭的水壩湖，味噌川水壩為木曾川上最高的水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%91%B3%E5%99%8C%E5%B7%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的水庫湖。"
+     "description": "木曾川源頭的水壩湖，味噌川水壩為木曾川上最高的水壩。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水库湖。"
+     "description": "木曾川源头的水坝湖，味噌川水坝为木曾川上最高的水坝。"
     },
     "en": {
-     "description": "A dam lake in Nagano Prefecture."
+     "description": "A lake near the source of the Kiso River, behind the river's tallest dam.",
+     "name": "Lake Oku-Kiso"
     },
     "ja": {
-     "description": "長野県にあるダム湖。"
+     "description": "木曽川の源流部、味噌川ダムがつくる湖。木曽川では最も堤高の高いダム。"
     }
    }
   },
@@ -925,22 +948,23 @@
    "address": "長野県伊那市",
    "lat": 35.8294,
    "lng": 138.063,
-   "description": "位於長野縣的水庫湖。",
+   "description": "高遠城址附近的水壩湖，春天櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%81%A0%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的水庫湖。"
+     "description": "高遠城址附近的水壩湖，春天櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水库湖。"
+     "description": "高远城址附近的水坝湖，春天樱花闻名。"
     },
     "en": {
-     "description": "A dam lake in Nagano Prefecture."
+     "description": "A reservoir in Takato, a town famous for its cherry blossoms.",
+     "name": "Lake Takato"
     },
     "ja": {
-     "description": "長野県にあるダム湖。"
+     "description": "三峰川の高遠ダムがつくる湖。桜の名所・高遠の町にある。"
     }
    }
   },
@@ -951,22 +975,23 @@
    "address": "長野県伊那市",
    "lat": 35.814167,
    "lng": 138.079167,
-   "description": "位於長野縣的水庫湖。",
+   "description": "伊那市三峰川上的水壩湖，美和水壩高69.1公尺。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%92%8C%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的水庫湖。"
+     "description": "伊那市三峰川上的水壩湖，美和水壩高69.1公尺。"
     },
     "zh-Hans": {
-     "description": "位于长野县的水库湖。"
+     "description": "伊那市三峰川上的水坝湖，美和水坝高69.1公尺。"
     },
     "en": {
-     "description": "A dam lake in Nagano Prefecture."
+     "description": "A reservoir in Ina formed by the 69.1 m Miwa Dam.",
+     "name": "Lake Hase"
     },
     "ja": {
-     "description": "長野県にあるダム湖。"
+     "description": "三峰川にある高さ69.1mの美和ダムがつくる湖。"
     }
    }
   },
@@ -977,23 +1002,23 @@
    "address": "岐阜県恵那市、中津川市",
    "lat": 35.481111,
    "lng": 137.406944,
-   "description": "位於岐阜縣的水庫湖。",
+   "description": "木曾川中游的峽谷湖，兩岸奇岩林立，詩人北原白秋曾多次造訪。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E9%82%A3%E5%B3%A1",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ena Gorge",
-     "description": "A dam lake in Gifu Prefecture."
+     "description": "A scenic gorge on the Kiso River, visited many times by the poet Hakushu Kitahara."
     },
     "zh-Hant": {
-     "description": "位於岐阜縣的水庫湖。"
+     "description": "木曾川中游的峽谷湖，兩岸奇岩林立，詩人北原白秋曾多次造訪。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的水库湖。"
+     "description": "木曾川中游的峡谷湖，两岸奇岩林立，诗人北原白秋曾多次造访。"
     },
     "ja": {
-     "description": "岐阜県にあるダム湖。"
+     "description": "木曽川中流の渓谷。奇岩が並ぶ景勝地で、詩人の北原白秋もたびたび訪れた。"
     }
    }
   },
@@ -1004,22 +1029,23 @@
    "address": "岐阜県恵那市",
    "lat": 35.424722,
    "lng": 137.43,
-   "description": "位於岐阜縣的水庫湖。",
+   "description": "惠那市的水壩湖，附近有岩村城與惠那峽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%9C%A8%E5%B7%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的水庫湖。"
+     "description": "惠那市的水壩湖，附近有岩村城與惠那峽。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的水库湖。"
+     "description": "惠那市的水坝湖，附近有岩村城与惠那峡。"
     },
     "en": {
-     "description": "A dam lake in Gifu Prefecture."
+     "description": "A reservoir in Ena, close to Iwamura Castle and Enakyo gorge.",
+     "name": "Lake Agigawa"
     },
     "ja": {
-     "description": "岐阜県にあるダム湖。"
+     "description": "恵那市の阿木川ダムがつくる湖。近くに岩村城や恵那峡がある。"
     }
    }
   },
@@ -1030,22 +1056,23 @@
    "address": "静岡県浜松市、愛知県北設楽郡豊根村",
    "lat": 34.71089,
    "lng": 137.72619,
-   "description": "位於靜岡縣、愛知縣的水庫湖。",
+   "description": "天龍川上佐久間水壩形成的湖，橫跨靜岡與愛知。",
    "source_url": "https://j100s.com/damuko.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣、愛知縣的水庫湖。"
+     "description": "天龍川上佐久間水壩形成的湖，橫跨靜岡與愛知。"
     },
     "zh-Hans": {
-     "description": "位于静冈县、爱知县的水库湖。"
+     "description": "天龙川上佐久间水坝形成的湖，横跨静冈与爱知。"
     },
     "en": {
-     "description": "A dam lake in Shizuoka and Aichi Prefectures."
+     "description": "A long lake on the Tenryu River behind the Sakuma Dam.",
+     "name": "Lake Sakuma"
     },
     "ja": {
-     "description": "静岡県・愛知県にあるダム湖。"
+     "description": "天竜川の佐久間ダムがつくる湖。静岡・愛知県境に広がる。"
     }
    }
   },
@@ -1056,23 +1083,23 @@
    "address": "愛知県豊田市",
    "lat": 35.028611,
    "lng": 137.411389,
-   "description": "位於愛知縣的水庫湖。",
+   "description": "豐田市的農業用水庫，1963年完成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%B8%83%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mikawa Lake",
-     "description": "A dam lake in Aichi Prefecture."
+     "description": "A reservoir in Toyota City, completed in 1963 for irrigation."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的水庫湖。"
+     "description": "豐田市的農業用水庫，1963年完成。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的水库湖。"
+     "description": "丰田市的农业用水库，1963年完成。"
     },
     "ja": {
-     "description": "愛知県にあるダム湖。"
+     "description": "豊田市の羽布ダムがつくる湖。農業用水のため1963年に完成した。"
     }
    }
   },
@@ -1083,22 +1110,23 @@
    "address": "滋賀県東近江市",
    "lat": 35.07612,
    "lng": 136.33542,
-   "description": "位於滋賀縣的水庫湖。",
+   "description": "東近江市的水壩湖，下游的永源寺為關西有名的賞楓地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E6%BA%90%E5%AF%BA%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的水庫湖。"
+     "description": "東近江市的水壩湖，下游的永源寺為關西有名的賞楓地。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的水库湖。"
+     "description": "东近江市的水坝湖，下游的永源寺为关西有名的赏枫地。"
     },
     "en": {
-     "description": "A dam lake in Shiga Prefecture."
+     "description": "A reservoir in Higashiomi; Eigen-ji temple just below is famed for autumn leaves.",
+     "name": "Lake Eigenji"
     },
     "ja": {
-     "description": "滋賀県にあるダム湖。"
+     "description": "東近江市の永源寺ダムがつくる湖。下流の永源寺は関西有数の紅葉の名所。"
     }
    }
   },
@@ -1109,22 +1137,23 @@
    "address": "京都府南丹市",
    "lat": 35.2625,
    "lng": 135.460556,
-   "description": "位於京都府的水庫湖。",
+   "description": "由良川上游的水壩湖，湖畔種有約2500株櫻花與楓樹。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E3%83%80%E3%83%A0_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的水庫湖。"
+     "description": "由良川上游的水壩湖，湖畔種有約2500株櫻花與楓樹。"
     },
     "zh-Hans": {
-     "description": "位于京都府的水库湖。"
+     "description": "由良川上游的水坝湖，湖畔种有约2500株樱花与枫树。"
     },
     "en": {
-     "description": "A dam lake in Kyoto Prefecture."
+     "description": "A lake on the Yura River ringed by some 2,500 cherry and maple trees.",
+     "name": "Niji-no-ko (Rainbow Lake)"
     },
     "ja": {
-     "description": "京都府にあるダム湖。"
+     "description": "由良川の大野ダムがつくる湖。湖畔に植えられた桜とモミジ約2500本の名所。"
     }
    }
   },
@@ -1135,22 +1164,23 @@
    "address": "京都府南丹市",
    "lat": 35.147778,
    "lng": 135.517778,
-   "description": "位於京都府的水庫湖。",
+   "description": "南丹市的水壩湖，日吉水壩曾獲建築與土木設計獎。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%89%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的水庫湖。"
+     "description": "南丹市的水壩湖，日吉水壩曾獲建築與土木設計獎。"
     },
     "zh-Hans": {
-     "description": "位于京都府的水库湖。"
+     "description": "南丹市的水坝湖，日吉水坝曾获建筑与土木设计奖。"
     },
     "en": {
-     "description": "A dam lake in Kyoto Prefecture."
+     "description": "The lake of Hiyoshi Dam on the Katsura River, a dam recognised with design awards.",
+     "name": "Lake Amawaka"
     },
     "ja": {
-     "description": "京都府にあるダム湖。"
+     "description": "桂川の日吉ダムがつくる湖。ダムは土木学会デザイン賞などを受けた。"
     }
    }
   },
@@ -1161,22 +1191,23 @@
    "address": "兵庫県川西市",
    "lat": 34.905278,
    "lng": 135.411667,
-   "description": "位於兵庫縣的水庫湖。",
+   "description": "川西市的水壩湖，一庫水壩高75公尺，以釣黑鱸聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%BA%AB%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的水庫湖。"
+     "description": "川西市的水壩湖，一庫水壩高75公尺，以釣黑鱸聞名。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的水库湖。"
+     "description": "川西市的水坝湖，一库水坝高75公尺，以钓黑鲈闻名。"
     },
     "en": {
-     "description": "A dam lake in Hyogo Prefecture."
+     "description": "A lake in Kawanishi behind the 75 m Hitokura Dam, popular with anglers.",
+     "name": "Lake Chimyo"
     },
     "ja": {
-     "description": "兵庫県にあるダム湖。"
+     "description": "川西市の一庫ダムがつくる湖。高さ75mの重力式ダムで、釣り場としても知られる。"
     }
    }
   },
@@ -1187,22 +1218,23 @@
    "address": "兵庫県神戸市",
    "lat": 34.7115,
    "lng": 135.1875,
-   "description": "位於兵庫縣的水庫湖。",
+   "description": "日本最早的重力式混凝土水壩所形成的水庫，為國家重要文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E4%BA%94%E6%9C%AC%E6%9D%BE%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的水庫湖。"
+     "description": "日本最早的重力式混凝土水壩所形成的水庫，為國家重要文化財。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的水库湖。"
+     "description": "日本最早的重力式混凝土水坝所形成的水库，为国家重要文化财。"
     },
     "en": {
-     "description": "A dam lake in Hyogo Prefecture."
+     "description": "The reservoir of Japan's first concrete gravity dam, an Important Cultural Property in Kobe.",
+     "name": "Nunobiki Reservoir"
     },
     "ja": {
-     "description": "兵庫県にあるダム湖。"
+     "description": "日本初の重力式コンクリートダム、布引五本松堰堤の貯水池。国の重要文化財。"
     }
    }
   },
@@ -1213,23 +1245,23 @@
    "address": "奈良県吉野郡下北山村",
    "lat": 34.054167,
    "lng": 135.979722,
-   "description": "位於奈良縣的水庫湖。",
+   "description": "奈良下北山村的大型水庫，由池原水壩形成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E5%8E%9F%E8%B2%AF%E6%B0%B4%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ikehara Reservoir",
-     "description": "A dam lake in Nara Prefecture."
+     "description": "A large reservoir in Shimokitayama, Nara, formed by the Ikehara Dam."
     },
     "zh-Hant": {
-     "description": "位於奈良縣的水庫湖。"
+     "description": "奈良下北山村的大型水庫，由池原水壩形成。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的水库湖。"
+     "description": "奈良下北山村的大型水库，由池原水坝形成。"
     },
     "ja": {
-     "description": "奈良県にあるダム湖。"
+     "description": "下北山村の池原ダムがつくる大きな貯水池。"
     }
    }
   },
@@ -1240,23 +1272,23 @@
    "address": "和歌山県日高郡日高川町",
    "lat": 33.958889,
    "lng": 135.390833,
-   "description": "位於和歌山縣的水庫湖。",
+   "description": "日高川上的水壩湖，以回聲清晰聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%BF%E5%B1%B1%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tsubayama Dam",
-     "description": "A dam lake in Wakayama Prefecture."
+     "description": "A reservoir on the Hidaka River, with a spot known for its clear echo."
     },
     "zh-Hant": {
-     "description": "位於和歌山縣的水庫湖。"
+     "description": "日高川上的水壩湖，以回聲清晰聞名。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的水库湖。"
+     "description": "日高川上的水坝湖，以回声清晰闻名。"
     },
     "ja": {
-     "description": "和歌山県にあるダム湖。"
+     "description": "日高川の椿山ダムがつくる湖。山彦がよく聞こえる場所がある。"
     }
    }
   },
@@ -1267,22 +1299,23 @@
    "address": "広島県比婆郡神石高原町、庄原市",
    "lat": 34.8278,
    "lng": 133.235,
-   "description": "位於廣島縣的水庫湖。",
+   "description": "帝釋峽中的水壩湖，上游有天然石橋雄橋等奇景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%9D%E9%87%88%E5%B7%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的水庫湖。"
+     "description": "帝釋峽中的水壩湖，上游有天然石橋雄橋等奇景。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的水库湖。"
+     "description": "帝释峡中的水坝湖，上游有天然石桥雄桥等奇景。"
     },
     "en": {
-     "description": "A dam lake in Hiroshima Prefecture."
+     "description": "A lake in the Taishakukyo gorge, near the great natural bridge of Onbashi.",
+     "name": "Lake Shinryu"
     },
     "ja": {
-     "description": "広島県にあるダム湖。"
+     "description": "帝釈峡にある帝釈川ダムの湖。上流には日本最大級の天然橋・雄橋がある。"
     }
    }
   },
@@ -1293,22 +1326,23 @@
    "address": "広島県安芸高田市",
    "lat": 34.643611,
    "lng": 132.621111,
-   "description": "位於廣島縣的水庫湖。",
+   "description": "江之川上土師水壩形成的湖，為廣島縣北部的賞櫻名所。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B8%AB%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的水庫湖。"
+     "description": "江之川上土師水壩形成的湖，為廣島縣北部的賞櫻名所。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的水库湖。"
+     "description": "江之川上土师水坝形成的湖，为广岛县北部的赏樱名所。"
     },
     "en": {
-     "description": "A dam lake in Hiroshima Prefecture."
+     "description": "A lake on the Gonokawa, one of northern Hiroshima's best cherry blossom spots.",
+     "name": "Lake Yachiyo"
     },
     "ja": {
-     "description": "広島県にあるダム湖。"
+     "description": "江の川の土師ダムがつくる湖。広島県北部の桜の名所。"
     }
    }
   },
@@ -1319,22 +1353,23 @@
    "address": "広島県山県郡安芸太田町",
    "lat": 34.634444,
    "lng": 132.299722,
-   "description": "位於廣島縣的水庫湖。",
+   "description": "溫井水壩形成的湖，其高度在日本拱壩中僅次於黑部水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A9%E4%BA%95%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的水庫湖。"
+     "description": "溫井水壩形成的湖，其高度在日本拱壩中僅次於黑部水壩。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的水库湖。"
+     "description": "温井水坝形成的湖，其高度在日本拱坝中仅次于黑部水坝。"
     },
     "en": {
-     "description": "A dam lake in Hiroshima Prefecture."
+     "description": "The lake of Nukui Dam, Japan's second-tallest arch dam.",
+     "name": "Lake Ryuki"
     },
     "ja": {
-     "description": "広島県にあるダム湖。"
+     "description": "温井ダムがつくる湖。アーチ式ダムとしては黒部ダムに次ぐ日本第2位の高さ。"
     }
    }
   },
@@ -1345,22 +1380,23 @@
    "address": "広島県呉市",
    "lat": 34.308028,
    "lng": 132.562167,
-   "description": "位於廣島縣的水庫湖。",
+   "description": "吳市的水道水庫，水壩為重要文化財，也是賞櫻地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%BA%84%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的水庫湖。"
+     "description": "吳市的水道水庫，水壩為重要文化財，也是賞櫻地。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的水库湖。"
+     "description": "吴市的水道水库，水坝为重要文化财，也是赏樱地。"
     },
     "en": {
-     "description": "A dam lake in Hiroshima Prefecture."
+     "description": "A water reservoir in Kure, the first working waterworks named an Important Cultural Property.",
+     "name": "Honjo Reservoir"
     },
     "ja": {
-     "description": "広島県にあるダム湖。"
+     "description": "呉市の水道用貯水池。稼働中の水道施設として初めて重要文化財に指定された。"
     }
    }
   },
@@ -1371,22 +1407,23 @@
    "address": "広島県大竹市、山口県岩国市",
    "lat": 34.2333,
    "lng": 132.163,
-   "description": "位於廣島縣、山口縣的水庫湖。",
+   "description": "廣島與山口縣境的水壩湖，彌榮水壩高120公尺，為中國地方最大的重力式水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E6%A0%84%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣、山口縣的水庫湖。"
+     "description": "廣島與山口縣境的水壩湖，彌榮水壩高120公尺，為中國地方最大的重力式水壩。"
     },
     "zh-Hans": {
-     "description": "位于广岛县、山口县的水库湖。"
+     "description": "广岛与山口县境的水坝湖，弥荣水坝高120公尺，为中国地方最大的重力式水坝。"
     },
     "en": {
-     "description": "A dam lake in Hiroshima and Yamaguchi Prefectures."
+     "description": "A lake on the Hiroshima-Yamaguchi border behind the region's largest gravity dam.",
+     "name": "Lake Yasaka"
     },
     "ja": {
-     "description": "広島県・山口県にあるダム湖。"
+     "description": "広島・山口県境の弥栄ダムがつくる湖。中国地方最大の重力式コンクリートダム。"
     }
    }
   },
@@ -1397,22 +1434,23 @@
    "address": "山口県宇部市",
    "lat": 34.071944,
    "lng": 131.283056,
-   "description": "位於山口縣的水庫湖。",
+   "description": "宇部市厚東川上的水壩湖，為宇部地區的水源。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E6%9D%B1%E5%B7%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的水庫湖。"
+     "description": "宇部市厚東川上的水壩湖，為宇部地區的水源。"
     },
     "zh-Hans": {
-     "description": "位于山口县的水库湖。"
+     "description": "宇部市厚东川上的水坝湖，为宇部地区的水源。"
     },
     "en": {
-     "description": "A dam lake in Yamaguchi Prefecture."
+     "description": "A reservoir in Ube, the main water source of the city.",
+     "name": "Lake Ono"
     },
     "ja": {
-     "description": "山口県にあるダム湖。"
+     "description": "厚東川ダムがつくる湖。宇部地域の水源となっている。"
     }
    }
   },
@@ -1423,23 +1461,23 @@
    "address": "香川県仲多度郡まんのう町",
    "lat": 34.163056,
    "lng": 133.872222,
-   "description": "位於香川縣的水庫湖。",
+   "description": "日本最大的灌溉用蓄水池，相傳由空海主持修築，為國家名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E6%BF%83%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mannō Lake",
-     "description": "A dam lake in Kagawa Prefecture."
+     "description": "Japan's largest irrigation pond, rebuilt under the monk Kukai and now a Place of Scenic Beauty."
     },
     "zh-Hant": {
-     "description": "位於香川縣的水庫湖。"
+     "description": "日本最大的灌溉用蓄水池，相傳由空海主持修築，為國家名勝。"
     },
     "zh-Hans": {
-     "description": "位于香川县的水库湖。"
+     "description": "日本最大的灌溉用蓄水池，相传由空海主持修筑，为国家名胜。"
     },
     "ja": {
-     "description": "香川県にあるダム湖。"
+     "description": "日本最大の灌漑用ため池。空海が改修したと伝わり、国の名勝に指定されている。"
     }
    }
   },
@@ -1450,22 +1488,23 @@
    "address": "愛媛県西予市",
    "lat": 33.359167,
    "lng": 132.629167,
-   "description": "位於愛媛縣的水庫湖。",
+   "description": "肱川上游的水壩湖，將水供應南予沿岸地區。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%9D%91%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的水庫湖。"
+     "description": "肱川上游的水壩湖，將水供應南予沿岸地區。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的水库湖。"
+     "description": "肱川上游的水坝湖，将水供应南予沿岸地区。"
     },
     "en": {
-     "description": "A dam lake in Ehime Prefecture."
+     "description": "A lake on the upper Hiji River that sends water to the Nanyo coast.",
+     "name": "Lake Asagiri"
     },
     "ja": {
-     "description": "愛媛県にあるダム湖。"
+     "description": "肱川上流の野村ダムがつくる湖。南予の沿岸部へ水を送る。"
     }
    }
   },
@@ -1476,22 +1515,23 @@
    "address": "高知県長岡郡本山町、土佐郡土佐町",
    "lat": 33.756667,
    "lng": 133.550556,
-   "description": "位於高知縣的水庫湖。",
+   "description": "吉野川上游的水壩湖，為四國最重要的水源。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E6%98%8E%E6%B5%A6%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的水庫湖。"
+     "description": "吉野川上游的水壩湖，為四國最重要的水源。"
     },
     "zh-Hans": {
-     "description": "位于高知县的水库湖。"
+     "description": "吉野川上游的水坝湖，为四国最重要的水源。"
     },
     "en": {
-     "description": "A dam lake in Kochi Prefecture."
+     "description": "One of western Japan's largest reservoirs, the water tank of Shikoku.",
+     "name": "Lake Sameura"
     },
     "ja": {
-     "description": "高知県にあるダム湖。"
+     "description": "吉野川の早明浦ダムがつくる湖。西日本最大級の人造湖で四国の水がめ。"
     }
    }
   },
@@ -1502,22 +1542,23 @@
    "address": "福岡県朝倉市",
    "lat": 33.46,
    "lng": 130.734167,
-   "description": "位於福岡縣的水庫湖。",
+   "description": "朝倉市小石原川上的水壩湖，由江川水壩形成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B7%9D%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的水庫湖。"
+     "description": "朝倉市小石原川上的水壩湖，由江川水壩形成。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的水库湖。"
+     "description": "朝仓市小石原川上的水坝湖，由江川水坝形成。"
     },
     "en": {
-     "description": "A dam lake in Fukuoka Prefecture."
+     "description": "A reservoir in Asakura formed by the Egawa Dam on the Koishiwara River.",
+     "name": "Lake Kami-Akizuki"
     },
     "ja": {
-     "description": "福岡県にあるダム湖。"
+     "description": "朝倉市の小石原川にある江川ダムの湖。"
     }
    }
   },
@@ -1528,22 +1569,23 @@
    "address": "福岡県朝倉市",
    "lat": 33.429167,
    "lng": 130.723333,
-   "description": "位於福岡縣的水庫湖。",
+   "description": "朝倉市佐田川上的水壩湖，由寺內水壩形成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E5%86%85%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的水庫湖。"
+     "description": "朝倉市佐田川上的水壩湖，由寺內水壩形成。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的水库湖。"
+     "description": "朝仓市佐田川上的水坝湖，由寺内水坝形成。"
     },
     "en": {
-     "description": "A dam lake in Fukuoka Prefecture."
+     "description": "A reservoir in Asakura formed by the Terauchi Dam on the Sada River.",
+     "name": "Lake Minagi"
     },
     "ja": {
-     "description": "福岡県にあるダム湖。"
+     "description": "朝倉市の佐田川にある寺内ダムの湖。"
     }
    }
   },
@@ -1554,23 +1596,23 @@
    "address": "長崎県北松浦郡鷹島町",
    "lat": 33.442778,
    "lng": 129.769444,
-   "description": "位於長崎縣的水庫湖。",
+   "description": "日本唯一建於海中的水壩，兼作日比港的一部分，供灌溉使用。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%B3%B6%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Takashima Kaicho Dam",
-     "description": "A dam lake in Nagasaki Prefecture."
+     "description": "The freshwater lake of Japan's only dam built in the sea, on Takashima Island."
     },
     "zh-Hant": {
-     "description": "位於長崎縣的水庫湖。"
+     "description": "日本唯一建於海中的水壩，兼作日比港的一部分，供灌溉使用。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的水库湖。"
+     "description": "日本唯一建于海中的水坝，兼作日比港的一部分，供灌溉使用。"
     },
     "ja": {
-     "description": "長崎県にあるダム湖。"
+     "description": "全国で唯一、海の中に造られたダムの湖。日比港を兼ね、灌漑に使われる。"
     }
    }
   },
@@ -1581,23 +1623,23 @@
    "address": "大分県佐伯市",
    "lat": 32.790556,
    "lng": 131.607778,
-   "description": "位於大分縣的水庫湖。",
+   "description": "佐伯市的水壩湖，北川水壩為高82公尺的拱壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B7%9D%E3%83%80%E3%83%A0_%28%E5%A4%A7%E5%88%86%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kitagawa Dam",
-     "description": "A dam lake in Oita Prefecture."
+     "description": "A lake in Saiki behind the 82 m Kitagawa arch dam."
     },
     "zh-Hant": {
-     "description": "位於大分縣的水庫湖。"
+     "description": "佐伯市的水壩湖，北川水壩為高82公尺的拱壩。"
     },
     "zh-Hans": {
-     "description": "位于大分县的水库湖。"
+     "description": "佐伯市的水坝湖，北川水坝为高82公尺的拱坝。"
     },
     "ja": {
-     "description": "大分県にあるダム湖。"
+     "description": "佐伯市にある高さ82mのアーチ式・北川ダムがつくる湖。"
     }
    }
   },
@@ -1608,22 +1650,23 @@
    "address": "宮崎県東臼杵郡椎葉村",
    "lat": 32.460278,
    "lng": 131.149444,
-   "description": "位於宮崎縣的水庫湖。",
+   "description": "椎葉村的水壩湖，上椎葉水壩為日本最早的大型拱壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%A4%8E%E8%91%89%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的水庫湖。"
+     "description": "椎葉村的水壩湖，上椎葉水壩為日本最早的大型拱壩。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的水库湖。"
+     "description": "椎叶村的水坝湖，上椎叶水坝为日本最早的大型拱坝。"
     },
     "en": {
-     "description": "A dam lake in Miyazaki Prefecture."
+     "description": "The lake of Kamishiiba Dam, Japan's first large arch dam.",
+     "name": "Lake Hyuga-Shiiba"
     },
     "ja": {
-     "description": "宮崎県にあるダム湖。"
+     "description": "椎葉村の上椎葉ダムがつくる湖。日本初の大規模アーチ式ダムとして知られる。"
     }
    }
   },
@@ -1634,22 +1677,23 @@
    "address": "鹿児島県薩摩郡さつま町、大口市",
    "lat": 31.988679,
    "lng": 130.493854,
-   "description": "位於鹿兒島縣的水庫湖。",
+   "description": "川內川上的水壩湖，鶴田水壩為九州最大規模的重力式水壩。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的水庫湖。"
+     "description": "川內川上的水壩湖，鶴田水壩為九州最大規模的重力式水壩。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的水库湖。"
+     "description": "川内川上的水坝湖，鹤田水坝为九州最大规模的重力式水坝。"
     },
     "en": {
-     "description": "A dam lake in Kagoshima Prefecture."
+     "description": "A lake on the Sendai River behind Kyushu's largest gravity dam.",
+     "name": "Lake Otsuru"
     },
     "ja": {
-     "description": "鹿児島県にあるダム湖。"
+     "description": "川内川の鶴田ダムがつくる湖。九州最大規模の重力式ダム。"
     }
    }
   },
@@ -1660,23 +1704,23 @@
    "address": "沖縄県国頭郡東村",
    "lat": 26.65,
    "lng": 128.204167,
-   "description": "位於沖繩縣的水庫湖。",
+   "description": "沖繩最大的人工湖，1974年完成，周邊棲息珍稀動物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%B8%8A%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Fukugami",
-     "description": "A dam lake in Okinawa Prefecture."
+     "description": "Okinawa's largest reservoir, completed in 1974, with rare wildlife around it."
     },
     "zh-Hant": {
-     "description": "位於沖繩縣的水庫湖。"
+     "description": "沖繩最大的人工湖，1974年完成，周邊棲息珍稀動物。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的水库湖。"
+     "description": "冲绳最大的人工湖，1974年完成，周边栖息珍稀动物。"
     },
     "ja": {
-     "description": "沖縄県にあるダム湖。"
+     "description": "1974年に完成した沖縄県最大の人造湖。周辺には希少な生き物がすむ。"
     }
    }
   },
@@ -1687,22 +1731,23 @@
    "address": "沖縄県国頭郡宜野座村",
    "lat": 26.482222,
    "lng": 127.949444,
-   "description": "位於沖繩縣的水庫湖。",
+   "description": "宜野座村的水壩湖，為沖繩本島供應用水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BC%A2%E9%82%A3%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的水庫湖。"
+     "description": "宜野座村的水壩湖，為沖繩本島供應用水。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的水库湖。"
+     "description": "宜野座村的水坝湖，为冲绳本岛供应用水。"
     },
     "en": {
-     "description": "A dam lake in Okinawa Prefecture."
+     "description": "A reservoir in Ginoza that supplies water to the main island of Okinawa.",
+     "name": "Lake Kanna (Okinawa)"
     },
     "ja": {
-     "description": "沖縄県にあるダム湖。"
+     "description": "宜野座村の漢那ダムがつくる湖。沖縄本島の治水と水道を支える。"
     }
    }
   },
@@ -1713,22 +1758,23 @@
    "address": "沖縄県沖縄市",
    "lat": 26.38897,
    "lng": 127.80544,
-   "description": "位於沖繩縣的水庫湖。",
+   "description": "沖繩市的水壩湖，由舊瑞慶山水壩重建而成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的水庫湖。"
+     "description": "沖繩市的水壩湖，由舊瑞慶山水壩重建而成。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的水库湖。"
+     "description": "冲绳市的水坝湖，由旧瑞庆山水坝重建而成。"
     },
     "en": {
-     "description": "A dam lake in Okinawa Prefecture."
+     "description": "A reservoir in Okinawa City, rebuilt from the former Zukeyama Dam.",
+     "name": "Lake Kurashiki"
     },
     "ja": {
-     "description": "沖縄県にあるダム湖。"
+     "description": "沖縄市の倉敷ダムがつくる湖。旧瑞慶山ダムを造り替えてできた。"
     }
    }
   }

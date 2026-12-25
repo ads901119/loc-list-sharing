@@ -30,22 +30,23 @@
    "address": "北海道虻田郡京極町",
    "lat": 42.858228,
    "lng": 140.870869,
-   "description": "位於北海道的名水。",
+   "description": "羊蹄山伏流水噴湧而出的公園，設有取水處，水質甘甜清涼。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%8D%E3%81%A0%E3%81%97%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的名水。"
+     "description": "羊蹄山伏流水噴湧而出的公園，設有取水處，水質甘甜清涼。"
     },
     "zh-Hans": {
-     "description": "位于北海道的名水。"
+     "description": "羊蹄山伏流水喷涌而出的公园，设有取水处，水质甘甜清凉。"
     },
     "en": {
-     "description": "A noted water source in Hokkaido."
+     "description": "Snowmelt filtered through Mt. Yotei gushes out in this park, where anyone can fill a bottle.",
+     "name": "Fukidashi Springs, Mount Yotei"
     },
     "ja": {
-     "description": "北海道にある名水。"
+     "description": "羊蹄山の伏流水が湧き出す公園。湧水をくめる場所が整備されている。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道利尻郡東利尻町",
    "lat": 45.24756,
    "lng": 141.21458,
-   "description": "位於北海道的名水。",
+   "description": "利尻山三合目的湧泉，經天然過濾的冷水為登山者解渴。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的名水。"
+     "description": "利尻山三合目的湧泉，經天然過濾的冷水為登山者解渴。"
     },
     "zh-Hans": {
-     "description": "位于北海道的名水。"
+     "description": "利尻山三合目的涌泉，经天然过滤的冷水为登山者解渴。"
     },
     "en": {
-     "description": "A noted water source in Hokkaido."
+     "description": "A cold spring at the third station of Mt. Rishiri, welcomed by climbers.",
+     "name": "Kanro Spring"
     },
     "ja": {
-     "description": "北海道にある名水。"
+     "description": "利尻山3合目の森に湧く冷たい水。登山者の喉を潤してきた。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "北海道千歳市蘭越",
    "lat": 42.816028,
    "lng": 141.594806,
-   "description": "位於北海道的名水。",
+   "description": "千歲川支流的源頭，火山浮石層中有60多處湧泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%88%A5%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的名水。"
+     "description": "千歲川支流的源頭，火山浮石層中有60多處湧泉。"
     },
     "zh-Hans": {
-     "description": "位于北海道的名水。"
+     "description": "千岁川支流的源头，火山浮石层中有60多处涌泉。"
     },
     "en": {
-     "description": "A noted water source in Hokkaido."
+     "description": "More than sixty springs rise from volcanic pumice at the head of this Chitose River tributary.",
+     "name": "Naibetsu River Springs"
     },
     "ja": {
-     "description": "北海道にある名水。"
+     "description": "千歳川の支流の源で、支笏火山の軽石層から60か所以上で水が湧く。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "青森県弘前市紙漉町",
    "lat": 40.595556,
    "lng": 140.471361,
-   "description": "位於青森縣的名水。",
+   "description": "弘前市內的湧泉，1686年津輕藩主為造紙而闢用，設有六個水槽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E3%81%AE%E6%B8%85%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的名水。"
+     "description": "弘前市內的湧泉，1686年津輕藩主為造紙而闢用，設有六個水槽。"
     },
     "zh-Hans": {
-     "description": "位于青森县的名水。"
+     "description": "弘前市内的涌泉，1686年津轻藩主为造纸而辟用，设有六个水槽。"
     },
     "en": {
-     "description": "A noted water source in Aomori Prefecture."
+     "description": "A Hirosaki spring opened for papermaking in 1686, with six basins for different uses.",
+     "name": "Tomita Spring"
     },
     "ja": {
-     "description": "青森県にある名水。"
+     "description": "弘前市紙漉町の湧水。1686年に津軽藩主が紙漉き用に使わせたのが始まりで、六つの水槽がある。"
     }
    }
   },
@@ -134,23 +138,23 @@
    "address": "青森県平川市唐竹",
    "lat": 40.547222,
    "lng": 140.621389,
-   "description": "位於青森縣的名水。",
+   "description": "相傳坂上田村麻呂在此治癒眼疾的湧泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%BE%E7%A5%9E%E3%81%AE%E6%B8%85%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Igamino Shitsuko",
-     "description": "A noted water source in Aomori Prefecture."
+     "description": "A spring said to have healed the eyes of the general Sakanoue no Tamuramaro."
     },
     "zh-Hant": {
-     "description": "位於青森縣的名水。"
+     "description": "相傳坂上田村麻呂在此治癒眼疾的湧泉。"
     },
     "zh-Hans": {
-     "description": "位于青森县的名水。"
+     "description": "相传坂上田村麻吕在此治愈眼疾的涌泉。"
     },
     "ja": {
-     "description": "青森県にある名水。"
+     "description": "坂上田村麻呂の眼病を治したと伝わる湧水。"
     }
    }
   },
@@ -161,22 +165,23 @@
    "address": "岩手県八幡平市松尾寄木",
    "lat": 39.909333,
    "lng": 140.987778,
-   "description": "位於岩手縣的名水。",
+   "description": "岩手山與八幡平之間的七處湧泉，日湧水量約3.4萬噸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E6%B8%85%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的名水。"
+     "description": "岩手山與八幡平之間的七處湧泉，日湧水量約3.4萬噸。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的名水。"
+     "description": "岩手山与八幡平之间的七处涌泉，日涌水量约3.4万吨。"
     },
     "en": {
-     "description": "A noted water source in Iwate Prefecture."
+     "description": "Seven springs between Mt. Iwate and Hachimantai, yielding about 34,000 tonnes a day.",
+     "name": "Kanazawa Springs"
     },
     "ja": {
-     "description": "岩手県にある名水。"
+     "description": "岩手山と八幡平の間に湧く7か所の湧水群。日量3.4万tに及ぶ。"
     }
    }
   },
@@ -187,23 +192,23 @@
    "address": "岩手県下閉伊郡岩泉町",
    "lat": 39.860533,
    "lng": 141.797281,
-   "description": "位於岩手縣的名水。",
+   "description": "日本三大鐘乳洞龍泉洞的地底湖水，透明度極高。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%B3%89%E6%B4%9E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ryusendo Cave",
-     "description": "A noted water source in Iwate Prefecture."
+     "description": "Clear water from the underground lakes of Ryusendo, one of Japan's three great caves."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的名水。"
+     "description": "日本三大鐘乳洞龍泉洞的地底湖水，透明度極高。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的名水。"
+     "description": "日本三大钟乳洞龙泉洞的地底湖水，透明度极高。"
     },
     "ja": {
-     "description": "岩手県にある名水。"
+     "description": "日本三大鍾乳洞の一つ、龍泉洞の地底湖の水。"
     }
    }
   },
@@ -214,22 +219,23 @@
    "address": "宮城県栗原市高清水桂葉",
    "lat": 38.658694,
    "lng": 141.009528,
-   "description": "位於宮城縣的名水。",
+   "description": "自大桂樹根部湧出的清泉，為高清水地名的由來。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E8%91%89%E6%B8%85%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的名水。"
+     "description": "自大桂樹根部湧出的清泉，為高清水地名的由來。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的名水。"
+     "description": "自大桂树根部涌出的清泉，为高清水地名的由来。"
     },
     "en": {
-     "description": "A noted water source in Miyagi Prefecture."
+     "description": "A spring rising from the roots of a great katsura tree.",
+     "name": "Katsuraha Spring"
     },
     "ja": {
-     "description": "宮城県にある名水。"
+     "description": "桂の大木の根元から湧き出る清水。"
     }
    }
   },
@@ -240,23 +246,23 @@
    "address": "宮城県仙台市",
    "lat": 38.2083,
    "lng": 140.9105,
-   "description": "位於宮城縣的名水。",
+   "description": "流經仙台市區的清流，上游有作並溫泉與賞楓地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hirose River",
-     "description": "A noted water source in Miyagi Prefecture."
+     "description": "The clear river that runs through the city of Sendai from the mountains above Sakunami Onsen."
     },
     "zh-Hant": {
-     "description": "位於宮城縣的名水。"
+     "description": "流經仙台市區的清流，上游有作並溫泉與賞楓地。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的名水。"
+     "description": "流经仙台市区的清流，上游有作并温泉与赏枫地。"
     },
     "ja": {
-     "description": "宮城県にある名水。"
+     "description": "仙台市街を流れる清流。上流には作並温泉がある。"
     }
    }
   },
@@ -267,22 +273,23 @@
    "address": "秋田県仙北郡美郷町",
    "lat": 39.421389,
    "lng": 140.544556,
-   "description": "位於秋田縣的名水。",
+   "description": "橫手盆地沖積扇上的湧泉群，町內四處可見清水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E9%83%B7%E6%89%87%E7%8A%B6%E5%9C%B0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的名水。"
+     "description": "橫手盆地沖積扇上的湧泉群，町內四處可見清水。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的名水。"
+     "description": "横手盆地冲积扇上的涌泉群，町内四处可见清水。"
     },
     "en": {
-     "description": "A noted water source in Akita Prefecture."
+     "description": "Many springs dot this town on an alluvial fan in the Yokote basin.",
+     "name": "Rokugo Springs"
     },
     "ja": {
-     "description": "秋田県にある名水。"
+     "description": "横手盆地の扇状地に湧く数多くの泉。町のあちこちに清水がある。"
     }
    }
   },
@@ -293,22 +300,23 @@
    "address": "秋田県湯沢市古館山",
    "lat": 39.1644,
    "lng": 140.4958,
-   "description": "位於秋田縣的名水。",
+   "description": "湯澤城遺址山麓的湧泉，曾為佐竹南家御用水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的名水。"
+     "description": "湯澤城遺址山麓的湧泉，曾為佐竹南家御用水。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的名水。"
+     "description": "汤泽城遗址山麓的涌泉，曾为佐竹南家御用水。"
     },
     "en": {
-     "description": "A noted water source in Akita Prefecture."
+     "description": "A spring below the ruins of Yuzawa Castle, once reserved for the local lords.",
+     "name": "Chikara-mizu Spring"
     },
     "ja": {
-     "description": "秋田県にある名水。"
+     "description": "湯沢城跡のふもとに湧く水。佐竹南家の御用水だった。"
     }
    }
   },
@@ -319,22 +327,23 @@
    "address": "山形県西村山郡西川町",
    "lat": 38.4265,
    "lng": 140.14761,
-   "description": "位於山形縣的名水。",
+   "description": "月山積雪滲入山毛櫸林大地後湧出，據說在地下停留約400年。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的名水。"
+     "description": "月山積雪滲入山毛櫸林大地後湧出，據說在地下停留約400年。"
     },
     "zh-Hans": {
-     "description": "位于山形县的名水。"
+     "description": "月山积雪渗入山毛榉林大地后涌出，据说在地下停留约400年。"
     },
     "en": {
-     "description": "A noted water source in Yamagata Prefecture."
+     "description": "Snowmelt from Mt. Gassan, said to spend some 400 years underground before surfacing.",
+     "name": "Mount Gassan Foothill Springs"
     },
     "ja": {
-     "description": "山形県にある名水。"
+     "description": "月山の雪解け水がブナ林の地にしみ込んで湧き出す。滞留時間は400年ともいわれる。"
     }
    }
   },
@@ -345,22 +354,23 @@
    "address": "山形県東根市羽入",
    "lat": 38.424271,
    "lng": 140.343742,
-   "description": "位於山形縣的名水。",
+   "description": "由湧泉形成的小河，棲息瀕危的茨鰭刺魚。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%A6%8B%E5%B7%9D_%28%E6%9D%B1%E6%A0%B9%E5%B8%82%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的名水。"
+     "description": "由湧泉形成的小河，棲息瀕危的茨鰭刺魚。"
     },
     "zh-Hans": {
-     "description": "位于山形县的名水。"
+     "description": "由涌泉形成的小河，栖息濒危的茨鳍刺鱼。"
     },
     "en": {
-     "description": "A noted water source in Yamagata Prefecture."
+     "description": "A spring-fed stream that shelters the endangered stickleback Ibaratomiyo.",
+     "name": "Omi River"
     },
     "ja": {
-     "description": "山形県にある名水。"
+     "description": "湧水が流れる川。絶滅危惧種のイバラトミヨがすむ。"
     }
    }
   },
@@ -371,22 +381,23 @@
    "address": "福島県耶麻郡磐梯町",
    "lat": 37.577222,
    "lng": 139.983611,
-   "description": "位於福島縣的名水。",
+   "description": "磐梯山西麓的湧泉群，代表為日湧2000噸的龍澤湧水，留有空海祈雨傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E3%83%B6%E6%B2%A2%E6%B9%A7%E6%B0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的名水。"
+     "description": "磐梯山西麓的湧泉群，代表為日湧2000噸的龍澤湧水，留有空海祈雨傳說。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的名水。"
+     "description": "磐梯山西麓的涌泉群，代表为日涌2000吨的龙泽涌水，留有空海祈雨传说。"
     },
     "en": {
-     "description": "A noted water source in Fukushima Prefecture."
+     "description": "Springs west of Mt. Bandai; Ryugasawa is tied to a legend of Kukai praying for rain.",
+     "name": "Western Bandai Foothill Springs"
     },
     "ja": {
-     "description": "福島県にある名水。"
+     "description": "磐梯山の西麓に湧く水。代表の龍ヶ沢湧水には空海の雨乞い伝説が残る。"
     }
    }
   },
@@ -397,22 +408,23 @@
    "address": "福島県耶麻郡北塩原村",
    "lat": 37.68261,
    "lng": 140.112854,
-   "description": "位於福島縣的名水。",
+   "description": "西吾妻山中的湧泉，源頭稱「百貫清水」，意為百貫也不換。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%B7%9D_%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的名水。"
+     "description": "西吾妻山中的湧泉，源頭稱「百貫清水」，意為百貫也不換。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的名水。"
+     "description": "西吾妻山中的涌泉，源头称「百贯清水」，意为百贯也不换。"
     },
     "en": {
-     "description": "A noted water source in Fukushima Prefecture."
+     "description": "A spring in the Nishi-Azuma mountains whose source was said to be worth more than a fortune.",
+     "name": "Onogawa Spring"
     },
     "ja": {
-     "description": "福島県にある名水。"
+     "description": "西吾妻山に湧く水。「百貫の価にも換えられない」という百貫清水が源泉。"
     }
    }
   },
@@ -423,22 +435,23 @@
    "address": "茨城県久慈郡大子町",
    "lat": 36.814314,
    "lng": 140.370276,
-   "description": "位於茨城縣的名水。",
+   "description": "茨城縣最高峰八溝山南麓的五處湧泉，形成清澈溪谷。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%BA%9D%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的名水。"
+     "description": "茨城縣最高峰八溝山南麓的五處湧泉，形成清澈溪谷。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的名水。"
+     "description": "茨城县最高峰八沟山南麓的五处涌泉，形成清澈溪谷。"
     },
     "en": {
-     "description": "A noted water source in Ibaraki Prefecture."
+     "description": "Five springs on Mt. Yamizo, Ibaraki's highest peak, feed this clear stream.",
+     "name": "Yamizo River Springs"
     },
     "ja": {
-     "description": "茨城県にある名水。"
+     "description": "茨城県最高峰・八溝山の南麓に湧く「八溝五水」。清らかな渓谷をつくる。"
     }
    }
   },
@@ -449,23 +462,23 @@
    "address": "栃木県佐野市出流原町",
    "lat": 36.366667,
    "lng": 139.538889,
-   "description": "位於栃木縣的名水。",
+   "description": "石灰岩鐘乳洞湧出的池水，終年約16度，清澈見底。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E6%B5%81%E5%8E%9F%E5%BC%81%E5%A4%A9%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Izuruhara Benten Pond",
-     "description": "A noted water source in Tochigi Prefecture."
+     "description": "A clear pond fed from a limestone cave, about 16°C all year."
     },
     "zh-Hant": {
-     "description": "位於栃木縣的名水。"
+     "description": "石灰岩鐘乳洞湧出的池水，終年約16度，清澈見底。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的名水。"
+     "description": "石灰岩钟乳洞涌出的池水，终年约16度，清澈见底。"
     },
     "ja": {
-     "description": "栃木県にある名水。"
+     "description": "石灰岩の鍾乳洞から湧く池。水温は一年を通じて約16度。"
     }
    }
   },
@@ -476,22 +489,23 @@
    "address": "栃木県塩谷郡塩谷町上寺島",
    "lat": 36.85107,
    "lng": 139.797036,
-   "description": "位於栃木縣的名水。",
+   "description": "高原山麓原生林中的湧泉，日湧6.5萬噸，水溫終年約11度。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的名水。"
+     "description": "高原山麓原生林中的湧泉，日湧6.5萬噸，水溫終年約11度。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的名水。"
+     "description": "高原山麓原生林中的涌泉，日涌6.5万吨，水温终年约11度。"
     },
     "en": {
-     "description": "A noted water source in Tochigi Prefecture."
+     "description": "A spring in old forest below Mt. Takahara, yielding 65,000 tonnes a day at a steady 11°C.",
+     "name": "Shojinzawa Spring"
     },
     "ja": {
-     "description": "栃木県にある名水。"
+     "description": "高原山麓の原生林に湧く日量6万5千tの湧水。水温は年間を通じて約11度。"
     }
    }
   },
@@ -502,23 +516,23 @@
    "address": "群馬県甘楽郡甘楽町",
    "lat": 36.236364,
    "lng": 138.919235,
-   "description": "位於群馬縣的名水。",
+   "description": "流經城下町小幡的江戶時代水渠，兩旁有櫻花與武家屋敷。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%84%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ogawazeki Irrigation Canal",
-     "description": "A noted water source in Gunma Prefecture."
+     "description": "A canal that has served the castle town of Obata since the Edo period."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的名水。"
+     "description": "流經城下町小幡的江戶時代水渠，兩旁有櫻花與武家屋敷。"
     },
     "zh-Hans": {
-     "description": "位于群马县的名水。"
+     "description": "流经城下町小幡的江户时代水渠，两旁有樱花与武家屋敷。"
     },
     "ja": {
-     "description": "群馬県にある名水。"
+     "description": "城下町小幡を流れる江戸時代からの用水路。"
     }
    }
   },
@@ -529,23 +543,23 @@
    "address": "群馬県吾妻郡東吾妻町箱島",
    "lat": 36.537675,
    "lng": 138.928475,
-   "description": "位於群馬縣的名水。",
+   "description": "日湧水量約3萬噸的湧泉，相傳源自榛名湖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E5%B3%B6%E6%B9%A7%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hakoshima Spring",
-     "description": "A noted water source in Gunma Prefecture."
+     "description": "A spring of about 30,000 cubic metres a day, once believed to flow from Lake Haruna."
     },
     "zh-Hant": {
-     "description": "位於群馬縣的名水。"
+     "description": "日湧水量約3萬噸的湧泉，相傳源自榛名湖。"
     },
     "zh-Hans": {
-     "description": "位于群马县的名水。"
+     "description": "日涌水量约3万吨的涌泉，相传源自榛名湖。"
     },
     "ja": {
-     "description": "群馬県にある名水。"
+     "description": "1日約3万m³が湧く。榛名湖の水が湧いたという伝説がある。"
     }
    }
   },
@@ -556,22 +570,23 @@
    "address": "埼玉県大里郡寄居町",
    "lat": 36.096111,
    "lng": 139.148889,
-   "description": "位於埼玉縣的名水。",
+   "description": "釜伏山北側的湧泉，相傳日本武尊以劍刺岩而湧出，從未乾涸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E5%B8%83%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的名水。"
+     "description": "釜伏山北側的湧泉，相傳日本武尊以劍刺岩而湧出，從未乾涸。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的名水。"
+     "description": "釜伏山北侧的涌泉，相传日本武尊以剑刺岩而涌出，从未干涸。"
     },
     "en": {
-     "description": "A noted water source in Saitama Prefecture."
+     "description": "A never-failing spring on Mt. Kamabuse, linked with the legend of Prince Yamato Takeru.",
+     "name": "Fuppu River and Yamato-mizu"
     },
     "ja": {
-     "description": "埼玉県にある名水。"
+     "description": "釜伏山の北面に湧く、涸れたことのない水。日本武尊の伝説が残る。"
     }
    }
   },
@@ -582,22 +597,23 @@
    "address": "千葉県長生郡長南町佐坪滝ノ上",
    "lat": 35.348333,
    "lng": 140.241111,
-   "description": "位於千葉縣的名水。",
+   "description": "又稱「弘法靈泉」，相傳空海為解救旱災農民而湧出。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E3%81%AE%E6%B8%85%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於千葉縣的名水。"
+     "description": "又稱「弘法靈泉」，相傳空海為解救旱災農民而湧出。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的名水。"
+     "description": "又称「弘法灵泉」，相传空海为解救旱灾农民而涌出。"
     },
     "en": {
-     "description": "A noted water source in Chiba Prefecture."
+     "description": "Known as Kobo's holy spring, said to have been drawn by Kukai to save farmers from drought.",
+     "name": "Kumano Spring"
     },
     "ja": {
-     "description": "千葉県にある名水。"
+     "description": "「弘法の霊泉」とも呼ばれ、日照りに苦しむ農民のため空海が湧き出させたと伝わる。"
     }
    }
   },
@@ -608,22 +624,23 @@
    "address": "東京都国分寺市西元町",
    "lat": 35.69435,
    "lng": 139.474033,
-   "description": "位於東京都的名水。",
+   "description": "國分寺崖線下的湧泉與小徑，保存武藏野台地代表性的風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E9%B7%B9%E3%81%AE%E9%81%93%E3%83%BB%E7%9C%9F%E5%A7%BF%E3%81%AE%E6%B1%A0%E6%B9%A7%E6%B0%B4%E7%BE%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的名水。"
+     "description": "國分寺崖線下的湧泉與小徑，保存武藏野台地代表性的風景。"
     },
     "zh-Hans": {
-     "description": "位于东京都的名水。"
+     "description": "国分寺崖线下的涌泉与小径，保存武藏野台地代表性的风景。"
     },
     "en": {
-     "description": "A noted water source in Tokyo."
+     "description": "Springs and a waterside path below the Kokubunji bluff, a classic Musashino scene.",
+     "name": "Otaka-no-michi and Masugata-no-ike Springs"
     },
     "ja": {
-     "description": "東京都にある名水。"
+     "description": "国分寺崖線の下に湧く水と、水辺に続く小道。武蔵野を代表する風景。"
     }
    }
   },
@@ -634,22 +651,23 @@
    "address": "東京都青梅市",
    "lat": 35.794616,
    "lng": 139.184934,
-   "description": "位於東京都的名水。",
+   "description": "多摩川上游的溪谷，沿岸有步道，也可划獨木舟。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的名水。"
+     "description": "多摩川上游的溪谷，沿岸有步道，也可划獨木舟。"
     },
     "zh-Hans": {
-     "description": "位于东京都的名水。"
+     "description": "多摩川上游的溪谷，沿岸有步道，也可划独木舟。"
     },
     "en": {
-     "description": "A noted water source in Tokyo."
+     "description": "A gorge on the upper Tama River with a riverside path and canoeing.",
+     "name": "Mitake Gorge"
     },
     "ja": {
-     "description": "東京都にある名水。"
+     "description": "多摩川上流の渓谷。遊歩道が整備され、カヌーも楽しめる。"
     }
    }
   },
@@ -660,22 +678,23 @@
    "address": "神奈川県秦野市",
    "lat": 35.37472,
    "lng": 139.22011,
-   "description": "位於神奈川縣的名水。",
+   "description": "秦野盆地地下水湧出的泉群，代表為相傳與弘法大師有關的「弘法清水」。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的名水。"
+     "description": "秦野盆地地下水湧出的泉群，代表為相傳與弘法大師有關的「弘法清水」。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的名水。"
+     "description": "秦野盆地地下水涌出的泉群，代表为相传与弘法大师有关的「弘法清水」。"
     },
     "en": {
-     "description": "A noted water source in Kanagawa Prefecture."
+     "description": "Springs of the Hadano basin, best known for Kobo's Spring, which never dries up.",
+     "name": "Hadano Basin Springs"
     },
     "ja": {
-     "description": "神奈川県にある名水。"
+     "description": "秦野盆地に湧く水。日照りでも涸れない「弘法の清水」が代表。"
     }
    }
   },
@@ -686,22 +705,23 @@
    "address": "神奈川県足柄上郡山北町",
    "lat": 35.3525,
    "lng": 139.061667,
-   "description": "位於神奈川縣的名水。",
+   "description": "山北町的瀑布，以及匯集瀑水的瀧澤川。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%92%E6%B0%B4%E3%81%AE%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於神奈川縣的名水。"
+     "description": "山北町的瀑布，以及匯集瀑水的瀧澤川。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的名水。"
+     "description": "山北町的瀑布，以及汇集瀑水的泷泽川。"
     },
     "en": {
-     "description": "A noted water source in Kanagawa Prefecture."
+     "description": "A waterfall and stream in Yamakita, at the edge of the Tanzawa mountains.",
+     "name": "Shasui Falls and Takizawa River"
     },
     "ja": {
-     "description": "神奈川県にある名水。"
+     "description": "山北町にある滝と、その水を集める滝沢川。"
     }
    }
   },
@@ -712,22 +732,23 @@
    "address": "新潟県中魚沼郡津南町",
    "lat": 36.980556,
    "lng": 138.628611,
-   "description": "位於新潟縣的名水。",
+   "description": "津南町的湧泉池，水量豐沛，池水每日更換一次。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E3%83%B6%E7%AA%AA",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的名水。"
+     "description": "津南町的湧泉池，水量豐沛，池水每日更換一次。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的名水。"
+     "description": "津南町的涌泉池，水量丰沛，池水每日更换一次。"
     },
     "en": {
-     "description": "A noted water source in Niigata Prefecture."
+     "description": "A forest pond in Tsunan whose spring renews all its water every day.",
+     "name": "Ryugakubo Pond"
     },
     "ja": {
-     "description": "新潟県にある名水。"
+     "description": "津南町の湧水の池。毎分30tが湧き、池の水が1日で入れ替わる。"
     }
    }
   },
@@ -738,22 +759,23 @@
    "address": "新潟県長岡市西中野俣",
    "lat": 37.388889,
    "lng": 138.974722,
-   "description": "位於新潟縣的名水。",
+   "description": "長岡市森林中的湧泉，日湧2000噸以上，水溫約11度。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%9C%E3%80%85%E3%81%AE%E6%A3%AE%E5%90%8D%E6%B0%B4%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的名水。"
+     "description": "長岡市森林中的湧泉，日湧2000噸以上，水溫約11度。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的名水。"
+     "description": "长冈市森林中的涌泉，日涌2000吨以上，水温约11度。"
     },
     "en": {
-     "description": "A noted water source in Niigata Prefecture."
+     "description": "Over 2,000 tonnes a day of 11°C water rise in this grove in Nagaoka.",
+     "name": "Todonomori Spring"
     },
     "ja": {
-     "description": "新潟県にある名水。"
+     "description": "長岡市の森に湧く日量2000t以上の水。水温は一年中約11度。"
     }
    }
   },
@@ -764,22 +786,23 @@
    "address": "富山県黒部市、下新川郡入善町",
    "lat": 36.87144,
    "lng": 137.44775,
-   "description": "位於富山縣的名水。",
+   "description": "黑部川沖積扇末端的眾多湧泉，當地居民稱為「清水」。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的名水。"
+     "description": "黑部川沖積扇末端的眾多湧泉，當地居民稱為「清水」。"
     },
     "zh-Hans": {
-     "description": "位于富山县的名水。"
+     "description": "黑部川冲积扇末端的众多涌泉，当地居民称为「清水」。"
     },
     "en": {
-     "description": "A noted water source in Toyama Prefecture."
+     "description": "Abundant springs across the Kurobe River fan, the lifeblood of Kurobe and Nyuzen.",
+     "name": "Kurobe River Fan Springs"
     },
     "ja": {
-     "description": "富山県にある名水。"
+     "description": "黒部川扇状地に湧く豊かな地下水。「水の里」黒部と入善の暮らしを支える。"
     }
    }
   },
@@ -790,22 +813,23 @@
    "address": "富山県中新川郡上市町",
    "lat": 36.721889,
    "lng": 137.4075,
-   "description": "位於富山縣的名水。",
+   "description": "上市町靈場的洞窟湧水，需走下108級石階取水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A9%B4%E3%81%AE%E8%B0%B7%E3%81%AE%E9%9C%8A%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的名水。"
+     "description": "上市町靈場的洞窟湧水，需走下108級石階取水。"
     },
     "zh-Hans": {
-     "description": "位于富山县的名水。"
+     "description": "上市町灵场的洞窟涌水，需走下108级石阶取水。"
     },
     "en": {
-     "description": "A noted water source in Toyama Prefecture."
+     "description": "Holy water in a cave shrine, reached by 108 stone steps.",
+     "name": "Anatan Sacred Spring"
     },
     "ja": {
-     "description": "富山県にある名水。"
+     "description": "108段の石段を下りた谷の霊場に湧く水。薬師如来を祀る洞窟の中にある。"
     }
    }
   },
@@ -816,22 +840,23 @@
    "address": "富山県中新川郡立山町",
    "lat": 36.57745,
    "lng": 137.59612,
-   "description": "位於富山縣的名水。",
+   "description": "立山室堂的湧泉，為全國海拔最高的名水之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E5%A0%82",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的名水。"
+     "description": "立山室堂的湧泉，為全國海拔最高的名水之一。"
     },
     "zh-Hans": {
-     "description": "位于富山县的名水。"
+     "description": "立山室堂的涌泉，为全国海拔最高的名水之一。"
     },
     "en": {
-     "description": "A noted water source in Toyama Prefecture."
+     "description": "A spring at Murodo on Mt. Tateyama, among the highest in Japan.",
+     "name": "Tateyama Tamadono Spring"
     },
     "ja": {
-     "description": "富山県にある名水。"
+     "description": "立山の室堂に湧く水。全国でも最も高い所で採れる名水とされる。"
     }
    }
   },
@@ -842,22 +867,23 @@
    "address": "富山県砺波市",
    "lat": 36.569778,
    "lng": 136.989694,
-   "description": "位於富山縣的名水。",
+   "description": "庄川沖積扇的湧泉，相傳瑞泉寺開山綽如於此因馬蹄陷地而發現。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%93%9C%E8%A3%82%E3%81%AE%E6%B8%85%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的名水。"
+     "description": "庄川沖積扇的湧泉，相傳瑞泉寺開山綽如於此因馬蹄陷地而發現。"
     },
     "zh-Hans": {
-     "description": "位于富山县的名水。"
+     "description": "庄川冲积扇的涌泉，相传瑞泉寺开山绰如于此因马蹄陷地而发现。"
     },
     "en": {
-     "description": "A noted water source in Toyama Prefecture."
+     "description": "A spring on the Shogawa fan with a legend of the monk Shakunyo.",
+     "name": "Uriwari Spring"
     },
     "ja": {
-     "description": "富山県にある名水。"
+     "description": "庄川扇状地の湧水。瑞泉寺を開いた綽如ゆかりの伝説が残る。"
     }
    }
   },
@@ -868,22 +894,23 @@
    "address": "石川県白山市釜清水町",
    "lat": 36.362614,
    "lng": 136.612361,
-   "description": "位於石川縣的名水。",
+   "description": "罕見的甌穴湧泉，為市天然紀念物，留有弘法大師傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E6%B3%95%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的名水。"
+     "description": "罕見的甌穴湧泉，為市天然紀念物，留有弘法大師傳說。"
     },
     "zh-Hans": {
-     "description": "位于石川县的名水。"
+     "description": "罕见的瓯穴涌泉，为市天然纪念物，留有弘法大师传说。"
     },
     "en": {
-     "description": "A noted water source in Ishikawa Prefecture."
+     "description": "Water that rises in a river pothole, a rare natural monument.",
+     "name": "Kobo Pond"
     },
     "ja": {
-     "description": "石川県にある名水。"
+     "description": "全国でも珍しい甌穴から湧く水。白山市の天然記念物。"
     }
    }
   },
@@ -894,22 +921,23 @@
    "address": "石川県輪島市門前町鬼屋",
    "lat": 37.2864,
    "lng": 136.771,
-   "description": "位於石川縣的名水。",
+   "description": "與總持寺祖院淵源深厚的湧泉，周圍為寧靜山林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA%E7%A5%96%E9%99%A2",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的名水。"
+     "description": "與總持寺祖院淵源深厚的湧泉，周圍為寧靜山林。"
     },
     "zh-Hans": {
-     "description": "位于石川县的名水。"
+     "description": "与总持寺祖院渊源深厚的涌泉，周围为宁静山林。"
     },
     "en": {
-     "description": "A noted water source in Ishikawa Prefecture."
+     "description": "A woodland spring long tied to the Zen temple Soji-ji Soin.",
+     "name": "Kowa Shuzu Spring"
     },
     "ja": {
-     "description": "石川県にある名水。"
+     "description": "總持寺祖院ゆかりの湧水。寺跡の残る森の中に湧く。"
     }
    }
   },
@@ -920,22 +948,23 @@
    "address": "石川県七尾市",
    "lat": 37.051389,
    "lng": 136.875,
-   "description": "位於石川縣的名水。",
+   "description": "赤藏山麓神社境內的水池，每日湧出600噸以上。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%8B%E6%B4%97%E6%B1%A0_%28%E4%B8%83%E5%B0%BE%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的名水。"
+     "description": "赤藏山麓神社境內的水池，每日湧出600噸以上。"
     },
     "zh-Hans": {
-     "description": "位于石川县的名水。"
+     "description": "赤藏山麓神社境内的水池，每日涌出600吨以上。"
     },
     "en": {
-     "description": "A noted water source in Ishikawa Prefecture."
+     "description": "A shrine pond fed by water from Mt. Akakura.",
+     "name": "Mitarashi Pond"
     },
     "ja": {
-     "description": "石川県にある名水。"
+     "description": "赤蔵山の伏流水が神社境内の池に湧く。「赤倉神社のお池」とも呼ばれる。"
     }
    }
   },
@@ -946,23 +975,23 @@
    "address": "福井県三方上中郡若狭町",
    "lat": 35.461685,
    "lng": 135.842904,
-   "description": "位於福井縣的名水。",
+   "description": "因水冷得能使瓜裂開而得名，瀑布周圍岩石生有紅藻。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%93%9C%E5%89%B2%E3%81%AE%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Uriwari Falls",
-     "description": "A noted water source in Fukui Prefecture."
+     "description": "A spring-fed fall said to be cold enough to split a melon."
     },
     "zh-Hant": {
-     "description": "位於福井縣的名水。"
+     "description": "因水冷得能使瓜裂開而得名，瀑布周圍岩石生有紅藻。"
     },
     "zh-Hans": {
-     "description": "位于福井县的名水。"
+     "description": "因水冷得能使瓜裂开而得名，瀑布周围岩石生有红藻。"
     },
     "ja": {
-     "description": "福井県にある名水。"
+     "description": "瓜が割れるほど冷たいことが名の由来とされる湧水の滝。"
     }
    }
   },
@@ -973,22 +1002,23 @@
    "address": "福井県大野市泉町",
    "lat": 35.982217,
    "lng": 136.484308,
-   "description": "位於福井縣的名水。",
+   "description": "大野城下的湧泉，曾為城主御用水，又稱「殿樣清水」。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的名水。"
+     "description": "大野城下的湧泉，曾為城主御用水，又稱「殿樣清水」。"
     },
     "zh-Hans": {
-     "description": "位于福井县的名水。"
+     "description": "大野城下的涌泉，曾为城主御用水，又称「殿样清水」。"
     },
     "en": {
-     "description": "A noted water source in Fukui Prefecture."
+     "description": "A spring in the castle town of Ono, once reserved for its lord.",
+     "name": "Oshozu Spring"
     },
     "ja": {
-     "description": "福井県にある名水。"
+     "description": "大野の城下町に湧く水。城主の御用水で「殿様清水」とも呼ばれた。"
     }
    }
   },
@@ -999,22 +1029,23 @@
    "address": "福井県小浜市神宮寺",
    "lat": 35.49053,
    "lng": 135.787051,
-   "description": "位於福井縣的名水。",
+   "description": "每年3月2日舉行「送水」神事之地，據說水流通往奈良東大寺二月堂。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E6%95%B7%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的名水。"
+     "description": "每年3月2日舉行「送水」神事之地，據說水流通往奈良東大寺二月堂。"
     },
     "zh-Hans": {
-     "description": "位于福井县的名水。"
+     "description": "每年3月2日举行「送水」神事之地，据说水流通往奈良东大寺二月堂。"
     },
     "en": {
-     "description": "A noted water source in Fukui Prefecture."
+     "description": "Where sacred water is sent each 2 March to Todai-ji temple in Nara.",
+     "name": "Unose"
     },
     "ja": {
-     "description": "福井県にある名水。"
+     "description": "毎年3月2日に「お水送り」が行われる所。東大寺二月堂の修二会へ水を送る神事。"
     }
    }
   },
@@ -1025,23 +1056,23 @@
    "address": "山梨県南都留郡忍野村",
    "lat": 35.461111,
    "lng": 138.833333,
-   "description": "位於山梨縣的名水。",
+   "description": "富士山伏流水湧出的八處池塘，屬世界遺產構成資產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%8D%E9%87%8E%E5%85%AB%E6%B5%B7",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Oshino Hakkai",
-     "description": "A noted water source in Yamanashi Prefecture."
+     "description": "Eight clear ponds fed by meltwater from Mt. Fuji."
     },
     "zh-Hant": {
-     "description": "位於山梨縣的名水。"
+     "description": "富士山伏流水湧出的八處池塘，屬世界遺產構成資產。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的名水。"
+     "description": "富士山伏流水涌出的八处池塘，属世界遗产构成资产。"
     },
     "ja": {
-     "description": "山梨県にある名水。"
+     "description": "富士山の伏流水が湧く8か所の泉。人気の観光地となっている。"
     }
    }
   },
@@ -1052,22 +1083,23 @@
    "address": "山梨県北杜市",
    "lat": 35.77647,
    "lng": 138.42364,
-   "description": "位於山梨縣的名水。",
+   "description": "八岳南麓高原上的湧泉群，以均分水源的「三分一湧水」聞名。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的名水。"
+     "description": "八岳南麓高原上的湧泉群，以均分水源的「三分一湧水」聞名。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的名水。"
+     "description": "八岳南麓高原上的涌泉群，以均分水源的「三分一涌水」闻名。"
     },
     "en": {
-     "description": "A noted water source in Yamanashi Prefecture."
+     "description": "Springs on the southern slopes of Yatsugatake, including one divided evenly among three villages.",
+     "name": "Southern Yatsugatake Springs"
     },
     "ja": {
-     "description": "山梨県にある名水。"
+     "description": "八ヶ岳南麓に点在する湧水。水を三つに分ける三分一湧水などが知られる。"
     }
    }
   },
@@ -1078,22 +1110,23 @@
    "address": "山梨県北杜市",
    "lat": 35.800268,
    "lng": 138.356929,
-   "description": "位於山梨縣的名水。",
+   "description": "源自甲斐駒岳的清流。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E7%99%BD%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的名水。"
+     "description": "源自甲斐駒岳的清流。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的名水。"
+     "description": "源自甲斐驹岳的清流。"
     },
     "en": {
-     "description": "A noted water source in Yamanashi Prefecture."
+     "description": "A clear river flowing from Mt. Kaikoma.",
+     "name": "Hakushu and Ojira River"
     },
     "ja": {
-     "description": "山梨県にある名水。"
+     "description": "甲斐駒ヶ岳から流れ出る清流。"
     }
    }
   },
@@ -1104,22 +1137,23 @@
    "address": "長野県飯田市羽場",
    "lat": 35.51481,
    "lng": 137.82183,
-   "description": "位於長野縣的名水。",
+   "description": "風越山麓的軟水湧泉，自古為茶人所愛，至今仍舉行野點茶會。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的名水。"
+     "description": "風越山麓的軟水湧泉，自古為茶人所愛，至今仍舉行野點茶會。"
     },
     "zh-Hans": {
-     "description": "位于长野县的名水。"
+     "description": "风越山麓的软水涌泉，自古为茶人所爱，至今仍举行野点茶会。"
     },
     "en": {
-     "description": "A noted water source in Nagano Prefecture."
+     "description": "A soft-water spring prized for the tea ceremony, still used for open-air tea.",
+     "name": "Sarukura Spring"
     },
     "ja": {
-     "description": "長野県にある名水。"
+     "description": "風越山のふもとに湧く軟水。古くから茶の湯に適した名水とされ、今も野点が行われる。"
     }
    }
   },
@@ -1130,22 +1164,23 @@
    "address": "長野県安曇野市",
    "lat": 36.3039,
    "lng": 137.9056,
-   "description": "位於長野縣的名水。",
+   "description": "北阿爾卑斯伏流水湧出處，日量70萬噸，滋養廣大山葵田。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的名水。"
+     "description": "北阿爾卑斯伏流水湧出處，日量70萬噸，滋養廣大山葵田。"
     },
     "zh-Hans": {
-     "description": "位于长野县的名水。"
+     "description": "北阿尔卑斯伏流水涌出处，日量70万吨，滋养广大山葵田。"
     },
     "en": {
-     "description": "A noted water source in Nagano Prefecture."
+     "description": "Some 700,000 tonnes a day of cool water feed Azumino's famous wasabi fields.",
+     "name": "Azumino Wasabi Field Springs"
     },
     "ja": {
-     "description": "長野県にある名水。"
+     "description": "北アルプスの伏流水が日量70万t湧く。真夏でも15度を超えず、わさび田を潤す。"
     }
    }
   },
@@ -1156,22 +1191,23 @@
    "address": "長野県北安曇郡白馬村",
    "lat": 36.69806,
    "lng": 137.86192,
-   "description": "位於長野縣的名水。",
+   "description": "白馬村平坦濕地中的湧泉，為姬川的起點。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的名水。"
+     "description": "白馬村平坦濕地中的湧泉，為姬川的起點。"
     },
     "zh-Hans": {
-     "description": "位于长野县的名水。"
+     "description": "白马村平坦湿地中的涌泉，为姬川的起点。"
     },
     "en": {
-     "description": "A noted water source in Nagano Prefecture."
+     "description": "Springs on level ground in Hakuba that give birth to the Hime River.",
+     "name": "Hime River Source Springs"
     },
     "ja": {
-     "description": "長野県にある名水。"
+     "description": "白馬村の平坦地に湧き出す水。ここから姫川が始まる。"
     }
    }
   },
@@ -1182,23 +1218,23 @@
    "address": "岐阜県郡上市",
    "lat": 35.750778,
    "lng": 136.955889,
-   "description": "位於岐阜縣的名水。",
+   "description": "郡上八幡的名泉，名稱源自連歌師宗祇，為名水百選第一號。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E7%A5%87%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sōgi-sui",
-     "description": "A noted water source in Gifu Prefecture."
+     "description": "A spring in Gujo Hachiman named for the poet Sogi."
     },
     "zh-Hant": {
-     "description": "位於岐阜縣的名水。"
+     "description": "郡上八幡的名泉，名稱源自連歌師宗祇，為名水百選第一號。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的名水。"
+     "description": "郡上八幡的名泉，名称源自连歌师宗祇，为名水百选第一号。"
     },
     "ja": {
-     "description": "岐阜県にある名水。"
+     "description": "郡上八幡の町に湧く泉。連歌師・宗祇ゆかりの名で呼ばれる。"
     }
    }
   },
@@ -1209,22 +1245,23 @@
    "address": "岐阜県美濃市、関市、岐阜市",
    "lat": 35.54475,
    "lng": 136.90756,
-   "description": "位於岐阜縣的名水。",
+   "description": "日本三大清流之一，以鵜飼聞名的中游河段。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的名水。"
+     "description": "日本三大清流之一，以鵜飼聞名的中游河段。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的名水。"
+     "description": "日本三大清流之一，以鹈饲闻名的中游河段。"
     },
     "en": {
-     "description": "A noted water source in Gifu Prefecture."
+     "description": "One of Japan's three clearest rivers, famed for 1,300 years of cormorant fishing.",
+     "name": "Nagara River (Middle Reaches)"
     },
     "ja": {
-     "description": "岐阜県にある名水。"
+     "description": "日本三大清流の一つ。1300年以上の歴史をもつ鵜飼で知られる。"
     }
    }
   },
@@ -1235,22 +1272,23 @@
    "address": "岐阜県養老郡養老町",
    "lat": 35.28,
    "lng": 136.534,
-   "description": "位於岐阜縣的名水。",
+   "description": "高32公尺的瀑布，流傳孝子舀水成酒的養老傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E8%80%81%E3%81%AE%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的名水。"
+     "description": "高32公尺的瀑布，流傳孝子舀水成酒的養老傳說。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的名水。"
+     "description": "高32公尺的瀑布，流传孝子舀水成酒的养老传说。"
     },
     "en": {
-     "description": "A noted water source in Gifu Prefecture."
+     "description": "A 32 m waterfall known for the tale of water that turned into sake for a devoted son.",
+     "name": "Yoro Falls and Kikusui Spring"
     },
     "ja": {
-     "description": "岐阜県にある名水。"
+     "description": "落差32mの滝。滝の水が酒になったという孝子伝説で名高い。"
     }
    }
   },
@@ -1261,22 +1299,23 @@
    "address": "静岡県駿東郡清水町",
    "lat": 35.098489,
    "lng": 138.900526,
-   "description": "位於靜岡縣的名水。",
+   "description": "富士山伏流水湧出的清流，全長僅約1.2公里。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E7%94%B0%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的名水。"
+     "description": "富士山伏流水湧出的清流，全長僅約1.2公里。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的名水。"
+     "description": "富士山伏流水涌出的清流，全长仅约1.2公里。"
     },
     "en": {
-     "description": "A noted water source in Shizuoka Prefecture."
+     "description": "A river just 1.2 km long, born of Mt. Fuji's springs and among Japan's clearest.",
+     "name": "Kakita River Springs"
     },
     "ja": {
-     "description": "静岡県にある名水。"
+     "description": "富士山の伏流水が湧く清流。全長約1.2kmと短く、日本三大清流に数えられる。"
     }
    }
   },
@@ -1287,22 +1326,23 @@
    "address": "愛知県犬山市～可児川合流点",
    "lat": 35.37861,
    "lng": 136.9445,
-   "description": "位於愛知縣的名水。",
+   "description": "木曾川中游，奇岩急流的「日本萊茵」河段。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的名水。"
+     "description": "木曾川中游，奇岩急流的「日本萊茵」河段。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的名水。"
+     "description": "木曾川中游，奇岩急流的「日本莱茵」河段。"
     },
     "en": {
-     "description": "A noted water source in Aichi Prefecture."
+     "description": "The middle Kiso River, flowing past Inuyama Castle.",
+     "name": "Kiso River (Middle Reaches)"
     },
     "ja": {
-     "description": "愛知県にある名水。"
+     "description": "木曽川が濃尾平野へ出る手前の中流域。犬山城の下を流れる。"
     }
    }
   },
@@ -1313,22 +1353,23 @@
    "address": "三重県四日市市",
    "lat": 34.993611,
    "lng": 136.541944,
-   "description": "位於三重縣的名水。",
+   "description": "自菰野町蟹池引水至智積町的用水路，水中有鯉魚悠游。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%99%BA%E7%A9%8D%E9%A4%8A%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的名水。"
+     "description": "自菰野町蟹池引水至智積町的用水路，水中有鯉魚悠游。"
     },
     "zh-Hans": {
-     "description": "位于三重县的名水。"
+     "description": "自菰野町蟹池引水至智积町的用水路，水中有鲤鱼悠游。"
     },
     "en": {
-     "description": "A noted water source in Mie Prefecture."
+     "description": "A canal that carries spring water from Kani Pond through the streets of Chishaku.",
+     "name": "Chishaku Canal"
     },
     "ja": {
-     "description": "三重県にある名水。"
+     "description": "菰野町の蟹池に湧く水を智積町へ引く用水路。"
     }
    }
   },
@@ -1339,23 +1380,23 @@
    "address": "三重県志摩市磯部町",
    "lat": 34.408,
    "lng": 136.7635,
-   "description": "位於三重縣的名水。",
+   "description": "傳為天之岩戶的洞穴湧泉，御木本幸吉亦曾信仰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E5%88%A9%E5%8E%9F%E3%81%AE%E6%B0%B4%E7%A9%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Erihara no Mizuana",
-     "description": "A noted water source in Mie Prefecture."
+     "description": "A cave spring identified with the mythical cave of the sun goddess."
     },
     "zh-Hant": {
-     "description": "位於三重縣的名水。"
+     "description": "傳為天之岩戶的洞穴湧泉，御木本幸吉亦曾信仰。"
     },
     "zh-Hans": {
-     "description": "位于三重县的名水。"
+     "description": "传为天之岩户的洞穴涌泉，御木本幸吉亦曾信仰。"
     },
     "ja": {
-     "description": "三重県にある名水。"
+     "description": "「天の岩戸」と伝わる洞穴から湧く水。御木本幸吉も信仰し植樹した。"
     }
    }
   },
@@ -1366,22 +1407,23 @@
    "address": "滋賀県彦根市西今町",
    "lat": 35.244861,
    "lng": 136.239056,
-   "description": "位於滋賀縣的名水。",
+   "description": "彥根市區的湧泉，相傳飲之可使母乳充足。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E7%8E%8B%E6%9D%91%E3%81%AE%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的名水。"
+     "description": "彥根市區的湧泉，相傳飲之可使母乳充足。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的名水。"
+     "description": "彦根市区的涌泉，相传饮之可使母乳充足。"
     },
     "en": {
-     "description": "A noted water source in Shiga Prefecture."
+     "description": "A spring in Hikone said to help mothers produce milk.",
+     "name": "Juo Village Spring"
     },
     "ja": {
-     "description": "滋賀県にある名水。"
+     "description": "彦根市に湧く犬上川の伏流水。母乳が出るようになったという言い伝えがある。"
     }
    }
   },
@@ -1392,22 +1434,23 @@
    "address": "滋賀県米原市大清水",
    "lat": 35.377291,
    "lng": 136.404855,
-   "description": "位於滋賀縣的名水。",
+   "description": "伊吹山麓神社的湧泉，水溫終年約11度。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的名水。"
+     "description": "伊吹山麓神社的湧泉，水溫終年約11度。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的名水。"
+     "description": "伊吹山麓神社的涌泉，水温终年约11度。"
     },
     "en": {
-     "description": "A noted water source in Shiga Prefecture."
+     "description": "A shrine spring at the foot of Mt. Ibuki, a constant 11°C.",
+     "name": "Izumi Shrine Spring"
     },
     "ja": {
-     "description": "滋賀県にある名水。"
+     "description": "伊吹山のふもと、泉神社に湧く水。石灰岩の間から湧き、水温は約11度で一定。"
     }
    }
   },
@@ -1418,22 +1461,23 @@
    "address": "京都府京都市伏見区",
    "lat": 34.934722,
    "lng": 135.7675,
-   "description": "位於京都府的名水。",
+   "description": "御香宮神社的名泉，相傳飲之治病，為清和天皇賜名由來。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E9%A6%99%E5%AE%AE%E7%A5%9E%E7%A4%BE",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的名水。"
+     "description": "御香宮神社的名泉，相傳飲之治病，為清和天皇賜名由來。"
     },
     "zh-Hans": {
-     "description": "位于京都府的名水。"
+     "description": "御香宫神社的名泉，相传饮之治病，为清和天皇赐名由来。"
     },
     "en": {
-     "description": "A noted water source in Kyoto Prefecture."
+     "description": "A fragrant spring at Gokonomiya Shrine, said to have cured the sick in 862.",
+     "name": "Fushimi Gokosui"
     },
     "ja": {
-     "description": "京都府にある名水。"
+     "description": "御香宮神社に湧く香り高い水。病が治ったことから清和天皇が社名を賜ったと伝わる。"
     }
    }
   },
@@ -1444,22 +1488,23 @@
    "address": "京都府宮津市文殊",
    "lat": 35.53556,
    "lng": 135.1955,
-   "description": "位於京都府的名水。",
+   "description": "位於天橋立沙洲上，四面環海卻不含鹽分的奇妙淡水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的名水。"
+     "description": "位於天橋立沙洲上，四面環海卻不含鹽分的奇妙淡水。"
     },
     "zh-Hans": {
-     "description": "位于京都府的名水。"
+     "description": "位于天桥立沙洲上，四面环海却不含盐分的奇妙淡水。"
     },
     "en": {
-     "description": "A noted water source in Kyoto Prefecture."
+     "description": "A freshwater well on the Amanohashidate sandbar, surrounded by the sea.",
+     "name": "Iso-shimizu Well"
     },
     "ja": {
-     "description": "京都府にある名水。"
+     "description": "天橋立の中に湧く水。海に囲まれているのに塩分をほとんど含まない。"
     }
    }
   },
@@ -1470,22 +1515,23 @@
    "address": "大阪府三島郡島本町",
    "lat": 34.8849,
    "lng": 135.673,
-   "description": "位於大阪府的名水。",
+   "description": "水無瀨神宮的湧泉，位於後鳥羽上皇離宮舊址。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%84%A1%E7%80%AC%E7%A5%9E%E5%AE%AE",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的名水。"
+     "description": "水無瀨神宮的湧泉，位於後鳥羽上皇離宮舊址。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的名水。"
+     "description": "水无濑神宫的涌泉，位于后鸟羽上皇离宫旧址。"
     },
     "en": {
-     "description": "A noted water source in Osaka Prefecture."
+     "description": "A spring at Minase Shrine, on the site of a retired emperor's villa.",
+     "name": "Rikyu-no-mizu"
     },
     "ja": {
-     "description": "大阪府にある名水。"
+     "description": "後鳥羽上皇の離宮跡にある水無瀬神宮に湧く水。"
     }
    }
   },
@@ -1496,22 +1542,23 @@
    "address": "兵庫県西宮市",
    "lat": 34.73764,
    "lng": 135.34175,
-   "description": "位於兵庫縣的名水。",
+   "description": "灘酒釀造不可或缺的硬水，湧於西宮沿海酒藏地區。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的名水。"
+     "description": "灘酒釀造不可或缺的硬水，湧於西宮沿海酒藏地區。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的名水。"
+     "description": "滩酒酿造不可或缺的硬水，涌于西宫沿海酒藏地区。"
     },
     "en": {
-     "description": "A noted water source in Hyogo Prefecture."
+     "description": "The mineral-rich water behind the famous sakes of Nada.",
+     "name": "Miyamizu"
     },
     "ja": {
-     "description": "兵庫県にある名水。"
+     "description": "灘の酒造りに欠かせない硬水。西宮の酒蔵の地に湧く。"
     }
    }
   },
@@ -1522,22 +1569,23 @@
    "address": "兵庫県神戸市",
    "lat": 34.709722,
    "lng": 135.193889,
-   "description": "位於兵庫縣的名水。",
+   "description": "神戶市區旁的溪流，沿途有四座瀑布，自古為名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E3%81%AE%E6%BB%9D_%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的名水。"
+     "description": "神戶市區旁的溪流，沿途有四座瀑布，自古為名勝。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的名水。"
+     "description": "神户市区旁的溪流，沿途有四座瀑布，自古为名胜。"
     },
     "en": {
-     "description": "A noted water source in Hyogo Prefecture."
+     "description": "A stream close to central Kobe with the four Nunobiki waterfalls.",
+     "name": "Nunobiki Stream"
     },
     "ja": {
-     "description": "兵庫県にある名水。"
+     "description": "神戸市街のすぐ背後を流れる渓流。四つの滝からなる布引の滝がある。"
     }
    }
   },
@@ -1548,23 +1596,23 @@
    "address": "兵庫県西南部（宍粟市、佐用町、上郡町、赤穂市坂越）",
    "lat": 34.73045,
    "lng": 134.38955,
-   "description": "位於兵庫縣的名水。",
+   "description": "水淺流急的清流，為兵庫縣首屈一指的香魚釣場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%A8%AE%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Chikusa River",
-     "description": "A noted water source in Hyogo Prefecture."
+     "description": "A fast, shallow river that is one of Hyogo's best for sweetfish."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的名水。"
+     "description": "水淺流急的清流，為兵庫縣首屈一指的香魚釣場。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的名水。"
+     "description": "水浅流急的清流，为兵库县首屈一指的香鱼钓场。"
     },
     "ja": {
-     "description": "兵庫県にある名水。"
+     "description": "浅く流れの速い清流。兵庫県屈指のアユ釣り場として知られる。"
     }
    }
   },
@@ -1575,22 +1623,23 @@
    "address": "奈良県吉野郡天川村",
    "lat": 34.248337,
    "lng": 135.917709,
-   "description": "位於奈良縣的名水。",
+   "description": "大峯山登山口洞川的石灰岩湧泉，代表為「咕嚕咕嚕水」。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的名水。"
+     "description": "大峯山登山口洞川的石灰岩湧泉，代表為「咕嚕咕嚕水」。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的名水。"
+     "description": "大峰山登山口洞川的石灰岩涌泉，代表为「咕噜咕噜水」。"
     },
     "en": {
-     "description": "A noted water source in Nara Prefecture."
+     "description": "Limestone springs at Dorogawa, the gateway to Mt. Omine.",
+     "name": "Dorogawa Springs"
     },
     "ja": {
-     "description": "奈良県にある名水。"
+     "description": "大峯山の登山口・洞川に湧く水。「ごろごろ水」などが知られる。"
     }
    }
   },
@@ -1601,22 +1650,23 @@
    "address": "和歌山県田辺市",
    "lat": 33.828528,
    "lng": 135.634167,
-   "description": "位於和歌山縣的名水。",
+   "description": "熊野古道繼櫻王子旁的湧泉，至今仍為居民飲用。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%99%E6%A1%9C%E7%8E%8B%E5%AD%90",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的名水。"
+     "description": "熊野古道繼櫻王子旁的湧泉，至今仍為居民飲用。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的名水。"
+     "description": "熊野古道继樱王子旁的涌泉，至今仍为居民饮用。"
     },
     "en": {
-     "description": "A noted water source in Wakayama Prefecture."
+     "description": "A spring beside the Tsugizakura shrine on the Kumano Kodo.",
+     "name": "Nonaka Spring"
     },
     "ja": {
-     "description": "和歌山県にある名水。"
+     "description": "熊野古道の継桜王子の下に湧く水。古くから里の暮らしを支えてきた。"
     }
    }
   },
@@ -1627,22 +1677,23 @@
    "address": "和歌山県和歌山市",
    "lat": 34.182944,
    "lng": 135.188492,
-   "description": "位於和歌山縣的名水。",
+   "description": "紀三井寺寺名由來的三處湧泉：吉祥水、清淨水、楊柳水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的名水。"
+     "description": "紀三井寺寺名由來的三處湧泉：吉祥水、清淨水、楊柳水。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的名水。"
+     "description": "纪三井寺寺名由来的三处涌泉：吉祥水、清净水、杨柳水。"
     },
     "en": {
-     "description": "A noted water source in Wakayama Prefecture."
+     "description": "The three wells that gave Kimii-dera temple its name.",
+     "name": "Three Wells of Kimii-dera"
     },
     "ja": {
-     "description": "和歌山県にある名水。"
+     "description": "紀三井寺の名の由来となった三つの井戸。吉祥水・清浄水・楊柳水をいう。"
     }
    }
   },
@@ -1653,23 +1704,23 @@
    "address": "鳥取県米子市",
    "lat": 35.439167,
    "lng": 133.440278,
-   "description": "位於鳥取縣的名水。",
+   "description": "大山西麓的湧泉，以最上等清水之意命名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E3%81%AE%E7%9C%9F%E5%90%8D%E4%BA%95",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Amenomanai",
-     "description": "A noted water source in Tottori Prefecture."
+     "description": "A spring at the foot of Mt. Daisen, given the highest name for pure water."
     },
     "zh-Hant": {
-     "description": "位於鳥取縣的名水。"
+     "description": "大山西麓的湧泉，以最上等清水之意命名。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的名水。"
+     "description": "大山西麓的涌泉，以最上等清水之意命名。"
     },
     "ja": {
-     "description": "鳥取県にある名水。"
+     "description": "大山の雪と雨が湧き出す水。清浄な水を表す最高の敬称が付けられている。"
     }
    }
   },
@@ -1680,22 +1731,23 @@
    "address": "島根県隠岐郡海士町",
    "lat": 36.09653,
    "lng": 133.09681,
-   "description": "位於島根縣的名水。",
+   "description": "隱岐代表性的湧泉，位於清水寺境內，日湧400噸。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的名水。"
+     "description": "隱岐代表性的湧泉，位於清水寺境內，日湧400噸。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的名水。"
+     "description": "隐岐代表性的涌泉，位于清水寺境内，日涌400吨。"
     },
     "en": {
-     "description": "A noted water source in Shimane Prefecture."
+     "description": "The best-known spring of the Oki Islands, inside Seisui-ji temple.",
+     "name": "Tengawa Spring"
     },
     "ja": {
-     "description": "島根県にある名水。"
+     "description": "隠岐諸島を代表する湧水。清水寺の境内に日量400tが湧く。"
     }
    }
   },
@@ -1706,23 +1758,23 @@
    "address": "島根県隠岐郡隠岐の島町",
    "lat": 36.240556,
    "lng": 133.236111,
-   "description": "位於島根縣的名水。",
+   "description": "隱岐島後的雙瀑，水源處供奉神社。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A3%87%E9%8F%A1%E3%81%AE%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Dangyo Falls",
-     "description": "A noted water source in Shimane Prefecture."
+     "description": "Twin falls and spring water on Dogo, in the Oki Islands."
     },
     "zh-Hant": {
-     "description": "位於島根縣的名水。"
+     "description": "隱岐島後的雙瀑，水源處供奉神社。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的名水。"
+     "description": "隐岐岛后的双瀑，水源处供奉神社。"
     },
     "ja": {
-     "description": "島根県にある名水。"
+     "description": "隠岐の島後にある那久川の滝と、その湧水。"
     }
    }
   },
@@ -1733,23 +1785,23 @@
    "address": "岡山県真庭市",
    "lat": 35.301194,
    "lng": 133.679389,
-   "description": "位於岡山縣的名水。",
+   "description": "蒜山山麓的瓢簞形湧泉池，每秒湧出300公升，水溫11度。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E9%87%9C%E3%81%AE%E5%86%B7%E6%B3%89",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shiogama no reisen",
-     "description": "A noted water source in Okayama Prefecture."
+     "description": "A gourd-shaped pool below Mt. Naka-Hiruzen, gushing 300 litres a second at 11°C."
     },
     "zh-Hant": {
-     "description": "位於岡山縣的名水。"
+     "description": "蒜山山麓的瓢簞形湧泉池，每秒湧出300公升，水溫11度。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的名水。"
+     "description": "蒜山山麓的瓢箪形涌泉池，每秒涌出300公升，水温11度。"
     },
     "ja": {
-     "description": "岡山県にある名水。"
+     "description": "中蒜山のふもとのひょうたん形の池に湧く。水温11度、毎秒300Lに及ぶ。"
     }
    }
   },
@@ -1760,22 +1812,23 @@
    "address": "岡山県岡山市",
    "lat": 34.65511,
    "lng": 133.91958,
-   "description": "位於岡山縣的名水。",
+   "description": "岡山城下的湧泉，附近公園可親近同一水脈。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的名水。"
+     "description": "岡山城下的湧泉，附近公園可親近同一水脈。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的名水。"
+     "description": "冈山城下的涌泉，附近公园可亲近同一水脉。"
     },
     "en": {
-     "description": "A noted water source in Okayama Prefecture."
+     "description": "A famed Okayama spring; a nearby water garden taps the same vein.",
+     "name": "Omachi Spring"
     },
     "ja": {
-     "description": "岡山県にある名水。"
+     "description": "岡山市の名水。近くの公園「おまちアクアガーデン」で同じ水脈の水に親しめる。"
     }
    }
   },
@@ -1786,22 +1839,23 @@
    "address": "岡山県苫田郡鏡野町",
    "lat": 35.333333,
    "lng": 133.986111,
-   "description": "位於岡山縣的名水。",
+   "description": "岩井瀑布下游的岩間湧水，水溫10度，相傳可求子。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E4%BA%95%E6%BB%9D",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的名水。"
+     "description": "岩井瀑布下游的岩間湧水，水溫10度，相傳可求子。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的名水。"
+     "description": "岩井瀑布下游的岩间涌水，水温10度，相传可求子。"
     },
     "en": {
-     "description": "A noted water source in Okayama Prefecture."
+     "description": "A cool soft-water spring just below the Iwai Falls.",
+     "name": "Iwai Spring"
     },
     "ja": {
-     "description": "岡山県にある名水。"
+     "description": "岩井滝の下流の岩間から湧く水温10度の軟水。"
     }
    }
   },
@@ -1812,23 +1866,23 @@
    "address": "広島県広島市",
    "lat": 34.360744,
    "lng": 132.405556,
-   "description": "位於廣島縣的名水。",
+   "description": "流經廣島市的清流中游，自古滋養安藝平原。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ōta River",
-     "description": "A noted water source in Hiroshima Prefecture."
+     "description": "The middle reaches of the river that flows through Hiroshima."
     },
     "zh-Hant": {
-     "description": "位於廣島縣的名水。"
+     "description": "流經廣島市的清流中游，自古滋養安藝平原。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的名水。"
+     "description": "流经广岛市的清流中游，自古滋养安艺平原。"
     },
     "ja": {
-     "description": "広島県にある名水。"
+     "description": "広島市を流れる太田川の中流域。"
     }
    }
   },
@@ -1839,22 +1893,23 @@
    "address": "広島県安芸郡府中町",
    "lat": 34.399836,
    "lng": 132.5098,
-   "description": "位於廣島縣的名水。",
+   "description": "府中町的湧泉，又稱今出川清水，為町指定名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%87%BA%E5%B7%9D%E6%B8%85%E6%B0%B4",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的名水。"
+     "description": "府中町的湧泉，又稱今出川清水，為町指定名勝。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的名水。"
+     "description": "府中町的涌泉，又称今出川清水，为町指定名胜。"
     },
     "en": {
-     "description": "A noted water source in Hiroshima Prefecture."
+     "description": "A spring in Fuchu Town, also known as Imadegawa Spring.",
+     "name": "Deai Spring"
     },
     "ja": {
-     "description": "広島県にある名水。"
+     "description": "府中町に湧く水。今出川清水とも呼ばれ、町の名勝に指定されている。"
     }
    }
   },
@@ -1865,23 +1920,23 @@
    "address": "山口県美祢郡秋芳町",
    "lat": 34.255139,
    "lng": 131.244889,
-   "description": "位於山口縣的名水。",
+   "description": "秋吉台神社境內的湧泉池，因光線呈鈷藍或翠綠色。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%BC%81%E5%A4%A9%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Beppu Benten Pond",
-     "description": "A noted water source in Yamaguchi Prefecture."
+     "description": "A shrine pond on the Akiyoshidai karst that glows cobalt blue or turquoise."
     },
     "zh-Hant": {
-     "description": "位於山口縣的名水。"
+     "description": "秋吉台神社境內的湧泉池，因光線呈鈷藍或翠綠色。"
     },
     "zh-Hans": {
-     "description": "位于山口县的名水。"
+     "description": "秋吉台神社境内的涌泉池，因光线呈钴蓝或翠绿色。"
     },
     "ja": {
-     "description": "山口県にある名水。"
+     "description": "秋吉台の別府厳島神社に湧く池。光の加減で青や碧に輝く。"
     }
    }
   },
@@ -1892,22 +1947,23 @@
    "address": "山口県岩国市",
    "lat": 34.16658,
    "lng": 132.21883,
-   "description": "位於山口縣的名水。",
+   "description": "岩國市通津的古井，昔日供瀨戶內海船隻飲用，亦為茶水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的名水。"
+     "description": "岩國市通津的古井，昔日供瀨戶內海船隻飲用，亦為茶水。"
     },
     "zh-Hans": {
-     "description": "位于山口县的名水。"
+     "description": "岩国市通津的古井，昔日供濑户内海船只饮用，亦为茶水。"
     },
     "en": {
-     "description": "A noted water source in Yamaguchi Prefecture."
+     "description": "An old well in Iwakuni that once supplied ships on the Inland Sea.",
+     "name": "Sakura Well"
     },
     "ja": {
-     "description": "山口県にある名水。"
+     "description": "岩国市通津の井戸。瀬戸内海を行く船の飲み水となり、茶会にも使われる。"
     }
    }
   },
@@ -1918,22 +1974,23 @@
    "address": "山口県岩国市",
    "lat": 34.430714,
    "lng": 132.055511,
-   "description": "位於山口縣的名水。",
+   "description": "錦川源流的溪谷清流，瀑布相連。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%82%E5%9C%B0%E5%B3%A1",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的名水。"
+     "description": "錦川源流的溪谷清流，瀑布相連。"
     },
     "zh-Hans": {
-     "description": "位于山口县的名水。"
+     "description": "锦川源流的溪谷清流，瀑布相连。"
     },
     "en": {
-     "description": "A noted water source in Yamaguchi Prefecture."
+     "description": "A clear stream through the waterfalls of Jakuchi Gorge.",
+     "name": "Jakuchi River"
     },
     "ja": {
-     "description": "山口県にある名水。"
+     "description": "西中国山地の寂地峡を流れる清流。滝が連続する。"
     }
    }
   },
@@ -1944,22 +2001,23 @@
    "address": "徳島県吉野川市",
    "lat": 34.09365,
    "lng": 134.41512,
-   "description": "位於德島縣的名水。",
+   "description": "夏冷冬暖的異常水溫湧泉，為縣天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B7%9D_%28%E5%BE%B3%E5%B3%B6%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的名水。"
+     "description": "夏冷冬暖的異常水溫湧泉，為縣天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的名水。"
+     "description": "夏冷冬暖的异常水温涌泉，为县天然纪念物。"
     },
     "en": {
-     "description": "A noted water source in Tokushima Prefecture."
+     "description": "A spring with a strange cycle: about 10°C in summer and 20°C in winter.",
+     "name": "Egawa Spring"
     },
     "ja": {
-     "description": "徳島県にある名水。"
+     "description": "夏は約10度、冬は約20度になる異常水温で知られる湧水。"
     }
    }
   },
@@ -1970,23 +2028,23 @@
    "address": "徳島県三好市",
    "lat": 33.855331,
    "lng": 134.091931,
-   "description": "位於德島縣的名水。",
+   "description": "劍山山頂附近的湧泉，為祖谷川源頭，也是神社御神水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%89%A3%E5%B1%B1%E5%BE%A1%E7%A5%9E%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Tsurugisan Oshikimizu",
-     "description": "A noted water source in Tokushima Prefecture."
+     "description": "Sacred water rising near the top of Mt. Tsurugi, source of the Iya River."
     },
     "zh-Hant": {
-     "description": "位於德島縣的名水。"
+     "description": "劍山山頂附近的湧泉，為祖谷川源頭，也是神社御神水。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的名水。"
+     "description": "剑山山顶附近的涌泉，为祖谷川源头，也是神社御神水。"
     },
     "ja": {
-     "description": "徳島県にある名水。"
+     "description": "剣山の山頂近くに湧く水。祖谷川の源流で、絶えることなく湧き続ける。"
     }
    }
   },
@@ -1997,22 +2055,23 @@
    "address": "香川県小豆郡小豆島町",
    "lat": 34.506017,
    "lng": 134.242228,
-   "description": "位於香川縣的名水。",
+   "description": "小豆島的湧泉，灌溉下方的中山千枚田，乾旱亦不枯竭。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E8%88%B9%E3%81%AE%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的名水。"
+     "description": "小豆島的湧泉，灌溉下方的中山千枚田，乾旱亦不枯竭。"
     },
     "zh-Hans": {
-     "description": "位于香川县的名水。"
+     "description": "小豆岛的涌泉，灌溉下方的中山千枚田，干旱亦不枯竭。"
     },
     "en": {
-     "description": "A noted water source in Kagawa Prefecture."
+     "description": "A spring on Shodoshima that never fails and waters the Nakayama rice terraces.",
+     "name": "Yubune Spring"
     },
     "ja": {
-     "description": "香川県にある名水。"
+     "description": "小豆島に湧く、日照りにも涸れない水。中山の千枚田を潤している。"
     }
    }
   },
@@ -2023,22 +2082,23 @@
    "address": "愛媛県西条市",
    "lat": 33.91956,
    "lng": 133.18117,
-   "description": "位於愛媛縣的名水。",
+   "description": "石鎚山系地下水自噴而出，市內約有3000口自噴井。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的名水。"
+     "description": "石鎚山系地下水自噴而出，市內約有3000口自噴井。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的名水。"
+     "description": "石锤山系地下水自喷而出，市内约有3000口自喷井。"
     },
     "en": {
-     "description": "A noted water source in Ehime Prefecture."
+     "description": "About 3,000 artesian wells bring Mt. Ishizuchi's water to the surface in Saijo.",
+     "name": "Uchinuki Wells"
     },
     "ja": {
-     "description": "愛媛県にある名水。"
+     "description": "石鎚山系の地下水が自噴する井戸。西条市内に約3000本ある。"
     }
    }
   },
@@ -2049,23 +2109,23 @@
    "address": "愛媛県松山市",
    "lat": 33.791944,
    "lng": 132.811889,
-   "description": "位於愛媛縣的名水。",
+   "description": "松山市的湧泉公園，留有弘法大師以杖鑿水的傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%96%E3%83%8E%E6%B7%B5%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Jounofuchi Park",
-     "description": "A noted water source in Ehime Prefecture."
+     "description": "A spring-fed garden park in Matsuyama, home to a protected watercress."
     },
     "zh-Hant": {
-     "description": "位於愛媛縣的名水。"
+     "description": "松山市的湧泉公園，留有弘法大師以杖鑿水的傳說。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的名水。"
+     "description": "松山市的涌泉公园，留有弘法大师以杖凿水的传说。"
     },
     "ja": {
-     "description": "愛媛県にある名水。"
+     "description": "松山市の湧水の公園。池には鯉が泳ぎ、水草ていれぎは市の天然記念物。"
     }
    }
   },
@@ -2076,22 +2136,23 @@
    "address": "愛媛県西予市",
    "lat": 33.36264,
    "lng": 132.51086,
-   "description": "位於愛媛縣的名水。",
+   "description": "石灰岩洞窟湧出的清泉，水溫終年約14度。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的名水。"
+     "description": "石灰岩洞窟湧出的清泉，水溫終年約14度。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的名水。"
+     "description": "石灰岩洞窟涌出的清泉，水温终年约14度。"
     },
     "en": {
-     "description": "A noted water source in Ehime Prefecture."
+     "description": "A spring flowing from a limestone cave at a steady 14°C.",
+     "name": "Kannon Spring"
     },
     "ja": {
-     "description": "愛媛県にある名水。"
+     "description": "石灰岩の洞窟から湧く水。水温は年間を通じて約14度。"
     }
    }
   },
@@ -2102,23 +2163,23 @@
    "address": "高知県西部",
    "lat": 32.933847,
    "lng": 132.995722,
-   "description": "位於高知縣的名水。",
+   "description": "「日本最後的清流」，以沉下橋風景聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shimanto River",
-     "description": "A noted water source in Kochi Prefecture."
+     "description": "Called Japan's last clear river, with no major dam on its main stream."
     },
     "zh-Hant": {
-     "description": "位於高知縣的名水。"
+     "description": "「日本最後的清流」，以沉下橋風景聞名。"
     },
     "zh-Hans": {
-     "description": "位于高知县的名水。"
+     "description": "「日本最后的清流」，以沉下桥风景闻名。"
     },
     "ja": {
-     "description": "高知県にある名水。"
+     "description": "「日本最後の清流」と呼ばれる川。本流に大規模なダムがない。"
     }
    }
   },
@@ -2129,22 +2190,23 @@
    "address": "高知県高岡郡越知町",
    "lat": 33.536825,
    "lng": 133.207719,
-   "description": "位於高知縣的名水。",
+   "description": "橫倉山頂附近的湧泉，相傳平家一族曾供安德天皇飲用。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%BE%B3%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的名水。"
+     "description": "橫倉山頂附近的湧泉，相傳平家一族曾供安德天皇飲用。"
     },
     "zh-Hans": {
-     "description": "位于高知县的名水。"
+     "description": "横仓山顶附近的涌泉，相传平家一族曾供安德天皇饮用。"
     },
     "en": {
-     "description": "A noted water source in Kochi Prefecture."
+     "description": "A mountaintop spring linked with the legend of the child emperor Antoku.",
+     "name": "Antoku Spring"
     },
     "ja": {
-     "description": "高知県にある名水。"
+     "description": "横倉山の山頂近くに湧く水。平家一族が安徳天皇に献じたという伝説が残る。"
     }
    }
   },
@@ -2155,22 +2217,23 @@
    "address": "福岡県うきは市",
    "lat": 33.329278,
    "lng": 130.813389,
-   "description": "位於福岡縣的名水。",
+   "description": "清水寺境內的湧泉，自古用於灌溉與飲用。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E6%B9%A7%E6%B0%B4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的名水。"
+     "description": "清水寺境內的湧泉，自古用於灌溉與飲用。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的名水。"
+     "description": "清水寺境内的涌泉，自古用于灌溉与饮用。"
     },
     "en": {
-     "description": "A noted water source in Fukuoka Prefecture."
+     "description": "A temple spring in Ukiha used for farming and drinking since old times.",
+     "name": "Kiyomizu Spring"
     },
     "ja": {
-     "description": "福岡県にある名水。"
+     "description": "清水寺の境内に湧く水。古くから灌漑や飲み水に使われてきた。"
     }
    }
   },
@@ -2181,22 +2244,23 @@
    "address": "福岡県福岡市",
    "lat": 33.59014,
    "lng": 130.40172,
-   "description": "位於福岡縣的名水。",
+   "description": "香椎宮附近的靈泉，相傳武內宿禰以此水長壽。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的名水。"
+     "description": "香椎宮附近的靈泉，相傳武內宿禰以此水長壽。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的名水。"
+     "description": "香椎宫附近的灵泉，相传武内宿祢以此水长寿。"
     },
     "en": {
-     "description": "A noted water source in Fukuoka Prefecture."
+     "description": "A spring near Kashii Shrine, linked with the long-lived minister Takenouchi no Sukune.",
+     "name": "Furosui (Water of Eternal Youth)"
     },
     "ja": {
-     "description": "福岡県にある名水。"
+     "description": "香椎宮の近くに湧く霊水。長寿で知られる武内宿禰ゆかりと伝わる。"
     }
    }
   },
@@ -2207,22 +2271,23 @@
    "address": "佐賀県西松浦郡西有田町",
    "lat": 33.2127,
    "lng": 129.8583,
-   "description": "位於佐賀縣的名水。",
+   "description": "黑髮山系的清流，流入龍門水壩湖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的名水。"
+     "description": "黑髮山系的清流，流入龍門水壩湖。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的名水。"
+     "description": "黑发山系的清流，流入龙门水坝湖。"
     },
     "en": {
-     "description": "A noted water source in Saga Prefecture."
+     "description": "Clear water from the Ryumon gorge in Arita.",
+     "name": "Ryumon Spring"
     },
     "ja": {
-     "description": "佐賀県にある名水。"
+     "description": "有田町の竜門峡から流れ出る清水。竜門ダム湖のほとりは桜や紅葉が美しい。"
     }
    }
   },
@@ -2233,23 +2298,23 @@
    "address": "佐賀県小城市",
    "lat": 33.304333,
    "lng": 130.203444,
-   "description": "位於佐賀縣的名水。",
+   "description": "小城市的清流，以源氏螢火蟲聞名，上游有清水瀑布。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kiyomizu River",
-     "description": "A noted water source in Saga Prefecture."
+     "description": "A clear stream in Ogi, famous for its fireflies."
     },
     "zh-Hant": {
-     "description": "位於佐賀縣的名水。"
+     "description": "小城市的清流，以源氏螢火蟲聞名，上游有清水瀑布。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的名水。"
+     "description": "小城市的清流，以源氏萤火虫闻名，上游有清水瀑布。"
     },
     "ja": {
-     "description": "佐賀県にある名水。"
+     "description": "小城市を流れる清流。ゲンジボタルの群生地として有名。"
     }
    }
   },
@@ -2260,22 +2325,23 @@
    "address": "長崎県島原市",
    "lat": 32.78814,
    "lng": 130.37025,
-   "description": "位於長崎縣的名水。",
+   "description": "1792年眉山崩塌後形成的湧泉，城市素有「水都」之稱。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的名水。"
+     "description": "1792年眉山崩塌後形成的湧泉，城市素有「水都」之稱。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的名水。"
+     "description": "1792年眉山崩塌后形成的涌泉，城市素有「水都」之称。"
     },
     "en": {
-     "description": "A noted water source in Nagasaki Prefecture."
+     "description": "Springs throughout Shimabara, the \"city of water\".",
+     "name": "Shimabara Springs"
     },
     "ja": {
-     "description": "長崎県にある名水。"
+     "description": "島原の町のあちこちに湧く水。「水の都」と呼ばれる。"
     }
    }
   },
@@ -2286,22 +2352,23 @@
    "address": "長崎県諫早市",
    "lat": 32.896947,
    "lng": 130.143812,
-   "description": "位於長崎縣的名水。",
+   "description": "多良岳的溪流，瀑布與深潭相連，上游有杜鵑花群落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E5%B7%9D_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的名水。"
+     "description": "多良岳的溪流，瀑布與深潭相連，上游有杜鵑花群落。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的名水。"
+     "description": "多良岳的溪流，瀑布与深潭相连，上游有杜鹃花群落。"
     },
     "en": {
-     "description": "A noted water source in Nagasaki Prefecture."
+     "description": "A stream of falls and pools from Mt. Tara, with wild rhododendrons upstream.",
+     "name": "Todoroki Stream"
     },
     "ja": {
-     "description": "長崎県にある名水。"
+     "description": "多良岳から流れる渓流。滝と淵が続き、上流には国天然記念物のツクシシャクナゲが咲く。"
     }
    }
   },
@@ -2312,22 +2379,23 @@
    "address": "熊本県宇土市",
    "lat": 32.688,
    "lng": 130.65978,
-   "description": "位於熊本縣的名水。",
+   "description": "日本現役最古老的上水道水源，1663年鋪設的水管沿用至今。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的名水。"
+     "description": "日本現役最古老的上水道水源，1663年鋪設的水管沿用至今。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的名水。"
+     "description": "日本现役最古老的上水道水源，1663年铺设的水管沿用至今。"
     },
     "en": {
-     "description": "A noted water source in Kumamoto Prefecture."
+     "description": "The source of Japan's oldest working water supply, laid in 1663.",
+     "name": "Todoroki Spring"
     },
     "ja": {
-     "description": "熊本県にある名水。"
+     "description": "1663年に敷かれた、現在も使われている日本最古の水道の水源。"
     }
    }
   },
@@ -2338,23 +2406,23 @@
    "address": "熊本県阿蘇郡南阿蘇村",
    "lat": 32.824479,
    "lng": 131.094545,
-   "description": "位於熊本縣的名水。",
+   "description": "白川的源頭，每分鐘湧出60噸清水，水底細沙翻動可見。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D_%28%E7%86%8A%E6%9C%AC%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shirakawa Spring",
-     "description": "A noted water source in Kumamoto Prefecture."
+     "description": "The source of the Shira River, welling up 60 tonnes of clear water a minute."
     },
     "zh-Hant": {
-     "description": "位於熊本縣的名水。"
+     "description": "白川的源頭，每分鐘湧出60噸清水，水底細沙翻動可見。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的名水。"
+     "description": "白川的源头，每分钟涌出60吨清水，水底细沙翻动可见。"
     },
     "ja": {
-     "description": "熊本県にある名水。"
+     "description": "白川の源。毎分60tの澄んだ水が湧き上がる。"
     }
    }
   },
@@ -2365,22 +2433,23 @@
    "address": "熊本県菊池市",
    "lat": 33.005,
    "lng": 130.940944,
-   "description": "位於熊本縣的名水。",
+   "description": "菊池川源流的溪谷，為避暑與賞楓名所。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B8%93%E8%B0%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的名水。"
+     "description": "菊池川源流的溪谷，為避暑與賞楓名所。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的名水。"
+     "description": "菊池川源流的溪谷，为避暑与赏枫名所。"
     },
     "en": {
-     "description": "A noted water source in Kumamoto Prefecture."
+     "description": "The source gorge of the Kikuchi River, cool in summer and bright in autumn.",
+     "name": "Kikuchi Headwaters"
     },
     "ja": {
-     "description": "熊本県にある名水。"
+     "description": "菊池川の源流の渓谷。避暑と紅葉の名所。"
     }
    }
   },
@@ -2391,22 +2460,23 @@
    "address": "熊本県阿蘇郡産山村",
    "lat": 32.9956,
    "lng": 131.2167,
-   "description": "位於熊本縣的名水。",
+   "description": "產山村的湧泉，每分鐘湧出30噸。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的名水。"
+     "description": "產山村的湧泉，每分鐘湧出30噸。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的名水。"
+     "description": "产山村的涌泉，每分钟涌出30吨。"
     },
     "en": {
-     "description": "A noted water source in Kumamoto Prefecture."
+     "description": "A spring in Ubuyama giving 30 tonnes a minute.",
+     "name": "Ikeyama Spring"
     },
     "ja": {
-     "description": "熊本県にある名水。"
+     "description": "産山村に湧く水。毎分30tの豊かな水量を誇る。"
     }
    }
   },
@@ -2417,23 +2487,23 @@
    "address": "大分県由布市",
    "lat": 33.123806,
    "lng": 131.294222,
-   "description": "位於大分縣的名水。",
+   "description": "黑岳原生林中的湧泉，四周設有步道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E6%B1%A0%E6%B9%A7%E6%B0%B4%E7%BE%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Oike Springs",
-     "description": "A noted water source in Oita Prefecture."
+     "description": "Springs in the forest of Aso-Kuju National Park, with walking paths."
     },
     "zh-Hant": {
-     "description": "位於大分縣的名水。"
+     "description": "黑岳原生林中的湧泉，四周設有步道。"
     },
     "zh-Hans": {
-     "description": "位于大分县的名水。"
+     "description": "黑岳原生林中的涌泉，四周设有步道。"
     },
     "ja": {
-     "description": "大分県にある名水。"
+     "description": "阿蘇くじゅう国立公園の森に湧く水。周辺に遊歩道がある。"
     }
    }
   },
@@ -2444,22 +2514,23 @@
    "address": "大分県竹田市",
    "lat": 32.9736,
    "lng": 131.3978,
-   "description": "位於大分縣的名水。",
+   "description": "阿蘇山系伏流水於竹田市各處湧出的泉群。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的名水。"
+     "description": "阿蘇山系伏流水於竹田市各處湧出的泉群。"
     },
     "zh-Hans": {
-     "description": "位于大分县的名水。"
+     "description": "阿苏山系伏流水于竹田市各处涌出的泉群。"
     },
     "en": {
-     "description": "A noted water source in Oita Prefecture."
+     "description": "Springs across southern Taketa, fed by water from the Aso mountains.",
+     "name": "Taketa Springs"
     },
     "ja": {
-     "description": "大分県にある名水。"
+     "description": "阿蘇山系の伏流水が竹田市祖峰地区の各所に湧く。"
     }
    }
   },
@@ -2470,23 +2541,23 @@
    "address": "大分県豊後大野市（稲積水中鍾乳洞）",
    "lat": 32.939469,
    "lng": 131.534787,
-   "description": "位於大分縣的名水。",
+   "description": "祖母傾山系的清流，有日本最大水中鐘乳洞與螢火蟲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hakusan River",
-     "description": "A noted water source in Oita Prefecture."
+     "description": "A clear river known for fireflies and Japan's largest underwater cave."
     },
     "zh-Hant": {
-     "description": "位於大分縣的名水。"
+     "description": "祖母傾山系的清流，有日本最大水中鐘乳洞與螢火蟲。"
     },
     "zh-Hans": {
-     "description": "位于大分县的名水。"
+     "description": "祖母倾山系的清流，有日本最大水中钟乳洞与萤火虫。"
     },
     "ja": {
-     "description": "大分県にある名水。"
+     "description": "傾山系を源とする清流。日本最大の水中鍾乳洞があり、ゲンジボタルの名所。"
     }
    }
   },
@@ -2497,22 +2568,23 @@
    "address": "宮崎県小林市",
    "lat": 31.980833,
    "lng": 130.945556,
-   "description": "位於宮崎縣的名水。",
+   "description": "霧島連山的湧泉之一，每秒湧出1噸，注入池中。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E3%81%AE%E5%B1%B1%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的名水。"
+     "description": "霧島連山的湧泉之一，每秒湧出1噸，注入池中。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的名水。"
+     "description": "雾岛连山的涌泉之一，每秒涌出1吨，注入池中。"
     },
     "en": {
-     "description": "A noted water source in Miyazaki Prefecture."
+     "description": "A Kirishima spring giving a tonne of water every second.",
+     "name": "Ideno Spring"
     },
     "ja": {
-     "description": "宮崎県にある名水。"
+     "description": "霧島連山の湧水の一つ。毎秒1tが湧き、池に注ぐ。"
     }
    }
   },
@@ -2523,22 +2595,23 @@
    "address": "宮崎県東諸県郡綾町",
    "lat": 32.004463,
    "lng": 131.240361,
-   "description": "位於宮崎縣的名水。",
+   "description": "綾町照葉樹林孕育的湧泉，匯入本庄川與綾北川。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的名水。"
+     "description": "綾町照葉樹林孕育的湧泉，匯入本庄川與綾北川。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的名水。"
+     "description": "绫町照叶树林孕育的涌泉，汇入本庄川与绫北川。"
     },
     "en": {
-     "description": "A noted water source in Miyazaki Prefecture."
+     "description": "Springs nurtured by the evergreen forests of Aya.",
+     "name": "Aya River Springs"
     },
     "ja": {
-     "description": "宮崎県にある名水。"
+     "description": "照葉樹林に育まれた水。本庄川と綾北川の両岸に湧く。"
     }
    }
   },
@@ -2549,22 +2622,23 @@
    "address": "鹿児島県熊毛郡屋久町",
    "lat": 30.42549,
    "lng": 130.565584,
-   "description": "位於鹿兒島縣的名水。",
+   "description": "九州最高峰宮之浦岳流下的清冽軟水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
    "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的名水。"
+     "description": "九州最高峰宮之浦岳流下的清冽軟水。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的名水。"
+     "description": "九州最高峰宫之浦岳流下的清冽软水。"
     },
     "en": {
-     "description": "A noted water source in Kagoshima Prefecture."
+     "description": "Water flowing from Miyanoura-dake, the highest peak in Kyushu.",
+     "name": "Miyanoura-dake Waters, Yakushima"
     },
     "ja": {
-     "description": "鹿児島県にある名水。"
+     "description": "九州最高峰・宮之浦岳から流れ出る水。"
     }
    }
   },
@@ -2575,22 +2649,23 @@
    "address": "鹿児島県姶良郡湧水町",
    "lat": 31.949167,
    "lng": 130.722222,
-   "description": "位於鹿兒島縣的名水。",
+   "description": "栗野岳伏流水湧出的水池，附近有紅磚暗渠。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E6%B1%A0_%28%E6%B9%A7%E6%B0%B4%E7%94%BA%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的名水。"
+     "description": "栗野岳伏流水湧出的水池，附近有紅磚暗渠。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的名水。"
+     "description": "栗野岳伏流水涌出的水池，附近有红砖暗渠。"
     },
     "en": {
-     "description": "A noted water source in Kagoshima Prefecture."
+     "description": "A pond fed by rain that fell on Mt. Kurino, near a historic brick culvert.",
+     "name": "Maruike Spring"
     },
     "ja": {
-     "description": "鹿児島県にある名水。"
+     "description": "栗野岳に降った雨が湧き出す池。近くに近代化産業遺産の煉瓦暗渠がある。"
     }
    }
   },
@@ -2601,22 +2676,23 @@
    "address": "鹿児島県川辺郡川辺町",
    "lat": 31.417778,
    "lng": 130.424722,
-   "description": "位於鹿兒島縣的名水。",
+   "description": "白砂台地斷崖下湧出的水，日量約6000噸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B2%A9%E5%B1%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的名水。"
+     "description": "白砂台地斷崖下湧出的水，日量約6000噸。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的名水。"
+     "description": "白砂台地断崖下涌出的水，日量约6000吨。"
     },
     "en": {
-     "description": "A noted water source in Kagoshima Prefecture."
+     "description": "About 6,000 tonnes a day flow from a volcanic cliff in Kawanabe.",
+     "name": "Kiyomizu Spring, Kawanabe"
     },
     "ja": {
-     "description": "鹿児島県にある名水。"
+     "description": "シラス台地の断崖から日量約6000tが湧く。清水岩屋公園の近くにある。"
     }
    }
   },
@@ -2627,23 +2703,23 @@
    "address": "沖縄県南城市",
    "lat": 26.148361,
    "lng": 127.795639,
-   "description": "位於沖繩縣的名水。",
+   "description": "聚落懸崖中腹的湧泉，分為男用與女用水場，可眺望大海。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9E%A3%E8%8A%B1%E6%A8%8B%E5%B7%9D",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kakinohana Spring",
-     "description": "A noted water source in Okinawa Prefecture."
+     "description": "A cliffside village spring in Okinawa that pours through two stone channels."
     },
     "zh-Hant": {
-     "description": "位於沖繩縣的名水。"
+     "description": "聚落懸崖中腹的湧泉，分為男用與女用水場，可眺望大海。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的名水。"
+     "description": "聚落悬崖中腹的涌泉，分为男用与女用水场，可眺望大海。"
     },
     "ja": {
-     "description": "沖縄県にある名水。"
+     "description": "集落の崖の中腹に湧く水。二つの水路に分かれて流れ落ちる。"
     }
    }
   }

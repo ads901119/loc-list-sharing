@@ -30,22 +30,23 @@
    "address": "北海道美幌町",
    "lat": 43.785278,
    "lng": 144.163056,
-   "description": "位於北海道的蓄水池。",
+   "description": "美幌町的貯水池，讓水回溫後供稻田使用。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B9%8C%E6%B8%A9%E6%B0%B4%E6%BA%9C%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的蓄水池。"
+     "description": "美幌町的貯水池，讓水回溫後供稻田使用。"
     },
     "zh-Hans": {
-     "description": "位于北海道的蓄水池。"
+     "description": "美幌町的贮水池，让水回温后供稻田使用。"
     },
     "en": {
-     "description": "A reservoir pond in Hokkaido."
+     "description": "A reservoir in Bihoro that warms water before it goes to the rice fields.",
+     "name": "Bihoro Warm-Water Reservoir"
     },
     "ja": {
-     "description": "北海道にあるため池。"
+     "description": "美幌町にある、田に引く水を温めるための貯水池。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "青森県鶴田町",
    "lat": 40.746111,
    "lng": 140.396111,
-   "description": "位於青森縣的蓄水池。",
+   "description": "可遠眺岩木山、又名「津輕富士見湖」，湖上有鶴之舞橋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%BB%BD%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的蓄水池。"
+     "description": "可遠眺岩木山、又名「津輕富士見湖」，湖上有鶴之舞橋。"
     },
     "zh-Hans": {
-     "description": "位于青森县的蓄水池。"
+     "description": "可远眺岩木山、又名「津轻富士见湖」，湖上有鹤之舞桥。"
     },
     "en": {
-     "description": "A reservoir pond in Aomori Prefecture."
+     "description": "Also called Tsugaru Fujimi Lake for its view of Mt. Iwaki; Tsuru no Mai Bridge crosses it.",
+     "name": "Mawarizeki Ootameike"
     },
     "ja": {
-     "description": "青森県にあるため池。"
+     "description": "岩木山を望み「津軽富士見湖」とも呼ばれる。湖には鶴の舞橋が架かる。"
     }
    }
   },
@@ -82,23 +84,23 @@
    "address": "青森県五所川原市",
    "lat": 40.800833,
    "lng": 140.494444,
-   "description": "位於青森縣的蓄水池。",
+   "description": "五所川原市松野木的灌溉蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E9%87%8E%E6%B2%A2%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sakainosawa Tameike",
-     "description": "A reservoir pond in Aomori Prefecture."
+     "description": "An irrigation pond in Matsunoki, Goshogawara."
     },
     "zh-Hant": {
-     "description": "位於青森縣的蓄水池。"
+     "description": "五所川原市松野木的灌溉蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于青森县的蓄水池。"
+     "description": "五所川原市松野木的灌溉蓄水池。"
     },
     "ja": {
-     "description": "青森県にあるため池。"
+     "description": "五所川原市松野木にある農業用のため池。"
     }
    }
   },
@@ -109,22 +111,23 @@
    "address": "青森県五所川原市",
    "lat": 40.918056,
    "lng": 140.455556,
-   "description": "位於青森縣的蓄水池。",
+   "description": "湖畔為芦野公園，2300株櫻花盛開的賞櫻名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%9E%9D%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的蓄水池。"
+     "description": "湖畔為芦野公園，2300株櫻花盛開的賞櫻名勝。"
     },
     "zh-Hans": {
-     "description": "位于青森县的蓄水池。"
+     "description": "湖畔为芦野公园，2300株樱花盛开的赏樱名胜。"
     },
     "en": {
-     "description": "A reservoir pond in Aomori Prefecture."
+     "description": "Its shore is Ashino Park, famous for 2,300 cherry trees.",
+     "name": "Fujieda Pond"
     },
     "ja": {
-     "description": "青森県にあるため池。"
+     "description": "湖畔の芦野公園に2300本の桜が咲く、花の名所。"
     }
    }
   },
@@ -135,22 +138,23 @@
    "address": "岩手県金ヶ崎町",
    "lat": 39.225833,
    "lng": 141.008056,
-   "description": "位於岩手縣的蓄水池。",
+   "description": "1691年完工，流傳女子「阿石」以千貫錢被買下作人柱的悲傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%B2%AB%E7%9F%B3%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的蓄水池。"
+     "description": "1691年完工，流傳女子「阿石」以千貫錢被買下作人柱的悲傳說。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的蓄水池。"
+     "description": "1691年完工，流传女子「阿石」以千贯钱被买下作人柱的悲传说。"
     },
     "en": {
-     "description": "A reservoir pond in Iwate Prefecture."
+     "description": "Completed in 1691; legend tells of a girl bought for a thousand strings of coins and buried in the dam.",
+     "name": "Sengan-ishi Pond"
     },
     "ja": {
-     "description": "岩手県にあるため池。"
+     "description": "1691年完成。銭千貫で買われた娘「おいし」が人柱になったという悲話が伝わる。"
     }
    }
   },
@@ -161,22 +165,23 @@
    "address": "岩手県一関市",
    "lat": 38.917778,
    "lng": 141.063056,
-   "description": "位於岩手縣的蓄水池。",
+   "description": "一關市久保川流域散布的蓄水池群。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%9F%E3%82%81%E6%B1%A0%E7%BE%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的蓄水池。"
+     "description": "一關市久保川流域散布的蓄水池群。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的蓄水池。"
+     "description": "一关市久保川流域散布的蓄水池群。"
     },
     "en": {
-     "description": "A reservoir pond in Iwate Prefecture."
+     "description": "Ponds scattered through the Kubo River valley in Ichinoseki.",
+     "name": "Kubokawa Basin Ponds"
     },
     "ja": {
-     "description": "岩手県にあるため池。"
+     "description": "一関市の久保川流域に点在するため池の群れ。"
     }
    }
   },
@@ -187,23 +192,23 @@
    "address": "岩手県一関市",
    "lat": 38.876667,
    "lng": 141.434167,
-   "description": "位於岩手縣的蓄水池。",
+   "description": "室根地區最大的蓄水池，相傳由伊能忠敬弟子的門人築成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E9%96%93%E5%A0%A4%E6%BA%9C%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hyakken Tsutsumi Reservoir",
-     "description": "A reservoir pond in Iwate Prefecture."
+     "description": "The largest pond in the Murone area, said to have been built by a local pupil of the mapmaker Ino Tadataka."
     },
     "zh-Hant": {
-     "description": "位於岩手縣的蓄水池。"
+     "description": "室根地區最大的蓄水池，相傳由伊能忠敬弟子的門人築成。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的蓄水池。"
+     "description": "室根地区最大的蓄水池，相传由伊能忠敬弟子的门人筑成。"
     },
     "ja": {
-     "description": "岩手県にあるため池。"
+     "description": "室根地域で最大のため池。築いたのは伊能忠敬に学んだ地元の人と伝わる。"
     }
    }
   },
@@ -214,22 +219,23 @@
    "address": "岩手県奥州市",
    "lat": 39.1125,
    "lng": 141.004722,
-   "description": "位於岩手縣的蓄水池。",
+   "description": "位於膽澤扇狀地，成因不明的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岩手縣的蓄水池。"
+     "description": "位於膽澤扇狀地，成因不明的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于岩手县的蓄水池。"
+     "description": "位于胆泽扇状地，成因不明的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Iwate Prefecture."
+     "description": "A pond on the Isawa fan whose origin and inflow remain unknown.",
+     "name": "Uchida Pond"
     },
     "ja": {
-     "description": "岩手県にあるため池。"
+     "description": "胆沢扇状地にあり、成り立ちも水の入る道筋もわかっていない。"
     }
    }
   },
@@ -240,22 +246,23 @@
    "address": "宮城県多賀城市、塩竃市、利府町",
    "lat": 38.312917,
    "lng": 140.989111,
-   "description": "位於宮城縣的蓄水池。",
+   "description": "橫跨三市町的水邊，長臂蝦與多種昆蟲棲息。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E7%80%AC%E6%B2%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的蓄水池。"
+     "description": "橫跨三市町的水邊，長臂蝦與多種昆蟲棲息。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的蓄水池。"
+     "description": "横跨三市町的水边，长臂虾与多种昆虫栖息。"
     },
     "en": {
-     "description": "A reservoir pond in Miyagi Prefecture."
+     "description": "A pond across three towns, home to river prawns and many insects.",
+     "name": "Kasenuma Pond"
     },
     "ja": {
-     "description": "宮城県にあるため池。"
+     "description": "三つの市町にまたがる水辺。テナガエビや多くの昆虫がすむ。"
     }
    }
   },
@@ -266,22 +273,23 @@
    "address": "秋田県美郷町",
    "lat": 39.466389,
    "lng": 140.606111,
-   "description": "位於秋田縣的蓄水池。",
+   "description": "湖畔約300株櫻花為明治時代所植，現為一丈木公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B8%88%E6%9C%A8%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的蓄水池。"
+     "description": "湖畔約300株櫻花為明治時代所植，現為一丈木公園。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的蓄水池。"
+     "description": "湖畔约300株樱花为明治时代所植，现为一丈木公园。"
     },
     "en": {
-     "description": "A reservoir pond in Akita Prefecture."
+     "description": "A park pond lined by about 300 cherry trees planted in the Meiji era.",
+     "name": "Ichijogi Pond"
     },
     "ja": {
-     "description": "秋田県にあるため池。"
+     "description": "明治時代に植えられた約300本の桜が並ぶ、一丈木公園の池。"
     }
    }
   },
@@ -292,23 +300,23 @@
    "address": "秋田県能代市",
    "lat": 40.177778,
    "lng": 140.064722,
-   "description": "位於秋田縣的蓄水池。",
+   "description": "雁鴨遷徙的重要中繼站。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%8F%8B%E6%B2%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Otomo-numa",
-     "description": "A reservoir pond in Akita Prefecture."
+     "description": "A key stopover for migrating geese and ducks."
     },
     "zh-Hant": {
-     "description": "位於秋田縣的蓄水池。"
+     "description": "雁鴨遷徙的重要中繼站。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的蓄水池。"
+     "description": "雁鸭迁徙的重要中继站。"
     },
     "ja": {
-     "description": "秋田県にあるため池。"
+     "description": "ガンやカモの渡りの中継地として知られる沼。"
     }
    }
   },
@@ -319,22 +327,23 @@
    "address": "山形県鶴岡市",
    "lat": 38.753611,
    "lng": 139.758889,
-   "description": "位於山形縣的蓄水池。",
+   "description": "冬季數萬隻綠頭鴨與小天鵝飛來越冬的雙池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E4%B8%8A%E6%B1%A0%E3%83%BB%E4%B8%8B%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的蓄水池。"
+     "description": "冬季數萬隻綠頭鴨與小天鵝飛來越冬的雙池。"
     },
     "zh-Hans": {
-     "description": "位于山形县的蓄水池。"
+     "description": "冬季数万只绿头鸭与小天鹅飞来越冬的双池。"
     },
     "en": {
-     "description": "A reservoir pond in Yamagata Prefecture."
+     "description": "Twin ponds where over 20,000 mallards and thousands of swans winter.",
+     "name": "Oyama Kami-ike and Shimo-ike"
     },
     "ja": {
-     "description": "山形県にあるため池。"
+     "description": "冬に2万羽以上のマガモや数千羽のコハクチョウが訪れる二つの池。"
     }
    }
   },
@@ -345,22 +354,23 @@
    "address": "山形県尾花沢市",
    "lat": 38.599167,
    "lng": 140.440278,
-   "description": "位於山形縣的蓄水池。",
+   "description": "1920年為開墾水田築成，冬季有天鵝與野鴨飛來。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E8%89%AF%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的蓄水池。"
+     "description": "1920年為開墾水田築成，冬季有天鵝與野鴨飛來。"
     },
     "zh-Hans": {
-     "description": "位于山形县的蓄水池。"
+     "description": "1920年为开垦水田筑成，冬季有天鹅与野鸭飞来。"
     },
     "en": {
-     "description": "A reservoir pond in Yamagata Prefecture."
+     "description": "Dammed in 1920 to open new rice fields; swans and ducks winter here.",
+     "name": "Tokura Lake"
     },
     "ja": {
-     "description": "山形県にあるため池。"
+     "description": "1920年に水田開発のため築かれた池。冬は白鳥やカモが訪れる。"
     }
    }
   },
@@ -371,22 +381,23 @@
    "address": "山形県朝日町",
    "lat": 38.343056,
    "lng": 140.148889,
-   "description": "位於山形縣的蓄水池。",
+   "description": "藏王與朝日連峰和里山融為一景的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E7%A5%9E%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的蓄水池。"
+     "description": "藏王與朝日連峰和里山融為一景的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于山形县的蓄水池。"
+     "description": "藏王与朝日连峰和里山融为一景的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Yamagata Prefecture."
+     "description": "A pond with the Zao and Asahi ranges rising behind farm country.",
+     "name": "Umagami Pond and Oya"
     },
     "ja": {
-     "description": "山形県にあるため池。"
+     "description": "蔵王連峰や朝日連峰と里山が一つになった景色が広がる。"
     }
    }
   },
@@ -397,22 +408,23 @@
    "address": "山形県山辺町",
    "lat": 38.276111,
    "lng": 140.212778,
-   "description": "位於山形縣的蓄水池。",
+   "description": "應永年間築成，為山形縣最古老的蓄水池，有日光黃萱與姬早百合。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E8%99%AB%E6%B2%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的蓄水池。"
+     "description": "應永年間築成，為山形縣最古老的蓄水池，有日光黃萱與姬早百合。"
     },
     "zh-Hans": {
-     "description": "位于山形县的蓄水池。"
+     "description": "应永年间筑成，为山形县最古老的蓄水池，有日光黄萱与姬早百合。"
     },
     "en": {
-     "description": "A reservoir pond in Yamagata Prefecture."
+     "description": "Yamagata's oldest pond, from around 1400, with wild lilies on its banks.",
+     "name": "Tamamushi-numa"
     },
     "ja": {
-     "description": "山形県にあるため池。"
+     "description": "応永年間に築かれた山形県最古のため池。ニッコウキスゲやヒメサユリが咲く。"
     }
    }
   },
@@ -423,22 +435,23 @@
    "address": "福島県須賀川市",
    "lat": 37.301944,
    "lng": 140.194722,
-   "description": "位於福島縣的蓄水池。",
+   "description": "江花川支流上的灌溉湖，2011年東日本大地震時堤壩潰決。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%B2%BC%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福島縣的蓄水池。"
+     "description": "江花川支流上的灌溉湖，2011年東日本大地震時堤壩潰決。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的蓄水池。"
+     "description": "江花川支流上的灌溉湖，2011年东日本大地震时堤坝溃决。"
     },
     "en": {
-     "description": "A reservoir pond in Fukushima Prefecture."
+     "description": "An irrigation lake whose earth dam failed in the 2011 earthquake.",
+     "name": "Fujinuma Reservoir"
     },
     "ja": {
-     "description": "福島県にあるため池。"
+     "description": "江花川の支流にある灌漑用の池。2011年の東日本大震災で堤が決壊した。"
     }
    }
   },
@@ -449,23 +462,23 @@
    "address": "福島県白河市",
    "lat": 37.11,
    "lng": 140.22,
-   "description": "位於福島縣的蓄水池。",
+   "description": "被視為日本最古老的公園，為史跡與名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nanko Park",
-     "description": "A reservoir pond in Fukushima Prefecture."
+     "description": "Said to be Japan's oldest public park, a national Historic Site and Place of Scenic Beauty."
     },
     "zh-Hant": {
-     "description": "位於福島縣的蓄水池。"
+     "description": "被視為日本最古老的公園，為史跡與名勝。"
     },
     "zh-Hans": {
-     "description": "位于福岛县的蓄水池。"
+     "description": "被视为日本最古老的公园，为史迹与名胜。"
     },
     "ja": {
-     "description": "福島県にあるため池。"
+     "description": "日本最古の公園といわれる池。国の史跡・名勝。"
     }
    }
   },
@@ -476,23 +489,23 @@
    "address": "茨城県土浦市",
    "lat": 36.081167,
    "lng": 140.163194,
-   "description": "位於茨城縣的蓄水池。",
+   "description": "土浦市里山環抱的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%8D%E5%A1%9A%E5%A4%A7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shishitsuka Pond",
-     "description": "A reservoir pond in Ibaraki Prefecture."
+     "description": "A pond amid the woods and fields of Tsuchiura."
     },
     "zh-Hant": {
-     "description": "位於茨城縣的蓄水池。"
+     "description": "土浦市里山環抱的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的蓄水池。"
+     "description": "土浦市里山环抱的蓄水池。"
     },
     "ja": {
-     "description": "茨城県にあるため池。"
+     "description": "土浦市の里山に抱かれたため池。"
     }
    }
   },
@@ -503,22 +516,23 @@
    "address": "茨城県下妻市",
    "lat": 36.183333,
    "lng": 139.954444,
-   "description": "位於茨城縣的蓄水池。",
+   "description": "周長約6公里的蓄水池，冬季有眾多鴨類。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%B2%BC",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的蓄水池。"
+     "description": "周長約6公里的蓄水池，冬季有眾多鴨類。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的蓄水池。"
+     "description": "周长约6公里的蓄水池，冬季有众多鸭类。"
     },
     "en": {
-     "description": "A reservoir pond in Ibaraki Prefecture."
+     "description": "A 6 km-round farm pond crowded with ducks in winter.",
+     "name": "Sanuma"
     },
     "ja": {
-     "description": "茨城県にあるため池。"
+     "description": "周囲約6kmの農業用ため池。冬はカモの群れでにぎわう。"
     }
    }
   },
@@ -529,22 +543,23 @@
    "address": "茨城県阿見町",
    "lat": 35.994722,
    "lng": 140.244722,
-   "description": "位於茨城縣的蓄水池。",
+   "description": "集落居民築堤蓄積湧泉，後於元祿年間由仙台藩整修。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於茨城縣的蓄水池。"
+     "description": "集落居民築堤蓄積湧泉，後於元祿年間由仙台藩整修。"
     },
     "zh-Hans": {
-     "description": "位于茨城县的蓄水池。"
+     "description": "集落居民筑堤蓄积涌泉，后于元禄年间由仙台藩整修。"
     },
     "en": {
-     "description": "A reservoir pond in Ibaraki Prefecture."
+     "description": "Villagers dammed a spring here; the Sendai domain improved it around 1700.",
+     "name": "Kanda Pond"
     },
     "ja": {
-     "description": "茨城県にあるため池。"
+     "description": "村人が湧水をためた池を、元禄年間に仙台藩が整えたと伝わる。"
     }
    }
   },
@@ -555,22 +570,23 @@
    "address": "栃木県小山市",
    "lat": 36.351667,
    "lng": 139.831111,
-   "description": "位於栃木縣的蓄水池。",
+   "description": "冬季天鵝與鴨類飛來的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%BC_%28%E5%B0%8F%E5%B1%B1%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的蓄水池。"
+     "description": "冬季天鵝與鴨類飛來的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的蓄水池。"
+     "description": "冬季天鹅与鸭类飞来的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Tochigi Prefecture."
+     "description": "A pond visited by swans and ducks in winter.",
+     "name": "Onuma (Oyama)"
     },
     "ja": {
-     "description": "栃木県にあるため池。"
+     "description": "冬には白鳥やカモが訪れるため池。"
     }
    }
   },
@@ -581,22 +597,23 @@
    "address": "栃木県芳賀町",
    "lat": 36.555,
    "lng": 140.000278,
-   "description": "位於栃木縣的蓄水池。",
+   "description": "天鵝等水鳥與多種水生動物棲息的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%A1%B6%E6%BA%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於栃木縣的蓄水池。"
+     "description": "天鵝等水鳥與多種水生動物棲息的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于栃木县的蓄水池。"
+     "description": "天鹅等水鸟与多种水生动物栖息的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Tochigi Prefecture."
+     "description": "A pond alive with swans and other water creatures.",
+     "name": "Karaoke Pond"
     },
     "ja": {
-     "description": "栃木県にあるため池。"
+     "description": "白鳥などの水鳥や水辺の生き物が暮らすため池。"
     }
    }
   },
@@ -607,22 +624,23 @@
    "address": "群馬県太田市",
    "lat": 36.309889,
    "lng": 139.287056,
-   "description": "位於群馬縣的蓄水池。",
+   "description": "中世莊園「新田莊」的水源之一，為湧泉池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%8F%82%E5%AF%BA%E6%B2%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於群馬縣的蓄水池。"
+     "description": "中世莊園「新田莊」的水源之一，為湧泉池。"
     },
     "zh-Hans": {
-     "description": "位于群马县的蓄水池。"
+     "description": "中世庄园「新田庄」的水源之一，为涌泉池。"
     },
     "en": {
-     "description": "A reservoir pond in Gunma Prefecture."
+     "description": "One of the spring ponds that watered the medieval Nitta estate.",
+     "name": "Myosanji-numa"
     },
     "ja": {
-     "description": "群馬県にあるため池。"
+     "description": "中世の荘園・新田荘を支えた湧水の池の一つ。"
     }
    }
   },
@@ -633,22 +651,23 @@
    "address": "埼玉県本庄市",
    "lat": 36.162778,
    "lng": 139.109167,
-   "description": "位於埼玉縣的蓄水池。",
+   "description": "東日本最古老的農用水壩湖，以櫻花與釣鯽聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%96%93%E7%80%AC%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於埼玉縣的蓄水池。"
+     "description": "東日本最古老的農用水壩湖，以櫻花與釣鯽聞名。"
     },
     "zh-Hans": {
-     "description": "位于埼玉县的蓄水池。"
+     "description": "东日本最古老的农用水坝湖，以樱花与钓鲫闻名。"
     },
     "en": {
-     "description": "A reservoir pond in Saitama Prefecture."
+     "description": "Behind eastern Japan's oldest farm dam, known for cherry blossoms and fishing.",
+     "name": "Lake Mase"
     },
     "ja": {
-     "description": "埼玉県にあるため池。"
+     "description": "東日本最古の農業用ダムの湖。桜とヘラブナ釣りの名所。"
     }
    }
   },
@@ -659,23 +678,23 @@
    "address": "千葉県大網白里町",
    "lat": 35.514722,
    "lng": 140.286389,
-   "description": "位於千葉縣的蓄水池。",
+   "description": "大網白里丘陵間的灌溉蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E4%B8%AD%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Konaka Pond",
-     "description": "A reservoir pond in Chiba Prefecture."
+     "description": "An irrigation pond in the hills of Oamishirasato."
     },
     "zh-Hant": {
-     "description": "位於千葉縣的蓄水池。"
+     "description": "大網白里丘陵間的灌溉蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的蓄水池。"
+     "description": "大网白里丘陵间的灌溉蓄水池。"
     },
     "ja": {
-     "description": "千葉県にあるため池。"
+     "description": "大網白里市の丘にある農業用ため池。"
     }
    }
   },
@@ -686,22 +705,23 @@
    "address": "山梨県上野原市",
    "lat": 35.629722,
    "lng": 139.113889,
-   "description": "位於山梨縣的蓄水池。",
+   "description": "山梨縣內唯一的黃斑琉璃小灰蝶棲息地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E8%A6%8B%E3%81%8C%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山梨縣的蓄水池。"
+     "description": "山梨縣內唯一的黃斑琉璃小灰蝶棲息地。"
     },
     "zh-Hans": {
-     "description": "位于山梨县的蓄水池。"
+     "description": "山梨县内唯一的黄斑琉璃小灰蝶栖息地。"
     },
     "en": {
-     "description": "A reservoir pond in Yamanashi Prefecture."
+     "description": "The only place in Yamanashi where a rare hairstreak butterfly lives.",
+     "name": "Tsukimi Pond"
     },
     "ja": {
-     "description": "山梨県にあるため池。"
+     "description": "山梨県で唯一、キマダラルリツバメという蝶がすむ池。"
     }
    }
   },
@@ -712,23 +732,23 @@
    "address": "長野県茅野市",
    "lat": 36.033056,
    "lng": 138.291389,
-   "description": "位於長野縣的蓄水池。",
+   "description": "水質酸性、無魚棲息，靜謐水面映照森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B0%84%E9%B9%BF%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mishaka Pond",
-     "description": "A reservoir pond in Nagano Prefecture."
+     "description": "An acidic, fishless pond whose still surface mirrors the forest."
     },
     "zh-Hant": {
-     "description": "位於長野縣的蓄水池。"
+     "description": "水質酸性、無魚棲息，靜謐水面映照森林。"
     },
     "zh-Hans": {
-     "description": "位于长野县的蓄水池。"
+     "description": "水质酸性、无鱼栖息，静谧水面映照森林。"
     },
     "ja": {
-     "description": "長野県にあるため池。"
+     "description": "酸性の水に魚はすまず、鏡のような水面に森が映る。"
     }
    }
   },
@@ -739,22 +759,23 @@
    "address": "長野県木祖村",
    "lat": 35.958611,
    "lng": 137.748889,
-   "description": "位於長野縣的蓄水池。",
+   "description": "為提高灌溉水溫而建的池塘，岩魚與公魚棲息。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%84%E3%82%81%E5%85%AC%E5%9C%92%E6%B1%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的蓄水池。"
+     "description": "為提高灌溉水溫而建的池塘，岩魚與公魚棲息。"
     },
     "zh-Hans": {
-     "description": "位于长野县的蓄水池。"
+     "description": "为提高灌溉水温而建的池塘，岩鱼与公鱼栖息。"
     },
     "en": {
-     "description": "A reservoir pond in Nagano Prefecture."
+     "description": "A pond built to warm irrigation water, home to char and smelt.",
+     "name": "Sugadaira Warm-Water Pond (Ayame Park Pond)"
     },
     "ja": {
-     "description": "長野県にあるため池。"
+     "description": "田に引く水を温めるための池。イワナやワカサギがすむ。"
     }
    }
   },
@@ -765,22 +786,23 @@
    "address": "長野県飯島町",
    "lat": 35.670556,
    "lng": 137.893611,
-   "description": "位於長野縣的蓄水池。",
+   "description": "飯島町七久保的蓄水池，闢為千人塚公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BA%BA%E5%A1%9A%E5%9F%8E%E3%83%B6%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的蓄水池。"
+     "description": "飯島町七久保的蓄水池，闢為千人塚公園。"
     },
     "zh-Hans": {
-     "description": "位于长野县的蓄水池。"
+     "description": "饭岛町七久保的蓄水池，辟为千人冢公园。"
     },
     "en": {
-     "description": "A reservoir pond in Nagano Prefecture."
+     "description": "A pond in Iijima set in Senninzuka Park.",
+     "name": "Senninzuka Jogaike"
     },
     "ja": {
-     "description": "長野県にあるため池。"
+     "description": "飯島町七久保にあるため池。千人塚公園として親しまれる。"
     }
    }
   },
@@ -791,23 +813,23 @@
    "address": "長野県上田市",
    "lat": 36.347222,
    "lng": 138.177222,
-   "description": "位於長野縣的蓄水池。",
+   "description": "上田盆地西側散布的蓄水池群，天鵝與斑蜻蜓造訪。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%94%B0%E5%B9%B3",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Shioda Plain",
-     "description": "A reservoir pond in Nagano Prefecture."
+     "description": "Many ponds dotted over the Shiodadaira plain near Ueda, home to swans and dragonflies."
     },
     "zh-Hant": {
-     "description": "位於長野縣的蓄水池。"
+     "description": "上田盆地西側散布的蓄水池群，天鵝與斑蜻蜓造訪。"
     },
     "zh-Hans": {
-     "description": "位于长野县的蓄水池。"
+     "description": "上田盆地西侧散布的蓄水池群，天鹅与斑蜻蜓造访。"
     },
     "ja": {
-     "description": "長野県にあるため池。"
+     "description": "上田盆地の塩田平に散らばる池の群れ。白鳥やマダラヤンマが見られる。"
     }
    }
   },
@@ -818,22 +840,23 @@
    "address": "長野県辰野町",
    "lat": 35.965556,
    "lng": 137.992778,
-   "description": "位於長野縣的蓄水池。",
+   "description": "春天約800株櫻花與湖上鯉魚旗相映。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%A4%E3%81%AE%E6%B5%B7",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的蓄水池。"
+     "description": "春天約800株櫻花與湖上鯉魚旗相映。"
     },
     "zh-Hans": {
-     "description": "位于长野县的蓄水池。"
+     "description": "春天约800株樱花与湖上鲤鱼旗相映。"
     },
     "en": {
-     "description": "A reservoir pond in Nagano Prefecture."
+     "description": "In spring some 800 cherry trees bloom and carp streamers fly over the water.",
+     "name": "Kojinyama Pond (Tatsuno Sea)"
     },
     "ja": {
-     "description": "長野県にあるため池。"
+     "description": "春は約800本の桜が咲き、湖の上に鯉のぼりが泳ぐ。"
     }
    }
   },
@@ -844,23 +867,23 @@
    "address": "静岡県三島市",
    "lat": 35.1075,
    "lng": 138.917222,
-   "description": "位於靜岡縣的蓄水池。",
+   "description": "樂壽園小濱池的富士湧水經源兵衛川流入此池回溫。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%83%B7%E6%B8%A9%E6%B0%B4%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nakazato Warm Water Pond",
-     "description": "A reservoir pond in Shizuoka Prefecture."
+     "description": "A pond that warms Mt. Fuji spring water carried down by the Genbei River."
     },
     "zh-Hant": {
-     "description": "位於靜岡縣的蓄水池。"
+     "description": "樂壽園小濱池的富士湧水經源兵衛川流入此池回溫。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的蓄水池。"
+     "description": "乐寿园小滨池的富士涌水经源兵卫川流入此池回温。"
     },
     "ja": {
-     "description": "静岡県にあるため池。"
+     "description": "楽寿園・小浜池に湧く富士山の水を、源兵衛川で受けて温める池。"
     }
    }
   },
@@ -871,22 +894,23 @@
    "address": "新潟県上越市",
    "lat": 37.16,
    "lng": 138.358611,
-   "description": "位於新潟縣的蓄水池。",
+   "description": "秋季「放池」時可徒手捕鯉的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E9%87%8E%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的蓄水池。"
+     "description": "秋季「放池」時可徒手捕鯉的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的蓄水池。"
+     "description": "秋季「放池」时可徒手捕鲤的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Niigata Prefecture."
+     "description": "Each autumn the pond is drained and people catch carp by hand.",
+     "name": "Aono Pond"
     },
     "ja": {
-     "description": "新潟県にあるため池。"
+     "description": "秋の「池払い」には鯉のつかみ取りが行われる。"
     }
    }
   },
@@ -897,22 +921,23 @@
    "address": "新潟県上越市",
    "lat": 37.036389,
    "lng": 138.365278,
-   "description": "位於新潟縣的蓄水池。",
+   "description": "最深33公尺，流傳龍神之子「坊太郎」傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E3%83%B6%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的蓄水池。"
+     "description": "最深33公尺，流傳龍神之子「坊太郎」傳說。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的蓄水池。"
+     "description": "最深33公尺，流传龙神之子「坊太郎」传说。"
     },
     "en": {
-     "description": "A reservoir pond in Niigata Prefecture."
+     "description": "A 33 m-deep lake named for Botaro, a dragon god's child in legend.",
+     "name": "Bogaike"
     },
     "ja": {
-     "description": "新潟県にあるため池。"
+     "description": "最大水深33m。竜神の子「坊太郎」の伝説が名の由来。"
     }
    }
   },
@@ -923,22 +948,23 @@
    "address": "新潟県上越市",
    "lat": 37.233333,
    "lng": 138.360278,
-   "description": "位於新潟縣的蓄水池。",
+   "description": "湖面映照米山，蓮花與燕子花點綴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的蓄水池。"
+     "description": "湖面映照米山，蓮花與燕子花點綴。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的蓄水池。"
+     "description": "湖面映照米山，莲花与燕子花点缀。"
     },
     "en": {
-     "description": "A reservoir pond in Niigata Prefecture."
+     "description": "Mt. Yone is mirrored in the water, with lotus and irises.",
+     "name": "Asahi Pond"
     },
     "ja": {
-     "description": "新潟県にあるため池。"
+     "description": "米山の姿が水面に映り、ハスやカキツバタが咲く。"
     }
    }
   },
@@ -949,22 +975,23 @@
    "address": "新潟県阿賀野市",
    "lat": 37.858611,
    "lng": 139.281389,
-   "description": "位於新潟縣的蓄水池。",
+   "description": "水面布滿蓴菜的灌溉池沼。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%98%E3%82%85%E3%82%93%E3%81%95%E3%81%84%E6%B1%A0_%28%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的蓄水池。"
+     "description": "水面布滿蓴菜的灌溉池沼。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的蓄水池。"
+     "description": "水面布满莼菜的灌溉池沼。"
     },
     "en": {
-     "description": "A reservoir pond in Niigata Prefecture."
+     "description": "A farm pond covered with the water shield plant that gives it its name.",
+     "name": "Junsai Pond (Shimono)"
     },
     "ja": {
-     "description": "新潟県にあるため池。"
+     "description": "名のとおり一面にジュンサイが茂る灌漑用の池。"
     }
    }
   },
@@ -975,23 +1002,23 @@
    "address": "富山県南砺市",
    "lat": 36.525833,
    "lng": 136.939167,
-   "description": "位於富山縣的蓄水池。",
+   "description": "池下有1949年完成、富山縣最古老的圓筒分水槽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A5%96%E7%88%B6%E6%BA%9C%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Akasobu Resovior",
-     "description": "A reservoir pond in Toyama Prefecture."
+     "description": "Its water is shared by Toyama's oldest circular divider, completed in 1949."
     },
     "zh-Hant": {
-     "description": "位於富山縣的蓄水池。"
+     "description": "池下有1949年完成、富山縣最古老的圓筒分水槽。"
     },
     "zh-Hans": {
-     "description": "位于富山县的蓄水池。"
+     "description": "池下有1949年完成、富山县最古老的圆筒分水槽。"
     },
     "ja": {
-     "description": "富山県にあるため池。"
+     "description": "水を公平に分ける、1949年完成の県内最古の円筒分水槽がある。"
     }
    }
   },
@@ -1002,23 +1029,23 @@
    "address": "富山県南砺市",
    "lat": 36.500833,
    "lng": 136.868889,
-   "description": "位於富山縣的蓄水池。",
+   "description": "開墾立野原台地而建的蓄水池，周邊設有休閒設施。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E3%83%B6%E6%B1%A0_%28%E5%8D%97%E7%A0%BA%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sakuragaike Pond",
-     "description": "A reservoir pond in Toyama Prefecture."
+     "description": "A pond that waters the Tatenohara plateau, now a leisure area."
     },
     "zh-Hant": {
-     "description": "位於富山縣的蓄水池。"
+     "description": "開墾立野原台地而建的蓄水池，周邊設有休閒設施。"
     },
     "zh-Hans": {
-     "description": "位于富山县的蓄水池。"
+     "description": "开垦立野原台地而建的蓄水池，周边设有休闲设施。"
     },
     "ja": {
-     "description": "富山県にあるため池。"
+     "description": "立野原の台地を潤すため池。周りは行楽の地となっている。"
     }
    }
   },
@@ -1029,22 +1056,23 @@
    "address": "石川県七尾市",
    "lat": 37.018611,
    "lng": 136.9,
-   "description": "位於石川縣的蓄水池。",
+   "description": "周長約2公里、水深10公尺，為能登最大級蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BC%86%E6%B2%A2%E3%81%AE%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的蓄水池。"
+     "description": "周長約2公里、水深10公尺，為能登最大級蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于石川县的蓄水池。"
+     "description": "周长约2公里、水深10公尺，为能登最大级蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Ishikawa Prefecture."
+     "description": "One of the largest ponds in Noto, 2 km around and 10 m deep.",
+     "name": "Urushizawa Pond"
     },
     "ja": {
-     "description": "石川県にあるため池。"
+     "description": "周囲2km、水深10mの、能登で最大級のため池。"
     }
    }
   },
@@ -1055,23 +1083,23 @@
    "address": "石川県加賀市",
    "lat": 36.3225,
    "lng": 136.288056,
-   "description": "位於石川縣的蓄水池。",
+   "description": "綠頭鴨與白額雁越冬的池塘，亦可見白尾海鵰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%89%87%E9%87%8E%E9%B4%A8%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Katano Kamoike",
-     "description": "A reservoir pond in Ishikawa Prefecture."
+     "description": "A wintering place for mallards and white-fronted geese; sea eagles visit too."
     },
     "zh-Hant": {
-     "description": "位於石川縣的蓄水池。"
+     "description": "綠頭鴨與白額雁越冬的池塘，亦可見白尾海鵰。"
     },
     "zh-Hans": {
-     "description": "位于石川县的蓄水池。"
+     "description": "绿头鸭与白额雁越冬的池塘，亦可见白尾海雕。"
     },
     "ja": {
-     "description": "石川県にあるため池。"
+     "description": "マガモやマガンが越冬する池。オジロワシも見られる。"
     }
    }
   },
@@ -1082,22 +1110,23 @@
    "address": "福井県勝山市",
    "lat": 36.033889,
    "lng": 136.534722,
-   "description": "位於福井縣的蓄水池。",
+   "description": "平泉寺町赤尾的蓄水池，南方約1公里另有2013年完成的新堤。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B0%BE%E5%A4%A7%E5%A0%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的蓄水池。"
+     "description": "平泉寺町赤尾的蓄水池，南方約1公里另有2013年完成的新堤。"
     },
     "zh-Hans": {
-     "description": "位于福井县的蓄水池。"
+     "description": "平泉寺町赤尾的蓄水池，南方约1公里另有2013年完成的新堤。"
     },
     "en": {
-     "description": "A reservoir pond in Fukui Prefecture."
+     "description": "A pond near Heisenji in Katsuyama; a sister pond was finished in 2013.",
+     "name": "Akao Otsutsumi"
     },
     "ja": {
-     "description": "福井県にあるため池。"
+     "description": "勝山市平泉寺町赤尾のため池。2013年には約1km南に新大堤もできた。"
     }
    }
   },
@@ -1108,22 +1137,23 @@
    "address": "岐阜県坂祝町",
    "lat": 35.441389,
    "lng": 136.962222,
-   "description": "位於岐阜縣的蓄水池。",
+   "description": "湖畔生長釣鐘人參、龍膽與毛氈苔。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B1%A0_%28%E5%9D%82%E7%A5%9D%E7%94%BA%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岐阜縣的蓄水池。"
+     "description": "湖畔生長釣鐘人參、龍膽與毛氈苔。"
     },
     "zh-Hans": {
-     "description": "位于岐阜县的蓄水池。"
+     "description": "湖畔生长钓钟人参、龙胆与毛毡苔。"
     },
     "en": {
-     "description": "A reservoir pond in Gifu Prefecture."
+     "description": "Bellflowers, gentians and sundews grow along its banks.",
+     "name": "Hachiman Pond (Sakahogi)"
     },
     "ja": {
-     "description": "岐阜県にあるため池。"
+     "description": "湖畔にツリガネニンジンやリンドウ、モウセンゴケが生える。"
     }
    }
   },
@@ -1134,23 +1164,23 @@
    "address": "愛知県犬山市",
    "lat": 35.338333,
    "lng": 136.991111,
-   "description": "位於愛知縣的蓄水池。",
+   "description": "犬山市的大型灌溉蓄水池，位於飛驒木曾川國定公園內。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E9%B9%BF%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Lake Iruka",
-     "description": "A reservoir pond in Aichi Prefecture."
+     "description": "A great farm reservoir in Inuyama, within a quasi-national park."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的蓄水池。"
+     "description": "犬山市的大型灌溉蓄水池，位於飛驒木曾川國定公園內。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的蓄水池。"
+     "description": "犬山市的大型灌溉蓄水池，位于飞驒木曾川国定公园内。"
     },
     "ja": {
-     "description": "愛知県にあるため池。"
+     "description": "犬山市にある大きな農業用ため池。飛騨木曽川国定公園の中にある。"
     }
    }
   },
@@ -1161,23 +1191,23 @@
    "address": "愛知県みよし市",
    "lat": 35.091944,
    "lng": 137.09,
-   "description": "位於愛知縣的蓄水池。",
+   "description": "池畔約2000株櫻花，亦為輕艇競技場地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%A5%BD%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Miyoshi Pond",
-     "description": "A reservoir pond in Aichi Prefecture."
+     "description": "Ringed by about 2,000 cherry trees and used for canoe racing."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的蓄水池。"
+     "description": "池畔約2000株櫻花，亦為輕艇競技場地。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的蓄水池。"
+     "description": "池畔约2000株樱花，亦为轻艇竞技场地。"
     },
     "ja": {
-     "description": "愛知県にあるため池。"
+     "description": "池の周りに約2000本の桜が並ぶ。カヌー競技の場でもある。"
     }
    }
   },
@@ -1188,23 +1218,23 @@
    "address": "愛知県田原市",
    "lat": 34.639444,
    "lng": 137.200833,
-   "description": "位於愛知縣的蓄水池。",
+   "description": "推測為古代三河國司所築，現有農業公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%B6%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Ashigaike",
-     "description": "A reservoir pond in Aichi Prefecture."
+     "description": "Thought to date from ancient times; a farm park now stands beside it."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的蓄水池。"
+     "description": "推測為古代三河國司所築，現有農業公園。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的蓄水池。"
+     "description": "推测为古代三河国司所筑，现有农业公园。"
     },
     "ja": {
-     "description": "愛知県にあるため池。"
+     "description": "古代に三河の国司が築いたと考えられる池。今は農業公園がある。"
     }
    }
   },
@@ -1215,23 +1245,23 @@
    "address": "愛知県田原市",
    "lat": 34.5975,
    "lng": 137.058889,
-   "description": "位於愛知縣的蓄水池。",
+   "description": "渥美半島末端附近、豐川用水的調整池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E7%AB%8B%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hattachi Pond",
-     "description": "A reservoir pond in Aichi Prefecture."
+     "description": "A balancing reservoir of the Toyogawa Canal on the Atsumi Peninsula."
     },
     "zh-Hant": {
-     "description": "位於愛知縣的蓄水池。"
+     "description": "渥美半島末端附近、豐川用水的調整池。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的蓄水池。"
+     "description": "渥美半岛末端附近、丰川用水的调整池。"
     },
     "ja": {
-     "description": "愛知県にあるため池。"
+     "description": "渥美半島にある、豊川用水の調整池。"
     }
    }
   },
@@ -1242,22 +1272,23 @@
    "address": "三重県津市",
    "lat": 34.71,
    "lng": 136.439167,
-   "description": "位於三重縣的蓄水池。",
+   "description": "散布於津市片田與野田地區的蓄水池群。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%89%87%E7%94%B0%E3%83%BB%E9%87%8E%E7%94%B0%E3%81%AE%E3%81%9F%E3%82%81%E6%B1%A0%E7%BE%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的蓄水池。"
+     "description": "散布於津市片田與野田地區的蓄水池群。"
     },
     "zh-Hans": {
-     "description": "位于三重县的蓄水池。"
+     "description": "散布于津市片田与野田地区的蓄水池群。"
     },
     "en": {
-     "description": "A reservoir pond in Mie Prefecture."
+     "description": "Ponds scattered through the Katada and Noda districts of Tsu.",
+     "name": "Katada and Noda Ponds"
     },
     "ja": {
-     "description": "三重県にあるため池。"
+     "description": "津市の片田と野田に点在するため池の群れ。"
     }
    }
   },
@@ -1268,22 +1299,23 @@
    "address": "三重県菰野町",
    "lat": 35.079722,
    "lng": 136.510278,
-   "description": "位於三重縣的蓄水池。",
+   "description": "明治時期以湧泉築成，附近有天然紀念物星花木蘭群落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E6%A0%B9%E3%81%9F%E3%82%81",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的蓄水池。"
+     "description": "明治時期以湧泉築成，附近有天然紀念物星花木蘭群落。"
     },
     "zh-Hans": {
-     "description": "位于三重县的蓄水池。"
+     "description": "明治时期以涌泉筑成，附近有天然纪念物星花木兰群落。"
     },
     "en": {
-     "description": "A reservoir pond in Mie Prefecture."
+     "description": "A spring-fed Meiji-era pond near a protected grove of star magnolias.",
+     "name": "Kusune Pond"
     },
     "ja": {
-     "description": "三重県にあるため池。"
+     "description": "明治期に湧水をためて築かれた池。近くに天然記念物のシデコブシ群落がある。"
     }
    }
   },
@@ -1294,22 +1326,23 @@
    "address": "滋賀県東近江市",
    "lat": 35.1325,
    "lng": 136.254444,
-   "description": "位於滋賀縣的蓄水池。",
+   "description": "東近江市大澤町的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%A5%BD%E6%BA%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的蓄水池。"
+     "description": "東近江市大澤町的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的蓄水池。"
+     "description": "东近江市大泽町的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Shiga Prefecture."
+     "description": "A pond in Osawa, Higashiomi.",
+     "name": "Yatsurakudame"
     },
     "ja": {
-     "description": "滋賀県にあるため池。"
+     "description": "東近江市大沢町にあるため池。"
     }
    }
   },
@@ -1320,22 +1353,23 @@
    "address": "滋賀県長浜市",
    "lat": 35.457778,
    "lng": 136.2875,
-   "description": "位於滋賀縣的蓄水池。",
+   "description": "小谷城跡山麓、周長約1.7公里的池塘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的蓄水池。"
+     "description": "小谷城跡山麓、周長約1.7公里的池塘。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的蓄水池。"
+     "description": "小谷城迹山麓、周长约1.7公里的池塘。"
     },
     "en": {
-     "description": "A reservoir pond in Shiga Prefecture."
+     "description": "A 1.7 km-round pond at the foot of the hill where Odani Castle stood.",
+     "name": "Nishi-ike"
     },
     "ja": {
-     "description": "滋賀県にあるため池。"
+     "description": "小谷城跡のある山のふもと、周囲約1.7kmの池。"
     }
    }
   },
@@ -1346,22 +1380,23 @@
    "address": "滋賀県米原市",
    "lat": 35.375556,
    "lng": 136.358333,
-   "description": "位於滋賀縣的蓄水池。",
+   "description": "綠頭鴨自然繁殖南限地，傳說水底傳來織布聲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的蓄水池。"
+     "description": "綠頭鴨自然繁殖南限地，傳說水底傳來織布聲。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的蓄水池。"
+     "description": "绿头鸭自然繁殖南限地，传说水底传来织布声。"
     },
     "en": {
-     "description": "A reservoir pond in Shiga Prefecture."
+     "description": "The southern limit of wild mallard breeding; legend says a loom sounds from its depths.",
+     "name": "Mishima Pond"
     },
     "ja": {
-     "description": "滋賀県にあるため池。"
+     "description": "マガモが自然繁殖する南限の地。水底から機を織る音がするという伝説が残る。"
     }
    }
   },
@@ -1372,22 +1407,23 @@
    "address": "滋賀県高島市",
    "lat": 35.449167,
    "lng": 135.981944,
-   "description": "位於滋賀縣的蓄水池。",
+   "description": "人工灌溉湖，淡海湖螯蝦棲息地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E6%B5%B7%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的蓄水池。"
+     "description": "人工灌溉湖，淡海湖螯蝦棲息地。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的蓄水池。"
+     "description": "人工灌溉湖，淡海湖螯虾栖息地。"
     },
     "en": {
-     "description": "A reservoir pond in Shiga Prefecture."
+     "description": "A man-made irrigation lake, home to the signal crayfish known as tankai-zarigani.",
+     "name": "Lake Tankai"
     },
     "ja": {
-     "description": "滋賀県にあるため池。"
+     "description": "山中に造られた灌漑用の池。タンカイザリガニがすむ。"
     }
    }
   },
@@ -1398,23 +1434,23 @@
    "address": "京都府京都市",
    "lat": 35.02711,
    "lng": 135.69009,
-   "description": "位於京都府的蓄水池。",
+   "description": "周長約1.3公里，日本三澤之一，以池畔櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E6%B2%A2%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hirosawa Pond",
-     "description": "A reservoir pond in Kyoto Prefecture."
+     "description": "A 1.3 km-round pond in Saga, Kyoto, known for its cherry trees."
     },
     "zh-Hant": {
-     "description": "位於京都府的蓄水池。"
+     "description": "周長約1.3公里，日本三澤之一，以池畔櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于京都府的蓄水池。"
+     "description": "周长约1.3公里，日本三泽之一，以池畔樱花闻名。"
     },
     "ja": {
-     "description": "京都府にあるため池。"
+     "description": "周囲約1.3km。日本三沢の一つに数えられ、桜も名高い。"
     }
    }
   },
@@ -1425,23 +1461,23 @@
    "address": "京都府井手町",
    "lat": 34.811389,
    "lng": 135.854444,
-   "description": "位於京都府的蓄水池。",
+   "description": "玉川上游的灌溉水壩湖，舊池曾因豪雨潰堤。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E6%B1%A0_%28%E4%BA%95%E6%89%8B%E7%94%BA%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Taisho-ike Dam",
-     "description": "A reservoir pond in Kyoto Prefecture."
+     "description": "An irrigation lake on the Tama River; its earlier dam burst in heavy rain."
     },
     "zh-Hant": {
-     "description": "位於京都府的蓄水池。"
+     "description": "玉川上游的灌溉水壩湖，舊池曾因豪雨潰堤。"
     },
     "zh-Hans": {
-     "description": "位于京都府的蓄水池。"
+     "description": "玉川上游的灌溉水坝湖，旧池曾因豪雨溃堤。"
     },
     "ja": {
-     "description": "京都府にあるため池。"
+     "description": "玉川の上流にある灌漑用のダム湖。かつて集中豪雨で堤が切れた。"
     }
    }
   },
@@ -1452,22 +1488,23 @@
    "address": "京都府舞鶴市",
    "lat": 35.459722,
    "lng": 135.291389,
-   "description": "位於京都府的蓄水池。",
+   "description": "相傳築於江戶前期的舞鶴市蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E7%B9%94%E8%B0%B7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的蓄水池。"
+     "description": "相傳築於江戶前期的舞鶴市蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于京都府的蓄水池。"
+     "description": "相传筑于江户前期的舞鹤市蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Kyoto Prefecture."
+     "description": "A pond in Maizuru said to date from the early Edo period.",
+     "name": "Saoridani Pond"
     },
     "ja": {
-     "description": "京都府にあるため池。"
+     "description": "江戸時代前期に造られたと伝わる舞鶴市のため池。"
     }
    }
   },
@@ -1478,23 +1515,23 @@
    "address": "大阪府大阪狭山市",
    "lat": 34.502722,
    "lng": 135.550083,
-   "description": "位於大阪府的蓄水池。",
+   "description": "日本最古老的水庫式蓄水池，國家史跡，早開櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%AD%E5%B1%B1%E6%B1%A0_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Sayama Pond",
-     "description": "A reservoir pond in Osaka Prefecture."
+     "description": "Said to be Japan's oldest dam-built pond, a Historic Site with early cherry blossoms."
     },
     "zh-Hant": {
-     "description": "位於大阪府的蓄水池。"
+     "description": "日本最古老的水庫式蓄水池，國家史跡，早開櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的蓄水池。"
+     "description": "日本最古老的水库式蓄水池，国家史迹，早开樱花闻名。"
     },
     "ja": {
-     "description": "大阪府にあるため池。"
+     "description": "日本最古のダム式ため池とされる国の史跡。早咲きのコシノヒガンが咲く。"
     }
    }
   },
@@ -1505,23 +1542,23 @@
    "address": "大阪府岸和田市",
    "lat": 34.455444,
    "lng": 135.41575,
-   "description": "位於大阪府的蓄水池。",
+   "description": "大阪府水面面積最大的池塘，曾有鶴與白鸛飛來。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E7%94%B0%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kumeda Pond",
-     "description": "A reservoir pond in Osaka Prefecture."
+     "description": "Osaka's largest pond by surface, once visited by hooded cranes and storks."
     },
     "zh-Hant": {
-     "description": "位於大阪府的蓄水池。"
+     "description": "大阪府水面面積最大的池塘，曾有鶴與白鸛飛來。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的蓄水池。"
+     "description": "大阪府水面面积最大的池塘，曾有鹤与白鹳飞来。"
     },
     "ja": {
-     "description": "大阪府にあるため池。"
+     "description": "大阪府で最も水面の広い池。ナベヅルやコウノトリが飛来したこともある。"
     }
    }
   },
@@ -1532,23 +1569,23 @@
    "address": "大阪府熊取町",
    "lat": 34.391944,
    "lng": 135.354444,
-   "description": "位於大阪府的蓄水池。",
+   "description": "熊取町長池與下池整修而成的親水空間。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B1%A0%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B9",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Nagaike Oasis",
-     "description": "A reservoir pond in Osaka Prefecture."
+     "description": "A waterside retreat made from two ponds in Kumatori."
     },
     "zh-Hant": {
-     "description": "位於大阪府的蓄水池。"
+     "description": "熊取町長池與下池整修而成的親水空間。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的蓄水池。"
+     "description": "熊取町长池与下池整修而成的亲水空间。"
     },
     "ja": {
-     "description": "大阪府にあるため池。"
+     "description": "熊取町の長池と下池を整えた水辺の憩いの場。"
     }
    }
   },
@@ -1559,23 +1596,23 @@
    "address": "兵庫県加古川市",
    "lat": 34.75,
    "lng": 134.880556,
-   "description": "位於兵庫縣的蓄水池。",
+   "description": "稀有水草生長、候鳥越冬的池塘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Terada Pond",
-     "description": "A reservoir pond in Hyogo Prefecture."
+     "description": "Rare floating-hearts grow here and migrant birds winter."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的蓄水池。"
+     "description": "稀有水草生長、候鳥越冬的池塘。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的蓄水池。"
+     "description": "稀有水草生长、候鸟越冬的池塘。"
     },
     "ja": {
-     "description": "兵庫県にあるため池。"
+     "description": "希少な水草ガガブタが生え、渡り鳥が越冬する。"
     }
    }
   },
@@ -1586,22 +1623,23 @@
    "address": "兵庫県稲美町",
    "lat": 34.730833,
    "lng": 134.907222,
-   "description": "位於兵庫縣的蓄水池。",
+   "description": "相傳前身築於白鳳時代，為兵庫縣最古老的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%A4%A7%E6%B1%A0%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的蓄水池。"
+     "description": "相傳前身築於白鳳時代，為兵庫縣最古老的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的蓄水池。"
+     "description": "相传前身筑于白凤时代，为兵库县最古老的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Hyogo Prefecture."
+     "description": "Its first pond is dated to the late 7th century, the oldest in Hyogo.",
+     "name": "Tenma Oike"
     },
     "ja": {
-     "description": "兵庫県にあるため池。"
+     "description": "元の池は白鳳3年ごろの築造とされ、兵庫県で最も古いため池といわれる。"
     }
    }
   },
@@ -1612,22 +1650,23 @@
    "address": "兵庫県明石市、加古川市、高砂市、稲美町、播磨町",
    "lat": 34.64314,
    "lng": 134.99722,
-   "description": "位於兵庫縣的蓄水池。",
+   "description": "將東播磨眾多蓄水池視為一座博物館的地區構想。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的蓄水池。"
+     "description": "將東播磨眾多蓄水池視為一座博物館的地區構想。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的蓄水池。"
+     "description": "将东播磨众多蓄水池视为一座博物馆的地区构想。"
     },
     "en": {
-     "description": "A reservoir pond in Hyogo Prefecture."
+     "description": "A project that treats the many ponds of Higashi-Harima as one open-air museum.",
+     "name": "Inamino Ponds Museum"
     },
     "ja": {
-     "description": "兵庫県にあるため池。"
+     "description": "東播磨のため池群をまるごと一つの博物館に見立てた取り組み。"
     }
    }
   },
@@ -1638,22 +1677,23 @@
    "address": "兵庫県姫路市、福崎町",
    "lat": 34.81517,
    "lng": 134.68539,
-   "description": "位於兵庫縣的蓄水池。",
+   "description": "市川與平田川之間、馬背形台地上的蓄水池群。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的蓄水池。"
+     "description": "市川與平田川之間、馬背形台地上的蓄水池群。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的蓄水池。"
+     "description": "市川与平田川之间、马背形台地上的蓄水池群。"
     },
     "en": {
-     "description": "A reservoir pond in Hyogo Prefecture."
+     "description": "Ponds on a ridge-shaped plateau between two rivers near Himeji.",
+     "name": "Saikojino Plateau Ponds"
     },
     "ja": {
-     "description": "兵庫県にあるため池。"
+     "description": "市川と平田川に挟まれた、馬の背のような台地に点在する池。"
     }
    }
   },
@@ -1664,22 +1704,23 @@
    "address": "兵庫県加西市",
    "lat": 34.918333,
    "lng": 134.851389,
-   "description": "位於兵庫縣的蓄水池。",
+   "description": "朝日與夕陽映照的池塘，有近畿少見的水虎尾群落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%80%89%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的蓄水池。"
+     "description": "朝日與夕陽映照的池塘，有近畿少見的水虎尾群落。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的蓄水池。"
+     "description": "朝日与夕阳映照的池塘，有近畿少见的水虎尾群落。"
     },
     "en": {
-     "description": "A reservoir pond in Hyogo Prefecture."
+     "description": "A pond of fine sunrises and sunsets, with rare marsh plants.",
+     "name": "Nagakura Pond"
     },
     "ja": {
-     "description": "兵庫県にあるため池。"
+     "description": "朝日と夕日が水面に映える池。近畿有数のミズトラノオの群落がある。"
     }
    }
   },
@@ -1690,23 +1731,23 @@
    "address": "兵庫県伊丹市",
    "lat": 34.789722,
    "lng": 135.393889,
-   "description": "位於兵庫縣的蓄水池。",
+   "description": "相傳由奈良時代僧人行基築成的大池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%98%86%E9%99%BD%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Koya Pond",
-     "description": "A reservoir pond in Hyogo Prefecture."
+     "description": "A broad pond said to have been built by the monk Gyoki in the Nara period."
     },
     "zh-Hant": {
-     "description": "位於兵庫縣的蓄水池。"
+     "description": "相傳由奈良時代僧人行基築成的大池。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的蓄水池。"
+     "description": "相传由奈良时代僧人行基筑成的大池。"
     },
     "ja": {
-     "description": "兵庫県にあるため池。"
+     "description": "奈良時代に行基が築いたと伝わる大きなため池。"
     }
    }
   },
@@ -1717,22 +1758,23 @@
    "address": "奈良県斑鳩町",
    "lat": 34.625556,
    "lng": 135.738889,
-   "description": "位於奈良縣的蓄水池。",
+   "description": "池面映照法輪寺三重塔的斑鳩風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%96%91%E9%B3%A9%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的蓄水池。"
+     "description": "池面映照法輪寺三重塔的斑鳩風景。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的蓄水池。"
+     "description": "池面映照法轮寺三重塔的斑鸠风景。"
     },
     "en": {
-     "description": "A reservoir pond in Nara Prefecture."
+     "description": "A pond that mirrors the pagoda of Horin-ji in Ikaruga.",
+     "name": "Ikaruga Pond"
     },
     "ja": {
-     "description": "奈良県にあるため池。"
+     "description": "法輪寺の三重塔が水面に映る、斑鳩の里の池。"
     }
    }
   },
@@ -1743,22 +1785,23 @@
    "address": "奈良県桜井市",
    "lat": 34.539261,
    "lng": 135.841228,
-   "description": "位於奈良縣的蓄水池。",
+   "description": "池水旁即為最古老級的前方後圓墳「箸墓古墳」。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B8%E5%A2%93%E5%8F%A4%E5%A2%B3",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的蓄水池。"
+     "description": "池水旁即為最古老級的前方後圓墳「箸墓古墳」。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的蓄水池。"
+     "description": "池水旁即为最古老级的前方后圆坟「箸墓古坟」。"
     },
     "en": {
-     "description": "A reservoir pond in Nara Prefecture."
+     "description": "A pond beside Hashihaka, one of the oldest keyhole tombs.",
+     "name": "Hashinaka Oike"
     },
     "ja": {
-     "description": "奈良県にあるため池。"
+     "description": "最古級の前方後円墳・箸墓古墳のほとりに広がる池。"
     }
    }
   },
@@ -1769,22 +1812,23 @@
    "address": "和歌山県海南市",
    "lat": 34.155278,
    "lng": 135.261111,
-   "description": "位於和歌山縣的蓄水池。",
+   "description": "和歌山三大灌溉池之一，以櫻花聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的蓄水池。"
+     "description": "和歌山三大灌溉池之一，以櫻花聞名。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的蓄水池。"
+     "description": "和歌山三大灌溉池之一，以樱花闻名。"
     },
     "en": {
-     "description": "A reservoir pond in Wakayama Prefecture."
+     "description": "One of Wakayama's three great ponds, loved for its cherry blossoms.",
+     "name": "Kameike"
     },
     "ja": {
-     "description": "和歌山県にあるため池。"
+     "description": "和歌山県三大用水池の一つ。桜の美しさで知られる。"
     }
    }
   },
@@ -1795,23 +1839,23 @@
    "address": "鳥取県倉吉市",
    "lat": 35.374167,
    "lng": 133.723056,
-   "description": "位於鳥取縣的蓄水池。",
+   "description": "倉吉市關金町的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%BC%E8%B0%B7%E6%BA%9C%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Daisen Pond",
-     "description": "A reservoir pond in Tottori Prefecture."
+     "description": "A pond in Sekigane, Kurayoshi."
     },
     "zh-Hant": {
-     "description": "位於鳥取縣的蓄水池。"
+     "description": "倉吉市關金町的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的蓄水池。"
+     "description": "仓吉市关金町的蓄水池。"
     },
     "ja": {
-     "description": "鳥取県にあるため池。"
+     "description": "倉吉市関金町にあるため池。"
     }
    }
   },
@@ -1822,22 +1866,23 @@
    "address": "鳥取県伯耆町",
    "lat": 35.387778,
    "lng": 133.480556,
-   "description": "位於鳥取縣的蓄水池。",
+   "description": "伯耆町丸山的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%88%90%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鳥取縣的蓄水池。"
+     "description": "伯耆町丸山的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的蓄水池。"
+     "description": "伯耆町丸山的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Tottori Prefecture."
+     "description": "A pond in Maruyama, Hoki.",
+     "name": "Onaru Pond"
     },
     "ja": {
-     "description": "鳥取県にあるため池。"
+     "description": "伯耆町丸山にあるため池。"
     }
    }
   },
@@ -1848,22 +1893,23 @@
    "address": "島根県雲南市",
    "lat": 35.372222,
    "lng": 133.012778,
-   "description": "位於島根縣的蓄水池。",
+   "description": "池底有泉水湧出，地方流傳斬大蛇傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%81%8A%E3%81%AE%E6%B2%A2%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的蓄水池。"
+     "description": "池底有泉水湧出，地方流傳斬大蛇傳說。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的蓄水池。"
+     "description": "池底有泉水涌出，地方流传斩大蛇传说。"
     },
     "en": {
-     "description": "A reservoir pond in Shimane Prefecture."
+     "description": "Springs rise from its bed, in a land of serpent-slaying legend.",
+     "name": "Ushio-no-sawa Pond"
     },
     "ja": {
-     "description": "島根県にあるため池。"
+     "description": "池の底から水が湧く。周辺には簸の川の大蛇退治の伝説がある。"
     }
    }
   },
@@ -1874,22 +1920,23 @@
    "address": "島根県江津市",
    "lat": 34.937222,
    "lng": 132.302778,
-   "description": "位於島根縣的蓄水池。",
+   "description": "名稱來自此地梯田曾作騎射「流鏑馬」場地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%B6%E3%81%95%E3%82%81%E3%81%AE%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的蓄水池。"
+     "description": "名稱來自此地梯田曾作騎射「流鏑馬」場地。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的蓄水池。"
+     "description": "名称来自此地梯田曾作骑射「流镝马」场地。"
     },
     "en": {
-     "description": "A reservoir pond in Shimane Prefecture."
+     "description": "Named for the mounted archery once held on the terraces here.",
+     "name": "Yabusame Pond"
     },
     "ja": {
-     "description": "島根県にあるため池。"
+     "description": "かつて棚田が流鏑馬の場に使われたことが名の由来。"
     }
    }
   },
@@ -1900,23 +1947,23 @@
    "address": "岡山県久米南町",
    "lat": 34.959444,
    "lng": 133.939444,
-   "description": "位於岡山縣的蓄水池。",
+   "description": "1936年完成，以虹吸管與暗渠供水給梯田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E4%B9%8B%E6%B8%95%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Kannobuchiike",
-     "description": "A reservoir pond in Okayama Prefecture."
+     "description": "Finished in 1936, it feeds rice terraces through siphons and tunnels."
     },
     "zh-Hant": {
-     "description": "位於岡山縣的蓄水池。"
+     "description": "1936年完成，以虹吸管與暗渠供水給梯田。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的蓄水池。"
+     "description": "1936年完成，以虹吸管与暗渠供水给梯田。"
     },
     "ja": {
-     "description": "岡山県にあるため池。"
+     "description": "1936年完成。サイフォンと暗渠で水を引き、北庄の棚田を支える。"
     }
    }
   },
@@ -1927,22 +1974,23 @@
    "address": "岡山県新見市",
    "lat": 34.918056,
    "lng": 133.354444,
-   "description": "位於岡山縣的蓄水池。",
+   "description": "池畔濕原有300種以上植物，為國家天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AF%89%E3%83%B6%E7%AA%AA%E6%B9%BF%E5%8E%9F",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的蓄水池。"
+     "description": "池畔濕原有300種以上植物，為國家天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的蓄水池。"
+     "description": "池畔湿原有300种以上植物，为国家天然纪念物。"
     },
     "en": {
-     "description": "A reservoir pond in Okayama Prefecture."
+     "description": "Over 300 plant species grow in the marsh beside it, a Natural Monument.",
+     "name": "Koigakubo Pond and Marsh"
     },
     "ja": {
-     "description": "岡山県にあるため池。"
+     "description": "池のほとりの湿原に300種を超える植物が自生する。国の天然記念物。"
     }
    }
   },
@@ -1953,23 +2001,23 @@
    "address": "広島県福山市",
    "lat": 34.558611,
    "lng": 133.3175,
-   "description": "位於廣島縣的蓄水池。",
+   "description": "福山藩最大的蓄水池，湖畔為賞櫻公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E5%A4%A7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hattori Pond",
-     "description": "A reservoir pond in Hiroshima Prefecture."
+     "description": "The largest pond of the old Fukuyama domain, now a cherry-blossom park."
     },
     "zh-Hant": {
-     "description": "位於廣島縣的蓄水池。"
+     "description": "福山藩最大的蓄水池，湖畔為賞櫻公園。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的蓄水池。"
+     "description": "福山藩最大的蓄水池，湖畔为赏樱公园。"
     },
     "ja": {
-     "description": "広島県にあるため池。"
+     "description": "福山藩で最大だったため池。ほとりは桜の名所の公園。"
     }
    }
   },
@@ -1980,22 +2028,23 @@
    "address": "山口県阿武町",
    "lat": 34.505278,
    "lng": 131.619167,
-   "description": "位於山口縣的蓄水池。",
+   "description": "瀕危淡水貝與大琉璃金花蟲棲息的池塘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B2%A2%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的蓄水池。"
+     "description": "瀕危淡水貝與大琉璃金花蟲棲息的池塘。"
     },
     "zh-Hans": {
-     "description": "位于山口县的蓄水池。"
+     "description": "濒危淡水贝与大琉璃金花虫栖息的池塘。"
     },
     "en": {
-     "description": "A reservoir pond in Yamaguchi Prefecture."
+     "description": "Home to an endangered freshwater mussel and a rare leaf beetle.",
+     "name": "Nagasawa Pond"
     },
     "ja": {
-     "description": "山口県にあるため池。"
+     "description": "絶滅危惧種の貝フネドブガイやオオルリハムシがすむ。"
     }
    }
   },
@@ -2006,22 +2055,23 @@
    "address": "山口県下関市",
    "lat": 34.045556,
    "lng": 130.940833,
-   "description": "位於山口縣的蓄水池。",
+   "description": "1918年動工，歷經潰堤仍築成的灌溉池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E5%9D%82%E6%BA%9C%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的蓄水池。"
+     "description": "1918年動工，歷經潰堤仍築成的灌溉池。"
     },
     "zh-Hans": {
-     "description": "位于山口县的蓄水池。"
+     "description": "1918年动工，历经溃堤仍筑成的灌溉池。"
     },
     "en": {
-     "description": "A reservoir pond in Yamaguchi Prefecture."
+     "description": "Begun in 1918 and completed despite a breach in heavy rain.",
+     "name": "Misaka Pond"
     },
     "ja": {
-     "description": "山口県にあるため池。"
+     "description": "1918年に着工し、大雨による決壊を乗り越えて築かれた。"
     }
    }
   },
@@ -2032,22 +2082,23 @@
    "address": "山口県長門市",
    "lat": 34.411667,
    "lng": 131.059722,
-   "description": "位於山口縣的蓄水池。",
+   "description": "俯瞰梯田與油谷灣，初夏夜晚漁火點點。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的蓄水池。"
+     "description": "俯瞰梯田與油谷灣，初夏夜晚漁火點點。"
     },
     "zh-Hans": {
-     "description": "位于山口县的蓄水池。"
+     "description": "俯瞰梯田与油谷湾，初夏夜晚渔火点点。"
     },
     "en": {
-     "description": "A reservoir pond in Yamaguchi Prefecture."
+     "description": "It overlooks terraced fields and a bay lit by fishing boats in early summer.",
+     "name": "Fukada Pond"
     },
     "ja": {
-     "description": "山口県にあるため池。"
+     "description": "棚田と油谷湾を見下ろす。初夏の夜は漁火が水田の向こうに連なる。"
     }
    }
   },
@@ -2058,22 +2109,23 @@
    "address": "徳島県阿波市",
    "lat": 34.113333,
    "lng": 134.298889,
-   "description": "位於德島縣的蓄水池。",
+   "description": "阿波市市場町的兩座相連蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B8%85%E6%B1%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的蓄水池。"
+     "description": "阿波市市場町的兩座相連蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的蓄水池。"
+     "description": "阿波市市场町的两座相连蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Tokushima Prefecture."
+     "description": "A pair of ponds in Ichiba, Awa.",
+     "name": "Kinsei Ponds No. 1 and No. 2"
     },
     "ja": {
-     "description": "徳島県にあるため池。"
+     "description": "阿波市市場町にある二つ並んだため池。"
     }
    }
   },
@@ -2084,23 +2136,23 @@
    "address": "香川県観音寺市",
    "lat": 34.041944,
    "lng": 133.684722,
-   "description": "位於香川縣的蓄水池。",
+   "description": "日本現存最古老的石砌連拱壩，國家重要文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%A8%94%E6%B1%A0%E3%83%80%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Hōnen'ike Dam",
-     "description": "A reservoir pond in Kagawa Prefecture."
+     "description": "Japan's oldest surviving stone multiple-arch dam, an Important Cultural Property."
     },
     "zh-Hant": {
-     "description": "位於香川縣的蓄水池。"
+     "description": "日本現存最古老的石砌連拱壩，國家重要文化財。"
     },
     "zh-Hans": {
-     "description": "位于香川县的蓄水池。"
+     "description": "日本现存最古老的石砌连拱坝，国家重要文化财。"
     },
     "ja": {
-     "description": "香川県にあるため池。"
+     "description": "現存する日本最古の石積式マルチプルアーチダム。国の重要文化財。"
     }
    }
   },
@@ -2111,23 +2163,23 @@
    "address": "香川県まんのう町",
    "lat": 34.163056,
    "lng": 133.872222,
-   "description": "位於香川縣的蓄水池。",
+   "description": "日本最大灌溉蓄水池，相傳空海曾主持修築，為國家名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E6%BF%83%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Mannō Lake",
-     "description": "A reservoir pond in Kagawa Prefecture."
+     "description": "Japan's largest irrigation pond, said to have been rebuilt by the monk Kukai."
     },
     "zh-Hant": {
-     "description": "位於香川縣的蓄水池。"
+     "description": "日本最大灌溉蓄水池，相傳空海曾主持修築，為國家名勝。"
     },
     "zh-Hans": {
-     "description": "位于香川县的蓄水池。"
+     "description": "日本最大灌溉蓄水池，相传空海曾主持修筑，为国家名胜。"
     },
     "ja": {
-     "description": "香川県にあるため池。"
+     "description": "日本最大の灌漑用ため池。空海が改修したと伝わる国の名勝。"
     }
    }
   },
@@ -2138,22 +2190,23 @@
    "address": "香川県土庄町",
    "lat": 34.509444,
    "lng": 134.253889,
-   "description": "位於香川縣的蓄水池。",
+   "description": "小豆島最大的蓄水池，1683年為解決缺水而申請築造。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%9B%99%E5%AD%90%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的蓄水池。"
+     "description": "小豆島最大的蓄水池，1683年為解決缺水而申請築造。"
     },
     "zh-Hans": {
-     "description": "位于香川县的蓄水池。"
+     "description": "小豆岛最大的蓄水池，1683年为解决缺水而申请筑造。"
     },
     "en": {
-     "description": "A reservoir pond in Kagawa Prefecture."
+     "description": "The largest pond on Shodo Island, first petitioned for in 1683.",
+     "name": "Kaerugoike"
     },
     "ja": {
-     "description": "香川県にあるため池。"
+     "description": "小豆島最大のため池。水不足に苦しむ村のため、1683年に築造が願い出られた。"
     }
    }
   },
@@ -2164,22 +2217,23 @@
    "address": "香川県三豊市",
    "lat": 34.175278,
    "lng": 133.706667,
-   "description": "位於香川縣的蓄水池。",
+   "description": "三豐市高瀨町的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%B8%82%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的蓄水池。"
+     "description": "三豐市高瀨町的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于香川县的蓄水池。"
+     "description": "三丰市高濑町的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Kagawa Prefecture."
+     "description": "A pond in Takase, Mitoyo.",
+     "name": "Kunichi Pond"
     },
     "ja": {
-     "description": "香川県にあるため池。"
+     "description": "三豊市高瀬町にあるため池。"
     }
    }
   },
@@ -2190,22 +2244,23 @@
    "address": "香川県三木町",
    "lat": 34.240556,
    "lng": 134.144167,
-   "description": "位於香川縣的蓄水池。",
+   "description": "三木町上高岡的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%A4%A7%E5%AF%BA%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的蓄水池。"
+     "description": "三木町上高岡的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于香川县的蓄水池。"
+     "description": "三木町上高冈的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Kagawa Prefecture."
+     "description": "A pond in Kamitakaoka, Miki.",
+     "name": "Sandaiji Pond"
     },
     "ja": {
-     "description": "香川県にあるため池。"
+     "description": "三木町上高岡にあるため池。"
     }
    }
   },
@@ -2216,22 +2271,23 @@
    "address": "愛媛県砥部町",
    "lat": 33.758333,
    "lng": 132.792222,
-   "description": "位於愛媛縣的蓄水池。",
+   "description": "以築造時所植櫻花聞名，鄰近兒童城與砥部動物園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E8%B0%B7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的蓄水池。"
+     "description": "以築造時所植櫻花聞名，鄰近兒童城與砥部動物園。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的蓄水池。"
+     "description": "以筑造时所植樱花闻名，邻近儿童城与砥部动物园。"
     },
     "en": {
-     "description": "A reservoir pond in Ehime Prefecture."
+     "description": "A cherry-viewing spot beside the Ehime children's park.",
+     "name": "Toridani Pond"
     },
     "ja": {
-     "description": "愛媛県にあるため池。"
+     "description": "築造時に植えた桜が見事な花見の名所。えひめこどもの城の一角にある。"
     }
    }
   },
@@ -2242,22 +2298,23 @@
    "address": "愛媛県久万高原町",
    "lat": 33.61,
    "lng": 133.007222,
-   "description": "位於愛媛縣的蓄水池。",
+   "description": "山頂窪地由地下水湧成，自12世紀文獻已有記載。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E8%94%B5%E3%83%B6%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的蓄水池。"
+     "description": "山頂窪地由地下水湧成，自12世紀文獻已有記載。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的蓄水池。"
+     "description": "山顶洼地由地下水涌成，自12世纪文献已有记载。"
     },
     "en": {
-     "description": "A reservoir pond in Ehime Prefecture."
+     "description": "A spring-fed pond in a mountaintop hollow, recorded since the 12th century.",
+     "name": "Azoga-ike"
     },
     "ja": {
-     "description": "愛媛県にあるため池。"
+     "description": "山頂のくぼ地に地下水が湧く池。12世紀の文献にも名が見える。"
     }
    }
   },
@@ -2268,22 +2325,23 @@
    "address": "愛媛県伊予市",
    "lat": 33.755,
    "lng": 132.743056,
-   "description": "位於愛媛縣的蓄水池。",
+   "description": "愛媛縣最大的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的蓄水池。"
+     "description": "愛媛縣最大的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的蓄水池。"
+     "description": "爱媛县最大的蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Ehime Prefecture."
+     "description": "The largest pond in Ehime.",
+     "name": "Otani Pond"
     },
     "ja": {
-     "description": "愛媛県にあるため池。"
+     "description": "愛媛県で最大のため池。"
     }
    }
   },
@@ -2294,22 +2352,23 @@
    "address": "愛媛県松山市",
    "lat": 33.844422,
    "lng": 132.76909,
-   "description": "位於愛媛縣的蓄水池。",
+   "description": "堀江新池在內的松山市堀江地區蓄水池，解除了當地缺水之苦。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的蓄水池。"
+     "description": "堀江新池在內的松山市堀江地區蓄水池，解除了當地缺水之苦。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的蓄水池。"
+     "description": "堀江新池在内的松山市堀江地区蓄水池，解除了当地缺水之苦。"
     },
     "en": {
-     "description": "A reservoir pond in Ehime Prefecture."
+     "description": "Ponds that relieved the parched fields of Horie, Matsuyama.",
+     "name": "Horieyama Pond"
     },
     "ja": {
-     "description": "愛媛県にあるため池。"
+     "description": "松山市堀江の水不足を救った「堀江新池」のある地。"
     }
    }
   },
@@ -2320,22 +2379,23 @@
    "address": "高知県安芸市",
    "lat": 33.534722,
    "lng": 133.914167,
-   "description": "位於高知縣的蓄水池。",
+   "description": "相傳延寶年間由土佐藩家老五藤氏所築。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%81%E5%A4%A9%E6%B1%A0_%28%E5%AE%89%E8%8A%B8%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的蓄水池。"
+     "description": "相傳延寶年間由土佐藩家老五藤氏所築。"
     },
     "zh-Hans": {
-     "description": "位于高知县的蓄水池。"
+     "description": "相传延宝年间由土佐藩家老五藤氏所筑。"
     },
     "en": {
-     "description": "A reservoir pond in Kochi Prefecture."
+     "description": "Said to have been built in the 1670s by the Goto family, retainers of Tosa.",
+     "name": "Benten Pond (Uchiharano Pond)"
     },
     "ja": {
-     "description": "高知県にあるため池。"
+     "description": "延宝年間に土佐藩家老の五藤氏が築いたと伝わる。"
     }
    }
   },
@@ -2346,22 +2406,23 @@
    "address": "福岡県みやま市",
    "lat": 33.145,
    "lng": 130.530278,
-   "description": "位於福岡縣的蓄水池。",
+   "description": "三山市山川町的山間蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E6%B1%A0%E5%B1%B1%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的蓄水池。"
+     "description": "三山市山川町的山間蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的蓄水池。"
+     "description": "三山市山川町的山间蓄水池。"
     },
     "en": {
-     "description": "A reservoir pond in Fukuoka Prefecture."
+     "description": "A pond in Yamakawa, Miyama.",
+     "name": "Kamachiyama Pond"
     },
     "ja": {
-     "description": "福岡県にあるため池。"
+     "description": "みやま市山川町にあるため池。"
     }
    }
   },
@@ -2372,22 +2433,23 @@
    "address": "佐賀県武雄市",
    "lat": 33.181944,
    "lng": 130.036944,
-   "description": "位於佐賀縣的蓄水池。",
+   "description": "1808年起多次加高堤防，為武雄地區蓄水量最大的池塘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E3%83%8E%E5%86%85%E6%B9%96",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的蓄水池。"
+     "description": "1808年起多次加高堤防，為武雄地區蓄水量最大的池塘。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的蓄水池。"
+     "description": "1808年起多次加高堤防，为武雄地区蓄水量最大的池塘。"
     },
     "en": {
-     "description": "A reservoir pond in Saga Prefecture."
+     "description": "Raised many times since 1808, it holds the most water in the Takeo area.",
+     "name": "Ikenouchi Lake"
     },
     "ja": {
-     "description": "佐賀県にあるため池。"
+     "description": "1808年以来たびたび堤を高くし、武雄で最大の貯水量となった。"
     }
    }
   },
@@ -2398,22 +2460,23 @@
    "address": "佐賀県有田町",
    "lat": 33.232778,
    "lng": 129.836389,
-   "description": "位於佐賀縣的蓄水池。",
+   "description": "1684年由山谷村民合力築成，湖畔石碑記錄其歷史。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%B0%B7%E5%A4%A7%E5%A0%A4",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的蓄水池。"
+     "description": "1684年由山谷村民合力築成，湖畔石碑記錄其歷史。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的蓄水池。"
+     "description": "1684年由山谷村民合力筑成，湖畔石碑记录其历史。"
     },
     "en": {
-     "description": "A reservoir pond in Saga Prefecture."
+     "description": "Built by villagers in 1684; stone markers on its bank tell the story.",
+     "name": "Yamadani Otsutsumi"
     },
     "ja": {
-     "description": "佐賀県にあるため池。"
+     "description": "1684年に山谷村の人々が力を合わせて築いた。湖畔の石碑が歴史を伝える。"
     }
    }
   },
@@ -2424,22 +2487,23 @@
    "address": "長崎県大村市",
    "lat": 32.976389,
    "lng": 129.981111,
-   "description": "位於長崎縣的蓄水池。",
+   "description": "大村市東野岳町的人工灌溉湖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%B2%B3%E6%B9%96",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的蓄水池。"
+     "description": "大村市東野岳町的人工灌溉湖。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的蓄水池。"
+     "description": "大村市东野岳町的人工灌溉湖。"
     },
     "en": {
-     "description": "A reservoir pond in Nagasaki Prefecture."
+     "description": "A man-made irrigation lake in the hills of Omura.",
+     "name": "Nodake Lake"
     },
     "ja": {
-     "description": "長崎県にあるため池。"
+     "description": "大村市東野岳町にある人工の灌漑用ため池。"
     }
    }
   },
@@ -2450,22 +2514,23 @@
    "address": "長崎県雲仙市",
    "lat": 32.679444,
    "lng": 130.194444,
-   "description": "位於長崎縣的蓄水池。",
+   "description": "島原半島最大的蓄水池，相傳由領主松倉重政下令築堤。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的蓄水池。"
+     "description": "島原半島最大的蓄水池，相傳由領主松倉重政下令築堤。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的蓄水池。"
+     "description": "岛原半岛最大的蓄水池，相传由领主松仓重政下令筑堤。"
     },
     "en": {
-     "description": "A reservoir pond in Nagasaki Prefecture."
+     "description": "The Shimabara Peninsula's largest pond, said to have been ordered by its lord Matsukura.",
+     "name": "Suwa Pond"
     },
     "ja": {
-     "description": "長崎県にあるため池。"
+     "description": "島原半島最大のため池。領主・松倉重政が村人の願いを受けて築かせたと伝わる。"
     }
    }
   },
@@ -2476,23 +2541,23 @@
    "address": "熊本県西原村",
    "lat": 32.839444,
    "lng": 130.930278,
-   "description": "位於熊本縣的蓄水池。",
+   "description": "春有約80株櫻花，夏季舉行木筏競賽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%87%E7%95%91%E3%81%9F%E3%82%81%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Okirihata Pond",
-     "description": "A reservoir pond in Kumamoto Prefecture."
+     "description": "Cherry blossoms in spring, raft races in summer, maples in autumn."
     },
     "zh-Hant": {
-     "description": "位於熊本縣的蓄水池。"
+     "description": "春有約80株櫻花，夏季舉行木筏競賽。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的蓄水池。"
+     "description": "春有约80株樱花，夏季举行木筏竞赛。"
     },
     "ja": {
-     "description": "熊本県にあるため池。"
+     "description": "春は約80本の桜、夏はいかだ競争、秋は紅葉でにぎわう。"
     }
    }
   },
@@ -2503,22 +2568,23 @@
    "address": "熊本県嘉島町",
    "lat": 32.755278,
    "lng": 130.777222,
-   "description": "位於熊本縣的蓄水池。",
+   "description": "浮島神社所在的湧水池，相傳築於1001年。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%AE%E5%B3%B6_%28%E5%98%89%E5%B3%B6%E7%94%BA%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的蓄水池。"
+     "description": "浮島神社所在的湧水池，相傳築於1001年。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的蓄水池。"
+     "description": "浮岛神社所在的涌水池，相传筑于1001年。"
     },
     "en": {
-     "description": "A reservoir pond in Kumamoto Prefecture."
+     "description": "A spring-fed pond around a shrine, said to have been made in 1001.",
+     "name": "Ukishima"
     },
     "ja": {
-     "description": "熊本県にあるため池。"
+     "description": "浮島神社のある湧水の池。1001年に築かれたと伝わる。"
     }
    }
   },
@@ -2529,22 +2595,23 @@
    "address": "大分県中津市",
    "lat": 33.5525,
    "lng": 131.256389,
-   "description": "位於大分縣的蓄水池。",
+   "description": "瀕危的鱉甲蜻蜓等約50種生物棲息。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%BE%9D%E6%96%B0%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的蓄水池。"
+     "description": "瀕危的鱉甲蜻蜓等約50種生物棲息。"
     },
     "zh-Hans": {
-     "description": "位于大分县的蓄水池。"
+     "description": "濒危的鳖甲蜻蜓等约50种生物栖息。"
     },
     "en": {
-     "description": "A reservoir pond in Oita Prefecture."
+     "description": "One of the few homes of an endangered dragonfly.",
+     "name": "Noyori Shin-ike"
     },
     "ja": {
-     "description": "大分県にあるため池。"
+     "description": "絶滅の恐れがあるベッコウトンボなど、約50種の生き物がすむ。"
     }
    }
   },
@@ -2555,22 +2622,23 @@
    "address": "宮崎県宮崎市",
    "lat": 32.058333,
    "lng": 131.408611,
-   "description": "位於宮崎縣的蓄水池。",
+   "description": "傳統網獵鴨場，夏季蓮花盛開。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%A8%E7%94%B0%E3%81%AE%E5%A4%A7%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的蓄水池。"
+     "description": "傳統網獵鴨場，夏季蓮花盛開。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的蓄水池。"
+     "description": "传统网猎鸭场，夏季莲花盛开。"
     },
     "en": {
-     "description": "A reservoir pond in Miyazaki Prefecture."
+     "description": "A traditional duck-netting pond, with lotus in early summer.",
+     "name": "Kota no Oike"
     },
     "ja": {
-     "description": "宮崎県にあるため池。"
+     "description": "昔ながらの鴨猟が伝わる池。初夏にはハスが咲く。"
     }
    }
   },
@@ -2581,23 +2649,23 @@
    "address": "鹿児島県和泊町",
    "lat": 27.383889,
    "lng": 128.587778,
-   "description": "位於鹿兒島縣的蓄水池。",
+   "description": "沖永良部島上，保育水生植物的蓄水池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E3%81%AE%E5%89%8D%E6%B1%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
      "name": "Matsunomae Pond",
-     "description": "A reservoir pond in Kagoshima Prefecture."
+     "description": "A pond on Okinoerabu Island with shallow moats that protect its water plants."
     },
     "zh-Hant": {
-     "description": "位於鹿兒島縣的蓄水池。"
+     "description": "沖永良部島上，保育水生植物的蓄水池。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的蓄水池。"
+     "description": "冲永良部岛上，保育水生植物的蓄水池。"
     },
     "ja": {
-     "description": "鹿児島県にあるため池。"
+     "description": "沖永良部島の池。周りに浅い堀を設け、水辺の植物を守っている。"
     }
    }
   },
@@ -2608,22 +2676,23 @@
    "address": "沖縄県北大東村",
    "lat": 25.94581,
    "lng": 131.29903,
-   "description": "位於沖繩縣的蓄水池。",
+   "description": "散布於沖繩最東端北大東島的蓄水池群。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的蓄水池。"
+     "description": "散布於沖繩最東端北大東島的蓄水池群。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的蓄水池。"
+     "description": "散布于冲绳最东端北大东岛的蓄水池群。"
     },
     "en": {
-     "description": "A reservoir pond in Okinawa Prefecture."
+     "description": "Ponds on Kitadaito, an island at Okinawa's eastern edge.",
+     "name": "Kitadaito Ponds"
     },
     "ja": {
-     "description": "沖縄県にあるため池。"
+     "description": "沖縄県の東の端、北大東島に点在するため池。"
     }
    }
   },
@@ -2634,22 +2703,23 @@
    "address": "沖縄県久米島町",
    "lat": 26.359444,
    "lng": 126.739722,
-   "description": "位於沖繩縣的蓄水池。",
+   "description": "世界首座地表蓄水型地下水壩，久米島螢棲息於此。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的蓄水池。"
+     "description": "世界首座地表蓄水型地下水壩，久米島螢棲息於此。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的蓄水池。"
+     "description": "世界首座地表蓄水型地下水坝，久米岛萤栖息于此。"
     },
     "en": {
-     "description": "A reservoir pond in Okinawa Prefecture."
+     "description": "The first underground dam to hold water at the surface, home to a rare firefly.",
+     "name": "Kanjin Reservoir"
     },
     "ja": {
-     "description": "沖縄県にあるため池。"
+     "description": "世界初の地表湛水型の地下ダムによる池。クメジマボタルがすむ。"
     }
    }
   }

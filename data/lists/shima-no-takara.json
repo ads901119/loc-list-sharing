@@ -30,22 +30,23 @@
    "address": "北海道礼文町",
    "lat": 45.437222,
    "lng": 141.037778,
-   "description": "位於北海道的離島風光。",
+   "description": "日本海最北離島上的昆布採收與曝曬風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A4%BC%E6%96%87%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的離島風光。"
+     "description": "日本海最北離島上的昆布採收與曝曬風景。"
     },
     "zh-Hans": {
-     "description": "位于北海道的离岛风光。"
+     "description": "日本海最北离岛上的昆布采收与曝晒风景。"
     },
     "en": {
-     "description": "An island treasure in Hokkaido."
+     "description": "Kelp harvesting on the northern island of Rebun.",
+     "name": "Rebun Island: Japan's Northernmost Kelp Harvest"
     },
     "ja": {
-     "description": "北海道にある島の宝。"
+     "description": "日本海の北に浮かぶ礼文島の、夏のコンブ漁の風景。"
     }
    }
   },
@@ -56,22 +57,23 @@
    "address": "北海道利尻富士町",
    "lat": 45.166667,
    "lng": 141.25,
-   "description": "位於北海道的離島風光。",
+   "description": "利尻島代代相傳的麒麟獅子舞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B0%BB%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的離島風光。"
+     "description": "利尻島代代相傳的麒麟獅子舞。"
     },
     "zh-Hans": {
-     "description": "位于北海道的离岛风光。"
+     "description": "利尻岛代代相传的麒麟狮子舞。"
     },
     "en": {
-     "description": "An island treasure in Hokkaido."
+     "description": "A kirin lion dance handed down on Rishiri Island.",
+     "name": "Rishiri Island: Kirin Lion Dance"
     },
     "ja": {
-     "description": "北海道にある島の宝。"
+     "description": "利尻島に受け継がれる麒麟獅子の舞。"
     }
    }
   },
@@ -82,22 +84,23 @@
    "address": "北海道羽幌町",
    "lat": 44.433333,
    "lng": 141.4,
-   "description": "位於北海道的離島風光。",
+   "description": "紅豆杉（Onko）原生林、綿羊牧場與海豹構成的島嶼風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%84%BC%E5%B0%BB%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的離島風光。"
+     "description": "紅豆杉（Onko）原生林、綿羊牧場與海豹構成的島嶼風景。"
     },
     "zh-Hans": {
-     "description": "位于北海道的离岛风光。"
+     "description": "红豆杉（Onko）原生林、绵羊牧场与海豹构成的岛屿风景。"
     },
     "en": {
-     "description": "An island treasure in Hokkaido."
+     "description": "An island of wild yew forest, sheep pasture and seals.",
+     "name": "Yagishiri Island: Yew Forest, Sheep and Seals"
     },
     "ja": {
-     "description": "北海道にある島の宝。"
+     "description": "イチイ（オンコ）の原生林と羊の牧場、アザラシに出会う島。"
     }
    }
   },
@@ -108,22 +111,23 @@
    "address": "宮城県石巻市",
    "lat": 38.3,
    "lng": 141.416667,
-   "description": "位於宮城縣的離島風光。",
+   "description": "「貓島」中央的貓神社，漁民奉為大漁守護神。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%BB%A3%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的離島風光。"
+     "description": "「貓島」中央的貓神社，漁民奉為大漁守護神。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的离岛风光。"
+     "description": "「猫岛」中央的猫神社，渔民奉为大渔守护神。"
     },
     "en": {
-     "description": "An island treasure in Miyagi Prefecture."
+     "description": "A shrine on Cat Island where fishermen honor a cat god for good catches.",
+     "name": "Tashirojima: Cat Shrine"
     },
     "ja": {
-     "description": "宮城県にある島の宝。"
+     "description": "「猫の島」の真ん中にある神社。漁師が大漁の守り神として祀る。"
     }
    }
   },
@@ -134,22 +138,23 @@
    "address": "宮城県東松島市",
    "lat": 38.335306,
    "lng": 141.153889,
-   "description": "位於宮城縣的離島風光。",
+   "description": "奧松島宮戶島上，孩童於小正月驅鳥祈豐收的行事。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%88%B8%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮城縣的離島風光。"
+     "description": "奧松島宮戶島上，孩童於小正月驅鳥祈豐收的行事。"
     },
     "zh-Hans": {
-     "description": "位于宫城县的离岛风光。"
+     "description": "奥松岛宫户岛上，孩童于小正月驱鸟祈丰收的行事。"
     },
     "en": {
-     "description": "An island treasure in Miyagi Prefecture."
+     "description": "A New Year bird-chasing rite kept on Miyatojima in Oku-Matsushima.",
+     "name": "Miyatojima: Enzu-no-wari"
     },
     "ja": {
-     "description": "宮城県にある島の宝。"
+     "description": "奥松島の宮戸島で小正月に行われる鳥追いの行事。"
     }
    }
   },
@@ -160,22 +165,23 @@
    "address": "山形県酒田市",
    "lat": 39.194444,
    "lng": 139.548889,
-   "description": "位於山形縣的離島風光。",
+   "description": "山形唯一有人島慶祝天保蕎麥與馬鈴薯收成的祭典。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E5%B3%B6_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的離島風光。"
+     "description": "山形唯一有人島慶祝天保蕎麥與馬鈴薯收成的祭典。"
     },
     "zh-Hans": {
-     "description": "位于山形县的离岛风光。"
+     "description": "山形唯一有人岛庆祝天保荞麦与马铃薯收成的祭典。"
     },
     "en": {
-     "description": "An island treasure in Yamagata Prefecture."
+     "description": "A harvest festival for heirloom buckwheat and potatoes on Yamagata's only inhabited island.",
+     "name": "Tobishima: Tenpo Soba Harvest Festival"
     },
     "ja": {
-     "description": "山形県にある島の宝。"
+     "description": "山形県唯一の有人島で、天保そばとごどいも（ジャガイモ）の実りを祝う。"
     }
    }
   },
@@ -186,22 +192,23 @@
    "address": "東京都新島村",
    "lat": 34.3755,
    "lng": 139.2637,
-   "description": "位於東京都的離島風光。",
+   "description": "以世界少見的「抗火石」砌成的石造建築。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的離島風光。"
+     "description": "以世界少見的「抗火石」砌成的石造建築。"
     },
     "zh-Hans": {
-     "description": "位于东京都的离岛风光。"
+     "description": "以世界少见的「抗火石」砌成的石造建筑。"
     },
     "en": {
-     "description": "An island treasure in Tokyo."
+     "description": "Buildings of koga stone, a light volcanic rock found in very few places.",
+     "name": "Niijima: Koga-stone Buildings"
     },
     "ja": {
-     "description": "東京都にある島の宝。"
+     "description": "世界でも産地の限られる抗火石（コーガ石）でつくられた建物が並ぶ。"
     }
    }
   },
@@ -212,22 +219,23 @@
    "address": "東京都神津島村",
    "lat": 34.216944,
    "lng": 139.154167,
-   "description": "位於東京都的離島風光。",
+   "description": "神津島漁村流傳的合作圍網漁法。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%B4%A5%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的離島風光。"
+     "description": "神津島漁村流傳的合作圍網漁法。"
     },
     "zh-Hans": {
-     "description": "位于东京都的离岛风光。"
+     "description": "神津岛渔村流传的合作围网渔法。"
     },
     "en": {
-     "description": "An island treasure in Tokyo."
+     "description": "A communal netting method passed down in Kozushima's fishing village.",
+     "name": "Kozushima: Tatekiri Fishing"
     },
     "ja": {
-     "description": "東京都にある島の宝。"
+     "description": "神津島の漁村に伝わる共同の追い込み漁「建切漁」。"
     }
    }
   },
@@ -238,22 +246,23 @@
    "address": "東京都三宅村",
    "lat": 34.081944,
    "lng": 139.526389,
-   "description": "位於東京都的離島風光。",
+   "description": "三宅島漁民於新年祈求航海平安與豐漁。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的離島風光。"
+     "description": "三宅島漁民於新年祈求航海平安與豐漁。"
     },
     "zh-Hans": {
-     "description": "位于东京都的离岛风光。"
+     "description": "三宅岛渔民于新年祈求航海平安与丰渔。"
     },
     "en": {
-     "description": "An island treasure in Tokyo."
+     "description": "A New Year blessing of the fishing boats on Miyakejima.",
+     "name": "Miyakejima: Funaiwai Boat Blessing"
     },
     "ja": {
-     "description": "東京都にある島の宝。"
+     "description": "正月に船を飾り、海の安全と豊漁を願う三宅島の行事。"
     }
    }
   },
@@ -264,22 +273,23 @@
    "address": "東京都八丈町",
    "lat": 33.1094,
    "lng": 139.7914,
-   "description": "位於東京都的離島風光。",
+   "description": "以島上植物染出黃、鳶、黑三色的絹織物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%88%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的離島風光。"
+     "description": "以島上植物染出黃、鳶、黑三色的絹織物。"
     },
     "zh-Hans": {
-     "description": "位于东京都的离岛风光。"
+     "description": "以岛上植物染出黄、鸢、黑三色的绢织物。"
     },
     "en": {
-     "description": "An island treasure in Tokyo."
+     "description": "Silk cloth in yellow, brown and black, dyed with the island's own plants.",
+     "name": "Hachijojima: Kihachijo Silk"
     },
     "ja": {
-     "description": "東京都にある島の宝。"
+     "description": "島の植物で黄・樺・黒に染めた糸で織る絹織物。"
     }
    }
   },
@@ -290,22 +300,23 @@
    "address": "東京都小笠原村",
    "lat": 27.066667,
    "lng": 142.208333,
-   "description": "位於東京都的離島風光。",
+   "description": "小笠原丸離開二見港時，島民以小船相送的場面。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於東京都的離島風光。"
+     "description": "小笠原丸離開二見港時，島民以小船相送的場面。"
     },
     "zh-Hans": {
-     "description": "位于东京都的离岛风光。"
+     "description": "小笠原丸离开二见港时，岛民以小船相送的场面。"
     },
     "en": {
-     "description": "An island treasure in Tokyo."
+     "description": "Islanders seeing off the ferry to Tokyo from Futami Port.",
+     "name": "Chichijima: Departure of the Ogasawara Maru"
     },
     "ja": {
-     "description": "東京都にある島の宝。"
+     "description": "二見港を出るおがさわら丸を、島の人が総出で見送る。"
     }
    }
   },
@@ -316,22 +327,23 @@
    "address": "新潟県佐渡市",
    "lat": 38.033333,
    "lng": 138.366667,
-   "description": "位於新潟縣的離島風光。",
+   "description": "為朱鷺重返野外而打造友善田地的佐渡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的離島風光。"
+     "description": "為朱鷺重返野外而打造友善田地的佐渡。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的离岛风光。"
+     "description": "为朱鹭重返野外而打造友善田地的佐渡。"
     },
     "en": {
-     "description": "An island treasure in Niigata Prefecture."
+     "description": "An island restoring its paddies so that the crested ibis can live wild again.",
+     "name": "Sado: Living with the Toki"
     },
     "ja": {
-     "description": "新潟県にある島の宝。"
+     "description": "トキが暮らせる田んぼと里山を島ぐるみで育てる取り組み。"
     }
    }
   },
@@ -342,22 +354,23 @@
    "address": "新潟県佐渡市",
    "lat": 38.124129,
    "lng": 138.273919,
-   "description": "位於新潟縣的離島風光。",
+   "description": "初夏時，黃色飛島萱草開滿大野龜巨岩山腳。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的離島風光。"
+     "description": "初夏時，黃色飛島萱草開滿大野龜巨岩山腳。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的离岛风光。"
+     "description": "初夏时，黄色飞岛萱草开满大野龟巨岩山脚。"
     },
     "en": {
-     "description": "An island treasure in Niigata Prefecture."
+     "description": "Yellow daylilies carpeting the foot of the great Onogame rock in early summer.",
+     "name": "Sado: Daylilies of Onogame"
     },
     "ja": {
-     "description": "新潟県にある島の宝。"
+     "description": "初夏、大野亀の一枚岩のふもとをトビシマカンゾウの黄色が埋める。"
     }
    }
   },
@@ -368,22 +381,23 @@
    "address": "新潟県佐渡市",
    "lat": 38.033333,
    "lng": 138.366667,
-   "description": "位於新潟縣的離島風光。",
+   "description": "佐渡相傳的鬼太鼓等神事藝能。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於新潟縣的離島風光。"
+     "description": "佐渡相傳的鬼太鼓等神事藝能。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的离岛风光。"
+     "description": "佐渡相传的鬼太鼓等神事艺能。"
     },
     "en": {
-     "description": "An island treasure in Niigata Prefecture."
+     "description": "Sado's living performing arts, including the demon drumming of onidaiko.",
+     "name": "Sado: Traditional Arts and Festivals"
     },
     "ja": {
-     "description": "新潟県にある島の宝。"
+     "description": "神事芸能の鬼太鼓など、佐渡に伝わる芸能と祭り。"
     }
    }
   },
@@ -394,22 +408,23 @@
    "address": "石川県輪島市",
    "lat": 37.851389,
    "lng": 136.918611,
-   "description": "位於石川縣的離島風光。",
+   "description": "海女之島上，指引海上方位的堆石標記遍布。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%88%B3%E5%80%89%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的離島風光。"
+     "description": "海女之島上，指引海上方位的堆石標記遍布。"
     },
     "zh-Hans": {
-     "description": "位于石川县的离岛风光。"
+     "description": "海女之岛上，指引海上方位的堆石标记遍布。"
     },
     "en": {
-     "description": "An island treasure in Ishikawa Prefecture."
+     "description": "An island of women divers, dotted with stone cairns.",
+     "name": "Hegurajima: Cairns of the Ama Divers"
     },
     "ja": {
-     "description": "石川県にある島の宝。"
+     "description": "海女が潜る沖の島。海から位置を知る目印のケルンが並ぶ。"
     }
    }
   },
@@ -420,22 +435,23 @@
    "address": "石川県七尾市",
    "lat": 37.125,
    "lng": 136.996389,
-   "description": "位於石川縣的離島風光。",
+   "description": "野生海豚定居的七尾灣，島民溫柔守護。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於石川縣的離島風光。"
+     "description": "野生海豚定居的七尾灣，島民溫柔守護。"
     },
     "zh-Hans": {
-     "description": "位于石川县的离岛风光。"
+     "description": "野生海豚定居的七尾湾，岛民温柔守护。"
     },
     "en": {
-     "description": "An island treasure in Ishikawa Prefecture."
+     "description": "Wild dolphins settled off Notojima and were welcomed by the islanders.",
+     "name": "Notojima: Dolphins and Islanders"
     },
     "ja": {
-     "description": "石川県にある島の宝。"
+     "description": "七尾湾にすみついたイルカを島の人が見守る。"
     }
    }
   },
@@ -446,22 +462,23 @@
    "address": "静岡県熱海市",
    "lat": 35.039722,
    "lng": 139.170833,
-   "description": "位於靜岡縣的離島風光。",
+   "description": "世代約41戶的小島，共同延續伊勢龍蝦網漁。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的離島風光。"
+     "description": "世代約41戶的小島，共同延續伊勢龍蝦網漁。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的离岛风光。"
+     "description": "世代约41户的小岛，共同延续伊势龙虾网渔。"
     },
     "en": {
-     "description": "An island treasure in Shizuoka Prefecture."
+     "description": "Lobster netting on an islet that has kept to about 41 households since the Edo period.",
+     "name": "Hatsushima: Lobster Nets"
     },
     "ja": {
-     "description": "静岡県にある島の宝。"
+     "description": "江戸時代から約41戸を保ってきた島に伝わるイセエビの網漁。"
     }
    }
   },
@@ -472,22 +489,23 @@
    "address": "愛知県西尾市",
    "lat": 34.729167,
    "lng": 137.041667,
-   "description": "位於愛知縣的離島風光。",
+   "description": "外牆塗黑以禦海風的民家聚落，有「三河灣黑珍珠」之稱。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的離島風光。"
+     "description": "外牆塗黑以禦海風的民家聚落，有「三河灣黑珍珠」之稱。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的离岛风光。"
+     "description": "外墙涂黑以御海风的民家聚落，有「三河湾黑珍珠」之称。"
     },
     "en": {
-     "description": "An island treasure in Aichi Prefecture."
+     "description": "A village of tar-black houses known as the Black Pearl of Mikawa Bay.",
+     "name": "Sakushima: Black Pearl of Mikawa Bay"
     },
     "ja": {
-     "description": "愛知県にある島の宝。"
+     "description": "潮風を防ぐ黒塗りの家並み。「三河湾の黒真珠」と呼ばれる。"
     }
    }
   },
@@ -498,22 +516,23 @@
    "address": "愛知県南知多町",
    "lat": 34.705,
    "lng": 137.005,
-   "description": "位於愛知縣的離島風光。",
+   "description": "日間賀島傳承的焙烙祭典。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%96%93%E8%B3%80%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的離島風光。"
+     "description": "日間賀島傳承的焙烙祭典。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的离岛风光。"
+     "description": "日间贺岛传承的焙烙祭典。"
     },
     "en": {
-     "description": "An island treasure in Aichi Prefecture."
+     "description": "A traditional festival of Himakajima.",
+     "name": "Himakajima: Horoku Festival"
     },
     "ja": {
-     "description": "愛知県にある島の宝。"
+     "description": "日間賀島に伝わる夏の祭り。"
     }
    }
   },
@@ -524,22 +543,23 @@
    "address": "愛知県南知多町",
    "lat": 34.676389,
    "lng": 137.003056,
-   "description": "位於愛知縣的離島風光。",
+   "description": "供奉伊勢神宮的乾鯛，於篠島調製並奉納。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的離島風光。"
+     "description": "供奉伊勢神宮的乾鯛，於篠島調製並奉納。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的离岛风光。"
+     "description": "供奉伊势神宫的干鲷，于筿岛调制并奉纳。"
     },
     "en": {
-     "description": "An island treasure in Aichi Prefecture."
+     "description": "Dried sea bream prepared on the island as offerings for Ise Shrine.",
+     "name": "Shinojima: Sacred Sea Bream for Ise"
     },
     "ja": {
-     "description": "愛知県にある島の宝。"
+     "description": "伊勢神宮に供える干鯛を島でつくり、奉納する。"
     }
    }
   },
@@ -550,22 +570,23 @@
    "address": "三重県鳥羽市",
    "lat": 34.520278,
    "lng": 136.877611,
-   "description": "位於三重縣的離島風光。",
+   "description": "漁民爭取神聖墨炭，在家門畫上「八」字避邪的祭典。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%94%E5%BF%97%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的離島風光。"
+     "description": "漁民爭取神聖墨炭，在家門畫上「八」字避邪的祭典。"
     },
     "zh-Hans": {
-     "description": "位于三重县的离岛风光。"
+     "description": "渔民争取神圣墨炭，在家门画上「八」字避邪的祭典。"
     },
     "en": {
-     "description": "An island treasure in Mie Prefecture."
+     "description": "A festival whose sacred charcoal marks every door and boat with a protective sign.",
+     "name": "Toshijima: Hachiman Shrine Festival"
     },
     "ja": {
-     "description": "三重県にある島の宝。"
+     "description": "八幡神社の炭で家の戸に「㊇」の印を書き、魔除けとする祭り。"
     }
    }
   },
@@ -576,22 +597,23 @@
    "address": "三重県鳥羽市",
    "lat": 34.5025,
    "lng": 136.906389,
-   "description": "位於三重縣的離島風光。",
+   "description": "海女競採一對鮑魚獻神，祈求平安豐收。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%8D%E3%82%93%E3%81%94%E7%A5%AD%E3%82%8A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的離島風光。"
+     "description": "海女競採一對鮑魚獻神，祈求平安豐收。"
     },
     "zh-Hans": {
-     "description": "位于三重县的离岛风光。"
+     "description": "海女竞采一对鲍鱼献神，祈求平安丰收。"
     },
     "en": {
-     "description": "An island treasure in Mie Prefecture."
+     "description": "Women divers race to offer the first pair of abalone to the gods.",
+     "name": "Sugashima: Shirongo Festival"
     },
     "ja": {
-     "description": "三重県にある島の宝。"
+     "description": "海女が雌雄のアワビを競って採り、神前に供える祭り。"
     }
    }
   },
@@ -602,22 +624,23 @@
    "address": "兵庫県南あわじ市",
    "lat": 34.1681,
    "lng": 134.8258,
-   "description": "位於兵庫縣的離島風光。",
+   "description": "壇尻山車由漁港衝入海中的春祭。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的離島風光。"
+     "description": "壇尻山車由漁港衝入海中的春祭。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的离岛风光。"
+     "description": "坛尻山车由渔港冲入海中的春祭。"
     },
     "en": {
-     "description": "An island treasure in Hyogo Prefecture."
+     "description": "A spring festival whose float charges straight into the sea.",
+     "name": "Nushima: Danjiri Festival"
     },
     "ja": {
-     "description": "兵庫県にある島の宝。"
+     "description": "沼島八幡神社の春祭り。だんじりが海へ突っ込む。"
     }
    }
   },
@@ -628,22 +651,23 @@
    "address": "兵庫県姫路市",
    "lat": 34.671667,
    "lng": 134.528333,
-   "description": "位於兵庫縣的離島風光。",
+   "description": "家島神社夏季的天神祭。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%B6%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的離島風光。"
+     "description": "家島神社夏季的天神祭。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的离岛风光。"
+     "description": "家岛神社夏季的天神祭。"
     },
     "en": {
-     "description": "An island treasure in Hyogo Prefecture."
+     "description": "The summer festival of Ieshima Shrine.",
+     "name": "Ieshima: Tenjin Festival"
     },
     "ja": {
-     "description": "兵庫県にある島の宝。"
+     "description": "家島神社の夏の祭り。"
     }
    }
   },
@@ -654,22 +678,23 @@
    "address": "島根県隠岐の島町",
    "lat": 36.25,
    "lng": 133.266667,
-   "description": "位於島根縣的離島風光。",
+   "description": "都萬海岸並排的木造船屋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%BE%8C",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的離島風光。"
+     "description": "都萬海岸並排的木造船屋。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的离岛风光。"
+     "description": "都万海岸并排的木造船屋。"
     },
     "en": {
-     "description": "An island treasure in Shimane Prefecture."
+     "description": "A row of wooden boathouses on the shore of Dogo.",
+     "name": "Oki Dogo: Boathouses"
     },
     "ja": {
-     "description": "島根県にある島の宝。"
+     "description": "隠岐・島後の海辺に並ぶ木の舟小屋。"
     }
    }
   },
@@ -680,22 +705,23 @@
    "address": "島根県隠岐の島町",
    "lat": 36.25,
    "lng": 133.266667,
-   "description": "位於島根縣的離島風光。",
+   "description": "相傳為慰藉後鳥羽上皇而始，約800年歷史的鬥牛。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%BE%8C",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的離島風光。"
+     "description": "相傳為慰藉後鳥羽上皇而始，約800年歷史的鬥牛。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的离岛风光。"
+     "description": "相传为慰藉后鸟羽上皇而始，约800年历史的斗牛。"
     },
     "en": {
-     "description": "An island treasure in Shimane Prefecture."
+     "description": "Bull sumo said to have begun 800 years ago to console an exiled emperor.",
+     "name": "Oki Dogo: Ushitsuki Bull Sumo"
     },
     "ja": {
-     "description": "島根県にある島の宝。"
+     "description": "後鳥羽上皇を慰めるために始まったと伝わる、約800年続く闘牛。"
     }
    }
   },
@@ -706,22 +732,23 @@
    "address": "島根県西ノ島町",
    "lat": 36.1,
    "lng": 132.983333,
-   "description": "位於島根縣的離島風光。",
+   "description": "海崖與牛馬放牧共存的「牧畑」遺風。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%83%8E%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的離島風光。"
+     "description": "海崖與牛馬放牧共存的「牧畑」遺風。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的离岛风光。"
+     "description": "海崖与牛马放牧共存的「牧畑」遗风。"
     },
     "en": {
-     "description": "An island treasure in Shimane Prefecture."
+     "description": "Cattle and horses grazing above sea cliffs on Nishinoshima.",
+     "name": "Nishinoshima: Makihata Pastures"
     },
     "ja": {
-     "description": "島根県にある島の宝。"
+     "description": "断崖の海と、牛馬の放牧がつくる風景。"
     }
    }
   },
@@ -732,22 +759,23 @@
    "address": "島根県知夫村",
    "lat": 36.020722,
    "lng": 133.014667,
-   "description": "位於島根縣的離島風光。",
+   "description": "標高325公尺的最高峰，仍留輪轉放牧耕作遺跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%83%8F%E3%82%B2%E5%B1%B1",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於島根縣的離島風光。"
+     "description": "標高325公尺的最高峰，仍留輪轉放牧耕作遺跡。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的离岛风光。"
+     "description": "标高325公尺的最高峰，仍留轮转放牧耕作遗迹。"
     },
     "en": {
-     "description": "An island treasure in Shimane Prefecture."
+     "description": "Chiburi's highest hill, marked by the walls of an old rotating field system.",
+     "name": "Chiburijima: Mt. Akahage"
     },
     "ja": {
-     "description": "島根県にある島の宝。"
+     "description": "標高325mの島の最高峰。輪転式牧畑の名残の石垣が残る。"
     }
    }
   },
@@ -758,22 +786,23 @@
    "address": "岡山県備前市",
    "lat": 34.682694,
    "lng": 134.296611,
-   "description": "位於岡山縣的離島風光。",
+   "description": "元祿年間岡山藩所築的石積防波堤，今仍保存。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A4%9A%E5%BA%9C%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的離島風光。"
+     "description": "元祿年間岡山藩所築的石積防波堤，今仍保存。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的离岛风光。"
+     "description": "元禄年间冈山藩所筑的石积防波堤，今仍保存。"
     },
     "en": {
-     "description": "An island treasure in Okayama Prefecture."
+     "description": "A stone breakwater of the Genroku era, still standing.",
+     "name": "Otabujima: Genroku Breakwater"
     },
     "ja": {
-     "description": "岡山県にある島の宝。"
+     "description": "元禄時代に岡山藩が築いたと伝わる石積みの波止。"
     }
    }
   },
@@ -784,22 +813,23 @@
    "address": "岡山県瀬戸内市",
    "lat": 34.608333,
    "lng": 134.181389,
-   "description": "位於岡山縣的離島風光。",
+   "description": "培育海中生物的鰻草海中森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B3%B6_%28%E5%B2%A1%E5%B1%B1%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的離島風光。"
+     "description": "培育海中生物的鰻草海中森林。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的离岛风光。"
+     "description": "培育海中生物的鳗草海中森林。"
     },
     "en": {
-     "description": "An island treasure in Okayama Prefecture."
+     "description": "Undersea eelgrass meadows that nurse the life of the bay.",
+     "name": "Maejima: Eelgrass Forest"
     },
     "ja": {
-     "description": "岡山県にある島の宝。"
+     "description": "海の生きものを育むアマモの藻場。"
     }
    }
   },
@@ -810,22 +840,23 @@
    "address": "岡山県岡山市東区",
    "lat": 34.563611,
    "lng": 134.101667,
-   "description": "位於岡山縣的離島風光。",
+   "description": "將煉銅廠遺構活化為美術館的藝術之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的離島風光。"
+     "description": "將煉銅廠遺構活化為美術館的藝術之島。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的离岛风光。"
+     "description": "将炼铜厂遗构活化为美术馆的艺术之岛。"
     },
     "en": {
-     "description": "An island treasure in Okayama Prefecture."
+     "description": "An art island built around the ruins of a copper refinery.",
+     "name": "Inujima: Island of Industrial Heritage and Art"
     },
     "ja": {
-     "description": "岡山県にある島の宝。"
+     "description": "銅の精錬所跡を生かした美術館のある島。"
     }
    }
   },
@@ -836,22 +867,23 @@
    "address": "岡山県笠岡市",
    "lat": 34.402778,
    "lng": 133.521667,
-   "description": "位於岡山縣的離島風光。",
+   "description": "相傳為悼念源平合戰亡者而起的盆舞，國重要無形民俗文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的離島風光。"
+     "description": "相傳為悼念源平合戰亡者而起的盆舞，國重要無形民俗文化財。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的离岛风光。"
+     "description": "相传为悼念源平合战亡者而起的盆舞，国重要无形民俗文化财。"
     },
     "en": {
-     "description": "An island treasure in Okayama Prefecture."
+     "description": "A Bon dance said to mourn the dead of the Genpei War.",
+     "name": "Shiraishijima: Shiraishi Odori"
     },
     "ja": {
-     "description": "岡山県にある島の宝。"
+     "description": "源平合戦の死者を弔って始まったと伝わる盆踊り。国の重要無形民俗文化財。"
     }
    }
   },
@@ -862,22 +894,23 @@
    "address": "岡山県笠岡市",
    "lat": 34.353889,
    "lng": 133.577778,
-   "description": "位於岡山縣的離島風光。",
+   "description": "抬著神轎奔跑於聚落間的真鍋島祭典。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%8D%8B%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的離島風光。"
+     "description": "抬著神轎奔跑於聚落間的真鍋島祭典。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的离岛风光。"
+     "description": "抬著神轿奔跑于聚落间的真锅岛祭典。"
     },
     "en": {
-     "description": "An island treasure in Okayama Prefecture."
+     "description": "A festival in which portable shrines are carried at a run.",
+     "name": "Manabeshima: Running Mikoshi"
     },
     "ja": {
-     "description": "岡山県にある島の宝。"
+     "description": "神輿をかついで島を駆ける真鍋島の祭り。"
     }
    }
   },
@@ -888,22 +921,23 @@
    "address": "広島県大崎上島町",
    "lat": 34.245278,
    "lng": 132.894722,
-   "description": "位於廣島縣的離島風光。",
+   "description": "模擬水軍小早船的划槳競渡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E4%B8%8A%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於廣島縣的離島風光。"
+     "description": "模擬水軍小早船的划槳競渡。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的离岛风光。"
+     "description": "模拟水军小早船的划桨竞渡。"
     },
     "en": {
-     "description": "An island treasure in Hiroshima Prefecture."
+     "description": "Races of hand-paddled boats in the tradition of the inland-sea navy.",
+     "name": "Osaki-Kamijima: Kaidenma Boat Race"
     },
     "ja": {
-     "description": "広島県にある島の宝。"
+     "description": "水軍の伝統を伝える、手漕ぎの櫂伝馬の競漕。"
     }
    }
   },
@@ -914,22 +948,23 @@
    "address": "山口県周防大島町",
    "lat": 33.916667,
    "lng": 132.266667,
-   "description": "位於山口縣的離島風光。",
+   "description": "久賀地區邊拉山車邊擊鼓的傳統。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%BB%A3%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的離島風光。"
+     "description": "久賀地區邊拉山車邊擊鼓的傳統。"
     },
     "zh-Hans": {
-     "description": "位于山口县的离岛风光。"
+     "description": "久贺地区边拉山车边击鼓的传统。"
     },
     "en": {
-     "description": "An island treasure in Yamaguchi Prefecture."
+     "description": "Drums beaten on a float as it is hauled through Kuka.",
+     "name": "Suo-Oshima: Kuka Hikiyama Drums"
     },
     "ja": {
-     "description": "山口県にある島の宝。"
+     "description": "久賀地区に伝わる、山車を引きながら打つ太鼓。"
     }
    }
   },
@@ -940,22 +975,23 @@
    "address": "山口県上関町",
    "lat": 33.784083,
    "lng": 131.990611,
-   "description": "位於山口縣的離島風光。",
+   "description": "以巨石堆砌石牆而成的梯田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9D%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的離島風光。"
+     "description": "以巨石堆砌石牆而成的梯田。"
     },
     "zh-Hans": {
-     "description": "位于山口县的离岛风光。"
+     "description": "以巨石堆砌石墙而成的梯田。"
     },
     "en": {
-     "description": "An island treasure in Yamaguchi Prefecture."
+     "description": "Rice terraces held up by towering stone walls.",
+     "name": "Iwaishima: Stone Terraces"
     },
     "ja": {
-     "description": "山口県にある島の宝。"
+     "description": "大きな石を積み上げた石垣の棚田。"
     }
    }
   },
@@ -966,22 +1002,23 @@
    "address": "山口県光市",
    "lat": 33.858333,
    "lng": 132.016667,
-   "description": "位於山口縣的離島風光。",
+   "description": "島民出資出力所築的石造防波堤。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E5%B3%B6_%28%E5%B1%B1%E5%8F%A3%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的離島風光。"
+     "description": "島民出資出力所築的石造防波堤。"
     },
     "zh-Hans": {
-     "description": "位于山口县的离岛风光。"
+     "description": "岛民出资出力所筑的石造防波堤。"
     },
     "en": {
-     "description": "An island treasure in Yamaguchi Prefecture."
+     "description": "Stone breakwaters that the islanders paid for and built themselves.",
+     "name": "Ushima: Fujita and Nishizaki Breakwaters"
     },
     "ja": {
-     "description": "山口県にある島の宝。"
+     "description": "島の人が家族総出で築いた石積みの波止。"
     }
    }
   },
@@ -992,22 +1029,23 @@
    "address": "山口県周南市",
    "lat": 33.978278,
    "lng": 131.763222,
-   "description": "位於山口縣的離島風光。",
+   "description": "神轎渡海、祈求平安豐漁的貴船神社夏祭。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B2%AD%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的離島風光。"
+     "description": "神轎渡海、祈求平安豐漁的貴船神社夏祭。"
     },
     "zh-Hans": {
-     "description": "位于山口县的离岛风光。"
+     "description": "神轿渡海、祈求平安丰渔的贵船神社夏祭。"
     },
     "en": {
-     "description": "An island treasure in Yamaguchi Prefecture."
+     "description": "A summer festival in which the portable shrine is carried through the sea.",
+     "name": "Sukumojima: Kifune Festival"
     },
     "ja": {
-     "description": "山口県にある島の宝。"
+     "description": "神輿が海を渡る、貴船神社の夏祭り。"
     }
    }
   },
@@ -1018,22 +1056,23 @@
    "address": "山口県下関市",
    "lat": 34.10375,
    "lng": 130.786806,
-   "description": "位於山口縣的離島風光。",
+   "description": "每逢辰年與戌年舉行的祭山神事，守護神聖森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%93%8B%E4%BA%95%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的離島風光。"
+     "description": "每逢辰年與戌年舉行的祭山神事，守護神聖森林。"
     },
     "zh-Hans": {
-     "description": "位于山口县的离岛风光。"
+     "description": "每逢辰年与戌年举行的祭山神事，守护神圣森林。"
     },
     "en": {
-     "description": "An island treasure in Yamaguchi Prefecture."
+     "description": "Rites held in sacred groves in the years of the Dragon and the Dog.",
+     "name": "Futaoijima: Yama-no-Kami Rite"
     },
     "ja": {
-     "description": "山口県にある島の宝。"
+     "description": "辰年と戌年に「山」と呼ばれる森で行われる神事。"
     }
    }
   },
@@ -1044,22 +1083,23 @@
    "address": "山口県萩市",
    "lat": 34.775,
    "lng": 131.141667,
-   "description": "位於山口縣的離島風光。",
+   "description": "畫上鬼面、祝孩子成長的見島大風箏。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的離島風光。"
+     "description": "畫上鬼面、祝孩子成長的見島大風箏。"
     },
     "zh-Hans": {
-     "description": "位于山口县的离岛风光。"
+     "description": "画上鬼面、祝孩子成长的见岛大风筝。"
     },
     "en": {
-     "description": "An island treasure in Yamaguchi Prefecture."
+     "description": "The traditional kite of Mishima, painted with a demon's face.",
+     "name": "Mishima: Oni-yozu Kites"
     },
     "ja": {
-     "description": "山口県にある島の宝。"
+     "description": "鬼の顔を描いた見島の伝統の凧。"
     }
    }
   },
@@ -1070,22 +1110,23 @@
    "address": "徳島県鳴門市",
    "lat": 34.235833,
    "lng": 134.602778,
-   "description": "位於德島縣的離島風光。",
+   "description": "橫越小鳴門海峽、島民日常搭乘的渡船。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於德島縣的離島風光。"
+     "description": "橫越小鳴門海峽、島民日常搭乘的渡船。"
     },
     "zh-Hans": {
-     "description": "位于德岛县的离岛风光。"
+     "description": "横越小鸣门海峡、岛民日常搭乘的渡船。"
     },
     "en": {
-     "description": "An island treasure in Tokushima Prefecture."
+     "description": "Little ferries that carry daily life across the Ko-Naruto Strait.",
+     "name": "Naruto: Ferries of Oge and Shimada Islands"
     },
     "ja": {
-     "description": "徳島県にある島の宝。"
+     "description": "小鳴門海峡を渡る、暮らしの足の渡し船。"
     }
    }
   },
@@ -1096,22 +1137,23 @@
    "address": "香川県小豆島町",
    "lat": 34.5136,
    "lng": 134.2856,
-   "description": "位於香川縣的離島風光。",
+   "description": "中山千枚田旁的茅草舞臺，至今仍上演農村歌舞伎。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的離島風光。"
+     "description": "中山千枚田旁的茅草舞臺，至今仍上演農村歌舞伎。"
     },
     "zh-Hans": {
-     "description": "位于香川县的离岛风光。"
+     "description": "中山千枚田旁的茅草舞台，至今仍上演农村歌舞伎。"
     },
     "en": {
-     "description": "An island treasure in Kagawa Prefecture."
+     "description": "Village kabuki still performed beside the thousand terraces of Nakayama.",
+     "name": "Shodoshima: Farm Kabuki and Rice Terraces"
     },
     "ja": {
-     "description": "香川県にある島の宝。"
+     "description": "中山の千枚田のそばの舞台で、今も農村歌舞伎が演じられる。"
     }
    }
   },
@@ -1122,22 +1164,23 @@
    "address": "香川県小豆島町",
    "lat": 34.5136,
    "lng": 134.2856,
-   "description": "位於香川縣的離島風光。",
+   "description": "黑色醬油倉連綿、飄散醬香的街區。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的離島風光。"
+     "description": "黑色醬油倉連綿、飄散醬香的街區。"
     },
     "zh-Hans": {
-     "description": "位于香川县的离岛风光。"
+     "description": "黑色酱油仓连绵、飘散酱香的街区。"
     },
     "en": {
-     "description": "An island treasure in Kagawa Prefecture."
+     "description": "Streets of dark soy-sauce storehouses scented with moromi.",
+     "name": "Shodoshima: Hishio-no-Sato Soy Sauce Village"
     },
     "ja": {
-     "description": "香川県にある島の宝。"
+     "description": "黒い蔵が並び、もろみの香りがただよう醤油の町。"
     }
    }
   },
@@ -1148,22 +1191,23 @@
    "address": "香川県土庄町",
    "lat": 34.483333,
    "lng": 134.066667,
-   "description": "位於香川縣的離島風光。",
+   "description": "傳為弘法大師掘出的湧泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B3%B6_%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的離島風光。"
+     "description": "傳為弘法大師掘出的湧泉。"
     },
     "zh-Hans": {
-     "description": "位于香川县的离岛风光。"
+     "description": "传为弘法大师掘出的涌泉。"
     },
     "en": {
-     "description": "An island treasure in Kagawa Prefecture."
+     "description": "A spring linked in legend to Kobo Daishi.",
+     "name": "Teshima: Karato Spring"
     },
     "ja": {
-     "description": "香川県にある島の宝。"
+     "description": "弘法大師ゆかりと伝わる湧き水。"
     }
    }
   },
@@ -1174,22 +1218,23 @@
    "address": "香川県高松市",
    "lat": 34.395278,
    "lng": 134.05,
-   "description": "位於香川縣的離島風光。",
+   "description": "抵擋冬季強風、高至屋簷的石牆。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E6%9C%A8%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的離島風光。"
+     "description": "抵擋冬季強風、高至屋簷的石牆。"
     },
     "zh-Hans": {
-     "description": "位于香川县的离岛风光。"
+     "description": "抵挡冬季强风、高至屋簷的石墙。"
     },
     "en": {
-     "description": "An island treasure in Kagawa Prefecture."
+     "description": "High stone walls that shield the houses from the winter wind.",
+     "name": "Megijima: Ote Stone Walls"
     },
     "ja": {
-     "description": "香川県にある島の宝。"
+     "description": "冬の強い季節風から家を守る高い石垣。"
     }
    }
   },
@@ -1200,22 +1245,23 @@
    "address": "香川県丸亀市",
    "lat": 34.386667,
    "lng": 133.771944,
-   "description": "位於香川縣的離島風光。",
+   "description": "塩飽水軍根據地留下的狹路古街。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B3%B6_%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的離島風光。"
+     "description": "塩飽水軍根據地留下的狹路古街。"
     },
     "zh-Hans": {
-     "description": "位于香川县的离岛风光。"
+     "description": "塩饱水军根据地留下的狭路古街。"
     },
     "en": {
-     "description": "An island treasure in Kagawa Prefecture."
+     "description": "Narrow lanes of the old base of the Shiwaku sailors.",
+     "name": "Honjima: Kasashima Townscape"
     },
     "ja": {
-     "description": "香川県にある島の宝。"
+     "description": "塩飽水軍の本拠だった、細い路地の入り組む町並み。"
     }
    }
   },
@@ -1226,22 +1272,23 @@
    "address": "香川県観音寺市",
    "lat": 34.129444,
    "lng": 133.533889,
-   "description": "位於香川縣的離島風光。",
+   "description": "「伊吹小魚乾」產地，自捕撈至煮曬皆在島上完成。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%90%B9%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的離島風光。"
+     "description": "「伊吹小魚乾」產地，自捕撈至煮曬皆在島上完成。"
     },
     "zh-Hans": {
-     "description": "位于香川县的离岛风光。"
+     "description": "「伊吹小鱼干」产地，自捕捞至煮晒皆在岛上完成。"
     },
     "en": {
-     "description": "An island treasure in Kagawa Prefecture."
+     "description": "The island of Ibuki iriko, premium dried anchovies.",
+     "name": "Ibukijima: Iriko Making"
     },
     "ja": {
-     "description": "香川県にある島の宝。"
+     "description": "カタクチイワシの煮干し「伊吹いりこ」の島。"
     }
    }
   },
@@ -1252,22 +1299,23 @@
    "address": "愛媛県上島町",
    "lat": 34.260611,
    "lng": 133.149472,
-   "description": "位於愛媛縣的離島風光。",
+   "description": "種植鰻草、復育海洋的岩城島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9F%8E%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的離島風光。"
+     "description": "種植鰻草、復育海洋的岩城島。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的离岛风光。"
+     "description": "种植鳗草、复育海洋的岩城岛。"
     },
     "en": {
-     "description": "An island treasure in Ehime Prefecture."
+     "description": "Islanders replanting eelgrass to bring their sea back to life.",
+     "name": "Iwagijima: Sea of Eelgrass"
     },
     "ja": {
-     "description": "愛媛県にある島の宝。"
+     "description": "アマモを植えて豊かな海を取り戻す活動が続く島。"
     }
    }
   },
@@ -1278,22 +1326,23 @@
    "address": "愛媛県新居浜市",
    "lat": 33.999391,
    "lng": 133.358136,
-   "description": "位於愛媛縣的離島風光。",
+   "description": "新居大島秋祭前夜的夜宮。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%85%E5%A4%A7%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的離島風光。"
+     "description": "新居大島秋祭前夜的夜宮。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的离岛风光。"
+     "description": "新居大岛秋祭前夜的夜宫。"
     },
     "en": {
-     "description": "An island treasure in Ehime Prefecture."
+     "description": "The eve of the autumn festival on Niihama's Oshima.",
+     "name": "Niihama Oshima: Yomiya Autumn Festival"
     },
     "ja": {
-     "description": "愛媛県にある島の宝。"
+     "description": "新居大島の秋祭りの宵の行事。"
     }
    }
   },
@@ -1304,22 +1353,23 @@
    "address": "愛媛県今治市",
    "lat": 34.126111,
    "lng": 132.979722,
-   "description": "位於愛媛縣的離島風光。",
+   "description": "為防俄艦而於明治時代築成的磚造要塞遺跡。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B3%B6_%28%E6%84%9B%E5%AA%9B%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的離島風光。"
+     "description": "為防俄艦而於明治時代築成的磚造要塞遺跡。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的离岛风光。"
+     "description": "为防俄舰而于明治时代筑成的砖造要塞遗迹。"
     },
     "en": {
-     "description": "An island treasure in Ehime Prefecture."
+     "description": "Ruins of a Meiji-era fortress built against the Russian navy.",
+     "name": "Oshima (Imabari): Geiyo Fortress"
     },
     "ja": {
-     "description": "愛媛県にある島の宝。"
+     "description": "明治時代、日露の緊張のなかで築かれた要塞の跡。"
     }
    }
   },
@@ -1330,22 +1380,23 @@
    "address": "愛媛県松山市",
    "lat": 33.9,
    "lng": 132.669444,
-   "description": "位於愛媛縣的離島風光。",
+   "description": "在船上起舞的島民祭典，縣無形民俗文化財。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%88%88%E5%B1%85%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的離島風光。"
+     "description": "在船上起舞的島民祭典，縣無形民俗文化財。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的离岛风光。"
+     "description": "在船上起舞的岛民祭典，县无形民俗文化财。"
     },
     "en": {
-     "description": "An island treasure in Ehime Prefecture."
+     "description": "A folk dance performed aboard boats.",
+     "name": "Gogoshima: Funa-odori Boat Dance"
     },
     "ja": {
-     "description": "愛媛県にある島の宝。"
+     "description": "船の上で演じられる踊り。県の無形民俗文化財。"
     }
    }
   },
@@ -1356,22 +1407,23 @@
    "address": "愛媛県松山市",
    "lat": 33.973333,
    "lng": 132.613333,
-   "description": "位於愛媛縣的離島風光。",
+   "description": "忽那諸島最大、以柑橘聞名的島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6_%28%E6%84%9B%E5%AA%9B%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的離島風光。"
+     "description": "忽那諸島最大、以柑橘聞名的島。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的离岛风光。"
+     "description": "忽那诸岛最大、以柑橘闻名的岛。"
     },
     "en": {
-     "description": "An island treasure in Ehime Prefecture."
+     "description": "The largest of the Kutsuna Islands, covered in mandarin groves.",
+     "name": "Nakajima: Mandarin Paradise"
     },
     "ja": {
-     "description": "愛媛県にある島の宝。"
+     "description": "忽那諸島でもっとも大きい、ミカンの島。"
     }
    }
   },
@@ -1382,22 +1434,23 @@
    "address": "愛媛県宇和島市",
    "lat": 33.230556,
    "lng": 132.520833,
-   "description": "位於愛媛縣的離島風光。",
+   "description": "孩童扮演宇和島名物「牛鬼」遊行的祭典。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的離島風光。"
+     "description": "孩童扮演宇和島名物「牛鬼」遊行的祭典。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的离岛风光。"
+     "description": "孩童扮演宇和岛名物「牛鬼」游行的祭典。"
     },
     "en": {
-     "description": "An island treasure in Ehime Prefecture."
+     "description": "Children parade the ushi-oni, Uwajima's ox-demon.",
+     "name": "Kushima: Children's Ushi-oni"
     },
     "ja": {
-     "description": "愛媛県にある島の宝。"
+     "description": "子どもたちが宇和島名物の牛鬼を練り歩かせる。"
     }
    }
   },
@@ -1408,22 +1461,23 @@
    "address": "高知県宿毛市",
    "lat": 32.801944,
    "lng": 132.49,
-   "description": "位於高知縣的離島風光。",
+   "description": "沿陡坡以石牆石階築成的海島聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B5%9C%E6%9D%A5%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的離島風光。"
+     "description": "沿陡坡以石牆石階築成的海島聚落。"
     },
     "zh-Hans": {
-     "description": "位于高知县的离岛风光。"
+     "description": "沿陡坡以石墙石阶筑成的海岛聚落。"
     },
     "en": {
-     "description": "An island treasure in Kochi Prefecture."
+     "description": "Villages of stone walls and stairways on steep island slopes.",
+     "name": "Okinoshima and Ugurushima: Stone-Step Villages"
     },
     "ja": {
-     "description": "高知県にある島の宝。"
+     "description": "急な斜面に石垣と石段を積んだ島の集落。"
     }
    }
   },
@@ -1434,22 +1488,23 @@
    "address": "福岡県宗像市",
    "lat": 33.90222,
    "lng": 130.42414,
-   "description": "位於福岡縣的離島風光。",
+   "description": "宗像大社的海上神幸，數以百計漁船隨行。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B6_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的離島風光。"
+     "description": "宗像大社的海上神幸，數以百計漁船隨行。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的离岛风光。"
+     "description": "宗像大社的海上神幸，数以百计渔船随行。"
     },
     "en": {
-     "description": "An island treasure in Fukuoka Prefecture."
+     "description": "A grand sea procession of fishing boats for Munakata Taisha.",
+     "name": "Munakata Oshima: Miare Festival"
     },
     "ja": {
-     "description": "福岡県にある島の宝。"
+     "description": "宗像大社の神輿を乗せた船を大船団が囲む海上神幸。"
     }
    }
   },
@@ -1460,22 +1515,23 @@
    "address": "福岡県宗像市",
    "lat": 34.244282,
    "lng": 130.105761,
-   "description": "位於福岡縣的離島風光。",
+   "description": "玄界灘中的「神宿之島」，世界遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E3%83%8E%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福岡縣的離島風光。"
+     "description": "玄界灘中的「神宿之島」，世界遺產。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的离岛风光。"
+     "description": "玄界滩中的「神宿之岛」，世界遗产。"
     },
     "en": {
-     "description": "An island treasure in Fukuoka Prefecture."
+     "description": "The World Heritage sacred island far out in the Genkai Sea.",
+     "name": "Okinoshima: Island of the Gods"
     },
     "ja": {
-     "description": "福岡県にある島の宝。"
+     "description": "玄界灘に浮かぶ「神宿る島」。世界遺産。"
     }
    }
   },
@@ -1486,22 +1542,23 @@
    "address": "佐賀県唐津市",
    "lat": 33.476944,
    "lng": 129.99,
-   "description": "位於佐賀縣的離島風光。",
+   "description": "以祈求中獎的寶當神社聞名之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B3%B6_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的離島風光。"
+     "description": "以祈求中獎的寶當神社聞名之島。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的离岛风光。"
+     "description": "以祈求中奖的宝当神社闻名之岛。"
     },
     "en": {
-     "description": "An island treasure in Saga Prefecture."
+     "description": "Lottery hopefuls ferry over to pray at Hoto Shrine.",
+     "name": "Takashima (Karatsu): Hoto Shrine"
     },
     "ja": {
-     "description": "佐賀県にある島の宝。"
+     "description": "宝くじの当選を願う人が渡る宝当神社の島。"
     }
    }
   },
@@ -1512,22 +1569,23 @@
    "address": "佐賀県唐津市",
    "lat": 33.600833,
    "lng": 129.856111,
-   "description": "位於佐賀縣的離島風光。",
+   "description": "《日本書紀》所載百濟武寧王誕生傳說之島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%94%90%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的離島風光。"
+     "description": "《日本書紀》所載百濟武寧王誕生傳說之島。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的离岛风光。"
+     "description": "《日本书纪》所载百济武宁王诞生传说之岛。"
     },
     "en": {
-     "description": "An island treasure in Saga Prefecture."
+     "description": "The island where, by legend, King Muryeong of Baekje was born.",
+     "name": "Kakarashima: Birthplace Legend of King Muryeong"
     },
     "ja": {
-     "description": "佐賀県にある島の宝。"
+     "description": "『日本書紀』に伝わる、百済の武寧王が生まれた島。"
     }
    }
   },
@@ -1538,22 +1596,23 @@
    "address": "佐賀県唐津市",
    "lat": 33.587778,
    "lng": 129.842778,
-   "description": "位於佐賀縣的離島風光。",
+   "description": "男性徒手潛水採海膽與鮑魚的小島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於佐賀縣的離島風光。"
+     "description": "男性徒手潛水採海膽與鮑魚的小島。"
     },
     "zh-Hans": {
-     "description": "位于佐贺县的离岛风光。"
+     "description": "男性徒手潜水采海胆与鲍鱼的小岛。"
     },
     "en": {
-     "description": "An island treasure in Saga Prefecture."
+     "description": "A small island supported by men who free-dive for urchin and abalone.",
+     "name": "Matsushima (Karatsu): Male Divers"
     },
     "ja": {
-     "description": "佐賀県にある島の宝。"
+     "description": "男たちが素潜りでウニやアワビを採る島。"
     }
    }
   },
@@ -1564,22 +1623,23 @@
    "address": "長崎県対馬市",
    "lat": 34.416667,
    "lng": 129.333333,
-   "description": "位於長崎縣的離島風光。",
+   "description": "以圓木製蜂箱「蜂洞」飼養日本蜜蜂。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E9%A6%AC",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "以圓木製蜂箱「蜂洞」飼養日本蜜蜂。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "以圆木制蜂箱「蜂洞」饲养日本蜜蜂。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Native honeybees kept in hives hollowed from logs.",
+     "name": "Tsushima: Hachido Honey Hives"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "丸太をくり抜いた巣箱「蜂洞」でニホンミツバチを飼う。"
     }
    }
   },
@@ -1590,22 +1650,23 @@
    "address": "長崎県対馬市",
    "lat": 34.65367,
    "lng": 129.46197,
-   "description": "位於長崎縣的離島風光。",
+   "description": "鰐浦地區初夏白花滿山，映亮海面，故稱「照海」。",
    "source_url": "https://j100s.com/shimanotakara.html",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "鰐浦地區初夏白花滿山，映亮海面，故稱「照海」。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "鳄浦地区初夏白花满山，映亮海面，故称「照海」。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Fringe trees whose white blossom is said to light up the sea at Waniura.",
+     "name": "Tsushima: Hitotsubatago of Waniura"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "鰐浦の山を白く染め、海を照らすことから「海照らし」と呼ばれる花。"
     }
    }
   },
@@ -1616,22 +1677,23 @@
    "address": "長崎県平戸市",
    "lat": 33.479556,
    "lng": 129.554667,
-   "description": "位於長崎縣的離島風光。",
+   "description": "的山大島面海的石砌梯田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9A%84%E5%B1%B1%E5%A4%A7%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "的山大島面海的石砌梯田。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "的山大岛面海的石砌梯田。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Terraces stepping down towards the sea on Azuchi-Oshima.",
+     "name": "Azuchi-Oshima: Onezaka Rice Terraces"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "的山大島の、海へ下る棚田。"
     }
    }
   },
@@ -1642,22 +1704,23 @@
    "address": "長崎県小値賀町",
    "lat": 33.20075,
    "lng": 129.054333,
-   "description": "位於長崎縣的離島風光。",
+   "description": "住宿民家的旅人與島上「媽媽」道別的情景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%A4%E8%B3%80%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "住宿民家的旅人與島上「媽媽」道別的情景。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "住宿民家的旅人与岛上「妈妈」道别的情景。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Visitors saying farewell to the island mothers who hosted them.",
+     "name": "Ojikajima: Farewell to the Island Mothers"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "民泊で世話になった島のお母さんとの、港での別れ。"
     }
    }
   },
@@ -1668,22 +1731,23 @@
    "address": "長崎県佐世保市",
    "lat": 33.269694,
    "lng": 129.112694,
-   "description": "位於長崎縣的離島風光。",
+   "description": "五島列島最北之島培育的優質和牛。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%B9%85%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "五島列島最北之島培育的優質和牛。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "五岛列岛最北之岛培育的优质和牛。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Fine wagyu raised on the northernmost of the Goto Islands.",
+     "name": "Ukujima: Wagyu Cattle"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "五島列島の北の端の島で育つ和牛。"
     }
    }
   },
@@ -1694,22 +1758,23 @@
    "address": "長崎県新上五島町",
    "lat": 32.983333,
    "lng": 129.083333,
-   "description": "位於長崎縣的離島風光。",
+   "description": "秋季港邊曝曬飛魚（Ago）的風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%80%9A%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "秋季港邊曝曬飛魚（Ago）的風景。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "秋季港边曝晒飞鱼（Ago）的风景。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Flying fish hung out to dry on the harbor front.",
+     "name": "Nakadorijima: Drying Flying Fish"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "港にアゴ（トビウオ）を干す中通島の風物詩。"
     }
    }
   },
@@ -1720,22 +1785,23 @@
    "address": "長崎県新上五島町",
    "lat": 32.8667,
    "lng": 129.017,
-   "description": "位於長崎縣的離島風光。",
+   "description": "明治迫害時信徒藏身的海蝕洞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%BE%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "明治迫害時信徒藏身的海蝕洞。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "明治迫害时信徒藏身的海蚀洞。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "The sea cave where Christians hid during the Meiji persecution.",
+     "name": "Wakamatsujima: Kirishitan Cave"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "明治の迫害のとき、信徒が隠れ住んだ海辺の洞窟。"
     }
    }
   },
@@ -1746,22 +1812,23 @@
    "address": "長崎県新上五島町",
    "lat": 33.012403,
    "lng": 129.182856,
-   "description": "位於長崎縣的離島風光。",
+   "description": "鐵川與助設計、信徒親手砌成的石造教堂，世界遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E3%83%B6%E5%B3%B6%E5%A4%A9%E4%B8%BB%E5%A0%82",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "鐵川與助設計、信徒親手砌成的石造教堂，世界遺產。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "铁川与助设计、信徒亲手砌成的石造教堂，世界遗产。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "A stone church by Tetsukawa Yosuke in a World Heritage village.",
+     "name": "Kashiragashima Church"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "鉄川与助が設計した石造りの教会。世界遺産の集落にある。"
     }
    }
   },
@@ -1772,22 +1839,23 @@
    "address": "長崎県五島市",
    "lat": 32.76,
    "lng": 128.991944,
-   "description": "位於長崎縣的離島風光。",
+   "description": "椛島神社例祭中，祈求豐漁的寶來丸曳船。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%9B%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "椛島神社例祭中，祈求豐漁的寶來丸曳船。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "椛岛神社例祭中，祈求丰渔的宝来丸曳船。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "A boat is hauled at the shrine festival to pray for a rich catch.",
+     "name": "Kabashima: Hauling the Horai-maru"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "大漁を願って「宝来丸」を曳く、椛島神社の例祭。"
     }
    }
   },
@@ -1798,22 +1866,23 @@
    "address": "長崎県五島市",
    "lat": 32.683333,
    "lng": 128.75,
-   "description": "位於長崎縣的離島風光。",
+   "description": "戴花笠、繫腰蓑的五島盂蘭盆念佛舞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E6%B1%9F%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "戴花笠、繫腰蓑的五島盂蘭盆念佛舞。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "戴花笠、系腰蓑的五岛盂兰盆念佛舞。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "A Buddhist chanting dance performed at Bon on Fukue Island.",
+     "name": "Fukuejima: Chankoko Dance"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "盆に踊られる、福江島の念仏踊り。"
     }
    }
   },
@@ -1824,22 +1893,23 @@
    "address": "長崎県五島市",
    "lat": 32.566667,
    "lng": 128.9,
-   "description": "位於長崎縣的離島風光。",
+   "description": "黃島港內以石塊堆築的防波堤。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%84%E5%B3%B6_%28%E9%95%B7%E5%B4%8E%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "黃島港內以石塊堆築的防波堤。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "黄岛港内以石块堆筑的防波堤。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "The old stone-built breakwater of Oshima harbor.",
+     "name": "Oshima (Goto): Stone Breakwater"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "黄島の港を守る石積みの防波堤。"
     }
    }
   },
@@ -1850,22 +1920,23 @@
    "address": "長崎県西海市",
    "lat": 33.009167,
    "lng": 129.35,
-   "description": "位於長崎縣的離島風光。",
+   "description": "江島居民自家釀製的醬油。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B3%B6_%28%E9%95%B7%E5%B4%8E%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "江島居民自家釀製的醬油。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "江岛居民自家酿制的酱油。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Soy sauce still made by hand on the island.",
+     "name": "Enoshima: Handmade Soy Sauce"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "江島の家々で手づくりされる醤油。"
     }
    }
   },
@@ -1876,22 +1947,23 @@
    "address": "長崎県長崎市",
    "lat": 32.883333,
    "lng": 129.6,
-   "description": "位於長崎縣的離島風光。",
+   "description": "2001年閉山的九州最後海底煤礦，其採煤技術仍傳授海外。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E5%B3%B6_%28%E9%95%B7%E5%B4%8E%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "2001年閉山的九州最後海底煤礦，其採煤技術仍傳授海外。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "2001年闭山的九州最后海底煤矿，其采煤技术仍传授海外。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Kyushu's last coal-mine island, which passed its skills on to miners overseas.",
+     "name": "Ikeshima: Coal-mining Technology"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "2001年に閉山した九州最後の炭鉱の島。海外へ採炭技術を伝えた。"
     }
    }
   },
@@ -1902,22 +1974,23 @@
    "address": "長崎県長崎市",
    "lat": 32.627778,
    "lng": 129.738333,
-   "description": "位於長崎縣的離島風光。",
+   "description": "海底煤礦鼎盛時人口密度勝過東京的「軍艦島」。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%AF%E5%B3%B6_%28%E9%95%B7%E5%B4%8E%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的離島風光。"
+     "description": "海底煤礦鼎盛時人口密度勝過東京的「軍艦島」。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的离岛风光。"
+     "description": "海底煤矿鼎盛时人口密度胜过东京的「军舰岛」。"
     },
     "en": {
-     "description": "An island treasure in Nagasaki Prefecture."
+     "description": "Battleship Island, once more densely peopled than Tokyo.",
+     "name": "Hashima (Gunkanjima)"
     },
     "ja": {
-     "description": "長崎県にある島の宝。"
+     "description": "海底炭鉱で栄え、東京をしのぐ人口密度だった「軍艦島」。"
     }
    }
   },
@@ -1928,22 +2001,23 @@
    "address": "熊本県天草市",
    "lat": 32.366139,
    "lng": 130.347306,
-   "description": "位於熊本縣的離島風光。",
+   "description": "橫浦島傳承的籠船。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%A6%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的離島風光。"
+     "description": "橫浦島傳承的籠船。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的离岛风光。"
+     "description": "横浦岛传承的笼船。"
     },
     "en": {
-     "description": "An island treasure in Kumamoto Prefecture."
+     "description": "The kagobune boat tradition of a small Amakusa island.",
+     "name": "Yokourajima: Kagobune"
     },
     "ja": {
-     "description": "熊本県にある島の宝。"
+     "description": "天草の横浦島に伝わる「籠船」。"
     }
    }
   },
@@ -1954,22 +2028,23 @@
    "address": "熊本県天草市",
    "lat": 32.551111,
    "lng": 130.114722,
-   "description": "位於熊本縣的離島風光。",
+   "description": "周邊海域終年可見野生海豚。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E8%A9%9E%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的離島風光。"
+     "description": "周邊海域終年可見野生海豚。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的离岛风光。"
+     "description": "周边海域终年可见野生海豚。"
     },
     "en": {
-     "description": "An island treasure in Kumamoto Prefecture."
+     "description": "Wild dolphins live in the waters around the island.",
+     "name": "Tsujishima: Dolphin Island"
     },
     "ja": {
-     "description": "熊本県にある島の宝。"
+     "description": "まわりの海に野生のイルカが暮らす島。"
     }
    }
   },
@@ -1980,22 +2055,23 @@
    "address": "大分県姫島村",
    "lat": 33.7239,
    "lng": 131.6469,
-   "description": "位於大分縣的離島風光。",
-   "source_url": "https://j100s.com/shimanotakara.html",
+   "description": "以狐狸舞聞名、全島同歡的盂蘭盆舞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E5%B3%B6_%28%E5%A4%A7%E5%88%86%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大分縣的離島風光。"
+     "description": "以狐狸舞聞名、全島同歡的盂蘭盆舞。"
     },
     "zh-Hans": {
-     "description": "位于大分县的离岛风光。"
+     "description": "以狐狸舞闻名、全岛同欢的盂兰盆舞。"
     },
     "en": {
-     "description": "An island treasure in Oita Prefecture."
+     "description": "A Bon festival famous for children dancing as foxes.",
+     "name": "Himeshima: Bon Dance"
     },
     "ja": {
-     "description": "大分県にある島の宝。"
+     "description": "きつね踊りで知られる姫島の盆踊り。"
     }
    }
   },
@@ -2006,22 +2082,23 @@
    "address": "宮崎県延岡市",
    "lat": 32.663889,
    "lng": 131.821667,
-   "description": "位於宮崎縣的離島風光。",
+   "description": "宮崎最大有人島上熱鬧的秋季大祭。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%B5%A6%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於宮崎縣的離島風光。"
+     "description": "宮崎最大有人島上熱鬧的秋季大祭。"
     },
     "zh-Hans": {
-     "description": "位于宫崎县的离岛风光。"
+     "description": "宫崎最大有人岛上热闹的秋季大祭。"
     },
     "en": {
-     "description": "An island treasure in Miyazaki Prefecture."
+     "description": "The lively autumn festival of Miyazaki's largest inhabited island.",
+     "name": "Shimanourajima: Autumn Festival"
     },
     "ja": {
-     "description": "宮崎県にある島の宝。"
+     "description": "宮崎県最大の有人島の、神社の秋の大祭。"
     }
    }
   },
@@ -2032,22 +2109,23 @@
    "address": "鹿児島県薩摩川内市",
    "lat": 31.840806,
    "lng": 129.877611,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "里地區武家宅邸街，以圓石砌成的石牆為特色。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%91%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "里地區武家宅邸街，以圓石砌成的石牆為特色。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "里地区武家宅邸街，以圆石砌成的石墙为特色。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Samurai lanes in Sato walled with rounded beach stones.",
+     "name": "Kami-Koshikijima: Cobblestone Walls"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "里の武家屋敷通りに、丸い玉石の石垣が残る。"
     }
    }
   },
@@ -2058,22 +2136,23 @@
    "address": "鹿児島県中種子町",
    "lat": 30.583333,
    "lng": 130.983333,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "種子島依古法熬煮的黑糖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "種子島依古法熬煮的黑糖。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "种子岛依古法熬煮的黑糖。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Brown sugar still boiled in the old way.",
+     "name": "Tanegashima: Traditional Brown Sugar"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "昔ながらの釜炊きでつくる種子島の黒糖。"
     }
    }
   },
@@ -2084,22 +2163,23 @@
    "address": "鹿児島県中種子町",
    "lat": 30.583333,
    "lng": 130.983333,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "種子島各地傳承的鄉土藝能。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%AD%90%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "種子島各地傳承的鄉土藝能。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "种子岛各地传承的乡土艺能。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Folk performing arts handed down across the island.",
+     "name": "Tanegashima: Folk Performing Arts"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "種子島の各地に伝わる郷土芸能。"
     }
    }
   },
@@ -2110,22 +2190,23 @@
    "address": "鹿児島県屋久島町",
    "lat": 30.358611,
    "lng": 130.528611,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "退潮時現身海邊、島民共享的露天溫泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "退潮時現身海邊、島民共享的露天溫泉。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "退潮时现身海边、岛民共享的露天温泉。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Seaside hot springs, some open only at low tide, shared by the islanders.",
+     "name": "Yakushima: Seaside Hot Springs"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "潮が引くと入れる、海辺の共同温泉。"
     }
    }
   },
@@ -2136,22 +2217,23 @@
    "address": "鹿児島県三島村",
    "lat": 30.813889,
    "lng": 130.41725,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "全島覆滿琉球竹，盛產「大名筍」的島。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%B3%B6_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "全島覆滿琉球竹，盛產「大名筍」的島。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "全岛覆满琉球竹，盛产「大名笋」的岛。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "An island cloaked in bamboo and prized for its daimyo bamboo shoots.",
+     "name": "Takeshima: Bamboo-shoot Season"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "島全体を竹が覆い、「大名筍」が名産の島。"
     }
    }
   },
@@ -2162,22 +2244,23 @@
    "address": "鹿児島県三島村",
    "lat": 30.793056,
    "lng": 130.305278,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "農曆八月初一、二舉行的太鼓舞，來訪神隨之現身。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A1%AB%E9%BB%84%E5%B3%B6_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "農曆八月初一、二舉行的太鼓舞，來訪神隨之現身。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "农历八月初一、二举行的太鼓舞，来访神随之现身。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "A drum dance on the first days of the eighth lunar month, with masked visiting gods.",
+     "name": "Iojima: Hassaku Drum Dance"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "旧暦8月1日と2日の太鼓踊り。来訪神メンドンも現れる。"
     }
    }
   },
@@ -2188,22 +2271,23 @@
    "address": "鹿児島県十島村",
    "lat": 29.687806,
    "lng": 129.528361,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "平家傳說之島的傳統文化。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%B3%B6_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%29",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "平家傳說之島的傳統文化。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "平家传说之岛的传统文化。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Traditions of a Tokara island with Heike legends.",
+     "name": "Tairajima: Heike Island Traditions"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "平家落人の伝説が残るトカラの島の文化。"
     }
    }
   },
@@ -2214,22 +2298,23 @@
    "address": "鹿児島県十島村",
    "lat": 29.451667,
    "lng": 129.601111,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "利用地熱的天然砂蒸溫泉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%82%AA%E7%9F%B3%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "利用地熱的天然砂蒸溫泉。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "利用地热的天然砂蒸温泉。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "A natural sand bath heated by the earth.",
+     "name": "Akusekijima: Hot Sand Bath"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "地熱を利用した天然の砂蒸し風呂。"
     }
    }
   },
@@ -2240,22 +2325,23 @@
    "address": "鹿児島県大和村",
    "lat": 28.326389,
    "lng": 129.374444,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "奄美大島的夜光貝加工遺跡與蘇鐵群落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "奄美大島的夜光貝加工遺跡與蘇鐵群落。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "奄美大岛的夜光贝加工遗迹与苏铁群落。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "An ancient shell-working site and groves of cycads on Amami.",
+     "name": "Amami Oshima: Fuwagane-ku Site and Cycads"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "奄美大島の、貝を加工した古代の遺跡とソテツの群落。"
     }
    }
   },
@@ -2266,22 +2352,23 @@
    "address": "鹿児島県瀬戸内町",
    "lat": 28.124722,
    "lng": 129.244722,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "諸鈍地區戴紙面具演出的傳統戲舞，相傳始於平資盛。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "諸鈍地區戴紙面具演出的傳統戲舞，相傳始於平資盛。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "诸钝地区戴纸面具演出的传统戏舞，相传始于平资盛。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Masked folk theater handed down in the village of Shodon.",
+     "name": "Kakeromajima: Shodon Shibaya"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "諸鈍に伝わる、紙の面をつけた芝居。"
     }
    }
   },
@@ -2292,22 +2379,23 @@
    "address": "鹿児島県瀬戸内町",
    "lat": 28.044167,
    "lng": 129.163889,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "約七成住家以手砌珊瑚石牆環繞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E8%B7%AF%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "約七成住家以手砌珊瑚石牆環繞。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "约七成住家以手砌珊瑚石墙环绕。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "Hand-stacked coral walls surround most of the island's houses.",
+     "name": "Yorojima: Coral Walls"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "家々の約7割が手積みのサンゴの石垣に囲まれる。"
     }
    }
   },
@@ -2318,22 +2406,23 @@
    "address": "鹿児島県徳之島町",
    "lat": 27.82,
    "lng": 128.932222,
-   "description": "位於鹿兒島縣的離島風光。",
+   "description": "龜津地區海濱舉行的傳統浜舞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E4%B9%8B%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於鹿兒島縣的離島風光。"
+     "description": "龜津地區海濱舉行的傳統浜舞。"
     },
     "zh-Hans": {
-     "description": "位于鹿儿岛县的离岛风光。"
+     "description": "龟津地区海滨举行的传统浜舞。"
     },
     "en": {
-     "description": "An island treasure in Kagoshima Prefecture."
+     "description": "A beach dance handed down in Kametsu.",
+     "name": "Tokunoshima: Kametsu Beach Dance"
     },
     "ja": {
-     "description": "鹿児島県にある島の宝。"
+     "description": "亀津に伝わる浜踊り。"
     }
    }
   },
@@ -2344,22 +2433,23 @@
    "address": "沖縄県南大東村",
    "lat": 25.845556,
    "lng": 131.244722,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "開鑿岩岸而成的天然海水泳池。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%A4%A7%E6%9D%B1%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "開鑿岩岸而成的天然海水泳池。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "开凿岩岸而成的天然海水泳池。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "Seawater pools cut into the rocky shore.",
+     "name": "Minami-Daitojima: Seawater Pools"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "岩場を掘ってつくった海水プール。"
     }
    }
   },
@@ -2370,22 +2460,23 @@
    "address": "沖縄県北大東村",
    "lat": 25.944722,
    "lng": 131.306389,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "無遮蔽港灣的島上，以吊車將漁船吊起吊落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%A4%A7%E6%9D%B1%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "無遮蔽港灣的島上，以吊車將漁船吊起吊落。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "无遮蔽港湾的岛上，以吊车将渔船吊起吊落。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "Fishing boats lifted in and out of the sea by crane.",
+     "name": "Kita-Daitojima: Flying Fishing Boats"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "波の荒い島で、漁船をクレーンで吊って出し入れする。"
     }
    }
   },
@@ -2396,22 +2487,23 @@
    "address": "沖縄県伊平屋村",
    "lat": 26.994722,
    "lng": 127.920278,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "野甫島上，支撐生活的小小商店。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%94%AB%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "野甫島上，支撐生活的小小商店。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "野甫岛上，支撑生活的小小商店。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "The little shop at the heart of a tiny island.",
+     "name": "Nohojima: The Island Shop"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "野甫島の暮らしを支える小さな商店。"
     }
    }
   },
@@ -2422,22 +2514,23 @@
    "address": "沖縄県うるま市",
    "lat": 26.348889,
    "lng": 127.958056,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "農曆三月初三起、祈求豐漁與平安的行事。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E5%BA%A7%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "農曆三月初三起、祈求豐漁與平安的行事。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "农历三月初三起、祈求丰渔与平安的行事。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "A lunar third-month festival praying for good catches and safety.",
+     "name": "Henzajima: Sangwacha Festival"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "旧暦の3月3日ごろ、豊漁と安全を願う行事。"
     }
    }
   },
@@ -2448,22 +2541,23 @@
    "address": "沖縄県南城市",
    "lat": 26.129444,
    "lng": 127.772778,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "夏季沿岸曬滿飛魷的奧武島風景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E6%AD%A6%E5%B3%B6_%28%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "夏季沿岸曬滿飛魷的奧武島風景。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "夏季沿岸晒满飞鱿的奥武岛风景。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "Flying squid hung out to dry along the shore.",
+     "name": "Ojima (Nanjo): Drying Squid"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "夏、トビーチャ（トビイカ）を干す風景が続く。"
     }
    }
   },
@@ -2474,22 +2568,23 @@
    "address": "沖縄県渡嘉敷村",
    "lat": 26.197778,
    "lng": 127.364444,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "慶良間最大之島，村中遍見魚兒圖樣。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E5%98%89%E6%95%B7%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "慶良間最大之島，村中遍見魚兒圖樣。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "庆良间最大之岛，村中遍见鱼儿图样。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "A village street where fish seem to swim, on the largest Kerama island.",
+     "name": "Tokashikijima: Streets of Fish"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "慶良間諸島最大の島の、魚をあしらった町並み。"
     }
    }
   },
@@ -2500,22 +2595,23 @@
    "address": "沖縄県久米島町",
    "lat": 26.340278,
    "lng": 126.84,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "老漁夫與傳統木舟「Sabani」的小島；島民今已遷出。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%8F%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "老漁夫與傳統木舟「Sabani」的小島；島民今已遷出。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "老渔夫与传统木舟「Sabani」的小岛；岛民今已迁出。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "A tiny island remembered for an old fisherman and his sabani boat, now uninhabited.",
+     "name": "Oha Island: Old Fisherman and Sabani"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "老漁師とサバニの島。いまは無人島になっている。"
     }
    }
   },
@@ -2526,22 +2622,23 @@
    "address": "沖縄県宮古島市",
    "lat": 24.826667,
    "lng": 125.144722,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "為培訓民航噴射機飛行員而建的機場，擁有3,000公尺跑道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%9C%B0%E5%B3%B6%E7%A9%BA%E6%B8%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "為培訓民航噴射機飛行員而建的機場，擁有3,000公尺跑道。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "为培训民航喷射机飞行员而建的机场，拥有3,000公尺跑道。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "A 3,000 m runway built to train airline jet pilots.",
+     "name": "Shimojishima Airport"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "民間ジェット機の操縦訓練のために開かれた、3,000mの滑走路をもつ空港。"
     }
    }
   },
@@ -2552,22 +2649,23 @@
    "address": "沖縄県竹富町",
    "lat": 24.329722,
    "lng": 124.086667,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "祈求豐收、連日獻上舞蹈與狂言的祭典。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%AF%8C%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "祈求豐收、連日獻上舞蹈與狂言的祭典。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "祈求丰收、连日献上舞蹈与狂言的祭典。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "Taketomi's greatest festival, praying for a good harvest with dance and drama.",
+     "name": "Taketomijima: Tanadui Festival"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "豊作を祈り、踊りや狂言を奉納する竹富島最大の祭り。"
     }
    }
   },
@@ -2578,22 +2676,23 @@
    "address": "沖縄県竹富町",
    "lat": 24.2925,
    "lng": 123.861944,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "以島上植物染織的西表島傳統工藝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "以島上植物染織的西表島傳統工藝。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "以岛上植物染织的西表岛传统工艺。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "Cloth woven from thread dyed with the island's plants.",
+     "name": "Iriomotejima: Dyeing and Weaving"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "島の植物で糸を染めて織る、西表島の染織。"
     }
    }
   },
@@ -2604,22 +2703,23 @@
    "address": "沖縄県竹富町",
    "lat": 24.059167,
    "lng": 123.7825,
-   "description": "位於沖繩縣的離島風光。",
+   "description": "日本最南端有人島上無垠的甘蔗田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E7%85%A7%E9%96%93%E5%B3%B6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於沖繩縣的離島風光。"
+     "description": "日本最南端有人島上無垠的甘蔗田。"
     },
     "zh-Hans": {
-     "description": "位于冲绳县的离岛风光。"
+     "description": "日本最南端有人岛上无垠的甘蔗田。"
     },
     "en": {
-     "description": "An island treasure in Okinawa Prefecture."
+     "description": "Sugarcane fields on Japan's southernmost inhabited island.",
+     "name": "Haterumajima: Sugarcane Fields"
     },
     "ja": {
-     "description": "沖縄県にある島の宝。"
+     "description": "日本最南端の有人島に広がるサトウキビ畑。"
     }
    }
   }

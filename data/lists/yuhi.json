@@ -1,1897 +1,3348 @@
 {
  "id": "yuhi",
  "name": "日本の夕陽百選",
- "description": "由日本列島夕陽與朝日之鄉協會選定的賞夕陽名所，依市町村列出。",
+ "description": "由日本列島夕陽與朝日之鄉協會選定的賞夕陽名所，選定地點仍陸續增加，此處逐一列出。",
  "source_urls": [
   "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%95%E9%99%BD%E7%99%BE%E9%81%B8",
-  "https://j100s.com/yuhi.html"
+  "https://j100s.com/yuhi.html",
+  "https://dinov.sakura.ne.jp/wp/?p=954",
+  "https://www.area-best.com/yuhi/yuhi100.htm"
  ],
  "i18n": {
   "zh-Hant": {
-   "description": "由日本列島夕陽與朝日之鄉協會選定的賞夕陽名所，依市町村列出。"
+   "description": "由日本列島夕陽與朝日之鄉協會選定的賞夕陽名所，選定地點仍陸續增加，此處逐一列出。"
   },
   "zh-Hans": {
-   "description": "由日本列岛夕阳与朝日之乡协会选定的赏夕阳名所，依市町村列出。"
+   "description": "由日本列岛夕阳与朝日之乡协会选定的赏夕阳名所，选定地点仍陆续增加，此处逐一列出。"
   },
   "en": {
    "name": "100 Sunsets of Japan",
-   "description": "Sunset spots chosen by a non-profit for sunset and sunrise towns, listed by municipality."
+   "description": "Sunset spots chosen by a non-profit for sunset and sunrise towns. The selection has grown over time; each spot is listed here on its own."
   },
   "ja": {
-   "description": "日本列島夕陽と朝日の郷づくり協会が選定した夕陽の名所。市町村ごとに掲載。",
+   "description": "日本列島夕陽と朝日の郷づくり協会が選定した夕陽の名所。選定は追加が続いており、ここでは1か所ずつ掲載。",
    "name": "日本の夕陽百選"
   }
  },
  "places": [
   {
    "id": "yuhi-001",
-   "name": "留萌市：黄金岬、千望台",
+   "name": "黄金岬",
    "prefecture": "北海道",
    "address": "北海道留萌市",
-   "lat": 43.94097,
-   "lng": 141.63703,
-   "description": "位於北海道的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 43.947091,
+   "lng": 141.632852,
+   "description": "留萌的日本海岬角，夕陽映著玄武岩礁沉入海中。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的夕陽名所。"
+     "description": "留萌的日本海岬角，夕陽映著玄武岩礁沉入海中。"
     },
     "zh-Hans": {
-     "description": "位于北海道的夕阳名所。"
+     "description": "留萌的日本海岬角，夕阳映著玄武岩礁沉入海中。"
     },
     "en": {
-     "description": "A sunset spot in Hokkaido."
+     "description": "A rocky cape at Rumoi where the sun drops into the Sea of Japan.",
+     "name": "Cape Ogon"
     },
     "ja": {
-     "description": "北海道にある夕陽の名所。"
+     "description": "留萌の日本海に突き出た岬。岩礁の向こうに夕日が沈む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-073",
+   "name": "千望台",
+   "prefecture": "北海道",
+   "address": "北海道留萌市",
+   "lat": 43.923417,
+   "lng": 141.652639,
+   "description": "標高170公尺的山丘，俯瞰留萌市街與日本海。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "標高170公尺的山丘，俯瞰留萌市街與日本海。"
+    },
+    "zh-Hans": {
+     "description": "标高170公尺的山丘，俯瞰留萌市街与日本海。"
+    },
+    "en": {
+     "description": "A 170 m hill above the town of Rumoi and the Sea of Japan.",
+     "name": "Senbodai Hill"
+    },
+    "ja": {
+     "description": "標高170mの丘。留萌の街と日本海を見下ろす。"
     }
    }
   },
   {
    "id": "yuhi-002",
-   "name": "江差町：かもめ島、馬坂",
+   "name": "かもめ島",
    "prefecture": "北海道",
    "address": "北海道江差町",
-   "lat": 41.867781,
-   "lng": 140.1143,
-   "description": "位於北海道的夕陽名所。",
+   "lat": 41.869444,
+   "lng": 140.113889,
+   "description": "與江差港相連的小島，曾是北前船的停泊地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B4%8E%E5%B3%B6_%28%E6%B1%9F%E5%B7%AE%E7%94%BA%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Kamome Island",
+     "description": "A small island joined to Esashi port, once a mooring for Kitamaebune ships."
+    },
     "zh-Hant": {
-     "description": "位於北海道的夕陽名所。"
+     "description": "與江差港相連的小島，曾是北前船的停泊地。"
     },
     "zh-Hans": {
-     "description": "位于北海道的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Hokkaido."
+     "description": "与江差港相连的小岛，曾是北前船的停泊地。"
     },
     "ja": {
-     "description": "北海道にある夕陽の名所。"
+     "description": "江差港につながる小島。北前船の係留跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-074",
+   "name": "馬坂",
+   "prefecture": "北海道",
+   "address": "北海道江差町",
+   "lat": 41.86914,
+   "lng": 140.12744,
+   "description": "江差町的坡道，可望日本海落日。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "江差町的坡道，可望日本海落日。"
+    },
+    "zh-Hans": {
+     "description": "江差町的坡道，可望日本海落日。"
+    },
+    "en": {
+     "description": "A slope in Esashi with a view of sunset over the sea.",
+     "name": "Umasaka Slope"
+    },
+    "ja": {
+     "description": "江差町の坂道。日本海の夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-003",
-   "name": "池田町：ワイン城",
+   "name": "ワイン城",
    "prefecture": "北海道",
    "address": "北海道池田町",
    "lat": 42.919167,
    "lng": 143.457778,
-   "description": "位於北海道的夕陽名所。",
+   "description": "形似歐洲中世古城的町營葡萄酒莊，夕陽落在十勝平原。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E7%94%BA%E3%83%96%E3%83%89%E3%82%A6%E3%83%BB%E3%83%96%E3%83%89%E3%82%A6%E9%85%92%E7%A0%94%E7%A9%B6%E6%89%80",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於北海道的夕陽名所。"
+     "description": "形似歐洲中世古城的町營葡萄酒莊，夕陽落在十勝平原。"
     },
     "zh-Hans": {
-     "description": "位于北海道的夕阳名所。"
+     "description": "形似欧洲中世古城的町营葡萄酒庄，夕阳落在十胜平原。"
     },
     "en": {
-     "description": "A sunset spot in Hokkaido."
+     "description": "A town-run winery like a medieval castle, watching the sun set over the Tokachi Plain.",
+     "name": "Ikeda Wine Castle"
     },
     "ja": {
-     "description": "北海道にある夕陽の名所。"
+     "description": "ヨーロッパの古城に似た町営ワイナリー。十勝平野の夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-004",
-   "name": "三沢市：古牧温泉渋沢公園（カッパ沼）",
+   "name": "古牧温泉渋沢公園（カッパ沼）",
    "prefecture": "青森県",
    "address": "青森県三沢市",
    "lat": 40.664833,
    "lng": 141.354556,
-   "description": "位於青森縣的夕陽名所。",
+   "description": "三澤市古牧溫泉園內的公園與池沼，水面映照夕色。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%89%A7%E6%B8%A9%E6%B3%89",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Komaki Onsen",
+     "description": "A pond in the grounds of Komaki Onsen, coloured by the evening sky."
+    },
     "zh-Hant": {
-     "description": "位於青森縣的夕陽名所。"
+     "description": "三澤市古牧溫泉園內的公園與池沼，水面映照夕色。"
     },
     "zh-Hans": {
-     "description": "位于青森县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Aomori Prefecture."
+     "description": "三泽市古牧温泉园内的公园与池沼，水面映照夕色。"
     },
     "ja": {
-     "description": "青森県にある夕陽の名所。"
+     "description": "古牧温泉の敷地に広がる公園の沼。水面が夕色に染まる。"
     }
    }
   },
   {
    "id": "yuhi-005",
-   "name": "深浦町：岡崎、千畳敷",
+   "name": "岡崎",
+   "prefecture": "青森県",
+   "address": "青森県深浦町",
+   "lat": 40.633429,
+   "lng": 139.915671,
+   "description": "深浦町面向日本海的海岸，可望夕陽入海。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "深浦町面向日本海的海岸，可望夕陽入海。"
+    },
+    "zh-Hans": {
+     "description": "深浦町面向日本海的海岸，可望夕阳入海。"
+    },
+    "en": {
+     "description": "A Sea of Japan shore in Fukaura, facing the setting sun.",
+     "name": "Okazaki"
+    },
+    "ja": {
+     "description": "深浦町の日本海に面した海岸。海に沈む夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-075",
+   "name": "千畳敷",
    "prefecture": "青森県",
    "address": "青森県深浦町",
    "lat": 40.76822,
    "lng": 140.05239,
-   "description": "位於青森縣的夕陽名所。",
+   "description": "因地震隆起形成的遼闊岩棚，夕陽貼著海面沉落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E6%95%B7_%28%E9%9D%92%E6%A3%AE%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Senjōjiki",
+     "description": "A broad rock shelf raised by an earthquake, open to the setting sun."
+    },
     "zh-Hant": {
-     "description": "位於青森縣的夕陽名所。"
+     "description": "因地震隆起形成的遼闊岩棚，夕陽貼著海面沉落。"
     },
     "zh-Hans": {
-     "description": "位于青森县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Aomori Prefecture."
+     "description": "因地震隆起形成的辽阔岩棚，夕阳贴著海面沉落。"
     },
     "ja": {
-     "description": "青森県にある夕陽の名所。"
+     "description": "地震で隆起した広い岩棚の海岸。海に沈む夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-006",
-   "name": "十和田市：子の口（奥入瀬渓流）",
+   "name": "子の口（奥入瀬渓流）",
    "prefecture": "青森県",
    "address": "青森県十和田市",
    "lat": 40.525278,
    "lng": 140.9745,
-   "description": "位於青森縣的夕陽名所。",
+   "description": "十和田湖水流入奧入瀨溪流之處，隔湖眺望夕陽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於青森縣的夕陽名所。"
+     "description": "十和田湖水流入奧入瀨溪流之處，隔湖眺望夕陽。"
     },
     "zh-Hans": {
-     "description": "位于青森县的夕阳名所。"
+     "description": "十和田湖水流入奥入濑溪流之处，隔湖眺望夕阳。"
     },
     "en": {
-     "description": "A sunset spot in Aomori Prefecture."
+     "description": "Where Lake Towada spills into the Oirase Stream, with sunsets across the lake.",
+     "name": "Nenokuchi (Oirase Stream)"
     },
     "ja": {
-     "description": "青森県にある夕陽の名所。"
+     "description": "十和田湖の水が奥入瀬渓流へ流れ出す所。湖ごしに夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-007",
-   "name": "男鹿市：男鹿国定公園（入道崎）",
+   "name": "男鹿国定公園（入道崎）",
    "prefecture": "秋田県",
    "address": "秋田県男鹿市",
-   "lat": 39.9139,
-   "lng": 139.7217,
-   "description": "位於秋田縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E9%B9%BF%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
-   "coord_precision": "approximate",
+   "lat": 40.006667,
+   "lng": 139.700833,
+   "description": "男鹿半島西北端，草原與斷崖上立著黑白相間的燈塔。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E9%81%93%E5%B4%8E",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於秋田縣的夕陽名所。"
+     "description": "男鹿半島西北端，草原與斷崖上立著黑白相間的燈塔。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的夕阳名所。"
+     "description": "男鹿半岛西北端，草原与断崖上立著黑白相间的灯塔。"
     },
     "en": {
-     "description": "A sunset spot in Akita Prefecture."
+     "description": "The north-western tip of the Oga Peninsula, with grassland and a striped lighthouse.",
+     "name": "Cape Nyudozaki (Oga Quasi-National Park)"
     },
     "ja": {
-     "description": "秋田県にある夕陽の名所。"
+     "description": "男鹿半島の北西端。草原に白黒の灯台が立つ。"
     }
    }
   },
   {
    "id": "yuhi-008",
-   "name": "にかほ市：道の駅象潟（ねむの丘）、象潟海岸",
+   "name": "道の駅象潟（ねむの丘）",
    "prefecture": "秋田県",
    "address": "秋田県にかほ市",
    "lat": 39.220139,
    "lng": 139.900194,
-   "description": "位於秋田縣的夕陽名所。",
+   "description": "國道7號旁的公路休息站，可望日本海與鳥海山。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E8%B1%A1%E6%BD%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Roadside station Kisakata",
+     "description": "A roadside station on Route 7 with views of the sea and Mt. Chokai."
+    },
     "zh-Hant": {
-     "description": "位於秋田縣的夕陽名所。"
+     "description": "國道7號旁的公路休息站，可望日本海與鳥海山。"
     },
     "zh-Hans": {
-     "description": "位于秋田县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Akita Prefecture."
+     "description": "国道7号旁的公路休息站，可望日本海与鸟海山。"
     },
     "ja": {
-     "description": "秋田県にある夕陽の名所。"
+     "description": "国道7号の道の駅。日本海と鳥海山を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-076",
+   "name": "象潟海岸",
+   "prefecture": "秋田県",
+   "address": "秋田県にかほ市",
+   "lat": 39.22,
+   "lng": 139.907778,
+   "description": "昔日海中群島，1804年地震後隆起為陸，芭蕉曾來訪吟詠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%A1%E6%BD%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "昔日海中群島，1804年地震後隆起為陸，芭蕉曾來訪吟詠。"
+    },
+    "zh-Hans": {
+     "description": "昔日海中群岛，1804年地震后隆起为陆，芭蕉曾来访吟咏。"
+    },
+    "en": {
+     "description": "Once a lagoon of islets seen by Basho, lifted from the sea by an 1804 earthquake.",
+     "name": "Kisakata Coast"
+    },
+    "ja": {
+     "description": "1804年の地震で隆起した、かつての多島の海。芭蕉も訪れた。"
     }
    }
   },
   {
    "id": "yuhi-009",
-   "name": "酒田市：日和山公園、飛島",
+   "name": "日和山公園",
    "prefecture": "山形県",
    "address": "山形県酒田市",
-   "lat": 38.919139,
+   "lat": 38.91914,
    "lng": 139.828,
-   "description": "位於山形縣的夕陽名所。",
+   "description": "酒田的山丘公園，保存日本最古老的木造六角燈塔。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%92%8C%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%85%92%E7%94%B0%E5%B8%82%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Hiyoriyama Park",
+     "description": "A hill park in Sakata with what is said to be Japan's oldest wooden lighthouse."
+    },
     "zh-Hant": {
-     "description": "位於山形縣的夕陽名所。"
+     "description": "酒田的山丘公園，保存日本最古老的木造六角燈塔。"
     },
     "zh-Hans": {
-     "description": "位于山形县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Yamagata Prefecture."
+     "description": "酒田的山丘公园，保存日本最古老的木造六角灯塔。"
     },
     "ja": {
-     "description": "山形県にある夕陽の名所。"
+     "description": "酒田の丘の公園。日本最古とされる木造六角灯台が残る。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-077",
+   "name": "飛島",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 39.194444,
+   "lng": 139.548889,
+   "description": "酒田外海的小島，傳說為鳥海山頂噴飛所成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E5%B3%B6_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tobishima",
+     "description": "An island off Sakata, said to be the blown-off top of Mt. Chokai."
+    },
+    "zh-Hant": {
+     "description": "酒田外海的小島，傳說為鳥海山頂噴飛所成。"
+    },
+    "zh-Hans": {
+     "description": "酒田外海的小岛，传说为鸟海山顶喷飞所成。"
+    },
+    "ja": {
+     "description": "酒田の沖の島。鳥海山の頂が飛んでできたと伝わる。"
     }
    }
   },
   {
    "id": "yuhi-010",
-   "name": "鶴岡市：湯野浜海岸",
+   "name": "湯野浜海岸",
    "prefecture": "山形県",
    "address": "山形県鶴岡市",
-   "lat": 38.775076,
-   "lng": 139.756491,
-   "description": "位於山形縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 38.784417,
+   "lng": 139.754694,
+   "description": "庄內海濱溫泉鄉前的沙灘，正對日本海夕陽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E9%87%8E%E6%B5%9C%E6%B8%A9%E6%B3%89",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山形縣的夕陽名所。"
+     "description": "庄內海濱溫泉鄉前的沙灘，正對日本海夕陽。"
     },
     "zh-Hans": {
-     "description": "位于山形县的夕阳名所。"
+     "description": "庄内海滨温泉乡前的沙滩，正对日本海夕阳。"
     },
     "en": {
-     "description": "A sunset spot in Yamagata Prefecture."
+     "description": "The beach of a seaside hot-spring town, facing sunset over the Sea of Japan.",
+     "name": "Yunohama Beach"
     },
     "ja": {
-     "description": "山形県にある夕陽の名所。"
+     "description": "庄内の海辺の温泉地に続く砂浜。日本海の夕日を正面に望む。"
     }
    }
   },
   {
    "id": "yuhi-011",
-   "name": "館山市：鏡ヶ浦（北条海岸）",
+   "name": "鏡ヶ浦（北条海岸）",
    "prefecture": "千葉県",
    "address": "千葉県館山市",
    "lat": 35.009722,
    "lng": 139.845833,
-   "description": "位於千葉縣的夕陽名所。",
+   "description": "館山灣平靜如鏡而得此名，可隔海遠望富士山。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%A8%E5%B1%B1%E6%B9%BE",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Tateyama Bay",
+     "description": "Tateyama Bay, nicknamed \"Mirror Bay\" for its calm, with Mt. Fuji beyond."
+    },
     "zh-Hant": {
-     "description": "位於千葉縣的夕陽名所。"
+     "description": "館山灣平靜如鏡而得此名，可隔海遠望富士山。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Chiba Prefecture."
+     "description": "馆山湾平静如镜而得此名，可隔海远望富士山。"
     },
     "ja": {
-     "description": "千葉県にある夕陽の名所。"
+     "description": "波静かな館山湾の別名。海ごしに富士山を望む。"
     }
    }
   },
   {
    "id": "yuhi-012",
-   "name": "旭市：刑部岬",
+   "name": "刑部岬",
    "prefecture": "千葉県",
    "address": "千葉県旭市",
    "lat": 35.692436,
    "lng": 140.737783,
-   "description": "位於千葉縣的夕陽名所。",
+   "description": "屏風浦南端的岬角，夕陽、夜景與富士遠眺皆入選名景。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%88%91%E9%83%A8%E5%B2%AC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Cape Gyōbu",
+     "description": "A cape at the southern end of the Byobugaura cliffs, noted for sunsets, night views and Mt. Fuji."
+    },
     "zh-Hant": {
-     "description": "位於千葉縣的夕陽名所。"
+     "description": "屏風浦南端的岬角，夕陽、夜景與富士遠眺皆入選名景。"
     },
     "zh-Hans": {
-     "description": "位于千叶县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Chiba Prefecture."
+     "description": "屏风浦南端的岬角，夕阳、夜景与富士远眺皆入选名景。"
     },
     "ja": {
-     "description": "千葉県にある夕陽の名所。"
+     "description": "屏風ヶ浦の南端の岬。夕日も夜景も富士の眺めも名高い。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-078",
+   "name": "牛久沼",
+   "prefecture": "茨城県",
+   "address": "茨城県龍ケ崎市",
+   "lat": 35.945833,
+   "lng": 140.13,
+   "description": "周長約25公里的淺沼，相傳為鰻魚飯發祥地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E4%B9%85%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "周長約25公里的淺沼，相傳為鰻魚飯發祥地。"
+    },
+    "zh-Hans": {
+     "description": "周长约25公里的浅沼，相传为鳗鱼饭发祥地。"
+    },
+    "en": {
+     "description": "A shallow lake 25 km around, said to be the birthplace of the eel rice bowl.",
+     "name": "Lake Ushiku"
+    },
+    "ja": {
+     "description": "周囲約25kmの浅い沼。うな丼発祥の地と伝わる。"
     }
    }
   },
   {
    "id": "yuhi-013",
-   "name": "横浜市西区：横浜ランドマークタワー（69階展望フロア「スカイガーデン」）",
+   "name": "横浜ランドマークタワー（69階展望フロア「スカイガーデン」）",
    "prefecture": "神奈川県",
    "address": "神奈川県横浜市西区",
    "lat": 35.454592,
    "lng": 139.631472,
-   "description": "位於神奈川縣的夕陽名所。",
+   "description": "橫濱地標塔69樓的展望層，可俯瞰港灣與富士山方向的落日。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Yokohama Landmark Tower",
+     "description": "The 69th-floor observatory over Yokohama's harbour, looking west towards Mt. Fuji."
+    },
     "zh-Hant": {
-     "description": "位於神奈川縣的夕陽名所。"
+     "description": "橫濱地標塔69樓的展望層，可俯瞰港灣與富士山方向的落日。"
     },
     "zh-Hans": {
-     "description": "位于神奈川县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Kanagawa Prefecture."
+     "description": "横滨地标塔69楼的展望层，可俯瞰港湾与富士山方向的落日。"
     },
     "ja": {
-     "description": "神奈川県にある夕陽の名所。"
+     "description": "地上69階の展望フロア。港の街と富士山の方角の夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-014",
-   "name": "佐渡市：七浦海岸、尖閣湾",
+   "name": "七浦海岸",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 37.983262,
+   "lng": 138.242236,
+   "description": "佐渡二見半島的海岸，夕陽落在夫婦岩旁。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "佐渡二見半島的海岸，夕陽落在夫婦岩旁。"
+    },
+    "zh-Hans": {
+     "description": "佐渡二见半岛的海岸，夕阳落在夫妇岩旁。"
+    },
+    "en": {
+     "description": "A coast on Sado's Futami Peninsula, known for the \"wedded rocks\" at sunset.",
+     "name": "Nanaura Coast"
+    },
+    "ja": {
+     "description": "佐渡・二見半島の海岸。夫婦岩とともに夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-079",
+   "name": "尖閣湾",
    "prefecture": "新潟県",
    "address": "新潟県佐渡市",
    "lat": 38.091918,
    "lng": 138.246341,
-   "description": "位於新潟縣的夕陽名所。",
+   "description": "佐渡外海府的斷崖海灣，名稱取意於挪威峽灣。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Sotokaifu Coast",
+     "description": "A cliff-walled inlet on Sado, named after a Norwegian fjord."
+    },
     "zh-Hant": {
-     "description": "位於新潟縣的夕陽名所。"
+     "description": "佐渡外海府的斷崖海灣，名稱取意於挪威峽灣。"
     },
     "zh-Hans": {
-     "description": "位于新潟县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Niigata Prefecture."
+     "description": "佐渡外海府的断崖海湾，名称取意于挪威峡湾。"
     },
     "ja": {
-     "description": "新潟県にある夕陽の名所。"
+     "description": "佐渡の外海府の断崖の湾。名はノルウェーのフィヨルドにちなむ。"
     }
    }
   },
   {
    "id": "yuhi-015",
-   "name": "黒部市：黒部海岸",
+   "name": "黒部海岸",
    "prefecture": "富山県",
    "address": "富山県黒部市",
    "lat": 36.87144,
    "lng": 137.44775,
-   "description": "位於富山縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "description": "黑部市面向富山灣的海岸。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於富山縣的夕陽名所。"
+     "description": "黑部市面向富山灣的海岸。"
     },
     "zh-Hans": {
-     "description": "位于富山县的夕阳名所。"
+     "description": "黑部市面向富山湾的海岸。"
     },
     "en": {
-     "description": "A sunset spot in Toyama Prefecture."
+     "description": "The shore of Kurobe, facing Toyama Bay.",
+     "name": "Kurobe Coast"
     },
     "ja": {
-     "description": "富山県にある夕陽の名所。"
+     "description": "黒部市の富山湾に面した海岸。"
     }
    }
   },
   {
    "id": "yuhi-016",
-   "name": "珠洲市：禄剛埼、仁江の海岸",
+   "name": "禄剛埼",
    "prefecture": "石川県",
    "address": "石川県珠洲市",
    "lat": 37.529167,
    "lng": 137.327917,
-   "description": "位於石川縣的夕陽名所。",
+   "description": "能登半島尖端，日出與日落皆可由海上望見。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%84%E5%89%9B%E5%B4%8E",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Cape Rokkō",
+     "description": "The tip of the Noto Peninsula, where the sun both rises from and sets into the sea."
+    },
     "zh-Hant": {
-     "description": "位於石川縣的夕陽名所。"
+     "description": "能登半島尖端，日出與日落皆可由海上望見。"
     },
     "zh-Hans": {
-     "description": "位于石川县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Ishikawa Prefecture."
+     "description": "能登半岛尖端，日出与日落皆可由海上望见。"
     },
     "ja": {
-     "description": "石川県にある夕陽の名所。"
+     "description": "能登半島の先端。海から昇る朝日も海に沈む夕日も望める。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-080",
+   "name": "仁江の海岸",
+   "prefecture": "石川県",
+   "address": "石川県珠洲市",
+   "lat": 37.474674,
+   "lng": 137.110113,
+   "description": "能登外浦海岸，珠洲仍傳承揚濱式製鹽。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "能登外浦海岸，珠洲仍傳承揚濱式製鹽。"
+    },
+    "zh-Hans": {
+     "description": "能登外浦海岸，珠洲仍传承扬滨式制盐。"
+    },
+    "en": {
+     "description": "A shore on outer Noto, where sea salt is still made by hand.",
+     "name": "Nie Coast"
+    },
+    "ja": {
+     "description": "能登外浦の海岸。珠洲には揚げ浜式の塩づくりが伝わる。"
     }
    }
   },
   {
    "id": "yuhi-017",
-   "name": "坂井市：東尋坊、三国サンセットビーチ",
+   "name": "東尋坊",
    "prefecture": "福井県",
    "address": "福井県坂井市",
    "lat": 36.237778,
    "lng": 136.125278,
-   "description": "位於福井縣的夕陽名所。",
+   "description": "輝石安山岩柱狀節理的斷崖，列為國家天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B0%8B%E5%9D%8A",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Tōjinbō",
+     "description": "Cliffs of columnar andesite, a national natural monument."
+    },
     "zh-Hant": {
-     "description": "位於福井縣的夕陽名所。"
+     "description": "輝石安山岩柱狀節理的斷崖，列為國家天然紀念物。"
     },
     "zh-Hans": {
-     "description": "位于福井县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Fukui Prefecture."
+     "description": "辉石安山岩柱状节理的断崖，列为国家天然纪念物。"
     },
     "ja": {
-     "description": "福井県にある夕陽の名所。"
+     "description": "輝石安山岩の柱状節理が続く断崖。国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-081",
+   "name": "三国サンセットビーチ",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.222556,
+   "lng": 136.134778,
+   "description": "三國町的海水浴場，隔日本海望夕陽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "三國町的海水浴場，隔日本海望夕陽。"
+    },
+    "zh-Hans": {
+     "description": "三国町的海水浴场，隔日本海望夕阳。"
+    },
+    "en": {
+     "description": "A swimming beach at Mikuni facing the Sea of Japan sunset.",
+     "name": "Mikuni Sunset Beach"
+    },
+    "ja": {
+     "description": "三国町の海水浴場。日本海に沈む夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-018",
-   "name": "越前町：越前岬",
+   "name": "越前岬",
    "prefecture": "福井県",
    "address": "福井県越前町",
-   "lat": 35.98169,
-   "lng": 135.95787,
-   "description": "位於福井縣的夕陽名所。",
+   "lat": 35.981667,
+   "lng": 135.9575,
+   "description": "日本海旁的岬角，海拔133公尺處立有燈塔，周邊以水仙聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E5%B2%AC",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Cape Echizen",
+     "description": "A cape crowned by a lighthouse at 133 m, in daffodil country."
+    },
     "zh-Hant": {
-     "description": "位於福井縣的夕陽名所。"
+     "description": "日本海旁的岬角，海拔133公尺處立有燈塔，周邊以水仙聞名。"
     },
     "zh-Hans": {
-     "description": "位于福井县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Fukui Prefecture."
+     "description": "日本海旁的岬角，海拔133公尺处立有灯塔，周边以水仙闻名。"
     },
     "ja": {
-     "description": "福井県にある夕陽の名所。"
+     "description": "日本海に面する岬。海抜133mに灯台が立ち、一帯は水仙で知られる。"
     }
    }
   },
   {
    "id": "yuhi-019",
-   "name": "高浜町：若狭和田海岸、城山公園",
+   "name": "若狭和田海岸",
    "prefecture": "福井県",
    "address": "福井県高浜町",
-   "lat": 35.48792,
-   "lng": 135.54622,
-   "description": "位於福井縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "lat": 35.493128,
+   "lng": 135.575331,
+   "description": "白沙遠淺、松林相伴的若狹灣海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E5%92%8C%E7%94%B0%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於福井縣的夕陽名所。"
+     "description": "白沙遠淺、松林相伴的若狹灣海水浴場。"
     },
     "zh-Hans": {
-     "description": "位于福井县的夕阳名所。"
+     "description": "白沙远浅、松林相伴的若狭湾海水浴场。"
     },
     "en": {
-     "description": "A sunset spot in Fukui Prefecture."
+     "description": "A broad, shallow, pine-backed beach on Wakasa Bay.",
+     "name": "Wakasa-Wada Beach"
     },
     "ja": {
-     "description": "福井県にある夕陽の名所。"
+     "description": "白砂と遠浅の海、松林の続く若狭湾の海水浴場。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-082",
+   "name": "城山公園",
+   "prefecture": "福井県",
+   "address": "福井県高浜町",
+   "lat": 35.494129,
+   "lng": 135.552702,
+   "description": "高濱城遺址所在的岬角，海蝕洞「明鏡洞」可窺海平線。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "高濱城遺址所在的岬角，海蝕洞「明鏡洞」可窺海平線。"
+    },
+    "zh-Hans": {
+     "description": "高滨城遗址所在的岬角，海蚀洞「明镜洞」可窥海平线。"
+    },
+    "en": {
+     "description": "A headland castle site with Meikyodo, a sea cave framing the horizon.",
+     "name": "Shiroyama Park"
+    },
+    "ja": {
+     "description": "高浜城跡の岬。海食洞「明鏡洞」から水平線がのぞく。"
     }
    }
   },
   {
    "id": "yuhi-020",
-   "name": "野沢温泉村：見晴台",
+   "name": "見晴台",
    "prefecture": "長野県",
    "address": "長野県野沢温泉村",
    "lat": 36.9228,
    "lng": 138.4406,
-   "description": "位於長野縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "description": "滑雪與溫泉之鄉野澤溫泉村的眺望處，夕陽落入群山。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長野縣的夕陽名所。"
+     "description": "滑雪與溫泉之鄉野澤溫泉村的眺望處，夕陽落入群山。"
     },
     "zh-Hans": {
-     "description": "位于长野县的夕阳名所。"
+     "description": "滑雪与温泉之乡野泽温泉村的眺望处，夕阳落入群山。"
     },
     "en": {
-     "description": "A sunset spot in Nagano Prefecture."
+     "description": "A lookout in the ski and hot-spring village of Nozawa Onsen.",
+     "name": "Miharashidai Lookout"
     },
     "ja": {
-     "description": "長野県にある夕陽の名所。"
+     "description": "スキーと湯の里・野沢温泉村の見晴らし。山並みに日が沈む。"
     }
    }
   },
   {
    "id": "yuhi-021",
-   "name": "西伊豆町：大田子浜海岸、堂ヶ島海岸",
+   "name": "大田子浜海岸",
+   "prefecture": "静岡県",
+   "address": "静岡県西伊豆町",
+   "lat": 34.806992,
+   "lng": 138.776939,
+   "description": "西伊豆的海岸，奇岩剪影映襯駿河灣夕陽。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "西伊豆的海岸，奇岩剪影映襯駿河灣夕陽。"
+    },
+    "zh-Hans": {
+     "description": "西伊豆的海岸，奇岩剪影映衬骏河湾夕阳。"
+    },
+    "en": {
+     "description": "A West Izu beach where offshore rocks stand silhouetted against the sunset.",
+     "name": "Otagohama Beach"
+    },
+    "ja": {
+     "description": "西伊豆の海岸。沖の奇岩を影絵にして駿河湾に日が沈む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-083",
+   "name": "堂ヶ島海岸",
    "prefecture": "静岡県",
    "address": "静岡県西伊豆町",
    "lat": 34.78,
    "lng": 138.76,
-   "description": "位於靜岡縣的夕陽名所。",
+   "description": "以沙洲相連的三四郎島與海蝕洞聞名的西伊豆名勝。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%82%E3%83%B6%E5%B3%B6",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Dōgashima",
+     "description": "A West Izu beauty spot of sea caves and islets."
+    },
     "zh-Hant": {
-     "description": "位於靜岡縣的夕陽名所。"
+     "description": "以沙洲相連的三四郎島與海蝕洞聞名的西伊豆名勝。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Shizuoka Prefecture."
+     "description": "以沙洲相连的三四郎岛与海蚀洞闻名的西伊豆名胜。"
     },
     "ja": {
-     "description": "静岡県にある夕陽の名所。"
+     "description": "海食洞や三四郎島で知られる西伊豆の景勝地。"
     }
    }
   },
   {
    "id": "yuhi-022",
-   "name": "御前崎市：夕日と風が見えるん台",
+   "name": "夕日と風が見えるん台",
    "prefecture": "静岡県",
    "address": "静岡県御前崎市",
-   "lat": 34.63794,
-   "lng": 138.12808,
-   "description": "位於靜岡縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 34.60442,
+   "lng": 138.216064,
+   "description": "御前崎海岸的展望臺，迎著遠州灘的風與夕陽。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於靜岡縣的夕陽名所。"
+     "description": "御前崎海岸的展望臺，迎著遠州灘的風與夕陽。"
     },
     "zh-Hans": {
-     "description": "位于静冈县的夕阳名所。"
+     "description": "御前崎海岸的展望台，迎著远州滩的风与夕阳。"
     },
     "en": {
-     "description": "A sunset spot in Shizuoka Prefecture."
+     "description": "A seaside deck at Omaezaki, made for watching the wind and the sunset.",
+     "name": "Sunset and Wind Deck (Omaezaki)"
     },
     "ja": {
-     "description": "静岡県にある夕陽の名所。"
+     "description": "御前崎の海辺の展望台。遠州灘の風と夕日を味わう。"
     }
    }
   },
   {
    "id": "yuhi-023",
-   "name": "南知多町（篠島）：万葉の丘",
+   "name": "万葉の丘",
    "prefecture": "愛知県",
    "address": "愛知県南知多町（篠島）",
    "lat": 34.676389,
    "lng": 137.003056,
-   "description": "位於愛知縣的夕陽名所。",
+   "description": "三河灣篠島上的山丘，島上流傳與《萬葉集》相關的和歌。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B3%B6",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛知縣的夕陽名所。"
+     "description": "三河灣篠島上的山丘，島上流傳與《萬葉集》相關的和歌。"
     },
     "zh-Hans": {
-     "description": "位于爱知县的夕阳名所。"
+     "description": "三河湾筿岛上的山丘，岛上流传与《万叶集》相关的和歌。"
     },
     "en": {
-     "description": "A sunset spot in Aichi Prefecture."
+     "description": "A hill on Shinojima in Mikawa Bay, an island linked to the Man'yoshu poems.",
+     "name": "Man'yo Hill (Shinojima)"
     },
     "ja": {
-     "description": "愛知県にある夕陽の名所。"
+     "description": "三河湾の篠島にある丘。島は『万葉集』の歌にちなむ。"
     }
    }
   },
   {
    "id": "yuhi-024",
-   "name": "志摩市：賢島大橋、西山慕情ヶ丘、磯笛峠展望台、目戸山海岸",
+   "name": "賢島大橋",
    "prefecture": "三重県",
    "address": "三重県志摩市",
    "lat": 34.310139,
    "lng": 136.824861,
-   "description": "位於三重縣的夕陽名所。",
+   "description": "連接本州與賢島的橋，可望英虞灣島影間的夕陽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B3%A2%E5%B3%B6%E6%A9%8B%E3%81%A8%E8%B3%A2%E5%B3%B6%E5%A4%A7%E6%A9%8B",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於三重縣的夕陽名所。"
+     "description": "連接本州與賢島的橋，可望英虞灣島影間的夕陽。"
     },
     "zh-Hans": {
-     "description": "位于三重县的夕阳名所。"
+     "description": "连接本州与贤岛的桥，可望英虞湾岛影间的夕阳。"
     },
     "en": {
-     "description": "A sunset spot in Mie Prefecture."
+     "description": "A bridge from Honshu to Kashikojima, over the island-dotted Ago Bay.",
+     "name": "Kashikojima Ohashi Bridge"
     },
     "ja": {
-     "description": "三重県にある夕陽の名所。"
+     "description": "本州と賢島を結ぶ橋。英虞湾の島影に沈む夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-084",
+   "name": "西山慕情ヶ丘",
+   "prefecture": "三重県",
+   "address": "三重県志摩市",
+   "lat": 34.303532,
+   "lng": 136.828939,
+   "description": "俯瞰英虞灣與珍珠養殖作業小屋的山丘。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "俯瞰英虞灣與珍珠養殖作業小屋的山丘。"
+    },
+    "zh-Hans": {
+     "description": "俯瞰英虞湾与珍珠养殖作业小屋的山丘。"
+    },
+    "en": {
+     "description": "A hill above Ago Bay and its pearl-farm huts.",
+     "name": "Nishiyama Bojogaoka"
+    },
+    "ja": {
+     "description": "英虞湾と真珠養殖の小屋を見下ろす丘。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-085",
+   "name": "磯笛峠展望台",
+   "prefecture": "三重県",
+   "address": "三重県志摩市",
+   "lat": 34.302557,
+   "lng": 136.732321,
+   "description": "約百公尺高處一望太平洋，流傳海女與漁夫的悲戀。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "約百公尺高處一望太平洋，流傳海女與漁夫的悲戀。"
+    },
+    "zh-Hans": {
+     "description": "约百公尺高处一望太平洋，流传海女与渔夫的悲恋。"
+    },
+    "en": {
+     "description": "A Pacific lookout about 100 m up, with a tale of an ama diver and a fisherman's sad love.",
+     "name": "Isobue Pass Observatory"
+    },
+    "ja": {
+     "description": "高さ約100mから太平洋を一望。海女と漁師の悲恋が伝わる。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-086",
+   "name": "目戸山海岸",
+   "prefecture": "三重県",
+   "address": "三重県志摩市",
+   "lat": 34.303261,
+   "lng": 136.746612,
+   "description": "志摩半島面向英虞灣口的海岸。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "志摩半島面向英虞灣口的海岸。"
+    },
+    "zh-Hans": {
+     "description": "志摩半岛面向英虞湾口的海岸。"
+    },
+    "en": {
+     "description": "A shore on the Shima Peninsula, facing the setting sun.",
+     "name": "Metoyama Coast"
+    },
+    "ja": {
+     "description": "志摩半島の海岸。海に沈む夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-025",
-   "name": "長浜市：びわ湖岸道路、豊公園",
+   "name": "びわ湖岸道路",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.3808,
+   "lng": 136.2783,
+   "description": "沿琵琶湖東北岸延伸的道路，隔湖望夕陽沉入對岸群山。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "沿琵琶湖東北岸延伸的道路，隔湖望夕陽沉入對岸群山。"
+    },
+    "zh-Hans": {
+     "description": "沿琵琶湖东北岸延伸的道路，隔湖望夕阳沉入对岸群山。"
+    },
+    "en": {
+     "description": "A road along the north-eastern shore of Lake Biwa, facing sunsets over the far hills.",
+     "name": "Lake Biwa Shore Road"
+    },
+    "ja": {
+     "description": "琵琶湖の北東岸をゆく道。対岸の山々に日が沈む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-087",
+   "name": "豊公園",
    "prefecture": "滋賀県",
    "address": "滋賀県長浜市",
    "lat": 35.3775,
-   "lng": 136.261111,
-   "description": "位於滋賀縣的夕陽名所。",
+   "lng": 136.2611,
+   "description": "長濱城遺址的湖畔公園，梅櫻名所，隔琵琶湖觀落日。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%9F%8E_%28%E8%BF%91%E6%B1%9F%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagahama Castle",
+     "description": "A lakeside castle park of plum and cherry, facing sunset over Lake Biwa."
+    },
+    "zh-Hant": {
+     "description": "長濱城遺址的湖畔公園，梅櫻名所，隔琵琶湖觀落日。"
+    },
+    "zh-Hans": {
+     "description": "长滨城遗址的湖畔公园，梅樱名所，隔琵琶湖观落日。"
+    },
+    "ja": {
+     "description": "長浜城跡の湖畔の公園。梅と桜の名所で、琵琶湖の夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-088",
+   "name": "湖北水鳥公園・湖北野鳥センター",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.446548,
+   "lng": 136.189867,
+   "description": "冬有小天鵝等水鳥聚集的琵琶湖岸，夕陽映照湖面。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%B9%96%E5%8C%97%E3%81%BF%E3%81%9A%E3%81%A9%E3%82%8A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於滋賀縣的夕陽名所。"
+     "description": "冬有小天鵝等水鳥聚集的琵琶湖岸，夕陽映照湖面。"
     },
     "zh-Hans": {
-     "description": "位于滋贺县的夕阳名所。"
+     "description": "冬有小天鹅等水鸟聚集的琵琶湖岸，夕阳映照湖面。"
     },
     "en": {
-     "description": "A sunset spot in Shiga Prefecture."
+     "description": "A Lake Biwa shore where swans and other waterfowl gather in winter.",
+     "name": "Kohoku Waterbird Park and Wild Bird Center"
     },
     "ja": {
-     "description": "滋賀県にある夕陽の名所。"
+     "description": "冬にコハクチョウなど水鳥が集まる琵琶湖の岸辺。"
     }
    }
   },
   {
    "id": "yuhi-026",
-   "name": "京丹後市：夕日ヶ浦海岸",
+   "name": "夕日ヶ浦海岸",
    "prefecture": "京都府",
    "address": "京都府京丹後市",
-   "lat": 35.66375,
-   "lng": 134.965417,
-   "description": "位於京都府的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E8%A9%B0%E6%B5%B7%E5%B2%B8",
-   "coord_precision": "approximate",
+   "lat": 35.661,
+   "lng": 134.966,
+   "description": "京丹後網野町濱詰的長灘與溫泉地，以夕陽命名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%95%E6%97%A5%E3%83%B6%E6%B5%A6%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於京都府的夕陽名所。"
+     "description": "京丹後網野町濱詰的長灘與溫泉地，以夕陽命名。"
     },
     "zh-Hans": {
-     "description": "位于京都府的夕阳名所。"
+     "description": "京丹后网野町滨诘的长滩与温泉地，以夕阳命名。"
     },
     "en": {
-     "description": "A sunset spot in Kyoto Prefecture."
+     "description": "A long beach and hot-spring resort in Kyotango, named for its sunsets.",
+     "name": "Yuhigaura Beach"
     },
     "ja": {
-     "description": "京都府にある夕陽の名所。"
+     "description": "京丹後・浜詰の長い砂浜と温泉地。名のとおり夕日の名所。"
     }
    }
   },
   {
    "id": "yuhi-027",
-   "name": "大阪市北区：梅田スカイビル空中庭園展望台",
+   "name": "梅田スカイビル空中庭園展望台",
    "prefecture": "大阪府",
    "address": "大阪府大阪市北区",
    "lat": 34.705278,
    "lng": 135.489722,
-   "description": "位於大阪府的夕陽名所。",
+   "description": "高173公尺的連結雙塔屋頂展望臺，遠望大阪灣落日。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%94%B0%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%93%E3%83%AB",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Umeda Sky Building",
+     "description": "The rooftop observatory of linked 173 m towers, looking towards Osaka Bay."
+    },
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "高173公尺的連結雙塔屋頂展望臺，遠望大阪灣落日。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "高173公尺的连结双塔屋顶展望台，远望大阪湾落日。"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "高さ173mの連結ビルの屋上展望台。大阪湾の方へ沈む夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-028",
-   "name": "大阪市天王寺区：四天王寺",
+   "name": "四天王寺",
    "prefecture": "大阪府",
    "address": "大阪府大阪市天王寺区",
    "lat": 34.6539,
    "lng": 135.51645,
-   "description": "位於大阪府的夕陽名所。",
+   "description": "聖德太子創建之寺，西門被視為通往極樂淨土，有望夕陽冥想的傳統。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%A4%A9%E7%8E%8B%E5%AF%BA",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Shitennō-ji Temple",
+     "description": "A temple founded by Prince Shotoku, whose west gate was held to face paradise in the setting sun."
+    },
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "聖德太子創建之寺，西門被視為通往極樂淨土，有望夕陽冥想的傳統。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "圣德太子创建之寺，西门被视为通往极乐净土，有望夕阳冥想的传统。"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "聖徳太子建立の寺。西門は極楽の東門と信じられ、夕日を拝む信仰が続く。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-089",
+   "name": "ハルカス300（あべのハルカス展望台）",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市阿倍野区",
+   "lat": 34.645947,
+   "lng": 135.514267,
+   "description": "高300公尺大樓的展望臺，俯瞰大阪平原與海灣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "高300公尺大樓的展望臺，俯瞰大阪平原與海灣。"
+    },
+    "zh-Hans": {
+     "description": "高300公尺大楼的展望台，俯瞰大阪平原与海湾。"
+    },
+    "en": {
+     "description": "The observatory atop a 300 m tower, over the Osaka Plain and bay.",
+     "name": "Harukas 300 (Abeno Harukas)"
+    },
+    "ja": {
+     "description": "高さ300mのビルの展望台。大阪平野と湾を見渡す。"
     }
    }
   },
   {
    "id": "yuhi-029",
-   "name": "大阪市住之江区：大阪府咲洲庁舎（旧：WTCコスモタワー）展望台",
+   "name": "大阪府咲洲庁舎（旧：WTCコスモタワー）展望台",
    "prefecture": "大阪府",
    "address": "大阪府大阪市住之江区",
-   "lat": 34.638333,
-   "lng": 135.415,
-   "description": "位於大阪府的夕陽名所。",
+   "lat": 34.637931,
+   "lng": 135.414467,
+   "description": "高256公尺的前WTC大樓，55層高處俯瞰大阪灣。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%92%B2%E6%B4%B2%E5%BA%81%E8%88%8E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Osaka Prefectural Government Sakishima Building",
+     "description": "The 256 m former WTC tower on Osaka's bay front."
+    },
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "高256公尺的前WTC大樓，55層高處俯瞰大阪灣。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "高256公尺的前WTC大楼，55层高处俯瞰大阪湾。"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "高さ256mの旧WTC。地上55階の高層から大阪湾を望む。"
     }
    }
   },
   {
    "id": "yuhi-030",
-   "name": "大阪市此花区：舞洲スポーツアイランド（新夕陽ヶ丘、シーサイドプロムナード）",
+   "name": "舞洲スポーツアイランド（新夕陽ヶ丘、シーサイドプロムナード）",
    "prefecture": "大阪府",
    "address": "大阪府大阪市此花区",
    "lat": 34.664222,
    "lng": 135.395139,
-   "description": "位於大阪府的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E6%B4%B2%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+   "description": "大阪灣上的人工島，體育設施與海濱步道並列。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E6%B4%B2",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "大阪灣上的人工島，體育設施與海濱步道並列。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
+     "description": "大阪湾上的人工岛，体育设施与海滨步道并列。"
     },
     "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "A man-made island in Osaka Bay with sports grounds and a seaside promenade.",
+     "name": "Maishima Sports Island"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "大阪湾の人工島。スポーツ施設と海辺の遊歩道が並ぶ。"
     }
    }
   },
   {
    "id": "yuhi-031",
-   "name": "岸和田市：旧港、岸和田城",
+   "name": "旧港",
+   "prefecture": "大阪府",
+   "address": "大阪府岸和田市",
+   "lat": 34.468322,
+   "lng": 135.371338,
+   "description": "岸和田的舊港再開發區，商場與水岸相鄰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E3%82%AB%E3%83%B3%E3%82%AB%E3%83%B3%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%A2%E3%83%BC%E3%83%AB",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "岸和田的舊港再開發區，商場與水岸相鄰。"
+    },
+    "zh-Hans": {
+     "description": "岸和田的旧港再开发区，商场与水岸相邻。"
+    },
+    "en": {
+     "description": "Kishiwada's redeveloped old harbour, with shops by the water.",
+     "name": "Kishiwada Old Port"
+    },
+    "ja": {
+     "description": "岸和田の旧港を再開発した水辺。商業施設が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-090",
+   "name": "岸和田城",
    "prefecture": "大阪府",
    "address": "大阪府岸和田市",
    "lat": 34.458817,
    "lng": 135.370781,
-   "description": "位於大阪府的夕陽名所。",
+   "description": "別名千龜利城，城內神社以結緣聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E5%9F%8E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Kishiwada Castle",
+     "description": "Also called Chikiri Castle, with a shrine for matchmaking in its grounds."
+    },
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "別名千龜利城，城內神社以結緣聞名。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "别名千龟利城，城内神社以结缘闻名。"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "別名・千亀利城。城内の神社は縁結びで知られる。"
     }
    }
   },
   {
    "id": "yuhi-032",
-   "name": "泉佐野市：関西国際空港島（展望ホール、エアロプラザ、ホテル日航関西空港）",
+   "name": "関西国際空港島（展望ホール、エアロプラザ、ホテル日航関西空港）",
    "prefecture": "大阪府",
    "address": "大阪府泉佐野市",
    "lat": 34.434167,
    "lng": 135.232778,
-   "description": "位於大阪府的夕陽名所。",
+   "description": "海上機場島，自展望廳可見飛機與大阪灣夕陽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E8%A5%BF%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Kansai International Airport",
+     "description": "The offshore airport island, where aircraft cross the sunset over Osaka Bay."
+    },
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "海上機場島，自展望廳可見飛機與大阪灣夕陽。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "海上机场岛，自展望厅可见飞机与大阪湾夕阳。"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "海上空港の島。展望ホールから飛行機と大阪湾の夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-033",
-   "name": "泉南市：サザンビーチ、マーブルビーチ",
+   "name": "サザンビーチ",
    "prefecture": "大阪府",
    "address": "大阪府泉南市",
-   "lat": 34.36589,
-   "lng": 135.27344,
-   "description": "位於大阪府的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 34.38293,
+   "lng": 135.268806,
+   "description": "泉南市臨空城的海水浴場，正對大阪灣落日。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8A%E3%82%93%E3%81%8F%E3%81%86%E5%8D%97%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "泉南市臨空城的海水浴場，正對大阪灣落日。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
+     "description": "泉南市临空城的海水浴场，正对大阪湾落日。"
     },
     "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "A beach at Rinku in Sennan, facing the sunset across Osaka Bay.",
+     "name": "Southern Beach (Sennan)"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "泉南市りんくう南浜の海水浴場。大阪湾の夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-091",
+   "name": "マーブルビーチ",
+   "prefecture": "大阪府",
+   "address": "大阪府泉南市",
+   "lat": 34.412469,
+   "lng": 135.295489,
+   "description": "臨空公園沿岸鋪滿白色大理石卵石的海濱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8A%E3%82%93%E3%81%8F%E3%81%86%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "臨空公園沿岸鋪滿白色大理石卵石的海濱。"
+    },
+    "zh-Hans": {
+     "description": "临空公园沿岸铺满白色大理石卵石的海滨。"
+    },
+    "en": {
+     "description": "A shore of white marble pebbles along Rinku Park.",
+     "name": "Marble Beach"
+    },
+    "ja": {
+     "description": "りんくう公園の、白い大理石の玉石を敷いた浜。"
     }
    }
   },
   {
    "id": "yuhi-034",
-   "name": "阪南市：ぴちぴちビーチ及びせんなん里海公園人工磯浜",
+   "name": "ぴちぴちビーチ及びせんなん里海公園人工磯浜",
    "prefecture": "大阪府",
    "address": "大阪府阪南市",
-   "lat": 34.341306,
-   "lng": 135.200944,
-   "description": "位於大阪府的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E4%BD%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
-   "coord_precision": "approximate",
-   "coord_level": "site",
-   "i18n": {
-    "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
-    },
-    "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
-    },
-    "ja": {
-     "description": "大阪府にある夕陽の名所。"
-    }
-   }
-  },
-  {
-   "id": "yuhi-035",
-   "name": "岬町：長松海岸からせんなん里海公園周辺",
-   "prefecture": "大阪府",
-   "address": "大阪府岬町",
    "lat": 34.33675,
    "lng": 135.193972,
-   "description": "位於大阪府的夕陽名所。",
+   "description": "箱作海水浴場與人工磯濱相連的府營海濱公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%93%E3%81%AA%E3%82%93%E9%87%8C%E6%B5%B7%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "箱作海水浴場與人工磯濱相連的府營海濱公園。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
+     "description": "箱作海水浴场与人工矶滨相连的府营海滨公园。"
     },
     "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "A seaside park with the Hakotsukuri swimming beach and a man-made rocky shore.",
+     "name": "Pichipichi Beach and Sennan Satoumi Park"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "箱作の海水浴場と人工の磯浜がある府営の海浜公園。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-092",
+   "name": "二色の浜公園",
+   "prefecture": "大阪府",
+   "address": "大阪府貝塚市",
+   "lat": 34.436417,
+   "lng": 135.335667,
+   "description": "近木川河口的海濱公園，擁有海水浴場與松林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%89%B2%E3%81%AE%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishikinohama Park",
+     "description": "A seaside park at the Kogi River mouth, with a beach and pines."
+    },
+    "zh-Hant": {
+     "description": "近木川河口的海濱公園，擁有海水浴場與松林。"
+    },
+    "zh-Hans": {
+     "description": "近木川河口的海滨公园，拥有海水浴场与松林。"
+    },
+    "ja": {
+     "description": "近木川河口の海浜公園。海水浴場と松林がある。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-035",
+   "name": "長松海岸からせんなん里海公園周辺",
+   "prefecture": "大阪府",
+   "address": "大阪府岬町",
+   "lat": 34.33675,
+   "lng": 135.193972,
+   "description": "岬町淡輪至里海公園一帶的大阪灣海岸。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "岬町淡輪至里海公園一帶的大阪灣海岸。"
+    },
+    "zh-Hans": {
+     "description": "岬町淡轮至里海公园一带的大阪湾海岸。"
+    },
+    "en": {
+     "description": "The Osaka Bay shore from Nagamatsu to Sennan Satoumi Park.",
+     "name": "Nagamatsu Coast to Sennan Satoumi Park"
+    },
+    "ja": {
+     "description": "岬町の長松海岸から里海公園へ続く大阪湾の海辺。"
     }
    }
   },
   {
    "id": "yuhi-036",
-   "name": "豊能町、能勢町：妙見山",
+   "name": "妙見山",
    "prefecture": "大阪府",
    "address": "大阪府豊能町、能勢町",
    "lat": 34.928889,
    "lng": 135.466389,
-   "description": "位於大阪府的夕陽名所。",
+   "description": "大阪與兵庫交界的信仰之山，留有珍貴的山毛櫸林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E8%A6%8B%E5%B1%B1_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%E3%83%BB%E5%85%B5%E5%BA%AB%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Mount Myōken",
+     "description": "A mountain of worship on the Osaka–Hyogo border, with a rare beech wood."
+    },
     "zh-Hant": {
-     "description": "位於大阪府的夕陽名所。"
+     "description": "大阪與兵庫交界的信仰之山，留有珍貴的山毛櫸林。"
     },
     "zh-Hans": {
-     "description": "位于大阪府的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Osaka Prefecture."
+     "description": "大阪与兵库交界的信仰之山，留有珍贵的山毛榉林。"
     },
     "ja": {
-     "description": "大阪府にある夕陽の名所。"
+     "description": "大阪と兵庫にまたがる信仰の山。貴重なブナ林が残る。"
     }
    }
   },
   {
    "id": "yuhi-037",
-   "name": "淡路市：室津、富島",
+   "name": "室津",
    "prefecture": "兵庫県",
    "address": "兵庫県淡路市",
-   "lat": 34.43975,
-   "lng": 134.91494,
-   "description": "位於兵庫縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 34.509471,
+   "lng": 134.880954,
+   "description": "淡路島中部、面向播磨灘的海岸聚落。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%B4%A5_%28%E6%B7%A1%E8%B7%AF%E5%B8%82%29",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的夕陽名所。"
+     "description": "淡路島中部、面向播磨灘的海岸聚落。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的夕阳名所。"
+     "description": "淡路岛中部、面向播磨滩的海岸聚落。"
     },
     "en": {
-     "description": "A sunset spot in Hyogo Prefecture."
+     "description": "A village on Awaji's west coast, facing the Harima Sea.",
+     "name": "Murotsu (Awaji)"
     },
     "ja": {
-     "description": "兵庫県にある夕陽の名所。"
+     "description": "淡路島の中部、播磨灘に面した海辺の集落。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-093",
+   "name": "富島",
+   "prefecture": "兵庫県",
+   "address": "兵庫県淡路市",
+   "lat": 34.545744,
+   "lng": 134.927859,
+   "description": "淡路島北部、面向播磨灘的港町。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "淡路島北部、面向播磨灘的港町。"
+    },
+    "zh-Hans": {
+     "description": "淡路岛北部、面向播磨滩的港町。"
+    },
+    "en": {
+     "description": "A harbour town on northern Awaji, facing the Harima Sea.",
+     "name": "Toshima (Awaji)"
+    },
+    "ja": {
+     "description": "淡路島の北部、播磨灘に面した港町。"
     }
    }
   },
   {
    "id": "yuhi-038",
-   "name": "南あわじ市：慶野松原",
+   "name": "慶野松原",
    "prefecture": "兵庫県",
    "address": "兵庫県南あわじ市",
    "lat": 34.343611,
    "lng": 134.738333,
-   "description": "位於兵庫縣的夕陽名所。",
+   "description": "約2.5公里沙灘上生長約五萬株黑松，夕陽落入播磨灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%87%8E%E6%9D%BE%E5%8E%9F",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Keino-matsubara",
+     "description": "Some 50,000 black pines on 2.5 km of beach, facing sunset over the Harima Sea."
+    },
     "zh-Hant": {
-     "description": "位於兵庫縣的夕陽名所。"
+     "description": "約2.5公里沙灘上生長約五萬株黑松，夕陽落入播磨灘。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Hyogo Prefecture."
+     "description": "约2.5公里沙滩上生长约五万株黑松，夕阳落入播磨滩。"
     },
     "ja": {
-     "description": "兵庫県にある夕陽の名所。"
+     "description": "約2.5kmの浜に約5万本のクロマツ。播磨灘に日が沈む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-094",
+   "name": "大蔵海岸",
+   "prefecture": "兵庫県",
+   "address": "兵庫県明石市",
+   "lat": 34.6425,
+   "lng": 135.008333,
+   "description": "正對明石海峽大橋的人工海濱公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%94%B5%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "正對明石海峽大橋的人工海濱公園。"
+    },
+    "zh-Hans": {
+     "description": "正对明石海峡大桥的人工海滨公园。"
+    },
+    "en": {
+     "description": "A reclaimed seaside park facing the Akashi Kaikyo Bridge.",
+     "name": "Okura Beach"
+    },
+    "ja": {
+     "description": "明石海峡大橋を望む、埋め立ての海浜公園。"
     }
    }
   },
   {
    "id": "yuhi-039",
-   "name": "姫路市：姫路市立美術館",
+   "name": "姫路市立美術館",
    "prefecture": "兵庫県",
    "address": "兵庫県姫路市",
    "lat": 34.839722,
    "lng": 134.696667,
-   "description": "位於兵庫縣的夕陽名所。",
+   "description": "姬路公園內的美術館，紅磚建築與姬路城相映。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Himeji City Museum of Art",
+     "description": "A red-brick art museum in Himeji Park, with the castle behind."
+    },
     "zh-Hant": {
-     "description": "位於兵庫縣的夕陽名所。"
+     "description": "姬路公園內的美術館，紅磚建築與姬路城相映。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Hyogo Prefecture."
+     "description": "姬路公园内的美术馆，红砖建筑与姬路城相映。"
     },
     "ja": {
-     "description": "兵庫県にある夕陽の名所。"
+     "description": "姫路公園の美術館。赤れんがの建物の向こうに姫路城を望む。"
     }
    }
   },
   {
    "id": "yuhi-040",
-   "name": "播磨科学公園都市（上郡町、佐用町、たつの市）：播磨高原東小学校、テクノ中央交差点",
+   "name": "播磨高原東小学校",
    "prefecture": "兵庫県",
    "address": "兵庫県播磨科学公園都市（上郡町、佐用町、たつの市）",
    "lat": 34.938611,
    "lng": 134.444722,
-   "description": "位於兵庫縣的夕陽名所。",
+   "description": "播磨科學公園都市的小學，位於丘陵新市鎮高處。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A3%A8%E9%AB%98%E5%8E%9F%E5%BA%83%E5%9F%9F%E4%BA%8B%E5%8B%99%E7%B5%84%E5%90%88%E7%AB%8B%E6%92%AD%E7%A3%A8%E9%AB%98%E5%8E%9F%E6%9D%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的夕陽名所。"
+     "description": "播磨科學公園都市的小學，位於丘陵新市鎮高處。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的夕阳名所。"
+     "description": "播磨科学公园都市的小学，位于丘陵新市镇高处。"
     },
     "en": {
-     "description": "A sunset spot in Hyogo Prefecture."
+     "description": "A school in the hilltop new town of Harima Science Garden City.",
+     "name": "Harima Kogen Higashi Elementary School"
     },
     "ja": {
-     "description": "兵庫県にある夕陽の名所。"
+     "description": "播磨科学公園都市の丘の街にある小学校。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-095",
+   "name": "テクノ中央交差点",
+   "prefecture": "兵庫県",
+   "address": "兵庫県播磨科学公園都市（上郡町、佐用町、たつの市）",
+   "lat": 34.935833,
+   "lng": 134.442222,
+   "description": "播磨科學公園都市中心的路口，筆直道路盡頭日落。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "播磨科學公園都市中心的路口，筆直道路盡頭日落。"
+    },
+    "zh-Hans": {
+     "description": "播磨科学公园都市中心的路口，笔直道路尽头日落。"
+    },
+    "en": {
+     "description": "A crossroads in Harima Science Garden City, looking down a long straight road.",
+     "name": "Techno Chuo Intersection"
+    },
+    "ja": {
+     "description": "播磨科学公園都市の中心の交差点。まっすぐな道の先に日が沈む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-096",
+   "name": "新舞子浜",
+   "prefecture": "兵庫県",
+   "address": "兵庫県たつの市",
+   "lat": 34.772272,
+   "lng": 134.553156,
+   "description": "遠淺沙灘，退潮時大片沙紋映照晨昏光影。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "遠淺沙灘，退潮時大片沙紋映照晨昏光影。"
+    },
+    "zh-Hans": {
+     "description": "远浅沙滩，退潮时大片沙纹映照晨昏光影。"
+    },
+    "en": {
+     "description": "A shallow shore whose sand patterns glow at low tide.",
+     "name": "Shin-Maiko Beach"
+    },
+    "ja": {
+     "description": "遠浅の浜。干潮の砂の縞模様が光に映える。"
     }
    }
   },
   {
    "id": "yuhi-041",
-   "name": "赤穂市：赤穂御崎",
+   "name": "赤穂御崎",
    "prefecture": "兵庫県",
    "address": "兵庫県赤穂市",
-   "lat": 34.75,
-   "lng": 134.39,
-   "description": "位於兵庫縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 34.733041,
+   "lng": 134.401028,
+   "description": "瀨戶內海國立公園的岬角，燈塔、溫泉與臨海神社相鄰。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於兵庫縣的夕陽名所。"
+     "description": "瀨戶內海國立公園的岬角，燈塔、溫泉與臨海神社相鄰。"
     },
     "zh-Hans": {
-     "description": "位于兵库县的夕阳名所。"
+     "description": "濑户内海国立公园的岬角，灯塔、温泉与临海神社相邻。"
     },
     "en": {
-     "description": "A sunset spot in Hyogo Prefecture."
+     "description": "A cape in the Inland Sea National Park with a lighthouse, hot springs and a seaside shrine.",
+     "name": "Ako-Misaki"
     },
     "ja": {
-     "description": "兵庫県にある夕陽の名所。"
+     "description": "瀬戸内海国立公園の岬。灯台と温泉、海辺の神社が集まる。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-097",
+   "name": "今子浦",
+   "prefecture": "兵庫県",
+   "address": "兵庫県香美町",
+   "lat": 35.649014,
+   "lng": 134.643483,
+   "description": "名勝香住海岸的入江，夏季可見漁火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AD%90%E6%B5%A6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "名勝香住海岸的入江，夏季可見漁火。"
+    },
+    "zh-Hans": {
+     "description": "名胜香住海岸的入江，夏季可见渔火。"
+    },
+    "en": {
+     "description": "A cove on the scenic Kasumi Coast, with fishing lights offshore in summer.",
+     "name": "Imagoura"
+    },
+    "ja": {
+     "description": "名勝・香住海岸の入り江。夏は沖に漁火がともる。"
     }
    }
   },
   {
    "id": "yuhi-042",
-   "name": "奈良市：平城宮朱雀門、東大寺二月堂",
+   "name": "平城宮朱雀門",
    "prefecture": "奈良県",
    "address": "奈良県奈良市",
-   "lat": 34.6911,
-   "lng": 135.7956,
-   "description": "位於奈良縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%9F%8E%E5%AE%AE",
+   "lat": 34.685622,
+   "lng": 135.795327,
+   "description": "平城宮正門於1998年復原，夕陽剪影令人懷想古都。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "平城宮正門於1998年復原，夕陽剪影令人懷想古都。"
+    },
+    "zh-Hans": {
+     "description": "平城宫正门于1998年复原，夕阳剪影令人怀想古都。"
+    },
+    "en": {
+     "description": "The main gate of the Nara Palace, rebuilt in 1998, dark against the evening sky.",
+     "name": "Suzakumon Gate (Nara Palace)"
+    },
+    "ja": {
+     "description": "平城宮の正門。1998年に復元され、夕空に影を浮かべる。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-098",
+   "name": "東大寺二月堂",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.689278,
+   "lng": 135.844278,
+   "description": "以「取水」儀式聞名的佛堂，舞臺可俯瞰大佛殿與奈良落日。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E5%AF%BA%E4%BA%8C%E6%9C%88%E5%A0%82",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於奈良縣的夕陽名所。"
+     "description": "以「取水」儀式聞名的佛堂，舞臺可俯瞰大佛殿與奈良落日。"
     },
     "zh-Hans": {
-     "description": "位于奈良县的夕阳名所。"
+     "description": "以「取水」仪式闻名的佛堂，舞台可俯瞰大佛殿与奈良落日。"
     },
     "en": {
-     "description": "A sunset spot in Nara Prefecture."
+     "description": "The hall of the Omizutori rite, its balcony facing sunset over Nara.",
+     "name": "Nigatsu-do, Todai-ji"
     },
     "ja": {
-     "description": "奈良県にある夕陽の名所。"
+     "description": "お水取りの行われるお堂。舞台から大仏殿と奈良の街の夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-043",
-   "name": "和歌山市：和歌浦、雑賀崎",
+   "name": "和歌浦",
    "prefecture": "和歌山県",
    "address": "和歌山県和歌山市",
    "lat": 34.190808,
    "lng": 135.166617,
-   "description": "位於和歌山縣的夕陽名所。",
+   "description": "自《萬葉集》起即受歌詠的名勝，玉津島神社與東照宮相鄰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E6%B5%A6",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Wakaura",
+     "description": "A scenic bay sung of in the Man'yoshu, with old shrines along its shore."
+    },
     "zh-Hant": {
-     "description": "位於和歌山縣的夕陽名所。"
+     "description": "自《萬葉集》起即受歌詠的名勝，玉津島神社與東照宮相鄰。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Wakayama Prefecture."
+     "description": "自《万叶集》起即受歌咏的名胜，玉津岛神社与东照宫相邻。"
     },
     "ja": {
-     "description": "和歌山県にある夕陽の名所。"
+     "description": "『万葉集』に詠まれた景勝地。玉津島神社や東照宮が立つ。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-099",
+   "name": "雑賀崎",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.1901,
+   "lng": 135.1435,
+   "description": "和歌浦殘存的自然岬岸，俯瞰漁村與海。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%B3%80%E5%B4%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "和歌浦殘存的自然岬岸，俯瞰漁村與海。"
+    },
+    "zh-Hans": {
+     "description": "和歌浦残存的自然岬岸，俯瞰渔村与海。"
+    },
+    "en": {
+     "description": "A natural headland at Wakanoura above a hillside fishing village.",
+     "name": "Saikazaki"
+    },
+    "ja": {
+     "description": "和歌の浦に残る自然の岬。漁師町と海を見下ろす。"
     }
    }
   },
   {
    "id": "yuhi-044",
-   "name": "由良町：白崎海洋公園、戸津井漁港",
+   "name": "白崎海洋公園",
    "prefecture": "和歌山県",
    "address": "和歌山県由良町",
-   "lat": 33.977083,
-   "lng": 135.072556,
-   "description": "位於和歌山縣的夕陽名所。",
+   "lat": 33.976667,
+   "lng": 135.070333,
+   "description": "由雪白石灰岩環繞的海邊公園，與藍海夕色相映。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B4%8E%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Shirasaki Kaiyo park",
+     "description": "A seaside park ringed by snow-white limestone."
+    },
     "zh-Hant": {
-     "description": "位於和歌山縣的夕陽名所。"
+     "description": "由雪白石灰岩環繞的海邊公園，與藍海夕色相映。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Wakayama Prefecture."
+     "description": "由雪白石灰岩环绕的海边公园，与蓝海夕色相映。"
     },
     "ja": {
-     "description": "和歌山県にある夕陽の名所。"
+     "description": "真っ白な石灰岩に囲まれた海辺の公園。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-100",
+   "name": "戸津井漁港",
+   "prefecture": "和歌山県",
+   "address": "和歌山県由良町",
+   "lat": 33.98729,
+   "lng": 135.09611,
+   "description": "由良町面向紀伊水道的小漁港。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "由良町面向紀伊水道的小漁港。"
+    },
+    "zh-Hans": {
+     "description": "由良町面向纪伊水道的小渔港。"
+    },
+    "en": {
+     "description": "A small fishing harbour on the Kii Channel.",
+     "name": "Totsui Fishing Port"
+    },
+    "ja": {
+     "description": "由良町の紀伊水道に面した小さな漁港。"
     }
    }
   },
   {
    "id": "yuhi-045",
-   "name": "白浜町：円月島（瀬戸）、白良浜",
+   "name": "円月島（瀬戸）",
    "prefecture": "和歌山県",
    "address": "和歌山県白浜町",
-   "lat": 33.682917,
-   "lng": 135.343753,
-   "description": "位於和歌山縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%AF%E6%B5%9C",
+   "lat": 33.689996,
+   "lng": 135.336431,
+   "description": "中央有海蝕洞的小島，春分、秋分前後夕陽可穿過洞口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B6%8B_%28%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的夕陽名所。"
+     "description": "中央有海蝕洞的小島，春分、秋分前後夕陽可穿過洞口。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的夕阳名所。"
+     "description": "中央有海蚀洞的小岛，春分、秋分前后夕阳可穿过洞口。"
     },
     "en": {
-     "description": "A sunset spot in Wakayama Prefecture."
+     "description": "An islet with a sea-cut hole; around the equinoxes the setting sun shines through it.",
+     "name": "Engetsu Island"
     },
     "ja": {
-     "description": "和歌山県にある夕陽の名所。"
+     "description": "海食洞の開いた島。春分・秋分のころ、穴を通して夕日が見える。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-101",
+   "name": "白良浜",
+   "prefecture": "和歌山県",
+   "address": "和歌山県白浜町",
+   "lat": 33.682917,
+   "lng": 135.343753,
+   "description": "石英含量約九成的白沙灘，為白濱代表景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%AF%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirarahama",
+     "description": "A brilliant white beach whose sand is about 90% quartz."
+    },
+    "zh-Hant": {
+     "description": "石英含量約九成的白沙灘，為白濱代表景觀。"
+    },
+    "zh-Hans": {
+     "description": "石英含量约九成的白沙滩，为白滨代表景观。"
+    },
+    "ja": {
+     "description": "石英が約9割を占める白い砂浜。白浜の顔。"
     }
    }
   },
   {
    "id": "yuhi-046",
-   "name": "高野町：大門",
+   "name": "大門",
    "prefecture": "和歌山県",
    "address": "和歌山県高野町",
-   "lat": 34.217778,
-   "lng": 135.583333,
-   "description": "位於和歌山縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%B1%B1",
+   "lat": 34.214083,
+   "lng": 135.584167,
+   "description": "高野山西口的總門，於此可望夕陽沒入群山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E5%B3%AF%E5%AF%BA",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於和歌山縣的夕陽名所。"
+     "description": "高野山西口的總門，於此可望夕陽沒入群山。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的夕阳名所。"
+     "description": "高野山西口的总门，于此可望夕阳没入群山。"
     },
     "en": {
-     "description": "A sunset spot in Wakayama Prefecture."
+     "description": "The great western gate of Koyasan, facing sunset over ranks of hills.",
+     "name": "Daimon Gate (Koyasan)"
     },
     "ja": {
-     "description": "和歌山県にある夕陽の名所。"
+     "description": "高野山の西の入口に立つ総門。山並みに沈む夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-047",
-   "name": "串本町：潮岬",
+   "name": "潮岬",
    "prefecture": "和歌山県",
    "address": "和歌山県串本町",
-   "lat": 33.4375,
-   "lng": 135.754444,
-   "description": "位於和歌山縣的夕陽名所。",
+   "lat": 33.433056,
+   "lng": 135.7625,
+   "description": "本州最南端的岬角，西南端立有燈塔。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%BD%AE%E5%B2%AC",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Cape Shionomisaki",
+     "description": "The southernmost cape of Honshu, marked by a lighthouse."
+    },
     "zh-Hant": {
-     "description": "位於和歌山縣的夕陽名所。"
+     "description": "本州最南端的岬角，西南端立有燈塔。"
     },
     "zh-Hans": {
-     "description": "位于和歌山县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Wakayama Prefecture."
+     "description": "本州最南端的岬角，西南端立有灯塔。"
     },
     "ja": {
-     "description": "和歌山県にある夕陽の名所。"
+     "description": "本州最南端の岬。南西端に灯台が立つ。"
     }
    }
   },
   {
    "id": "yuhi-048",
-   "name": "鳥取市：鳥取砂丘",
+   "name": "鳥取砂丘",
    "prefecture": "鳥取県",
    "address": "鳥取県鳥取市",
-   "lat": 35.54,
-   "lng": 134.2275,
-   "description": "位於鳥取縣的夕陽名所。",
+   "lat": 35.5425,
+   "lng": 134.230278,
+   "description": "日本具代表性的海岸沙丘，夕陽加深起伏與風紋的陰影。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Tottori Sand Dunes",
+     "description": "Japan's best-known coastal dunes, their ripples deepened by low light."
+    },
     "zh-Hant": {
-     "description": "位於鳥取縣的夕陽名所。"
+     "description": "日本具代表性的海岸沙丘，夕陽加深起伏與風紋的陰影。"
     },
     "zh-Hans": {
-     "description": "位于鸟取县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Tottori Prefecture."
+     "description": "日本具代表性的海岸沙丘，夕阳加深起伏与风纹的阴影。"
     },
     "ja": {
-     "description": "鳥取県にある夕陽の名所。"
+     "description": "日本を代表する海岸砂丘。夕日が起伏と風紋の影を深める。"
     }
    }
   },
   {
    "id": "yuhi-049",
-   "name": "松江市：島根県立美術館",
+   "name": "島根県立美術館",
    "prefecture": "島根県",
    "address": "島根県松江市",
    "lat": 35.459639,
    "lng": 133.052583,
-   "description": "位於島根縣的夕陽名所。",
+   "description": "宍道湖東南岸的美術館，西側全面玻璃，專為觀賞落日而設計。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Shimane Art Museum",
+     "description": "A lakeside museum whose glass west wall was designed for sunsets over Lake Shinji."
+    },
     "zh-Hant": {
-     "description": "位於島根縣的夕陽名所。"
+     "description": "宍道湖東南岸的美術館，西側全面玻璃，專為觀賞落日而設計。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Shimane Prefecture."
+     "description": "宍道湖东南岸的美术馆，西侧全面玻璃，专为观赏落日而设计。"
     },
     "ja": {
-     "description": "島根県にある夕陽の名所。"
+     "description": "宍道湖の東南岸に立つ美術館。西側は全面ガラスで夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-050",
-   "name": "出雲市：道の駅キララ多伎",
+   "name": "道の駅キララ多伎",
    "prefecture": "島根県",
    "address": "島根県出雲市",
    "lat": 35.290778,
    "lng": 132.6325,
-   "description": "位於島根縣的夕陽名所。",
+   "description": "國道9號旁的休息站，緊鄰日本海沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%82%AD%E3%83%A9%E3%83%A9%E5%A4%9A%E4%BC%8E",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Roadside station Kirara-Taki",
+     "description": "A roadside station on Route 9 beside the Sea of Japan."
+    },
     "zh-Hant": {
-     "description": "位於島根縣的夕陽名所。"
+     "description": "國道9號旁的休息站，緊鄰日本海沙灘。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Shimane Prefecture."
+     "description": "国道9号旁的休息站，紧邻日本海沙滩。"
     },
     "ja": {
-     "description": "島根県にある夕陽の名所。"
+     "description": "国道9号の道の駅。日本海の浜に面する。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-102",
+   "name": "見晴らしの丘公園",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.288412,
+   "lng": 132.651282,
+   "description": "出雲市日本海旁山丘上的露營公園。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "出雲市日本海旁山丘上的露營公園。"
+    },
+    "zh-Hans": {
+     "description": "出云市日本海旁山丘上的露营公园。"
+    },
+    "en": {
+     "description": "A hilltop campsite park in Izumo overlooking the Sea of Japan.",
+     "name": "Miharashi-no-oka Park"
+    },
+    "ja": {
+     "description": "出雲市の日本海を望む丘のキャンプ場。"
     }
    }
   },
   {
    "id": "yuhi-051",
-   "name": "隠岐郡西ノ島町：国賀海岸",
+   "name": "国賀海岸",
    "prefecture": "島根県",
    "address": "島根県隠岐郡西ノ島町",
    "lat": 36.103333,
    "lng": 132.967778,
-   "description": "位於島根縣的夕陽名所。",
+   "description": "隱岐西之島約13公里的巨大海蝕崖海岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%B3%80%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Kuniga coast",
+     "description": "Some 13 km of towering sea cliffs on Nishinoshima, Oki Islands."
+    },
     "zh-Hant": {
-     "description": "位於島根縣的夕陽名所。"
+     "description": "隱岐西之島約13公里的巨大海蝕崖海岸。"
     },
     "zh-Hans": {
-     "description": "位于岛根县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Shimane Prefecture."
+     "description": "隐岐西之岛约13公里的巨大海蚀崖海岸。"
     },
     "ja": {
-     "description": "島根県にある夕陽の名所。"
+     "description": "隠岐・西ノ島に約13km続く大海食崖の海岸。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-103",
+   "name": "赤尾展望所",
+   "prefecture": "島根県",
+   "address": "島根県西ノ島町",
+   "lat": 36.087611,
+   "lng": 132.959611,
+   "description": "一望國賀海岸的展望處，列為隱岐地質公園景點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B0%BE%E5%B1%95%E6%9C%9B%E6%89%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "一望國賀海岸的展望處，列為隱岐地質公園景點。"
+    },
+    "zh-Hans": {
+     "description": "一望国贺海岸的展望处，列为隐岐地质公园景点。"
+    },
+    "en": {
+     "description": "A lookout over the whole Kuniga Coast, a site of the Oki Geopark.",
+     "name": "Akao Lookout"
+    },
+    "ja": {
+     "description": "国賀海岸を一望する展望所。隠岐ジオパークの見どころ。"
     }
    }
   },
   {
    "id": "yuhi-052",
-   "name": "倉敷市：鷲羽山",
+   "name": "鷲羽山",
    "prefecture": "岡山県",
    "address": "岡山県倉敷市",
    "lat": 34.435478,
    "lng": 133.812447,
-   "description": "位於岡山縣的夕陽名所。",
+   "description": "正對瀨戶大橋與鹽飽諸島的瞭望勝地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%BE%BD%E5%B1%B1",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Washuzan Hill",
+     "description": "A hill overlooking the Great Seto Bridge and the Shiwaku Islands."
+    },
     "zh-Hant": {
-     "description": "位於岡山縣的夕陽名所。"
+     "description": "正對瀨戶大橋與鹽飽諸島的瞭望勝地。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Okayama Prefecture."
+     "description": "正对濑户大桥与盐饱诸岛的瞭望胜地。"
     },
     "ja": {
-     "description": "岡山県にある夕陽の名所。"
+     "description": "瀬戸大橋と塩飽諸島を一望する展望の山。"
     }
    }
   },
   {
    "id": "yuhi-053",
-   "name": "瀬戸内市：牛窓フェリー乗り場、天神社、大阪城築城残石群展望台",
+   "name": "牛窓フェリー乗り場",
    "prefecture": "岡山県",
    "address": "岡山県瀬戸内市",
-   "lat": 34.696352,
-   "lng": 133.937537,
-   "description": "位於岡山縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E7%A4%BE",
-   "coord_precision": "exact",
+   "lat": 34.628302,
+   "lng": 134.159125,
+   "description": "有「日本愛琴海」之稱的牛窗港口，橄欖與帆船相伴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E7%AA%93%E6%B8%AF",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "有「日本愛琴海」之稱的牛窗港口，橄欖與帆船相伴。"
+    },
+    "zh-Hans": {
+     "description": "有「日本爱琴海」之称的牛窗港口，橄榄与帆船相伴。"
+    },
+    "en": {
+     "description": "The harbour of Ushimado, called Japan's Aegean for its olives and yachts.",
+     "name": "Ushimado Ferry Landing"
+    },
+    "ja": {
+     "description": "「日本のエーゲ海」牛窓の港。オリーブとヨットの町。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-104",
+   "name": "天神社",
+   "prefecture": "岡山県",
+   "address": "岡山県瀬戸内市",
+   "lat": 34.616908,
+   "lng": 134.165769,
+   "description": "牛窗面向瀨戶內海的天神社，以夕陽景觀聞名。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於岡山縣的夕陽名所。"
+     "description": "牛窗面向瀨戶內海的天神社，以夕陽景觀聞名。"
     },
     "zh-Hans": {
-     "description": "位于冈山县的夕阳名所。"
+     "description": "牛窗面向濑户内海的天神社，以夕阳景观闻名。"
     },
     "en": {
-     "description": "A sunset spot in Okayama Prefecture."
+     "description": "A Tenjin shrine in Ushimado looking over the Inland Sea.",
+     "name": "Tenjin-sha Shrine (Ushimado)"
     },
     "ja": {
-     "description": "岡山県にある夕陽の名所。"
+     "description": "牛窓の瀬戸内海を望む天神社。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-105",
+   "name": "大阪城築城残石群展望台",
+   "prefecture": "岡山県",
+   "address": "岡山県瀬戸内市",
+   "lat": 34.608611,
+   "lng": 134.183333,
+   "description": "前島上留有為修築大坂城開採的石材，展望處俯瞰群島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E5%B3%B6_%28%E5%B2%A1%E5%B1%B1%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "前島上留有為修築大坂城開採的石材，展望處俯瞰群島。"
+    },
+    "zh-Hans": {
+     "description": "前岛上留有为修筑大坂城开采的石材，展望处俯瞰群岛。"
+    },
+    "en": {
+     "description": "A lookout on Maejima, where stones cut for Osaka Castle still lie.",
+     "name": "Osaka Castle Leftover Stones Lookout"
+    },
+    "ja": {
+     "description": "前島に残る大坂城築城の残石。展望台から島々を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-106",
+   "name": "白石島",
+   "prefecture": "岡山県",
+   "address": "岡山県笠岡市",
+   "lat": 34.403117,
+   "lng": 133.515124,
+   "description": "全島列為國家名勝，奇岩與海水浴場相映。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "全島列為國家名勝，奇岩與海水浴場相映。"
+    },
+    "zh-Hans": {
+     "description": "全岛列为国家名胜，奇岩与海水浴场相映。"
+    },
+    "en": {
+     "description": "An island designated in its entirety as a national place of scenic beauty.",
+     "name": "Shiraishi Island"
+    },
+    "ja": {
+     "description": "全島が国の名勝。奇岩と海水浴場の島。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-107",
+   "name": "真鍋島",
+   "prefecture": "岡山県",
+   "address": "岡山県笠岡市",
+   "lat": 34.353889,
+   "lng": 133.577778,
+   "description": "笠岡諸島之一，保存古老漁村街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%8D%8B%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Manabeshima",
+     "description": "One of the Kasaoka Islands, with an old fishing village."
+    },
+    "zh-Hant": {
+     "description": "笠岡諸島之一，保存古老漁村街道。"
+    },
+    "zh-Hans": {
+     "description": "笠冈诸岛之一，保存古老渔村街道。"
+    },
+    "ja": {
+     "description": "笠岡諸島の島。昔ながらの漁村の町並みが残る。"
     }
    }
   },
   {
    "id": "yuhi-054",
-   "name": "広島市：原爆ドーム",
+   "name": "原爆ドーム",
    "prefecture": "広島県",
    "address": "広島県広島市",
    "lat": 34.395556,
    "lng": 132.453611,
-   "description": "位於廣島縣的夕陽名所。",
+   "description": "見證核爆的世界遺產，傍晚於元安川畔靜靜佇立。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Hiroshima Peace Memorial",
+     "description": "The World Heritage ruin of the atomic bombing, by the river at dusk."
+    },
     "zh-Hant": {
-     "description": "位於廣島縣的夕陽名所。"
+     "description": "見證核爆的世界遺產，傍晚於元安川畔靜靜佇立。"
     },
     "zh-Hans": {
-     "description": "位于广岛县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Hiroshima Prefecture."
+     "description": "见证核爆的世界遗产，傍晚于元安川畔静静伫立。"
     },
     "ja": {
-     "description": "広島県にある夕陽の名所。"
+     "description": "被爆の惨禍を伝える世界遺産。夕暮れの元安川のほとりに立つ。"
     }
    }
   },
   {
    "id": "yuhi-055",
-   "name": "萩市：笠山、菊ヶ浜",
+   "name": "笠山",
    "prefecture": "山口県",
    "address": "山口県萩市",
    "lat": 34.449611,
    "lng": 131.401861,
-   "description": "位於山口縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E5%B1%B1",
-   "coord_precision": "approximate",
+   "description": "標高112公尺的小火山，可望日本海島嶼。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的夕陽名所。"
+     "description": "標高112公尺的小火山，可望日本海島嶼。"
     },
     "zh-Hans": {
-     "description": "位于山口县的夕阳名所。"
+     "description": "标高112公尺的小火山，可望日本海岛屿。"
     },
     "en": {
-     "description": "A sunset spot in Yamaguchi Prefecture."
+     "description": "A tiny 112 m volcano looking out to islands in the Sea of Japan.",
+     "name": "Mt. Kasayama"
     },
     "ja": {
-     "description": "山口県にある夕陽の名所。"
+     "description": "標高112mの小さな火山。日本海の島々を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-108",
+   "name": "菊ヶ浜",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.416139,
+   "lng": 131.384439,
+   "description": "萩城遺跡與指月山旁的白沙灘。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E3%83%B6%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "萩城遺跡與指月山旁的白沙灘。"
+    },
+    "zh-Hans": {
+     "description": "萩城遗迹与指月山旁的白沙滩。"
+    },
+    "en": {
+     "description": "A white beach beside the ruins of Hagi Castle.",
+     "name": "Kikugahama"
+    },
+    "ja": {
+     "description": "萩城跡と指月山のそばに広がる白い砂浜。"
     }
    }
   },
   {
    "id": "yuhi-056",
-   "name": "山陽小野田市：きららビーチ焼野、竜王山公園",
+   "name": "きららビーチ焼野",
+   "prefecture": "山口県",
+   "address": "山口県山陽小野田市",
+   "lat": 33.957696,
+   "lng": 131.172307,
+   "description": "山陽小野田市面向周防灘的人工海灘。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "山陽小野田市面向周防灘的人工海灘。"
+    },
+    "zh-Hans": {
+     "description": "山阳小野田市面向周防滩的人工海滩。"
+    },
+    "en": {
+     "description": "A beach in San'yo-Onoda facing the Suo Sea.",
+     "name": "Kirara Beach Yakeno"
+    },
+    "ja": {
+     "description": "山陽小野田市の周防灘に面した浜。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-109",
+   "name": "竜王山公園",
    "prefecture": "山口県",
    "address": "山口県山陽小野田市",
    "lat": 33.956444,
    "lng": 131.167972,
-   "description": "位於山口縣的夕陽名所。",
+   "description": "山頂360度展望，約一萬株櫻花，夕陽落入瀨戶內海。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E7%8E%8B%E5%B1%B1_%28%E5%B1%B1%E5%8F%A3%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於山口縣的夕陽名所。"
+     "description": "山頂360度展望，約一萬株櫻花，夕陽落入瀨戶內海。"
     },
     "zh-Hans": {
-     "description": "位于山口县的夕阳名所。"
+     "description": "山顶360度展望，约一万株樱花，夕阳落入濑户内海。"
     },
     "en": {
-     "description": "A sunset spot in Yamaguchi Prefecture."
+     "description": "A summit with all-round views, some 10,000 cherries and Inland Sea sunsets.",
+     "name": "Ryuozan Park"
     },
     "ja": {
-     "description": "山口県にある夕陽の名所。"
+     "description": "山頂から360度の眺め。約1万本の桜と瀬戸内海の夕日。"
     }
    }
   },
   {
    "id": "yuhi-057",
-   "name": "小豆島（土庄町、小豆島町）：夕陽ヶ丘から屋形崎、三都半島",
+   "name": "夕陽ヶ丘から屋形崎",
    "prefecture": "香川県",
    "address": "香川県小豆島（土庄町、小豆島町）",
-   "lat": 34.513611,
-   "lng": 134.285556,
-   "description": "位於香川縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6",
+   "lat": 34.521765,
+   "lng": 134.21754,
+   "description": "小豆島西北岸沿線，隔瀨戶內海望夕陽。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的夕陽名所。"
+     "description": "小豆島西北岸沿線，隔瀨戶內海望夕陽。"
     },
     "zh-Hans": {
-     "description": "位于香川县的夕阳名所。"
+     "description": "小豆岛西北岸沿线，隔濑户内海望夕阳。"
     },
     "en": {
-     "description": "A sunset spot in Kagawa Prefecture."
+     "description": "The north-western shore of Shodoshima, facing sunsets over the Inland Sea.",
+     "name": "Yuhigaoka to Yakatazaki"
     },
     "ja": {
-     "description": "香川県にある夕陽の名所。"
+     "description": "小豆島の北西岸。瀬戸内海の島影に沈む夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-110",
+   "name": "三都半島",
+   "prefecture": "香川県",
+   "address": "香川県小豆島（土庄町、小豆島町）",
+   "lat": 34.428182,
+   "lng": 134.237439,
+   "description": "小豆島南部突出的半島，面向瀨戶內海。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "小豆島南部突出的半島，面向瀨戶內海。"
+    },
+    "zh-Hans": {
+     "description": "小豆岛南部突出的半岛，面向濑户内海。"
+    },
+    "en": {
+     "description": "A peninsula reaching south from Shodoshima into the Inland Sea.",
+     "name": "Mito Peninsula"
+    },
+    "ja": {
+     "description": "小豆島の南に突き出た半島。瀬戸内海に面する。"
     }
    }
   },
   {
    "id": "yuhi-058",
-   "name": "高松市：屋島、女木島",
+   "name": "屋島",
    "prefecture": "香川県",
    "address": "香川県高松市",
-   "lat": 34.395278,
-   "lng": 134.048611,
-   "description": "位於香川縣的夕陽名所。",
-   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E6%9C%A8%E5%B3%B6",
-   "coord_precision": "approximate",
+   "lat": 34.355833,
+   "lng": 134.104722,
+   "description": "源平古戰場的熔岩臺地，夕陽映照瀨戶內海與高松市街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%B3%B6",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的夕陽名所。"
+     "description": "源平古戰場的熔岩臺地，夕陽映照瀨戶內海與高松市街。"
     },
     "zh-Hans": {
-     "description": "位于香川县的夕阳名所。"
+     "description": "源平古战场的熔岩台地，夕阳映照濑户内海与高松市街。"
     },
     "en": {
-     "description": "A sunset spot in Kagawa Prefecture."
+     "description": "A lava plateau and Genpei battle site above Takamatsu and the Inland Sea.",
+     "name": "Yashima"
     },
     "ja": {
-     "description": "香川県にある夕陽の名所。"
+     "description": "源平の古戦場として知られる台地。瀬戸内海と高松の街を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-111",
+   "name": "女木島",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.395278,
+   "lng": 134.05,
+   "description": "桃太郎傳說中的「鬼島」，山頂可環視瀨戶內海群島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E6%9C%A8%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Megijima",
+     "description": "The \"Ogre Island\" of the Momotaro legend, with a summit view over the islands."
+    },
+    "zh-Hant": {
+     "description": "桃太郎傳說中的「鬼島」，山頂可環視瀨戶內海群島。"
+    },
+    "zh-Hans": {
+     "description": "桃太郎传说中的「鬼岛」，山顶可环视濑户内海群岛。"
+    },
+    "ja": {
+     "description": "桃太郎伝説の「鬼ヶ島」。山頂から多島海を見渡す。"
     }
    }
   },
   {
    "id": "yuhi-059",
-   "name": "観音寺市：琴弾公園内の有明浜と展望台",
+   "name": "琴弾公園内の有明浜と展望台",
    "prefecture": "香川県",
    "address": "香川県観音寺市",
    "lat": 34.133558,
    "lng": 133.642225,
-   "description": "位於香川縣的夕陽名所。",
+   "description": "俯瞰巨大的寬永通寶沙畫與約2公里長的有明濱。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E5%BC%BE%E5%85%AC%E5%9C%92",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Kotohiki Park",
+     "description": "A lookout above a giant coin drawn in sand and the long Ariake Beach."
+    },
     "zh-Hant": {
-     "description": "位於香川縣的夕陽名所。"
+     "description": "俯瞰巨大的寬永通寶沙畫與約2公里長的有明濱。"
     },
     "zh-Hans": {
-     "description": "位于香川县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Kagawa Prefecture."
+     "description": "俯瞰巨大的宽永通宝沙画与约2公里长的有明滨。"
     },
     "ja": {
-     "description": "香川県にある夕陽の名所。"
+     "description": "寛永通宝の砂絵と約2kmの有明浜を見下ろす。"
     }
    }
   },
   {
    "id": "yuhi-060",
-   "name": "三豊市：仁尾海岸緑地、父母ヶ浜海岸",
+   "name": "仁尾海岸緑地",
+   "prefecture": "香川県",
+   "address": "香川県三豊市",
+   "lat": 34.191931,
+   "lng": 133.659521,
+   "description": "三豐市仁尾町面向燧灘的海岸綠地。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "三豐市仁尾町面向燧灘的海岸綠地。"
+    },
+    "zh-Hans": {
+     "description": "三丰市仁尾町面向燧滩的海岸绿地。"
+    },
+    "en": {
+     "description": "A green strip on the Hiuchi Sea at Nio.",
+     "name": "Nio Seaside Park"
+    },
+    "ja": {
+     "description": "三豊市仁尾町の燧灘に面した海辺の緑地。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-112",
+   "name": "父母ヶ浜海岸",
    "prefecture": "香川県",
    "address": "香川県三豊市",
    "lat": 34.188333,
    "lng": 133.649083,
-   "description": "位於香川縣的夕陽名所。",
+   "description": "退潮時水窪如鏡，倒映夕陽與人影。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E6%AF%8D%E3%83%B6%E6%B5%9C",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Chichibugahama",
+     "description": "A beach whose low-tide pools mirror the sunset like glass."
+    },
     "zh-Hant": {
-     "description": "位於香川縣的夕陽名所。"
+     "description": "退潮時水窪如鏡，倒映夕陽與人影。"
     },
     "zh-Hans": {
-     "description": "位于香川县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Kagawa Prefecture."
+     "description": "退潮时水洼如镜，倒映夕阳与人影。"
     },
     "ja": {
-     "description": "香川県にある夕陽の名所。"
+     "description": "干潮の潮だまりが鏡のように夕日と人影を映す。"
     }
    }
   },
   {
    "id": "yuhi-061",
-   "name": "三豊市：紫雲出山山頂展望台、鴨ノ越",
+   "name": "紫雲出山山頂展望台",
    "prefecture": "香川県",
    "address": "香川県三豊市",
-   "lat": 34.243333,
-   "lng": 133.596667,
-   "description": "位於香川縣的夕陽名所。",
+   "lat": 34.2447,
+   "lng": 133.5956,
+   "description": "標高352公尺，山頂公園俯瞰瀨戶內海，春季櫻花盛開。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E9%9B%B2%E5%87%BA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shiude",
+     "description": "A 352 m hill whose cherry-planted summit looks over the Inland Sea."
+    },
+    "zh-Hant": {
+     "description": "標高352公尺，山頂公園俯瞰瀨戶內海，春季櫻花盛開。"
+    },
+    "zh-Hans": {
+     "description": "标高352公尺，山顶公园俯瞰濑户内海，春季樱花盛开。"
+    },
+    "ja": {
+     "description": "標高352m。桜の咲く山頂の公園から瀬戸内海を見下ろす。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-113",
+   "name": "鴨ノ越",
+   "prefecture": "香川県",
+   "address": "香川県三豊市",
+   "lat": 34.218333,
+   "lng": 133.609167,
+   "description": "莊內半島的海岸，退潮時可望沙洲相連的小島。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於香川縣的夕陽名所。"
+     "description": "莊內半島的海岸，退潮時可望沙洲相連的小島。"
     },
     "zh-Hans": {
-     "description": "位于香川县的夕阳名所。"
+     "description": "庄内半岛的海岸，退潮时可望沙洲相连的小岛。"
     },
     "en": {
-     "description": "A sunset spot in Kagawa Prefecture."
+     "description": "A shore on the Shonai Peninsula, where a sandbar appears towards an islet at low tide.",
+     "name": "Kamonokoshi"
     },
     "ja": {
-     "description": "香川県にある夕陽の名所。"
+     "description": "荘内半島の海岸。干潮時に沖の小島へ砂の道が現れる。"
     }
    }
   },
   {
    "id": "yuhi-062",
-   "name": "伊予市：恋人岬、上灘漁港",
+   "name": "恋人岬",
    "prefecture": "愛媛県",
    "address": "愛媛県伊予市",
-   "lat": 33.75744,
-   "lng": 132.70367,
-   "description": "位於愛媛縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 33.685222,
+   "lng": 132.634222,
+   "description": "雙海海濱公園內的岬，伊予灘夕陽聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%9F%E3%81%BF%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於愛媛縣的夕陽名所。"
+     "description": "雙海海濱公園內的岬，伊予灘夕陽聞名。"
     },
     "zh-Hans": {
-     "description": "位于爱媛县的夕阳名所。"
+     "description": "双海海滨公园内的岬，伊予滩夕阳闻名。"
     },
     "en": {
-     "description": "A sunset spot in Ehime Prefecture."
+     "description": "A point in Futami Seaside Park, celebrated for sunsets over the Iyo Sea.",
+     "name": "Lovers' Cape (Futami)"
     },
     "ja": {
-     "description": "愛媛県にある夕陽の名所。"
+     "description": "双海の海浜公園にある岬。伊予灘に沈む夕日で知られる。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-114",
+   "name": "上灘漁港",
+   "prefecture": "愛媛県",
+   "address": "愛媛県伊予市",
+   "lat": 33.673651,
+   "lng": 132.666341,
+   "description": "雙海町的小漁港，伊予灘夕陽聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E4%B8%8A%E7%81%98%E9%A7%85",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "雙海町的小漁港，伊予灘夕陽聞名。"
+    },
+    "zh-Hans": {
+     "description": "双海町的小渔港，伊予滩夕阳闻名。"
+    },
+    "en": {
+     "description": "A fishing port in Futami on the Iyo Sea.",
+     "name": "Kaminada Fishing Port"
+    },
+    "ja": {
+     "description": "双海町の漁港。伊予灘に日が沈む。"
     }
    }
   },
   {
    "id": "yuhi-063",
-   "name": "宿毛市：咸陽島、サニーサイドパーク",
+   "name": "咸陽島",
    "prefecture": "高知県",
    "address": "高知県宿毛市",
    "lat": 32.913611,
    "lng": 132.683611,
-   "description": "位於高知縣的夕陽名所。",
+   "description": "宿毛灣的小島，退潮時可步行登島；冬季以「不倒翁夕陽」聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%92%B8%E9%99%BD%E5%B3%B6",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kan'yō Island",
+     "description": "An islet in Sukumo Bay reached on foot at low tide, known for \"daruma\" mirage sunsets in winter."
+    },
+    "zh-Hant": {
+     "description": "宿毛灣的小島，退潮時可步行登島；冬季以「不倒翁夕陽」聞名。"
+    },
+    "zh-Hans": {
+     "description": "宿毛湾的小岛，退潮时可步行登岛；冬季以「不倒翁夕阳」闻名。"
+    },
+    "ja": {
+     "description": "宿毛湾の小島。干潮時は歩いて渡れる。冬は「だるま夕日」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-115",
+   "name": "サニーサイドパーク",
+   "prefecture": "高知県",
+   "address": "高知県宿毛市",
+   "lat": 32.91619,
+   "lng": 132.7125,
+   "description": "宿毛的公路休息站旁，正對宿毛灣落日。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%81%99%E3%81%8F%E3%82%82",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於高知縣的夕陽名所。"
+     "description": "宿毛的公路休息站旁，正對宿毛灣落日。"
     },
     "zh-Hans": {
-     "description": "位于高知县的夕阳名所。"
+     "description": "宿毛的公路休息站旁，正对宿毛湾落日。"
     },
     "en": {
-     "description": "A sunset spot in Kochi Prefecture."
+     "description": "A park by the Sukumo roadside station, facing sunset over the bay.",
+     "name": "Sunnyside Park"
     },
     "ja": {
-     "description": "高知県にある夕陽の名所。"
+     "description": "道の駅すくものそばの公園。宿毛湾の夕日を望む。"
     }
    }
   },
   {
    "id": "yuhi-064",
-   "name": "糸島市：桜井二見ヶ浦",
+   "name": "桜井二見ヶ浦",
    "prefecture": "福岡県",
    "address": "福岡県糸島市",
    "lat": 33.640472,
    "lng": 130.196639,
-   "description": "位於福岡縣的夕陽名所。",
+   "description": "海中夫婦岩立於離岸約150公尺處，夏至前後夕陽落在兩岩之間。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%A6%8B%E3%83%B6%E6%B5%A6_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Futamigaura",
+     "description": "Wedded rocks 150 m offshore; near the summer solstice the sun sets between them."
+    },
     "zh-Hant": {
-     "description": "位於福岡縣的夕陽名所。"
+     "description": "海中夫婦岩立於離岸約150公尺處，夏至前後夕陽落在兩岩之間。"
     },
     "zh-Hans": {
-     "description": "位于福冈县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Fukuoka Prefecture."
+     "description": "海中夫妇岩立于离岸约150公尺处，夏至前后夕阳落在两岩之间。"
     },
     "ja": {
-     "description": "福岡県にある夕陽の名所。"
+     "description": "沖合約150mに夫婦岩。夏至のころ、岩の間に日が沈む。"
     }
    }
   },
   {
    "id": "yuhi-065",
-   "name": "平戸市：西海国立公園鯛の鼻、根獅子",
+   "name": "西海国立公園鯛の鼻",
    "prefecture": "長崎県",
    "address": "長崎県平戸市",
    "lat": 33.36806,
    "lng": 129.55372,
-   "description": "位於長崎縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "description": "安滿岳南側山稜末端，可望根獅子之濱、生月島與五島列島。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的夕陽名所。"
+     "description": "安滿岳南側山稜末端，可望根獅子之濱、生月島與五島列島。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的夕阳名所。"
+     "description": "安满岳南侧山棱末端，可望根狮子之滨、生月岛与五岛列岛。"
     },
     "en": {
-     "description": "A sunset spot in Nagasaki Prefecture."
+     "description": "A ridge end below Mt. Yasumandake, looking to Ikitsuki and the Goto Islands.",
+     "name": "Tainohana (Saikai National Park)"
     },
     "ja": {
-     "description": "長崎県にある夕陽の名所。"
+     "description": "安満岳の南の尾根の端。根獅子の浜や生月島、五島列島を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-116",
+   "name": "根獅子",
+   "prefecture": "長崎県",
+   "address": "長崎県平戸市",
+   "lat": 33.291245,
+   "lng": 129.436929,
+   "description": "平戶島西岸的白沙海灘，與潛伏基督徒歷史相連的聚落。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "平戶島西岸的白沙海灘，與潛伏基督徒歷史相連的聚落。"
+    },
+    "zh-Hans": {
+     "description": "平户岛西岸的白沙海滩，与潜伏基督徒历史相连的聚落。"
+    },
+    "en": {
+     "description": "A white beach on western Hirado, in a village of Hidden Christian history.",
+     "name": "Neshiko"
+    },
+    "ja": {
+     "description": "平戸島西岸の白い浜。潜伏キリシタンの歴史をもつ集落。"
     }
    }
   },
   {
    "id": "yuhi-066",
-   "name": "佐世保市：石岳展望台",
+   "name": "石岳展望台",
    "prefecture": "長崎県",
    "address": "長崎県佐世保市",
-   "lat": 33.18,
-   "lng": 129.715,
-   "description": "位於長崎縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "lat": 33.155,
+   "lng": 129.686944,
+   "description": "佐世保俯瞰九十九島的展望臺，曾為電影取景。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於長崎縣的夕陽名所。"
+     "description": "佐世保俯瞰九十九島的展望臺，曾為電影取景。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的夕阳名所。"
+     "description": "佐世保俯瞰九十九岛的展望台，曾为电影取景。"
     },
     "en": {
-     "description": "A sunset spot in Nagasaki Prefecture."
+     "description": "A Sasebo lookout over the Kujukushima islands, once used as a film location.",
+     "name": "Ishidake Observatory"
     },
     "ja": {
-     "description": "長崎県にある夕陽の名所。"
+     "description": "九十九島を見渡す佐世保の展望台。映画の撮影地にもなった。"
     }
    }
   },
   {
    "id": "yuhi-067",
-   "name": "五島市：大瀬崎、渕ノ元",
+   "name": "大瀬崎",
    "prefecture": "長崎県",
    "address": "長崎県五島市",
    "lat": 32.612722,
    "lng": 128.599972,
-   "description": "位於長崎縣的夕陽名所。",
+   "description": "福江島西端斷崖上的白色燈塔。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%80%AC%E5%9F%BC%E7%81%AF%E5%8F%B0",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Ōsezaki Lighthouse",
+     "description": "A white lighthouse on the cliffs at the western tip of Fukue Island."
+    },
     "zh-Hant": {
-     "description": "位於長崎縣的夕陽名所。"
+     "description": "福江島西端斷崖上的白色燈塔。"
     },
     "zh-Hans": {
-     "description": "位于长崎县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Nagasaki Prefecture."
+     "description": "福江岛西端断崖上的白色灯塔。"
     },
     "ja": {
-     "description": "長崎県にある夕陽の名所。"
+     "description": "福江島の西端、断崖に立つ白い灯台。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-117",
+   "name": "渕ノ元",
+   "prefecture": "長崎県",
+   "address": "長崎県五島市",
+   "lat": 32.753086,
+   "lng": 128.657583,
+   "description": "福江島的海岸，海邊立有基督徒墓地的十字架。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "福江島的海岸，海邊立有基督徒墓地的十字架。"
+    },
+    "zh-Hans": {
+     "description": "福江岛的海岸，海边立有基督徒墓地的十字架。"
+    },
+    "en": {
+     "description": "A shore on Fukue Island with a Hidden Christian graveyard by the sea.",
+     "name": "Fuchinomoto"
+    },
+    "ja": {
+     "description": "福江島の海岸。海辺にカクレキリシタンの墓碑が立つ。"
     }
    }
   },
   {
    "id": "yuhi-068",
-   "name": "宇土市：御輿来海岸",
+   "name": "御輿来海岸",
    "prefecture": "熊本県",
    "address": "熊本県宇土市",
    "lat": 32.664688,
    "lng": 130.534561,
-   "description": "位於熊本縣的夕陽名所。",
+   "description": "退潮時浮現的沙紋映著夕陽，相傳景行天皇曾在此停轎。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%BC%BF%E6%9D%A5%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Okoshiki Beach",
+     "description": "Sunset on rippled tidal flats, where Emperor Keiko is said to have halted his palanquin."
+    },
     "zh-Hant": {
-     "description": "位於熊本縣的夕陽名所。"
+     "description": "退潮時浮現的沙紋映著夕陽，相傳景行天皇曾在此停轎。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Kumamoto Prefecture."
+     "description": "退潮时浮现的沙纹映著夕阳，相传景行天皇曾在此停轿。"
     },
     "ja": {
-     "description": "熊本県にある夕陽の名所。"
+     "description": "干潮の砂紋が夕日に映える。景行天皇が輿を止めたと伝わる。"
     }
    }
   },
   {
    "id": "yuhi-069",
-   "name": "上天草市：高舞登山展望所、天草五橋",
+   "name": "高舞登山展望所",
    "prefecture": "熊本県",
    "address": "熊本県上天草市",
-   "lat": 32.58742,
-   "lng": 130.43042,
-   "description": "位於熊本縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "lat": 32.522652,
+   "lng": 130.441804,
+   "description": "可360度眺望天草島嶼與天草五橋的山丘。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的夕陽名所。"
+     "description": "可360度眺望天草島嶼與天草五橋的山丘。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的夕阳名所。"
+     "description": "可360度眺望天草岛屿与天草五桥的山丘。"
     },
     "en": {
-     "description": "A sunset spot in Kumamoto Prefecture."
+     "description": "A hill with an all-round view of the Amakusa islands and bridges.",
+     "name": "Takabuto Lookout"
     },
     "ja": {
-     "description": "熊本県にある夕陽の名所。"
+     "description": "天草の島々と五橋を360度見渡す山。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-118",
+   "name": "天草五橋",
+   "prefecture": "熊本県",
+   "address": "熊本県上天草市",
+   "lat": 32.611444,
+   "lng": 130.458972,
+   "description": "連結宇土半島與天草諸島的五座橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%8D%89%E4%BA%94%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "連結宇土半島與天草諸島的五座橋。"
+    },
+    "zh-Hans": {
+     "description": "连结宇土半岛与天草诸岛的五座桥。"
+    },
+    "en": {
+     "description": "Five bridges linking the Uto Peninsula with the Amakusa islands.",
+     "name": "Amakusa Five Bridges"
+    },
+    "ja": {
+     "description": "宇土半島と天草の島々を結ぶ五つの橋。"
     }
    }
   },
   {
    "id": "yuhi-070",
-   "name": "天草市：西平椿公園、鬼海ヶ浦展望所",
+   "name": "西平椿公園",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.45867,
-   "lng": 130.193,
-   "description": "位於熊本縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 32.309582,
+   "lng": 129.99847,
+   "description": "約兩萬株山茶生長的東海岸公園，榕樹巨木引人注目。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的夕陽名所。"
+     "description": "約兩萬株山茶生長的東海岸公園，榕樹巨木引人注目。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的夕阳名所。"
+     "description": "约两万株山茶生长的东海岸公园，榕树巨木引人注目。"
     },
     "en": {
-     "description": "A sunset spot in Kumamoto Prefecture."
+     "description": "A park of some 20,000 camellias and giant fig trees above the East China Sea.",
+     "name": "Nishihira Camellia Park"
     },
     "ja": {
-     "description": "熊本県にある夕陽の名所。"
+     "description": "約2万本のヤブツバキが茂る公園。アコウの大木も名高い。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-119",
+   "name": "鬼海ヶ浦展望所",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.400982,
+   "lng": 130.016866,
+   "description": "天草西海岸斷崖上的展望處，俯瞰東海。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "天草西海岸斷崖上的展望處，俯瞰東海。"
+    },
+    "zh-Hans": {
+     "description": "天草西海岸断崖上的展望处，俯瞰东海。"
+    },
+    "en": {
+     "description": "A clifftop lookout on Amakusa's western coast.",
+     "name": "Kikaigaura Lookout"
+    },
+    "ja": {
+     "description": "天草西海岸の断崖の上の展望所。東シナ海を見下ろす。"
     }
    }
   },
   {
    "id": "yuhi-071",
-   "name": "天草市：黒石海岸、小森海岸",
+   "name": "黒石海岸",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.45867,
-   "lng": 130.193,
-   "description": "位於熊本縣的夕陽名所。",
-   "source_url": "https://j100s.com/yuhi.html",
+   "lat": 32.19469,
+   "lng": 130.02678,
+   "description": "天草市魚貫一帶的海岸，隔東海望夕陽。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
    "coord_level": "municipality",
    "i18n": {
     "zh-Hant": {
-     "description": "位於熊本縣的夕陽名所。"
+     "description": "天草市魚貫一帶的海岸，隔東海望夕陽。"
     },
     "zh-Hans": {
-     "description": "位于熊本县的夕阳名所。"
+     "description": "天草市鱼贯一带的海岸，隔东海望夕阳。"
     },
     "en": {
-     "description": "A sunset spot in Kumamoto Prefecture."
+     "description": "A shore at Oniki in Amakusa, facing sunset over the East China Sea.",
+     "name": "Kuroishi Coast"
     },
     "ja": {
-     "description": "熊本県にある夕陽の名所。"
+     "description": "天草市魚貫の海岸。東シナ海に沈む夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-120",
+   "name": "小森海岸",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.19469,
+   "lng": 130.02678,
+   "description": "天草市牛深一帶的海岸，隔東海望夕陽。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "天草市牛深一帶的海岸，隔東海望夕陽。"
+    },
+    "zh-Hans": {
+     "description": "天草市牛深一带的海岸，隔东海望夕阳。"
+    },
+    "en": {
+     "description": "A shore in Amakusa facing sunset over the East China Sea.",
+     "name": "Komori Coast"
+    },
+    "ja": {
+     "description": "天草市の海岸。東シナ海に沈む夕日を望む。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-121",
+   "name": "下田の夕陽",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市天草町",
+   "lat": 32.418184,
+   "lng": 130.022299,
+   "description": "下田溫泉附近的海岸，視野開闊約180度。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%B0%E6%B8%A9%E6%B3%89_%28%E7%86%8A%E6%9C%AC%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "下田溫泉附近的海岸，視野開闊約180度。"
+    },
+    "zh-Hans": {
+     "description": "下田温泉附近的海岸，视野开阔约180度。"
+    },
+    "en": {
+     "description": "A 180-degree sea view near Shimoda Onsen.",
+     "name": "Sunset at Shimoda (Amakusa)"
+    },
+    "ja": {
+     "description": "下田温泉近くの海辺。180度に開けた眺め。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-122",
+   "name": "大ヶ瀬の夕陽",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市天草町",
+   "lat": 32.309582,
+   "lng": 129.99847,
+   "description": "夕陽沉入大瀨岩礁背後的天草西海岸景觀。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "夕陽沉入大瀨岩礁背後的天草西海岸景觀。"
+    },
+    "zh-Hans": {
+     "description": "夕阳沉入大濑岩礁背后的天草西海岸景观。"
+    },
+    "en": {
+     "description": "The sun setting behind the Ogase reefs on Amakusa's west coast.",
+     "name": "Sunset at Ogase"
+    },
+    "ja": {
+     "description": "岩礁・大ヶ瀬の向こうに日が沈む天草西海岸の眺め。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-123",
+   "name": "烏帽子坑跡の夕陽",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市牛深町",
+   "lat": 32.208765,
+   "lng": 130.010513,
+   "description": "海中小島留有明治時期海底煤礦的磚造坑口。",
+   "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "海中小島留有明治時期海底煤礦的磚造坑口。"
+    },
+    "zh-Hans": {
+     "description": "海中小岛留有明治时期海底煤矿的砖造坑口。"
+    },
+    "en": {
+     "description": "The brick mouth of a Meiji-era undersea coal mine, standing in the water at sunset.",
+     "name": "Sunset at the Eboshi Mine Ruins"
+    },
+    "ja": {
+     "description": "海中の岩場に残る明治の炭鉱の坑口跡。夕日に浮かぶ。"
     }
    }
   },
   {
    "id": "yuhi-072",
-   "name": "豊後高田市：真玉海岸",
+   "name": "真玉海岸",
    "prefecture": "大分県",
    "address": "大分県豊後高田市",
    "lat": 33.622417,
    "lng": 131.473056,
-   "description": "位於大分縣的夕陽名所。",
+   "description": "面西的遠淺海岸，退潮沙洲與夕陽交織條紋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%8E%89%E6%B5%B7%E5%B2%B8",
    "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
+    "en": {
+     "name": "Matama Coast",
+     "description": "A west-facing shore where the sunset stripes the tidal flats."
+    },
     "zh-Hant": {
-     "description": "位於大分縣的夕陽名所。"
+     "description": "面西的遠淺海岸，退潮沙洲與夕陽交織條紋。"
     },
     "zh-Hans": {
-     "description": "位于大分县的夕阳名所。"
-    },
-    "en": {
-     "description": "A sunset spot in Oita Prefecture."
+     "description": "面西的远浅海岸，退潮沙洲与夕阳交织条纹。"
     },
     "ja": {
-     "description": "大分県にある夕陽の名所。"
+     "description": "西に開けた遠浅の海岸。干潟と夕日が縞模様を描く。"
     }
    }
   }
