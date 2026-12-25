@@ -40,7 +40,7 @@ GitHub Free 帳號的 Pages 只支援公開的 repo；私人 repo 需要 GitHub 
 3. **Authentication → Settings → Authorized domains** 加入網站的網域，例如 `你的帳號.github.io`。
 4. **Firestore Database** 建立資料庫（Standard，正式版模式）。地區選定後不能改，`asia-northeast1` 是東京。
 5. **專案設定 → 你的應用程式** 新增網頁應用程式，把設定貼到 `public/config.js`。這些值本來就會公開，不是密碼。
-6. 部署存取規則。**沒有這一步，登入後無法讀寫資料**：
+6. 部署存取規則。**沒有這一步，登入後無法讀寫資料**。最簡單的做法是在 Firebase 主控台打開 **Firestore Database → 規則（Rules）**，把 `firestore.rules` 的全部內容貼上去取代原本的內容，再按 **發布（Publish）**。也可以在終端機執行下面的指令，效果相同：
 
 ```sh
 npm install
