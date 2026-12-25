@@ -1,0 +1,2645 @@
+{
+ "id": "kokyo-kenchiku",
+ "name": "公共建築百選",
+ "description": "建設省於1998年為設立50週年選出的優秀公共建築。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E5%85%AC%E5%85%B1%E5%BB%BA%E7%AF%89%E7%99%BE%E9%81%B8",
+  "https://j100s.com/koukyoukenchiku.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "建設省於1998年為設立50週年選出的優秀公共建築。"
+  },
+  "zh-Hans": {
+   "description": "建设省于1998年为设立50周年选出的优秀公共建筑。"
+  },
+  "en": {
+   "name": "100 Public Buildings",
+   "description": "Outstanding public buildings chosen in 1998 for the Ministry of Construction's 50th anniversary."
+  },
+  "ja": {
+   "description": "建設省が設立50周年を記念して1998年に選んだ優れた公共建築。",
+   "name": "公共建築百選"
+  }
+ },
+ "places": [
+  {
+   "id": "kokyo-kenchiku-001",
+   "name": "札幌芸術の森",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 42.933889,
+   "lng": 141.337222,
+   "description": "位於北海道的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E8%8A%B8%E8%A1%93%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Art Park",
+     "description": "A public building in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的公共建筑。"
+    },
+    "ja": {
+     "description": "北海道にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-002",
+   "name": "北海道開拓記念館",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.053056,
+   "lng": 141.496667,
+   "description": "位於北海道的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historical Museum of Hokkaido",
+     "description": "A public building in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的公共建筑。"
+    },
+    "ja": {
+     "description": "北海道にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-003",
+   "name": "江差追分会館",
+   "prefecture": "北海道",
+   "address": "北海道江差町",
+   "lat": 41.86914,
+   "lng": 140.12744,
+   "description": "位於北海道的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-004",
+   "name": "弘前市立博物館",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.605278,
+   "lng": 140.4625,
+   "description": "位於青森縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki City Museum",
+     "description": "A public building in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的公共建筑。"
+    },
+    "ja": {
+     "description": "青森県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-005",
+   "name": "ふれあいランドいわて",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.70208,
+   "lng": 141.1545,
+   "description": "位於岩手縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-006",
+   "name": "仙台市科学館",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.298994,
+   "lng": 140.883104,
+   "description": "位於宮城縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82%E7%A7%91%E5%AD%A6%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai City Science Museum",
+     "description": "A public building in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的公共建筑。"
+    },
+    "ja": {
+     "description": "宮城県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-007",
+   "name": "宮城県美術館",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.264056,
+   "lng": 140.854917,
+   "description": "位於宮城縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E7%9C%8C%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyagi Museum of Art",
+     "description": "A public building in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的公共建筑。"
+    },
+    "ja": {
+     "description": "宮城県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-008",
+   "name": "一迫町立一迫小学校",
+   "prefecture": "宮城県",
+   "address": "宮城県一迫町",
+   "lat": 38.75239,
+   "lng": 140.872469,
+   "description": "位於宮城縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-009",
+   "name": "七ヶ浜国際村",
+   "prefecture": "宮城県",
+   "address": "宮城県七ヶ浜町",
+   "lat": 38.30453,
+   "lng": 141.05914,
+   "description": "位於宮城縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-010",
+   "name": "秋田市立中央図書館 明徳館",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.719753,
+   "lng": 140.123514,
+   "description": "位於秋田縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%9B%B3%E6%9B%B8%E9%A4%A8%E6%98%8E%E5%BE%B3%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-011",
+   "name": "角館郵便局",
+   "prefecture": "秋田県",
+   "address": "秋田県角館町",
+   "lat": 39.593528,
+   "lng": 140.562694,
+   "description": "位於秋田縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A7%92%E9%A4%A8%E9%83%B5%E4%BE%BF%E5%B1%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakunodate Post Office",
+     "description": "A public building in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的公共建筑。"
+    },
+    "ja": {
+     "description": "秋田県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-012",
+   "name": "遊学館",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.255611,
+   "lng": 140.344583,
+   "description": "位於山形縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%8A%E5%AD%A6%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yugakkan Learning Center",
+     "description": "A public building in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的公共建筑。"
+    },
+    "ja": {
+     "description": "山形県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-013",
+   "name": "出羽遊心館",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.894236,
+   "lng": 139.816389,
+   "description": "位於山形縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%BE%BD%E9%81%8A%E5%BF%83%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-014",
+   "name": "福島県立美術館、図書館",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.767917,
+   "lng": 140.456528,
+   "description": "位於福島縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukushima Prefectural Museum of Art",
+     "description": "A public building in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的公共建筑。"
+    },
+    "ja": {
+     "description": "福島県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-015",
+   "name": "郡山市立美術館",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.392667,
+   "lng": 140.419861,
+   "description": "位於福島縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōriyama City Museum of Art",
+     "description": "A public building in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的公共建筑。"
+    },
+    "ja": {
+     "description": "福島県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-016",
+   "name": "水戸芸術館",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.380294,
+   "lng": 140.465997,
+   "description": "位於茨城縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E8%8A%B8%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Art Tower Mito",
+     "description": "A public building in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的公共建筑。"
+    },
+    "ja": {
+     "description": "茨城県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-017",
+   "name": "ミュージアムパーク茨城県自然博物館",
+   "prefecture": "茨城県",
+   "address": "茨城県岩井市",
+   "lat": 36.005,
+   "lng": 139.916333,
+   "description": "位於茨城縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%E3%83%91%E3%83%BC%E3%82%AF%E8%8C%A8%E5%9F%8E%E7%9C%8C%E8%87%AA%E7%84%B6%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ibaraki Nature Museum",
+     "description": "A public building in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的公共建筑。"
+    },
+    "ja": {
+     "description": "茨城県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-018",
+   "name": "佐野市郷土博物館",
+   "prefecture": "栃木県",
+   "address": "栃木県佐野市",
+   "lat": 36.312778,
+   "lng": 139.565,
+   "description": "位於栃木縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E9%87%8E%E5%B8%82%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sano City Museum",
+     "description": "A public building in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的公共建筑。"
+    },
+    "ja": {
+     "description": "栃木県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-019",
+   "name": "群馬音楽センター",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.3235,
+   "lng": 139.003583,
+   "description": "位於群馬縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%A4%E9%A6%AC%E9%9F%B3%E6%A5%BD%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gunma Music Center",
+     "description": "A public building in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的公共建筑。"
+    },
+    "ja": {
+     "description": "群馬県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-020",
+   "name": "群馬県立近代美術館",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.298722,
+   "lng": 139.078639,
+   "description": "位於群馬縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%A4%E9%A6%AC%E7%9C%8C%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "The Museum of Modern Art, Gunma",
+     "description": "A public building in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的公共建筑。"
+    },
+    "ja": {
+     "description": "群馬県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-021",
+   "name": "埼玉県立博物館",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市",
+   "lat": 35.921111,
+   "lng": 139.63,
+   "description": "位於埼玉縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%B0%91%E4%BF%97%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitama Prefectural Museum",
+     "description": "A public building in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的公共建筑。"
+    },
+    "ja": {
+     "description": "埼玉県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-022",
+   "name": "千葉県文化会館",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.60325,
+   "lng": 140.127028,
+   "description": "位於千葉縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba Prefectural Cultural Hall",
+     "description": "A public building in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的公共建筑。"
+    },
+    "ja": {
+     "description": "千葉県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-023",
+   "name": "千葉市美術館、中央区役所",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.608986,
+   "lng": 140.12465,
+   "description": "位於千葉縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba City Museum of Art",
+     "description": "A public building in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的公共建筑。"
+    },
+    "ja": {
+     "description": "千葉県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-024",
+   "name": "日本コンベンションセンター",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.648333,
+   "lng": 140.034722,
+   "description": "位於千葉縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%95%E5%BC%B5%E3%83%A1%E3%83%83%E3%82%BB",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-025",
+   "name": "東京都庁舎",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.6895,
+   "lng": 139.69175,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%BA%81%E8%88%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Metropolitan Government Building",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-026",
+   "name": "NTT日比谷ビル",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.671278,
+   "lng": 139.757361,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/NTT%E6%97%A5%E6%AF%94%E8%B0%B7%E3%83%93%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "NTT Hibiya Building",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-027",
+   "name": "国立劇場",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.681667,
+   "lng": 139.743333,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "National Theatre of Japan",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-028",
+   "name": "最高裁判所",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.680336,
+   "lng": 139.743631,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E8%A3%81%E5%88%A4%E6%89%80_%28%E6%97%A5%E6%9C%AC%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Supreme Court of Japan",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-029",
+   "name": "国立西洋美術館本館",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.715357,
+   "lng": 139.77585,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "National Museum of Western Art",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-030",
+   "name": "東京文化会館",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.714167,
+   "lng": 139.775278,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Bunka Kaikan",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-031",
+   "name": "国立代々木競技場",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.6675,
+   "lng": 139.700278,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoyogi National Gymnasium",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-032",
+   "name": "世田谷区立世田谷美術館",
+   "prefecture": "東京都",
+   "address": "東京都世田谷区",
+   "lat": 35.6316,
+   "lng": 139.622,
+   "description": "位於東京都的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Setagaya Art Museum",
+     "description": "A public building in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的公共建筑。"
+    },
+    "ja": {
+     "description": "東京都にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-033",
+   "name": "神奈川県立音楽堂",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.452556,
+   "lng": 139.626139,
+   "description": "位於神奈川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E9%9F%B3%E6%A5%BD%E5%A0%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ongakudō",
+     "description": "A public building in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的公共建筑。"
+    },
+    "ja": {
+     "description": "神奈川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-034",
+   "name": "横浜人形の家",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.443167,
+   "lng": 139.652111,
+   "description": "位於神奈川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E4%BA%BA%E5%BD%A2%E3%81%AE%E5%AE%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Doll Museum",
+     "description": "A public building in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的公共建筑。"
+    },
+    "ja": {
+     "description": "神奈川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-035",
+   "name": "真鶴町立中川一政美術館",
+   "prefecture": "神奈川県",
+   "address": "神奈川県真鶴町",
+   "lat": 35.144444,
+   "lng": 139.151667,
+   "description": "位於神奈川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%B6%B4%E7%94%BA%E7%AB%8B%E4%B8%AD%E5%B7%9D%E4%B8%80%E6%94%BF%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakagawa Kazumasa Art Museum",
+     "description": "A public building in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的公共建筑。"
+    },
+    "ja": {
+     "description": "神奈川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-036",
+   "name": "蕗谷虹児記念館",
+   "prefecture": "新潟県",
+   "address": "新潟県新発田市",
+   "lat": 37.951917,
+   "lng": 139.326806,
+   "description": "位於新潟縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%95%97%E8%B0%B7%E8%99%B9%E5%85%90%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōji Fukiya Memorial Museum of Art",
+     "description": "A public building in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的公共建筑。"
+    },
+    "ja": {
+     "description": "新潟県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-037",
+   "name": "高岡市美術館",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.751264,
+   "lng": 137.026533,
+   "description": "位於富山縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takaoka Art Museum",
+     "description": "A public building in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的公共建筑。"
+    },
+    "ja": {
+     "description": "富山県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-038",
+   "name": "富山県立山博物館展示館、遙望館",
+   "prefecture": "富山県",
+   "address": "富山県立山町",
+   "lat": 36.582711,
+   "lng": 137.393489,
+   "description": "位於富山縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%AB%8B%E5%B1%B1%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tateyama Museum of Toyama",
+     "description": "A public building in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的公共建筑。"
+    },
+    "ja": {
+     "description": "富山県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-039",
+   "name": "富山県利賀芸術公園",
+   "prefecture": "富山県",
+   "address": "富山県利賀村",
+   "lat": 36.4575,
+   "lng": 137.02636,
+   "description": "位於富山縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-040",
+   "name": "浅蔵五十吉美術館",
+   "prefecture": "石川県",
+   "address": "石川県寺井町",
+   "lat": 36.4375,
+   "lng": 136.49606,
+   "description": "位於石川縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-041",
+   "name": "石川県立歴史博物館",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.558611,
+   "lng": 136.662778,
+   "description": "位於石川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishikawa Prefectural History Museum",
+     "description": "A public building in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的公共建筑。"
+    },
+    "ja": {
+     "description": "石川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-042",
+   "name": "金沢市文化ホール",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56675,
+   "lng": 136.652889,
+   "description": "位於石川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E5%B8%82%E6%96%87%E5%8C%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa Bunka Hall",
+     "description": "A public building in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的公共建筑。"
+    },
+    "ja": {
+     "description": "石川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-043",
+   "name": "サンドーム福井",
+   "prefecture": "福井県",
+   "address": "福井県武生市",
+   "lat": 35.930667,
+   "lng": 136.185667,
+   "description": "位於福井縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E7%9C%8C%E7%94%A3%E6%A5%AD%E6%8C%AF%E8%88%88%E6%96%BD%E8%A8%AD",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-044",
+   "name": "山梨県立美術館",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.660389,
+   "lng": 138.537333,
+   "description": "位於山梨縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamanashi Prefectural Museum of Art",
+     "description": "A public building in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的公共建筑。"
+    },
+    "ja": {
+     "description": "山梨県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-045",
+   "name": "長野市立博物館",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.591706,
+   "lng": 138.188522,
+   "description": "位於長野縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagano City Museum",
+     "description": "A public building in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的公共建筑。"
+    },
+    "ja": {
+     "description": "長野県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-046",
+   "name": "浪合学校",
+   "prefecture": "長野県",
+   "address": "長野県浪合村",
+   "lat": 35.384101,
+   "lng": 137.683604,
+   "description": "位於長野縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-047",
+   "name": "碌山美術館",
+   "prefecture": "長野県",
+   "address": "長野県穂高町",
+   "lat": 36.343694,
+   "lng": 137.881389,
+   "description": "位於長野縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%8C%E5%B1%B1%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rokuzan Art Museum",
+     "description": "A public building in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的公共建筑。"
+    },
+    "ja": {
+     "description": "長野県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-048",
+   "name": "古今伝授の里フィールドミュージアム",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大和町",
+   "lat": 35.8118,
+   "lng": 136.924111,
+   "description": "位於岐阜縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BB%8A%E4%BC%9D%E6%8E%88%E3%81%AE%E9%87%8C%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Field Museums of Kokindenju no Sato",
+     "description": "A public building in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的公共建筑。"
+    },
+    "ja": {
+     "description": "岐阜県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-049",
+   "name": "静岡市立芹沢圭介美術館",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市",
+   "lat": 34.9756,
+   "lng": 138.3825,
+   "description": "位於靜岡縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-050",
+   "name": "伊豆の長八美術館",
+   "prefecture": "静岡県",
+   "address": "静岡県松崎町",
+   "lat": 34.748778,
+   "lng": 138.776639,
+   "description": "位於靜岡縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E3%81%AE%E9%95%B7%E5%85%AB%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izu Chōhachi Art Museum",
+     "description": "A public building in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的公共建筑。"
+    },
+    "ja": {
+     "description": "静岡県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-051",
+   "name": "愛知文化芸術センター",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.1814,
+   "lng": 136.9064,
+   "description": "位於愛知縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-052",
+   "name": "産業技術記念館",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.1832,
+   "lng": 136.876,
+   "description": "位於愛知縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyota Commemorative Museum of Industry and Technology",
+     "description": "A public building in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的公共建筑。"
+    },
+    "ja": {
+     "description": "愛知県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-053",
+   "name": "トヨタ鞍ヶ池記念館",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.100075,
+   "lng": 137.215131,
+   "description": "位於愛知縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E9%9E%8D%E3%83%B6%E6%B1%A0%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyota Kuragaike Commemorative Hall",
+     "description": "A public building in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的公共建筑。"
+    },
+    "ja": {
+     "description": "愛知県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-054",
+   "name": "海の博物館",
+   "prefecture": "三重県",
+   "address": "三重県鳥羽市",
+   "lat": 34.449208,
+   "lng": 136.899872,
+   "description": "位於三重縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E5%B8%82%E7%AB%8B%E6%B5%B7%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toba Sea-Folk Museum",
+     "description": "A public building in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的公共建筑。"
+    },
+    "ja": {
+     "description": "三重県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-055",
+   "name": "三重県立美術館",
+   "prefecture": "三重県",
+   "address": "三重県津市",
+   "lat": 34.734833,
+   "lng": 136.501889,
+   "description": "位於三重縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%87%8D%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mie Prefectural Art Museum",
+     "description": "A public building in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的公共建筑。"
+    },
+    "ja": {
+     "description": "三重県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-056",
+   "name": "滋賀県立大学",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.259889,
+   "lng": 136.21925,
+   "description": "位於滋賀縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BB%8B%E8%B3%80%E7%9C%8C%E7%AB%8B%E5%A4%A7%E5%AD%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "University of Shiga Prefecture",
+     "description": "A public building in Shiga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的公共建筑。"
+    },
+    "ja": {
+     "description": "滋賀県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-057",
+   "name": "八日市市庁舎",
+   "prefecture": "滋賀県",
+   "address": "滋賀県八日市市",
+   "lat": 35.110433,
+   "lng": 136.201874,
+   "description": "位於滋賀縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-058",
+   "name": "京都コンサートホール",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.049861,
+   "lng": 135.7665,
+   "description": "位於京都府的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyoto Concert Hall",
+     "description": "A public building in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的公共建筑。"
+    },
+    "ja": {
+     "description": "京都府にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-059",
+   "name": "京都府京都文化博物館",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.009389,
+   "lng": 135.762333,
+   "description": "位於京都府的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Museum of Kyoto",
+     "description": "A public building in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的公共建筑。"
+    },
+    "ja": {
+     "description": "京都府にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-060",
+   "name": "国立京都国際会館",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.0611,
+   "lng": 135.7833,
+   "description": "位於京都府的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyoto International Conference Center",
+     "description": "A public building in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的公共建筑。"
+    },
+    "ja": {
+     "description": "京都府にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-061",
+   "name": "中京郵便局",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.008944,
+   "lng": 135.761222,
+   "description": "位於京都府的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%BA%AC%E9%83%B5%E4%BE%BF%E5%B1%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakagyō Post Office",
+     "description": "A public building in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的公共建筑。"
+    },
+    "ja": {
+     "description": "京都府にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-062",
+   "name": "大阪府立国際児童文学館",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.810806,
+   "lng": 135.535056,
+   "description": "位於大阪府的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%BA%9C%E7%AB%8B%E5%9B%BD%E9%9A%9B%E5%85%90%E7%AB%A5%E6%96%87%E5%AD%A6%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "International Institute for Children’s Literature, Osaka",
+     "description": "A public building in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的公共建筑。"
+    },
+    "ja": {
+     "description": "大阪府にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-063",
+   "name": "国立民族学博物館",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.812861,
+   "lng": 135.529683,
+   "description": "位於大阪府的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E6%B0%91%E6%97%8F%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "National Museum of Ethnology",
+     "description": "A public building in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的公共建筑。"
+    },
+    "ja": {
+     "description": "大阪府にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-064",
+   "name": "明石市立天文博物館",
+   "prefecture": "兵庫県",
+   "address": "兵庫県明石市",
+   "lat": 34.64314,
+   "lng": 134.99722,
+   "description": "位於兵庫縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-065",
+   "name": "植村直己冒険館",
+   "prefecture": "兵庫県",
+   "address": "兵庫県日高町",
+   "lat": 35.461389,
+   "lng": 134.732167,
+   "description": "位於兵庫縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E6%9D%91%E7%9B%B4%E5%B7%B1%E5%86%92%E9%99%BA%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uemura Naomi Memorial Museum",
+     "description": "A public building in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的公共建筑。"
+    },
+    "ja": {
+     "description": "兵庫県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-066",
+   "name": "奈良県新公会堂",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.683882,
+   "lng": 135.843294,
+   "description": "位於奈良縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E6%98%A5%E6%97%A5%E9%87%8E%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0_%E7%94%8D%E3%80%9CI%E3%83%BBRA%E3%83%BBKA%E3%80%9C",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-067",
+   "name": "奈良県本庁舎",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685,
+   "lng": 135.80478,
+   "description": "位於奈良縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-068",
+   "name": "奈良県立博物館西本館",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685,
+   "lng": 135.80478,
+   "description": "位於奈良縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-069",
+   "name": "橿原市昆虫館",
+   "prefecture": "奈良県",
+   "address": "奈良県橿原市",
+   "lat": 34.491389,
+   "lng": 135.826944,
+   "description": "位於奈良縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A9%BF%E5%8E%9F%E5%B8%82%E6%98%86%E8%99%AB%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashihara City Insectarium",
+     "description": "A public building in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的公共建筑。"
+    },
+    "ja": {
+     "description": "奈良県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-070",
+   "name": "和歌山県立近代美術館、博物館",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.225,
+   "lng": 135.171417,
+   "description": "位於和歌山縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Museum of Modern Art, Wakayama",
+     "description": "A public building in Wakayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於和歌山縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的公共建筑。"
+    },
+    "ja": {
+     "description": "和歌山県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-071",
+   "name": "米子市公会堂",
+   "prefecture": "鳥取県",
+   "address": "鳥取県米子市",
+   "lat": 35.433333,
+   "lng": 133.332917,
+   "description": "位於鳥取縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82%E5%85%AC%E4%BC%9A%E5%A0%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yonago Public Hall",
+     "description": "A public building in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的公共建筑。"
+    },
+    "ja": {
+     "description": "鳥取県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-072",
+   "name": "出雲ドーム",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.382917,
+   "lng": 132.7405,
+   "description": "位於島根縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E3%83%89%E3%83%BC%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumo Dome",
+     "description": "A public building in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的公共建筑。"
+    },
+    "ja": {
+     "description": "島根県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-073",
+   "name": "森鴎外記念館",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.457316,
+   "lng": 131.768558,
+   "description": "位於島根縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E9%B7%97%E5%A4%96%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mori Ōgai Memorial Museum",
+     "description": "A public building in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的公共建筑。"
+    },
+    "ja": {
+     "description": "島根県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-074",
+   "name": "倉敷市庁舎",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.58508,
+   "lng": 133.77211,
+   "description": "位於岡山縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-075",
+   "name": "広島県庁舎",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.396556,
+   "lng": 132.459611,
+   "description": "位於廣島縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%81%E8%88%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Prefectural Office",
+     "description": "A public building in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的公共建筑。"
+    },
+    "ja": {
+     "description": "広島県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-076",
+   "name": "広島平和記念資料館、広島国際会議場",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.391472,
+   "lng": 132.453056,
+   "description": "位於廣島縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Peace Memorial Museum",
+     "description": "A public building in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的公共建筑。"
+    },
+    "ja": {
+     "description": "広島県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-077",
+   "name": "中原中也記念館",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.16475,
+   "lng": 131.457861,
+   "description": "位於山口縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E4%B8%AD%E4%B9%9F%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakahara Chūya Memorial Museum",
+     "description": "A public building in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的公共建筑。"
+    },
+    "ja": {
+     "description": "山口県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-078",
+   "name": "鳴門市文化会館",
+   "prefecture": "徳島県",
+   "address": "徳島県鳴門市",
+   "lat": 34.170222,
+   "lng": 134.611194,
+   "description": "位於德島縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naruto Bunka Kaikan",
+     "description": "A public building in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的公共建筑。"
+    },
+    "ja": {
+     "description": "徳島県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-079",
+   "name": "NTT高松病院",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.34281,
+   "lng": 134.04661,
+   "description": "位於香川縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-080",
+   "name": "香川県庁舎",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.34015,
+   "lng": 134.043444,
+   "description": "位於香川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%9C%8C%E5%BA%81%E8%88%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagawa Prefectural Government Office",
+     "description": "A public building in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的公共建筑。"
+    },
+    "ja": {
+     "description": "香川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-081",
+   "name": "瀬戸内海歴史民俗資料館",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.378217,
+   "lng": 133.930983,
+   "description": "位於香川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E6%B5%B7%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seto Inland Sea Folk History Museum",
+     "description": "A public building in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的公共建筑。"
+    },
+    "ja": {
+     "description": "香川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-082",
+   "name": "丸亀市猪熊弦一郎現代美術館、丸亀市立図書館",
+   "prefecture": "香川県",
+   "address": "香川県丸亀市",
+   "lat": 34.291225,
+   "lng": 133.792103,
+   "description": "位於香川縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%B8%82%E7%8C%AA%E7%86%8A%E5%BC%A6%E4%B8%80%E9%83%8E%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Marugame Genichiro-Inokuma Museum of Contemporary Art",
+     "description": "A public building in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的公共建筑。"
+    },
+    "ja": {
+     "description": "香川県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-083",
+   "name": "新居浜市立別子銅山記念図書館",
+   "prefecture": "愛媛県",
+   "address": "愛媛県新居浜市",
+   "lat": 33.96033,
+   "lng": 133.28339,
+   "description": "位於愛媛縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-084",
+   "name": "内子町立大瀬中学校",
+   "prefecture": "愛媛県",
+   "address": "愛媛県内子町",
+   "lat": 33.53303,
+   "lng": 132.65828,
+   "description": "位於愛媛縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-085",
+   "name": "いの町紙の博物館",
+   "prefecture": "高知県",
+   "address": "高知県伊野町",
+   "lat": 33.547778,
+   "lng": 133.423083,
+   "description": "位於高知縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%AE%E7%94%BA%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ino-cho Paper Museum",
+     "description": "A public building in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的公共建筑。"
+    },
+    "ja": {
+     "description": "高知県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-086",
+   "name": "北九州市立美術館",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.869861,
+   "lng": 130.826528,
+   "description": "位於福岡縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitakyushu Municipal Museum of Art",
+     "description": "A public building in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的公共建筑。"
+    },
+    "ja": {
+     "description": "福岡県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-087",
+   "name": "田川文化エリア",
+   "prefecture": "福岡県",
+   "address": "福岡県田川市",
+   "lat": 33.6389,
+   "lng": 130.8061,
+   "description": "位於福岡縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-088",
+   "name": "佐賀県立九州陶磁文化館",
+   "prefecture": "佐賀県",
+   "address": "佐賀県有田町",
+   "lat": 33.178944,
+   "lng": 129.880694,
+   "description": "位於佐賀縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E7%9C%8C%E7%AB%8B%E4%B9%9D%E5%B7%9E%E9%99%B6%E7%A3%81%E6%96%87%E5%8C%96%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyushu Ceramic Museum",
+     "description": "A public building in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的公共建筑。"
+    },
+    "ja": {
+     "description": "佐賀県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-089",
+   "name": "島原図書館",
+   "prefecture": "長崎県",
+   "address": "長崎県島原市",
+   "lat": 32.78814,
+   "lng": 130.37025,
+   "description": "位於長崎縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-090",
+   "name": "熊本市水道局庁舎",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.803,
+   "lng": 130.70786,
+   "description": "位於熊本縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-091",
+   "name": "八代市立美術館 未来の森ミュージアム",
+   "prefecture": "熊本県",
+   "address": "熊本県八代市",
+   "lat": 32.50756,
+   "lng": 130.60172,
+   "description": "位於熊本縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-092",
+   "name": "アートプラザ",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.24,
+   "lng": 131.61,
+   "description": "位於大分縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%88%E3%83%97%E3%83%A9%E3%82%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Art Plaza",
+     "description": "A public building in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的公共建筑。"
+    },
+    "ja": {
+     "description": "大分県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-093",
+   "name": "大分県庁舎",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.238194,
+   "lng": 131.612667,
+   "description": "位於大分縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%9C%8C%E5%BA%81%E8%88%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oita Prefectural Government Office",
+     "description": "A public building in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的公共建筑。"
+    },
+    "ja": {
+     "description": "大分県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-094",
+   "name": "竹田郵便局",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.966556,
+   "lng": 131.395778,
+   "description": "位於大分縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%B0%E9%83%B5%E4%BE%BF%E5%B1%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-095",
+   "name": "中津市立小幡記念図書館",
+   "prefecture": "大分県",
+   "address": "大分県中津市",
+   "lat": 33.603778,
+   "lng": 131.184444,
+   "description": "位於大分縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E5%B8%82%E7%AB%8B%E5%B0%8F%E5%B9%A1%E8%A8%98%E5%BF%B5%E5%9B%B3%E6%9B%B8%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakatsu City Obata Memorial Library",
+     "description": "A public building in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的公共建筑。"
+    },
+    "ja": {
+     "description": "大分県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-096",
+   "name": "宮崎県総合文化公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.933931,
+   "lng": 131.41875,
+   "description": "位於宮崎縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E6%96%87%E5%8C%96%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyazaki Prefecture General Culture Park",
+     "description": "A public building in Miyazaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮崎縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的公共建筑。"
+    },
+    "ja": {
+     "description": "宮崎県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-097",
+   "name": "霧島国際音楽ホール",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県牧園町",
+   "lat": 31.88,
+   "lng": 130.805556,
+   "description": "位於鹿兒島縣的公共建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E5%9B%BD%E9%9A%9B%E9%9F%B3%E6%A5%BD%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kirishima International Concert Hall",
+     "description": "A public building in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的公共建筑。"
+    },
+    "ja": {
+     "description": "鹿児島県にある公共建築。"
+    }
+   }
+  },
+  {
+   "id": "kokyo-kenchiku-098",
+   "name": "クレインパークいずみ",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県出水市",
+   "lat": 32.09044,
+   "lng": 130.35267,
+   "description": "位於鹿兒島縣的公共建築。",
+   "source_url": "https://j100s.com/koukyoukenchiku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的公共建築。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的公共建筑。"
+    },
+    "en": {
+     "description": "A public building in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある公共建築。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1736 @@
+{
+ "id": "damuko",
+ "name": "ダム湖百選",
+ "description": "由所在地首長推薦，水源地環境整備中心於2005年選定的水庫湖，共65處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%A0%E6%B9%96%E7%99%BE%E9%81%B8",
+  "https://j100s.com/damuko.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由所在地首長推薦，水源地環境整備中心於2005年選定的水庫湖，共65處。"
+  },
+  "zh-Hans": {
+   "description": "由所在地首长推荐，水源地环境整备中心于2005年选定的水库湖，共65处。"
+  },
+  "en": {
+   "name": "100 Dam Lakes",
+   "description": "Dam lakes recommended by local mayors and chosen in 2005. The list has 65 entries."
+  },
+  "ja": {
+   "description": "所在地の首長の推薦を受け、ダム水源地環境整備センターが2005年に選定。計65か所。",
+   "name": "ダム湖百選"
+  }
+ },
+ "places": [
+  {
+   "id": "damuko-001",
+   "name": "富里湖（富里ダム 常呂川水系 仁頃川）",
+   "prefecture": "北海道",
+   "address": "北海道北見市",
+   "lat": 43.855278,
+   "lng": 143.753056,
+   "description": "位於北海道的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E9%87%8C%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-002",
+   "name": "聖台ダム公園（聖台ダム 石狩川水系 宇英別川）",
+   "prefecture": "北海道",
+   "address": "北海道上川郡美瑛町",
+   "lat": 43.611944,
+   "lng": 142.524167,
+   "description": "位於北海道的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E5%8F%B0%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seidai Dam",
+     "description": "A dam lake in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水库湖。"
+    },
+    "ja": {
+     "description": "北海道にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-003",
+   "name": "かなやま湖（金山ダム 石狩川水系 空知川）",
+   "prefecture": "北海道",
+   "address": "北海道空知郡南富良野町",
+   "lat": 43.129722,
+   "lng": 142.443083,
+   "description": "位於北海道的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-004",
+   "name": "定山湖（豊平峡ダム 石狩川水系 豊平川）",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 42.915833,
+   "lng": 141.153611,
+   "description": "位於北海道的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B9%B3%E5%B3%A1%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-005",
+   "name": "笹流貯水池（笹流ダム 亀田川水系 笹流川）",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.835,
+   "lng": 140.773333,
+   "description": "位於北海道的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E6%B5%81%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-006",
+   "name": "かわうち湖（川内ダム 川内川水系 川内川）",
+   "prefecture": "青森県",
+   "address": "青森県むつ市",
+   "lat": 41.270361,
+   "lng": 140.888167,
+   "description": "位於青森縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%81%8B%E3%82%8F%E3%81%86%E3%81%A1%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Kawauchiko",
+     "description": "A dam lake in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的水库湖。"
+    },
+    "ja": {
+     "description": "青森県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-007",
+   "name": "岩洞湖（岩洞ダム 北上川水系 丹藤川）",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.8269,
+   "lng": 141.3733,
+   "description": "位於岩手縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%B4%9E%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-008",
+   "name": "御所湖（御所ダム 北上川水系 雫石川）",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.675033,
+   "lng": 141.008953,
+   "description": "位於岩手縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%80%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Gosho",
+     "description": "A dam lake in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的水库湖。"
+    },
+    "ja": {
+     "description": "岩手県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-009",
+   "name": "田瀬湖（田瀬ダム 北上川水系 猿ヶ石川）",
+   "prefecture": "岩手県",
+   "address": "岩手県花巻市",
+   "lat": 39.3431,
+   "lng": 141.3186,
+   "description": "位於岩手縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%80%AC%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-010",
+   "name": "錦秋湖（湯田ダム 北上川水系 和賀川）",
+   "prefecture": "岩手県",
+   "address": "岩手県和賀郡西和賀町",
+   "lat": 39.300361,
+   "lng": 140.875611,
+   "description": "位於岩手縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%8C%A6%E7%A7%8B%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Kinshuko",
+     "description": "A dam lake in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的水库湖。"
+    },
+    "ja": {
+     "description": "岩手県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-011",
+   "name": "七ッ森湖（南川ダム 鳴瀬川水系 南川）",
+   "prefecture": "宮城県",
+   "address": "宮城県黒川郡大和町",
+   "lat": 38.4344,
+   "lng": 140.8217,
+   "description": "位於宮城縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%B7%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-012",
+   "name": "あさひな湖（宮床ダム 鳴瀬川水系 宮床川）",
+   "prefecture": "宮城県",
+   "address": "宮城県黒川郡大和町",
+   "lat": 38.387222,
+   "lng": 140.822222,
+   "description": "位於宮城縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%BA%8A%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-013",
+   "name": "釜房湖（釜房ダム 名取川水系 碁石川）",
+   "prefecture": "宮城県",
+   "address": "宮城県柴田郡川崎町",
+   "lat": 38.2022,
+   "lng": 140.6975,
+   "description": "位於宮城縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E6%88%BF%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-014",
+   "name": "七ヶ宿湖（七ヶ宿ダム 阿武隈川水系 白石川）",
+   "prefecture": "宮城県",
+   "address": "宮城県刈田郡七ヶ宿町",
+   "lat": 37.959444,
+   "lng": 140.513056,
+   "description": "位於宮城縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E3%83%B6%E5%AE%BF%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-015",
+   "name": "宝仙湖（玉川ダム 雄物川水系 玉川）",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.8309,
+   "lng": 140.64026,
+   "description": "位於秋田縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E3%83%80%E3%83%A0_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-016",
+   "name": "月山湖（寒河江ダム 最上川水系 寒河江川）",
+   "prefecture": "山形県",
+   "address": "山形県西村山郡西川町",
+   "lat": 38.455278,
+   "lng": 140.038611,
+   "description": "位於山形縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-017",
+   "name": "羽鳥湖（羽鳥ダム 阿賀野川水系 鶴沼川）",
+   "prefecture": "福島県",
+   "address": "福島県岩瀬郡天栄村",
+   "lat": 37.271667,
+   "lng": 140.076111,
+   "description": "位於福島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%B3%A5%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-018",
+   "name": "田子倉湖（田子倉ダム 阿賀野川水系 只見川）",
+   "prefecture": "福島県",
+   "address": "福島県南会津郡只見町",
+   "lat": 37.3106,
+   "lng": 139.287,
+   "description": "位於福島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%AD%90%E5%80%89%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-019",
+   "name": "奥只見湖（銀山湖）（奥只見ダム 阿賀野川水系 只見川）",
+   "prefecture": "福島県・新潟県",
+   "address": "福島県南会津郡桧枝岐村、新潟県魚沼市",
+   "lat": 37.1536,
+   "lng": 139.2497,
+   "description": "位於福島縣、新潟縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%8F%AA%E8%A6%8B%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣、新潟縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县、新潟县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Fukushima and Niigata Prefectures."
+    },
+    "ja": {
+     "description": "福島県・新潟県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-020",
+   "name": "奥利根湖（矢木沢ダム 利根川水系 利根川）",
+   "prefecture": "群馬県",
+   "address": "群馬県利根郡みなかみ町",
+   "lat": 36.9114,
+   "lng": 139.056,
+   "description": "位於群馬縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E6%9C%A8%E6%B2%A2%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-021",
+   "name": "ならまた湖（奈良俣ダム 利根川水系 楢俣川）",
+   "prefecture": "群馬県",
+   "address": "群馬県利根郡みなかみ町",
+   "lat": 36.891944,
+   "lng": 139.091111,
+   "description": "位於群馬縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E4%BF%A3%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Naramata",
+     "description": "A dam lake in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水库湖。"
+    },
+    "ja": {
+     "description": "群馬県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-022",
+   "name": "野反湖（野反ダム 信濃川水系 中津川）",
+   "prefecture": "群馬県",
+   "address": "群馬県吾妻郡六合村",
+   "lat": 36.718611,
+   "lng": 138.641389,
+   "description": "位於群馬縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%8D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-023",
+   "name": "赤谷湖（相俣ダム 利根川水系 赤谷川）",
+   "prefecture": "群馬県",
+   "address": "群馬県利根郡みなかみ町",
+   "lat": 36.7125,
+   "lng": 138.892778,
+   "description": "位於群馬縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E4%BF%A3%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-024",
+   "name": "草木湖（草木ダム 利根川水系 渡良瀬川）",
+   "prefecture": "群馬県",
+   "address": "群馬県みどり市",
+   "lat": 36.557778,
+   "lng": 139.377778,
+   "description": "位於群馬縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%9C%A8%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Kusaki",
+     "description": "A dam lake in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水库湖。"
+    },
+    "ja": {
+     "description": "群馬県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-025",
+   "name": "神流湖（下久保ダム 利根川水系 神流川）",
+   "prefecture": "群馬県・埼玉県",
+   "address": "群馬県藤岡市、多野郡神流町、埼玉県秩父市、児玉郡神川町",
+   "lat": 36.1325,
+   "lng": 139.0225,
+   "description": "位於群馬縣、埼玉縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E4%B9%85%E4%BF%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣、埼玉縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县、埼玉县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Gunma and Saitama Prefectures."
+    },
+    "ja": {
+     "description": "群馬県・埼玉県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-026",
+   "name": "狭山湖（山口ダム 荒川水系 柳瀬川）",
+   "prefecture": "埼玉県",
+   "address": "埼玉県所沢市、入間市",
+   "lat": 35.777778,
+   "lng": 139.415278,
+   "description": "位於埼玉縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E8%B2%AF%E6%B0%B4%E6%B1%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-027",
+   "name": "多摩湖（村山ダム 荒川水系 空堀川）",
+   "prefecture": "東京都",
+   "address": "東京都東大和市",
+   "lat": 35.7631,
+   "lng": 139.4197,
+   "description": "位於東京都的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%91%A9%E6%B9%96_%28%E6%9D%B1%E5%A4%A7%E5%92%8C%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tamako",
+     "description": "A dam lake in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的水库湖。"
+    },
+    "ja": {
+     "description": "東京都にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-028",
+   "name": "奥多摩湖（小河内ダム 多摩川水系 多摩川）",
+   "prefecture": "東京都",
+   "address": "東京都西多摩郡奥多摩町",
+   "lat": 35.7774,
+   "lng": 139.0114,
+   "description": "位於東京都的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Okutama",
+     "description": "A dam lake in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的水库湖。"
+    },
+    "ja": {
+     "description": "東京都にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-029",
+   "name": "宮ヶ瀬湖（宮ヶ瀬ダム 相模川水系 中津川）",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市、愛甲郡愛川町、愛甲郡清川村",
+   "lat": 35.529444,
+   "lng": 139.229167,
+   "description": "位於神奈川縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Miyagase",
+     "description": "A dam lake in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的水库湖。"
+    },
+    "ja": {
+     "description": "神奈川県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-030",
+   "name": "丹沢湖（三保ダム 酒匂川水系 河内川）",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄上郡山北町",
+   "lat": 35.412778,
+   "lng": 139.047778,
+   "description": "位於神奈川縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B2%A2%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Tanzawa",
+     "description": "A dam lake in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的水库湖。"
+    },
+    "ja": {
+     "description": "神奈川県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-031",
+   "name": "黒部湖（黒部ダム 黒部川水系 黒部川）",
+   "prefecture": "富山県",
+   "address": "富山県上新川郡立山町",
+   "lat": 36.56642,
+   "lng": 137.66212,
+   "description": "位於富山縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-032",
+   "name": "有峰湖（有峰ダム 常願寺川水系 和田川）",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.489444,
+   "lng": 137.448611,
+   "description": "位於富山縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E5%B3%B0%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-033",
+   "name": "高瀬ダム調整湖（高瀬ダム 信濃川水系 高瀬川）",
+   "prefecture": "長野県",
+   "address": "長野県大町市",
+   "lat": 36.473889,
+   "lng": 137.690278,
+   "description": "位於長野縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%80%AC%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takase Dam",
+     "description": "A dam lake in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水库湖。"
+    },
+    "ja": {
+     "description": "長野県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-034",
+   "name": "奥木曽湖（味噌川ダム 木曽川水系 木曽川）",
+   "prefecture": "長野県",
+   "address": "長野県木曽郡木祖村",
+   "lat": 35.977222,
+   "lng": 137.77,
+   "description": "位於長野縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%91%B3%E5%99%8C%E5%B7%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-035",
+   "name": "高遠湖（高遠ダム 天竜川水系 三峰川）",
+   "prefecture": "長野県",
+   "address": "長野県伊那市",
+   "lat": 35.8294,
+   "lng": 138.063,
+   "description": "位於長野縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%81%A0%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-036",
+   "name": "長谷湖（美和ダム 天竜川水系 三峰川）",
+   "prefecture": "長野県",
+   "address": "長野県伊那市",
+   "lat": 35.814167,
+   "lng": 138.079167,
+   "description": "位於長野縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%92%8C%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-037",
+   "name": "恵那峡（大井ダム 木曽川水系 木曽川）",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市、中津川市",
+   "lat": 35.481111,
+   "lng": 137.406944,
+   "description": "位於岐阜縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E9%82%A3%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ena Gorge",
+     "description": "A dam lake in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的水库湖。"
+    },
+    "ja": {
+     "description": "岐阜県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-038",
+   "name": "阿木川湖（阿木川ダム 木曽川水系 阿木川）",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.424722,
+   "lng": 137.43,
+   "description": "位於岐阜縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%9C%A8%E5%B7%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-039",
+   "name": "佐久間湖（佐久間ダム 天竜川水系 天竜川）",
+   "prefecture": "静岡県・愛知県",
+   "address": "静岡県浜松市、愛知県北設楽郡豊根村",
+   "lat": 34.71089,
+   "lng": 137.72619,
+   "description": "位於靜岡縣、愛知縣的水庫湖。",
+   "source_url": "https://j100s.com/damuko.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣、愛知縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县、爱知县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Shizuoka and Aichi Prefectures."
+    },
+    "ja": {
+     "description": "静岡県・愛知県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-040",
+   "name": "三河湖（羽布ダム 矢作川水系 巴川）",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.028611,
+   "lng": 137.411389,
+   "description": "位於愛知縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%B8%83%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikawa Lake",
+     "description": "A dam lake in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的水库湖。"
+    },
+    "ja": {
+     "description": "愛知県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-041",
+   "name": "永源寺湖（永源寺ダム 淀川水系 愛知川）",
+   "prefecture": "滋賀県",
+   "address": "滋賀県東近江市",
+   "lat": 35.07612,
+   "lng": 136.33542,
+   "description": "位於滋賀縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E6%BA%90%E5%AF%BA%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-042",
+   "name": "虹の湖（大野ダム 由良川水系 由良川）",
+   "prefecture": "京都府",
+   "address": "京都府南丹市",
+   "lat": 35.2625,
+   "lng": 135.460556,
+   "description": "位於京都府的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E3%83%80%E3%83%A0_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-043",
+   "name": "天若湖（日吉ダム 淀川水系 桂川）",
+   "prefecture": "京都府",
+   "address": "京都府南丹市",
+   "lat": 35.147778,
+   "lng": 135.517778,
+   "description": "位於京都府的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%89%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-044",
+   "name": "知明湖（一庫ダム 淀川水系 一庫大路次川）",
+   "prefecture": "兵庫県",
+   "address": "兵庫県川西市",
+   "lat": 34.905278,
+   "lng": 135.411667,
+   "description": "位於兵庫縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%BA%AB%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-045",
+   "name": "布引貯水池（布引五本松ダム 生田川水系 生田川）",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.7115,
+   "lng": 135.1875,
+   "description": "位於兵庫縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E4%BA%94%E6%9C%AC%E6%9D%BE%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-046",
+   "name": "池原貯水池（池原ダム 熊野川水系 北山川）",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡下北山村",
+   "lat": 34.054167,
+   "lng": 135.979722,
+   "description": "位於奈良縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E5%8E%9F%E8%B2%AF%E6%B0%B4%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikehara Reservoir",
+     "description": "A dam lake in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的水库湖。"
+    },
+    "ja": {
+     "description": "奈良県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-047",
+   "name": "椿山ダム湖（椿山ダム 日高川水系 日高川）",
+   "prefecture": "和歌山県",
+   "address": "和歌山県日高郡日高川町",
+   "lat": 33.958889,
+   "lng": 135.390833,
+   "description": "位於和歌山縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%BF%E5%B1%B1%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsubayama Dam",
+     "description": "A dam lake in Wakayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於和歌山縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的水库湖。"
+    },
+    "ja": {
+     "description": "和歌山県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-048",
+   "name": "神竜湖（帝釈川ダム 高梁川水系 帝釈川）",
+   "prefecture": "広島県",
+   "address": "広島県比婆郡神石高原町、庄原市",
+   "lat": 34.8278,
+   "lng": 133.235,
+   "description": "位於廣島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%9D%E9%87%88%E5%B7%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-049",
+   "name": "八千代湖（土師ダム 江の川水系 江の川）",
+   "prefecture": "広島県",
+   "address": "広島県安芸高田市",
+   "lat": 34.643611,
+   "lng": 132.621111,
+   "description": "位於廣島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B8%AB%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-050",
+   "name": "龍姫湖（温井ダム 太田川水系 滝山川）",
+   "prefecture": "広島県",
+   "address": "広島県山県郡安芸太田町",
+   "lat": 34.634444,
+   "lng": 132.299722,
+   "description": "位於廣島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A9%E4%BA%95%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-051",
+   "name": "本庄貯水池（本庄ダム 二河川水系 二河川）",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.308028,
+   "lng": 132.562167,
+   "description": "位於廣島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%BA%84%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-052",
+   "name": "弥栄湖（弥栄ダム 小瀬川水系 小瀬川）",
+   "prefecture": "広島県・山口県",
+   "address": "広島県大竹市、山口県岩国市",
+   "lat": 34.2333,
+   "lng": 132.163,
+   "description": "位於廣島縣、山口縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E6%A0%84%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣、山口縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县、山口县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Hiroshima and Yamaguchi Prefectures."
+    },
+    "ja": {
+     "description": "広島県・山口県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-053",
+   "name": "小野湖（厚東川ダム 厚東川水系 厚東川）",
+   "prefecture": "山口県",
+   "address": "山口県宇部市",
+   "lat": 34.071944,
+   "lng": 131.283056,
+   "description": "位於山口縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E6%9D%B1%E5%B7%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-054",
+   "name": "満濃池（満濃池ダム 金倉川水系 金倉川）",
+   "prefecture": "香川県",
+   "address": "香川県仲多度郡まんのう町",
+   "lat": 34.163056,
+   "lng": 133.872222,
+   "description": "位於香川縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E6%BF%83%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mannō Lake",
+     "description": "A dam lake in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的水库湖。"
+    },
+    "ja": {
+     "description": "香川県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-055",
+   "name": "朝霧湖（野村ダム 肱川水系 肱川）",
+   "prefecture": "愛媛県",
+   "address": "愛媛県西予市",
+   "lat": 33.359167,
+   "lng": 132.629167,
+   "description": "位於愛媛縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%9D%91%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-056",
+   "name": "さめうら湖（早明浦ダム 吉野川水系 吉野川）",
+   "prefecture": "高知県",
+   "address": "高知県長岡郡本山町、土佐郡土佐町",
+   "lat": 33.756667,
+   "lng": 133.550556,
+   "description": "位於高知縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E6%98%8E%E6%B5%A6%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-057",
+   "name": "上秋月湖（江川ダム 筑後川水系 小石原川）",
+   "prefecture": "福岡県",
+   "address": "福岡県朝倉市",
+   "lat": 33.46,
+   "lng": 130.734167,
+   "description": "位於福岡縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B7%9D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-058",
+   "name": "美奈宜湖（寺内ダム 筑後川水系 佐田川）",
+   "prefecture": "福岡県",
+   "address": "福岡県朝倉市",
+   "lat": 33.429167,
+   "lng": 130.723333,
+   "description": "位於福岡縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E5%86%85%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-059",
+   "name": "鷹島ダム淡水湖（鷹島ダム 日比水道）",
+   "prefecture": "長崎県",
+   "address": "長崎県北松浦郡鷹島町",
+   "lat": 33.442778,
+   "lng": 129.769444,
+   "description": "位於長崎縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%B3%B6%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takashima Kaicho Dam",
+     "description": "A dam lake in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的水库湖。"
+    },
+    "ja": {
+     "description": "長崎県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-060",
+   "name": "北川ダム湖（北川ダム 五ヶ瀬川水系 北川）",
+   "prefecture": "大分県",
+   "address": "大分県佐伯市",
+   "lat": 32.790556,
+   "lng": 131.607778,
+   "description": "位於大分縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B7%9D%E3%83%80%E3%83%A0_%28%E5%A4%A7%E5%88%86%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitagawa Dam",
+     "description": "A dam lake in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的水库湖。"
+    },
+    "ja": {
+     "description": "大分県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-061",
+   "name": "日向椎葉湖（上椎葉ダム 耳川水系 耳川）",
+   "prefecture": "宮崎県",
+   "address": "宮崎県東臼杵郡椎葉村",
+   "lat": 32.460278,
+   "lng": 131.149444,
+   "description": "位於宮崎縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%A4%8E%E8%91%89%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-062",
+   "name": "大鶴湖（鶴田ダム 川内川水系 川内川）",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県薩摩郡さつま町、大口市",
+   "lat": 31.988679,
+   "lng": 130.493854,
+   "description": "位於鹿兒島縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-063",
+   "name": "福上湖（福地ダム 福地川水系 福地川）",
+   "prefecture": "沖縄県",
+   "address": "沖縄県国頭郡東村",
+   "lat": 26.65,
+   "lng": 128.204167,
+   "description": "位於沖繩縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%B8%8A%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Fukugami",
+     "description": "A dam lake in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的水库湖。"
+    },
+    "ja": {
+     "description": "沖縄県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-064",
+   "name": "かんな湖（漢那ダム 漢那川水系 漢那福地川）",
+   "prefecture": "沖縄県",
+   "address": "沖縄県国頭郡宜野座村",
+   "lat": 26.482222,
+   "lng": 127.949444,
+   "description": "位於沖繩縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BC%A2%E9%82%A3%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にあるダム湖。"
+    }
+   }
+  },
+  {
+   "id": "damuko-065",
+   "name": "倉敷湖（倉敷ダム 比謝川水系 与那原川）",
+   "prefecture": "沖縄県",
+   "address": "沖縄県沖縄市",
+   "lat": 26.38897,
+   "lng": 127.80544,
+   "description": "位於沖繩縣的水庫湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的水庫湖。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的水库湖。"
+    },
+    "en": {
+     "description": "A dam lake in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にあるダム湖。"
+    }
+   }
+  }
+ ]
+}

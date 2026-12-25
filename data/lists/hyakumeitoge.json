@@ -1,0 +1,2651 @@
+{
+ "id": "hyakumeitoge",
+ "name": "日本百名峠",
+ "description": "井出孫六1982年著作《日本百名峠》中介紹的山口。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%99%BE%E5%90%8D%E5%B3%A0",
+  "https://j100s.com/touge.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "井出孫六1982年著作《日本百名峠》中介紹的山口。"
+  },
+  "zh-Hans": {
+   "description": "井出孙六1982年著作《日本百名峠》中介绍的山口。"
+  },
+  "en": {
+   "name": "100 Famous Mountain Passes",
+   "description": "Mountain passes from the 1982 book by Magoroku Ide."
+  },
+  "ja": {
+   "description": "井出孫六が1982年の著書『日本百名峠』で紹介した峠。",
+   "name": "日本百名峠"
+  }
+ },
+ "places": [
+  {
+   "id": "hyakumeitoge-001",
+   "name": "石北峠",
+   "prefecture": "北海道",
+   "address": "北海道上川町",
+   "lat": 43.654722,
+   "lng": 143.164167,
+   "description": "位於北海道的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8C%97%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sekihoku Pass",
+     "description": "A mountain pass in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山口。"
+    },
+    "ja": {
+     "description": "北海道にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-002",
+   "name": "美幌峠",
+   "prefecture": "北海道",
+   "address": "北海道美幌町",
+   "lat": 43.648611,
+   "lng": 144.248056,
+   "description": "位於北海道的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B9%8C%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bihoro Pass",
+     "description": "A mountain pass in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山口。"
+    },
+    "ja": {
+     "description": "北海道にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-003",
+   "name": "狩勝峠",
+   "prefecture": "北海道",
+   "address": "北海道新得町",
+   "lat": 43.136,
+   "lng": 142.76497,
+   "description": "位於北海道的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%A9%E5%8B%9D%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karikachi Pass",
+     "description": "A mountain pass in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山口。"
+    },
+    "ja": {
+     "description": "北海道にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-004",
+   "name": "発荷峠",
+   "prefecture": "青森県",
+   "address": "青森県",
+   "lat": 40.41,
+   "lng": 140.87,
+   "description": "位於青森縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BA%E8%8D%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakka Pass",
+     "description": "A mountain pass in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的山口。"
+    },
+    "ja": {
+     "description": "青森県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-005",
+   "name": "矢立峠",
+   "prefecture": "青森県",
+   "address": "青森県",
+   "lat": 40.4211,
+   "lng": 140.6264,
+   "description": "位於青森縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E7%AB%8B%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yatate pass",
+     "description": "A mountain pass in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的山口。"
+    },
+    "ja": {
+     "description": "青森県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-006",
+   "name": "八幡平",
+   "prefecture": "秋田県",
+   "address": "秋田県",
+   "lat": 39.957778,
+   "lng": 140.854167,
+   "description": "位於秋田縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachimantai",
+     "description": "A mountain pass in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的山口。"
+    },
+    "ja": {
+     "description": "秋田県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-007",
+   "name": "国見峠",
+   "prefecture": "岩手県",
+   "address": "岩手県雫石町",
+   "lat": 39.719722,
+   "lng": 140.788333,
+   "description": "位於岩手縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%A6%8B%E5%B3%A0_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%E3%83%BB%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-008",
+   "name": "笛吹峠",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.344167,
+   "lng": 141.66,
+   "description": "位於岩手縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%9B%E5%90%B9%E5%B3%A0_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-009",
+   "name": "五輪峠",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.26,
+   "lng": 141.36,
+   "description": "位於岩手縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%BC%AA%E5%B3%A0_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gorin Pass",
+     "description": "A mountain pass in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的山口。"
+    },
+    "ja": {
+     "description": "岩手県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-010",
+   "name": "仙人峠",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.276389,
+   "lng": 141.696944,
+   "description": "位於岩手縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E4%BA%BA%E5%B3%A0_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-011",
+   "name": "花立峠",
+   "prefecture": "山形県",
+   "address": "山形県最上町",
+   "lat": 38.79,
+   "lng": 140.6,
+   "description": "位於山形縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E7%AB%8B%E5%B3%A0_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%E3%83%BB%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-012",
+   "name": "山刀伐峠",
+   "prefecture": "山形県",
+   "address": "山形県最上町",
+   "lat": 38.69,
+   "lng": 140.53,
+   "description": "位於山形縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%88%80%E4%BC%90%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-013",
+   "name": "板谷峠",
+   "prefecture": "山形県",
+   "address": "山形県米沢市",
+   "lat": 37.809583,
+   "lng": 140.250806,
+   "description": "位於山形縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E8%B0%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itaya Pass",
+     "description": "A mountain pass in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的山口。"
+    },
+    "ja": {
+     "description": "山形県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-014",
+   "name": "笹谷峠",
+   "prefecture": "宮城県",
+   "address": "宮城県川崎町",
+   "lat": 38.23,
+   "lng": 140.47,
+   "description": "位於宮城縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E8%B0%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasaya Pass",
+     "description": "A mountain pass in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的山口。"
+    },
+    "ja": {
+     "description": "宮城県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-015",
+   "name": "苅田峠",
+   "prefecture": "宮城県",
+   "address": "宮城県蔵王町",
+   "lat": 38.118916,
+   "lng": 140.630146,
+   "description": "位於宮城縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-016",
+   "name": "金山峠",
+   "prefecture": "宮城県",
+   "address": "宮城県",
+   "lat": 38.06,
+   "lng": 140.3,
+   "description": "位於宮城縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E5%B3%A0_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%E3%83%BB%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-017",
+   "name": "大内峠",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.36,
+   "lng": 139.88,
+   "description": "位於福島縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōuchi Pass",
+     "description": "A mountain pass in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的山口。"
+    },
+    "ja": {
+     "description": "福島県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-018",
+   "name": "六十里越",
+   "prefecture": "福島県",
+   "address": "福島県",
+   "lat": 37.304444,
+   "lng": 139.21725,
+   "description": "位於福島縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E5%8D%81%E9%87%8C%E8%B6%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rokujurigoe",
+     "description": "A mountain pass in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的山口。"
+    },
+    "ja": {
+     "description": "福島県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-019",
+   "name": "金精峠",
+   "prefecture": "栃木県",
+   "address": "栃木県",
+   "lat": 36.8189,
+   "lng": 139.395,
+   "description": "位於栃木縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%B2%BE%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Konsei Pass",
+     "description": "A mountain pass in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的山口。"
+    },
+    "ja": {
+     "description": "栃木県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-020",
+   "name": "細尾峠",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.710556,
+   "lng": 139.514167,
+   "description": "位於栃木縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B0%BE%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-021",
+   "name": "三国峠",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.766111,
+   "lng": 138.8225,
+   "description": "位於群馬縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikuni Pass",
+     "description": "A mountain pass in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的山口。"
+    },
+    "ja": {
+     "description": "群馬県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-022",
+   "name": "暮坂峠",
+   "prefecture": "群馬県",
+   "address": "群馬県中之条町",
+   "lat": 36.602222,
+   "lng": 138.684167,
+   "description": "位於群馬縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9A%AE%E5%9D%82%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuresaka Pass",
+     "description": "A mountain pass in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的山口。"
+    },
+    "ja": {
+     "description": "群馬県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-023",
+   "name": "十石峠",
+   "prefecture": "群馬県",
+   "address": "群馬県",
+   "lat": 36.106111,
+   "lng": 138.647222,
+   "description": "位於群馬縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E7%9F%B3%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jikkoku Pass",
+     "description": "A mountain pass in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的山口。"
+    },
+    "ja": {
+     "description": "群馬県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-024",
+   "name": "十文字峠",
+   "prefecture": "埼玉県",
+   "address": "埼玉県",
+   "lat": 35.942778,
+   "lng": 138.734722,
+   "description": "位於埼玉縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%96%87%E5%AD%97%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jūmonji Pass",
+     "description": "A mountain pass in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的山口。"
+    },
+    "ja": {
+     "description": "埼玉県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-025",
+   "name": "雁坂峠",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市",
+   "lat": 35.892778,
+   "lng": 138.79,
+   "description": "位於埼玉縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%81%E5%9D%82%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karisaka Pass",
+     "description": "A mountain pass in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的山口。"
+    },
+    "ja": {
+     "description": "埼玉県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-026",
+   "name": "妻坂峠",
+   "prefecture": "埼玉県",
+   "address": "埼玉県飯能市",
+   "lat": 35.859346,
+   "lng": 139.301082,
+   "description": "位於埼玉縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-027",
+   "name": "境ノ明神峠",
+   "prefecture": "茨城県",
+   "address": "茨城県大子町",
+   "lat": 36.787434,
+   "lng": 140.360037,
+   "description": "位於茨城縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-028",
+   "name": "横根峠",
+   "prefecture": "千葉県",
+   "address": "千葉県鴨川市",
+   "lat": 35.116877,
+   "lng": 140.063336,
+   "description": "位於千葉縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-029",
+   "name": "小仏峠",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.635556,
+   "lng": 139.216667,
+   "description": "位於東京都的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E4%BB%8F%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobotoke Pass",
+     "description": "A mountain pass in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的山口。"
+    },
+    "ja": {
+     "description": "東京都にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-030",
+   "name": "御殿峠",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.621111,
+   "lng": 139.341111,
+   "description": "位於東京都的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goten Pass",
+     "description": "A mountain pass in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的山口。"
+    },
+    "ja": {
+     "description": "東京都にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-031",
+   "name": "足柄峠",
+   "prefecture": "神奈川県",
+   "address": "神奈川県",
+   "lat": 35.31967,
+   "lng": 139.01214,
+   "description": "位於神奈川縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E6%9F%84%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashigara Pass",
+     "description": "A mountain pass in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的山口。"
+    },
+    "ja": {
+     "description": "神奈川県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-032",
+   "name": "長尾峠",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.258611,
+   "lng": 138.975,
+   "description": "位於神奈川縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B0%BE%E5%B3%A0_%28%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E3%83%BB%E9%9D%99%E5%B2%A1%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagao Pass",
+     "description": "A mountain pass in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的山口。"
+    },
+    "ja": {
+     "description": "神奈川県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-033",
+   "name": "大菩薩峠",
+   "prefecture": "山梨県",
+   "address": "山梨県甲州市",
+   "lat": 35.735833,
+   "lng": 138.853333,
+   "description": "位於山梨縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%8F%A9%E8%96%A9%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daibosatsu pass",
+     "description": "A mountain pass in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的山口。"
+    },
+    "ja": {
+     "description": "山梨県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-034",
+   "name": "御坂峠",
+   "prefecture": "山梨県",
+   "address": "山梨県富士河口湖町",
+   "lat": 35.556467,
+   "lng": 138.763647,
+   "description": "位於山梨縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9D%82%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Misaka Pass",
+     "description": "A mountain pass in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的山口。"
+    },
+    "ja": {
+     "description": "山梨県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-035",
+   "name": "鳥井峠",
+   "prefecture": "新潟県",
+   "address": "新潟県阿賀町",
+   "lat": 37.660556,
+   "lng": 139.5775,
+   "description": "位於新潟縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E4%BA%95%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-036",
+   "name": "倶利伽羅峠",
+   "prefecture": "富山県",
+   "address": "富山県小矢部市",
+   "lat": 36.66175,
+   "lng": 136.816694,
+   "description": "位於富山縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%B6%E5%88%A9%E4%BC%BD%E7%BE%85%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurikara Pass",
+     "description": "A mountain pass in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的山口。"
+    },
+    "ja": {
+     "description": "富山県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-037",
+   "name": "朴峠",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.540772,
+   "lng": 136.914127,
+   "description": "位於富山縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-038",
+   "name": "谷峠",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.133444,
+   "lng": 136.586944,
+   "description": "位於石川縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tani Pass",
+     "description": "A mountain pass in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的山口。"
+    },
+    "ja": {
+     "description": "石川県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-039",
+   "name": "木の芽峠",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.716889,
+   "lng": 136.140583,
+   "description": "位於福井縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E3%83%8E%E8%8A%BD%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kinome Pass",
+     "description": "A mountain pass in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的山口。"
+    },
+    "ja": {
+     "description": "福井県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-040",
+   "name": "野麦峠",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.051944,
+   "lng": 137.605278,
+   "description": "位於岐阜縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E9%BA%A6%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nomugi Pass",
+     "description": "A mountain pass in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的山口。"
+    },
+    "ja": {
+     "description": "岐阜県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-041",
+   "name": "大門峠",
+   "prefecture": "長野県",
+   "address": "長野県茅野市",
+   "lat": 36.110167,
+   "lng": 138.234389,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%96%80%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-042",
+   "name": "関田峠",
+   "prefecture": "長野県",
+   "address": "長野県飯山市",
+   "lat": 36.874878,
+   "lng": 138.381319,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-043",
+   "name": "針ノ木峠",
+   "prefecture": "長野県",
+   "address": "長野県大町市",
+   "lat": 36.537167,
+   "lng": 137.694389,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9D%E3%83%8E%E6%9C%A8%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harinoki Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-044",
+   "name": "修那羅峠",
+   "prefecture": "長野県",
+   "address": "長野県青木村",
+   "lat": 36.404722,
+   "lng": 138.101444,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E9%82%A3%E7%BE%85%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-045",
+   "name": "徳本峠",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.221111,
+   "lng": 137.640556,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E6%B2%A2%E5%B2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-046",
+   "name": "和田峠",
+   "prefecture": "長野県",
+   "address": "長野県下諏訪町",
+   "lat": 36.145,
+   "lng": 138.143889,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%B3%A0_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wada Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-047",
+   "name": "碓氷峠",
+   "prefecture": "長野県",
+   "address": "長野県",
+   "lat": 36.34,
+   "lng": 138.65,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%93%E6%B0%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usui Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-048",
+   "name": "杖突峠",
+   "prefecture": "長野県",
+   "address": "長野県茅野市",
+   "lat": 35.971611,
+   "lng": 138.124472,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%96%E7%AA%81%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuetsuki Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-049",
+   "name": "権兵衛峠",
+   "prefecture": "長野県",
+   "address": "長野県塩尻市",
+   "lat": 36.109807,
+   "lng": 137.957904,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-050",
+   "name": "鳥居峠",
+   "prefecture": "長野県",
+   "address": "長野県木祖村",
+   "lat": 35.951667,
+   "lng": 137.796389,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%B1%85%E5%B3%A0_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Torii Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-051",
+   "name": "馬籠峠",
+   "prefecture": "長野県",
+   "address": "長野県南木曽町",
+   "lat": 35.538889,
+   "lng": 137.584444,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E7%B1%A0%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Magome Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-052",
+   "name": "青崩峠",
+   "prefecture": "長野県",
+   "address": "長野県",
+   "lat": 35.253917,
+   "lng": 137.911056,
+   "description": "位於長野縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B4%A9%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aokuzure Pass",
+     "description": "A mountain pass in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山口。"
+    },
+    "ja": {
+     "description": "長野県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-053",
+   "name": "天城峠",
+   "prefecture": "静岡県",
+   "address": "静岡県河津町",
+   "lat": 34.830679,
+   "lng": 138.93465,
+   "description": "位於靜岡縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9F%8E%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amagi Pass",
+     "description": "A mountain pass in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的山口。"
+    },
+    "ja": {
+     "description": "静岡県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-054",
+   "name": "宇津ノ谷峠",
+   "prefecture": "静岡県",
+   "address": "静岡県藤枝市",
+   "lat": 34.933333,
+   "lng": 138.303056,
+   "description": "位於靜岡縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B4%A5%E3%83%8E%E8%B0%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsunoya Pass",
+     "description": "A mountain pass in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的山口。"
+    },
+    "ja": {
+     "description": "静岡県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-055",
+   "name": "本坂峠",
+   "prefecture": "愛知県",
+   "address": "愛知県豊橋市",
+   "lat": 34.757711,
+   "lng": 137.393729,
+   "description": "位於愛知縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-056",
+   "name": "伊勢神峠",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.172222,
+   "lng": 137.429444,
+   "description": "位於愛知縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-057",
+   "name": "鈴鹿峠",
+   "prefecture": "三重県",
+   "address": "三重県亀山市",
+   "lat": 34.894167,
+   "lng": 136.337222,
+   "description": "位於三重縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suzuka Pass",
+     "description": "A mountain pass in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的山口。"
+    },
+    "ja": {
+     "description": "三重県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-058",
+   "name": "長野峠",
+   "prefecture": "三重県",
+   "address": "三重県伊賀市",
+   "lat": 34.761667,
+   "lng": 136.326667,
+   "description": "位於三重縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%B3%A0_%28%E4%B8%89%E9%87%8D%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagano Pass",
+     "description": "A mountain pass in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的山口。"
+    },
+    "ja": {
+     "description": "三重県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-059",
+   "name": "磨針峠",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.256909,
+   "lng": 136.24588,
+   "description": "位於滋賀縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-060",
+   "name": "花折峠",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.187222,
+   "lng": 135.86,
+   "description": "位於滋賀縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E6%8A%98%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-061",
+   "name": "堀越峠",
+   "prefecture": "京都府",
+   "address": "京都府",
+   "lat": 35.369722,
+   "lng": 135.591389,
+   "description": "位於京都府的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%B6%8A%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-062",
+   "name": "京見峠",
+   "prefecture": "京都府",
+   "address": "京都府京都市北区",
+   "lat": 35.07,
+   "lng": 135.717778,
+   "description": "位於京都府的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E8%A6%8B%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-063",
+   "name": "箕峠",
+   "prefecture": "和歌山県",
+   "address": "和歌山県かつらぎ町",
+   "lat": 34.285106,
+   "lng": 135.497334,
+   "description": "位於和歌山縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-064",
+   "name": "札立峠",
+   "prefecture": "和歌山県",
+   "address": "和歌山県有田川町",
+   "lat": 34.077196,
+   "lng": 135.287678,
+   "description": "位於和歌山縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-065",
+   "name": "暗峠",
+   "prefecture": "奈良県",
+   "address": "奈良県生駒市",
+   "lat": 34.665833,
+   "lng": 135.671389,
+   "description": "位於奈良縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9A%97%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuragari Pass",
+     "description": "A mountain pass in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的山口。"
+    },
+    "ja": {
+     "description": "奈良県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-066",
+   "name": "芋峠",
+   "prefecture": "奈良県",
+   "address": "奈良県高取町",
+   "lat": 34.428889,
+   "lng": 135.846389,
+   "description": "位於奈良縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%8B%E3%83%B6%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Imogatouge",
+     "description": "A mountain pass in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的山口。"
+    },
+    "ja": {
+     "description": "奈良県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-067",
+   "name": "伯母子峠",
+   "prefecture": "奈良県",
+   "address": "奈良県十津川村",
+   "lat": 34.079444,
+   "lng": 135.656389,
+   "description": "位於奈良縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%AF%E6%AF%8D%E5%AD%90%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obako Pass",
+     "description": "A mountain pass in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的山口。"
+    },
+    "ja": {
+     "description": "奈良県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-068",
+   "name": "洞ヶ峠",
+   "prefecture": "大阪府",
+   "address": "大阪府枚方市",
+   "lat": 34.850556,
+   "lng": 135.703333,
+   "description": "位於大阪府的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E3%83%B6%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-069",
+   "name": "竹ノ内峠",
+   "prefecture": "大阪府",
+   "address": "大阪府",
+   "lat": 34.51639,
+   "lng": 135.67861,
+   "description": "位於大阪府的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takenouchi Pass",
+     "description": "A mountain pass in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的山口。"
+    },
+    "ja": {
+     "description": "大阪府にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-070",
+   "name": "和泉葛城越",
+   "prefecture": "大阪府",
+   "address": "大阪府岸和田市",
+   "lat": 34.459366,
+   "lng": 135.391546,
+   "description": "位於大阪府的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-071",
+   "name": "船坂峠",
+   "prefecture": "兵庫県",
+   "address": "兵庫県",
+   "lat": 34.82,
+   "lng": 134.291944,
+   "description": "位於兵庫縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E5%9D%82%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-072",
+   "name": "鍵掛峠",
+   "prefecture": "鳥取県",
+   "address": "鳥取県大山町",
+   "lat": 35.346111,
+   "lng": 133.549444,
+   "description": "位於鳥取縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8D%B5%E6%8E%9B%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagikake Pass",
+     "description": "A mountain pass in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的山口。"
+    },
+    "ja": {
+     "description": "鳥取県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-073",
+   "name": "四十曲峠",
+   "prefecture": "鳥取県",
+   "address": "鳥取県",
+   "lat": 35.189444,
+   "lng": 133.527222,
+   "description": "位於鳥取縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%8D%81%E6%9B%B2%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shijumagari Pass",
+     "description": "A mountain pass in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的山口。"
+    },
+    "ja": {
+     "description": "鳥取県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-074",
+   "name": "赤名峠",
+   "prefecture": "島根県",
+   "address": "島根県",
+   "lat": 34.958889,
+   "lng": 132.735278,
+   "description": "位於島根縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%90%8D%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akana Pass",
+     "description": "A mountain pass in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的山口。"
+    },
+    "ja": {
+     "description": "島根県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-075",
+   "name": "乙女峠",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.473111,
+   "lng": 131.770639,
+   "description": "位於島根縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%99%E5%A5%B3%E5%B3%A0%E3%83%9E%E3%83%AA%E3%82%A2%E8%81%96%E5%A0%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otometoge Saint Mary's Chapel",
+     "description": "A mountain pass in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的山口。"
+    },
+    "ja": {
+     "description": "島根県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-076",
+   "name": "人形峠",
+   "prefecture": "岡山県",
+   "address": "岡山県鏡野町",
+   "lat": 35.313217,
+   "lng": 133.931168,
+   "description": "位於岡山縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%BD%A2%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ningyō Pass",
+     "description": "A mountain pass in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的山口。"
+    },
+    "ja": {
+     "description": "岡山県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-077",
+   "name": "物見峠",
+   "prefecture": "岡山県",
+   "address": "岡山県津山市",
+   "lat": 35.214802,
+   "lng": 134.145461,
+   "description": "位於岡山縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-078",
+   "name": "上根峠",
+   "prefecture": "広島県",
+   "address": "広島県安芸高田市",
+   "lat": 34.581444,
+   "lng": 132.578694,
+   "description": "位於廣島縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%A0%B9%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamine Pass",
+     "description": "A mountain pass in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的山口。"
+    },
+    "ja": {
+     "description": "広島県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-079",
+   "name": "欽明寺峠",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.16191,
+   "lng": 132.196356,
+   "description": "位於山口縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-080",
+   "name": "桟敷峠",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 33.953701,
+   "lng": 133.812185,
+   "description": "位於德島縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-081",
+   "name": "三坂峠",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.7075,
+   "lng": 132.860278,
+   "description": "位於愛媛縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9D%82%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-082",
+   "name": "地芳峠",
+   "prefecture": "高知県",
+   "address": "高知県",
+   "lat": 33.471944,
+   "lng": 132.939722,
+   "description": "位於高知縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E8%8A%B3%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jiyoshi Pass",
+     "description": "A mountain pass in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的山口。"
+    },
+    "ja": {
+     "description": "高知県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-083",
+   "name": "相栗峠",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.33446,
+   "lng": 134.049051,
+   "description": "位於香川縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-084",
+   "name": "八木山峠",
+   "prefecture": "福岡県",
+   "address": "福岡県篠栗町",
+   "lat": 33.621667,
+   "lng": 130.584722,
+   "description": "位於福岡縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E5%B1%B1%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-085",
+   "name": "冷水峠",
+   "prefecture": "福岡県",
+   "address": "福岡県筑紫野市",
+   "lat": 33.510278,
+   "lng": 130.619444,
+   "description": "位於福岡縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%B7%E6%B0%B4%E5%B3%A0_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-086",
+   "name": "仲哀峠",
+   "prefecture": "福岡県",
+   "address": "福岡県香春町",
+   "lat": 33.681111,
+   "lng": 130.882778,
+   "description": "位於福岡縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%B2%E5%93%80%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-087",
+   "name": "三瀬峠",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.474444,
+   "lng": 130.281667,
+   "description": "位於佐賀縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%80%AC%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitsuse Pass",
+     "description": "A mountain pass in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的山口。"
+    },
+    "ja": {
+     "description": "佐賀県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-088",
+   "name": "仁田峠",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市",
+   "lat": 32.827347,
+   "lng": 130.231597,
+   "description": "位於長崎縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-089",
+   "name": "日見峠",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.751111,
+   "lng": 129.923611,
+   "description": "位於長崎縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E8%A6%8B%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-090",
+   "name": "高森峠",
+   "prefecture": "熊本県",
+   "address": "熊本県高森町",
+   "lat": 32.828346,
+   "lng": 131.226685,
+   "description": "位於熊本縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-091",
+   "name": "日ノ尾峠",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇市",
+   "lat": 32.953243,
+   "lng": 131.08137,
+   "description": "位於熊本縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-092",
+   "name": "湯山峠",
+   "prefecture": "熊本県",
+   "address": "熊本県水上村",
+   "lat": 32.332238,
+   "lng": 131.06596,
+   "description": "位於熊本縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-093",
+   "name": "岳滅鬼峠",
+   "prefecture": "大分県",
+   "address": "大分県日田市",
+   "lat": 33.451028,
+   "lng": 130.912722,
+   "description": "位於大分縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B3%E6%BB%85%E9%AC%BC%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-094",
+   "name": "鉾立峠",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 33.088889,
+   "lng": 131.260833,
+   "description": "位於大分縣的山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%BE%E7%AB%8B%E5%B3%A0_%28%E5%A4%A7%E5%88%86%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-095",
+   "name": "三国峠",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市",
+   "lat": 32.913056,
+   "lng": 131.611667,
+   "description": "位於大分縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-096",
+   "name": "国見峠",
+   "prefecture": "宮崎県",
+   "address": "宮崎県五ヶ瀬町",
+   "lat": 32.647769,
+   "lng": 131.222105,
+   "description": "位於宮崎縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-097",
+   "name": "中山峠",
+   "prefecture": "宮崎県",
+   "address": "宮崎県椎葉村",
+   "lat": 32.497095,
+   "lng": 131.160122,
+   "description": "位於宮崎縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-098",
+   "name": "耳取峠",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県南さつま市",
+   "lat": 31.42254,
+   "lng": 130.323126,
+   "description": "位於鹿兒島縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある峠。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeitoge-099",
+   "name": "多幸山 フェーレー岩",
+   "prefecture": "沖縄県",
+   "address": "沖縄県恩納村",
+   "lat": 26.464243,
+   "lng": 127.830718,
+   "description": "位於沖繩縣的山口。",
+   "source_url": "https://j100s.com/touge.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的山口。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的山口。"
+    },
+    "en": {
+     "description": "A mountain pass in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある峠。"
+    }
+   }
+  }
+ ]
+}

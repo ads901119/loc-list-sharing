@@ -1,0 +1,2657 @@
+{
+ "id": "tameike",
+ "name": "ため池百選",
+ "description": "農林水產省從全國約21萬座蓄水池中選出，兼顧農業、歷史、景觀與生態。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%82%81%E6%B1%A0%E7%99%BE%E9%81%B8",
+  "https://j100s.com/tameike.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "農林水產省從全國約21萬座蓄水池中選出，兼顧農業、歷史、景觀與生態。"
+  },
+  "zh-Hans": {
+   "description": "农林水产省从全国约21万座蓄水池中选出，兼顾农业、历史、景观与生态。"
+  },
+  "en": {
+   "name": "100 Reservoir Ponds",
+   "description": "Chosen by the Ministry of Agriculture from about 210,000 ponds for farming, history, scenery and ecology."
+  },
+  "ja": {
+   "description": "農林水産省が全国約21万か所のため池から、農業・歴史・景観・生物多様性などを基準に選定。",
+   "name": "ため池百選"
+  }
+ },
+ "places": [
+  {
+   "id": "tameike-001",
+   "name": "美幌温水溜池",
+   "prefecture": "北海道",
+   "address": "北海道美幌町",
+   "lat": 43.785278,
+   "lng": 144.163056,
+   "description": "位於北海道的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B9%8C%E6%B8%A9%E6%B0%B4%E6%BA%9C%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-002",
+   "name": "廻堰大溜池",
+   "prefecture": "青森県",
+   "address": "青森県鶴田町",
+   "lat": 40.746111,
+   "lng": 140.396111,
+   "description": "位於青森縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%BB%BD%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-003",
+   "name": "境野沢ため池",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市",
+   "lat": 40.800833,
+   "lng": 140.494444,
+   "description": "位於青森縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E9%87%8E%E6%B2%A2%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakainosawa Tameike",
+     "description": "A reservoir pond in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的蓄水池。"
+    },
+    "ja": {
+     "description": "青森県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-004",
+   "name": "藤枝ため池",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市",
+   "lat": 40.918056,
+   "lng": 140.455556,
+   "description": "位於青森縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%9E%9D%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-005",
+   "name": "千貫石ため池",
+   "prefecture": "岩手県",
+   "address": "岩手県金ヶ崎町",
+   "lat": 39.225833,
+   "lng": 141.008056,
+   "description": "位於岩手縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%B2%AB%E7%9F%B3%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-006",
+   "name": "久保川流域ため池群",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.917778,
+   "lng": 141.063056,
+   "description": "位於岩手縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E5%B7%9D%E6%B5%81%E5%9F%9F%E3%81%9F%E3%82%81%E6%B1%A0%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-007",
+   "name": "百間堤（有切ため池）",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.876667,
+   "lng": 141.434167,
+   "description": "位於岩手縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E9%96%93%E5%A0%A4%E6%BA%9C%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hyakken Tsutsumi Reservoir",
+     "description": "A reservoir pond in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的蓄水池。"
+    },
+    "ja": {
+     "description": "岩手県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-008",
+   "name": "内田ため池",
+   "prefecture": "岩手県",
+   "address": "岩手県奥州市",
+   "lat": 39.1125,
+   "lng": 141.004722,
+   "description": "位於岩手縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E7%94%B0%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-009",
+   "name": "加瀬沼ため池",
+   "prefecture": "宮城県",
+   "address": "宮城県多賀城市、塩竃市、利府町",
+   "lat": 38.312917,
+   "lng": 140.989111,
+   "description": "位於宮城縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E7%80%AC%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-010",
+   "name": "一丈木ため池",
+   "prefecture": "秋田県",
+   "address": "秋田県美郷町",
+   "lat": 39.466389,
+   "lng": 140.606111,
+   "description": "位於秋田縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B8%88%E6%9C%A8%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-011",
+   "name": "小友沼",
+   "prefecture": "秋田県",
+   "address": "秋田県能代市",
+   "lat": 40.177778,
+   "lng": 140.064722,
+   "description": "位於秋田縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%8F%8B%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otomo-numa",
+     "description": "A reservoir pond in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的蓄水池。"
+    },
+    "ja": {
+     "description": "秋田県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-012",
+   "name": "大山上池・下池",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.753611,
+   "lng": 139.758889,
+   "description": "位於山形縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E4%B8%8A%E6%B1%A0%E3%83%BB%E4%B8%8B%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-013",
+   "name": "徳良池（徳良湖）",
+   "prefecture": "山形県",
+   "address": "山形県尾花沢市",
+   "lat": 38.599167,
+   "lng": 140.440278,
+   "description": "位於山形縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E8%89%AF%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-014",
+   "name": "馬神ため池と大谷の郷",
+   "prefecture": "山形県",
+   "address": "山形県朝日町",
+   "lat": 38.343056,
+   "lng": 140.148889,
+   "description": "位於山形縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E7%A5%9E%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-015",
+   "name": "玉虫沼",
+   "prefecture": "山形県",
+   "address": "山形県山辺町",
+   "lat": 38.276111,
+   "lng": 140.212778,
+   "description": "位於山形縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E8%99%AB%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-016",
+   "name": "藤沼貯水池（藤沼湖）",
+   "prefecture": "福島県",
+   "address": "福島県須賀川市",
+   "lat": 37.301944,
+   "lng": 140.194722,
+   "description": "位於福島縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%B2%BC%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-017",
+   "name": "南湖（南湖公園）",
+   "prefecture": "福島県",
+   "address": "福島県白河市",
+   "lat": 37.11,
+   "lng": 140.22,
+   "description": "位於福島縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanko Park",
+     "description": "A reservoir pond in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的蓄水池。"
+    },
+    "ja": {
+     "description": "福島県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-018",
+   "name": "宍塚大池",
+   "prefecture": "茨城県",
+   "address": "茨城県土浦市",
+   "lat": 36.081167,
+   "lng": 140.163194,
+   "description": "位於茨城縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%8D%E5%A1%9A%E5%A4%A7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shishitsuka Pond",
+     "description": "A reservoir pond in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的蓄水池。"
+    },
+    "ja": {
+     "description": "茨城県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-019",
+   "name": "砂沼湖",
+   "prefecture": "茨城県",
+   "address": "茨城県下妻市",
+   "lat": 36.183333,
+   "lng": 139.954444,
+   "description": "位於茨城縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%B2%BC",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-020",
+   "name": "神田池",
+   "prefecture": "茨城県",
+   "address": "茨城県阿見町",
+   "lat": 35.994722,
+   "lng": 140.244722,
+   "description": "位於茨城縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-021",
+   "name": "大沼",
+   "prefecture": "栃木県",
+   "address": "栃木県小山市",
+   "lat": 36.351667,
+   "lng": 139.831111,
+   "description": "位於栃木縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%BC_%28%E5%B0%8F%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-022",
+   "name": "唐桶溜",
+   "prefecture": "栃木県",
+   "address": "栃木県芳賀町",
+   "lat": 36.555,
+   "lng": 140.000278,
+   "description": "位於栃木縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%A1%B6%E6%BA%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-023",
+   "name": "妙参寺沼",
+   "prefecture": "群馬県",
+   "address": "群馬県太田市",
+   "lat": 36.309889,
+   "lng": 139.287056,
+   "description": "位於群馬縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E5%8F%82%E5%AF%BA%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-024",
+   "name": "間瀬湖",
+   "prefecture": "埼玉県",
+   "address": "埼玉県本庄市",
+   "lat": 36.162778,
+   "lng": 139.109167,
+   "description": "位於埼玉縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%93%E7%80%AC%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-025",
+   "name": "小中池",
+   "prefecture": "千葉県",
+   "address": "千葉県大網白里町",
+   "lat": 35.514722,
+   "lng": 140.286389,
+   "description": "位於千葉縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E4%B8%AD%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Konaka Pond",
+     "description": "A reservoir pond in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的蓄水池。"
+    },
+    "ja": {
+     "description": "千葉県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-026",
+   "name": "月見が池",
+   "prefecture": "山梨県",
+   "address": "山梨県上野原市",
+   "lat": 35.629722,
+   "lng": 139.113889,
+   "description": "位於山梨縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E8%A6%8B%E3%81%8C%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-027",
+   "name": "御射鹿池",
+   "prefecture": "長野県",
+   "address": "長野県茅野市",
+   "lat": 36.033056,
+   "lng": 138.291389,
+   "description": "位於長野縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B0%84%E9%B9%BF%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mishaka Pond",
+     "description": "A reservoir pond in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的蓄水池。"
+    },
+    "ja": {
+     "description": "長野県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-028",
+   "name": "菅大平温水ため池（あやめ公園池）",
+   "prefecture": "長野県",
+   "address": "長野県木祖村",
+   "lat": 35.958611,
+   "lng": 137.748889,
+   "description": "位於長野縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%84%E3%82%81%E5%85%AC%E5%9C%92%E6%B1%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-029",
+   "name": "千人塚城ヶ池",
+   "prefecture": "長野県",
+   "address": "長野県飯島町",
+   "lat": 35.670556,
+   "lng": 137.893611,
+   "description": "位於長野縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BA%BA%E5%A1%9A%E5%9F%8E%E3%83%B6%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-030",
+   "name": "塩田平のため池群",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.347222,
+   "lng": 138.177222,
+   "description": "位於長野縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%94%B0%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shioda Plain",
+     "description": "A reservoir pond in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的蓄水池。"
+    },
+    "ja": {
+     "description": "長野県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-031",
+   "name": "荒神山ため池（たつの海）",
+   "prefecture": "長野県",
+   "address": "長野県辰野町",
+   "lat": 35.965556,
+   "lng": 137.992778,
+   "description": "位於長野縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%A4%E3%81%AE%E6%B5%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-032",
+   "name": "中郷温水池",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.1075,
+   "lng": 138.917222,
+   "description": "位於靜岡縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%83%B7%E6%B8%A9%E6%B0%B4%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakazato Warm Water Pond",
+     "description": "A reservoir pond in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的蓄水池。"
+    },
+    "ja": {
+     "description": "静岡県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-033",
+   "name": "青野池",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.16,
+   "lng": 138.358611,
+   "description": "位於新潟縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E9%87%8E%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-034",
+   "name": "坊ヶ池",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.036389,
+   "lng": 138.365278,
+   "description": "位於新潟縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E3%83%B6%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-035",
+   "name": "朝日池",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.233333,
+   "lng": 138.360278,
+   "description": "位於新潟縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-036",
+   "name": "じゅんさい池（下野）",
+   "prefecture": "新潟県",
+   "address": "新潟県阿賀野市",
+   "lat": 37.858611,
+   "lng": 139.281389,
+   "description": "位於新潟縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%98%E3%82%85%E3%82%93%E3%81%95%E3%81%84%E6%B1%A0_%28%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-037",
+   "name": "赤祖父溜池",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.525833,
+   "lng": 136.939167,
+   "description": "位於富山縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A5%96%E7%88%B6%E6%BA%9C%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akasobu Resovior",
+     "description": "A reservoir pond in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的蓄水池。"
+    },
+    "ja": {
+     "description": "富山県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-038",
+   "name": "桜ヶ池",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.500833,
+   "lng": 136.868889,
+   "description": "位於富山縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E3%83%B6%E6%B1%A0_%28%E5%8D%97%E7%A0%BA%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakuragaike Pond",
+     "description": "A reservoir pond in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的蓄水池。"
+    },
+    "ja": {
+     "description": "富山県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-039",
+   "name": "漆沢の池",
+   "prefecture": "石川県",
+   "address": "石川県七尾市",
+   "lat": 37.018611,
+   "lng": 136.9,
+   "description": "位於石川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BC%86%E6%B2%A2%E3%81%AE%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-040",
+   "name": "鴨池（片野鴨池）",
+   "prefecture": "石川県",
+   "address": "石川県加賀市",
+   "lat": 36.3225,
+   "lng": 136.288056,
+   "description": "位於石川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%87%E9%87%8E%E9%B4%A8%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katano Kamoike",
+     "description": "A reservoir pond in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的蓄水池。"
+    },
+    "ja": {
+     "description": "石川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-041",
+   "name": "赤尾大堤",
+   "prefecture": "福井県",
+   "address": "福井県勝山市",
+   "lat": 36.033889,
+   "lng": 136.534722,
+   "description": "位於福井縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B0%BE%E5%A4%A7%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-042",
+   "name": "八幡池",
+   "prefecture": "岐阜県",
+   "address": "岐阜県坂祝町",
+   "lat": 35.441389,
+   "lng": 136.962222,
+   "description": "位於岐阜縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B1%A0_%28%E5%9D%82%E7%A5%9D%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-043",
+   "name": "入鹿池",
+   "prefecture": "愛知県",
+   "address": "愛知県犬山市",
+   "lat": 35.338333,
+   "lng": 136.991111,
+   "description": "位於愛知縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E9%B9%BF%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Iruka",
+     "description": "A reservoir pond in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的蓄水池。"
+    },
+    "ja": {
+     "description": "愛知県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-044",
+   "name": "三好池",
+   "prefecture": "愛知県",
+   "address": "愛知県みよし市",
+   "lat": 35.091944,
+   "lng": 137.09,
+   "description": "位於愛知縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%A5%BD%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyoshi Pond",
+     "description": "A reservoir pond in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的蓄水池。"
+    },
+    "ja": {
+     "description": "愛知県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-045",
+   "name": "芦ヶ池",
+   "prefecture": "愛知県",
+   "address": "愛知県田原市",
+   "lat": 34.639444,
+   "lng": 137.200833,
+   "description": "位於愛知縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%B6%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashigaike",
+     "description": "A reservoir pond in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的蓄水池。"
+    },
+    "ja": {
+     "description": "愛知県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-046",
+   "name": "初立池",
+   "prefecture": "愛知県",
+   "address": "愛知県田原市",
+   "lat": 34.5975,
+   "lng": 137.058889,
+   "description": "位於愛知縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E7%AB%8B%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hattachi Pond",
+     "description": "A reservoir pond in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的蓄水池。"
+    },
+    "ja": {
+     "description": "愛知県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-047",
+   "name": "片田・野田のため池群",
+   "prefecture": "三重県",
+   "address": "三重県津市",
+   "lat": 34.71,
+   "lng": 136.439167,
+   "description": "位於三重縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%87%E7%94%B0%E3%83%BB%E9%87%8E%E7%94%B0%E3%81%AE%E3%81%9F%E3%82%81%E6%B1%A0%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-048",
+   "name": "楠根ため",
+   "prefecture": "三重県",
+   "address": "三重県菰野町",
+   "lat": 35.079722,
+   "lng": 136.510278,
+   "description": "位於三重縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E6%A0%B9%E3%81%9F%E3%82%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-049",
+   "name": "八楽溜",
+   "prefecture": "滋賀県",
+   "address": "滋賀県東近江市",
+   "lat": 35.1325,
+   "lng": 136.254444,
+   "description": "位於滋賀縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%A5%BD%E6%BA%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-050",
+   "name": "西池",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.457778,
+   "lng": 136.2875,
+   "description": "位於滋賀縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-051",
+   "name": "三島池",
+   "prefecture": "滋賀県",
+   "address": "滋賀県米原市",
+   "lat": 35.375556,
+   "lng": 136.358333,
+   "description": "位於滋賀縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-052",
+   "name": "淡海湖",
+   "prefecture": "滋賀県",
+   "address": "滋賀県高島市",
+   "lat": 35.449167,
+   "lng": 135.981944,
+   "description": "位於滋賀縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E6%B5%B7%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-053",
+   "name": "広沢池",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.02711,
+   "lng": 135.69009,
+   "description": "位於京都府的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E6%B2%A2%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosawa Pond",
+     "description": "A reservoir pond in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的蓄水池。"
+    },
+    "ja": {
+     "description": "京都府にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-054",
+   "name": "大正池",
+   "prefecture": "京都府",
+   "address": "京都府井手町",
+   "lat": 34.811389,
+   "lng": 135.854444,
+   "description": "位於京都府的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E6%B1%A0_%28%E4%BA%95%E6%89%8B%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taisho-ike Dam",
+     "description": "A reservoir pond in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的蓄水池。"
+    },
+    "ja": {
+     "description": "京都府にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-055",
+   "name": "佐織谷池",
+   "prefecture": "京都府",
+   "address": "京都府舞鶴市",
+   "lat": 35.459722,
+   "lng": 135.291389,
+   "description": "位於京都府的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E7%B9%94%E8%B0%B7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-056",
+   "name": "狭山池",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪狭山市",
+   "lat": 34.502722,
+   "lng": 135.550083,
+   "description": "位於大阪府的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%AD%E5%B1%B1%E6%B1%A0_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sayama Pond",
+     "description": "A reservoir pond in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的蓄水池。"
+    },
+    "ja": {
+     "description": "大阪府にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-057",
+   "name": "久米田池",
+   "prefecture": "大阪府",
+   "address": "大阪府岸和田市",
+   "lat": 34.455444,
+   "lng": 135.41575,
+   "description": "位於大阪府的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E7%94%B0%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumeda Pond",
+     "description": "A reservoir pond in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的蓄水池。"
+    },
+    "ja": {
+     "description": "大阪府にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-058",
+   "name": "長池オアシス（長池、下池）",
+   "prefecture": "大阪府",
+   "address": "大阪府熊取町",
+   "lat": 34.391944,
+   "lng": 135.354444,
+   "description": "位於大阪府的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B1%A0%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagaike Oasis",
+     "description": "A reservoir pond in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的蓄水池。"
+    },
+    "ja": {
+     "description": "大阪府にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-059",
+   "name": "寺田池",
+   "prefecture": "兵庫県",
+   "address": "兵庫県加古川市",
+   "lat": 34.75,
+   "lng": 134.880556,
+   "description": "位於兵庫縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E7%94%B0%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Terada Pond",
+     "description": "A reservoir pond in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的蓄水池。"
+    },
+    "ja": {
+     "description": "兵庫県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-060",
+   "name": "天満大池",
+   "prefecture": "兵庫県",
+   "address": "兵庫県稲美町",
+   "lat": 34.730833,
+   "lng": 134.907222,
+   "description": "位於兵庫縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BA%80%E5%A4%A7%E6%B1%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-061",
+   "name": "いなみ野ため池ミュージアム",
+   "prefecture": "兵庫県",
+   "address": "兵庫県明石市、加古川市、高砂市、稲美町、播磨町",
+   "lat": 34.64314,
+   "lng": 134.99722,
+   "description": "位於兵庫縣的蓄水池。",
+   "source_url": "https://j100s.com/tameike.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-062",
+   "name": "西光寺野台地のため池群",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市、福崎町",
+   "lat": 34.81517,
+   "lng": 134.68539,
+   "description": "位於兵庫縣的蓄水池。",
+   "source_url": "https://j100s.com/tameike.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-063",
+   "name": "長倉池",
+   "prefecture": "兵庫県",
+   "address": "兵庫県加西市",
+   "lat": 34.918333,
+   "lng": 134.851389,
+   "description": "位於兵庫縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%80%89%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-064",
+   "name": "昆陽池",
+   "prefecture": "兵庫県",
+   "address": "兵庫県伊丹市",
+   "lat": 34.789722,
+   "lng": 135.393889,
+   "description": "位於兵庫縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%86%E9%99%BD%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koya Pond",
+     "description": "A reservoir pond in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的蓄水池。"
+    },
+    "ja": {
+     "description": "兵庫県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-065",
+   "name": "斑鳩ため池",
+   "prefecture": "奈良県",
+   "address": "奈良県斑鳩町",
+   "lat": 34.625556,
+   "lng": 135.738889,
+   "description": "位於奈良縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%91%E9%B3%A9%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-066",
+   "name": "箸中大池",
+   "prefecture": "奈良県",
+   "address": "奈良県桜井市",
+   "lat": 34.539261,
+   "lng": 135.841228,
+   "description": "位於奈良縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B8%E5%A2%93%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-067",
+   "name": "亀池",
+   "prefecture": "和歌山県",
+   "address": "和歌山県海南市",
+   "lat": 34.155278,
+   "lng": 135.261111,
+   "description": "位於和歌山縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-068",
+   "name": "狼谷溜池",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.374167,
+   "lng": 133.723056,
+   "description": "位於鳥取縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%BC%E8%B0%B7%E6%BA%9C%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisen Pond",
+     "description": "A reservoir pond in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的蓄水池。"
+    },
+    "ja": {
+     "description": "鳥取県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-069",
+   "name": "大成池",
+   "prefecture": "鳥取県",
+   "address": "鳥取県伯耆町",
+   "lat": 35.387778,
+   "lng": 133.480556,
+   "description": "位於鳥取縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%88%90%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-070",
+   "name": "うしおの沢池",
+   "prefecture": "島根県",
+   "address": "島根県雲南市",
+   "lat": 35.372222,
+   "lng": 133.012778,
+   "description": "位於島根縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%81%8A%E3%81%AE%E6%B2%A2%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-071",
+   "name": "やぶさめのため池",
+   "prefecture": "島根県",
+   "address": "島根県江津市",
+   "lat": 34.937222,
+   "lng": 132.302778,
+   "description": "位於島根縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%B6%E3%81%95%E3%82%81%E3%81%AE%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-072",
+   "name": "神之渕池",
+   "prefecture": "岡山県",
+   "address": "岡山県久米南町",
+   "lat": 34.959444,
+   "lng": 133.939444,
+   "description": "位於岡山縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E4%B9%8B%E6%B8%95%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kannobuchiike",
+     "description": "A reservoir pond in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的蓄水池。"
+    },
+    "ja": {
+     "description": "岡山県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-073",
+   "name": "鯉ヶ窪池（鯉ヶ窪湿原）",
+   "prefecture": "岡山県",
+   "address": "岡山県新見市",
+   "lat": 34.918056,
+   "lng": 133.354444,
+   "description": "位於岡山縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AF%89%E3%83%B6%E7%AA%AA%E6%B9%BF%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-074",
+   "name": "服部大池",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.558611,
+   "lng": 133.3175,
+   "description": "位於廣島縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E5%A4%A7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hattori Pond",
+     "description": "A reservoir pond in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的蓄水池。"
+    },
+    "ja": {
+     "description": "広島県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-075",
+   "name": "長沢ため池",
+   "prefecture": "山口県",
+   "address": "山口県阿武町",
+   "lat": 34.505278,
+   "lng": 131.619167,
+   "description": "位於山口縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B2%A2%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-076",
+   "name": "深坂溜池",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 34.045556,
+   "lng": 130.940833,
+   "description": "位於山口縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E5%9D%82%E6%BA%9C%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-077",
+   "name": "深田ため池",
+   "prefecture": "山口県",
+   "address": "山口県長門市",
+   "lat": 34.411667,
+   "lng": 131.059722,
+   "description": "位於山口縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-078",
+   "name": "金清1号池・金清2号池",
+   "prefecture": "徳島県",
+   "address": "徳島県阿波市",
+   "lat": 34.113333,
+   "lng": 134.298889,
+   "description": "位於德島縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B8%85%E6%B1%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-079",
+   "name": "豊稔池",
+   "prefecture": "香川県",
+   "address": "香川県観音寺市",
+   "lat": 34.041944,
+   "lng": 133.684722,
+   "description": "位於香川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%A8%94%E6%B1%A0%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hōnen'ike Dam",
+     "description": "A reservoir pond in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的蓄水池。"
+    },
+    "ja": {
+     "description": "香川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-080",
+   "name": "満濃池",
+   "prefecture": "香川県",
+   "address": "香川県まんのう町",
+   "lat": 34.163056,
+   "lng": 133.872222,
+   "description": "位於香川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BA%80%E6%BF%83%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mannō Lake",
+     "description": "A reservoir pond in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的蓄水池。"
+    },
+    "ja": {
+     "description": "香川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-081",
+   "name": "蛙子池",
+   "prefecture": "香川県",
+   "address": "香川県土庄町",
+   "lat": 34.509444,
+   "lng": 134.253889,
+   "description": "位於香川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%9B%99%E5%AD%90%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-082",
+   "name": "国市池",
+   "prefecture": "香川県",
+   "address": "香川県三豊市",
+   "lat": 34.175278,
+   "lng": 133.706667,
+   "description": "位於香川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%B8%82%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-083",
+   "name": "山大寺池",
+   "prefecture": "香川県",
+   "address": "香川県三木町",
+   "lat": 34.240556,
+   "lng": 134.144167,
+   "description": "位於香川縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%A4%A7%E5%AF%BA%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-084",
+   "name": "通谷池",
+   "prefecture": "愛媛県",
+   "address": "愛媛県砥部町",
+   "lat": 33.758333,
+   "lng": 132.792222,
+   "description": "位於愛媛縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E8%B0%B7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-085",
+   "name": "赤蔵ヶ池",
+   "prefecture": "愛媛県",
+   "address": "愛媛県久万高原町",
+   "lat": 33.61,
+   "lng": 133.007222,
+   "description": "位於愛媛縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E8%94%B5%E3%83%B6%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-086",
+   "name": "大谷池",
+   "prefecture": "愛媛県",
+   "address": "愛媛県伊予市",
+   "lat": 33.755,
+   "lng": 132.743056,
+   "description": "位於愛媛縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-087",
+   "name": "堀江山ため池",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.844422,
+   "lng": 132.76909,
+   "description": "位於愛媛縣的蓄水池。",
+   "source_url": "https://j100s.com/tameike.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-088",
+   "name": "弁天池（内原野池）",
+   "prefecture": "高知県",
+   "address": "高知県安芸市",
+   "lat": 33.534722,
+   "lng": 133.914167,
+   "description": "位於高知縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%81%E5%A4%A9%E6%B1%A0_%28%E5%AE%89%E8%8A%B8%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-089",
+   "name": "蒲池山ため池",
+   "prefecture": "福岡県",
+   "address": "福岡県みやま市",
+   "lat": 33.145,
+   "lng": 130.530278,
+   "description": "位於福岡縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E6%B1%A0%E5%B1%B1%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-090",
+   "name": "池ノ内湖",
+   "prefecture": "佐賀県",
+   "address": "佐賀県武雄市",
+   "lat": 33.181944,
+   "lng": 130.036944,
+   "description": "位於佐賀縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E3%83%8E%E5%86%85%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-091",
+   "name": "山谷大堤",
+   "prefecture": "佐賀県",
+   "address": "佐賀県有田町",
+   "lat": 33.232778,
+   "lng": 129.836389,
+   "description": "位於佐賀縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%B0%B7%E5%A4%A7%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-092",
+   "name": "野岳ため池（野岳湖）",
+   "prefecture": "長崎県",
+   "address": "長崎県大村市",
+   "lat": 32.976389,
+   "lng": 129.981111,
+   "description": "位於長崎縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%B2%B3%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-093",
+   "name": "諏訪池",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市",
+   "lat": 32.679444,
+   "lng": 130.194444,
+   "description": "位於長崎縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-094",
+   "name": "大切畑ため池",
+   "prefecture": "熊本県",
+   "address": "熊本県西原村",
+   "lat": 32.839444,
+   "lng": 130.930278,
+   "description": "位於熊本縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%87%E7%95%91%E3%81%9F%E3%82%81%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okirihata Pond",
+     "description": "A reservoir pond in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的蓄水池。"
+    },
+    "ja": {
+     "description": "熊本県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-095",
+   "name": "浮島",
+   "prefecture": "熊本県",
+   "address": "熊本県嘉島町",
+   "lat": 32.755278,
+   "lng": 130.777222,
+   "description": "位於熊本縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%AE%E5%B3%B6_%28%E5%98%89%E5%B3%B6%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-096",
+   "name": "野依新池",
+   "prefecture": "大分県",
+   "address": "大分県中津市",
+   "lat": 33.5525,
+   "lng": 131.256389,
+   "description": "位於大分縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%BE%9D%E6%96%B0%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-097",
+   "name": "巨田の大池",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 32.058333,
+   "lng": 131.408611,
+   "description": "位於宮崎縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%A8%E7%94%B0%E3%81%AE%E5%A4%A7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-098",
+   "name": "松の前池",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県和泊町",
+   "lat": 27.383889,
+   "lng": 128.587778,
+   "description": "位於鹿兒島縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E3%81%AE%E5%89%8D%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsunomae Pond",
+     "description": "A reservoir pond in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的蓄水池。"
+    },
+    "ja": {
+     "description": "鹿児島県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-099",
+   "name": "北大東村ため池群",
+   "prefecture": "沖縄県",
+   "address": "沖縄県北大東村",
+   "lat": 25.94581,
+   "lng": 131.29903,
+   "description": "位於沖繩縣的蓄水池。",
+   "source_url": "https://j100s.com/tameike.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にあるため池。"
+    }
+   }
+  },
+  {
+   "id": "tameike-100",
+   "name": "カンジン貯水池",
+   "prefecture": "沖縄県",
+   "address": "沖縄県久米島町",
+   "lat": 26.359444,
+   "lng": 126.739722,
+   "description": "位於沖繩縣的蓄水池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的蓄水池。"
+    },
+    "en": {
+     "description": "A reservoir pond in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にあるため池。"
+    }
+   }
+  }
+ ]
+}

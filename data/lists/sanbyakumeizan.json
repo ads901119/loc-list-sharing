@@ -1,0 +1,2750 @@
+{
+ "id": "sanbyakumeizan",
+ "name": "日本三百名山",
+ "description": "日本山岳會於1978年選定。此處收錄不在日本百名山與二百名山中的101座。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%B8%89%E7%99%BE%E5%90%8D%E5%B1%B1"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "日本山岳會於1978年選定。此處收錄不在日本百名山與二百名山中的101座。"
+  },
+  "zh-Hans": {
+   "description": "日本山岳会于1978年选定。此处收录不在日本百名山与二百名山中的101座。"
+  },
+  "en": {
+   "name": "300 Famous Japanese Mountains",
+   "description": "Selected by the Japanese Alpine Club in 1978. This list holds the 101 peaks not in the 100 or 200 lists."
+  },
+  "ja": {
+   "description": "日本山岳会が1978年に選定。ここには日本百名山・二百名山に含まれない101座を収録。",
+   "name": "日本三百名山"
+  }
+ },
+ "places": [
+  {
+   "id": "sanbyakumeizan-001",
+   "name": "ニセイカウシュッペ山",
+   "prefecture": "北海道",
+   "address": "北海道上川町",
+   "lat": 43.78,
+   "lng": 142.9853,
+   "description": "位於北海道的山峰，標高1883公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%A4%E3%82%AB%E3%82%A6%E3%82%B7%E3%83%A5%E3%83%83%E3%83%9A%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Niseikaushuppe",
+     "description": "A mountain in Hokkaido, 1883 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高1883公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高1883公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高1883m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-002",
+   "name": "オプタテシケ山",
+   "prefecture": "北海道",
+   "address": "北海道新得町",
+   "lat": 43.4703,
+   "lng": 142.7517,
+   "description": "位於北海道的山峰，標高2013公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%97%E3%82%BF%E3%83%86%E3%82%B7%E3%82%B1%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Oputateshike",
+     "description": "A mountain in Hokkaido, 2013 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高2013公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高2013公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高2013m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-003",
+   "name": "神威岳",
+   "prefecture": "北海道",
+   "address": "北海道浦河町",
+   "lat": 42.4283,
+   "lng": 142.9069,
+   "description": "位於北海道的山峰，標高1600公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A8%81%E5%B2%B3_%28%E5%A4%A7%E6%A8%B9%E7%94%BA%E3%83%BB%E6%B5%A6%E6%B2%B3%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kamui",
+     "description": "A mountain in Hokkaido, 1600 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高1600公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高1600公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高1600m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-004",
+   "name": "余市岳",
+   "prefecture": "北海道",
+   "address": "北海道赤井川村",
+   "lat": 43.0328,
+   "lng": 141.0197,
+   "description": "位於北海道的山峰，標高1488公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%99%E5%B8%82%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoichi-dake",
+     "description": "A mountain in Hokkaido, 1488 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高1488公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高1488公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高1488m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-005",
+   "name": "ニセコアンヌプリ",
+   "prefecture": "北海道",
+   "address": "北海道倶知安町",
+   "lat": 42.875,
+   "lng": 140.6589,
+   "description": "位於北海道的山峰，標高1308公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E3%82%A2%E3%83%B3%E3%83%8C%E3%83%97%E3%83%AA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nisekoan Nupuri",
+     "description": "A mountain in Hokkaido, 1308 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高1308公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高1308公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高1308m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-006",
+   "name": "狩場山",
+   "prefecture": "北海道",
+   "address": "北海道島牧村",
+   "lat": 42.6133,
+   "lng": 139.9406,
+   "description": "位於北海道的山峰，標高1520公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%A9%E5%A0%B4%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kariba-yama",
+     "description": "A mountain in Hokkaido, 1520 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高1520公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高1520公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高1520m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-007",
+   "name": "大千軒岳",
+   "prefecture": "北海道",
+   "address": "北海道上ノ国町",
+   "lat": 41.5794,
+   "lng": 140.1608,
+   "description": "位於北海道的山峰，標高1072公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8D%83%E8%BB%92%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Daisengen",
+     "description": "A mountain in Hokkaido, 1072 m high."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的山峰，標高1072公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的山峰，标高1072公尺。"
+    },
+    "ja": {
+     "description": "北海道にある山、標高1072m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-008",
+   "name": "五葉山",
+   "prefecture": "岩手県",
+   "address": "岩手県釜石市",
+   "lat": 39.2053,
+   "lng": 141.7322,
+   "description": "位於岩手縣的山峰，標高1351公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%91%89%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goyō-zan",
+     "description": "A mountain in Iwate Prefecture, 1351 m high."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的山峰，標高1351公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的山峰，标高1351公尺。"
+    },
+    "ja": {
+     "description": "岩手県にある山、標高1351m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-009",
+   "name": "乳頭山（烏帽子岳）",
+   "prefecture": "岩手県・秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.805,
+   "lng": 140.8386,
+   "description": "位於岩手縣、秋田縣的山峰，標高1478公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%B3%E9%A0%AD%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nyuto",
+     "description": "A mountain in Iwate and Akita Prefectures, 1478 m high."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣、秋田縣的山峰，標高1478公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县、秋田县的山峰，标高1478公尺。"
+    },
+    "ja": {
+     "description": "岩手県・秋田県にある山、標高1478m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-010",
+   "name": "太平山",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.7969,
+   "lng": 140.3106,
+   "description": "位於秋田縣的山峰，標高1170公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%B1%B1_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Taihei",
+     "description": "A mountain in Akita Prefecture, 1170 m high."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的山峰，標高1170公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的山峰，标高1170公尺。"
+    },
+    "ja": {
+     "description": "秋田県にある山、標高1170m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-011",
+   "name": "摩耶山",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.5203,
+   "lng": 139.7278,
+   "description": "位於山形縣的山峰，標高1020公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%91%A9%E8%80%B6%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maya San",
+     "description": "A mountain in Yamagata Prefecture, 1020 m high."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的山峰，標高1020公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的山峰，标高1020公尺。"
+    },
+    "ja": {
+     "description": "山形県にある山、標高1020m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-012",
+   "name": "祝瓶山",
+   "prefecture": "山形県",
+   "address": "山形県長井市",
+   "lat": 38.1975,
+   "lng": 139.8797,
+   "description": "位於山形縣的山峰，標高1417公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9D%E7%93%B6%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Iwaigame",
+     "description": "A mountain in Yamagata Prefecture, 1417 m high."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的山峰，標高1417公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的山峰，标高1417公尺。"
+    },
+    "ja": {
+     "description": "山形県にある山、標高1417m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-013",
+   "name": "泉ヶ岳",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市泉区",
+   "lat": 38.4119,
+   "lng": 140.7089,
+   "description": "位於宮城縣的山峰，標高1175公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumigatake",
+     "description": "A mountain in Miyagi Prefecture, 1175 m high."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的山峰，標高1175公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的山峰，标高1175公尺。"
+    },
+    "ja": {
+     "description": "宮城県にある山、標高1175m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-014",
+   "name": "一切経山",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.7353,
+   "lng": 140.2444,
+   "description": "位於福島縣的山峰，標高1949公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%88%87%E7%B5%8C%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Issaikyō",
+     "description": "A mountain in Fukushima Prefecture, 1949 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的山峰，標高1949公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的山峰，标高1949公尺。"
+    },
+    "ja": {
+     "description": "福島県にある山、標高1949m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-015",
+   "name": "大滝根山",
+   "prefecture": "福島県",
+   "address": "福島県川内村",
+   "lat": 37.355,
+   "lng": 140.7017,
+   "description": "位於福島縣的山峰，標高1192公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%BB%9D%E6%A0%B9%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Otakine",
+     "description": "A mountain in Fukushima Prefecture, 1192 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的山峰，標高1192公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的山峰，标高1192公尺。"
+    },
+    "ja": {
+     "description": "福島県にある山、標高1192m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-016",
+   "name": "八溝山",
+   "prefecture": "福島県・茨城県",
+   "address": "福島県棚倉町",
+   "lat": 36.9303,
+   "lng": 140.2731,
+   "description": "位於福島縣、茨城縣的山峰，標高1022公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%BA%9D%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yamizo",
+     "description": "A mountain in Fukushima and Ibaraki Prefectures, 1022 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣、茨城縣的山峰，標高1022公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县、茨城县的山峰，标高1022公尺。"
+    },
+    "ja": {
+     "description": "福島県・茨城県にある山、標高1022m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-017",
+   "name": "二岐山",
+   "prefecture": "福島県",
+   "address": "福島県天栄村",
+   "lat": 37.2464,
+   "lng": 139.9673,
+   "description": "位於福島縣的山峰，標高1544公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%B2%90%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Futamata",
+     "description": "A mountain in Fukushima Prefecture, 1544 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的山峰，標高1544公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的山峰，标高1544公尺。"
+    },
+    "ja": {
+     "description": "福島県にある山、標高1544m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-018",
+   "name": "男鹿岳",
+   "prefecture": "福島県・栃木県",
+   "address": "福島県南会津町",
+   "lat": 37.0853,
+   "lng": 139.8219,
+   "description": "位於福島縣、栃木縣的山峰，標高1777公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BD%90%E9%A3%9B%E5%B1%B1%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣、栃木縣的山峰，標高1777公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县、栃木县的山峰，标高1777公尺。"
+    },
+    "en": {
+     "description": "A mountain in Fukushima and Tochigi Prefectures, 1777 m high."
+    },
+    "ja": {
+     "description": "福島県・栃木県にある山、標高1777m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-019",
+   "name": "荒海山",
+   "prefecture": "福島県・栃木県",
+   "address": "福島県南会津町",
+   "lat": 37.0361,
+   "lng": 139.6436,
+   "description": "位於福島縣、栃木縣的山峰，標高1581公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E6%B5%B7%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Arakai",
+     "description": "A mountain in Fukushima and Tochigi Prefectures, 1581 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣、栃木縣的山峰，標高1581公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县、栃木县的山峰，标高1581公尺。"
+    },
+    "ja": {
+     "description": "福島県・栃木県にある山、標高1581m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-020",
+   "name": "七ヶ岳",
+   "prefecture": "福島県",
+   "address": "福島県南会津町",
+   "lat": 37.1242,
+   "lng": 139.6575,
+   "description": "位於福島縣的山峰，標高1636公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanatsugatake",
+     "description": "A mountain in Fukushima Prefecture, 1636 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的山峰，標高1636公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的山峰，标高1636公尺。"
+    },
+    "ja": {
+     "description": "福島県にある山、標高1636m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-021",
+   "name": "高原山",
+   "prefecture": "栃木県",
+   "address": "栃木県塩谷町",
+   "lat": 36.9,
+   "lng": 139.7767,
+   "description": "位於栃木縣的山峰，標高1795公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8E%9F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Takahara",
+     "description": "A mountain in Tochigi Prefecture, 1795 m high."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的山峰，標高1795公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的山峰，标高1795公尺。"
+    },
+    "ja": {
+     "description": "栃木県にある山、標高1795m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-022",
+   "name": "太郎山",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.8178,
+   "lng": 139.4828,
+   "description": "位於栃木縣的山峰，標高2367公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%83%8E%E5%B1%B1_%28%E6%A0%83%E6%9C%A8%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tarō",
+     "description": "A mountain in Tochigi Prefecture, 2367 m high."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的山峰，標高2367公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的山峰，标高2367公尺。"
+    },
+    "ja": {
+     "description": "栃木県にある山、標高2367m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-023",
+   "name": "袈裟丸山",
+   "prefecture": "栃木県・群馬県",
+   "address": "群馬県沼田市",
+   "lat": 36.6494,
+   "lng": 139.3272,
+   "description": "位於栃木縣、群馬縣的山峰，標高1961公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%88%E8%A3%9F%E4%B8%B8%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kesamaru",
+     "description": "A mountain in Tochigi and Gunma Prefectures, 1961 m high."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣、群馬縣的山峰，標高1961公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县、群马县的山峰，标高1961公尺。"
+    },
+    "ja": {
+     "description": "栃木県・群馬県にある山、標高1961m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-024",
+   "name": "国師ヶ岳",
+   "prefecture": "山梨県・長野県",
+   "address": "長野県川上村",
+   "lat": 35.8708,
+   "lng": 138.6731,
+   "description": "位於山梨縣、長野縣的山峰，標高2592公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%B8%AB%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kokushi",
+     "description": "A mountain in Yamanashi and Nagano Prefectures, 2592 m high."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣、長野縣的山峰，標高2592公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县、长野县的山峰，标高2592公尺。"
+    },
+    "ja": {
+     "description": "山梨県・長野県にある山、標高2592m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-025",
+   "name": "三頭山",
+   "prefecture": "東京都",
+   "address": "東京都奥多摩町",
+   "lat": 35.7392,
+   "lng": 139.0139,
+   "description": "位於東京都的山峰，標高1531公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%A0%AD%E5%B1%B1_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mitō",
+     "description": "A mountain in Tokyo, 1531 m high."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的山峰，標高1531公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的山峰，标高1531公尺。"
+    },
+    "ja": {
+     "description": "東京都にある山、標高1531m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-026",
+   "name": "大山",
+   "prefecture": "神奈川県",
+   "address": "神奈川県伊勢原市",
+   "lat": 35.4408,
+   "lng": 139.2314,
+   "description": "位於神奈川縣的山峰，標高1252公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1_%28%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōyama",
+     "description": "A mountain in Kanagawa Prefecture, 1252 m high."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的山峰，標高1252公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的山峰，标高1252公尺。"
+    },
+    "ja": {
+     "description": "神奈川県にある山、標高1252m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-027",
+   "name": "金時山",
+   "prefecture": "神奈川県・静岡県",
+   "address": "神奈川県箱根町",
+   "lat": 35.2897,
+   "lng": 139.005,
+   "description": "位於神奈川縣、靜岡縣的山峰，標高1213公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%99%82%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ashigara",
+     "description": "A mountain in Kanagawa and Shizuoka Prefectures, 1213 m high."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣、靜岡縣的山峰，標高1213公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县、静冈县的山峰，标高1213公尺。"
+    },
+    "ja": {
+     "description": "神奈川県・静岡県にある山、標高1213m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-028",
+   "name": "箱根山",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.2333,
+   "lng": 139.0208,
+   "description": "位於神奈川縣的山峰，標高1438公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kami",
+     "description": "A mountain in Kanagawa Prefecture, 1438 m high."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的山峰，標高1438公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的山峰，标高1438公尺。"
+    },
+    "ja": {
+     "description": "神奈川県にある山、標高1438m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-029",
+   "name": "黒岳",
+   "prefecture": "山梨県",
+   "address": "山梨県富士河口湖町",
+   "lat": 35.5519,
+   "lng": 138.7494,
+   "description": "位於山梨縣的山峰，標高1793公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B2%B3_%28%E5%BE%A1%E5%9D%82%E5%B1%B1%E5%9C%B0%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kuro",
+     "description": "A mountain in Yamanashi Prefecture, 1793 m high."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的山峰，標高1793公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的山峰，标高1793公尺。"
+    },
+    "ja": {
+     "description": "山梨県にある山、標高1793m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-030",
+   "name": "鉢伏山",
+   "prefecture": "長野県",
+   "address": "長野県岡谷市",
+   "lat": 36.1631,
+   "lng": 138.0592,
+   "description": "位於長野縣的山峰，標高1928公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%A2%E4%BC%8F%E5%B1%B1_%28%E7%AD%91%E6%91%A9%E5%B1%B1%E5%9C%B0%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hachibuse",
+     "description": "A mountain in Nagano Prefecture, 1928 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高1928公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高1928公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高1928m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-031",
+   "name": "粟ヶ岳",
+   "prefecture": "新潟県",
+   "address": "新潟県加茂市",
+   "lat": 37.5553,
+   "lng": 139.1886,
+   "description": "位於新潟縣的山峰，標高1293公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B2%9F%E3%83%B6%E5%B2%B3_%28%E6%96%B0%E6%BD%9F%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Awaga Dake",
+     "description": "A mountain in Niigata Prefecture, 1293 m high."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的山峰，標高1293公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的山峰，标高1293公尺。"
+    },
+    "ja": {
+     "description": "新潟県にある山、標高1293m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-032",
+   "name": "浅草岳",
+   "prefecture": "福島県・新潟県",
+   "address": "新潟県魚沼市",
+   "lat": 37.3436,
+   "lng": 139.2336,
+   "description": "位於福島縣、新潟縣的山峰，標高1585公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E8%8D%89%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asakuksa",
+     "description": "A mountain in Fukushima and Niigata Prefectures, 1585 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣、新潟縣的山峰，標高1585公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县、新潟县的山峰，标高1585公尺。"
+    },
+    "ja": {
+     "description": "福島県・新潟県にある山、標高1585m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-033",
+   "name": "金北山",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.1039,
+   "lng": 138.3497,
+   "description": "位於新潟縣的山峰，標高1172公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%8C%97%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kinpoku",
+     "description": "A mountain in Niigata Prefecture, 1172 m high."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的山峰，標高1172公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的山峰，标高1172公尺。"
+    },
+    "ja": {
+     "description": "新潟県にある山、標高1172m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-034",
+   "name": "米山",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.2894,
+   "lng": 138.4839,
+   "description": "位於新潟縣的山峰，標高993公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yone",
+     "description": "A mountain in Niigata Prefecture, 993 m high."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的山峰，標高993公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的山峰，标高993公尺。"
+    },
+    "ja": {
+     "description": "新潟県にある山、標高993m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-035",
+   "name": "景鶴山",
+   "prefecture": "群馬県・新潟県",
+   "address": "新潟県魚沼市",
+   "lat": 36.9569,
+   "lng": 139.2106,
+   "description": "位於群馬縣、新潟縣的山峰，標高2004公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%99%AF%E9%B6%B4%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Keizuru",
+     "description": "A mountain in Gunma and Niigata Prefectures, 2004 m high."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣、新潟縣的山峰，標高2004公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县、新潟县的山峰，标高2004公尺。"
+    },
+    "ja": {
+     "description": "群馬県・新潟県にある山、標高2004m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-036",
+   "name": "朝日岳",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.8806,
+   "lng": 138.9725,
+   "description": "位於群馬縣的山峰，標高1945公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E5%B2%B3_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asahi",
+     "description": "A mountain in Gunma Prefecture, 1945 m high."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的山峰，標高1945公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的山峰，标高1945公尺。"
+    },
+    "ja": {
+     "description": "群馬県にある山、標高1945m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-037",
+   "name": "笠ヶ岳",
+   "prefecture": "長野県",
+   "address": "長野県高山村",
+   "lat": 36.6767,
+   "lng": 138.4814,
+   "description": "位於長野縣的山峰，標高2076公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E3%83%B6%E5%B2%B3_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kasa",
+     "description": "A mountain in Nagano Prefecture, 2076 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高2076公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高2076公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高2076m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-038",
+   "name": "横手山",
+   "prefecture": "群馬県・長野県",
+   "address": "長野県山ノ内町",
+   "lat": 36.6689,
+   "lng": 138.5258,
+   "description": "位於群馬縣、長野縣的山峰，標高2307公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%89%8B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yokote",
+     "description": "A mountain in Gunma and Nagano Prefectures, 2307 m high."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣、長野縣的山峰，標高2307公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县、长野县的山峰，标高2307公尺。"
+    },
+    "ja": {
+     "description": "群馬県・長野県にある山、標高2307m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-039",
+   "name": "諏訪山",
+   "prefecture": "群馬県",
+   "address": "群馬県上野村",
+   "lat": 36.040029,
+   "lng": 138.729577,
+   "description": "位於群馬縣的山峰，標高1549公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Suwa",
+     "description": "A mountain in Gunma Prefecture, 1549 m high."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的山峰，標高1549公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的山峰，标高1549公尺。"
+    },
+    "ja": {
+     "description": "群馬県にある山、標高1549m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-040",
+   "name": "斑尾山",
+   "prefecture": "長野県",
+   "address": "長野県信濃町",
+   "lat": 36.8375,
+   "lng": 138.2744,
+   "description": "位於長野縣的山峰，標高1382公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%91%E5%B0%BE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Madarao",
+     "description": "A mountain in Nagano Prefecture, 1382 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高1382公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高1382公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高1382m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-041",
+   "name": "焼山",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 36.9208,
+   "lng": 138.0358,
+   "description": "位於新潟縣的山峰，標高2400公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%84%BC%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niigata-Yake-Yama",
+     "description": "A mountain in Niigata Prefecture, 2400 m high."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的山峰，標高2400公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的山峰，标高2400公尺。"
+    },
+    "ja": {
+     "description": "新潟県にある山、標高2400m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-042",
+   "name": "黒姫山",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 36.9767,
+   "lng": 137.79,
+   "description": "位於新潟縣的山峰，標高1222公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%A7%AB%E5%B1%B1_%28%E7%B3%B8%E9%AD%9A%E5%B7%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kurohime",
+     "description": "A mountain in Niigata Prefecture, 1222 m high."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的山峰，標高1222公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的山峰，标高1222公尺。"
+    },
+    "ja": {
+     "description": "新潟県にある山、標高1222m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-043",
+   "name": "朝日岳",
+   "prefecture": "新潟県・富山県",
+   "address": "富山県朝日町",
+   "lat": 36.8267,
+   "lng": 137.73,
+   "description": "位於新潟縣、富山縣的山峰，標高2418公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E5%B2%B3_%28%E9%A3%9B%E9%A8%A8%E5%B1%B1%E8%84%88%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asahi",
+     "description": "A mountain in Niigata and Toyama Prefectures, 2418 m high."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣、富山縣的山峰，標高2418公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县、富山县的山峰，标高2418公尺。"
+    },
+    "ja": {
+     "description": "新潟県・富山県にある山、標高2418m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-044",
+   "name": "唐松岳",
+   "prefecture": "富山県・長野県",
+   "address": "富山県黒部市",
+   "lat": 36.6872,
+   "lng": 137.7547,
+   "description": "位於富山縣、長野縣的山峰，標高2696公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%9D%BE%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Karamatsu",
+     "description": "A mountain in Toyama and Nagano Prefectures, 2696 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、長野縣的山峰，標高2696公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、长野县的山峰，标高2696公尺。"
+    },
+    "ja": {
+     "description": "富山県・長野県にある山、標高2696m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-045",
+   "name": "爺ヶ岳",
+   "prefecture": "富山県・長野県",
+   "address": "長野県大町市",
+   "lat": 36.5883,
+   "lng": 137.7508,
+   "description": "位於富山縣、長野縣的山峰，標高2670公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%88%BA%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Jii",
+     "description": "A mountain in Toyama and Nagano Prefectures, 2670 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、長野縣的山峰，標高2670公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、长野县的山峰，标高2670公尺。"
+    },
+    "ja": {
+     "description": "富山県・長野県にある山、標高2670m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-046",
+   "name": "蓮華岳",
+   "prefecture": "富山県・長野県",
+   "address": "長野県大町市",
+   "lat": 36.5358,
+   "lng": 137.7106,
+   "description": "位於富山縣、長野縣的山峰，標高2799公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%93%AE%E8%8F%AF%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Renge",
+     "description": "A mountain in Toyama and Nagano Prefectures, 2799 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、長野縣的山峰，標高2799公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、长野县的山峰，标高2799公尺。"
+    },
+    "ja": {
+     "description": "富山県・長野県にある山、標高2799m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-047",
+   "name": "野口五郎岳",
+   "prefecture": "富山県・長野県",
+   "address": "長野県大町市",
+   "lat": 36.4328,
+   "lng": 137.6378,
+   "description": "位於富山縣、長野縣的山峰，標高2924公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%A3%E4%BA%94%E9%83%8E%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mt. Noguchigorōdake",
+     "description": "A mountain in Toyama and Nagano Prefectures, 2924 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、長野縣的山峰，標高2924公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、长野县的山峰，标高2924公尺。"
+    },
+    "ja": {
+     "description": "富山県・長野県にある山、標高2924m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-048",
+   "name": "三俣蓮華岳",
+   "prefecture": "富山県・長野県・岐阜県",
+   "address": "富山県富山市",
+   "lat": 36.39,
+   "lng": 137.5878,
+   "description": "位於富山縣、長野縣、岐阜縣的山峰，標高2841公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%A3%E8%93%AE%E8%8F%AF%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mitsumatarenge",
+     "description": "A mountain in Toyama and Nagano and Gifu Prefectures, 2841 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、長野縣、岐阜縣的山峰，標高2841公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、长野县、岐阜县的山峰，标高2841公尺。"
+    },
+    "ja": {
+     "description": "富山県・長野県・岐阜県にある山、標高2841m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-049",
+   "name": "鍬崎山",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.54,
+   "lng": 137.4781,
+   "description": "位於富山縣的山峰，標高2090公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8D%AC%E5%B4%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kuwasaki",
+     "description": "A mountain in Toyama Prefecture, 2090 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的山峰，標高2090公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的山峰，标高2090公尺。"
+    },
+    "ja": {
+     "description": "富山県にある山、標高2090m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-050",
+   "name": "鉢盛山",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.0867,
+   "lng": 137.7547,
+   "description": "位於長野縣的山峰，標高2446公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%A2%E7%9B%9B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hachimori",
+     "description": "A mountain in Nagano Prefecture, 2446 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高2446公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高2446公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高2446m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-051",
+   "name": "入笠山",
+   "prefecture": "長野県",
+   "address": "長野県富士見町",
+   "lat": 35.8964,
+   "lng": 138.1717,
+   "description": "位於長野縣的山峰，標高1955公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E7%AC%A0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nyūkasa",
+     "description": "A mountain in Nagano Prefecture, 1955 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高1955公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高1955公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高1955m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-052",
+   "name": "アサヨ峰",
+   "prefecture": "山梨県",
+   "address": "山梨県南アルプス市",
+   "lat": 35.7317,
+   "lng": 138.2414,
+   "description": "位於山梨縣的山峰，標高2799公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%83%A8%E5%B3%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asayomine",
+     "description": "A mountain in Yamanashi Prefecture, 2799 m high."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的山峰，標高2799公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的山峰，标高2799公尺。"
+    },
+    "ja": {
+     "description": "山梨県にある山、標高2799m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-053",
+   "name": "奥茶臼山",
+   "prefecture": "長野県",
+   "address": "長野県大鹿村",
+   "lat": 35.485,
+   "lng": 138.0692,
+   "description": "位於長野縣的山峰，標高2474公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E8%8C%B6%E8%87%BC%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Okuchausu",
+     "description": "A mountain in Nagano Prefecture, 2474 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高2474公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高2474公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高2474m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-054",
+   "name": "茶臼岳",
+   "prefecture": "長野県・静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 35.3692,
+   "lng": 138.1406,
+   "description": "位於長野縣、靜岡縣的山峰，標高2604公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8C%B6%E8%87%BC%E5%B2%B3_%28%E8%B5%A4%E7%9F%B3%E5%B1%B1%E8%84%88%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Chausu",
+     "description": "A mountain in Nagano and Shizuoka Prefectures, 2604 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣、靜岡縣的山峰，標高2604公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县、静冈县的山峰，标高2604公尺。"
+    },
+    "ja": {
+     "description": "長野県・静岡県にある山、標高2604m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-055",
+   "name": "黒法師岳",
+   "prefecture": "静岡県",
+   "address": "静岡県川根本町",
+   "lat": 35.1961,
+   "lng": 138.0294,
+   "description": "位於靜岡縣的山峰，標高2067公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E6%B3%95%E5%B8%AB%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kurobōshi",
+     "description": "A mountain in Shizuoka Prefecture, 2067 m high."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的山峰，標高2067公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的山峰，标高2067公尺。"
+    },
+    "ja": {
+     "description": "静岡県にある山、標高2067m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-056",
+   "name": "高塚山",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市天竜区",
+   "lat": 35.1156,
+   "lng": 138.0036,
+   "description": "位於靜岡縣的山峰，標高1621公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%A1%9A%E5%B1%B1_%28%E6%B5%9C%E6%9D%BE%E5%B8%82%E5%A4%A9%E7%AB%9C%E5%8C%BA%E6%B0%B4%E7%AA%AA%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的山峰，標高1621公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的山峰，标高1621公尺。"
+    },
+    "en": {
+     "description": "A mountain in Shizuoka Prefecture, 1621 m high."
+    },
+    "ja": {
+     "description": "静岡県にある山、標高1621m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-057",
+   "name": "熊伏山",
+   "prefecture": "長野県",
+   "address": "長野県飯田市",
+   "lat": 35.2633,
+   "lng": 137.895,
+   "description": "位於長野縣的山峰，標高1653公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E4%BC%8F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kumabushi",
+     "description": "A mountain in Nagano Prefecture, 1653 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高1653公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高1653公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高1653m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-058",
+   "name": "山伏",
+   "prefecture": "山梨県・静岡県",
+   "address": "山梨県早川町",
+   "lat": 35.3044,
+   "lng": 138.2853,
+   "description": "位於山梨縣、靜岡縣的山峰，標高2014公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%BC%8F_%28%E8%B5%A4%E7%9F%B3%E5%B1%B1%E8%84%88%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yanbushi",
+     "description": "A mountain in Yamanashi and Shizuoka Prefectures, 2014 m high."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣、靜岡縣的山峰，標高2014公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县、静冈县的山峰，标高2014公尺。"
+    },
+    "ja": {
+     "description": "山梨県・静岡県にある山、標高2014m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-059",
+   "name": "奥三界岳",
+   "prefecture": "長野県・岐阜県",
+   "address": "岐阜県中津川市",
+   "lat": 35.6817,
+   "lng": 137.5072,
+   "description": "位於長野縣、岐阜縣的山峰，標高1810公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E4%B8%89%E7%95%8C%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Okusangai",
+     "description": "A mountain in Nagano and Gifu Prefectures, 1810 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣、岐阜縣的山峰，標高1810公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县、岐阜县的山峰，标高1810公尺。"
+    },
+    "ja": {
+     "description": "長野県・岐阜県にある山、標高1810m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-060",
+   "name": "越百山",
+   "prefecture": "長野県",
+   "address": "長野県飯島町",
+   "lat": 35.6794,
+   "lng": 137.8033,
+   "description": "位於長野縣的山峰，標高2613公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E7%99%BE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kosumo",
+     "description": "A mountain in Nagano Prefecture, 2613 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高2613公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高2613公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高2613m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-061",
+   "name": "南木曽岳",
+   "prefecture": "長野県",
+   "address": "長野県南木曽町",
+   "lat": 35.5925,
+   "lng": 137.6442,
+   "description": "位於長野縣的山峰，標高1679公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%9C%A8%E6%9B%BD%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nagiso",
+     "description": "A mountain in Nagano Prefecture, 1679 m high."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的山峰，標高1679公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的山峰，标高1679公尺。"
+    },
+    "ja": {
+     "description": "長野県にある山、標高1679m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-062",
+   "name": "白木峰",
+   "prefecture": "富山県・岐阜県",
+   "address": "富山県富山市",
+   "lat": 36.4156,
+   "lng": 137.1122,
+   "description": "位於富山縣、岐阜縣的山峰，標高1596公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%9C%A8%E5%B3%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shiraki",
+     "description": "A mountain in Toyama and Gifu Prefectures, 1596 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、岐阜縣的山峰，標高1596公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、岐阜县的山峰，标高1596公尺。"
+    },
+    "ja": {
+     "description": "富山県・岐阜県にある山、標高1596m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-063",
+   "name": "人形山",
+   "prefecture": "富山県・岐阜県",
+   "address": "岐阜県白川村",
+   "lat": 36.3489,
+   "lng": 136.9397,
+   "description": "位於富山縣、岐阜縣的山峰，標高1726公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%BD%A2%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ningyō",
+     "description": "A mountain in Toyama and Gifu Prefectures, 1726 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、岐阜縣的山峰，標高1726公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、岐阜县的山峰，标高1726公尺。"
+    },
+    "ja": {
+     "description": "富山県・岐阜県にある山、標高1726m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-064",
+   "name": "医王山",
+   "prefecture": "富山県・石川県",
+   "address": "石川県金沢市",
+   "lat": 36.5128,
+   "lng": 136.7961,
+   "description": "位於富山縣、石川縣的山峰，標高939公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%BB%E7%8E%8B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iōzen",
+     "description": "A mountain in Toyama and Ishikawa Prefectures, 939 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、石川縣的山峰，標高939公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、石川县的山峰，标高939公尺。"
+    },
+    "ja": {
+     "description": "富山県・石川県にある山、標高939m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-065",
+   "name": "大門山",
+   "prefecture": "富山県・石川県",
+   "address": "石川県金沢市",
+   "lat": 36.3653,
+   "lng": 136.8036,
+   "description": "位於富山縣、石川縣的山峰，標高1572公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%96%80%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Daimon",
+     "description": "A mountain in Toyama and Ishikawa Prefectures, 1572 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、石川縣的山峰，標高1572公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、石川县的山峰，标高1572公尺。"
+    },
+    "ja": {
+     "description": "富山県・石川県にある山、標高1572m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-066",
+   "name": "大笠山",
+   "prefecture": "富山県・石川県",
+   "address": "石川県白山市",
+   "lat": 36.3206,
+   "lng": 136.7897,
+   "description": "位於富山縣、石川縣的山峰，標高1822公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%AC%A0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōgasa",
+     "description": "A mountain in Toyama and Ishikawa Prefectures, 1822 m high."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣、石川縣的山峰，標高1822公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、石川县的山峰，标高1822公尺。"
+    },
+    "ja": {
+     "description": "富山県・石川県にある山、標高1822m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-067",
+   "name": "三方岩岳",
+   "prefecture": "石川県・岐阜県",
+   "address": "石川県白山市",
+   "lat": 36.2589,
+   "lng": 136.8444,
+   "description": "位於石川縣、岐阜縣的山峰，標高1736公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%96%B9%E5%B2%A9%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sanpōiwa",
+     "description": "A mountain in Ishikawa and Gifu Prefectures, 1736 m high."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣、岐阜縣的山峰，標高1736公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县、岐阜县的山峰，标高1736公尺。"
+    },
+    "ja": {
+     "description": "石川県・岐阜県にある山、標高1736m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-068",
+   "name": "猿ヶ馬場山",
+   "prefecture": "岐阜県",
+   "address": "岐阜県白川村",
+   "lat": 36.2258,
+   "lng": 136.9428,
+   "description": "位於岐阜縣的山峰，標高1875公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E3%83%B6%E9%A6%AC%E5%A0%B4%E5%B1%B1_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sarugabanba",
+     "description": "A mountain in Gifu Prefecture, 1875 m high."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的山峰，標高1875公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的山峰，标高1875公尺。"
+    },
+    "ja": {
+     "description": "岐阜県にある山、標高1875m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-069",
+   "name": "経ヶ岳",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 36.0464,
+   "lng": 136.6219,
+   "description": "位於福井縣的山峰，標高1625公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B5%8C%E3%83%B6%E5%B2%B3_%28%E7%A6%8F%E4%BA%95%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kyō",
+     "description": "A mountain in Fukui Prefecture, 1625 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的山峰，標高1625公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的山峰，标高1625公尺。"
+    },
+    "ja": {
+     "description": "福井県にある山、標高1625m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-070",
+   "name": "野伏ヶ岳",
+   "prefecture": "福井県・岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 36.0128,
+   "lng": 136.7325,
+   "description": "位於福井縣、岐阜縣的山峰，標高1674公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%BC%8F%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nobuse",
+     "description": "A mountain in Fukui and Gifu Prefectures, 1674 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣、岐阜縣的山峰，標高1674公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县、岐阜县的山峰，标高1674公尺。"
+    },
+    "ja": {
+     "description": "福井県・岐阜県にある山、標高1674m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-071",
+   "name": "鷲ヶ岳",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.9403,
+   "lng": 136.9714,
+   "description": "位於岐阜縣的山峰，標高1671公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E3%83%B6%E5%B2%B3_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Washiga-dake",
+     "description": "A mountain in Gifu Prefecture, 1671 m high."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的山峰，標高1671公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的山峰，标高1671公尺。"
+    },
+    "ja": {
+     "description": "岐阜県にある山、標高1671m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-072",
+   "name": "川上岳",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.0083,
+   "lng": 137.1494,
+   "description": "位於岐阜縣的山峰，標高1626公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E4%B8%8A%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaore Dake",
+     "description": "A mountain in Gifu Prefecture, 1626 m high."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的山峰，標高1626公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的山峰，标高1626公尺。"
+    },
+    "ja": {
+     "description": "岐阜県にある山、標高1626m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-073",
+   "name": "冠山",
+   "prefecture": "福井県・岐阜県",
+   "address": "岐阜県揖斐川町",
+   "lat": 35.7797,
+   "lng": 136.4094,
+   "description": "位於福井縣、岐阜縣的山峰，標高1257公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%A0%E5%B1%B1_%28%E5%B2%90%E9%98%9C%E3%83%BB%E7%A6%8F%E4%BA%95%E7%9C%8C%E5%A2%83%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kanmuri",
+     "description": "A mountain in Fukui and Gifu Prefectures, 1257 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣、岐阜縣的山峰，標高1257公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县、岐阜县的山峰，标高1257公尺。"
+    },
+    "ja": {
+     "description": "福井県・岐阜県にある山、標高1257m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-074",
+   "name": "藤原岳",
+   "prefecture": "三重県・滋賀県",
+   "address": "三重県いなべ市",
+   "lat": 35.1588,
+   "lng": 136.4539,
+   "description": "位於三重縣、滋賀縣的山峰，標高1144公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%8E%9F%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Fujiwara",
+     "description": "A mountain in Mie and Shiga Prefectures, 1144 m high."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣、滋賀縣的山峰，標高1144公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、滋贺县的山峰，标高1144公尺。"
+    },
+    "ja": {
+     "description": "三重県・滋賀県にある山、標高1144m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-075",
+   "name": "倶留尊山",
+   "prefecture": "三重県・奈良県",
+   "address": "奈良県曽爾村",
+   "lat": 34.5308,
+   "lng": 136.1703,
+   "description": "位於三重縣、奈良縣的山峰，標高1038公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%B6%E7%95%99%E5%B0%8A%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kuroso",
+     "description": "A mountain in Mie and Nara Prefectures, 1038 m high."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣、奈良縣的山峰，標高1038公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、奈良县的山峰，标高1038公尺。"
+    },
+    "ja": {
+     "description": "三重県・奈良県にある山、標高1038m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-076",
+   "name": "三峰山",
+   "prefecture": "三重県・奈良県",
+   "address": "三重県松阪市",
+   "lat": 34.4486,
+   "lng": 136.2064,
+   "description": "位於三重縣、奈良縣的山峰，標高1235公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B0%E5%B1%B1_%28%E4%B8%89%E9%87%8D%E7%9C%8C%E3%83%BB%E5%A5%88%E8%89%AF%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Miune",
+     "description": "A mountain in Mie and Nara Prefectures, 1235 m high."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣、奈良縣的山峰，標高1235公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、奈良县的山峰，标高1235公尺。"
+    },
+    "ja": {
+     "description": "三重県・奈良県にある山、標高1235m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-077",
+   "name": "高見山",
+   "prefecture": "三重県・奈良県",
+   "address": "奈良県東吉野村",
+   "lat": 34.4286,
+   "lng": 136.0883,
+   "description": "位於三重縣、奈良縣的山峰，標高1248公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%A6%8B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Takami",
+     "description": "A mountain in Mie and Nara Prefectures, 1248 m high."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣、奈良縣的山峰，標高1248公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、奈良县的山峰，标高1248公尺。"
+    },
+    "ja": {
+     "description": "三重県・奈良県にある山、標高1248m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-078",
+   "name": "竜門岳",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野町",
+   "lat": 34.4406,
+   "lng": 135.8978,
+   "description": "位於奈良縣的山峰，標高904公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E9%96%80%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ryūmon",
+     "description": "A mountain in Nara Prefecture, 904 m high."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的山峰，標高904公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的山峰，标高904公尺。"
+    },
+    "ja": {
+     "description": "奈良県にある山、標高904m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-079",
+   "name": "護摩壇山",
+   "prefecture": "奈良県・和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 34.0575,
+   "lng": 135.5669,
+   "description": "位於奈良縣、和歌山縣的山峰，標高1372公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AD%B7%E6%91%A9%E5%A3%87%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Gomadan",
+     "description": "A mountain in Nara and Wakayama Prefectures, 1372 m high."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣、和歌山縣的山峰，標高1372公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县、和歌山县的山峰，标高1372公尺。"
+    },
+    "ja": {
+     "description": "奈良県・和歌山県にある山、標高1372m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-080",
+   "name": "葛城山",
+   "prefecture": "大阪府・奈良県",
+   "address": "大阪府千早赤阪村",
+   "lat": 34.4561,
+   "lng": 135.6822,
+   "description": "位於大阪府、奈良縣的山峰，標高959公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E8%91%9B%E5%9F%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yamato Katsuragi",
+     "description": "A mountain in Osaka and Nara Prefectures, 959 m high."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府、奈良縣的山峰，標高959公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府、奈良县的山峰，标高959公尺。"
+    },
+    "ja": {
+     "description": "大阪府・奈良県にある山、標高959m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-081",
+   "name": "蓬莱山",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.2094,
+   "lng": 135.8858,
+   "description": "位於滋賀縣的山峰，標高1174公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%93%AC%E8%90%8A%E5%B1%B1_%28%E6%BB%8B%E8%B3%80%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hōrai",
+     "description": "A mountain in Shiga Prefecture, 1174 m high."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的山峰，標高1174公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的山峰，标高1174公尺。"
+    },
+    "ja": {
+     "description": "滋賀県にある山、標高1174m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-082",
+   "name": "比叡山",
+   "prefecture": "滋賀県・京都府",
+   "address": "京都府京都市左京区",
+   "lat": 35.0658,
+   "lng": 135.8344,
+   "description": "位於滋賀縣、京都府的山峰，標高848公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%94%E5%8F%A1%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hiei",
+     "description": "A mountain in Shiga and Kyoto Prefectures, 848 m high."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣、京都府的山峰，標高848公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县、京都府的山峰，标高848公尺。"
+    },
+    "ja": {
+     "description": "滋賀県・京都府にある山、標高848m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-083",
+   "name": "愛宕山",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区",
+   "lat": 35.0603,
+   "lng": 135.6342,
+   "description": "位於京都府的山峰，標高924公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AE%95%E5%B1%B1_%28%E4%BA%AC%E9%83%BD%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Atago",
+     "description": "A mountain in Kyoto Prefecture, 924 m high."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的山峰，標高924公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的山峰，标高924公尺。"
+    },
+    "ja": {
+     "description": "京都府にある山、標高924m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-084",
+   "name": "六甲山",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市北区",
+   "lat": 34.7781,
+   "lng": 135.2636,
+   "description": "位於兵庫縣的山峰，標高931公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Rokkō",
+     "description": "A mountain in Hyogo Prefecture, 931 m high."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的山峰，標高931公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的山峰，标高931公尺。"
+    },
+    "ja": {
+     "description": "兵庫県にある山、標高931m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-085",
+   "name": "山上ヶ岳",
+   "prefecture": "奈良県",
+   "address": "奈良県天川村",
+   "lat": 34.2525,
+   "lng": 135.9411,
+   "description": "位於奈良縣的山峰，標高1719公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的山峰，標高1719公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的山峰，标高1719公尺。"
+    },
+    "en": {
+     "description": "A mountain in Nara Prefecture, 1719 m high."
+    },
+    "ja": {
+     "description": "奈良県にある山、標高1719m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-086",
+   "name": "扇ノ山",
+   "prefecture": "鳥取県",
+   "address": "鳥取県八頭町",
+   "lat": 35.4397,
+   "lng": 134.4408,
+   "description": "位於鳥取縣的山峰，標高1310公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%87%E3%83%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōgi",
+     "description": "A mountain in Tottori Prefecture, 1310 m high."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的山峰，標高1310公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的山峰，标高1310公尺。"
+    },
+    "ja": {
+     "description": "鳥取県にある山、標高1310m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-087",
+   "name": "那岐山",
+   "prefecture": "鳥取県・岡山県",
+   "address": "鳥取県智頭町",
+   "lat": 35.1717,
+   "lng": 134.1803,
+   "description": "位於鳥取縣、岡山縣的山峰，標高1255公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E5%B2%90%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nagi",
+     "description": "A mountain in Tottori and Okayama Prefectures, 1255 m high."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣、岡山縣的山峰，標高1255公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县、冈山县的山峰，标高1255公尺。"
+    },
+    "ja": {
+     "description": "鳥取県・岡山県にある山、標高1255m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-088",
+   "name": "道後山",
+   "prefecture": "鳥取県・広島県",
+   "address": "広島県庄原市",
+   "lat": 35.0694,
+   "lng": 133.2328,
+   "description": "位於鳥取縣、廣島縣的山峰，標高1271公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Dōgo",
+     "description": "A mountain in Tottori and Hiroshima Prefectures, 1271 m high."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣、廣島縣的山峰，標高1271公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县、广岛县的山峰，标高1271公尺。"
+    },
+    "ja": {
+     "description": "鳥取県・広島県にある山、標高1271m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-089",
+   "name": "吾妻山",
+   "prefecture": "島根県・広島県",
+   "address": "広島県庄原市",
+   "lat": 35.07,
+   "lng": 133.0522,
+   "description": "位於島根縣、廣島縣的山峰，標高1238公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%BE%E5%A6%BB%E5%B1%B1_%28%E5%BA%83%E5%B3%B6%E7%9C%8C%E3%83%BB%E5%B3%B6%E6%A0%B9%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Azuma",
+     "description": "A mountain in Shimane and Hiroshima Prefectures, 1238 m high."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣、廣島縣的山峰，標高1238公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县、广岛县的山峰，标高1238公尺。"
+    },
+    "ja": {
+     "description": "島根県・広島県にある山、標高1238m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-090",
+   "name": "伊予富士",
+   "prefecture": "愛媛県・高知県",
+   "address": "高知県いの町",
+   "lat": 33.7881,
+   "lng": 133.2481,
+   "description": "位於愛媛縣、高知縣的山峰，標高1756公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%AF%8C%E5%A3%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Iyo-Fuji",
+     "description": "A mountain in Ehime and Kochi Prefectures, 1756 m high."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣、高知縣的山峰，標高1756公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县、高知县的山峰，标高1756公尺。"
+    },
+    "ja": {
+     "description": "愛媛県・高知県にある山、標高1756m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-091",
+   "name": "瓶ヶ森",
+   "prefecture": "愛媛県",
+   "address": "愛媛県西条市",
+   "lat": 33.7947,
+   "lng": 133.1933,
+   "description": "位於愛媛縣的山峰，標高1896公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%93%B6%E3%83%B6%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kamegamori",
+     "description": "A mountain in Ehime Prefecture, 1896 m high."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的山峰，標高1896公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的山峰，标高1896公尺。"
+    },
+    "ja": {
+     "description": "愛媛県にある山、標高1896m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-092",
+   "name": "三本杭",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.1883,
+   "lng": 132.6353,
+   "description": "位於愛媛縣的山峰，標高1226公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%AC%E6%9D%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sanbongui",
+     "description": "A mountain in Ehime Prefecture, 1226 m high."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的山峰，標高1226公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的山峰，标高1226公尺。"
+    },
+    "ja": {
+     "description": "愛媛県にある山、標高1226m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-093",
+   "name": "篠山",
+   "prefecture": "愛媛県・高知県",
+   "address": "高知県宿毛市",
+   "lat": 33.0558,
+   "lng": 132.6592,
+   "description": "位於愛媛縣、高知縣的山峰，標高1065公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B1%B1_%28%E9%AB%98%E7%9F%A5%E7%9C%8C%E3%83%BB%E6%84%9B%E5%AA%9B%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasayama",
+     "description": "A mountain in Ehime and Kochi Prefectures, 1065 m high."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣、高知縣的山峰，標高1065公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县、高知县的山峰，标高1065公尺。"
+    },
+    "ja": {
+     "description": "愛媛県・高知県にある山、標高1065m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-094",
+   "name": "脊振山",
+   "prefecture": "福岡県・佐賀県",
+   "address": "福岡県福岡市早良区",
+   "lat": 33.4364,
+   "lng": 130.3686,
+   "description": "位於福岡縣、佐賀縣的山峰，標高1055公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%84%8A%E6%8C%AF%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sefuri",
+     "description": "A mountain in Fukuoka and Saga Prefectures, 1055 m high."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣、佐賀縣的山峰，標高1055公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县、佐贺县的山峰，标高1055公尺。"
+    },
+    "ja": {
+     "description": "福岡県・佐賀県にある山、標高1055m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-095",
+   "name": "多良岳",
+   "prefecture": "佐賀県",
+   "address": "佐賀県太良町",
+   "lat": 32.9756,
+   "lng": 130.0928,
+   "description": "位於佐賀縣的山峰，標高996公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%89%AF%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tara-dake",
+     "description": "A mountain in Saga Prefecture, 996 m high."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的山峰，標高996公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的山峰，标高996公尺。"
+    },
+    "ja": {
+     "description": "佐賀県にある山、標高996m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-096",
+   "name": "鶴見岳",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.2867,
+   "lng": 131.4297,
+   "description": "位於大分縣的山峰，標高1375公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%A6%8B%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tsurumi",
+     "description": "A mountain in Oita Prefecture, 1375 m high."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的山峰，標高1375公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山峰，标高1375公尺。"
+    },
+    "ja": {
+     "description": "大分県にある山、標高1375m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-097",
+   "name": "大船山",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 33.095,
+   "lng": 131.2806,
+   "description": "位於大分縣的山峰，標高1786公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%88%B9%E5%B1%B1_%28%E5%A4%A7%E5%88%86%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Taisen",
+     "description": "A mountain in Oita Prefecture, 1786 m high."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的山峰，標高1786公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山峰，标高1786公尺。"
+    },
+    "ja": {
+     "description": "大分県にある山、標高1786m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-098",
+   "name": "涌蓋山",
+   "prefecture": "大分県",
+   "address": "大分県九重町",
+   "lat": 33.14,
+   "lng": 131.1644,
+   "description": "位於大分縣的山峰，標高1500公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B6%8C%E8%93%8B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Waita",
+     "description": "A mountain in Oita Prefecture, 1500 m high."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的山峰，標高1500公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山峰，标高1500公尺。"
+    },
+    "ja": {
+     "description": "大分県にある山、標高1500m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-099",
+   "name": "傾山",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市",
+   "lat": 32.8389,
+   "lng": 131.4758,
+   "description": "位於大分縣的山峰，標高1605公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%82%BE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Katamuki",
+     "description": "A mountain in Oita Prefecture, 1605 m high."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的山峰，標高1605公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的山峰，标高1605公尺。"
+    },
+    "ja": {
+     "description": "大分県にある山、標高1605m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-100",
+   "name": "国見岳",
+   "prefecture": "熊本県・宮崎県",
+   "address": "熊本県八代市",
+   "lat": 32.5472,
+   "lng": 131.0183,
+   "description": "位於熊本縣、宮崎縣的山峰，標高1739公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%A6%8B%E5%B2%B3_%28%E7%86%8A%E6%9C%AC%E7%9C%8C%E3%83%BB%E5%AE%AE%E5%B4%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kunimi",
+     "description": "A mountain in Kumamoto and Miyazaki Prefectures, 1739 m high."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣、宮崎縣的山峰，標高1739公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县、宫崎县的山峰，标高1739公尺。"
+    },
+    "ja": {
+     "description": "熊本県・宮崎県にある山、標高1739m。"
+    }
+   }
+  },
+  {
+   "id": "sanbyakumeizan-101",
+   "name": "高隈山",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県垂水市",
+   "lat": 31.4861,
+   "lng": 130.8186,
+   "description": "位於鹿兒島縣的山峰，標高1236公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%9A%88%E5%B1%B1%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takakuma Mountains",
+     "description": "A mountain in Kagoshima Prefecture, 1236 m high."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的山峰，標高1236公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的山峰，标高1236公尺。"
+    },
+    "ja": {
+     "description": "鹿児島県にある山、標高1236m。"
+    }
+   }
+  }
+ ]
+}

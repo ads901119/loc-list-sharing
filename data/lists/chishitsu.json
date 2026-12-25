@@ -1,0 +1,3207 @@
+{
+ "id": "chishitsu",
+ "name": "日本の地質百選",
+ "description": "2007年與2009年分兩次選定、具地質學價值的地點，共120處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%9C%B0%E8%B3%AA%E7%99%BE%E9%81%B8",
+  "https://j100s.com/chishitsu.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "2007年與2009年分兩次選定、具地質學價值的地點，共120處。"
+  },
+  "zh-Hans": {
+   "description": "2007年与2009年分两次选定、具地质学价值的地点，共120处。"
+  },
+  "en": {
+   "name": "100 Geological Sites of Japan",
+   "description": "120 sites of geological value, selected in two rounds in 2007 and 2009."
+  },
+  "ja": {
+   "description": "2007年と2009年の2回に分けて選定された、地質学的に貴重な120か所。",
+   "name": "日本の地質百選"
+  }
+ },
+ "places": [
+  {
+   "id": "chishitsu-001",
+   "name": "知床半島",
+   "prefecture": "北海道",
+   "address": "北海道羅臼町",
+   "lat": 44.033333,
+   "lng": 145.083333,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiretoko Peninsula",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-002",
+   "name": "白滝黒曜石",
+   "prefecture": "北海道",
+   "address": "北海道遠軽町",
+   "lat": 43.880165,
+   "lng": 143.177523,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-003",
+   "name": "神居古潭渓谷の変成岩",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.731833,
+   "lng": 142.2025,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B1%85%E5%8F%A4%E6%BD%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamuikotan",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-004",
+   "name": "夕張岳と蛇紋岩メランジュ",
+   "prefecture": "北海道",
+   "address": "北海道南富良野町",
+   "lat": 43.099667,
+   "lng": 142.251028,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%95%E5%BC%B5%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yūbari",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-005",
+   "name": "夕張の石炭大露頭",
+   "prefecture": "北海道",
+   "address": "北海道夕張市",
+   "lat": 43.068389,
+   "lng": 141.989167,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%95%E5%BC%B5%E5%B8%82%E7%9F%B3%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-006",
+   "name": "幌尻岳の七つ沼カール",
+   "prefecture": "北海道",
+   "address": "北海道平取町",
+   "lat": 42.719444,
+   "lng": 142.682778,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%8C%E5%B0%BB%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Poroshiri",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-007",
+   "name": "有珠山・昭和新山",
+   "prefecture": "北海道",
+   "address": "北海道壮瞥町",
+   "lat": 42.543889,
+   "lng": 140.839167,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%8F%A0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-008",
+   "name": "恐山の金鉱床",
+   "prefecture": "青森県",
+   "address": "青森県むつ市",
+   "lat": 41.279,
+   "lng": 141.12,
+   "description": "位於青森縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%81%90%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-009",
+   "name": "仏ヶ浦",
+   "prefecture": "青森県",
+   "address": "青森県佐井村",
+   "lat": 41.312194,
+   "lng": 140.805111,
+   "description": "位於青森縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8F%E3%83%B6%E6%B5%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hotoke-ga-ura",
+     "description": "A geological site in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的地质景观。"
+    },
+    "ja": {
+     "description": "青森県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-010",
+   "name": "龍泉洞",
+   "prefecture": "岩手県",
+   "address": "岩手県岩泉町",
+   "lat": 39.860533,
+   "lng": 141.797281,
+   "description": "位於岩手縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%B3%89%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryusendo Cave",
+     "description": "A geological site in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的地质景观。"
+    },
+    "ja": {
+     "description": "岩手県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-011",
+   "name": "唐桑半島",
+   "prefecture": "宮城県",
+   "address": "宮城県気仙沼市",
+   "lat": 38.891417,
+   "lng": 141.653278,
+   "description": "位於宮城縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%A1%91%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karakuwa Peninsula",
+     "description": "A geological site in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的地质景观。"
+    },
+    "ja": {
+     "description": "宮城県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-012",
+   "name": "松島",
+   "prefecture": "宮城県",
+   "address": "宮城県松島町",
+   "lat": 38.3556,
+   "lng": 141.0764,
+   "description": "位於宮城縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsushima",
+     "description": "A geological site in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的地质景观。"
+    },
+    "ja": {
+     "description": "宮城県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-013",
+   "name": "蔵王火山",
+   "prefecture": "宮城県・山形県",
+   "address": "山形県上山市",
+   "lat": 38.141,
+   "lng": 140.443,
+   "description": "位於宮城縣、山形縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E9%80%A3%E5%B3%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣、山形縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县、山形县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Miyagi and Yamagata Prefectures."
+    },
+    "ja": {
+     "description": "宮城県・山形県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-014",
+   "name": "尾去沢鉱山",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角市",
+   "lat": 40.1833,
+   "lng": 140.75,
+   "description": "位於秋田縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%8E%BB%E6%B2%A2%E9%89%B1%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osarizawa mine",
+     "description": "A geological site in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的地质景观。"
+    },
+    "ja": {
+     "description": "秋田県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-015",
+   "name": "男鹿一ノ目潟",
+   "prefecture": "秋田県",
+   "address": "秋田県男鹿市",
+   "lat": 39.955681,
+   "lng": 139.7386,
+   "description": "位於秋田縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E9%B9%BF%E7%9B%AE%E6%BD%9F%E7%81%AB%E5%B1%B1%E7%BE%A4%E4%B8%80%E3%83%8E%E7%9B%AE%E6%BD%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-016",
+   "name": "鳥海山",
+   "prefecture": "秋田県・山形県",
+   "address": "山形県遊佐町",
+   "lat": 39.099361,
+   "lng": 140.048889,
+   "description": "位於秋田縣、山形縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%B7%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Chōkai",
+     "description": "A geological site in Akita and Yamagata Prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣、山形縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县、山形县的地质景观。"
+    },
+    "ja": {
+     "description": "秋田県・山形県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-017",
+   "name": "磐梯山",
+   "prefecture": "福島県",
+   "address": "福島県猪苗代町",
+   "lat": 37.601111,
+   "lng": 140.072222,
+   "description": "位於福島縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Bandai",
+     "description": "A geological site in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的地质景观。"
+    },
+    "ja": {
+     "description": "福島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-018",
+   "name": "筑波山",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.225333,
+   "lng": 140.106861,
+   "description": "位於茨城縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tsukuba",
+     "description": "A geological site in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的地质景观。"
+    },
+    "ja": {
+     "description": "茨城県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-019",
+   "name": "華厳の滝",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.737917,
+   "lng": 139.501972,
+   "description": "位於栃木縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E5%8E%B3%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kegon Falls",
+     "description": "A geological site in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的地质景观。"
+    },
+    "ja": {
+     "description": "栃木県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-020",
+   "name": "足尾銅山",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.633333,
+   "lng": 139.439722,
+   "description": "位於栃木縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%B0%BE%E9%8A%85%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashio Copper Mine",
+     "description": "A geological site in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的地质景观。"
+    },
+    "ja": {
+     "description": "栃木県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-021",
+   "name": "浅間山",
+   "prefecture": "群馬県・長野県",
+   "address": "群馬県嬬恋村",
+   "lat": 36.406389,
+   "lng": 138.523056,
+   "description": "位於群馬縣、長野縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%96%93%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asama",
+     "description": "A geological site in Gunma and Nagano Prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣、長野縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县、长野县的地质景观。"
+    },
+    "ja": {
+     "description": "群馬県・長野県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-022",
+   "name": "跡倉クリッペ",
+   "prefecture": "群馬県",
+   "address": "群馬県下仁田町",
+   "lat": 36.210705,
+   "lng": 138.767375,
+   "description": "位於群馬縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-023",
+   "name": "瀬林の漣痕と恐竜足跡",
+   "prefecture": "群馬県",
+   "address": "群馬県神流町",
+   "lat": 36.071833,
+   "lng": 138.82975,
+   "description": "位於群馬縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%9E%97%E3%81%AE%E6%BC%A3%E7%97%95",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-024",
+   "name": "秩父・長瀞",
+   "prefecture": "埼玉県",
+   "address": "埼玉県長瀞町",
+   "lat": 36.091783,
+   "lng": 139.116997,
+   "description": "位於埼玉縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%80%9E%E6%B8%93%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-025",
+   "name": "犬吠埼",
+   "prefecture": "千葉県",
+   "address": "千葉県銚子市",
+   "lat": 35.70778,
+   "lng": 140.86953,
+   "description": "位於千葉縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%90%A0%E5%9F%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Inubō",
+     "description": "A geological site in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的地质景观。"
+    },
+    "ja": {
+     "description": "千葉県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-026",
+   "name": "養老渓谷・黒滝不整合",
+   "prefecture": "千葉県",
+   "address": "千葉県市原市",
+   "lat": 35.257611,
+   "lng": 140.160083,
+   "description": "位於千葉縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E8%80%81%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-027",
+   "name": "伊豆大島",
+   "prefecture": "東京都",
+   "address": "東京都大島町",
+   "lat": 34.738611,
+   "lng": 139.399444,
+   "description": "位於東京都的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E5%A4%A7%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izu Ōshima",
+     "description": "A geological site in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的地质景观。"
+    },
+    "ja": {
+     "description": "東京都にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-028",
+   "name": "三宅島",
+   "prefecture": "東京都",
+   "address": "東京都三宅村",
+   "lat": 34.081944,
+   "lng": 139.526389,
+   "description": "位於東京都的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%AE%85%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyakejima",
+     "description": "A geological site in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的地质景观。"
+    },
+    "ja": {
+     "description": "東京都にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-029",
+   "name": "父島無人岩（ボニナイト）",
+   "prefecture": "東京都",
+   "address": "東京都小笠原村",
+   "lat": 27.066667,
+   "lng": 142.208333,
+   "description": "位於東京都的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-030",
+   "name": "城ヶ島",
+   "prefecture": "神奈川県",
+   "address": "神奈川県三浦市",
+   "lat": 35.133611,
+   "lng": 139.619444,
+   "description": "位於神奈川縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E3%83%B6%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jōgashima",
+     "description": "A geological site in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的地质景观。"
+    },
+    "ja": {
+     "description": "神奈川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-031",
+   "name": "箱根火山",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.23,
+   "lng": 139.0239,
+   "description": "位於神奈川縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-032",
+   "name": "佐渡金山",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.042028,
+   "lng": 138.259111,
+   "description": "位於新潟縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sado Island Gold Mines",
+     "description": "A geological site in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的地质景观。"
+    },
+    "ja": {
+     "description": "新潟県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-033",
+   "name": "佐渡小木海岸",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.030605,
+   "lng": 138.333669,
+   "description": "位於新潟縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-034",
+   "name": "新津油田",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市秋葉区",
+   "lat": 37.75,
+   "lng": 139.1136,
+   "description": "位於新潟縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%B4%A5%E6%B2%B9%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niitsu Oil Field",
+     "description": "A geological site in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的地质景观。"
+    },
+    "ja": {
+     "description": "新潟県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-035",
+   "name": "糸魚川－静岡構造線（糸魚川）",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 37.036411,
+   "lng": 137.89725,
+   "description": "位於新潟縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-036",
+   "name": "小滝・青海川ヒスイ峡",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 36.899448,
+   "lng": 137.764571,
+   "description": "位於新潟縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-037",
+   "name": "魚津埋没林",
+   "prefecture": "富山県",
+   "address": "富山県魚津市",
+   "lat": 36.8225,
+   "lng": 137.393611,
+   "description": "位於富山縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B4%A5%E5%9F%8B%E6%B2%A1%E6%9E%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uozu Buried Forest",
+     "description": "A geological site in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的地质景观。"
+    },
+    "ja": {
+     "description": "富山県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-038",
+   "name": "立山カルデラ",
+   "prefecture": "富山県",
+   "address": "富山県立山町",
+   "lat": 36.582278,
+   "lng": 137.445861,
+   "description": "位於富山縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-039",
+   "name": "白峰百万貫岩",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.4887,
+   "lng": 136.4796,
+   "description": "位於石川縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%8F%96%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-040",
+   "name": "東尋坊",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.237778,
+   "lng": 136.125278,
+   "description": "位於福井縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B0%8B%E5%9D%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tōjinbō",
+     "description": "A geological site in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的地质景观。"
+    },
+    "ja": {
+     "description": "福井県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-041",
+   "name": "糸魚川－静岡構造線（早川）",
+   "prefecture": "山梨県",
+   "address": "山梨県早川町",
+   "lat": 35.491222,
+   "lng": 138.326,
+   "description": "位於山梨縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E9%AD%9A%E5%B7%9D%E9%9D%99%E5%B2%A1%E6%A7%8B%E9%80%A0%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itoigawa-Shizuoka Tectonic Line",
+     "description": "A geological site in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的地质景观。"
+    },
+    "ja": {
+     "description": "山梨県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-042",
+   "name": "富士山",
+   "prefecture": "山梨県・静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.360556,
+   "lng": 138.7275,
+   "description": "位於山梨縣、靜岡縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Fuji",
+     "description": "A geological site in Yamanashi and Shizuoka Prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣、靜岡縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县、静冈县的地质景观。"
+    },
+    "ja": {
+     "description": "山梨県・静岡県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-043",
+   "name": "八ケ岳",
+   "prefecture": "山梨県・長野県",
+   "address": "長野県原村",
+   "lat": 35.9708,
+   "lng": 138.37,
+   "description": "位於山梨縣、長野縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Southern Yatsugatake Volcanic Group",
+     "description": "A geological site in Yamanashi and Nagano Prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣、長野縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县、长野县的地质景观。"
+    },
+    "ja": {
+     "description": "山梨県・長野県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-044",
+   "name": "上高地と滝谷花崗岩",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.246969,
+   "lng": 137.633333,
+   "description": "位於長野縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamikōchi",
+     "description": "A geological site in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的地质景观。"
+    },
+    "ja": {
+     "description": "長野県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-045",
+   "name": "御嶽山",
+   "prefecture": "長野県・岐阜県",
+   "address": "長野県王滝村",
+   "lat": 35.892778,
+   "lng": 137.480278,
+   "description": "位於長野縣、岐阜縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B6%BD%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ontake",
+     "description": "A geological site in Nagano and Gifu Prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣、岐阜縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县、岐阜县的地质景观。"
+    },
+    "ja": {
+     "description": "長野県・岐阜県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-046",
+   "name": "中央構造線（大鹿村）",
+   "prefecture": "長野県",
+   "address": "長野県大鹿村",
+   "lat": 35.628408,
+   "lng": 138.077124,
+   "description": "位於長野縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-047",
+   "name": "神岡鉱山",
+   "prefecture": "岐阜県",
+   "address": "岐阜県飛騨市",
+   "lat": 36.348833,
+   "lng": 137.295194,
+   "description": "位於岐阜縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B2%A1%E9%89%B1%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamioka mine",
+     "description": "A geological site in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的地质景观。"
+    },
+    "ja": {
+     "description": "岐阜県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-048",
+   "name": "根尾谷断層",
+   "prefecture": "岐阜県",
+   "address": "岐阜県本巣市",
+   "lat": 35.616667,
+   "lng": 136.619722,
+   "description": "位於岐阜縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%B0%BE%E8%B0%B7%E6%96%AD%E5%B1%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Neodani Fault",
+     "description": "A geological site in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的地质景观。"
+    },
+    "ja": {
+     "description": "岐阜県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-049",
+   "name": "飛水峡・上麻生礫岩",
+   "prefecture": "岐阜県",
+   "address": "岐阜県七宗町",
+   "lat": 35.538547,
+   "lng": 137.127872,
+   "description": "位於岐阜縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E6%B0%B4%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-050",
+   "name": "丹那断層",
+   "prefecture": "静岡県",
+   "address": "静岡県函南町",
+   "lat": 35.096611,
+   "lng": 139.017583,
+   "description": "位於靜岡縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E9%82%A3%E6%96%AD%E5%B1%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanna Fault",
+     "description": "A geological site in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的地质景观。"
+    },
+    "ja": {
+     "description": "静岡県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-051",
+   "name": "大崩海岸",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市駿河区",
+   "lat": 34.9,
+   "lng": 138.349444,
+   "description": "位於靜岡縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%A9%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōkuzure Coast",
+     "description": "A geological site in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的地质景观。"
+    },
+    "ja": {
+     "description": "静岡県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-052",
+   "name": "鳳来寺山",
+   "prefecture": "愛知県",
+   "address": "愛知県新城市",
+   "lat": 34.984083,
+   "lng": 137.58275,
+   "description": "位於愛知縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B3%E6%9D%A5%E5%AF%BA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Horaiji",
+     "description": "A geological site in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的地质景观。"
+    },
+    "ja": {
+     "description": "愛知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-053",
+   "name": "中央構造線（月出）",
+   "prefecture": "三重県",
+   "address": "三重県松阪市",
+   "lat": 34.438306,
+   "lng": 136.189806,
+   "description": "位於三重縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%87%BA%E3%81%AE%E4%B8%AD%E5%A4%AE%E6%A7%8B%E9%80%A0%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-054",
+   "name": "石山寺硅灰石",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 34.960778,
+   "lng": 135.906111,
+   "description": "位於滋賀縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B1%B1%E5%AF%BA%E7%A1%85%E7%81%B0%E7%9F%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishiyama-dera wollastonite rock",
+     "description": "A geological site in Shiga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的地质景观。"
+    },
+    "ja": {
+     "description": "滋賀県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-055",
+   "name": "天橋立",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.569361,
+   "lng": 135.191528,
+   "description": "位於京都府的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%A9%8B%E7%AB%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amanohashidate",
+     "description": "A geological site in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的地质景观。"
+    },
+    "ja": {
+     "description": "京都府にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-056",
+   "name": "玄武洞",
+   "prefecture": "兵庫県",
+   "address": "兵庫県豊岡市",
+   "lat": 35.588433,
+   "lng": 134.804928,
+   "description": "位於兵庫縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%84%E6%AD%A6%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Genbudō",
+     "description": "A geological site in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的地质景观。"
+    },
+    "ja": {
+     "description": "兵庫県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-057",
+   "name": "生野鉱山",
+   "prefecture": "兵庫県",
+   "address": "兵庫県朝来市",
+   "lat": 35.171678,
+   "lng": 134.81965,
+   "description": "位於兵庫縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E9%87%8E%E9%8A%80%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-058",
+   "name": "六甲－淡路断層系",
+   "prefecture": "兵庫県",
+   "address": "兵庫県淡路市",
+   "lat": 34.549444,
+   "lng": 134.9375,
+   "description": "位於兵庫縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%B3%B6%E6%96%AD%E5%B1%A4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-059",
+   "name": "玉置山",
+   "prefecture": "奈良県",
+   "address": "奈良県十津川村",
+   "lat": 33.926667,
+   "lng": 135.831667,
+   "description": "位於奈良縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E7%BD%AE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tamaki",
+     "description": "A geological site in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的地质景观。"
+    },
+    "ja": {
+     "description": "奈良県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-060",
+   "name": "鳥取砂丘",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.5425,
+   "lng": 134.230278,
+   "description": "位於鳥取縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tottori Sand Dunes",
+     "description": "A geological site in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的地质景观。"
+    },
+    "ja": {
+     "description": "鳥取県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-061",
+   "name": "隠岐島前カルデラ",
+   "prefecture": "島根県",
+   "address": "島根県海士町",
+   "lat": 36.08333,
+   "lng": 133.08333,
+   "description": "位於島根縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%89%8D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-062",
+   "name": "石見銀山",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.112778,
+   "lng": 132.435,
+   "description": "位於島根縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwami Ginzan Silver Mine",
+     "description": "A geological site in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的地质景观。"
+    },
+    "ja": {
+     "description": "島根県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-063",
+   "name": "羅生門",
+   "prefecture": "岡山県",
+   "address": "岡山県新見市",
+   "lat": 34.938611,
+   "lng": 133.56,
+   "description": "位於岡山縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%85%E7%94%9F%E9%96%80_%28%E9%8D%BE%E4%B9%B3%E6%B4%9E%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rashōmon",
+     "description": "A geological site in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的地质景观。"
+    },
+    "ja": {
+     "description": "岡山県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-064",
+   "name": "久井の岩海",
+   "prefecture": "広島県",
+   "address": "広島県三原市",
+   "lat": 34.51686,
+   "lng": 133.02781,
+   "description": "位於廣島縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-065",
+   "name": "須佐ホルンフェルス",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.647417,
+   "lng": 131.596111,
+   "description": "位於山口縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E4%BD%90%E3%83%9B%E3%83%AB%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AB%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Susa Hornfels",
+     "description": "A geological site in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的地质景观。"
+    },
+    "ja": {
+     "description": "山口県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-066",
+   "name": "秋吉台・秋芳洞",
+   "prefecture": "山口県",
+   "address": "山口県美祢市",
+   "lat": 34.242222,
+   "lng": 131.298333,
+   "description": "位於山口縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%90%89%E5%8F%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-067",
+   "name": "宍喰浦舌状漣痕",
+   "prefecture": "徳島県",
+   "address": "徳島県海陽町",
+   "lat": 33.56733,
+   "lng": 134.30317,
+   "description": "位於德島縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-068",
+   "name": "サヌカイト",
+   "prefecture": "香川県",
+   "address": "香川県坂出市",
+   "lat": 34.317039,
+   "lng": 133.852775,
+   "description": "位於香川縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-069",
+   "name": "砥部衝上断層",
+   "prefecture": "愛媛県",
+   "address": "愛媛県砥部町",
+   "lat": 33.732389,
+   "lng": 132.795639,
+   "description": "位於愛媛縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%A5%E9%83%A8%E8%A1%9D%E4%B8%8A%E6%96%AD%E5%B1%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-070",
+   "name": "龍河洞",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.603164,
+   "lng": 133.745178,
+   "description": "位於高知縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%B2%B3%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryūga Cave",
+     "description": "A geological site in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的地质景观。"
+    },
+    "ja": {
+     "description": "高知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-071",
+   "name": "横倉山・佐川",
+   "prefecture": "高知県",
+   "address": "高知県越知町",
+   "lat": 33.535833,
+   "lng": 133.207778,
+   "description": "位於高知縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%80%89%E5%B1%B1_%28%E9%AB%98%E7%9F%A5%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-072",
+   "name": "久礼メランジュ",
+   "prefecture": "高知県",
+   "address": "高知県中土佐町",
+   "lat": 33.342773,
+   "lng": 133.136598,
+   "description": "位於高知縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-073",
+   "name": "雲仙",
+   "prefecture": "長崎県",
+   "address": "長崎県島原市",
+   "lat": 32.761342,
+   "lng": 130.298694,
+   "description": "位於長崎縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E4%BB%99%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Unzen",
+     "description": "A geological site in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的地质景观。"
+    },
+    "ja": {
+     "description": "長崎県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-074",
+   "name": "阿蘇",
+   "prefecture": "熊本県",
+   "address": "熊本県高森町",
+   "lat": 32.884167,
+   "lng": 131.103889,
+   "description": "位於熊本縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Aso",
+     "description": "A geological site in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的地质景观。"
+    },
+    "ja": {
+     "description": "熊本県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-075",
+   "name": "御所浦",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.337556,
+   "lng": 130.337944,
+   "description": "位於熊本縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%80%E6%B5%A6%E7%99%BD%E4%BA%9C%E7%B4%80%E8%B3%87%E6%96%99%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goshoura Cretaceous Museum",
+     "description": "A geological site in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的地质景观。"
+    },
+    "ja": {
+     "description": "熊本県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-076",
+   "name": "玖珠二重メサ",
+   "prefecture": "大分県",
+   "address": "大分県九重町",
+   "lat": 33.228056,
+   "lng": 131.133056,
+   "description": "位於大分縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%B9%B4%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-077",
+   "name": "青島",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.805222,
+   "lng": 131.475889,
+   "description": "位於宮崎縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B3%B6_%28%E5%AE%AE%E5%B4%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aoshima",
+     "description": "A geological site in Miyazaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮崎縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的地质景观。"
+    },
+    "ja": {
+     "description": "宮崎県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-078",
+   "name": "市木不整合",
+   "prefecture": "宮崎県",
+   "address": "宮崎県串間市",
+   "lat": 31.462386,
+   "lng": 131.231402,
+   "description": "位於宮崎縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-079",
+   "name": "霧島火山群",
+   "prefecture": "鹿児島県",
+   "address": "",
+   "lat": 31.934167,
+   "lng": 130.861667,
+   "description": "位於鹿兒島縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-080",
+   "name": "桜島",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.5806,
+   "lng": 130.6581,
+   "description": "位於鹿兒島縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakurajima",
+     "description": "A geological site in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的地质景观。"
+    },
+    "ja": {
+     "description": "鹿児島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-081",
+   "name": "屋久島",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.358611,
+   "lng": 130.528611,
+   "description": "位於鹿兒島縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yakushima",
+     "description": "A geological site in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的地质景观。"
+    },
+    "ja": {
+     "description": "鹿児島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-082",
+   "name": "奥武島の畳石",
+   "prefecture": "沖縄県",
+   "address": "沖縄県久米島町",
+   "lat": 26.338611,
+   "lng": 126.828056,
+   "description": "位於沖繩縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E6%AD%A6%E5%B3%B6_%28%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B9%85%E7%B1%B3%E5%B3%B6%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōjima",
+     "description": "A geological site in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的地质景观。"
+    },
+    "ja": {
+     "description": "沖縄県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-083",
+   "name": "大東隆起環礁",
+   "prefecture": "沖縄県",
+   "address": "沖縄県北大東村",
+   "lat": 25.947544,
+   "lng": 131.302378,
+   "description": "位於沖繩縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-084",
+   "name": "アポイ岳と高山植物群落",
+   "prefecture": "北海道",
+   "address": "北海道様似町",
+   "lat": 42.107778,
+   "lng": 143.025556,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9D%E3%82%A4%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Apoi",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-085",
+   "name": "霧多布湿原",
+   "prefecture": "北海道",
+   "address": "北海道浜中町",
+   "lat": 43.083611,
+   "lng": 145.080556,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%A4%9A%E5%B8%83%E6%B9%BF%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiritappu Wetland",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-086",
+   "name": "オンネトー湯の滝",
+   "prefecture": "北海道",
+   "address": "北海道足寄町",
+   "lat": 43.384583,
+   "lng": 143.969917,
+   "description": "位於北海道的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%B3%E3%83%8D%E3%83%88%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Onnetō",
+     "description": "A geological site in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的地质景观。"
+    },
+    "ja": {
+     "description": "北海道にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-087",
+   "name": "十和田湖・奥入瀬渓谷",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.464722,
+   "lng": 140.877222,
+   "description": "位於青森縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-088",
+   "name": "大船渡の中古生界",
+   "prefecture": "岩手県",
+   "address": "岩手県大船渡市",
+   "lat": 39.078426,
+   "lng": 141.737664,
+   "description": "位於岩手縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-089",
+   "name": "久慈層群と琥珀",
+   "prefecture": "岩手県",
+   "address": "岩手県久慈市",
+   "lat": 40.169917,
+   "lng": 141.723778,
+   "description": "位於岩手縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-090",
+   "name": "荒砥沢ダムの上流崩壊地",
+   "prefecture": "宮城県",
+   "address": "宮城県栗原市",
+   "lat": 38.8858,
+   "lng": 140.8572,
+   "description": "位於宮城縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E7%A0%A5%E6%B2%A2%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aratozawa Dam",
+     "description": "A geological site in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的地质景观。"
+    },
+    "ja": {
+     "description": "宮城県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-091",
+   "name": "豊川油田",
+   "prefecture": "秋田県",
+   "address": "秋田県潟上市",
+   "lat": 39.854667,
+   "lng": 140.078611,
+   "description": "位於秋田縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E6%B2%B9%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-092",
+   "name": "千屋断層",
+   "prefecture": "秋田県",
+   "address": "秋田県美郷町",
+   "lat": 39.46345,
+   "lng": 140.601911,
+   "description": "位於秋田縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%B1%8B%E6%96%AD%E5%B1%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senya Fault",
+     "description": "A geological site in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的地质景观。"
+    },
+    "ja": {
+     "description": "秋田県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-093",
+   "name": "五浦海岸",
+   "prefecture": "茨城県",
+   "address": "茨城県北茨城市",
+   "lat": 36.80528,
+   "lng": 140.736669,
+   "description": "位於茨城縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-094",
+   "name": "大谷石",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.558474,
+   "lng": 139.882407,
+   "description": "位於栃木縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-095",
+   "name": "塩原湖成層と木の葉石",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.980889,
+   "lng": 139.806639,
+   "description": "位於栃木縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-096",
+   "name": "葛生石灰岩",
+   "prefecture": "栃木県",
+   "address": "栃木県佐野市",
+   "lat": 36.401694,
+   "lng": 139.611694,
+   "description": "位於栃木縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-097",
+   "name": "秩父・ようばけ",
+   "prefecture": "埼玉県",
+   "address": "埼玉県小鹿野町",
+   "lat": 36.023045,
+   "lng": 138.966173,
+   "description": "位於埼玉縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-098",
+   "name": "丹沢山地の変成岩",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市緑区",
+   "lat": 35.486389,
+   "lng": 139.138889,
+   "description": "位於神奈川縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B2%A2%E5%B1%B1%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-099",
+   "name": "信濃川河岸段丘と活褶曲",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市中央区",
+   "lat": 37.943279,
+   "lng": 139.065456,
+   "description": "位於新潟縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E6%BF%83%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-100",
+   "name": "能登珪藻土",
+   "prefecture": "石川県",
+   "address": "石川県珠洲市",
+   "lat": 37.459574,
+   "lng": 137.240903,
+   "description": "位於石川縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-101",
+   "name": "犀川沿い大桑層",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.60117,
+   "lng": 136.58765,
+   "description": "位於石川縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%80%E5%B7%9D_%28%E7%9F%B3%E5%B7%9D%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-102",
+   "name": "ふくい恐竜渓谷",
+   "prefecture": "福井県",
+   "address": "福井県勝山市",
+   "lat": 36.066401,
+   "lng": 136.500169,
+   "description": "位於福井縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-103",
+   "name": "昇仙峡",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.745,
+   "lng": 138.566389,
+   "description": "位於山梨縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%87%E4%BB%99%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōsenkyō",
+     "description": "A geological site in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的地质景观。"
+    },
+    "ja": {
+     "description": "山梨県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-104",
+   "name": "白骨温泉と湯俣の噴湯丘",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.15222,
+   "lng": 137.62761,
+   "description": "位於長野縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%AA%A8%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirahone Onsen",
+     "description": "A geological site in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的地质景观。"
+    },
+    "ja": {
+     "description": "長野県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-105",
+   "name": "鵜沼のチャート",
+   "prefecture": "岐阜県・愛知県",
+   "address": "岐阜県各務原市",
+   "lat": 35.404863,
+   "lng": 136.863481,
+   "description": "位於岐阜縣、愛知縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣、愛知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县、爱知县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Gifu and Aichi Prefectures."
+    },
+    "ja": {
+     "description": "岐阜県・愛知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-106",
+   "name": "瑞浪の化石",
+   "prefecture": "岐阜県",
+   "address": "岐阜県瑞浪市",
+   "lat": 35.372972,
+   "lng": 137.235167,
+   "description": "位於岐阜縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E6%B5%AA%E5%B8%82%E5%8C%96%E7%9F%B3%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-107",
+   "name": "南あわじの鞘形褶曲",
+   "prefecture": "兵庫県",
+   "address": "兵庫県南あわじ市",
+   "lat": 34.1681,
+   "lng": 134.8258,
+   "description": "位於兵庫縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-108",
+   "name": "古座川弧状岩脈",
+   "prefecture": "和歌山県",
+   "address": "和歌山県古座川町",
+   "lat": 33.547139,
+   "lng": 135.720556,
+   "description": "位於和歌山縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%BA%A7%E5%B7%9D%E3%81%AE%E4%B8%80%E6%9E%9A%E5%B2%A9",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-109",
+   "name": "山陰海岸",
+   "prefecture": "兵庫県・鳥取県",
+   "address": "兵庫県豊岡市",
+   "lat": 35.588,
+   "lng": 134.8043,
+   "description": "位於兵庫縣、鳥取縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%B0%E6%B5%B7%E5%B2%B8%E3%82%B8%E3%82%AA%E3%83%91%E3%83%BC%E3%82%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "San'in Kaigan Geopark",
+     "description": "A geological site in Hyogo and Tottori Prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣、鳥取縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县、鸟取县的地质景观。"
+    },
+    "ja": {
+     "description": "兵庫県・鳥取県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-110",
+   "name": "三瓶埋没林",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.176944,
+   "lng": 132.600556,
+   "description": "位於島根縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%93%B6%E5%B0%8F%E8%B1%86%E5%8E%9F%E5%9F%8B%E6%B2%A1%E6%9E%97",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-111",
+   "name": "阿波の土柱",
+   "prefecture": "徳島県",
+   "address": "徳島県阿波市",
+   "lat": 34.092611,
+   "lng": 134.207,
+   "description": "位於德島縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E3%81%AE%E5%9C%9F%E6%9F%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Awa Sand Pillars",
+     "description": "A geological site in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的地质景观。"
+    },
+    "ja": {
+     "description": "徳島県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-112",
+   "name": "大島シュードタキライトと変成岩類",
+   "prefecture": "愛媛県",
+   "address": "愛媛県八幡浜市",
+   "lat": 33.386111,
+   "lng": 132.34,
+   "description": "位於愛媛縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-113",
+   "name": "室戸岬の斑レイ岩",
+   "prefecture": "高知県",
+   "address": "高知県室戸市",
+   "lat": 33.242778,
+   "lng": 134.176389,
+   "description": "位於高知縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%88%B8%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Muroto",
+     "description": "A geological site in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的地质景观。"
+    },
+    "ja": {
+     "description": "高知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-114",
+   "name": "竜串・見残し海岸",
+   "prefecture": "高知県",
+   "address": "高知県土佐清水市",
+   "lat": 32.788876,
+   "lng": 132.870696,
+   "description": "位於高知縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-115",
+   "name": "平尾台カルスト",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市小倉南区",
+   "lat": 33.758333,
+   "lng": 130.9,
+   "description": "位於福岡縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%B0%BE%E5%8F%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiraodai",
+     "description": "A geological site in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的地质景观。"
+    },
+    "ja": {
+     "description": "福岡県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-116",
+   "name": "有明海干潟",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.17,
+   "lng": 130.265,
+   "description": "位於佐賀縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-117",
+   "name": "小値賀島単成火山群",
+   "prefecture": "長崎県",
+   "address": "長崎県小値賀町",
+   "lat": 33.20075,
+   "lng": 129.054333,
+   "description": "位於長崎縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%A4%E8%B3%80%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-118",
+   "name": "肥後変成帯",
+   "prefecture": "熊本県",
+   "address": "熊本県美里町",
+   "lat": 32.622009,
+   "lng": 130.844505,
+   "description": "位於熊本縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-119",
+   "name": "竹田の阿蘇火砕流堆積物",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.958863,
+   "lng": 131.329677,
+   "description": "位於大分縣的地質景觀。",
+   "source_url": "https://j100s.com/chishitsu.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある地質。"
+    }
+   }
+  },
+  {
+   "id": "chishitsu-120",
+   "name": "甑島の白亜紀―古第三紀層",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県薩摩川内市",
+   "lat": 31.756667,
+   "lng": 129.788056,
+   "description": "位於鹿兒島縣的地質景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%91%E5%B3%B6%E5%88%97%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的地質景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的地质景观。"
+    },
+    "en": {
+     "description": "A geological site in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある地質。"
+    }
+   }
+  }
+ ]
+}

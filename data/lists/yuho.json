@@ -1,0 +1,2704 @@
+{
+ "id": "yuho",
+ "name": "遊歩百選",
+ "description": "讀賣新聞於2002年號召，經民眾投票與委員會選出的散步好去處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E9%81%8A%E6%AD%A9%E7%99%BE%E9%81%B8",
+  "https://j100s.com/yuuho.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "讀賣新聞於2002年號召，經民眾投票與委員會選出的散步好去處。"
+  },
+  "zh-Hans": {
+   "description": "读卖新闻于2002年号召，经民众投票与委员会选出的散步好去处。"
+  },
+  "en": {
+   "name": "100 Walks",
+   "description": "Walking areas chosen by public vote and a committee in a 2002 Yomiuri Shimbun project."
+  },
+  "ja": {
+   "description": "読売新聞が2002年に呼びかけ、市民投票と選考委員会で選ばれた歩きたい場所。",
+   "name": "遊歩百選"
+  }
+ },
+ "places": [
+  {
+   "id": "yuho-001",
+   "name": "土橋自然観察教育林",
+   "prefecture": "北海道",
+   "address": "北海道厚沢部町",
+   "lat": 41.92086,
+   "lng": 140.22547,
+   "description": "位於北海道的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-002",
+   "name": "裾合平",
+   "prefecture": "北海道",
+   "address": "北海道東川町",
+   "lat": 43.6989,
+   "lng": 142.51,
+   "description": "位於北海道的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-003",
+   "name": "ポロトの森",
+   "prefecture": "北海道",
+   "address": "北海道白老町",
+   "lat": 42.55122,
+   "lng": 141.35589,
+   "description": "位於北海道的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-004",
+   "name": "種差海岸",
+   "prefecture": "青森県",
+   "address": "青森県八戸市",
+   "lat": 40.5173,
+   "lng": 141.602,
+   "description": "位於青森縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%B7%AE%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanesashi Coast",
+     "description": "A walking area in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的散步路线。"
+    },
+    "ja": {
+     "description": "青森県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-005",
+   "name": "奥入瀬渓流と蔦沼",
+   "prefecture": "青森県",
+   "address": "青森県十和田湖町",
+   "lat": 40.525278,
+   "lng": 140.9745,
+   "description": "位於青森縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oirase Steam",
+     "description": "A walking area in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的散步路线。"
+    },
+    "ja": {
+     "description": "青森県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-006",
+   "name": "遠野エリア",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.33203,
+   "lng": 141.53289,
+   "description": "位於岩手縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-007",
+   "name": "安比高原ブナの二次林",
+   "prefecture": "岩手県",
+   "address": "岩手県安代町",
+   "lat": 39.994444,
+   "lng": 140.964167,
+   "description": "位於岩手縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-008",
+   "name": "北山崎自然遊歩道",
+   "prefecture": "岩手県",
+   "address": "岩手県田野畑、普代",
+   "lat": 39.975163,
+   "lng": 141.941055,
+   "description": "位於岩手縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-009",
+   "name": "白石川堤",
+   "prefecture": "宮城県",
+   "address": "宮城県大河原町",
+   "lat": 38.0675,
+   "lng": 140.813056,
+   "description": "位於宮城縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-010",
+   "name": "奥松島嵯峨渓",
+   "prefecture": "宮城県",
+   "address": "宮城県鳴瀬町",
+   "lat": 38.335306,
+   "lng": 141.153889,
+   "description": "位於宮城縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%88%B8%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-011",
+   "name": "奥の細道象潟九十九島",
+   "prefecture": "秋田県",
+   "address": "秋田県象潟町",
+   "lat": 39.22,
+   "lng": 139.907778,
+   "description": "位於秋田縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%A1%E6%BD%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-012",
+   "name": "六郷湧水群",
+   "prefecture": "秋田県",
+   "address": "秋田県六郷町",
+   "lat": 39.421389,
+   "lng": 140.544556,
+   "description": "位於秋田縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E9%83%B7%E6%89%87%E7%8A%B6%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-013",
+   "name": "蔵王高原坊平",
+   "prefecture": "山形県",
+   "address": "山形県上山市",
+   "lat": 38.141,
+   "lng": 140.443,
+   "description": "位於山形縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E9%80%A3%E5%B3%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-014",
+   "name": "眺海の森",
+   "prefecture": "山形県",
+   "address": "山形県松山町",
+   "lat": 38.858139,
+   "lng": 139.9805,
+   "description": "位於山形縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%BA%E6%B5%B7%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chōkai no Mori",
+     "description": "A walking area in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的散步路线。"
+    },
+    "ja": {
+     "description": "山形県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-015",
+   "name": "最上川舟唄のふる里",
+   "prefecture": "山形県",
+   "address": "山形県大江町",
+   "lat": 38.38075,
+   "lng": 140.20681,
+   "description": "位於山形縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-016",
+   "name": "四時川渓谷里山",
+   "prefecture": "福島県",
+   "address": "福島県いわき市",
+   "lat": 37.0505,
+   "lng": 140.88772,
+   "description": "位於福島縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-017",
+   "name": "下野街道",
+   "prefecture": "福島県",
+   "address": "福島県下郷、会津本郷町",
+   "lat": 37.45311,
+   "lng": 139.88381,
+   "description": "位於福島縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-018",
+   "name": "只見川周辺",
+   "prefecture": "福島県",
+   "address": "福島県柳津町",
+   "lat": 37.6336,
+   "lng": 139.7548,
+   "description": "位於福島縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%AA%E8%A6%8B%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-019",
+   "name": "裏磐梯高原",
+   "prefecture": "福島県",
+   "address": "福島県北塩原村",
+   "lat": 37.656861,
+   "lng": 140.078833,
+   "description": "位於福島縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bandai Highlands",
+     "description": "A walking area in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的散步路线。"
+    },
+    "ja": {
+     "description": "福島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-020",
+   "name": "歴史の里",
+   "prefecture": "茨城県",
+   "address": "茨城県常陸太田市",
+   "lat": 36.53828,
+   "lng": 140.53092,
+   "description": "位於茨城縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-021",
+   "name": "自然公園と三名所",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.34017,
+   "lng": 139.44972,
+   "description": "位於栃木縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-022",
+   "name": "もうひとつの日光",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.71983,
+   "lng": 139.69817,
+   "description": "位於栃木縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-023",
+   "name": "塩原渓谷歩道",
+   "prefecture": "栃木県",
+   "address": "栃木県塩原町",
+   "lat": 36.958063,
+   "lng": 139.825145,
+   "description": "位於栃木縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-024",
+   "name": "野反湖",
+   "prefecture": "群馬県",
+   "address": "群馬県六合村",
+   "lat": 36.718611,
+   "lng": 138.641389,
+   "description": "位於群馬縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E5%8F%8D%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-025",
+   "name": "蔵造りの町並み",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.92514,
+   "lng": 139.48578,
+   "description": "位於埼玉縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-026",
+   "name": "草加松原",
+   "prefecture": "埼玉県",
+   "address": "埼玉県草加市",
+   "lat": 35.84,
+   "lng": 139.81,
+   "description": "位於埼玉縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E5%8A%A0%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sōka Matsubara",
+     "description": "A walking area in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的散步路线。"
+    },
+    "ja": {
+     "description": "埼玉県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-027",
+   "name": "北総の小江戸",
+   "prefecture": "千葉県",
+   "address": "千葉県佐原市",
+   "lat": 35.89772,
+   "lng": 140.49925,
+   "description": "位於千葉縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-028",
+   "name": "千倉の花畑",
+   "prefecture": "千葉県",
+   "address": "千葉県千倉町",
+   "lat": 34.95,
+   "lng": 139.95,
+   "description": "位於千葉縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-029",
+   "name": "江戸文化の町",
+   "prefecture": "東京都",
+   "address": "東京都墨田、江東区",
+   "lat": 35.67281,
+   "lng": 139.81728,
+   "description": "位於東京都的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-030",
+   "name": "開港の道",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.45033,
+   "lng": 139.63422,
+   "description": "位於神奈川縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-031",
+   "name": "西さがみ連邦共和国",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市、箱根、真鶴、湯河原町",
+   "lat": 35.26461,
+   "lng": 139.15222,
+   "description": "位於神奈川縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-032",
+   "name": "福島潟",
+   "prefecture": "新潟県",
+   "address": "新潟県豊栄市",
+   "lat": 37.91,
+   "lng": 139.246944,
+   "description": "位於新潟縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E6%BD%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Fukushimagata",
+     "description": "A walking area in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的散步路线。"
+    },
+    "ja": {
+     "description": "新潟県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-033",
+   "name": "銀山平",
+   "prefecture": "新潟県",
+   "address": "新潟県湯之谷村",
+   "lat": 37.136111,
+   "lng": 139.138889,
+   "description": "位於新潟縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E5%B1%B1%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-034",
+   "name": "斑尾高原",
+   "prefecture": "新潟県",
+   "address": "新潟県妙高村",
+   "lat": 36.830722,
+   "lng": 138.289033,
+   "description": "位於新潟縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%91%E5%B0%BE%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Madarao Kōgen",
+     "description": "A walking area in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的散步路线。"
+    },
+    "ja": {
+     "description": "新潟県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-035",
+   "name": "松田江の長浜",
+   "prefecture": "富山県",
+   "address": "富山県氷見市",
+   "lat": 36.85592,
+   "lng": 136.973,
+   "description": "位於富山縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-036",
+   "name": "黒部市生地",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.905858,
+   "lng": 137.426417,
+   "description": "位於富山縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-037",
+   "name": "石動の寺と石仏",
+   "prefecture": "富山県",
+   "address": "富山県小矢部市",
+   "lat": 36.67553,
+   "lng": 136.86869,
+   "description": "位於富山縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-038",
+   "name": "ひがし茶屋街と心の道",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56106,
+   "lng": 136.6565,
+   "description": "位於石川縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-039",
+   "name": "山の寺瞑想の道",
+   "prefecture": "石川県",
+   "address": "石川県七尾市",
+   "lat": 37.04314,
+   "lng": 136.96744,
+   "description": "位於石川縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-040",
+   "name": "気比の松原",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.655556,
+   "lng": 136.05,
+   "description": "位於福井縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E6%AF%94%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kehi no Matsubara",
+     "description": "A walking area in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的散步路线。"
+    },
+    "ja": {
+     "description": "福井県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-041",
+   "name": "富士山北口散策",
+   "prefecture": "山梨県",
+   "address": "山梨県富士吉田市",
+   "lat": 35.360556,
+   "lng": 138.7275,
+   "description": "位於山梨縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-042",
+   "name": "オオムラサキ自然観察歩道",
+   "prefecture": "山梨県",
+   "address": "山梨県長坂町",
+   "lat": 35.82625,
+   "lng": 138.36642,
+   "description": "位於山梨縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-043",
+   "name": "信玄棒道コース",
+   "prefecture": "山梨県",
+   "address": "山梨県小淵沢町",
+   "lat": 35.86244,
+   "lng": 138.31894,
+   "description": "位於山梨縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-044",
+   "name": "塩田平",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.347222,
+   "lng": 138.177222,
+   "description": "位於長野縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%94%B0%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shioda Plain",
+     "description": "A walking area in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的散步路线。"
+    },
+    "ja": {
+     "description": "長野県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-045",
+   "name": "日本の原風景の旅",
+   "prefecture": "長野県",
+   "address": "長野県飯山市",
+   "lat": 36.85164,
+   "lng": 138.36553,
+   "description": "位於長野縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-046",
+   "name": "赤沢自然休養林",
+   "prefecture": "長野県",
+   "address": "長野県上松町",
+   "lat": 35.726722,
+   "lng": 137.624056,
+   "description": "位於長野縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E6%B2%A2%E8%87%AA%E7%84%B6%E4%BC%91%E9%A4%8A%E6%9E%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akasawa Natural Recreational Forest",
+     "description": "A walking area in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的散步路线。"
+    },
+    "ja": {
+     "description": "長野県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-047",
+   "name": "中山道",
+   "prefecture": "長野県",
+   "address": "長野県南木曽町",
+   "lat": 35.60367,
+   "lng": 137.60883,
+   "description": "位於長野縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-048",
+   "name": "白馬小径",
+   "prefecture": "長野県",
+   "address": "長野県白馬村",
+   "lat": 36.69806,
+   "lng": 137.86192,
+   "description": "位於長野縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-049",
+   "name": "町並みと城址",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岩村町",
+   "lat": 35.374187,
+   "lng": 137.439559,
+   "description": "位於岐阜縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-050",
+   "name": "濁河温泉自然探勝路",
+   "prefecture": "岐阜県",
+   "address": "岐阜県小坂町",
+   "lat": 35.92372,
+   "lng": 137.44686,
+   "description": "位於岐阜縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BF%81%E6%B2%B3%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nigorigo Onsen",
+     "description": "A walking area in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的散步路线。"
+    },
+    "ja": {
+     "description": "岐阜県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-051",
+   "name": "箱根旧街道",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.1185,
+   "lng": 138.91856,
+   "description": "位於靜岡縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-052",
+   "name": "踊子歩道",
+   "prefecture": "静岡県",
+   "address": "静岡県河津町、天城湯ヶ島町",
+   "lat": 34.757,
+   "lng": 138.98761,
+   "description": "位於靜岡縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-053",
+   "name": "寸又峡渓谷",
+   "prefecture": "静岡県",
+   "address": "静岡県本川根町",
+   "lat": 35.178792,
+   "lng": 138.105753,
+   "description": "位於靜岡縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%B8%E5%8F%88%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumata-kyō",
+     "description": "A walking area in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的散步路线。"
+    },
+    "ja": {
+     "description": "静岡県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-054",
+   "name": "美濃路",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋、清洲、西枇杷島、新川",
+   "lat": 35.209955,
+   "lng": 136.84037,
+   "description": "位於愛知縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-055",
+   "name": "赤目四十八滝",
+   "prefecture": "三重県",
+   "address": "三重県名張市",
+   "lat": 34.559167,
+   "lng": 136.091667,
+   "description": "位於三重縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akame 48 Waterfalls",
+     "description": "A walking area in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的散步路线。"
+    },
+    "ja": {
+     "description": "三重県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-056",
+   "name": "熊野古道",
+   "prefecture": "三重県",
+   "address": "三重県東紀州地域活性化事業推進協議会",
+   "lat": 34.452464,
+   "lng": 136.721304,
+   "description": "位於三重縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumano Kodō",
+     "description": "A walking area in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的散步路线。"
+    },
+    "ja": {
+     "description": "三重県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-057",
+   "name": "まちなみ",
+   "prefecture": "滋賀県",
+   "address": "滋賀県近江八幡市",
+   "lat": 35.1283,
+   "lng": 136.0981,
+   "description": "位於滋賀縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-058",
+   "name": "醒井湧くわく街道",
+   "prefecture": "滋賀県",
+   "address": "滋賀県米原町",
+   "lat": 35.33098,
+   "lng": 136.348298,
+   "description": "位於滋賀縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-059",
+   "name": "湖の辺の道",
+   "prefecture": "滋賀県",
+   "address": "滋賀県余呉町",
+   "lat": 35.5,
+   "lng": 136.2,
+   "description": "位於滋賀縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-060",
+   "name": "伏見地区",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-061",
+   "name": "倉庫群と舞鶴湾",
+   "prefecture": "京都府",
+   "address": "京都府舞鶴市",
+   "lat": 35.47475,
+   "lng": 135.38597,
+   "description": "位於京都府的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-062",
+   "name": "竹林かぐや姫の里",
+   "prefecture": "京都府",
+   "address": "京都府向日市",
+   "lat": 34.94872,
+   "lng": 135.69828,
+   "description": "位於京都府的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-063",
+   "name": "かやぶきと虹の湖",
+   "prefecture": "京都府",
+   "address": "京都府美山町",
+   "lat": 35.314286,
+   "lng": 135.622617,
+   "description": "位於京都府的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%82%84%E3%81%B6%E3%81%8D%E3%81%AE%E9%87%8C%E3%83%BB%E5%8C%97%E6%9D%91",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-064",
+   "name": "上町台地北",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.65,
+   "lng": 135.516667,
+   "description": "位於大阪府的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%BA%E5%8F%B0%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uemachi Plateau",
+     "description": "A walking area in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的散步路线。"
+    },
+    "ja": {
+     "description": "大阪府にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-065",
+   "name": "百舌鳥古墳群エリア",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市",
+   "lat": 34.563889,
+   "lng": 135.4875,
+   "description": "位於大阪府的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mozu Kofun Group",
+     "description": "A walking area in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的散步路线。"
+    },
+    "ja": {
+     "description": "大阪府にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-066",
+   "name": "旧居留地と花の回廊",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.69017,
+   "lng": 135.19544,
+   "description": "位於兵庫縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-067",
+   "name": "但馬の小京都",
+   "prefecture": "兵庫県",
+   "address": "兵庫県出石町",
+   "lat": 35.461033,
+   "lng": 134.877,
+   "description": "位於兵庫縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%9F%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-068",
+   "name": "今井寺内町",
+   "prefecture": "奈良県",
+   "address": "奈良県橿原市",
+   "lat": 34.5094,
+   "lng": 135.7925,
+   "description": "位於奈良縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-069",
+   "name": "大和の古道紀行",
+   "prefecture": "奈良県",
+   "address": "奈良県桜井市",
+   "lat": 34.51872,
+   "lng": 135.84322,
+   "description": "位於奈良縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-070",
+   "name": "曽爾高原",
+   "prefecture": "奈良県",
+   "address": "奈良県曽爾村",
+   "lat": 34.51069,
+   "lng": 136.12469,
+   "description": "位於奈良縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-071",
+   "name": "明日香村一帯",
+   "prefecture": "奈良県",
+   "address": "奈良県明日香村",
+   "lat": 34.471306,
+   "lng": 135.820722,
+   "description": "位於奈良縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-072",
+   "name": "熊野古道",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡野迫川村、十津川村",
+   "lat": 34.16617,
+   "lng": 135.633,
+   "description": "位於奈良縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-073",
+   "name": "熊野古道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.8404,
+   "lng": 135.7736,
+   "description": "位於和歌山縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E6%9C%AC%E5%AE%AE%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-074",
+   "name": "浦富海岸",
+   "prefecture": "鳥取県",
+   "address": "鳥取県岩美町",
+   "lat": 35.5904,
+   "lng": 134.326,
+   "description": "位於鳥取縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AF%8C%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uradome Coast",
+     "description": "A walking area in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的散步路线。"
+    },
+    "ja": {
+     "description": "鳥取県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-075",
+   "name": "大山山麓淀江",
+   "prefecture": "鳥取県",
+   "address": "鳥取県淀江町",
+   "lat": 35.45308,
+   "lng": 133.41939,
+   "description": "位於鳥取縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-076",
+   "name": "智頭往来と智頭宿",
+   "prefecture": "鳥取県",
+   "address": "鳥取県智頭町",
+   "lat": 35.265478,
+   "lng": 134.226245,
+   "description": "位於鳥取縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%99%BA%E9%A0%AD%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chizu-shuku",
+     "description": "A walking area in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的散步路线。"
+    },
+    "ja": {
+     "description": "鳥取県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-077",
+   "name": "散歩道",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.541908,
+   "lng": 131.835397,
+   "description": "位於島根縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-078",
+   "name": "国賀海岸",
+   "prefecture": "島根県",
+   "address": "島根県西ノ島町",
+   "lat": 36.103333,
+   "lng": 132.967778,
+   "description": "位於島根縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%B3%80%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuniga coast",
+     "description": "A walking area in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的散步路线。"
+    },
+    "ja": {
+     "description": "島根県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-079",
+   "name": "風の道",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.58508,
+   "lng": 133.77211,
+   "description": "位於岡山縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-080",
+   "name": "町並み保存地区",
+   "prefecture": "岡山県",
+   "address": "岡山県勝山町",
+   "lat": 35.08761,
+   "lng": 133.69133,
+   "description": "位於岡山縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-081",
+   "name": "呉の港",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.240639,
+   "lng": 132.556389,
+   "description": "位於廣島縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%91%89%E6%B8%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Port of Kure",
+     "description": "A walking area in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的散步路线。"
+    },
+    "ja": {
+     "description": "広島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-082",
+   "name": "萩往還",
+   "prefecture": "山口県",
+   "address": "山口県萩市、旭村",
+   "lat": 34.40811,
+   "lng": 131.39917,
+   "description": "位於山口縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-083",
+   "name": "秋芳洞、秋吉台",
+   "prefecture": "山口県",
+   "address": "山口県秋芳町",
+   "lat": 34.227778,
+   "lng": 131.303889,
+   "description": "位於山口縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%8A%B3%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akiyoshidō",
+     "description": "A walking area in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的散步路线。"
+    },
+    "ja": {
+     "description": "山口県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-084",
+   "name": "眉山",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.066926,
+   "lng": 134.537699,
+   "description": "位於德島縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%89%E5%B1%B1_%28%E5%BE%B3%E5%B3%B6%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Bizan",
+     "description": "A walking area in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的散步路线。"
+    },
+    "ja": {
+     "description": "徳島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-085",
+   "name": "屋島",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.3437,
+   "lng": 134.101,
+   "description": "位於香川縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%B3%B6_%28%E9%AB%98%E6%9D%BE%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yashima",
+     "description": "A walking area in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的散步路线。"
+    },
+    "ja": {
+     "description": "香川県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-086",
+   "name": "塩飽本島",
+   "prefecture": "香川県",
+   "address": "香川県丸亀市",
+   "lat": 34.384,
+   "lng": 133.769,
+   "description": "位於香川縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B3%B6_%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-087",
+   "name": "肱南の町並み",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市",
+   "lat": 33.50628,
+   "lng": 132.54453,
+   "description": "位於愛媛縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-088",
+   "name": "天狗高原",
+   "prefecture": "高知県",
+   "address": "高知県東津野村",
+   "lat": 33.474694,
+   "lng": 132.994556,
+   "description": "位於高知縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8B%97%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tengu Highland",
+     "description": "A walking area in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的散步路线。"
+    },
+    "ja": {
+     "description": "高知県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-089",
+   "name": "門司港レトロ",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.88342,
+   "lng": 130.87519,
+   "description": "位於福岡縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-090",
+   "name": "弥生の里から水の郷",
+   "prefecture": "佐賀県",
+   "address": "佐賀県神埼町",
+   "lat": 33.31072,
+   "lng": 130.37306,
+   "description": "位於佐賀縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-091",
+   "name": "蕨野地区の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県相知町",
+   "lat": 33.35092,
+   "lng": 130.01256,
+   "description": "位於佐賀縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-092",
+   "name": "国民公園都市",
+   "prefecture": "長崎県",
+   "address": "長崎県島原市",
+   "lat": 32.78814,
+   "lng": 130.37025,
+   "description": "位於長崎縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-093",
+   "name": "尾平自然散策路",
+   "prefecture": "大分県",
+   "address": "大分県緒方町",
+   "lat": 32.97028,
+   "lng": 131.47369,
+   "description": "位於大分縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-094",
+   "name": "三之宮峡",
+   "prefecture": "宮崎県",
+   "address": "宮崎県小林市",
+   "lat": 31.99672,
+   "lng": 130.97258,
+   "description": "位於宮崎縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-095",
+   "name": "歴史的町並みと海岸",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日向市",
+   "lat": 32.42289,
+   "lng": 131.62392,
+   "description": "位於宮崎縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-096",
+   "name": "野仏の里と神話",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.71167,
+   "lng": 131.30775,
+   "description": "位於宮崎縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-097",
+   "name": "渓谷トロッコ道",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日之影町",
+   "lat": 32.65953,
+   "lng": 131.38092,
+   "description": "位於宮崎縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-098",
+   "name": "鞍岳遊歩",
+   "prefecture": "熊本県",
+   "address": "熊本県旭志村",
+   "lat": 32.94603,
+   "lng": 130.85542,
+   "description": "位於熊本縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-099",
+   "name": "溶岩渚遊歩道",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県桜島町",
+   "lat": 31.61956,
+   "lng": 130.63442,
+   "description": "位於鹿兒島縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-100",
+   "name": "大川原峡悠久の森",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県財部町",
+   "lat": 31.72611,
+   "lng": 130.99336,
+   "description": "位於鹿兒島縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-101",
+   "name": "バンナ公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県石垣市",
+   "lat": 24.384415,
+   "lng": 124.174737,
+   "description": "位於沖繩縣的散步路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%B3%E3%83%8A%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Banna Park",
+     "description": "A walking area in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的散步路线。"
+    },
+    "ja": {
+     "description": "沖縄県にある遊歩道。"
+    }
+   }
+  },
+  {
+   "id": "yuho-102",
+   "name": "グスクロード",
+   "prefecture": "沖縄県",
+   "address": "沖縄県玉城村",
+   "lat": 26.14442,
+   "lng": 127.76692,
+   "description": "位於沖繩縣的散步路線。",
+   "source_url": "https://j100s.com/yuuho.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的散步路線。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的散步路线。"
+    },
+    "en": {
+     "description": "A walking area in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある遊歩道。"
+    }
+   }
+  }
+ ]
+}

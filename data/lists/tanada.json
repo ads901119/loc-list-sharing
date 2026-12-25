@@ -1,0 +1,3525 @@
+{
+ "id": "tanada",
+ "name": "日本の棚田百選",
+ "description": "農林水產省於1999年選定的優良梯田，分布於117個市町村，共134處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%A3%9A%E7%94%B0%E7%99%BE%E9%81%B8",
+  "https://j100s.com/tanada.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "農林水產省於1999年選定的優良梯田，分布於117個市町村，共134處。"
+  },
+  "zh-Hans": {
+   "description": "农林水产省于1999年选定的优良梯田，分布于117个市町村，共134处。"
+  },
+  "en": {
+   "name": "100 Terraced Rice Fields",
+   "description": "Outstanding terraced fields chosen by the Ministry of Agriculture in 1999: 134 areas in 117 municipalities."
+  },
+  "ja": {
+   "description": "農林水産省が1999年に選定した優れた棚田。117市町村の134地区。",
+   "name": "日本の棚田百選"
+  }
+ },
+ "places": [
+  {
+   "id": "tanada-001",
+   "name": "山吹の棚田",
+   "prefecture": "岩手県",
+   "address": "岩手県大東町",
+   "lat": 39.01772,
+   "lng": 141.39636,
+   "description": "位於岩手縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-002",
+   "name": "沢尻の棚田",
+   "prefecture": "宮城県",
+   "address": "宮城県丸森町",
+   "lat": 37.91144,
+   "lng": 140.76539,
+   "description": "位於宮城縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-003",
+   "name": "西山の棚田",
+   "prefecture": "宮城県",
+   "address": "宮城県栗駒町",
+   "lat": 38.861111,
+   "lng": 140.935,
+   "description": "位於宮城縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B1%B1%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-004",
+   "name": "椹平の棚田",
+   "prefecture": "山形県",
+   "address": "山形県朝日町",
+   "lat": 38.29917,
+   "lng": 140.14589,
+   "description": "位於山形縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-005",
+   "name": "大蕨の棚田",
+   "prefecture": "山形県",
+   "address": "山形県山辺町",
+   "lat": 38.289836,
+   "lng": 140.208286,
+   "description": "位於山形縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-006",
+   "name": "四ヶ村の棚田",
+   "prefecture": "山形県",
+   "address": "山形県大蔵村",
+   "lat": 38.70411,
+   "lng": 140.23036,
+   "description": "位於山形縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-007",
+   "name": "石畑の棚田",
+   "prefecture": "栃木県",
+   "address": "栃木県茂木町",
+   "lat": 36.53211,
+   "lng": 140.18756,
+   "description": "位於栃木縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-008",
+   "name": "国見の棚田",
+   "prefecture": "栃木県",
+   "address": "栃木県烏山町",
+   "lat": 36.65689,
+   "lng": 140.15139,
+   "description": "位於栃木縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-009",
+   "name": "大山千枚田",
+   "prefecture": "千葉県",
+   "address": "千葉県鴨川市",
+   "lat": 35.129722,
+   "lng": 139.974167,
+   "description": "位於千葉縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōyama Senmaida",
+     "description": "A terraced rice field in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的梯田。"
+    },
+    "ja": {
+     "description": "千葉県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-010",
+   "name": "宇坪入の棚田",
+   "prefecture": "長野県",
+   "address": "長野県小諸市",
+   "lat": 36.3275,
+   "lng": 138.4258,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-011",
+   "name": "稲倉の棚田",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.404976,
+   "lng": 138.32012,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E5%80%89%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inakura no Tanada",
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-012",
+   "name": "姫子沢の棚田",
+   "prefecture": "長野県",
+   "address": "長野県東部町",
+   "lat": 36.35956,
+   "lng": 138.33031,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-013",
+   "name": "滝の沢の棚田",
+   "prefecture": "長野県",
+   "address": "長野県東部町",
+   "lat": 36.35956,
+   "lng": 138.33031,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-014",
+   "name": "よこね田んぼ",
+   "prefecture": "長野県",
+   "address": "長野県飯田市",
+   "lat": 35.51481,
+   "lng": 137.82183,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-015",
+   "name": "重太郎の棚田",
+   "prefecture": "長野県",
+   "address": "長野県八坂村",
+   "lat": 36.48908,
+   "lng": 137.90936,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-016",
+   "name": "青鬼の棚田",
+   "prefecture": "長野県",
+   "address": "長野県白馬村",
+   "lat": 36.720156,
+   "lng": 137.895006,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E9%AC%BC_%28%E7%99%BD%E9%A6%AC%E6%9D%91%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-017",
+   "name": "慶師沖の棚田",
+   "prefecture": "長野県",
+   "address": "長野県大岡村",
+   "lat": 36.506444,
+   "lng": 137.988639,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-018",
+   "name": "根越沖の棚田",
+   "prefecture": "長野県",
+   "address": "長野県大岡村",
+   "lat": 36.506444,
+   "lng": 137.988639,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-019",
+   "name": "原田沖の棚田",
+   "prefecture": "長野県",
+   "address": "長野県大岡村",
+   "lat": 36.506444,
+   "lng": 137.988639,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-020",
+   "name": "姨捨の棚田（おばすての棚田）",
+   "prefecture": "長野県",
+   "address": "長野県更埴市",
+   "lat": 36.53386,
+   "lng": 138.11992,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-021",
+   "name": "塩本の棚田",
+   "prefecture": "長野県",
+   "address": "長野県信州新町",
+   "lat": 36.566667,
+   "lng": 138.0,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-022",
+   "name": "栃倉の棚田",
+   "prefecture": "長野県",
+   "address": "長野県中条村",
+   "lat": 36.61222,
+   "lng": 138.03653,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-023",
+   "name": "大西の棚田",
+   "prefecture": "長野県",
+   "address": "長野県中条村",
+   "lat": 36.61222,
+   "lng": 138.03653,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-024",
+   "name": "田沢沖の棚田",
+   "prefecture": "長野県",
+   "address": "長野県中条村",
+   "lat": 36.62105,
+   "lng": 138.032718,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-025",
+   "name": "福島新田の棚田",
+   "prefecture": "長野県",
+   "address": "長野県飯山市",
+   "lat": 36.85164,
+   "lng": 138.36553,
+   "description": "位於長野縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-026",
+   "name": "久留女木の棚田",
+   "prefecture": "静岡県",
+   "address": "静岡県引佐町",
+   "lat": 34.83447,
+   "lng": 137.66967,
+   "description": "位於靜岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-027",
+   "name": "大栗安の棚田",
+   "prefecture": "静岡県",
+   "address": "静岡県天竜市",
+   "lat": 34.946111,
+   "lng": 137.738056,
+   "description": "位於靜岡縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A0%97%E5%AE%89%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-028",
+   "name": "荒原の棚田",
+   "prefecture": "静岡県",
+   "address": "静岡県天城湯ヶ島町",
+   "lat": 34.90164,
+   "lng": 138.92542,
+   "description": "位於靜岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-029",
+   "name": "下ノ段の棚田",
+   "prefecture": "静岡県",
+   "address": "静岡県天城湯ヶ島町",
+   "lat": 34.90164,
+   "lng": 138.92542,
+   "description": "位於靜岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-030",
+   "name": "北山の棚田",
+   "prefecture": "静岡県",
+   "address": "静岡県戸田村",
+   "lat": 34.97247,
+   "lng": 138.77833,
+   "description": "位於靜岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-031",
+   "name": "上船倉の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県安塚町",
+   "lat": 37.12794,
+   "lng": 138.44636,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-032",
+   "name": "狐塚の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県松之山町",
+   "lat": 37.08753,
+   "lng": 138.60728,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-033",
+   "name": "蓮野の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県大島村",
+   "lat": 37.133813,
+   "lng": 138.518902,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-034",
+   "name": "花坂の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県高柳町",
+   "lat": 37.22406,
+   "lng": 138.63883,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-035",
+   "name": "梨ノ木田の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県高柳町",
+   "lat": 37.226111,
+   "lng": 138.605556,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A2%A8%E3%83%8E%E6%9C%A8%E7%94%B0%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-036",
+   "name": "大開の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県高柳町",
+   "lat": 37.22406,
+   "lng": 138.63883,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-037",
+   "name": "北五百川の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県下田村",
+   "lat": 37.544444,
+   "lng": 139.129444,
+   "description": "位於新潟縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%BA%94%E7%99%BE%E5%B7%9D%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitaimogawa no Tanada",
+     "description": "A terraced rice field in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的梯田。"
+    },
+    "ja": {
+     "description": "新潟県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-038",
+   "name": "長坂の棚田",
+   "prefecture": "富山県",
+   "address": "富山県氷見市",
+   "lat": 36.946793,
+   "lng": 136.989963,
+   "description": "位於富山縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-039",
+   "name": "三乗の棚田",
+   "prefecture": "富山県",
+   "address": "富山県八尾町",
+   "lat": 36.58547,
+   "lng": 137.14003,
+   "description": "位於富山縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-040",
+   "name": "奥山田の棚田",
+   "prefecture": "石川県",
+   "address": "石川県津幡町",
+   "lat": 36.66917,
+   "lng": 136.72878,
+   "description": "位於石川縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-041",
+   "name": "大笹波水田",
+   "prefecture": "石川県",
+   "address": "石川県富来町",
+   "lat": 37.049469,
+   "lng": 136.784419,
+   "description": "位於石川縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-042",
+   "name": "白米の千枚田",
+   "prefecture": "石川県",
+   "address": "石川県輪島市",
+   "lat": 37.425444,
+   "lng": 136.999778,
+   "description": "位於石川縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%B1%B3%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroyone Senmaida",
+     "description": "A terraced rice field in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的梯田。"
+    },
+    "ja": {
+     "description": "石川県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-043",
+   "name": "梨子ヶ平地区千枚田",
+   "prefecture": "福井県",
+   "address": "福井県越前町",
+   "lat": 35.99213,
+   "lng": 135.967457,
+   "description": "位於福井縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-044",
+   "name": "日引の棚田",
+   "prefecture": "福井県",
+   "address": "福井県高浜町",
+   "lat": 35.541956,
+   "lng": 135.470935,
+   "description": "位於福井縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%BC%95%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hibiki no Tanada",
+     "description": "A terraced rice field in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的梯田。"
+    },
+    "ja": {
+     "description": "福井県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-045",
+   "name": "正ヶ洞の棚田",
+   "prefecture": "岐阜県",
+   "address": "岐阜県白鳥町",
+   "lat": 35.88186,
+   "lng": 136.85925,
+   "description": "位於岐阜縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-046",
+   "name": "上代田の棚田",
+   "prefecture": "岐阜県",
+   "address": "岐阜県八百津町",
+   "lat": 35.47603,
+   "lng": 137.14156,
+   "description": "位於岐阜縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-047",
+   "name": "坂折の棚田",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.44925,
+   "lng": 137.41283,
+   "description": "位於岐阜縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-048",
+   "name": "田頃家の棚田",
+   "prefecture": "岐阜県",
+   "address": "岐阜県上宝村",
+   "lat": 36.28647,
+   "lng": 137.36344,
+   "description": "位於岐阜縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-049",
+   "name": "ナカイ田の棚田",
+   "prefecture": "岐阜県",
+   "address": "岐阜県久々野町",
+   "lat": 36.04844,
+   "lng": 137.27522,
+   "description": "位於岐阜縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-050",
+   "name": "四谷千枚田",
+   "prefecture": "愛知県",
+   "address": "愛知県鳳来町",
+   "lat": 35.051389,
+   "lng": 137.569444,
+   "description": "位於愛知縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E8%B0%B7%E3%81%AE%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yotsuya no Senmaida",
+     "description": "A terraced rice field in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的梯田。"
+    },
+    "ja": {
+     "description": "愛知県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-051",
+   "name": "長江の棚田",
+   "prefecture": "愛知県",
+   "address": "愛知県設楽町",
+   "lat": 35.112138,
+   "lng": 137.597877,
+   "description": "位於愛知縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-052",
+   "name": "丸山千枚田",
+   "prefecture": "三重県",
+   "address": "三重県紀和町(熊野市)",
+   "lat": 33.875,
+   "lng": 135.955556,
+   "description": "位於三重縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E5%B1%B1%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maruyama Senmaida",
+     "description": "A terraced rice field in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的梯田。"
+    },
+    "ja": {
+     "description": "三重県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-053",
+   "name": "深野のだんだん田",
+   "prefecture": "三重県",
+   "address": "三重県飯南町",
+   "lat": 34.489968,
+   "lng": 136.398461,
+   "description": "位於三重縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-054",
+   "name": "坂本の棚田",
+   "prefecture": "三重県",
+   "address": "三重県亀山市",
+   "lat": 34.85569,
+   "lng": 136.45161,
+   "description": "位於三重縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-055",
+   "name": "畑の棚田",
+   "prefecture": "滋賀県",
+   "address": "滋賀県高島町",
+   "lat": 35.30119,
+   "lng": 136.01275,
+   "description": "位於滋賀縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-056",
+   "name": "毛原の棚田",
+   "prefecture": "京都府",
+   "address": "京都府大江町",
+   "lat": 35.447172,
+   "lng": 135.161988,
+   "description": "位於京都府的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E5%8E%9F%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kehara no Tanada",
+     "description": "A terraced rice field in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的梯田。"
+    },
+    "ja": {
+     "description": "京都府にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-057",
+   "name": "袖志の棚田",
+   "prefecture": "京都府",
+   "address": "京都府丹後町",
+   "lat": 35.7625,
+   "lng": 135.208333,
+   "description": "位於京都府的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%96%E5%BF%97%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sodeshi Rice Terraces",
+     "description": "A terraced rice field in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的梯田。"
+    },
+    "ja": {
+     "description": "京都府にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-058",
+   "name": "下赤阪の棚田",
+   "prefecture": "大阪府",
+   "address": "大阪府千早赤阪村",
+   "lat": 34.46456,
+   "lng": 135.6225,
+   "description": "位於大阪府的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-059",
+   "name": "長谷の棚田",
+   "prefecture": "大阪府",
+   "address": "大阪府能勢町",
+   "lat": 34.967024,
+   "lng": 135.361331,
+   "description": "位於大阪府的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-060",
+   "name": "岩座神の棚田",
+   "prefecture": "兵庫県",
+   "address": "兵庫県加美町",
+   "lat": 35.10256,
+   "lng": 134.90047,
+   "description": "位於兵庫縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-061",
+   "name": "乙大木谷の棚田",
+   "prefecture": "兵庫県",
+   "address": "兵庫県佐用町",
+   "lat": 35.039315,
+   "lng": 134.32926,
+   "description": "位於兵庫縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-062",
+   "name": "うへ山の棚田",
+   "prefecture": "兵庫県",
+   "address": "兵庫県美方町",
+   "lat": 35.441389,
+   "lng": 134.525556,
+   "description": "位於兵庫縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%B8%E5%B1%B1%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueyama Rice Terraces",
+     "description": "A terraced rice field in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的梯田。"
+    },
+    "ja": {
+     "description": "兵庫県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-063",
+   "name": "西ヶ岡の棚田",
+   "prefecture": "兵庫県",
+   "address": "兵庫県村岡町",
+   "lat": 35.47336,
+   "lng": 134.59467,
+   "description": "位於兵庫縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-064",
+   "name": "神奈備の郷の棚田（稲淵棚田）",
+   "prefecture": "奈良県",
+   "address": "奈良県明日香村",
+   "lat": 34.471306,
+   "lng": 135.820722,
+   "description": "位於奈良縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-065",
+   "name": "あらぎ島の棚田",
+   "prefecture": "和歌山県",
+   "address": "和歌山県清水町",
+   "lat": 34.092222,
+   "lng": 135.420833,
+   "description": "位於和歌山縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8E%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-066",
+   "name": "横尾の棚田",
+   "prefecture": "鳥取県",
+   "address": "鳥取県岩美町",
+   "lat": 35.576,
+   "lng": 134.33211,
+   "description": "位於鳥取縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-067",
+   "name": "つく米の棚田（ツクヨネの棚田）",
+   "prefecture": "鳥取県",
+   "address": "鳥取県若桜町",
+   "lat": 35.362029,
+   "lng": 134.48925,
+   "description": "位於鳥取縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-068",
+   "name": "中垣内の棚田",
+   "prefecture": "島根県",
+   "address": "島根県益田市",
+   "lat": 34.67475,
+   "lng": 131.84283,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-069",
+   "name": "山王寺の棚田",
+   "prefecture": "島根県",
+   "address": "島根県大東町",
+   "lat": 35.362328,
+   "lng": 133.008904,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-070",
+   "name": "大原新田の棚田",
+   "prefecture": "島根県",
+   "address": "島根県横田町",
+   "lat": 35.1794,
+   "lng": 133.0931,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-071",
+   "name": "神谷の棚田",
+   "prefecture": "島根県",
+   "address": "島根県羽須美村",
+   "lat": 34.88183,
+   "lng": 132.66894,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-072",
+   "name": "都川の棚田",
+   "prefecture": "島根県",
+   "address": "島根県旭町",
+   "lat": 34.821488,
+   "lng": 132.303807,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-073",
+   "name": "室谷の棚田",
+   "prefecture": "島根県",
+   "address": "島根県三隅町",
+   "lat": 34.818147,
+   "lng": 132.008527,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-074",
+   "name": "大井谷の棚田",
+   "prefecture": "島根県",
+   "address": "島根県柿木村",
+   "lat": 34.44211,
+   "lng": 131.86792,
+   "description": "位於島根縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-075",
+   "name": "北庄の棚田",
+   "prefecture": "岡山県",
+   "address": "岡山県久米南町",
+   "lat": 34.961547,
+   "lng": 133.938753,
+   "description": "位於岡山縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-076",
+   "name": "上籾の棚田",
+   "prefecture": "岡山県",
+   "address": "岡山県久米南町",
+   "lat": 34.939805,
+   "lng": 133.918414,
+   "description": "位於岡山縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-077",
+   "name": "小山の棚田",
+   "prefecture": "岡山県",
+   "address": "岡山県旭町",
+   "lat": 34.983384,
+   "lng": 133.882315,
+   "description": "位於岡山縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-078",
+   "name": "大垪和西棚田",
+   "prefecture": "岡山県",
+   "address": "岡山県中央町",
+   "lat": 34.958152,
+   "lng": 133.875085,
+   "description": "位於岡山縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-079",
+   "name": "井仁の棚田",
+   "prefecture": "広島県",
+   "address": "広島県筒賀村",
+   "lat": 34.561,
+   "lng": 132.282889,
+   "description": "位於廣島縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BB%81%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ini no Tanada",
+     "description": "A terraced rice field in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的梯田。"
+    },
+    "ja": {
+     "description": "広島県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-080",
+   "name": "東後畑の棚田",
+   "prefecture": "山口県",
+   "address": "山口県油谷町",
+   "lat": 34.37328,
+   "lng": 131.05908,
+   "description": "位於山口縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-081",
+   "name": "樫原の棚田",
+   "prefecture": "徳島県",
+   "address": "徳島県上勝町",
+   "lat": 33.886136,
+   "lng": 134.378769,
+   "description": "位於德島縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AB%E5%8E%9F%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashihara no Tanada",
+     "description": "A terraced rice field in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的梯田。"
+    },
+    "ja": {
+     "description": "徳島県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-082",
+   "name": "下影の棚田",
+   "prefecture": "徳島県",
+   "address": "徳島県井川町",
+   "lat": 33.99,
+   "lng": 133.867778,
+   "description": "位於德島縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%BD%B1%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-083",
+   "name": "中山千枚田",
+   "prefecture": "香川県",
+   "address": "香川県池田町",
+   "lat": 34.504167,
+   "lng": 134.239444,
+   "description": "位於香川縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-084",
+   "name": "泉谷の棚田",
+   "prefecture": "愛媛県",
+   "address": "愛媛県五十崎町",
+   "lat": 33.53294,
+   "lng": 132.65806,
+   "description": "位於愛媛縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-085",
+   "name": "堂の坂の棚田",
+   "prefecture": "愛媛県",
+   "address": "愛媛県城川町",
+   "lat": 33.37978,
+   "lng": 132.75058,
+   "description": "位於愛媛縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-086",
+   "name": "奥内の棚田",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松野町",
+   "lat": 33.22711,
+   "lng": 132.71097,
+   "description": "位於愛媛縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-087",
+   "name": "千枚田",
+   "prefecture": "高知県",
+   "address": "高知県檮原町",
+   "lat": 33.39219,
+   "lng": 132.92703,
+   "description": "位於高知縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-088",
+   "name": "広内・上原地区棚田",
+   "prefecture": "福岡県",
+   "address": "福岡県星野村",
+   "lat": 33.25,
+   "lng": 130.766667,
+   "description": "位於福岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-089",
+   "name": "つづら棚田",
+   "prefecture": "福岡県",
+   "address": "福岡県浮羽町",
+   "lat": 33.33272,
+   "lng": 130.79347,
+   "description": "位於福岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-090",
+   "name": "白川の棚田",
+   "prefecture": "福岡県",
+   "address": "福岡県甘木市",
+   "lat": 33.42342,
+   "lng": 130.66558,
+   "description": "位於福岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-091",
+   "name": "竹の棚田",
+   "prefecture": "福岡県",
+   "address": "福岡県宝珠山村",
+   "lat": 33.39731,
+   "lng": 130.86992,
+   "description": "位於福岡縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-092",
+   "name": "蕨野の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県相知町",
+   "lat": 33.293343,
+   "lng": 130.03558,
+   "description": "位於佐賀縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%95%A8%E9%87%8E%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Warabino no Tanada",
+     "description": "A terraced rice field in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的梯田。"
+    },
+    "ja": {
+     "description": "佐賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-093",
+   "name": "大浦の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県肥前町",
+   "lat": 33.4146,
+   "lng": 129.8626,
+   "description": "位於佐賀縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%A6%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-094",
+   "name": "浜野浦の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県玄海町",
+   "lat": 33.4894,
+   "lng": 129.8468,
+   "description": "位於佐賀縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%87%8E%E6%B5%A6%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-095",
+   "name": "岳の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県西有田町",
+   "lat": 33.227411,
+   "lng": 129.819945,
+   "description": "位於佐賀縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B3%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Take no Tanada",
+     "description": "A terraced rice field in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的梯田。"
+    },
+    "ja": {
+     "description": "佐賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-096",
+   "name": "江里山の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城町",
+   "lat": 33.3275,
+   "lng": 130.1924,
+   "description": "位於佐賀縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E9%87%8C%E5%B1%B1%E3%81%AE%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-097",
+   "name": "西の谷の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県富士町",
+   "lat": 33.37389,
+   "lng": 130.20844,
+   "description": "位於佐賀縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-098",
+   "name": "鬼木棚田",
+   "prefecture": "長崎県",
+   "address": "長崎県波佐見町",
+   "lat": 33.13792,
+   "lng": 129.8955,
+   "description": "位於長崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-099",
+   "name": "土谷棚田",
+   "prefecture": "長崎県",
+   "address": "長崎県福島町",
+   "lat": 33.36706,
+   "lng": 129.82003,
+   "description": "位於長崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-100",
+   "name": "日向の棚田",
+   "prefecture": "長崎県",
+   "address": "長崎県川棚町",
+   "lat": 33.07281,
+   "lng": 129.86128,
+   "description": "位於長崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-101",
+   "name": "大中尾棚田",
+   "prefecture": "長崎県",
+   "address": "長崎県外海町",
+   "lat": 32.87767,
+   "lng": 129.68106,
+   "description": "位於長崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-102",
+   "name": "谷水の棚田",
+   "prefecture": "長崎県",
+   "address": "長崎県南有馬町",
+   "lat": 32.63058,
+   "lng": 130.24689,
+   "description": "位於長崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-103",
+   "name": "清水棚田",
+   "prefecture": "長崎県",
+   "address": "長崎県千々石町",
+   "lat": 32.78378,
+   "lng": 130.20211,
+   "description": "位於長崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-104",
+   "name": "扇棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県産山村",
+   "lat": 32.9956,
+   "lng": 131.2167,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-105",
+   "name": "日光の棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県坂本村",
+   "lat": 32.43553,
+   "lng": 130.65733,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-106",
+   "name": "天神木場の棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県東陽村",
+   "lat": 32.54567,
+   "lng": 130.71617,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-107",
+   "name": "美生の棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県東陽村",
+   "lat": 32.54567,
+   "lng": 130.71617,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-108",
+   "name": "大作山の千枚田",
+   "prefecture": "熊本県",
+   "address": "熊本県龍ヶ岳町",
+   "lat": 32.39422,
+   "lng": 130.38956,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-109",
+   "name": "静趣活創棚田・番所",
+   "prefecture": "熊本県",
+   "address": "熊本県菊鹿町",
+   "lat": 33.0281,
+   "lng": 130.7686,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-110",
+   "name": "鬼の口棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県球磨村",
+   "lat": 32.25214,
+   "lng": 130.65092,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-111",
+   "name": "松谷棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県球磨村",
+   "lat": 32.25214,
+   "lng": 130.65092,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-112",
+   "name": "寒川地区棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県水俣市",
+   "lat": 32.21186,
+   "lng": 130.40875,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-113",
+   "name": "峰棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県矢部町",
+   "lat": 32.68567,
+   "lng": 130.98989,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-114",
+   "name": "菅迫田の棚田",
+   "prefecture": "熊本県",
+   "address": "熊本県矢部町",
+   "lat": 32.68567,
+   "lng": 130.98989,
+   "description": "位於熊本縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-115",
+   "name": "由布川奥詰の棚田",
+   "prefecture": "大分県",
+   "address": "大分県挾間町",
+   "lat": 33.19811,
+   "lng": 131.51336,
+   "description": "位於大分縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-116",
+   "name": "内成棚田",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.235417,
+   "lng": 131.478333,
+   "description": "位於大分縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E6%88%90%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-117",
+   "name": "軸丸北の棚田",
+   "prefecture": "大分県",
+   "address": "大分県緒方町",
+   "lat": 32.98283,
+   "lng": 131.44892,
+   "description": "位於大分縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-118",
+   "name": "山浦早水の棚田",
+   "prefecture": "大分県",
+   "address": "大分県玖珠町",
+   "lat": 33.232096,
+   "lng": 131.107721,
+   "description": "位於大分縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-119",
+   "name": "両合棚田",
+   "prefecture": "大分県",
+   "address": "大分県院内町",
+   "lat": 33.363528,
+   "lng": 131.312556,
+   "description": "位於大分縣的梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E5%90%88%E6%A3%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-120",
+   "name": "羽高棚田",
+   "prefecture": "大分県",
+   "address": "大分県山国町",
+   "lat": 33.40225,
+   "lng": 131.04161,
+   "description": "位於大分縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-121",
+   "name": "真幸棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県えびの市",
+   "lat": 32.04536,
+   "lng": 130.81081,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-122",
+   "name": "尾戸の口の棚田（神々の里）",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.71167,
+   "lng": 131.30775,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-123",
+   "name": "栃又の棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.71167,
+   "lng": 131.30775,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-124",
+   "name": "徳別当の棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.71167,
+   "lng": 131.30775,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-125",
+   "name": "石垣の村の棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日之影町",
+   "lat": 32.65953,
+   "lng": 131.38092,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-126",
+   "name": "鳥の巣の棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県五ヶ瀬町",
+   "lat": 32.68289,
+   "lng": 131.19617,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-127",
+   "name": "下の原の棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県五ヶ瀬町",
+   "lat": 32.68289,
+   "lng": 131.19617,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-128",
+   "name": "日蔭の棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県五ヶ瀬町",
+   "lat": 32.68289,
+   "lng": 131.19617,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-129",
+   "name": "坂元棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.60194,
+   "lng": 131.37875,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-130",
+   "name": "向江棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西米良村",
+   "lat": 32.22636,
+   "lng": 131.15444,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-131",
+   "name": "春の平棚田",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西米良村",
+   "lat": 32.22636,
+   "lng": 131.15444,
+   "description": "位於宮崎縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-132",
+   "name": "内之尾の棚田",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県入来町",
+   "lat": 31.80658,
+   "lng": 130.43078,
+   "description": "位於鹿兒島縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-133",
+   "name": "くりの町幸田の棚田",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県栗野町",
+   "lat": 31.95167,
+   "lng": 130.72103,
+   "description": "位於鹿兒島縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある棚田。"
+    }
+   }
+  },
+  {
+   "id": "tanada-134",
+   "name": "佃の棚田",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県頴娃町",
+   "lat": 31.2394,
+   "lng": 130.4922,
+   "description": "位於鹿兒島縣的梯田。",
+   "source_url": "https://j100s.com/tanada.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的梯田。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的梯田。"
+    },
+    "en": {
+     "description": "A terraced rice field in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある棚田。"
+    }
+   }
+  }
+ ]
+}

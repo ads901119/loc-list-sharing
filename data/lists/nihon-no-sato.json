@@ -1,0 +1,2642 @@
+{
+ "id": "nihon-no-sato",
+ "name": "にほんの里100選",
+ "description": "朝日新聞社與森林文化協會於2008年公開徵選，依景觀、生物多樣性與人的生活選出。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%BB%E3%82%93%E3%81%AE%E9%87%8C100%E9%81%B8",
+  "https://j100s.com/nihonnosato.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "朝日新聞社與森林文化協會於2008年公開徵選，依景觀、生物多樣性與人的生活選出。"
+  },
+  "zh-Hans": {
+   "description": "朝日新闻社与森林文化协会于2008年公开征选，依景观、生物多样性与人的生活选出。"
+  },
+  "en": {
+   "name": "100 Villages of Japan",
+   "description": "Villages chosen for scenery, biodiversity and way of life in an Asahi Shimbun anniversary project opened in 2008."
+  },
+  "ja": {
+   "description": "朝日新聞社と森林文化協会の記念事業。景観・生物多様性・人の営みを基準に選ばれた里。",
+   "name": "にほんの里100選"
+  }
+ },
+ "places": [
+  {
+   "id": "nihon-no-sato-001",
+   "name": "浜中町",
+   "prefecture": "北海道",
+   "address": "北海道厚岸郡",
+   "lat": 43.157494,
+   "lng": 145.088922,
+   "description": "位於北海道的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的乡里。"
+    },
+    "en": {
+     "description": "A village in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-002",
+   "name": "黒松内町",
+   "prefecture": "北海道",
+   "address": "北海道寿都郡",
+   "lat": 42.68561,
+   "lng": 140.325674,
+   "description": "位於北海道的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的乡里。"
+    },
+    "en": {
+     "description": "A village in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-003",
+   "name": "福浦",
+   "prefecture": "青森県",
+   "address": "青森県下北郡佐井村",
+   "lat": 41.42967,
+   "lng": 140.85911,
+   "description": "位於青森縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的乡里。"
+    },
+    "en": {
+     "description": "A village in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-004",
+   "name": "新田",
+   "prefecture": "青森県",
+   "address": "青森県三戸郡田子町",
+   "lat": 40.33994,
+   "lng": 141.152,
+   "description": "位於青森縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的乡里。"
+    },
+    "en": {
+     "description": "A village in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-005",
+   "name": "山根六郷",
+   "prefecture": "岩手県",
+   "address": "岩手県久慈市",
+   "lat": 40.19047,
+   "lng": 141.77567,
+   "description": "位於岩手縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的乡里。"
+    },
+    "en": {
+     "description": "A village in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-006",
+   "name": "上附馬牛・大出",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.476521,
+   "lng": 141.523172,
+   "description": "位於岩手縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的乡里。"
+    },
+    "en": {
+     "description": "A village in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-007",
+   "name": "萩荘・厳美の農村部",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.911183,
+   "lng": 141.032561,
+   "description": "位於岩手縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E8%8D%98",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的乡里。"
+    },
+    "en": {
+     "description": "A village in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-008",
+   "name": "蕪栗沼",
+   "prefecture": "宮城県",
+   "address": "宮城県大崎市",
+   "lat": 38.57711,
+   "lng": 140.95558,
+   "description": "位於宮城縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的乡里。"
+    },
+    "en": {
+     "description": "A village in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-009",
+   "name": "江島",
+   "prefecture": "宮城県",
+   "address": "宮城県牡鹿郡女川町",
+   "lat": 38.39859,
+   "lng": 141.59416,
+   "description": "位於宮城縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B3%B6_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Enoshima",
+     "description": "A village in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的乡里。"
+    },
+    "ja": {
+     "description": "宮城県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-010",
+   "name": "八森",
+   "prefecture": "秋田県",
+   "address": "秋田県山本郡八峰町",
+   "lat": 40.396356,
+   "lng": 140.03869,
+   "description": "位於秋田縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的乡里。"
+    },
+    "en": {
+     "description": "A village in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-011",
+   "name": "阿仁根子",
+   "prefecture": "秋田県",
+   "address": "秋田県北秋田市",
+   "lat": 40.22603,
+   "lng": 140.37072,
+   "description": "位於秋田縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的乡里。"
+    },
+    "en": {
+     "description": "A village in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-012",
+   "name": "曲川木の根坂",
+   "prefecture": "山形県",
+   "address": "山形県最上郡鮭川村",
+   "lat": 38.841891,
+   "lng": 140.147018,
+   "description": "位於山形縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的乡里。"
+    },
+    "en": {
+     "description": "A village in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-013",
+   "name": "小玉川",
+   "prefecture": "山形県",
+   "address": "山形県西置賜郡小国町",
+   "lat": 37.967944,
+   "lng": 139.677468,
+   "description": "位於山形縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的乡里。"
+    },
+    "en": {
+     "description": "A village in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-014",
+   "name": "猪苗代湖",
+   "prefecture": "福島県",
+   "address": "福島県耶麻郡猪苗代町",
+   "lat": 37.483333,
+   "lng": 140.1,
+   "description": "位於福島縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E8%8B%97%E4%BB%A3%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Inawashiro",
+     "description": "A village in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的乡里。"
+    },
+    "ja": {
+     "description": "福島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-015",
+   "name": "中川",
+   "prefecture": "福島県",
+   "address": "福島県大沼郡金山町",
+   "lat": 37.488017,
+   "lng": 139.522787,
+   "description": "位於福島縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-016",
+   "name": "持方",
+   "prefecture": "茨城県",
+   "address": "茨城県常陸太田市",
+   "lat": 36.53828,
+   "lng": 140.53092,
+   "description": "位於茨城縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-017",
+   "name": "八郷",
+   "prefecture": "茨城県",
+   "address": "茨城県石岡市",
+   "lat": 36.1908,
+   "lng": 140.2872,
+   "description": "位於茨城縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-018",
+   "name": "茂木町北部地区",
+   "prefecture": "栃木県",
+   "address": "栃木県芳賀郡",
+   "lat": 36.548477,
+   "lng": 140.187034,
+   "description": "位於栃木縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的乡里。"
+    },
+    "en": {
+     "description": "A village in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-019",
+   "name": "西下ケ橋",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.55511,
+   "lng": 139.88256,
+   "description": "位於栃木縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的乡里。"
+    },
+    "en": {
+     "description": "A village in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-020",
+   "name": "粕川町室沢",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.451982,
+   "lng": 139.206536,
+   "description": "位於群馬縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的乡里。"
+    },
+    "en": {
+     "description": "A village in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-021",
+   "name": "秋畑那須",
+   "prefecture": "群馬県",
+   "address": "群馬県甘楽郡甘楽町",
+   "lat": 36.185447,
+   "lng": 138.874489,
+   "description": "位於群馬縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的乡里。"
+    },
+    "en": {
+     "description": "A village in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-022",
+   "name": "風布",
+   "prefecture": "埼玉県",
+   "address": "埼玉県大里郡寄居町",
+   "lat": 36.101259,
+   "lng": 139.149317,
+   "description": "位於埼玉縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的乡里。"
+    },
+    "en": {
+     "description": "A village in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-023",
+   "name": "三富新田",
+   "prefecture": "埼玉県",
+   "address": "埼玉県所沢市・入間郡三芳町",
+   "lat": 35.7994,
+   "lng": 139.4689,
+   "description": "位於埼玉縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的乡里。"
+    },
+    "en": {
+     "description": "A village in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-024",
+   "name": "結縁寺",
+   "prefecture": "千葉県",
+   "address": "千葉県印西市",
+   "lat": 35.790333,
+   "lng": 140.135056,
+   "description": "位於千葉縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E7%B8%81%E5%AF%BA_%28%E5%8D%B0%E8%A5%BF%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ketsuen-ji Temple",
+     "description": "A village in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的乡里。"
+    },
+    "ja": {
+     "description": "千葉県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-025",
+   "name": "平久里下",
+   "prefecture": "千葉県",
+   "address": "千葉県南房総市",
+   "lat": 35.090132,
+   "lng": 139.911508,
+   "description": "位於千葉縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的乡里。"
+    },
+    "en": {
+     "description": "A village in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-026",
+   "name": "小野路",
+   "prefecture": "東京都",
+   "address": "東京都町田市",
+   "lat": 35.5467,
+   "lng": 139.4386,
+   "description": "位於東京都的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的乡里。"
+    },
+    "en": {
+     "description": "A village in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-027",
+   "name": "上山口",
+   "prefecture": "神奈川県",
+   "address": "神奈川県三浦郡葉山町",
+   "lat": 35.267944,
+   "lng": 139.616083,
+   "description": "位於神奈川縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%8F%A3_%28%E8%91%89%E5%B1%B1%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kami-yamaguchi",
+     "description": "A village in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的乡里。"
+    },
+    "ja": {
+     "description": "神奈川県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-028",
+   "name": "藤野町佐野川",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市緑区佐野川",
+   "lat": 35.655872,
+   "lng": 139.140333,
+   "description": "位於神奈川縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E9%87%8E%E5%B7%9D_%28%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-029",
+   "name": "片野尾・月布施・野浦",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.054238,
+   "lng": 138.554478,
+   "description": "位於新潟縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的乡里。"
+    },
+    "en": {
+     "description": "A village in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-030",
+   "name": "松之山・松代",
+   "prefecture": "新潟県",
+   "address": "新潟県十日町市",
+   "lat": 37.082774,
+   "lng": 138.601122,
+   "description": "位於新潟縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的乡里。"
+    },
+    "en": {
+     "description": "A village in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-031",
+   "name": "生地",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.886631,
+   "lng": 137.417947,
+   "description": "位於富山縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的乡里。"
+    },
+    "en": {
+     "description": "A village in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-032",
+   "name": "砺波平野散居村",
+   "prefecture": "富山県",
+   "address": "富山県砺波市・南砺市",
+   "lat": 36.666667,
+   "lng": 136.95,
+   "description": "位於富山縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%BA%E6%B3%A2%E5%B9%B3%E9%87%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的乡里。"
+    },
+    "en": {
+     "description": "A village in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-033",
+   "name": "町野町金蔵",
+   "prefecture": "石川県",
+   "address": "石川県輪島市",
+   "lat": 37.406066,
+   "lng": 137.073984,
+   "description": "位於石川縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-034",
+   "name": "白峰",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.51442,
+   "lng": 136.56558,
+   "description": "位於石川縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-035",
+   "name": "橋立",
+   "prefecture": "石川県",
+   "address": "石川県加賀市",
+   "lat": 36.350768,
+   "lng": 136.310155,
+   "description": "位於石川縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%B3%80%E6%A9%8B%E7%AB%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaga Hashitate",
+     "description": "A village in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的乡里。"
+    },
+    "ja": {
+     "description": "石川県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-036",
+   "name": "白山・坂口",
+   "prefecture": "福井県",
+   "address": "福井県越前市",
+   "lat": 35.9035,
+   "lng": 136.16875,
+   "description": "位於福井縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的乡里。"
+    },
+    "en": {
+     "description": "A village in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-037",
+   "name": "三方五湖",
+   "prefecture": "福井県",
+   "address": "福井県三方上中郡若狭町",
+   "lat": 35.559972,
+   "lng": 135.894833,
+   "description": "位於福井縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E4%B8%89%E6%96%B9%E4%BA%94%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Mikatagoko",
+     "description": "A village in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的乡里。"
+    },
+    "ja": {
+     "description": "福井県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-038",
+   "name": "牧丘・八幡",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.69344,
+   "lng": 138.68689,
+   "description": "位於山梨縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的乡里。"
+    },
+    "en": {
+     "description": "A village in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-039",
+   "name": "増富",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.77647,
+   "lng": 138.42364,
+   "description": "位於山梨縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的乡里。"
+    },
+    "en": {
+     "description": "A village in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-040",
+   "name": "栄村",
+   "prefecture": "長野県",
+   "address": "長野県下水内郡",
+   "lat": 36.643995,
+   "lng": 137.981441,
+   "description": "位於長野縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-041",
+   "name": "小川村",
+   "prefecture": "長野県",
+   "address": "長野県上水内郡",
+   "lat": 36.643995,
+   "lng": 137.981441,
+   "description": "位於長野縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-042",
+   "name": "遠山郷・上村下栗",
+   "prefecture": "長野県",
+   "address": "長野県飯田市",
+   "lat": 35.321333,
+   "lng": 137.930972,
+   "description": "位於長野縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%81%A0%E5%B1%B1%E9%83%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-043",
+   "name": "根羽村",
+   "prefecture": "長野県",
+   "address": "長野県下伊那郡",
+   "lat": 35.253355,
+   "lng": 137.587776,
+   "description": "位於長野縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-044",
+   "name": "神岡町山之村",
+   "prefecture": "岐阜県",
+   "address": "岐阜県飛騨市",
+   "lat": 36.23814,
+   "lng": 137.18622,
+   "description": "位於岐阜縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的乡里。"
+    },
+    "en": {
+     "description": "A village in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-045",
+   "name": "石部",
+   "prefecture": "静岡県",
+   "address": "静岡県賀茂郡松崎町",
+   "lat": 34.723796,
+   "lng": 138.763088,
+   "description": "位於靜岡縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的乡里。"
+    },
+    "en": {
+     "description": "A village in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-046",
+   "name": "川根本町",
+   "prefecture": "静岡県",
+   "address": "静岡県榛原郡",
+   "lat": 35.086945,
+   "lng": 138.120772,
+   "description": "位於靜岡縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的乡里。"
+    },
+    "en": {
+     "description": "A village in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-047",
+   "name": "川売",
+   "prefecture": "愛知県",
+   "address": "愛知県新城市",
+   "lat": 34.89894,
+   "lng": 137.49772,
+   "description": "位於愛知縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的乡里。"
+    },
+    "en": {
+     "description": "A village in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-048",
+   "name": "佐久島",
+   "prefecture": "愛知県",
+   "address": "愛知県西尾市",
+   "lat": 34.729444,
+   "lng": 137.0425,
+   "description": "位於愛知縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakushima",
+     "description": "A village in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的乡里。"
+    },
+    "ja": {
+     "description": "愛知県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-049",
+   "name": "須賀利町",
+   "prefecture": "三重県",
+   "address": "三重県尾鷲市",
+   "lat": 34.097469,
+   "lng": 136.284181,
+   "description": "位於三重縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的乡里。"
+    },
+    "en": {
+     "description": "A village in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-050",
+   "name": "浅里",
+   "prefecture": "三重県",
+   "address": "三重県南牟婁郡紀宝町",
+   "lat": 33.768214,
+   "lng": 135.931014,
+   "description": "位於三重縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的乡里。"
+    },
+    "en": {
+     "description": "A village in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-051",
+   "name": "白王・円山",
+   "prefecture": "滋賀県",
+   "address": "滋賀県近江八幡市",
+   "lat": 35.1283,
+   "lng": 136.0981,
+   "description": "位於滋賀縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的乡里。"
+    },
+    "en": {
+     "description": "A village in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-052",
+   "name": "甲南町杉谷新田",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲賀市",
+   "lat": 34.908198,
+   "lng": 136.12876,
+   "description": "位於滋賀縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的乡里。"
+    },
+    "en": {
+     "description": "A village in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-053",
+   "name": "伊根湾の舟屋群",
+   "prefecture": "京都府",
+   "address": "京都府与謝郡伊根町",
+   "lat": 35.67522,
+   "lng": 135.27269,
+   "description": "位於京都府的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的乡里。"
+    },
+    "en": {
+     "description": "A village in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-054",
+   "name": "上世屋",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.53556,
+   "lng": 135.1955,
+   "description": "位於京都府的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的乡里。"
+    },
+    "en": {
+     "description": "A village in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-055",
+   "name": "越畑・樒原",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的乡里。"
+    },
+    "en": {
+     "description": "A village in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-056",
+   "name": "長谷",
+   "prefecture": "大阪府",
+   "address": "大阪府能勢町",
+   "lat": 34.967024,
+   "lng": 135.361331,
+   "description": "位於大阪府的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的乡里。"
+    },
+    "en": {
+     "description": "A village in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-057",
+   "name": "穂谷",
+   "prefecture": "大阪府",
+   "address": "大阪府枚方市",
+   "lat": 34.793933,
+   "lng": 135.729376,
+   "description": "位於大阪府的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的乡里。"
+    },
+    "en": {
+     "description": "A village in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-058",
+   "name": "円山川流域",
+   "prefecture": "兵庫県",
+   "address": "兵庫県豊岡市",
+   "lat": 35.6557,
+   "lng": 134.8435,
+   "description": "位於兵庫縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的乡里。"
+    },
+    "en": {
+     "description": "A village in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-059",
+   "name": "黒川",
+   "prefecture": "兵庫県",
+   "address": "兵庫県川西市",
+   "lat": 34.928663,
+   "lng": 135.44593,
+   "description": "位於兵庫縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的乡里。"
+    },
+    "en": {
+     "description": "A village in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-060",
+   "name": "深野",
+   "prefecture": "奈良県",
+   "address": "奈良県宇陀市",
+   "lat": 34.52797,
+   "lng": 135.95225,
+   "description": "位於奈良縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-061",
+   "name": "奥明日香",
+   "prefecture": "奈良県",
+   "address": "奈良県高市郡明日香村",
+   "lat": 34.471306,
+   "lng": 135.820722,
+   "description": "位於奈良縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-062",
+   "name": "桑畑果無",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡十津川村",
+   "lat": 33.920231,
+   "lng": 135.760913,
+   "description": "位於奈良縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-063",
+   "name": "天野",
+   "prefecture": "和歌山県",
+   "address": "和歌山県伊都郡かつらぎ町",
+   "lat": 34.29647,
+   "lng": 135.50375,
+   "description": "位於和歌山縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的乡里。"
+    },
+    "en": {
+     "description": "A village in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-064",
+   "name": "口色川",
+   "prefecture": "和歌山県",
+   "address": "和歌山県東牟婁郡那智勝浦町",
+   "lat": 33.695647,
+   "lng": 135.849445,
+   "description": "位於和歌山縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的乡里。"
+    },
+    "en": {
+     "description": "A village in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-065",
+   "name": "別所・国信",
+   "prefecture": "鳥取県",
+   "address": "鳥取県東伯郡湯梨浜町",
+   "lat": 35.440608,
+   "lng": 133.922538,
+   "description": "位於鳥取縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的乡里。"
+    },
+    "en": {
+     "description": "A village in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-066",
+   "name": "西谷新田",
+   "prefecture": "鳥取県",
+   "address": "鳥取県八頭郡智頭町",
+   "lat": 35.216812,
+   "lng": 134.271922,
+   "description": "位於鳥取縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的乡里。"
+    },
+    "en": {
+     "description": "A village in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-067",
+   "name": "西ノ島",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡西ノ島町",
+   "lat": 36.1,
+   "lng": 132.983333,
+   "description": "位於島根縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E3%83%8E%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishinoshima Island",
+     "description": "A village in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的乡里。"
+    },
+    "ja": {
+     "description": "島根県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-068",
+   "name": "斐川町",
+   "prefecture": "島根県",
+   "address": "島根県簸川郡、現・出雲市",
+   "lat": 35.36703,
+   "lng": 132.75467,
+   "description": "位於島根縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的乡里。"
+    },
+    "en": {
+     "description": "A village in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-069",
+   "name": "阿波",
+   "prefecture": "岡山県",
+   "address": "岡山県津山市",
+   "lat": 35.262959,
+   "lng": 134.119141,
+   "description": "位於岡山縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的乡里。"
+    },
+    "en": {
+     "description": "A village in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-070",
+   "name": "真鍋島",
+   "prefecture": "岡山県",
+   "address": "岡山県笠岡市",
+   "lat": 34.354012,
+   "lng": 133.577785,
+   "description": "位於岡山縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%8D%8B%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Manabeshima",
+     "description": "A village in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的乡里。"
+    },
+    "ja": {
+     "description": "岡山県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-071",
+   "name": "因島重井町",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.338084,
+   "lng": 133.151291,
+   "description": "位於廣島縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-072",
+   "name": "八幡湿原",
+   "prefecture": "広島県",
+   "address": "広島県山県郡北広島町",
+   "lat": 34.67456,
+   "lng": 132.53844,
+   "description": "位於廣島縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-073",
+   "name": "祝島",
+   "prefecture": "山口県",
+   "address": "山口県熊毛郡上関町",
+   "lat": 33.784083,
+   "lng": 131.990611,
+   "description": "位於山口縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9D%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwaishima",
+     "description": "A village in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的乡里。"
+    },
+    "ja": {
+     "description": "山口県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-074",
+   "name": "米川東部地区",
+   "prefecture": "山口県",
+   "address": "山口県下松市",
+   "lat": 34.01497,
+   "lng": 131.87033,
+   "description": "位於山口縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的乡里。"
+    },
+    "en": {
+     "description": "A village in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-075",
+   "name": "徳地串",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.190658,
+   "lng": 131.718373,
+   "description": "位於山口縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的乡里。"
+    },
+    "en": {
+     "description": "A village in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-076",
+   "name": "八重地",
+   "prefecture": "徳島県",
+   "address": "徳島県勝浦郡上勝町",
+   "lat": 33.88914,
+   "lng": 134.40208,
+   "description": "位於德島縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-077",
+   "name": "大神高開",
+   "prefecture": "徳島県",
+   "address": "徳島県吉野川市",
+   "lat": 34.06633,
+   "lng": 134.35861,
+   "description": "位於德島縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-078",
+   "name": "中山",
+   "prefecture": "香川県",
+   "address": "香川県小豆郡小豆島町",
+   "lat": 34.479812,
+   "lng": 134.30885,
+   "description": "位於香川縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-079",
+   "name": "上畑野川",
+   "prefecture": "愛媛県",
+   "address": "愛媛県上浮穴郡久万高原町",
+   "lat": 33.70471,
+   "lng": 132.917589,
+   "description": "位於愛媛縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-080",
+   "name": "城川町田穂",
+   "prefecture": "愛媛県",
+   "address": "愛媛県西予市",
+   "lat": 33.367892,
+   "lng": 132.682867,
+   "description": "位於愛媛縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-081",
+   "name": "遊子水荷浦",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.191879,
+   "lng": 132.453354,
+   "description": "位於愛媛縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-082",
+   "name": "里川",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡四万十町",
+   "lat": 33.185783,
+   "lng": 132.94258,
+   "description": "位於高知縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-083",
+   "name": "相名",
+   "prefecture": "高知県",
+   "address": "高知県安芸郡馬路村",
+   "lat": 33.55544,
+   "lng": 134.04828,
+   "description": "位於高知縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-084",
+   "name": "和白干潟",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市東区",
+   "lat": 33.681556,
+   "lng": 130.4235,
+   "description": "位於福岡縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%99%BD%E5%B9%B2%E6%BD%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wajiro Higata",
+     "description": "A village in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的乡里。"
+    },
+    "ja": {
+     "description": "福岡県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-085",
+   "name": "星野村",
+   "prefecture": "福岡県",
+   "address": "福岡県八女市",
+   "lat": 33.249598,
+   "lng": 130.761118,
+   "description": "位於福岡縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的乡里。"
+    },
+    "en": {
+     "description": "A village in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-086",
+   "name": "加部島",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.555556,
+   "lng": 129.883333,
+   "description": "位於佐賀縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E9%83%A8%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kabe Island",
+     "description": "A village in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的乡里。"
+    },
+    "ja": {
+     "description": "佐賀県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-087",
+   "name": "湯崎",
+   "prefecture": "佐賀県",
+   "address": "佐賀県杵島郡白石町",
+   "lat": 33.173409,
+   "lng": 130.103035,
+   "description": "位於佐賀縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的乡里。"
+    },
+    "en": {
+     "description": "A village in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-088",
+   "name": "神代小路",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市",
+   "lat": 32.868792,
+   "lng": 130.267442,
+   "description": "位於長崎縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E4%BB%A3%E5%B0%8F%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōjirokūji",
+     "description": "A village in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的乡里。"
+    },
+    "ja": {
+     "description": "長崎県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-089",
+   "name": "豆酘",
+   "prefecture": "長崎県",
+   "address": "長崎県対馬市",
+   "lat": 34.123214,
+   "lng": 129.18754,
+   "description": "位於長崎縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-090",
+   "name": "崎山",
+   "prefecture": "長崎県",
+   "address": "長崎県五島市",
+   "lat": 32.69556,
+   "lng": 128.84081,
+   "description": "位於長崎縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的乡里。"
+    },
+    "en": {
+     "description": "A village in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-091",
+   "name": "阿蘇のカルデラ",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇市",
+   "lat": 32.95206,
+   "lng": 131.12128,
+   "description": "位於熊本縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-092",
+   "name": "五和町二江",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.539286,
+   "lng": 130.13489,
+   "description": "位於熊本縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-093",
+   "name": "皿山",
+   "prefecture": "大分県",
+   "address": "大分県日田市",
+   "lat": 33.32131,
+   "lng": 130.94114,
+   "description": "位於大分縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的乡里。"
+    },
+    "en": {
+     "description": "A village in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-094",
+   "name": "大越",
+   "prefecture": "大分県",
+   "address": "大分県佐伯市",
+   "lat": 32.9597,
+   "lng": 131.9,
+   "description": "位於大分縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的乡里。"
+    },
+    "en": {
+     "description": "A village in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-095",
+   "name": "北浦町",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.58228,
+   "lng": 131.66489,
+   "description": "位於宮崎縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的乡里。"
+    },
+    "en": {
+     "description": "A village in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-096",
+   "name": "都城市周辺の農村部",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都城市",
+   "lat": 31.7195,
+   "lng": 131.06169,
+   "description": "位於宮崎縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的乡里。"
+    },
+    "en": {
+     "description": "A village in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-097",
+   "name": "笠沙町大当",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県南さつま市",
+   "lat": 31.41664,
+   "lng": 130.32339,
+   "description": "位於鹿兒島縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的乡里。"
+    },
+    "en": {
+     "description": "A village in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-098",
+   "name": "加計呂麻島",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県大島郡瀬戸内町",
+   "lat": 28.124722,
+   "lng": 129.244722,
+   "description": "位於鹿兒島縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakeromajima",
+     "description": "A village in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的乡里。"
+    },
+    "ja": {
+     "description": "鹿児島県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-099",
+   "name": "やんばるの森",
+   "prefecture": "沖縄県",
+   "address": "沖縄県国頭郡国頭村",
+   "lat": 26.74569,
+   "lng": 128.17803,
+   "description": "位於沖繩縣的鄉里。",
+   "source_url": "https://j100s.com/nihonnosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的乡里。"
+    },
+    "en": {
+     "description": "A village in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある里。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-sato-100",
+   "name": "久米島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県島尻郡久米島町",
+   "lat": 26.354444,
+   "lng": 126.770833,
+   "description": "位於沖繩縣的鄉里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kume Island",
+     "description": "A village in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的鄉里。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的乡里。"
+    },
+    "ja": {
+     "description": "沖縄県にある里。"
+    }
+   }
+  }
+ ]
+}

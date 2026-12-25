@@ -1,0 +1,2687 @@
+{
+ "id": "hakusha-seisho",
+ "name": "日本の白砂青松百選",
+ "description": "1987年由日本松之綠守護會選定，兼有美麗沙灘與松林的海岸。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E7%99%BD%E7%A0%82%E9%9D%92%E6%9D%BE100%E9%81%B8",
+  "https://j100s.com/hakusyaseisyo.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "1987年由日本松之綠守護會選定，兼有美麗沙灘與松林的海岸。"
+  },
+  "zh-Hans": {
+   "description": "1987年由日本松之绿守护会选定，兼有美丽沙滩与松林的海岸。"
+  },
+  "en": {
+   "name": "100 White Sand and Green Pine Coasts",
+   "description": "Coasts with both fine beaches and pine groves, chosen in 1987."
+  },
+  "ja": {
+   "description": "日本の松の緑を守る会が1987年に選定した、美しい砂浜と松原のある海岸。",
+   "name": "日本の白砂青松百選"
+  }
+ },
+ "places": [
+  {
+   "id": "hakusha-seisho-001",
+   "name": "襟裳岬",
+   "prefecture": "北海道",
+   "address": "北海道幌泉郡えりも町",
+   "lat": 41.92551,
+   "lng": 143.2483,
+   "description": "位於北海道的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%9F%E8%A3%B3%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Erimo",
+     "description": "A pine-lined beach in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "北海道にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-002",
+   "name": "砂坂海岸",
+   "prefecture": "北海道",
+   "address": "北海道檜山郡江差町",
+   "lat": 41.933139,
+   "lng": 140.138722,
+   "description": "位於北海道的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E5%9D%82%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-003",
+   "name": "屏風山保安林",
+   "prefecture": "青森県",
+   "address": "青森県西津軽郡木造町、車力村（つがる市）",
+   "lat": 40.80883,
+   "lng": 140.38019,
+   "description": "位於青森縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-004",
+   "name": "淋代海岸",
+   "prefecture": "青森県",
+   "address": "青森県三沢市",
+   "lat": 40.745556,
+   "lng": 141.415861,
+   "description": "位於青森縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%8B%E4%BB%A3%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sabishiro Beach",
+     "description": "A pine-lined beach in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "青森県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-005",
+   "name": "種差海岸",
+   "prefecture": "青森県",
+   "address": "青森県八戸市",
+   "lat": 40.5173,
+   "lng": 141.602,
+   "description": "位於青森縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%B7%AE%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanesashi Coast",
+     "description": "A pine-lined beach in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "青森県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-006",
+   "name": "野牛浜",
+   "prefecture": "青森県",
+   "address": "青森県下北郡東通村",
+   "lat": 41.343176,
+   "lng": 141.336742,
+   "description": "位於青森縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-007",
+   "name": "浄土ヶ浜",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.648889,
+   "lng": 141.981667,
+   "description": "位於岩手縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%84%E5%9C%9F%E3%83%B6%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jōdogahama",
+     "description": "A pine-lined beach in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "岩手県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-008",
+   "name": "根浜海岸",
+   "prefecture": "岩手県",
+   "address": "岩手県釜石市",
+   "lat": 39.27581,
+   "lng": 141.88569,
+   "description": "位於岩手縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-009",
+   "name": "碁石海岸",
+   "prefecture": "岩手県",
+   "address": "岩手県大船渡市",
+   "lat": 38.98741,
+   "lng": 141.74089,
+   "description": "位於岩手縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%81%E7%9F%B3%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goishi Coast",
+     "description": "A pine-lined beach in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "岩手県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-010",
+   "name": "高田松原",
+   "prefecture": "岩手県",
+   "address": "岩手県陸前高田市",
+   "lat": 39.00714,
+   "lng": 141.62692,
+   "description": "位於岩手縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%AB%98%E7%94%B0%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Takatamatsubara",
+     "description": "A pine-lined beach in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "岩手県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-011",
+   "name": "御伊勢浜",
+   "prefecture": "宮城県",
+   "address": "宮城県気仙沼市",
+   "lat": 38.90806,
+   "lng": 141.56994,
+   "description": "位於宮城縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-012",
+   "name": "神割崎",
+   "prefecture": "宮城県",
+   "address": "宮城県本吉郡志津川町（南三陸町）",
+   "lat": 38.630278,
+   "lng": 141.528611,
+   "description": "位於宮城縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%89%B2%E5%B4%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamiwarizaki",
+     "description": "A pine-lined beach in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "宮城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-013",
+   "name": "小泉海岸",
+   "prefecture": "宮城県",
+   "address": "宮城県本吉郡本吉町",
+   "lat": 38.79428,
+   "lng": 141.50514,
+   "description": "位於宮城縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-014",
+   "name": "松島",
+   "prefecture": "宮城県",
+   "address": "宮城県塩釜市（塩竈市）、桃生郡鳴瀬町、宮城郡松島町、利府町、七ヶ浜町",
+   "lat": 38.355556,
+   "lng": 141.076389,
+   "description": "位於宮城縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsushima",
+     "description": "A pine-lined beach in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "宮城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-015",
+   "name": "能代海岸砂防林",
+   "prefecture": "秋田県",
+   "address": "秋田県能代市",
+   "lat": 40.21178,
+   "lng": 140.02708,
+   "description": "位於秋田縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-016",
+   "name": "西目海岸",
+   "prefecture": "秋田県",
+   "address": "秋田県由利郡西目町（由利本荘市）",
+   "lat": 39.304667,
+   "lng": 140.024393,
+   "description": "位於秋田縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-017",
+   "name": "庄内海岸砂防林",
+   "prefecture": "山形県",
+   "address": "山形県酒田市、鶴岡市、飽海郡遊佐町",
+   "lat": 38.91486,
+   "lng": 139.83672,
+   "description": "位於山形縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-018",
+   "name": "松川浦",
+   "prefecture": "福島県",
+   "address": "福島県相馬市",
+   "lat": 37.8,
+   "lng": 140.977778,
+   "description": "位於福島縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B7%9D%E6%B5%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsukawa Lagoon",
+     "description": "A pine-lined beach in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "福島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-019",
+   "name": "新舞子浜",
+   "prefecture": "福島県",
+   "address": "福島県いわき市",
+   "lat": 37.0505,
+   "lng": 140.88772,
+   "description": "位於福島縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-020",
+   "name": "天神浜",
+   "prefecture": "福島県",
+   "address": "福島県耶麻郡猪苗代町",
+   "lat": 37.5177,
+   "lng": 140.115,
+   "description": "位於福島縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenjin Beach",
+     "description": "A pine-lined beach in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "福島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-021",
+   "name": "五浦海岸",
+   "prefecture": "茨城県",
+   "address": "茨城県北茨城市",
+   "lat": 36.80189,
+   "lng": 140.75103,
+   "description": "位於茨城縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-022",
+   "name": "鵜の岬海岸",
+   "prefecture": "茨城県",
+   "address": "茨城県多賀郡十王町（日立市）",
+   "lat": 36.67817,
+   "lng": 140.68344,
+   "description": "位於茨城縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-023",
+   "name": "村松海岸",
+   "prefecture": "茨城県",
+   "address": "茨城県那珂郡東海村",
+   "lat": 36.450245,
+   "lng": 140.587747,
+   "description": "位於茨城縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-024",
+   "name": "大洗海岸",
+   "prefecture": "茨城県",
+   "address": "茨城県東茨城郡大洗町",
+   "lat": 36.315886,
+   "lng": 140.589766,
+   "description": "位於茨城縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%97%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōarai Coast",
+     "description": "A pine-lined beach in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "茨城県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-025",
+   "name": "富津岬",
+   "prefecture": "千葉県",
+   "address": "千葉県富津市",
+   "lat": 35.312744,
+   "lng": 139.786606,
+   "description": "位於千葉縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E6%B4%A5%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Futtsu",
+     "description": "A pine-lined beach in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "千葉県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-026",
+   "name": "平砂浦海岸",
+   "prefecture": "千葉県",
+   "address": "千葉県館山市",
+   "lat": 34.943056,
+   "lng": 139.813056,
+   "description": "位於千葉縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%A0%82%E6%B5%A6%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heisaura",
+     "description": "A pine-lined beach in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "千葉県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-027",
+   "name": "東条海岸",
+   "prefecture": "千葉県",
+   "address": "千葉県鴨川市",
+   "lat": 35.11406,
+   "lng": 140.09892,
+   "description": "位於千葉縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-028",
+   "name": "九十九里海岸",
+   "prefecture": "千葉県",
+   "address": "千葉県旭市、八日市場市など",
+   "lat": 35.529,
+   "lng": 140.452,
+   "description": "位於千葉縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%8D%81%E4%B9%9D%E9%87%8C%E6%B5%9C",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-029",
+   "name": "磯の松原",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市美浜区",
+   "lat": 35.618056,
+   "lng": 140.064722,
+   "description": "位於千葉縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E6%AF%9B%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-030",
+   "name": "松山海岸",
+   "prefecture": "東京都",
+   "address": "東京都大島町",
+   "lat": 34.75014,
+   "lng": 139.3555,
+   "description": "位於東京都的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-031",
+   "name": "式根松島",
+   "prefecture": "東京都",
+   "address": "東京都式根島新島村",
+   "lat": 34.326111,
+   "lng": 139.21,
+   "description": "位於東京都的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%8F%E6%A0%B9%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-032",
+   "name": "湘南海岸",
+   "prefecture": "神奈川県",
+   "address": "神奈川県藤沢市、茅ヶ崎市、平塚市、中郡大磯町",
+   "lat": 35.33878,
+   "lng": 139.49089,
+   "description": "位於神奈川縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-033",
+   "name": "真鶴半島",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄下郡真鶴町",
+   "lat": 35.146,
+   "lng": 139.148194,
+   "description": "位於神奈川縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%B6%B4%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Manazuru Peninsula",
+     "description": "A pine-lined beach in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "神奈川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-034",
+   "name": "護国神社周辺の海岸",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.922044,
+   "lng": 139.029075,
+   "description": "位於新潟縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%B8%A3%E8%AD%B7%E5%9C%8B%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-035",
+   "name": "お幕場",
+   "prefecture": "新潟県",
+   "address": "新潟県岩船郡神林村",
+   "lat": 38.169889,
+   "lng": 139.433083,
+   "description": "位於新潟縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E5%B9%95%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-036",
+   "name": "古志の松原",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.69592,
+   "lng": 137.21369,
+   "description": "位於富山縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-037",
+   "name": "松田江の長浜",
+   "prefecture": "富山県",
+   "address": "富山県氷見市、高岡市",
+   "lat": 36.85592,
+   "lng": 136.973,
+   "description": "位於富山縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-038",
+   "name": "増穂浦海岸",
+   "prefecture": "石川県",
+   "address": "石川県富来町（志賀町）",
+   "lat": 37.14425,
+   "lng": 136.72544,
+   "description": "位於石川縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-039",
+   "name": "千里浜・安部屋海岸",
+   "prefecture": "石川県",
+   "address": "石川県羽咋市、羽咋郡押水町、志雄町、志賀町",
+   "lat": 36.888972,
+   "lng": 136.764389,
+   "description": "位於石川縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%87%8C%E6%B5%9C%E3%81%AA%E3%81%8E%E3%81%95%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A6%E3%82%A7%E3%82%A4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-040",
+   "name": "安宅海岸",
+   "prefecture": "石川県",
+   "address": "石川県小松市",
+   "lat": 36.40833,
+   "lng": 136.44553,
+   "description": "位於石川縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-041",
+   "name": "加賀海岸",
+   "prefecture": "石川県",
+   "address": "石川県加賀市",
+   "lat": 36.30278,
+   "lng": 136.31503,
+   "description": "位於石川縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-042",
+   "name": "気比の松原",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.655556,
+   "lng": 136.05,
+   "description": "位於福井縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E6%AF%94%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kehi no Matsubara",
+     "description": "A pine-lined beach in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "福井県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-043",
+   "name": "美浜の根上りの松群",
+   "prefecture": "福井県",
+   "address": "福井県美浜町（美浜市）",
+   "lat": 35.70243,
+   "lng": 135.963415,
+   "description": "位於福井縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%B5%9C%E7%99%BA%E9%9B%BB%E6%89%80",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-044",
+   "name": "弓ヶ浜",
+   "prefecture": "静岡県",
+   "address": "静岡県南伊豆町",
+   "lat": 34.634335,
+   "lng": 138.890538,
+   "description": "位於靜岡縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%93%E3%83%B6%E6%B5%9C_%28%E9%9D%99%E5%B2%A1%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yumigahama Beach",
+     "description": "A pine-lined beach in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "静岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-045",
+   "name": "千本松原",
+   "prefecture": "静岡県",
+   "address": "静岡県沼津市",
+   "lat": 35.09558,
+   "lng": 138.86344,
+   "description": "位於靜岡縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-046",
+   "name": "三保の松原",
+   "prefecture": "静岡県",
+   "address": "静岡県清水市（静岡市清水区）",
+   "lat": 34.995,
+   "lng": 138.522778,
+   "description": "位於靜岡縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miho no Matsubara",
+     "description": "A pine-lined beach in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "静岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-047",
+   "name": "遠州大砂丘",
+   "prefecture": "静岡県",
+   "address": "静岡県湖西市、浜松市、磐田市、磐田郡竜洋町など",
+   "lat": 34.71844,
+   "lng": 137.53161,
+   "description": "位於靜岡縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-048",
+   "name": "恋路ヶ浜",
+   "prefecture": "愛知県",
+   "address": "愛知県渥美郡渥美町（田原市）",
+   "lat": 34.580944,
+   "lng": 137.0215,
+   "description": "位於愛知縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%81%8B%E8%B7%AF%E3%83%B6%E6%B5%9C_%28%E7%94%B0%E5%8E%9F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koiji Beach",
+     "description": "A pine-lined beach in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "愛知県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-049",
+   "name": "伊良湖開拓海岸防災林",
+   "prefecture": "愛知県",
+   "address": "愛知県渥美郡渥美町（田原市）",
+   "lat": 34.581186,
+   "lng": 137.015375,
+   "description": "位於愛知縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E5%B2%AC",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-050",
+   "name": "鼓ヶ浦",
+   "prefecture": "三重県",
+   "address": "三重県鈴鹿市",
+   "lat": 34.824455,
+   "lng": 136.584946,
+   "description": "位於三重縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BC%93%E3%83%B6%E6%B5%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-051",
+   "name": "七里御浜",
+   "prefecture": "三重県",
+   "address": "三重県熊野市、美浜町",
+   "lat": 33.788889,
+   "lng": 136.039,
+   "description": "位於三重縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E9%87%8C%E5%BE%A1%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shichirimi Beach",
+     "description": "A pine-lined beach in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "三重県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-052",
+   "name": "雄松崎",
+   "prefecture": "滋賀県",
+   "address": "滋賀県滋賀郡志賀町（大津市）",
+   "lat": 35.231417,
+   "lng": 135.962111,
+   "description": "位於滋賀縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E8%88%9E%E5%AD%90",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-053",
+   "name": "湖西の松林",
+   "prefecture": "滋賀県",
+   "address": "滋賀県高島郡今津町、マキノ町（高島市）",
+   "lat": 35.40725,
+   "lng": 136.02858,
+   "description": "位於滋賀縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-054",
+   "name": "天橋立",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.569361,
+   "lng": 135.191528,
+   "description": "位於京都府的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%A9%8B%E7%AB%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amanohashidate",
+     "description": "A pine-lined beach in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "京都府にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-055",
+   "name": "浜詰海岸",
+   "prefecture": "京都府",
+   "address": "京都府熊野郡久美浜町（京丹後市）",
+   "lat": 35.66375,
+   "lng": 134.965417,
+   "description": "位於京都府的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E8%A9%B0%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamazume Beach",
+     "description": "A pine-lined beach in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "京都府にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-056",
+   "name": "掛津海岸",
+   "prefecture": "京都府",
+   "address": "京都府竹野郡網野町（京丹後市）",
+   "lat": 35.702542,
+   "lng": 135.056825,
+   "description": "位於京都府的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-057",
+   "name": "二色の浜公園",
+   "prefecture": "大阪府",
+   "address": "大阪府貝塚市",
+   "lat": 34.436417,
+   "lng": 135.335667,
+   "description": "位於大阪府的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%89%B2%E3%81%AE%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishikinohama Park",
+     "description": "A pine-lined beach in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "大阪府にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-058",
+   "name": "須磨海浜公園・須磨浦公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市須磨区",
+   "lat": 34.644167,
+   "lng": 135.128611,
+   "description": "位於兵庫縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-059",
+   "name": "県立高砂海浜公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県高砂市",
+   "lat": 34.734694,
+   "lng": 134.803083,
+   "description": "位於兵庫縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A0%82%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-060",
+   "name": "浜坂県民サンビーチ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県三方郡浜坂町（新温泉町）",
+   "lat": 35.628667,
+   "lng": 134.447694,
+   "description": "位於兵庫縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E5%9D%82%E7%9C%8C%E6%B0%91%E3%82%B5%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamasaka Kenmin Sun　Beach",
+     "description": "A pine-lined beach in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "兵庫県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-061",
+   "name": "慶野松原",
+   "prefecture": "兵庫県",
+   "address": "兵庫県三原郡西淡町（南あわじ市）",
+   "lat": 34.343611,
+   "lng": 134.738333,
+   "description": "位於兵庫縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%87%8E%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Keino-matsubara",
+     "description": "A pine-lined beach in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "兵庫県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-062",
+   "name": "大浜公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県洲本市",
+   "lat": 34.341944,
+   "lng": 134.902583,
+   "description": "位於兵庫縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%9C%E6%B5%B7%E5%B2%B8_%28%E6%B4%B2%E6%9C%AC%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-063",
+   "name": "吹上の浜",
+   "prefecture": "兵庫県",
+   "address": "兵庫県三原郡南淡町（南あわじ市）",
+   "lat": 34.25803,
+   "lng": 134.72178,
+   "description": "位於兵庫縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-064",
+   "name": "煙樹海岸",
+   "prefecture": "和歌山県",
+   "address": "和歌山県日高郡美浜町",
+   "lat": 33.89372,
+   "lng": 135.13328,
+   "description": "位於和歌山縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-065",
+   "name": "七里御浜",
+   "prefecture": "和歌山県",
+   "address": "和歌山県新宮市",
+   "lat": 33.72417,
+   "lng": 135.99256,
+   "description": "位於和歌山縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-066",
+   "name": "浦富海岸",
+   "prefecture": "鳥取県",
+   "address": "鳥取県岩美郡岩美町",
+   "lat": 35.5904,
+   "lng": 134.326,
+   "description": "位於鳥取縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AF%8C%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uradome Coast",
+     "description": "A pine-lined beach in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "鳥取県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-067",
+   "name": "弓ヶ浜",
+   "prefecture": "鳥取県",
+   "address": "鳥取県米子市夜見町、境港市佐斐神町など",
+   "lat": 35.464619,
+   "lng": 133.296185,
+   "description": "位於鳥取縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-068",
+   "name": "島根半島海中公園",
+   "prefecture": "島根県",
+   "address": "島根県簸川郡大社町（出雲市）",
+   "lat": 35.39067,
+   "lng": 132.68603,
+   "description": "位於島根縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-069",
+   "name": "浜田海岸",
+   "prefecture": "島根県",
+   "address": "島根県浜田市",
+   "lat": 34.89922,
+   "lng": 132.07983,
+   "description": "位於島根縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-070",
+   "name": "屋那の松原",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡都万村（隠岐の島町）",
+   "lat": 36.19722,
+   "lng": 133.23492,
+   "description": "位於島根縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-071",
+   "name": "春日の松群",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡布施村（隠岐の島町）",
+   "lat": 36.20911,
+   "lng": 133.32178,
+   "description": "位於島根縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-072",
+   "name": "渋川海岸",
+   "prefecture": "岡山県",
+   "address": "岡山県玉野市",
+   "lat": 34.453889,
+   "lng": 133.904722,
+   "description": "位於岡山縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shibukawa Beach",
+     "description": "A pine-lined beach in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "岡山県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-073",
+   "name": "桂浜",
+   "prefecture": "広島県",
+   "address": "広島県安芸郡倉橋町（呉市）",
+   "lat": 34.10431,
+   "lng": 132.50481,
+   "description": "位於廣島縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-074",
+   "name": "包ヶ浦海岸",
+   "prefecture": "広島県",
+   "address": "広島県佐伯郡宮島町（廿日市市）",
+   "lat": 34.29907,
+   "lng": 132.32186,
+   "description": "位於廣島縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-075",
+   "name": "室積海岸・虹ヶ浜海岸",
+   "prefecture": "山口県",
+   "address": "山口県光市",
+   "lat": 33.940306,
+   "lng": 131.965972,
+   "description": "位於山口縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E7%A9%8D%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-076",
+   "name": "大里松原",
+   "prefecture": "徳島県",
+   "address": "徳島県海部郡海南町（海陽町）",
+   "lat": 33.610542,
+   "lng": 134.364359,
+   "description": "位於德島縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-077",
+   "name": "白鳥神社の松原",
+   "prefecture": "香川県",
+   "address": "香川県大川郡白鳥町(東かがわ市)",
+   "lat": 34.24615,
+   "lng": 134.363736,
+   "description": "位於香川縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%B3%A5%E7%A5%9E%E7%A4%BE_%28%E6%9D%B1%E3%81%8B%E3%81%8C%E3%82%8F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiratori Shrine",
+     "description": "A pine-lined beach in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "香川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-078",
+   "name": "津田の松原",
+   "prefecture": "香川県",
+   "address": "香川県大川郡津田町(さぬき市)",
+   "lat": 34.285278,
+   "lng": 134.25325,
+   "description": "位於香川縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%B4%A5%E7%94%B0%E3%81%AE%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Tsuda-no-matsubara",
+     "description": "A pine-lined beach in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "香川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-079",
+   "name": "観音寺松原",
+   "prefecture": "香川県",
+   "address": "香川県観音寺市",
+   "lat": 34.1283,
+   "lng": 133.6628,
+   "description": "位於香川縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-080",
+   "name": "志島ヶ原海岸",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.06617,
+   "lng": 132.99778,
+   "description": "位於愛媛縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-081",
+   "name": "琴ヶ浜",
+   "prefecture": "高知県",
+   "address": "高知県安芸郡芸西村",
+   "lat": 33.52689,
+   "lng": 133.80889,
+   "description": "位於高知縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-082",
+   "name": "種崎千松公園",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.503667,
+   "lng": 133.569889,
+   "description": "位於高知縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E5%B4%8E%E5%8D%83%E6%9D%BE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanesakisenshōkōen",
+     "description": "A pine-lined beach in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "高知県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-083",
+   "name": "小室の浜",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡窪川町（四万十町）",
+   "lat": 33.2083,
+   "lng": 133.1356,
+   "description": "位於高知縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-084",
+   "name": "三里松原",
+   "prefecture": "福岡県",
+   "address": "福岡県遠賀郡岡垣町、芦屋町",
+   "lat": 33.85361,
+   "lng": 130.61114,
+   "description": "位於福岡縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-085",
+   "name": "さつき松原",
+   "prefecture": "福岡県",
+   "address": "福岡県宗像郡玄海町(宗像市)",
+   "lat": 33.87717,
+   "lng": 130.532289,
+   "description": "位於福岡縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-086",
+   "name": "海の中道",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市東区",
+   "lat": 33.66667,
+   "lng": 130.36667,
+   "description": "位於福岡縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E3%81%AE%E4%B8%AD%E9%81%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Umi no Nakamichi",
+     "description": "A pine-lined beach in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "福岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-087",
+   "name": "生の松原",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市西区",
+   "lat": 33.5775,
+   "lng": 130.301806,
+   "description": "位於福岡縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E3%81%AE%E6%9D%BE%E5%8E%9F_%28%E7%A6%8F%E5%B2%A1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikinomatsubara",
+     "description": "A pine-lined beach in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "福岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-088",
+   "name": "幣の松原（にぎの松原）",
+   "prefecture": "福岡県",
+   "address": "福岡県糸島郡志摩町",
+   "lat": 33.5835,
+   "lng": 130.18333,
+   "description": "位於福岡縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-089",
+   "name": "虹ノ松原",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市、東松浦郡浜玉町",
+   "lat": 33.444056,
+   "lng": 130.013556,
+   "description": "位於佐賀縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%81%AE%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijinomatsubara",
+     "description": "A pine-lined beach in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "佐賀県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-090",
+   "name": "野田浜",
+   "prefecture": "長崎県",
+   "address": "長崎県南高来郡加津佐町（南島原市）",
+   "lat": 32.63128,
+   "lng": 130.15925,
+   "description": "位於長崎縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-091",
+   "name": "千々石海岸",
+   "prefecture": "長崎県",
+   "address": "長崎県南高来郡千々石町（雲仙市）",
+   "lat": 32.78378,
+   "lng": 130.20211,
+   "description": "位於長崎縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-092",
+   "name": "筒城浜",
+   "prefecture": "長崎県",
+   "address": "長崎県壱岐郡石田町(壱岐市)",
+   "lat": 33.74778,
+   "lng": 129.75394,
+   "description": "位於長崎縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-093",
+   "name": "有明海岸松並木",
+   "prefecture": "熊本県",
+   "address": "熊本県荒尾市",
+   "lat": 32.98672,
+   "lng": 130.43319,
+   "description": "位於熊本縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-094",
+   "name": "天草松島",
+   "prefecture": "熊本県",
+   "address": "熊本県天草郡松島町（上天草市）",
+   "lat": 32.53034,
+   "lng": 130.41538,
+   "description": "位於熊本縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E8%8D%89%E6%9D%BE%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amakusa Matsushima",
+     "description": "A pine-lined beach in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "熊本県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-095",
+   "name": "白鶴ヶ浜",
+   "prefecture": "熊本県",
+   "address": "熊本県天草郡天草町（天草市）",
+   "lat": 32.37458,
+   "lng": 129.99667,
+   "description": "位於熊本縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-096",
+   "name": "奈多海岸",
+   "prefecture": "大分県",
+   "address": "大分県杵築市",
+   "lat": 33.438156,
+   "lng": 131.701133,
+   "description": "位於大分縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-097",
+   "name": "波当津海岸",
+   "prefecture": "大分県",
+   "address": "大分県南海部郡蒲江町（佐伯市）",
+   "lat": 32.79792,
+   "lng": 131.92622,
+   "description": "位於大分縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-098",
+   "name": "伊勢ヶ浜・小倉ヶ浜",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日向市",
+   "lat": 32.41451,
+   "lng": 131.649663,
+   "description": "位於宮崎縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-099",
+   "name": "住吉海岸",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.90772,
+   "lng": 131.42019,
+   "description": "位於宮崎縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-100",
+   "name": "吹上浜",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県加世田市（南さつま市）、日置郡市来町、東市来町、吹上町",
+   "lat": 31.45,
+   "lng": 130.283333,
+   "description": "位於鹿兒島縣的白砂青松海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E4%B8%8A%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukiagehama",
+     "description": "A pine-lined beach in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的白砂青松海岸。"
+    },
+    "ja": {
+     "description": "鹿児島県にある白砂青松の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hakusha-seisho-101",
+   "name": "くにの松原",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県肝属郡高山町（肝付町）、東串良町、曽於郡大崎町",
+   "lat": 31.34436,
+   "lng": 130.94522,
+   "description": "位於鹿兒島縣的白砂青松海岸。",
+   "source_url": "https://j100s.com/hakusyaseisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的白砂青松海岸。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的白砂青松海岸。"
+    },
+    "en": {
+     "description": "A pine-lined beach in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある白砂青松の海岸。"
+    }
+   }
+  }
+ ]
+}

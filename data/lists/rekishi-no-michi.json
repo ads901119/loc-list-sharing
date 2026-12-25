@@ -1,0 +1,2057 @@
+{
+ "id": "rekishi-no-michi",
+ "name": "歴史の道百選",
+ "description": "文化廳選定，具歷史文化淵源的古道與運河。座標為路線上的代表地點。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%AD%B4%E5%8F%B2%E3%81%AE%E9%81%93%E7%99%BE%E9%81%B8",
+  "https://j100s.com/rekishinomichi.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "文化廳選定，具歷史文化淵源的古道與運河。座標為路線上的代表地點。"
+  },
+  "zh-Hans": {
+   "description": "文化厅选定，具历史文化渊源的古道与运河。座标为路线上的代表地点。"
+  },
+  "en": {
+   "name": "100 Historic Roads",
+   "description": "Historic roads and canals chosen by the Agency for Cultural Affairs. Points mark one representative place on each route."
+  },
+  "ja": {
+   "description": "文化庁が選定した、歴史的・文化的に重要な古道や運河。座標は道筋の代表地点。",
+   "name": "歴史の道百選"
+  }
+ },
+ "places": [
+  {
+   "id": "rekishi-no-michi-001",
+   "name": "福山街道",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.789464,
+   "lng": 140.731883,
+   "description": "位於北海道的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93228%E5%8F%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的古道。"
+    },
+    "en": {
+     "description": "A historic road in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-002",
+   "name": "奥州街道―蓑ケ坂・長坂・高山越",
+   "prefecture": "青森県",
+   "address": "青森県三戸町",
+   "lat": 40.380224,
+   "lng": 141.255849,
+   "description": "位於青森縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-003",
+   "name": "羽州街道―矢立峠越",
+   "prefecture": "青森県・秋田県",
+   "address": "秋田県大館市",
+   "lat": 40.4211,
+   "lng": 140.6264,
+   "description": "位於青森縣、秋田縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E7%AB%8B%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣、秋田縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县、秋田县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Aomori and Akita Prefectures."
+    },
+    "ja": {
+     "description": "青森県・秋田県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-004",
+   "name": "鹿角・南部街道―梨ノ木峠越",
+   "prefecture": "秋田県・岩手県",
+   "address": "岩手県八幡平市",
+   "lat": 40.10206,
+   "lng": 141.05231,
+   "description": "位於秋田縣、岩手縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣、岩手縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县、岩手县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Akita and Iwate Prefectures."
+    },
+    "ja": {
+     "description": "秋田県・岩手県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-005",
+   "name": "生保内・雫石街道―国見峠越",
+   "prefecture": "秋田県・岩手県",
+   "address": "岩手県雫石町",
+   "lat": 39.719722,
+   "lng": 140.788333,
+   "description": "位於秋田縣、岩手縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%A6%8B%E5%B3%A0_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%E3%83%BB%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣、岩手縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县、岩手县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Akita and Iwate Prefectures."
+    },
+    "ja": {
+     "description": "秋田県・岩手県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-006",
+   "name": "北国街道―三崎山越",
+   "prefecture": "秋田県",
+   "address": "秋田県にかほ市",
+   "lat": 39.12029,
+   "lng": 139.87131,
+   "description": "位於秋田縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-007",
+   "name": "出羽・仙台街道―中山越・山刀伐峠越",
+   "prefecture": "宮城県・山形県",
+   "address": "山形県最上町",
+   "lat": 38.761212,
+   "lng": 140.512569,
+   "description": "位於宮城縣、山形縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣、山形縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县、山形县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Miyagi and Yamagata Prefectures."
+    },
+    "ja": {
+     "description": "宮城県・山形県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-008",
+   "name": "陸奥上街道",
+   "prefecture": "宮城県",
+   "address": "宮城県大崎市",
+   "lat": 38.65197,
+   "lng": 140.87669,
+   "description": "位於宮城縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-009",
+   "name": "羽州街道―金山峠越",
+   "prefecture": "宮城県・山形県",
+   "address": "山形県上山市",
+   "lat": 38.15317,
+   "lng": 140.281287,
+   "description": "位於宮城縣、山形縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣、山形縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县、山形县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Miyagi and Yamagata Prefectures."
+    },
+    "ja": {
+     "description": "宮城県・山形県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-010",
+   "name": "貞山堀運河",
+   "prefecture": "宮城県",
+   "address": "宮城県岩沼市",
+   "lat": 38.05,
+   "lng": 140.91667,
+   "description": "位於宮城縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-011",
+   "name": "米沢・福島街道―板谷峠越",
+   "prefecture": "山形県・福島県",
+   "address": "山形県米沢市",
+   "lat": 37.809583,
+   "lng": 140.250806,
+   "description": "位於山形縣、福島縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E8%B0%B7%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣、福島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县、福岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamagata and Fukushima Prefectures."
+    },
+    "ja": {
+     "description": "山形県・福島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-012",
+   "name": "万世大路―栗子峠越",
+   "prefecture": "山形県・福島県",
+   "address": "山形県米沢市",
+   "lat": 37.84,
+   "lng": 140.26,
+   "description": "位於山形縣、福島縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣、福島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县、福岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamagata and Fukushima Prefectures."
+    },
+    "ja": {
+     "description": "山形県・福島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-013",
+   "name": "越後・米沢街道―黒沢峠・大里峠・鷹ノ巣峠越",
+   "prefecture": "山形県・新潟県",
+   "address": "山形県小国町",
+   "lat": 38.057893,
+   "lng": 139.749134,
+   "description": "位於山形縣、新潟縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣、新潟縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县、新潟县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamagata and Niigata Prefectures."
+    },
+    "ja": {
+     "description": "山形県・新潟県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-014",
+   "name": "出羽三山登拝道",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.7008,
+   "lng": 139.9825,
+   "description": "位於山形縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%BB%92%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-015",
+   "name": "佐渡路―会津街道・束松峠・滝沢峠越",
+   "prefecture": "福島県",
+   "address": "福島県西会津町",
+   "lat": 37.5775,
+   "lng": 139.725556,
+   "description": "位於福島縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%9F%E6%9D%BE%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-016",
+   "name": "八十里越",
+   "prefecture": "福島県・新潟県",
+   "address": "新潟県魚沼市",
+   "lat": 37.396667,
+   "lng": 139.2075,
+   "description": "位於福島縣、新潟縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%81%E9%87%8C%E8%B6%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣、新潟縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县、新潟县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Fukushima and Niigata Prefectures."
+    },
+    "ja": {
+     "description": "福島県・新潟県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-017",
+   "name": "下野街道",
+   "prefecture": "福島県",
+   "address": "福島県下郷町",
+   "lat": 37.262207,
+   "lng": 139.884792,
+   "description": "位於福島縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-018",
+   "name": "佐渡路―三国街道",
+   "prefecture": "新潟県・群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.766111,
+   "lng": 138.8225,
+   "description": "位於新潟縣、群馬縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣、群馬縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县、群马县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Niigata and Gunma Prefectures."
+    },
+    "ja": {
+     "description": "新潟県・群馬県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-019",
+   "name": "清水越新道",
+   "prefecture": "新潟県・群馬県",
+   "address": "新潟県南魚沼市",
+   "lat": 36.894444,
+   "lng": 138.9475,
+   "description": "位於新潟縣、群馬縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣、群馬縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县、群马县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Niigata and Gunma Prefectures."
+    },
+    "ja": {
+     "description": "新潟県・群馬県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-020",
+   "name": "松之山街道",
+   "prefecture": "新潟県",
+   "address": "新潟県十日町市",
+   "lat": 37.082774,
+   "lng": 138.601122,
+   "description": "位於新潟縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-021",
+   "name": "松本・千国街道",
+   "prefecture": "新潟県・長野県",
+   "address": "長野県小谷村",
+   "lat": 36.760884,
+   "lng": 137.883424,
+   "description": "位於新潟縣、長野縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣、長野縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县、长野县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Niigata and Nagano Prefectures."
+    },
+    "ja": {
+     "description": "新潟県・長野県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-022",
+   "name": "陸前浜街道―十王坂越",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.67817,
+   "lng": 140.68344,
+   "description": "位於茨城縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-023",
+   "name": "日光杉並木街道",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.72,
+   "lng": 139.69,
+   "description": "位於栃木縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%89%E4%B8%A6%E6%9C%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cedar Avenue of Nikkō",
+     "description": "A historic road in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的古道。"
+    },
+    "ja": {
+     "description": "栃木県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-024",
+   "name": "中山道―碓氷峠越",
+   "prefecture": "群馬県・長野県",
+   "address": "群馬県安中市",
+   "lat": 36.34,
+   "lng": 138.65,
+   "description": "位於群馬縣、長野縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%93%E6%B0%B7%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣、長野縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县、长野县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Gunma and Nagano Prefectures."
+    },
+    "ja": {
+     "description": "群馬県・長野県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-025",
+   "name": "下仁田街道",
+   "prefecture": "群馬県",
+   "address": "群馬県下仁田町",
+   "lat": 36.210705,
+   "lng": 138.767375,
+   "description": "位於群馬縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-026",
+   "name": "中山道―信濃路",
+   "prefecture": "長野県",
+   "address": "長野県下諏訪町",
+   "lat": 36.145,
+   "lng": 138.143889,
+   "description": "位於長野縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%B3%A0_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-027",
+   "name": "野麦道",
+   "prefecture": "長野県",
+   "address": "",
+   "lat": 36.051944,
+   "lng": 137.605278,
+   "description": "位於長野縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E9%BA%A6%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-028",
+   "name": "鎌倉街道―上道",
+   "prefecture": "埼玉県",
+   "address": "埼玉県鳩山町",
+   "lat": 36.00842,
+   "lng": 139.32939,
+   "description": "位於埼玉縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-029",
+   "name": "見沼通船堀",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市緑区",
+   "lat": 35.863892,
+   "lng": 139.713814,
+   "description": "位於埼玉縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minuma Tsūsen-bori",
+     "description": "A historic road in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的古道。"
+    },
+    "ja": {
+     "description": "埼玉県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-030",
+   "name": "鎌倉街道―上総道",
+   "prefecture": "千葉県",
+   "address": "千葉県袖ケ浦市",
+   "lat": 35.43,
+   "lng": 139.95442,
+   "description": "位於千葉縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-031",
+   "name": "神奈川往還―鑓水峠越",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.618361,
+   "lng": 139.354694,
+   "description": "位於東京都的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的古道。"
+    },
+    "en": {
+     "description": "A historic road in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-032",
+   "name": "東海道―箱根旧街道・湯坂道・西坂",
+   "prefecture": "神奈川県・静岡県",
+   "address": "神奈川県箱根町",
+   "lat": 35.209083,
+   "lng": 139.062417,
+   "description": "位於神奈川縣、靜岡縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣、靜岡縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县、静冈县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kanagawa and Shizuoka Prefectures."
+    },
+    "ja": {
+     "description": "神奈川県・静岡県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-033",
+   "name": "鎌倉街道―七口切通",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市金沢区",
+   "lat": 35.327094,
+   "lng": 139.591059,
+   "description": "位於神奈川縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-034",
+   "name": "東海道―小夜の中山道・金谷坂・大井川川越遺跡",
+   "prefecture": "静岡県",
+   "address": "静岡県島田市",
+   "lat": 34.831583,
+   "lng": 138.155556,
+   "description": "位於靜岡縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%AE%BF%E5%A4%A7%E4%BA%95%E5%B7%9D%E5%B7%9D%E8%B6%8A%E9%81%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-035",
+   "name": "本坂通",
+   "prefecture": "静岡県・愛知県",
+   "address": "愛知県豊橋市",
+   "lat": 34.757711,
+   "lng": 137.393729,
+   "description": "位於靜岡縣、愛知縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣、愛知縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县、爱知县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Shizuoka and Aichi Prefectures."
+    },
+    "ja": {
+     "description": "静岡県・愛知県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-036",
+   "name": "下田街道―天城越",
+   "prefecture": "静岡県",
+   "address": "静岡県河津町",
+   "lat": 34.830679,
+   "lng": 138.93465,
+   "description": "位於靜岡縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9F%8E%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-037",
+   "name": "北陸道―倶利伽羅峠越",
+   "prefecture": "富山県・石川県",
+   "address": "富山県小矢部市",
+   "lat": 36.66175,
+   "lng": 136.816694,
+   "description": "位於富山縣、石川縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%B6%E5%88%A9%E4%BC%BD%E7%BE%85%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣、石川縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、石川县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Toyama and Ishikawa Prefectures."
+    },
+    "ja": {
+     "description": "富山県・石川県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-038",
+   "name": "臼ケ峰往来",
+   "prefecture": "富山県・石川県",
+   "address": "富山県氷見市",
+   "lat": 36.85488,
+   "lng": 136.964154,
+   "description": "位於富山縣、石川縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣、石川縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、石川县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Toyama and Ishikawa Prefectures."
+    },
+    "ja": {
+     "description": "富山県・石川県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-039",
+   "name": "石動山道",
+   "prefecture": "富山県・石川県",
+   "address": "富山県氷見市",
+   "lat": 36.85488,
+   "lng": 136.964154,
+   "description": "位於富山縣、石川縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣、石川縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县、石川县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Toyama and Ishikawa Prefectures."
+    },
+    "ja": {
+     "description": "富山県・石川県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-040",
+   "name": "白山禅定道―加賀禅定道―越前禅定道―美濃禅定道",
+   "prefecture": "石川県・福井県・岐阜県",
+   "address": "石川県白山市",
+   "lat": 36.155,
+   "lng": 136.771389,
+   "description": "位於石川縣、福井縣、岐阜縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣、福井縣、岐阜縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县、福井县、岐阜县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Ishikawa and Fukui and Gifu Prefectures."
+    },
+    "ja": {
+     "description": "石川県・福井県・岐阜県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-041",
+   "name": "北陸道―木ノ芽峠・湯尾峠越",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.716889,
+   "lng": 136.140583,
+   "description": "位於福井縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E3%83%8E%E8%8A%BD%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-042",
+   "name": "中山道―東美濃",
+   "prefecture": "岐阜県",
+   "address": "岐阜県瑞浪市",
+   "lat": 35.433861,
+   "lng": 137.295083,
+   "description": "位於岐阜縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-043",
+   "name": "富士吉田口登山道",
+   "prefecture": "山梨県",
+   "address": "山梨県富士吉田市",
+   "lat": 35.490722,
+   "lng": 138.805591,
+   "description": "位於山梨縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-044",
+   "name": "鎌倉街道―御坂路",
+   "prefecture": "山梨県",
+   "address": "山梨県富士河口湖町",
+   "lat": 35.556467,
+   "lng": 138.763647,
+   "description": "位於山梨縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9D%82%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-045",
+   "name": "棒道",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.86244,
+   "lng": 138.31894,
+   "description": "位於山梨縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-046",
+   "name": "東海道―鈴鹿峠越",
+   "prefecture": "三重県・滋賀県",
+   "address": "三重県亀山市",
+   "lat": 34.894167,
+   "lng": 136.337222,
+   "description": "位於三重縣、滋賀縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣、滋賀縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、滋贺县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Mie and Shiga Prefectures."
+    },
+    "ja": {
+     "description": "三重県・滋賀県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-047",
+   "name": "伊勢本街道―飼坂峠越",
+   "prefecture": "三重県・奈良県",
+   "address": "三重県津市",
+   "lat": 34.55569,
+   "lng": 136.26369,
+   "description": "位於三重縣、奈良縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣、奈良縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、奈良县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Mie and Nara Prefectures."
+    },
+    "ja": {
+     "description": "三重県・奈良県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-048",
+   "name": "熊野参詣道",
+   "prefecture": "三重県・和歌山県",
+   "address": "三重県伊勢市",
+   "lat": 34.452464,
+   "lng": 136.721304,
+   "description": "位於三重縣、和歌山縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣、和歌山縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县、和歌山县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Mie and Wakayama Prefectures."
+    },
+    "ja": {
+     "description": "三重県・和歌山県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-049",
+   "name": "柳生街道",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685472,
+   "lng": 135.80656,
+   "description": "位於奈良縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-050",
+   "name": "高野山参詣道―町石道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県かつらぎ町",
+   "lat": 34.2553,
+   "lng": 135.5258,
+   "description": "位於和歌山縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-051",
+   "name": "宮津街道―普甲峠越",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.539397,
+   "lng": 135.19652,
+   "description": "位於京都府的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-052",
+   "name": "山陰道―細野峠越",
+   "prefecture": "京都府",
+   "address": "京都府京丹波町",
+   "lat": 35.213061,
+   "lng": 135.387922,
+   "description": "位於京都府的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-053",
+   "name": "竹内街道",
+   "prefecture": "大阪府",
+   "address": "大阪府太子町",
+   "lat": 34.522092,
+   "lng": 135.639621,
+   "description": "位於大阪府的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的古道。"
+    },
+    "en": {
+     "description": "A historic road in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-054",
+   "name": "山陰道―蒲生峠越",
+   "prefecture": "兵庫県・鳥取県",
+   "address": "兵庫県新温泉町",
+   "lat": 35.518556,
+   "lng": 134.413861,
+   "description": "位於兵庫縣、鳥取縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣、鳥取縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县、鸟取县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Hyogo and Tottori Prefectures."
+    },
+    "ja": {
+     "description": "兵庫県・鳥取県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-055",
+   "name": "大山道",
+   "prefecture": "鳥取県・岡山県",
+   "address": "鳥取県大山町",
+   "lat": 35.48168,
+   "lng": 133.501691,
+   "description": "位於鳥取縣、岡山縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣、岡山縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县、冈山县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Tottori and Okayama Prefectures."
+    },
+    "ja": {
+     "description": "鳥取県・岡山県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-056",
+   "name": "智頭往来―志戸坂峠越",
+   "prefecture": "鳥取県・岡山県",
+   "address": "岡山県西粟倉村",
+   "lat": 35.209819,
+   "lng": 134.330017,
+   "description": "位於鳥取縣、岡山縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣、岡山縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县、冈山县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Tottori and Okayama Prefectures."
+    },
+    "ja": {
+     "description": "鳥取県・岡山県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-057",
+   "name": "石見銀山街道",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.144868,
+   "lng": 132.474764,
+   "description": "位於島根縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-058",
+   "name": "広瀬・清水街道",
+   "prefecture": "島根県",
+   "address": "島根県安来市",
+   "lat": 35.36528,
+   "lng": 133.17244,
+   "description": "位於島根縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-059",
+   "name": "山陽道―大山峠越・玖波",
+   "prefecture": "広島県",
+   "address": "広島県広島市安芸区",
+   "lat": 34.436434,
+   "lng": 132.6512,
+   "description": "位於廣島縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-060",
+   "name": "萩往還",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.166415,
+   "lng": 131.473828,
+   "description": "位於山口縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-061",
+   "name": "赤間関街道―中道筋・雲雀峠越",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.416,
+   "lng": 131.401978,
+   "description": "位於山口縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-062",
+   "name": "讃岐街道―大坂峠越",
+   "prefecture": "徳島県・香川県",
+   "address": "徳島県板野町",
+   "lat": 34.19183,
+   "lng": 134.44394,
+   "description": "位於德島縣、香川縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣、香川縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县、香川县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Tokushima and Kagawa Prefectures."
+    },
+    "ja": {
+     "description": "徳島県・香川県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-063",
+   "name": "土佐北街道―笹ケ峰越",
+   "prefecture": "愛媛県・高知県",
+   "address": "愛媛県四国中央市",
+   "lat": 33.882778,
+   "lng": 133.642222,
+   "description": "位於愛媛縣、高知縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E3%83%B6%E5%B3%B0%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣、高知縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县、高知县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Ehime and Kochi Prefectures."
+    },
+    "ja": {
+     "description": "愛媛県・高知県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-064",
+   "name": "檮原街道―韮ケ峠越",
+   "prefecture": "愛媛県・高知県",
+   "address": "愛媛県西予市",
+   "lat": 33.474167,
+   "lng": 132.838333,
+   "description": "位於愛媛縣、高知縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣、高知縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县、高知县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Ehime and Kochi Prefectures."
+    },
+    "ja": {
+     "description": "愛媛県・高知県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-065",
+   "name": "野根山街道",
+   "prefecture": "高知県",
+   "address": "高知県奈半利町",
+   "lat": 33.42695,
+   "lng": 134.060088,
+   "description": "位於高知縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-066",
+   "name": "長崎街道―冷水峠越",
+   "prefecture": "福岡県",
+   "address": "福岡県筑紫野市",
+   "lat": 33.48635,
+   "lng": 130.528352,
+   "description": "位於福岡縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-067",
+   "name": "肥前・筑前街道―脊振坂越",
+   "prefecture": "福岡県・佐賀県",
+   "address": "佐賀県神埼市",
+   "lat": 33.389038,
+   "lng": 130.330861,
+   "description": "位於福岡縣、佐賀縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣、佐賀縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县、佐贺县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Fukuoka and Saga Prefectures."
+    },
+    "ja": {
+     "description": "福岡県・佐賀県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-068",
+   "name": "太閤道―唐津街道",
+   "prefecture": "佐賀県",
+   "address": "佐賀県玄海町",
+   "lat": 33.474964,
+   "lng": 129.868125,
+   "description": "位於佐賀縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-069",
+   "name": "長崎街道―日見峠越・井樋尾峠越",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.751111,
+   "lng": 129.923611,
+   "description": "位於長崎縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E8%A6%8B%E5%B3%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-070",
+   "name": "豊後街道―鶴崎路",
+   "prefecture": "熊本県",
+   "address": "熊本県大津町",
+   "lat": 32.882718,
+   "lng": 130.887339,
+   "description": "位於熊本縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-071",
+   "name": "豊前街道―小倉路",
+   "prefecture": "熊本県",
+   "address": "熊本県山鹿市",
+   "lat": 33.013268,
+   "lng": 130.704342,
+   "description": "位於熊本縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-072",
+   "name": "薩摩・肥後街道",
+   "prefecture": "熊本県・鹿児島県",
+   "address": "鹿児島県さつま町",
+   "lat": 31.96423,
+   "lng": 130.55072,
+   "description": "位於熊本縣、鹿兒島縣的古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣、鹿兒島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县、鹿儿岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kumamoto and Kagoshima Prefectures."
+    },
+    "ja": {
+     "description": "熊本県・鹿児島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-073",
+   "name": "菊池川水運",
+   "prefecture": "熊本県",
+   "address": "熊本県玉名市",
+   "lat": 32.92265,
+   "lng": 130.560281,
+   "description": "位於熊本縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-074",
+   "name": "東目筋・大口筋",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県姶良市",
+   "lat": 31.73828,
+   "lng": 130.6615,
+   "description": "位於鹿兒島縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-075",
+   "name": "日田・中津街道",
+   "prefecture": "大分県",
+   "address": "大分県中津市",
+   "lat": 33.55448,
+   "lng": 131.192718,
+   "description": "位於大分縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-076",
+   "name": "日田・竹田街道",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 33.02072,
+   "lng": 131.29447,
+   "description": "位於大分縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-077",
+   "name": "飫肥街道",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.624384,
+   "lng": 131.357482,
+   "description": "位於宮崎縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある古道。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-no-michi-078",
+   "name": "国頭・中頭方西海道",
+   "prefecture": "沖縄県",
+   "address": "沖縄県浦添市",
+   "lat": 26.248315,
+   "lng": 127.713305,
+   "description": "位於沖繩縣的古道。",
+   "source_url": "https://j100s.com/rekishinomichi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的古道。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的古道。"
+    },
+    "en": {
+     "description": "A historic road in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある古道。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1899 @@
+{
+ "id": "yuhi",
+ "name": "日本の夕陽百選",
+ "description": "由日本列島夕陽與朝日之鄉協會選定的賞夕陽名所，依市町村列出。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%95%E9%99%BD%E7%99%BE%E9%81%B8",
+  "https://j100s.com/yuhi.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由日本列島夕陽與朝日之鄉協會選定的賞夕陽名所，依市町村列出。"
+  },
+  "zh-Hans": {
+   "description": "由日本列岛夕阳与朝日之乡协会选定的赏夕阳名所，依市町村列出。"
+  },
+  "en": {
+   "name": "100 Sunsets of Japan",
+   "description": "Sunset spots chosen by a non-profit for sunset and sunrise towns, listed by municipality."
+  },
+  "ja": {
+   "description": "日本列島夕陽と朝日の郷づくり協会が選定した夕陽の名所。市町村ごとに掲載。",
+   "name": "日本の夕陽百選"
+  }
+ },
+ "places": [
+  {
+   "id": "yuhi-001",
+   "name": "留萌市：黄金岬、千望台",
+   "prefecture": "北海道",
+   "address": "北海道留萌市",
+   "lat": 43.94097,
+   "lng": 141.63703,
+   "description": "位於北海道的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-002",
+   "name": "江差町：かもめ島、馬坂",
+   "prefecture": "北海道",
+   "address": "北海道江差町",
+   "lat": 41.867781,
+   "lng": 140.1143,
+   "description": "位於北海道的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B4%8E%E5%B3%B6_%28%E6%B1%9F%E5%B7%AE%E7%94%BA%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-003",
+   "name": "池田町：ワイン城",
+   "prefecture": "北海道",
+   "address": "北海道池田町",
+   "lat": 42.919167,
+   "lng": 143.457778,
+   "description": "位於北海道的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E7%94%BA%E3%83%96%E3%83%89%E3%82%A6%E3%83%BB%E3%83%96%E3%83%89%E3%82%A6%E9%85%92%E7%A0%94%E7%A9%B6%E6%89%80",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-004",
+   "name": "三沢市：古牧温泉渋沢公園（カッパ沼）",
+   "prefecture": "青森県",
+   "address": "青森県三沢市",
+   "lat": 40.664833,
+   "lng": 141.354556,
+   "description": "位於青森縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%89%A7%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-005",
+   "name": "深浦町：岡崎、千畳敷",
+   "prefecture": "青森県",
+   "address": "青森県深浦町",
+   "lat": 40.76822,
+   "lng": 140.05239,
+   "description": "位於青森縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%95%B3%E6%95%B7_%28%E9%9D%92%E6%A3%AE%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-006",
+   "name": "十和田市：子の口（奥入瀬渓流）",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.525278,
+   "lng": 140.9745,
+   "description": "位於青森縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-007",
+   "name": "男鹿市：男鹿国定公園（入道崎）",
+   "prefecture": "秋田県",
+   "address": "秋田県男鹿市",
+   "lat": 39.9139,
+   "lng": 139.7217,
+   "description": "位於秋田縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E9%B9%BF%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-008",
+   "name": "にかほ市：道の駅象潟（ねむの丘）、象潟海岸",
+   "prefecture": "秋田県",
+   "address": "秋田県にかほ市",
+   "lat": 39.220139,
+   "lng": 139.900194,
+   "description": "位於秋田縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E8%B1%A1%E6%BD%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-009",
+   "name": "酒田市：日和山公園、飛島",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.919139,
+   "lng": 139.828,
+   "description": "位於山形縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%92%8C%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%85%92%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-010",
+   "name": "鶴岡市：湯野浜海岸",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.775076,
+   "lng": 139.756491,
+   "description": "位於山形縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-011",
+   "name": "館山市：鏡ヶ浦（北条海岸）",
+   "prefecture": "千葉県",
+   "address": "千葉県館山市",
+   "lat": 35.009722,
+   "lng": 139.845833,
+   "description": "位於千葉縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%A8%E5%B1%B1%E6%B9%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-012",
+   "name": "旭市：刑部岬",
+   "prefecture": "千葉県",
+   "address": "千葉県旭市",
+   "lat": 35.692436,
+   "lng": 140.737783,
+   "description": "位於千葉縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%91%E9%83%A8%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-013",
+   "name": "横浜市西区：横浜ランドマークタワー（69階展望フロア「スカイガーデン」）",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市西区",
+   "lat": 35.454592,
+   "lng": 139.631472,
+   "description": "位於神奈川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-014",
+   "name": "佐渡市：七浦海岸、尖閣湾",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.091918,
+   "lng": 138.246341,
+   "description": "位於新潟縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-015",
+   "name": "黒部市：黒部海岸",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.87144,
+   "lng": 137.44775,
+   "description": "位於富山縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-016",
+   "name": "珠洲市：禄剛埼、仁江の海岸",
+   "prefecture": "石川県",
+   "address": "石川県珠洲市",
+   "lat": 37.529167,
+   "lng": 137.327917,
+   "description": "位於石川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%84%E5%89%9B%E5%B4%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-017",
+   "name": "坂井市：東尋坊、三国サンセットビーチ",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.237778,
+   "lng": 136.125278,
+   "description": "位於福井縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B0%8B%E5%9D%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-018",
+   "name": "越前町：越前岬",
+   "prefecture": "福井県",
+   "address": "福井県越前町",
+   "lat": 35.98169,
+   "lng": 135.95787,
+   "description": "位於福井縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-019",
+   "name": "高浜町：若狭和田海岸、城山公園",
+   "prefecture": "福井県",
+   "address": "福井県高浜町",
+   "lat": 35.48792,
+   "lng": 135.54622,
+   "description": "位於福井縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-020",
+   "name": "野沢温泉村：見晴台",
+   "prefecture": "長野県",
+   "address": "長野県野沢温泉村",
+   "lat": 36.9228,
+   "lng": 138.4406,
+   "description": "位於長野縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-021",
+   "name": "西伊豆町：大田子浜海岸、堂ヶ島海岸",
+   "prefecture": "静岡県",
+   "address": "静岡県西伊豆町",
+   "lat": 34.78,
+   "lng": 138.76,
+   "description": "位於靜岡縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%82%E3%83%B6%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-022",
+   "name": "御前崎市：夕日と風が見えるん台",
+   "prefecture": "静岡県",
+   "address": "静岡県御前崎市",
+   "lat": 34.63794,
+   "lng": 138.12808,
+   "description": "位於靜岡縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-023",
+   "name": "南知多町（篠島）：万葉の丘",
+   "prefecture": "愛知県",
+   "address": "愛知県南知多町（篠島）",
+   "lat": 34.676389,
+   "lng": 137.003056,
+   "description": "位於愛知縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-024",
+   "name": "志摩市：賢島大橋、西山慕情ヶ丘、磯笛峠展望台、目戸山海岸",
+   "prefecture": "三重県",
+   "address": "三重県志摩市",
+   "lat": 34.310139,
+   "lng": 136.824861,
+   "description": "位於三重縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B3%A2%E5%B3%B6%E6%A9%8B%E3%81%A8%E8%B3%A2%E5%B3%B6%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-025",
+   "name": "長浜市：びわ湖岸道路、豊公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.3775,
+   "lng": 136.261111,
+   "description": "位於滋賀縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%9F%8E_%28%E8%BF%91%E6%B1%9F%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-026",
+   "name": "京丹後市：夕日ヶ浦海岸",
+   "prefecture": "京都府",
+   "address": "京都府京丹後市",
+   "lat": 35.66375,
+   "lng": 134.965417,
+   "description": "位於京都府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E8%A9%B0%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-027",
+   "name": "大阪市北区：梅田スカイビル空中庭園展望台",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.705278,
+   "lng": 135.489722,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%94%B0%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%93%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-028",
+   "name": "大阪市天王寺区：四天王寺",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市天王寺区",
+   "lat": 34.6539,
+   "lng": 135.51645,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%A4%A9%E7%8E%8B%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-029",
+   "name": "大阪市住之江区：大阪府咲洲庁舎（旧：WTCコスモタワー）展望台",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市住之江区",
+   "lat": 34.638333,
+   "lng": 135.415,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%92%B2%E6%B4%B2%E5%BA%81%E8%88%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-030",
+   "name": "大阪市此花区：舞洲スポーツアイランド（新夕陽ヶ丘、シーサイドプロムナード）",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市此花区",
+   "lat": 34.664222,
+   "lng": 135.395139,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E6%B4%B2%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-031",
+   "name": "岸和田市：旧港、岸和田城",
+   "prefecture": "大阪府",
+   "address": "大阪府岸和田市",
+   "lat": 34.458817,
+   "lng": 135.370781,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-032",
+   "name": "泉佐野市：関西国際空港島（展望ホール、エアロプラザ、ホテル日航関西空港）",
+   "prefecture": "大阪府",
+   "address": "大阪府泉佐野市",
+   "lat": 34.434167,
+   "lng": 135.232778,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E8%A5%BF%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-033",
+   "name": "泉南市：サザンビーチ、マーブルビーチ",
+   "prefecture": "大阪府",
+   "address": "大阪府泉南市",
+   "lat": 34.36589,
+   "lng": 135.27344,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-034",
+   "name": "阪南市：ぴちぴちビーチ及びせんなん里海公園人工磯浜",
+   "prefecture": "大阪府",
+   "address": "大阪府阪南市",
+   "lat": 34.341306,
+   "lng": 135.200944,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E4%BD%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-035",
+   "name": "岬町：長松海岸からせんなん里海公園周辺",
+   "prefecture": "大阪府",
+   "address": "大阪府岬町",
+   "lat": 34.33675,
+   "lng": 135.193972,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%93%E3%81%AA%E3%82%93%E9%87%8C%E6%B5%B7%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-036",
+   "name": "豊能町、能勢町：妙見山",
+   "prefecture": "大阪府",
+   "address": "大阪府豊能町、能勢町",
+   "lat": 34.928889,
+   "lng": 135.466389,
+   "description": "位於大阪府的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E8%A6%8B%E5%B1%B1_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%E3%83%BB%E5%85%B5%E5%BA%AB%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-037",
+   "name": "淡路市：室津、富島",
+   "prefecture": "兵庫県",
+   "address": "兵庫県淡路市",
+   "lat": 34.43975,
+   "lng": 134.91494,
+   "description": "位於兵庫縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-038",
+   "name": "南あわじ市：慶野松原",
+   "prefecture": "兵庫県",
+   "address": "兵庫県南あわじ市",
+   "lat": 34.343611,
+   "lng": 134.738333,
+   "description": "位於兵庫縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%87%8E%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-039",
+   "name": "姫路市：姫路市立美術館",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.839722,
+   "lng": 134.696667,
+   "description": "位於兵庫縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-040",
+   "name": "播磨科学公園都市（上郡町、佐用町、たつの市）：播磨高原東小学校、テクノ中央交差点",
+   "prefecture": "兵庫県",
+   "address": "兵庫県播磨科学公園都市（上郡町、佐用町、たつの市）",
+   "lat": 34.938611,
+   "lng": 134.444722,
+   "description": "位於兵庫縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A3%A8%E9%AB%98%E5%8E%9F%E5%BA%83%E5%9F%9F%E4%BA%8B%E5%8B%99%E7%B5%84%E5%90%88%E7%AB%8B%E6%92%AD%E7%A3%A8%E9%AB%98%E5%8E%9F%E6%9D%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-041",
+   "name": "赤穂市：赤穂御崎",
+   "prefecture": "兵庫県",
+   "address": "兵庫県赤穂市",
+   "lat": 34.75,
+   "lng": 134.39,
+   "description": "位於兵庫縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-042",
+   "name": "奈良市：平城宮朱雀門、東大寺二月堂",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.6911,
+   "lng": 135.7956,
+   "description": "位於奈良縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%9F%8E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-043",
+   "name": "和歌山市：和歌浦、雑賀崎",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.190808,
+   "lng": 135.166617,
+   "description": "位於和歌山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E6%B5%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-044",
+   "name": "由良町：白崎海洋公園、戸津井漁港",
+   "prefecture": "和歌山県",
+   "address": "和歌山県由良町",
+   "lat": 33.977083,
+   "lng": 135.072556,
+   "description": "位於和歌山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B4%8E%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-045",
+   "name": "白浜町：円月島（瀬戸）、白良浜",
+   "prefecture": "和歌山県",
+   "address": "和歌山県白浜町",
+   "lat": 33.682917,
+   "lng": 135.343753,
+   "description": "位於和歌山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%AF%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-046",
+   "name": "高野町：大門",
+   "prefecture": "和歌山県",
+   "address": "和歌山県高野町",
+   "lat": 34.217778,
+   "lng": 135.583333,
+   "description": "位於和歌山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-047",
+   "name": "串本町：潮岬",
+   "prefecture": "和歌山県",
+   "address": "和歌山県串本町",
+   "lat": 33.4375,
+   "lng": 135.754444,
+   "description": "位於和歌山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BD%AE%E5%B2%AC",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-048",
+   "name": "鳥取市：鳥取砂丘",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.54,
+   "lng": 134.2275,
+   "description": "位於鳥取縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-049",
+   "name": "松江市：島根県立美術館",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.459639,
+   "lng": 133.052583,
+   "description": "位於島根縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%A0%B9%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-050",
+   "name": "出雲市：道の駅キララ多伎",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.290778,
+   "lng": 132.6325,
+   "description": "位於島根縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E3%82%AD%E3%83%A9%E3%83%A9%E5%A4%9A%E4%BC%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-051",
+   "name": "隠岐郡西ノ島町：国賀海岸",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡西ノ島町",
+   "lat": 36.103333,
+   "lng": 132.967778,
+   "description": "位於島根縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%B3%80%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-052",
+   "name": "倉敷市：鷲羽山",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.435478,
+   "lng": 133.812447,
+   "description": "位於岡山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%BE%BD%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-053",
+   "name": "瀬戸内市：牛窓フェリー乗り場、天神社、大阪城築城残石群展望台",
+   "prefecture": "岡山県",
+   "address": "岡山県瀬戸内市",
+   "lat": 34.696352,
+   "lng": 133.937537,
+   "description": "位於岡山縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-054",
+   "name": "広島市：原爆ドーム",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.395556,
+   "lng": 132.453611,
+   "description": "位於廣島縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-055",
+   "name": "萩市：笠山、菊ヶ浜",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.449611,
+   "lng": 131.401861,
+   "description": "位於山口縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-056",
+   "name": "山陽小野田市：きららビーチ焼野、竜王山公園",
+   "prefecture": "山口県",
+   "address": "山口県山陽小野田市",
+   "lat": 33.956444,
+   "lng": 131.167972,
+   "description": "位於山口縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E7%8E%8B%E5%B1%B1_%28%E5%B1%B1%E5%8F%A3%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-057",
+   "name": "小豆島（土庄町、小豆島町）：夕陽ヶ丘から屋形崎、三都半島",
+   "prefecture": "香川県",
+   "address": "香川県小豆島（土庄町、小豆島町）",
+   "lat": 34.513611,
+   "lng": 134.285556,
+   "description": "位於香川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-058",
+   "name": "高松市：屋島、女木島",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.395278,
+   "lng": 134.048611,
+   "description": "位於香川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E6%9C%A8%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-059",
+   "name": "観音寺市：琴弾公園内の有明浜と展望台",
+   "prefecture": "香川県",
+   "address": "香川県観音寺市",
+   "lat": 34.133558,
+   "lng": 133.642225,
+   "description": "位於香川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E5%BC%BE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-060",
+   "name": "三豊市：仁尾海岸緑地、父母ヶ浜海岸",
+   "prefecture": "香川県",
+   "address": "香川県三豊市",
+   "lat": 34.188333,
+   "lng": 133.649083,
+   "description": "位於香川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%88%B6%E6%AF%8D%E3%83%B6%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-061",
+   "name": "三豊市：紫雲出山山頂展望台、鴨ノ越",
+   "prefecture": "香川県",
+   "address": "香川県三豊市",
+   "lat": 34.243333,
+   "lng": 133.596667,
+   "description": "位於香川縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E9%9B%B2%E5%87%BA%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-062",
+   "name": "伊予市：恋人岬、上灘漁港",
+   "prefecture": "愛媛県",
+   "address": "愛媛県伊予市",
+   "lat": 33.75744,
+   "lng": 132.70367,
+   "description": "位於愛媛縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-063",
+   "name": "宿毛市：咸陽島、サニーサイドパーク",
+   "prefecture": "高知県",
+   "address": "高知県宿毛市",
+   "lat": 32.913611,
+   "lng": 132.683611,
+   "description": "位於高知縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%B8%E9%99%BD%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-064",
+   "name": "糸島市：桜井二見ヶ浦",
+   "prefecture": "福岡県",
+   "address": "福岡県糸島市",
+   "lat": 33.640472,
+   "lng": 130.196639,
+   "description": "位於福岡縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%A6%8B%E3%83%B6%E6%B5%A6_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-065",
+   "name": "平戸市：西海国立公園鯛の鼻、根獅子",
+   "prefecture": "長崎県",
+   "address": "長崎県平戸市",
+   "lat": 33.36806,
+   "lng": 129.55372,
+   "description": "位於長崎縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-066",
+   "name": "佐世保市：石岳展望台",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.18,
+   "lng": 129.715,
+   "description": "位於長崎縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-067",
+   "name": "五島市：大瀬崎、渕ノ元",
+   "prefecture": "長崎県",
+   "address": "長崎県五島市",
+   "lat": 32.612722,
+   "lng": 128.599972,
+   "description": "位於長崎縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%80%AC%E5%9F%BC%E7%81%AF%E5%8F%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-068",
+   "name": "宇土市：御輿来海岸",
+   "prefecture": "熊本県",
+   "address": "熊本県宇土市",
+   "lat": 32.664688,
+   "lng": 130.534561,
+   "description": "位於熊本縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%BC%BF%E6%9D%A5%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-069",
+   "name": "上天草市：高舞登山展望所、天草五橋",
+   "prefecture": "熊本県",
+   "address": "熊本県上天草市",
+   "lat": 32.58742,
+   "lng": 130.43042,
+   "description": "位於熊本縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-070",
+   "name": "天草市：西平椿公園、鬼海ヶ浦展望所",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.45867,
+   "lng": 130.193,
+   "description": "位於熊本縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-071",
+   "name": "天草市：黒石海岸、小森海岸",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.45867,
+   "lng": 130.193,
+   "description": "位於熊本縣的夕陽名所。",
+   "source_url": "https://j100s.com/yuhi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある夕陽の名所。"
+    }
+   }
+  },
+  {
+   "id": "yuhi-072",
+   "name": "豊後高田市：真玉海岸",
+   "prefecture": "大分県",
+   "address": "大分県豊後高田市",
+   "lat": 33.622417,
+   "lng": 131.473056,
+   "description": "位於大分縣的夕陽名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%8E%89%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的夕陽名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的夕阳名所。"
+    },
+    "en": {
+     "description": "A sunset spot in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある夕陽の名所。"
+    }
+   }
+  }
+ ]
+}

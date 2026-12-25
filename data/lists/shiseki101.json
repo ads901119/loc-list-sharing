@@ -1,0 +1,2753 @@
+{
+ "id": "shiseki101",
+ "name": "日本の史跡101選",
+ "description": "出自2011年日本經濟新聞出版社《日本的史跡101選》，由史跡選出委員會選定。",
+ "source_urls": [
+  "https://dinov.sakura.ne.jp/wp/?p=752"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "出自2011年日本經濟新聞出版社《日本的史跡101選》，由史跡選出委員會選定。"
+  },
+  "zh-Hans": {
+   "description": "出自2011年日本经济新闻出版社《日本的史迹101选》，由史迹选出委员会选定。"
+  },
+  "en": {
+   "name": "101 Historic Sites of Japan",
+   "description": "From a 2011 book edited by the Historic Site Selection Committee and published by Nikkei."
+  },
+  "ja": {
+   "description": "史跡選出委員会編『日本の史跡101選』（日本経済新聞出版社、2011年）による。",
+   "name": "日本の史跡101選"
+  }
+ },
+ "places": [
+  {
+   "id": "shiseki101-001",
+   "name": "五稜郭跡",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.7969,
+   "lng": 140.756961,
+   "description": "江戶幕府於幕末在箱館郊外修築的星形要塞，為箱館戰爭的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A8%9C%E9%83%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goryōkaku",
+     "description": "A star-shaped fort built by the shogunate near Hakodate, and the scene of the Battle of Hakodate."
+    },
+    "zh-Hant": {
+     "description": "江戶幕府於幕末在箱館郊外修築的星形要塞，為箱館戰爭的舞台。"
+    },
+    "zh-Hans": {
+     "description": "江户幕府于幕末在箱馆郊外修筑的星形要塞，为箱馆战争的舞台。"
+    },
+    "ja": {
+     "description": "江戸時代末期に幕府が箱館郊外に築いた星形の城郭。箱館戦争の舞台となった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-002",
+   "name": "常呂遺跡",
+   "prefecture": "北海道",
+   "address": "北海道北見市",
+   "lat": 44.117694,
+   "lng": 144.077444,
+   "description": "擦文文化與鄂霍次克文化時期的遺跡，出土品為國家重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E5%91%82%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokoro Site",
+     "description": "Remains of the Satsumon and Okhotsk cultures, with grave goods designated an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "擦文文化與鄂霍次克文化時期的遺跡，出土品為國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "擦文文化与鄂霍次克文化时期的遗迹，出土品为国家重要文化财。"
+    },
+    "ja": {
+     "description": "擦文文化とオホーツク文化の遺跡。河口遺跡の墓坑出土品は国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-003",
+   "name": "上之国勝山館跡",
+   "prefecture": "北海道",
+   "address": "北海道上ノ国町",
+   "lat": 41.800833,
+   "lng": 140.099444,
+   "description": "中世紀北方武士據點的山城遺址。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E5%B1%B1%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsuyama-date",
+     "description": "The site of a medieval hilltop stronghold in southern Hokkaido, a national Historic Site."
+    },
+    "zh-Hant": {
+     "description": "中世紀北方武士據點的山城遺址。"
+    },
+    "zh-Hans": {
+     "description": "中世纪北方武士据点的山城遗址。"
+    },
+    "ja": {
+     "description": "中世の北方に築かれた山城の跡。「上之国館跡」の一つとして国の史跡に指定。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-004",
+   "name": "三内丸山遺跡",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.811667,
+   "lng": 140.695556,
+   "description": "繩文時代前期至中期的大型聚落遺跡，展示當時的定居生活。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sannai-Maruyama Site",
+     "description": "A very large Jomon settlement whose people lived among tended groves of chestnut and walnut."
+    },
+    "zh-Hant": {
+     "description": "繩文時代前期至中期的大型聚落遺跡，展示當時的定居生活。"
+    },
+    "zh-Hans": {
+     "description": "绳文时代前期至中期的大型聚落遗迹，展示当时的定居生活。"
+    },
+    "ja": {
+     "description": "縄文時代前期から中期の大規模な集落跡。人々は手入れされたクリやクルミの林のそばで暮らした。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-005",
+   "name": "十三湊遺跡",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市",
+   "lat": 41.0285,
+   "lng": 140.3295,
+   "description": "位於十三湖西岸，13至15世紀繁榮的中世紀港口都市。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E6%B9%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tosaminato",
+     "description": "The site of a medieval port on Lake Jusan that flourished from the 13th to 15th centuries."
+    },
+    "zh-Hant": {
+     "description": "位於十三湖西岸，13至15世紀繁榮的中世紀港口都市。"
+    },
+    "zh-Hans": {
+     "description": "位于十三湖西岸，13至15世纪繁荣的中世纪港口都市。"
+    },
+    "ja": {
+     "description": "十三湖の西岸にあり、13世紀から15世紀に栄えた中世の港町の跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-006",
+   "name": "骨寺村荘園遺跡",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.978333,
+   "lng": 140.953333,
+   "description": "中尊寺所傳中世紀莊園繪圖中的村落景觀，至今仍保留於此。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AA%A8%E5%AF%BA%E6%9D%91%E8%8D%98%E5%9C%92%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Honederamura Shōen",
+     "description": "A farming landscape that still matches the medieval estate maps kept at Chuson-ji temple."
+    },
+    "zh-Hant": {
+     "description": "中尊寺所傳中世紀莊園繪圖中的村落景觀，至今仍保留於此。"
+    },
+    "zh-Hans": {
+     "description": "中尊寺所传中世纪庄园绘图中的村落景观，至今仍保留于此。"
+    },
+    "ja": {
+     "description": "中尊寺に伝わる中世の荘園絵図に描かれた村の景観が、今も残る。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-007",
+   "name": "橋野高炉跡",
+   "prefecture": "岩手県",
+   "address": "岩手県釜石市",
+   "lat": 39.343861,
+   "lng": 141.682417,
+   "description": "幕末由盛岡藩興建的西式高爐遺址，為世界遺產「明治日本產業革命遺產」之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E9%87%8E%E9%AB%98%E7%82%89%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hashino iron mining and smelting site",
+     "description": "The remains of Western-style blast furnaces built in the 1850s, part of a World Heritage site on Meiji industry."
+    },
+    "zh-Hant": {
+     "description": "幕末由盛岡藩興建的西式高爐遺址，為世界遺產「明治日本產業革命遺產」之一。"
+    },
+    "zh-Hans": {
+     "description": "幕末由盛冈藩兴建的西式高炉遗址，为世界遗产「明治日本产业革命遗产」之一。"
+    },
+    "ja": {
+     "description": "幕末に盛岡藩が築いた洋式高炉の跡。世界遺産「明治日本の産業革命遺産」の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-008",
+   "name": "多賀城跡",
+   "prefecture": "宮城県",
+   "address": "宮城県多賀城市",
+   "lat": 38.3067,
+   "lng": 140.9883,
+   "description": "奈良時代設置陸奧國府與鎮守府的古代城柵，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%B3%80%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taga Castle",
+     "description": "The ancient fort that housed the government of northern Japan in the Nara period, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "奈良時代設置陸奧國府與鎮守府的古代城柵，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "奈良时代设置陆奥国府与镇守府的古代城栅，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "奈良時代に陸奥国府と鎮守府が置かれた古代の城柵。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-009",
+   "name": "秋田城跡",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.740259,
+   "lng": 140.081342,
+   "description": "古代朝廷在出羽設置的城柵遺址，部分已成為高清水公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akita Castle",
+     "description": "The site of an ancient government fort in Dewa Province, part of it now Takashimizu Park."
+    },
+    "zh-Hant": {
+     "description": "古代朝廷在出羽設置的城柵遺址，部分已成為高清水公園。"
+    },
+    "zh-Hans": {
+     "description": "古代朝廷在出羽设置的城栅遗址，部分已成为高清水公园。"
+    },
+    "ja": {
+     "description": "古代の朝廷が出羽に設けた城柵の跡。一部は高清水公園となっている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-010",
+   "name": "大湯環状列石",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角市",
+   "lat": 40.271667,
+   "lng": 140.803889,
+   "description": "繩文時代後期的環狀列石，為特別史跡，也是世界遺產的一部分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B9%AF%E7%92%B0%E7%8A%B6%E5%88%97%E7%9F%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōyu Stone Circles",
+     "description": "Late Jomon stone circles, a Special Historic Site and part of a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "繩文時代後期的環狀列石，為特別史跡，也是世界遺產的一部分。"
+    },
+    "zh-Hans": {
+     "description": "绳文时代后期的环状列石，为特别史迹，也是世界遗产的一部分。"
+    },
+    "ja": {
+     "description": "縄文時代後期の環状列石。国の特別史跡で、世界遺産の構成資産でもある。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-011",
+   "name": "本間家旧本邸",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.912252,
+   "lng": 139.862245,
+   "description": "本間光丘於1768年為接待幕府巡見使而建，融合武家宅邸與商家建築樣式。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "本間光丘於1768年為接待幕府巡見使而建，融合武家宅邸與商家建築樣式。"
+    },
+    "zh-Hans": {
+     "description": "本间光丘于1768年为接待幕府巡见使而建，融合武家宅邸与商家建筑样式。"
+    },
+    "en": {
+     "description": "Built in 1768 to lodge the shogunate's inspectors, it combines samurai and merchant architecture under one roof.",
+     "name": "Former Homma Residence"
+    },
+    "ja": {
+     "description": "1768年、本間光丘が幕府巡見使の宿舎として建てた屋敷。武家造りと商家造りを併せもつ。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-012",
+   "name": "白水阿弥陀堂",
+   "prefecture": "福島県",
+   "address": "福島県いわき市",
+   "lat": 37.03651,
+   "lng": 140.8372,
+   "description": "平安時代末期興建的佛堂，為福島縣唯一的國寶建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B0%B4%E9%98%BF%E5%BC%A5%E9%99%80%E5%A0%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiramizu Amida-dō",
+     "description": "A Buddha hall from the late Heian period, the only National Treasure building in Fukushima."
+    },
+    "zh-Hant": {
+     "description": "平安時代末期興建的佛堂，為福島縣唯一的國寶建築。"
+    },
+    "zh-Hans": {
+     "description": "平安时代末期兴建的佛堂，为福岛县唯一的国宝建筑。"
+    },
+    "ja": {
+     "description": "平安時代末期に建てられた仏堂。福島県で唯一の国宝建造物。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-013",
+   "name": "平沢官衙遺跡",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.178056,
+   "lng": 140.103333,
+   "description": "奈良、平安時代常陸國筑波郡的郡衙遺址，復原了高床式倉庫。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B2%A2%E5%AE%98%E8%A1%99%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirasawa Kanga ruins",
+     "description": "The site of a district office of the Nara and Heian periods, with rebuilt raised storehouses."
+    },
+    "zh-Hant": {
+     "description": "奈良、平安時代常陸國筑波郡的郡衙遺址，復原了高床式倉庫。"
+    },
+    "zh-Hans": {
+     "description": "奈良、平安时代常陆国筑波郡的郡衙遗址，复原了高床式仓库。"
+    },
+    "ja": {
+     "description": "奈良・平安時代の常陸国筑波郡の役所跡。高床式の倉庫などが復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-014",
+   "name": "虎塚古墳",
+   "prefecture": "茨城県",
+   "address": "茨城県ひたちなか市",
+   "lat": 36.373528,
+   "lng": 140.569639,
+   "description": "前方後圓墳，石室內繪有彩色壁畫，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%99%8E%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Torazuka Kofun",
+     "description": "A keyhole-shaped tomb known for the coloured paintings in its burial chamber."
+    },
+    "zh-Hant": {
+     "description": "前方後圓墳，石室內繪有彩色壁畫，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "前方后圆坟，石室内绘有彩色壁画，为国家史迹。"
+    },
+    "ja": {
+     "description": "彩色の壁画が残る石室で知られる前方後円墳。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-015",
+   "name": "足利学校跡",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.338056,
+   "lng": 139.451667,
+   "description": "中世紀的高等學府，曾被稱為「坂東的大學」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E5%AD%A6%E6%A0%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashikaga Gakkō",
+     "description": "Japan's leading medieval school, once called \"the university of the east\"."
+    },
+    "zh-Hant": {
+     "description": "中世紀的高等學府，曾被稱為「坂東的大學」。"
+    },
+    "zh-Hans": {
+     "description": "中世纪的高等学府，曾被称为「坂东的大学」。"
+    },
+    "ja": {
+     "description": "「坂東の大学」と呼ばれた中世の高等教育機関。関東における学問の中心だった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-016",
+   "name": "寺野東遺跡",
+   "prefecture": "栃木県",
+   "address": "栃木県小山市",
+   "lat": 36.326233,
+   "lng": 139.881846,
+   "description": "自舊石器時代延續至近世的遺跡，以繩文時代的環狀盛土遺構聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E9%87%8E%E6%9D%B1%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Teranohigashi Site",
+     "description": "A site used from the Palaeolithic to early modern times, known for its ring-shaped Jomon earthwork."
+    },
+    "zh-Hant": {
+     "description": "自舊石器時代延續至近世的遺跡，以繩文時代的環狀盛土遺構聞名。"
+    },
+    "zh-Hans": {
+     "description": "自旧石器时代延续至近世的遗迹，以绳文时代的环状盛土遗构闻名。"
+    },
+    "ja": {
+     "description": "旧石器時代から近世まで続く複合遺跡。縄文時代の環状盛土遺構で知られる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-017",
+   "name": "上野三碑",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.265,
+   "lng": 138.996333,
+   "description": "山上碑、多胡碑、金井澤碑三座古代石碑的總稱，皆為特別史跡並列入世界記憶。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "山上碑、多胡碑、金井澤碑三座古代石碑的總稱，皆為特別史跡並列入世界記憶。"
+    },
+    "zh-Hans": {
+     "description": "山上碑、多胡碑、金井泽碑三座古代石碑的总称，皆为特别史迹并列入世界记忆。"
+    },
+    "en": {
+     "description": "Three stone monuments of the 7th and 8th centuries, among Japan's oldest, listed in UNESCO's Memory of the World.",
+     "name": "Three Stelae of Kozuke"
+    },
+    "ja": {
+     "description": "山上碑、多胡碑、金井沢碑の総称。日本最古の石碑群で、ユネスコ「世界の記憶」に登録。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-018",
+   "name": "富岡製糸場",
+   "prefecture": "群馬県",
+   "address": "群馬県富岡市",
+   "lat": 36.255278,
+   "lng": 138.887778,
+   "description": "1872年開業的日本首座正式機械製絲工廠，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tomioka Silk Mill",
+     "description": "Japan's first full-scale mechanised silk mill, opened in 1872, a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "1872年開業的日本首座正式機械製絲工廠，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "1872年开业的日本首座正式机械制丝工厂，为世界遗产。"
+    },
+    "ja": {
+     "description": "1872年に開業した日本初の本格的な機械製糸工場。世界遺産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-019",
+   "name": "岩宿遺跡",
+   "prefecture": "群馬県",
+   "address": "群馬県みどり市",
+   "lat": 36.399292,
+   "lng": 139.285719,
+   "description": "1946年前後由相澤忠洋發現，證明日本存在舊石器時代。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%AE%BF%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwajuku Site",
+     "description": "Found by Aizawa Tadahiro around 1946, it proved that people lived in Japan in the Palaeolithic."
+    },
+    "zh-Hant": {
+     "description": "1946年前後由相澤忠洋發現，證明日本存在舊石器時代。"
+    },
+    "zh-Hans": {
+     "description": "1946年前后由相泽忠洋发现，证明日本存在旧石器时代。"
+    },
+    "ja": {
+     "description": "相沢忠洋が1946年頃に発見し、日本に旧石器時代があったことを示した遺跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-020",
+   "name": "埼玉古墳群",
+   "prefecture": "埼玉県",
+   "address": "埼玉県行田市",
+   "lat": 36.128333,
+   "lng": 139.479444,
+   "description": "由9座大型古墳構成的古墳群，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakitama Kofun Cluster",
+     "description": "A group of nine large burial mounds, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "由9座大型古墳構成的古墳群，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "由9座大型古坟构成的古坟群，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "9基の大型古墳からなる古墳群。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-021",
+   "name": "鉢形城跡",
+   "prefecture": "埼玉県",
+   "address": "埼玉県寄居町",
+   "lat": 36.1092,
+   "lng": 139.196,
+   "description": "戰國時代築於荒川沿岸的平山城遺址，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%A2%E5%BD%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachigata Castle",
+     "description": "The site of a Sengoku-period castle above the Arakawa River."
+    },
+    "zh-Hant": {
+     "description": "戰國時代築於荒川沿岸的平山城遺址，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "战国时代筑于荒川沿岸的平山城遗址，为国家史迹。"
+    },
+    "ja": {
+     "description": "荒川沿いに築かれた戦国時代の平山城の跡。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-022",
+   "name": "加曽利貝塚",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市若葉区",
+   "lat": 35.623333,
+   "lng": 140.164722,
+   "description": "日本規模最大的貝塚之一，為繩文時代的環狀聚落遺跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasori Shell Mound",
+     "description": "A ring-shaped Jomon settlement with one of the largest shell mounds in Japan."
+    },
+    "zh-Hant": {
+     "description": "日本規模最大的貝塚之一，為繩文時代的環狀聚落遺跡。"
+    },
+    "zh-Hans": {
+     "description": "日本规模最大的贝冢之一，为绳文时代的环状聚落遗迹。"
+    },
+    "ja": {
+     "description": "日本最大級の貝塚を伴う縄文時代の環状集落の跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-023",
+   "name": "上総国分尼寺跡",
+   "prefecture": "千葉県",
+   "address": "千葉県市原市",
+   "lat": 35.500078,
+   "lng": 140.118289,
+   "description": "奈良時代奉聖武天皇詔令興建的上總國分尼寺遺址，復原了中門與迴廊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%B7%8F%E5%9B%BD%E5%88%86%E5%B0%BC%E5%AF%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kazusa Kokubun-niji",
+     "description": "The site of the provincial nunnery of Kazusa, founded by order of Emperor Shomu, with a rebuilt gate and cloister."
+    },
+    "zh-Hant": {
+     "description": "奈良時代奉聖武天皇詔令興建的上總國分尼寺遺址，復原了中門與迴廊。"
+    },
+    "zh-Hans": {
+     "description": "奈良时代奉圣武天皇诏令兴建的上总国分尼寺遗址，复原了中门与回廊。"
+    },
+    "ja": {
+     "description": "聖武天皇の詔で建てられた上総国の国分尼寺の跡。中門や回廊が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-024",
+   "name": "江戸城跡",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.6883,
+   "lng": 139.7544,
+   "description": "德川將軍家的居城，今為皇居及其周邊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Edo Castle",
+     "description": "The castle of the Tokugawa shoguns, now the Imperial Palace and its surroundings."
+    },
+    "zh-Hant": {
+     "description": "德川將軍家的居城，今為皇居及其周邊。"
+    },
+    "zh-Hans": {
+     "description": "德川将军家的居城，今为皇居及其周边。"
+    },
+    "ja": {
+     "description": "徳川将軍家の居城の跡。現在は皇居とその周辺になっている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-025",
+   "name": "旧新橋停車場跡",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.665833,
+   "lng": 139.761389,
+   "description": "1872年日本首條鐵路開業時的起點站，站房已復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E7%95%99%E9%A7%85_%28%E5%9B%BD%E9%89%84%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "1872年日本首條鐵路開業時的起點站，站房已復原。"
+    },
+    "zh-Hans": {
+     "description": "1872年日本首条铁路开业时的起点站，站房已复原。"
+    },
+    "en": {
+     "description": "The site of the first Shimbashi Station, where Japan's railways began, with a rebuilt station house.",
+     "name": "Old Shimbashi Station"
+    },
+    "ja": {
+     "description": "日本の鉄道開業時の起点となった初代新橋駅の跡。駅舎が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-026",
+   "name": "湯島聖堂",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.700833,
+   "lng": 139.766389,
+   "description": "1690年德川綱吉興建的孔廟，後來成為幕府直轄的學問所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B3%B6%E8%81%96%E5%A0%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yushima Seidō",
+     "description": "A Confucian temple built by the shogun Tsunayoshi in 1690, later the shogunate's official academy."
+    },
+    "zh-Hant": {
+     "description": "1690年德川綱吉興建的孔廟，後來成為幕府直轄的學問所。"
+    },
+    "zh-Hans": {
+     "description": "1690年德川纲吉兴建的孔庙，后来成为幕府直辖的学问所。"
+    },
+    "ja": {
+     "description": "1690年に徳川綱吉が建てた孔子廟。後に幕府直轄の学問所となった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-027",
+   "name": "大森貝塚",
+   "prefecture": "東京都",
+   "address": "東京都大田区",
+   "lat": 35.590778,
+   "lng": 139.729167,
+   "description": "1877年由美國學者摩斯發現，被稱為日本考古學發祥地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E8%B2%9D%E5%A1%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omori Shell Mounds",
+     "description": "The Jomon shell mound found by the American scholar Edward S. Morse in 1877, the start of Japanese archaeology."
+    },
+    "zh-Hant": {
+     "description": "1877年由美國學者摩斯發現，被稱為日本考古學發祥地。"
+    },
+    "zh-Hans": {
+     "description": "1877年由美国学者摩斯发现，被称为日本考古学发祥地。"
+    },
+    "ja": {
+     "description": "アメリカ人学者モースが1877年に発見した縄文時代の貝塚。日本考古学発祥の地とされる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-028",
+   "name": "大塚・歳勝土遺跡",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市都筑区",
+   "lat": 35.551417,
+   "lng": 139.580556,
+   "description": "彌生時代的環濠聚落與其墓地，可同時了解居住與埋葬的樣貌。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E3%83%BB%E6%AD%B3%E5%8B%9D%E5%9C%9F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōtsuka-Saikachido Site",
+     "description": "A moated Yayoi village and its cemetery, preserved side by side."
+    },
+    "zh-Hant": {
+     "description": "彌生時代的環濠聚落與其墓地，可同時了解居住與埋葬的樣貌。"
+    },
+    "zh-Hans": {
+     "description": "弥生时代的环濠聚落与其墓地，可同时了解居住与埋葬的样貌。"
+    },
+    "ja": {
+     "description": "弥生時代中期の環濠集落と墓地の遺跡。暮らしと埋葬の場を合わせて見られる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-029",
+   "name": "石垣山一夜城跡",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.235311,
+   "lng": 139.126994,
+   "description": "豐臣秀吉攻打小田原時所築，相傳一夜之間出現的城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "豐臣秀吉攻打小田原時所築，相傳一夜之間出現的城。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉攻打小田原时所筑，相传一夜之间出现的城。"
+    },
+    "en": {
+     "description": "The castle Toyotomi Hideyoshi built to besiege Odawara, said to have seemed to appear overnight.",
+     "name": "Ishigakiyama Ichiya Castle"
+    },
+    "ja": {
+     "description": "豊臣秀吉が小田原攻めの際に築いた城の跡。一夜で現れたように見せたと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-030",
+   "name": "旧新潟税関跡",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市中央区",
+   "lat": 37.929833,
+   "lng": 139.057722,
+   "description": "明治初年興建的海關廳舍，現為新潟市歷史博物館的一部分。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "明治初年興建的海關廳舍，現為新潟市歷史博物館的一部分。"
+    },
+    "zh-Hans": {
+     "description": "明治初年兴建的海关厅舍，现为新潟市历史博物馆的一部分。"
+    },
+    "en": {
+     "description": "An early Meiji customs house, now part of the Niigata City History Museum.",
+     "name": "Former Niigata Customs House"
+    },
+    "ja": {
+     "description": "明治初期に建てられた税関の庁舎。現在は新潟市歴史博物館の一部となっている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-031",
+   "name": "馬高・三十稲場遺跡",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.447167,
+   "lng": 138.767972,
+   "description": "繩文時代中期與後期的兩處相鄰聚落，出土著名的火焰型土器。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "繩文時代中期與後期的兩處相鄰聚落，出土著名的火焰型土器。"
+    },
+    "zh-Hans": {
+     "description": "绳文时代中期与后期的两处相邻聚落，出土著名的火焰型土器。"
+    },
+    "en": {
+     "description": "Two neighbouring Jomon settlements, known for their flame-shaped pottery.",
+     "name": "Umataka-Sanjuinaba Site"
+    },
+    "ja": {
+     "description": "縄文時代中期と後期の隣り合う集落跡。火焔型土器の出土で知られる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-032",
+   "name": "長者ケ原遺跡",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 37.027222,
+   "lng": 137.865278,
+   "description": "繩文時代中期的聚落遺跡，曾加工當地出產的翡翠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%80%85%E3%83%B6%E5%8E%9F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chōjagahara Site",
+     "description": "A Middle Jomon settlement where local jade was worked."
+    },
+    "zh-Hant": {
+     "description": "繩文時代中期的聚落遺跡，曾加工當地出產的翡翠。"
+    },
+    "zh-Hans": {
+     "description": "绳文时代中期的聚落遗迹，曾加工当地出产的翡翠。"
+    },
+    "ja": {
+     "description": "縄文時代中期の集落跡。地元のヒスイを加工していたことで知られる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-033",
+   "name": "佐渡金山遺跡",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.042028,
+   "lng": 138.259111,
+   "description": "日本代表性的金銀礦山，相川等地的遺構為國家史跡及重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sado Island Gold Mines",
+     "description": "One of Japan's great gold and silver mines, a national Historic Site."
+    },
+    "zh-Hant": {
+     "description": "日本代表性的金銀礦山，相川等地的遺構為國家史跡及重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "日本代表性的金银矿山，相川等地的遗构为国家史迹及重要文化财。"
+    },
+    "ja": {
+     "description": "日本を代表する金銀の鉱山。国の史跡と重要文化財に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-034",
+   "name": "瑞泉寺",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.558486,
+   "lng": 136.9722,
+   "description": "真宗大谷派的別院，建築雕刻皆出自井波木雕職人之手。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E5%AE%97%E5%A4%A7%E8%B0%B7%E6%B4%BE%E4%BA%95%E6%B3%A2%E5%88%A5%E9%99%A2%E7%91%9E%E6%B3%89%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Zuisen-ji Temple",
+     "description": "A branch temple of the Otani school, covered in carvings by the woodworkers of Inami."
+    },
+    "zh-Hant": {
+     "description": "真宗大谷派的別院，建築雕刻皆出自井波木雕職人之手。"
+    },
+    "zh-Hans": {
+     "description": "真宗大谷派的别院，建筑雕刻皆出自井波木雕职人之手。"
+    },
+    "ja": {
+     "description": "真宗大谷派の別院。伽藍は井波彫刻の職人による彫刻で飾られている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-035",
+   "name": "石動山",
+   "prefecture": "石川県",
+   "address": "石川県中能登町",
+   "lat": 36.965556,
+   "lng": 136.971389,
+   "description": "標高564公尺的山岳信仰靈場，曾為北陸的修驗道據點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8B%95%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sekidō",
+     "description": "A 564 m mountain that was once a great centre of mountain worship in Hokuriku."
+    },
+    "zh-Hant": {
+     "description": "標高564公尺的山岳信仰靈場，曾為北陸的修驗道據點。"
+    },
+    "zh-Hans": {
+     "description": "标高564公尺的山岳信仰灵场，曾为北陆的修验道据点。"
+    },
+    "ja": {
+     "description": "標高564mの山。加賀、能登、越中の山岳信仰の拠点として栄えた。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-036",
+   "name": "一乗谷朝倉氏遺跡",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36,
+   "lng": 136.3,
+   "description": "戰國大名朝倉氏的城下町遺跡，復原了當時的街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E6%9C%9D%E5%80%89%E6%B0%8F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichijōdani Asakura Family Historic Ruins",
+     "description": "The castle town of the Asakura warlords, with a reconstructed street of the period."
+    },
+    "zh-Hant": {
+     "description": "戰國大名朝倉氏的城下町遺跡，復原了當時的街道。"
+    },
+    "zh-Hans": {
+     "description": "战国大名朝仓氏的城下町遗迹，复原了当时的街道。"
+    },
+    "ja": {
+     "description": "戦国大名・朝倉氏の城下町の跡。当時の町並みが復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-037",
+   "name": "白山平泉寺旧境内",
+   "prefecture": "福井県",
+   "address": "福井県勝山市",
+   "lat": 36.043917,
+   "lng": 136.542111,
+   "description": "相傳717年由泰澄開創的白山信仰據點，神佛分離前為佛教寺院。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B3%89%E5%AF%BA%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "相傳717年由泰澄開創的白山信仰據點，神佛分離前為佛教寺院。"
+    },
+    "zh-Hans": {
+     "description": "相传717年由泰澄开创的白山信仰据点，神佛分离前为佛教寺院。"
+    },
+    "en": {
+     "description": "A centre of Hakusan worship said to have been founded in 717, a temple until the Meiji separation of Shinto and Buddhism.",
+     "name": "Hakusan Heisenji Precinct"
+    },
+    "ja": {
+     "description": "717年に泰澄が開いたと伝わる白山信仰の拠点。明治の神仏分離までは寺院だった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-038",
+   "name": "武田氏館跡",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.686864,
+   "lng": 138.577464,
+   "description": "武田信虎、信玄、勝賴三代的居館遺址，今為武田神社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BA%91%E8%BA%85%E3%83%B6%E5%B4%8E%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "武田信虎、信玄、勝賴三代的居館遺址，今為武田神社。"
+    },
+    "zh-Hans": {
+     "description": "武田信虎、信玄、胜赖三代的居馆遗址，今为武田神社。"
+    },
+    "en": {
+     "description": "The residence of three generations of the Takeda clan, now the grounds of Takeda Shrine.",
+     "name": "Takeda Clan Residence Site"
+    },
+    "ja": {
+     "description": "武田氏三代の居館「躑躅ヶ崎館」の跡。現在は武田神社となっている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-039",
+   "name": "尖石・与助尾根遺跡",
+   "prefecture": "長野県",
+   "address": "長野県茅野市",
+   "lat": 36.012806,
+   "lng": 138.232056,
+   "description": "八岳山麓的繩文時代中期環狀聚落，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Togariishi, Yosukeone Ruins",
+     "description": "A ring-shaped Middle Jomon settlement in Nagano, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "八岳山麓的繩文時代中期環狀聚落，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "八岳山麓的绳文时代中期环状聚落，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "縄文時代中期の環状集落の跡。国の特別史跡に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-040",
+   "name": "森将軍塚古墳",
+   "prefecture": "長野県",
+   "address": "長野県千曲市",
+   "lat": 36.531389,
+   "lng": 138.137222,
+   "description": "俯瞰千曲川的前方後圓墳，已復原為築造當時的樣貌。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%B4%E7%A7%91%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "俯瞰千曲川的前方後圓墳，已復原為築造當時的樣貌。"
+    },
+    "zh-Hans": {
+     "description": "俯瞰千曲川的前方后圆坟，已复原为筑造当时的样貌。"
+    },
+    "en": {
+     "description": "A keyhole-shaped tomb above Chikuma, restored to its original appearance.",
+     "name": "Mori Shogunzuka Kofun"
+    },
+    "ja": {
+     "description": "千曲市にある前方後円墳。築造当時の姿に復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-041",
+   "name": "鷹山遺跡群",
+   "prefecture": "長野県",
+   "address": "長野県長和町",
+   "lat": 36.152611,
+   "lng": 138.209556,
+   "description": "繩文時代開採黑曜石的遺跡，「星糞」為當地對黑曜石的稱呼。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "繩文時代開採黑曜石的遺跡，「星糞」為當地對黑曜石的稱呼。"
+    },
+    "zh-Hans": {
+     "description": "绳文时代开采黑曜石的遗迹，「星粪」为当地对黑曜石的称呼。"
+    },
+    "en": {
+     "description": "Sites where Jomon people mined obsidian, known locally as \"star droppings\".",
+     "name": "Takayama Site Group"
+    },
+    "ja": {
+     "description": "縄文時代に黒曜石を採掘した遺跡群。「星糞」は黒曜石を指す方言。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-042",
+   "name": "江馬氏城館跡下館跡",
+   "prefecture": "岐阜県",
+   "address": "岐阜県飛騨市",
+   "lat": 36.326469,
+   "lng": 137.3096,
+   "description": "14世紀末興建的武士居館遺址，復原了會所與庭園。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "14世紀末興建的武士居館遺址，復原了會所與庭園。"
+    },
+    "zh-Hans": {
+     "description": "14世纪末兴建的武士居馆遗址，复原了会所与庭园。"
+    },
+    "en": {
+     "description": "The site of the Ema clan's residence, built in the late 14th century, with a rebuilt hall and garden.",
+     "name": "Ema Clan Lower Residence"
+    },
+    "ja": {
+     "description": "14世紀末に江馬氏が築いた居館の跡。会所や庭園が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-043",
+   "name": "関ヶ原古戦場",
+   "prefecture": "岐阜県",
+   "address": "岐阜県関ケ原町",
+   "lat": 35.371035,
+   "lng": 136.460057,
+   "description": "1600年德川家康率東軍擊敗西軍、決定天下歸屬的戰場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E3%83%B6%E5%8E%9F%E5%8F%A4%E6%88%A6%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "1600年德川家康率東軍擊敗西軍、決定天下歸屬的戰場。"
+    },
+    "zh-Hans": {
+     "description": "1600年德川家康率东军击败西军、决定天下归属的战场。"
+    },
+    "en": {
+     "description": "The battlefield where Tokugawa Ieyasu's victory in 1600 decided who would rule Japan.",
+     "name": "Sekigahara Battlefield"
+    },
+    "ja": {
+     "description": "1600年、徳川家康の東軍と西軍が天下の行方をかけて戦った古戦場。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-044",
+   "name": "登呂遺跡",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市駿河区",
+   "lat": 34.956111,
+   "lng": 138.408056,
+   "description": "包含水田遺構的彌生時代聚落，復原了住居與高床倉庫，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BB%E5%91%82%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toro",
+     "description": "A Yayoi village with rice paddies, a Special Historic Site with rebuilt houses and storehouses."
+    },
+    "zh-Hant": {
+     "description": "包含水田遺構的彌生時代聚落，復原了住居與高床倉庫，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "包含水田遗构的弥生时代聚落，复原了住居与高床仓库，为特别史迹。"
+    },
+    "ja": {
+     "description": "水田跡を伴う弥生時代の集落跡。国の特別史跡で、住居や倉庫が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-045",
+   "name": "北条氏史跡",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆の国市",
+   "lat": 35.053854,
+   "lng": 138.955808,
+   "description": "以韮山城為中心、與鐮倉幕府北條氏及戰國北條氏相關的史跡群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9F%AE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "以韮山城為中心、與鐮倉幕府北條氏及戰國北條氏相關的史跡群。"
+    },
+    "zh-Hans": {
+     "description": "以韮山城为中心、与镰仓幕府北条氏及战国北条氏相关的史迹群。"
+    },
+    "en": {
+     "description": "Sites around Nirayama linked to the Hojo regents of Kamakura and the later Hojo warlords.",
+     "name": "Hojo Clan Historic Sites"
+    },
+    "ja": {
+     "description": "韮山城など、鎌倉幕府の執権北条氏と戦国の後北条氏にゆかりの史跡群。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-046",
+   "name": "長篠城址",
+   "prefecture": "愛知県",
+   "address": "愛知県新城市",
+   "lat": 34.922817,
+   "lng": 137.559847,
+   "description": "1575年長篠之戰前的攻防戰舞台，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%AF%A0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagashino Castle",
+     "description": "The castle whose siege led to the Battle of Nagashino in 1575."
+    },
+    "zh-Hant": {
+     "description": "1575年長篠之戰前的攻防戰舞台，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "1575年长筿之战前的攻防战舞台，为国家史迹。"
+    },
+    "ja": {
+     "description": "1575年の長篠の戦いに先立つ攻防戦の舞台。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-047",
+   "name": "伊良湖東大寺瓦窯跡",
+   "prefecture": "愛知県",
+   "address": "愛知県田原市",
+   "lat": 34.595167,
+   "lng": 137.056222,
+   "description": "燒製東大寺重建用瓦的中世紀窯跡，屬於渥美窯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E6%9D%B1%E5%A4%A7%E5%AF%BA%E7%93%A6%E7%AA%AF%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Irago Tōdai-ji Tile Kiln ruins",
+     "description": "Medieval kilns that fired roof tiles for Todai-ji temple in Nara."
+    },
+    "zh-Hant": {
+     "description": "燒製東大寺重建用瓦的中世紀窯跡，屬於渥美窯。"
+    },
+    "zh-Hans": {
+     "description": "烧制东大寺重建用瓦的中世纪窑迹，属于渥美窑。"
+    },
+    "ja": {
+     "description": "東大寺の瓦を焼いた中世の窯跡。渥美窯の一つで、国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-048",
+   "name": "斎宮跡",
+   "prefecture": "三重県",
+   "address": "三重県明和町",
+   "lat": 34.541207,
+   "lng": 136.616836,
+   "description": "代替天皇侍奉伊勢神宮的皇女「齋王」居所與官署遺址。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E5%AE%AE%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ruins of Saikū",
+     "description": "The palace and offices of the Saio, the imperial princess who served at Ise Shrine."
+    },
+    "zh-Hant": {
+     "description": "代替天皇侍奉伊勢神宮的皇女「齋王」居所與官署遺址。"
+    },
+    "zh-Hans": {
+     "description": "代替天皇侍奉伊势神宫的皇女「斋王」居所与官署遗址。"
+    },
+    "ja": {
+     "description": "天皇に代わり伊勢神宮に仕えた皇女「斎王」の宮殿と役所の跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-049",
+   "name": "石山寺",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 34.960419,
+   "lng": 135.905625,
+   "description": "相傳紫式部構思《源氏物語》的寺院，為西國三十三所第13番札所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B1%B1%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishiyama-dera Temple",
+     "description": "The temple where Murasaki Shikibu is said to have conceived The Tale of Genji."
+    },
+    "zh-Hant": {
+     "description": "相傳紫式部構思《源氏物語》的寺院，為西國三十三所第13番札所。"
+    },
+    "zh-Hans": {
+     "description": "相传紫式部构思《源氏物语》的寺院，为西国三十三所第13番札所。"
+    },
+    "ja": {
+     "description": "紫式部が「源氏物語」の着想を得たと伝わる寺。西国三十三所第13番札所。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-050",
+   "name": "彦根城",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.276422,
+   "lng": 136.251889,
+   "description": "彥根藩井伊家的居城，國寶天守保存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikone Castle",
+     "description": "The seat of the Hikone domain, with an original keep that is a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "彥根藩井伊家的居城，國寶天守保存至今。"
+    },
+    "zh-Hans": {
+     "description": "彦根藩井伊家的居城，国宝天守保存至今。"
+    },
+    "ja": {
+     "description": "彦根藩の政庁が置かれた城。国宝の天守が残る。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-051",
+   "name": "安土城跡",
+   "prefecture": "滋賀県",
+   "address": "滋賀県近江八幡市",
+   "lat": 35.155914,
+   "lng": 136.139408,
+   "description": "織田信長在琵琶湖東岸興建的城，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9C%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Azuchi Castle",
+     "description": "The site of the great castle Oda Nobunaga built on the eastern shore of Lake Biwa."
+    },
+    "zh-Hant": {
+     "description": "織田信長在琵琶湖東岸興建的城，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "织田信长在琵琶湖东岸兴建的城，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "織田信長が琵琶湖東岸に築いた城の跡。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-052",
+   "name": "清水寺",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区",
+   "lat": 34.994831,
+   "lng": 135.785003,
+   "description": "以懸於山崖的清水舞台聞名，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiyomizu-dera",
+     "description": "A World Heritage temple famous for the wooden stage built out over the hillside."
+    },
+    "zh-Hant": {
+     "description": "以懸於山崖的清水舞台聞名，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "以悬于山崖的清水舞台闻名，为世界遗产。"
+    },
+    "ja": {
+     "description": "崖に張り出した「清水の舞台」で知られる寺。世界遺産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-053",
+   "name": "椿井大塚山古墳",
+   "prefecture": "京都府",
+   "address": "京都府木津川市",
+   "lat": 34.762139,
+   "lng": 135.817778,
+   "description": "出土大量三角緣神獸鏡的前方後圓墳，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%BF%E4%BA%95%E5%A4%A7%E5%A1%9A%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsubai Otsukayama Kofun",
+     "description": "A keyhole-shaped tomb that yielded many triangular-rimmed bronze mirrors."
+    },
+    "zh-Hant": {
+     "description": "出土大量三角緣神獸鏡的前方後圓墳，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "出土大量三角缘神兽镜的前方后圆坟，为国家史迹。"
+    },
+    "ja": {
+     "description": "多数の三角縁神獣鏡が出土した前方後円墳。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-054",
+   "name": "難波宮跡",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.680652,
+   "lng": 135.523278,
+   "description": "位於今大阪市中央區的古代宮殿遺址。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naniwa Palace",
+     "description": "The site of an ancient imperial palace in what is now central Osaka."
+    },
+    "zh-Hant": {
+     "description": "位於今大阪市中央區的古代宮殿遺址。"
+    },
+    "zh-Hans": {
+     "description": "位于今大阪市中央区的古代宫殿遗址。"
+    },
+    "ja": {
+     "description": "現在の大阪市中央区に営まれた古代の宮の跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-055",
+   "name": "今城塚古墳",
+   "prefecture": "大阪府",
+   "address": "大阪府高槻市",
+   "lat": 34.850254,
+   "lng": 135.594158,
+   "description": "被認為是繼體天皇真正陵墓的古墳，可入內參觀，並復原了成列埴輪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%9F%8E%E5%A1%9A%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Imashirozuka Kofun",
+     "description": "Widely thought to be the true tomb of Emperor Keitai, open to visitors, with rows of replica haniwa."
+    },
+    "zh-Hant": {
+     "description": "被認為是繼體天皇真正陵墓的古墳，可入內參觀，並復原了成列埴輪。"
+    },
+    "zh-Hans": {
+     "description": "被认为是继体天皇真正陵墓的古坟，可入内参观，并复原了成列埴轮。"
+    },
+    "ja": {
+     "description": "継体天皇の真の陵とする説が有力な古墳。立ち入ることができ、埴輪列が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-056",
+   "name": "日根荘遺跡",
+   "prefecture": "大阪府",
+   "address": "大阪府泉佐野市",
+   "lat": 34.374194,
+   "lng": 135.342694,
+   "description": "1234年成立的九條家莊園，14處遺跡指定為國家史跡。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "1234年成立的九條家莊園，14處遺跡指定為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "1234年成立的九条家庄园，14处遗迹指定为国家史迹。"
+    },
+    "en": {
+     "description": "A medieval estate of the noble Kujo family, whose shrines, temples and other sites are protected together.",
+     "name": "Hinenosho Estate Site"
+    },
+    "ja": {
+     "description": "鎌倉時代に成立した九条家の荘園の跡。寺社や水路などが国の史跡に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-057",
+   "name": "池上曽根遺跡",
+   "prefecture": "大阪府",
+   "address": "大阪府和泉市",
+   "lat": 34.501833,
+   "lng": 135.427278,
+   "description": "彌生時代中期的大型環濠聚落，總面積約60萬平方公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9B%BD%E6%A0%B9%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikegami-Sone Site",
+     "description": "A large moated settlement of the Middle Yayoi period covering about 60 hectares."
+    },
+    "zh-Hant": {
+     "description": "彌生時代中期的大型環濠聚落，總面積約60萬平方公尺。"
+    },
+    "zh-Hans": {
+     "description": "弥生时代中期的大型环濠聚落，总面积约60万平方公尺。"
+    },
+    "ja": {
+     "description": "弥生時代中期の大規模な環濠集落の跡。総面積は約60万平方メートル。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-058",
+   "name": "赤穂城跡",
+   "prefecture": "兵庫県",
+   "address": "兵庫県赤穂市",
+   "lat": 34.745669,
+   "lng": 134.388983,
+   "description": "以赤穗浪士聞名的赤穗藩居城，本丸與二之丸庭園為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akō Castle",
+     "description": "The castle of the Ako domain, home of the 47 ronin, with two gardens of scenic note."
+    },
+    "zh-Hant": {
+     "description": "以赤穗浪士聞名的赤穗藩居城，本丸與二之丸庭園為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "以赤穗浪士闻名的赤穗藩居城，本丸与二之丸庭园为国家名胜。"
+    },
+    "ja": {
+     "description": "赤穂浪士で知られる赤穂藩の城。本丸庭園と二之丸庭園は国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-059",
+   "name": "平城宮跡",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.6911,
+   "lng": 135.7956,
+   "description": "奈良時代平城京的宮城，復原了朱雀門與大極殿，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%9F%8E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heijō Palace",
+     "description": "The palace of the 8th-century capital at Nara, with a rebuilt gate and audience hall, a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "奈良時代平城京的宮城，復原了朱雀門與大極殿，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "奈良时代平城京的宫城，复原了朱雀门与大极殿，为世界遗产。"
+    },
+    "ja": {
+     "description": "奈良時代の都・平城京の宮殿跡。朱雀門や大極殿が復元された世界遺産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-060",
+   "name": "藤原宮跡",
+   "prefecture": "奈良県",
+   "address": "奈良県橿原市",
+   "lat": 34.502222,
+   "lng": 135.807222,
+   "description": "持統天皇遷都的藤原京中心，為日本首座採用條坊制的都城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%8E%9F%E4%BA%AC",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "持統天皇遷都的藤原京中心，為日本首座採用條坊制的都城。"
+    },
+    "zh-Hans": {
+     "description": "持统天皇迁都的藤原京中心，为日本首座采用条坊制的都城。"
+    },
+    "en": {
+     "description": "The palace at the heart of Fujiwara-kyo, Japan's first capital laid out on a grid.",
+     "name": "Fujiwara Palace Site"
+    },
+    "ja": {
+     "description": "持統天皇が都を移した藤原京の中心。日本で初めて条坊制を用いた都だった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-061",
+   "name": "纒向遺跡",
+   "prefecture": "奈良県",
+   "address": "奈良県桜井市",
+   "lat": 34.546058,
+   "lng": 135.840197,
+   "description": "3世紀前後的大型聚落，被視為邪馬台國的候選地之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BA%92%E5%90%91%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Makimuku ruins",
+     "description": "A large settlement of the 2nd to 4th centuries, one of the candidates for the land of Yamatai."
+    },
+    "zh-Hant": {
+     "description": "3世紀前後的大型聚落，被視為邪馬台國的候選地之一。"
+    },
+    "zh-Hans": {
+     "description": "3世纪前后的大型聚落，被视为邪马台国的候选地之一。"
+    },
+    "ja": {
+     "description": "2世紀末から4世紀前半の大規模な集落跡。邪馬台国の候補地の一つとされる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-062",
+   "name": "石舞台古墳",
+   "prefecture": "奈良県",
+   "address": "奈良県明日香村",
+   "lat": 34.466789,
+   "lng": 135.82615,
+   "description": "覆土流失、巨大石室外露的古墳，相傳為蘇我馬子之墓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%88%9E%E5%8F%B0%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishibutai Kofun",
+     "description": "A tomb whose earth has gone, baring its huge stone chamber. It is thought to be the grave of Soga no Umako."
+    },
+    "zh-Hant": {
+     "description": "覆土流失、巨大石室外露的古墳，相傳為蘇我馬子之墓。"
+    },
+    "zh-Hans": {
+     "description": "覆土流失、巨大石室外露的古坟，相传为苏我马子之墓。"
+    },
+    "ja": {
+     "description": "盛り土が失われ、巨石の石室が露出した古墳。蘇我馬子の墓とする説が有力。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-063",
+   "name": "岩橋千塚古墳群",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.2236,
+   "lng": 135.2301,
+   "description": "約600座古墳構成的大型古墳群，與紀伊國造有關，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%A9%8B%E5%8D%83%E5%A1%9A%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwase Senzuka Kofun Group",
+     "description": "About 600 tombs linked to the rulers of ancient Kii, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "約600座古墳構成的大型古墳群，與紀伊國造有關，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "约600座古坟构成的大型古坟群，与纪伊国造有关，为特别史迹。"
+    },
+    "ja": {
+     "description": "約600基の古墳からなる群集墳。紀伊国造に関わるとされ、国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-064",
+   "name": "熊野三山",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.8404,
+   "lng": 135.7736,
+   "description": "熊野本宮、速玉、那智三座大社的總稱，為世界遺產的朝聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E6%9C%AC%E5%AE%AE%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "熊野本宮、速玉、那智三座大社的總稱，為世界遺產的朝聖地。"
+    },
+    "zh-Hans": {
+     "description": "熊野本宫、速玉、那智三座大社的总称，为世界遗产的朝圣地。"
+    },
+    "en": {
+     "description": "The three grand shrines of Kumano, a pilgrimage centre that is part of a World Heritage site.",
+     "name": "Kumano Sanzan"
+    },
+    "ja": {
+     "description": "熊野本宮大社、熊野速玉大社、熊野那智大社の総称。世界遺産に含まれる信仰の地。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-065",
+   "name": "伯耆国府跡",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.432556,
+   "lng": 133.789806,
+   "description": "古代伯耆國的國廳遺址，附近有國分寺與國分尼寺遺跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%AF%E8%80%86%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "古代伯耆國的國廳遺址，附近有國分寺與國分尼寺遺跡。"
+    },
+    "zh-Hans": {
+     "description": "古代伯耆国的国厅遗址，附近有国分寺与国分尼寺遗迹。"
+    },
+    "en": {
+     "description": "The provincial government site of ancient Hoki, next to the remains of its provincial temple.",
+     "name": "Hoki Provincial Office Site"
+    },
+    "ja": {
+     "description": "古代の伯耆国の役所跡。すぐ東に国分寺跡がある。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-066",
+   "name": "妻木晩田遺跡",
+   "prefecture": "鳥取県",
+   "address": "鳥取県米子市",
+   "lat": 35.46,
+   "lng": 133.4475,
+   "description": "面積約156公頃的彌生時代大型聚落，可眺望美保灣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%BB%E6%9C%A8%E6%99%A9%E7%94%B0%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mukibanda Site",
+     "description": "A vast Yayoi settlement of about 156 ha on hills overlooking Miho Bay."
+    },
+    "zh-Hant": {
+     "description": "面積約156公頃的彌生時代大型聚落，可眺望美保灣。"
+    },
+    "zh-Hans": {
+     "description": "面积约156公顷的弥生时代大型聚落，可眺望美保湾。"
+    },
+    "ja": {
+     "description": "面積約156haに及ぶ弥生時代の大規模な集落跡。丘の上から美保湾を望む。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-067",
+   "name": "荒神谷遺跡",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.3765,
+   "lng": 132.852417,
+   "description": "1984年起出土大量銅劍、銅鐸與銅矛的遺跡，出土品為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E7%A5%9E%E8%B0%B7%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōjindani Site",
+     "description": "The site where 358 bronze swords and other bronzes were unearthed from 1984, all National Treasures."
+    },
+    "zh-Hant": {
+     "description": "1984年起出土大量銅劍、銅鐸與銅矛的遺跡，出土品為國寶。"
+    },
+    "zh-Hans": {
+     "description": "1984年起出土大量铜剑、铜铎与铜矛的遗迹，出土品为国宝。"
+    },
+    "ja": {
+     "description": "1984年からの調査で銅剣358本などが見つかった遺跡。出土品は国宝。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-068",
+   "name": "田儀櫻井家たたら製鉄所遺跡",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.235833,
+   "lng": 132.614722,
+   "description": "出雲代表性的鐵師櫻井家，自近世初期至1890年經營約250年的踏鞴製鐵遺址。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%84%80%E6%AB%BB%E4%BA%95%E5%AE%B6%E3%81%9F%E3%81%9F%E3%82%89%E8%A3%BD%E9%89%84%E9%81%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "出雲代表性的鐵師櫻井家，自近世初期至1890年經營約250年的踏鞴製鐵遺址。"
+    },
+    "zh-Hans": {
+     "description": "出云代表性的铁师樱井家，自近世初期至1890年经营约250年的踏鞴制铁遗址。"
+    },
+    "en": {
+     "description": "The remains of traditional tatara ironworks run for some 250 years, until 1890, by the Sakurai family of Izumo.",
+     "name": "Tagi Sakurai Family Tatara Ironworks"
+    },
+    "ja": {
+     "description": "近世出雲を代表する鉄師・田儀櫻井家が、1890年まで約250年にわたり営んだたたら製鉄の跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-069",
+   "name": "石見銀山遺跡",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.112778,
+   "lng": 132.435,
+   "description": "日本規模最大的銀礦，全盛期推估日本銀產量約占全球三分之一，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwami Ginzan Silver Mine",
+     "description": "Japan's largest silver mine. At its height the country may have produced a third of the world's silver. World Heritage."
+    },
+    "zh-Hant": {
+     "description": "日本規模最大的銀礦，全盛期推估日本銀產量約占全球三分之一，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "日本规模最大的银矿，全盛期推估日本银产量约占全球三分之一，为世界遗产。"
+    },
+    "ja": {
+     "description": "日本最大の銀山。最盛期には日本の銀が世界の約3分の1を占めたとも推定される。世界遺産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-070",
+   "name": "鬼ノ城",
+   "prefecture": "岡山県",
+   "address": "岡山県総社市",
+   "lat": 34.7277,
+   "lng": 133.7678,
+   "description": "鬼城山上的古代山城，城牆與西門已復原，與溫羅傳說有關。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E3%83%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ki Castle",
+     "description": "An ancient mountain fortress with a rebuilt west gate and walls, tied to the legend of the ogre Ura."
+    },
+    "zh-Hant": {
+     "description": "鬼城山上的古代山城，城牆與西門已復原，與溫羅傳說有關。"
+    },
+    "zh-Hans": {
+     "description": "鬼城山上的古代山城，城墙与西门已复原，与温罗传说有关。"
+    },
+    "ja": {
+     "description": "鬼城山に築かれた古代山城。城壁や西門が復元され、温羅伝説の舞台でもある。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-071",
+   "name": "備中松山城",
+   "prefecture": "岡山県",
+   "address": "岡山県高梁市",
+   "lat": 34.809089,
+   "lng": 133.622325,
+   "description": "日本唯一保有現存天守的山城，建於臥牛山上。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E4%B8%AD%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bitchū Matsuyama Castle",
+     "description": "The only mountain castle in Japan with an original keep, on Mt. Gagyu."
+    },
+    "zh-Hant": {
+     "description": "日本唯一保有現存天守的山城，建於臥牛山上。"
+    },
+    "zh-Hans": {
+     "description": "日本唯一保有现存天守的山城，建于卧牛山上。"
+    },
+    "ja": {
+     "description": "現存天守をもつ日本で唯一の山城。臥牛山に建つ。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-072",
+   "name": "草戸千軒町遺跡",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.478722,
+   "lng": 133.345972,
+   "description": "鐮倉至室町時代繁榮約300年的港町，後埋沒於蘆田川河床。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "鐮倉至室町時代繁榮約300年的港町，後埋沒於蘆田川河床。"
+    },
+    "zh-Hans": {
+     "description": "镰仓至室町时代繁荣约300年的港町，后埋没于芦田川河床。"
+    },
+    "en": {
+     "description": "A port town that thrived for about 300 years in the Middle Ages, later buried by the Ashida River.",
+     "name": "Kusado Sengen Site"
+    },
+    "ja": {
+     "description": "鎌倉時代から室町時代に約300年栄えた港町の跡。芦田川の川底から見つかった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-073",
+   "name": "土井ヶ浜遺跡",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 34.293528,
+   "lng": 130.886222,
+   "description": "彌生時代的海濱墓地，出土大量保存良好的人骨。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E4%BA%95%E3%83%B6%E6%B5%9C%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Doigahama Site",
+     "description": "A Yayoi cemetery in coastal dunes where many human skeletons were found."
+    },
+    "zh-Hant": {
+     "description": "彌生時代的海濱墓地，出土大量保存良好的人骨。"
+    },
+    "zh-Hans": {
+     "description": "弥生时代的海滨墓地，出土大量保存良好的人骨。"
+    },
+    "ja": {
+     "description": "弥生時代の墓地遺跡。砂丘から多くの人骨が見つかった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-074",
+   "name": "大内氏館跡",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.184111,
+   "lng": 131.480444,
+   "description": "稱霸西國的大內氏居館遺址，為仿效京都的山口城市中心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E6%B0%8F%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōuchi-shi Yakata",
+     "description": "The residence of the Ouchi clan, at the centre of a town they modelled on Kyoto."
+    },
+    "zh-Hant": {
+     "description": "稱霸西國的大內氏居館遺址，為仿效京都的山口城市中心。"
+    },
+    "zh-Hans": {
+     "description": "称霸西国的大内氏居馆遗址，为仿效京都的山口城市中心。"
+    },
+    "ja": {
+     "description": "西国に勢力を誇った大内氏の居館跡。京都を模した山口の町の中心だった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-075",
+   "name": "長登銅山跡",
+   "prefecture": "山口県",
+   "address": "山口県美祢市",
+   "lat": 34.244944,
+   "lng": 131.336111,
+   "description": "7世紀末開始採掘的銅礦，被認為曾供應奈良大佛所用的銅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%99%BB%E9%8A%85%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naganobori copper mine",
+     "description": "A copper mine worked from about the late 7th century, thought to have supplied metal for the Great Buddha of Nara."
+    },
+    "zh-Hant": {
+     "description": "7世紀末開始採掘的銅礦，被認為曾供應奈良大佛所用的銅。"
+    },
+    "zh-Hans": {
+     "description": "7世纪末开始采掘的铜矿，被认为曾供应奈良大佛所用的铜。"
+    },
+    "ja": {
+     "description": "7世紀末頃に採掘が始まった銅山。奈良の大仏に使われた銅の産地とみられる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-076",
+   "name": "徳島城跡",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.075192,
+   "lng": 134.555275,
+   "description": "德島藩蜂須賀家的居城遺址，庭園與城跡為國家名勝及史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Castle",
+     "description": "The castle site of the Hachisuka lords of Tokushima, a Historic Site and Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "德島藩蜂須賀家的居城遺址，庭園與城跡為國家名勝及史跡。"
+    },
+    "zh-Hans": {
+     "description": "德岛藩蜂须贺家的居城遗址，庭园与城迹为国家名胜及史迹。"
+    },
+    "ja": {
+     "description": "徳島藩主・蜂須賀家の居城跡。国の史跡と名勝に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-077",
+   "name": "屋嶋城",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.3541,
+   "lng": 134.105336,
+   "description": "白村江之戰後為防禦唐、新羅而建的古代山城，位於屋島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%B6%8B%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yashima Castle",
+     "description": "An ancient fortress built on Yashima against a feared invasion after the battle of Hakusonko in 663."
+    },
+    "zh-Hant": {
+     "description": "白村江之戰後為防禦唐、新羅而建的古代山城，位於屋島。"
+    },
+    "zh-Hans": {
+     "description": "白村江之战后为防御唐、新罗而建的古代山城，位于屋岛。"
+    },
+    "ja": {
+     "description": "白村江の戦いの後、唐・新羅に備えて屋島に築かれた古代山城。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-078",
+   "name": "大坂城石垣石切丁場跡",
+   "prefecture": "香川県",
+   "address": "香川県小豆島町",
+   "lat": 34.480256,
+   "lng": 134.301492,
+   "description": "德川時代重建大坂城時開採石材的採石場，留有刻有大名印記的巨石。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "德川時代重建大坂城時開採石材的採石場，留有刻有大名印記的巨石。"
+    },
+    "zh-Hans": {
+     "description": "德川时代重建大坂城时开采石材的采石场，留有刻有大名印记的巨石。"
+    },
+    "en": {
+     "description": "Quarries that supplied stone for rebuilding Osaka Castle, with blocks still bearing the marks of the lords.",
+     "name": "Osaka Castle Stone Quarry Site"
+    },
+    "ja": {
+     "description": "徳川期の大坂城再築の際に石を切り出した丁場の跡。各藩の刻印を残す石がある。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-079",
+   "name": "大山祇神社",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.247887,
+   "lng": 133.005712,
+   "description": "全國大山積神社的總本社，以收藏大量武具聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyamazumi Shrine",
+     "description": "The head shrine of all those dedicated to Oyamazumi, known for its collection of arms and armour."
+    },
+    "zh-Hant": {
+     "description": "全國大山積神社的總本社，以收藏大量武具聞名。"
+    },
+    "zh-Hans": {
+     "description": "全国大山积神社的总本社，以收藏大量武具闻名。"
+    },
+    "ja": {
+     "description": "大山積神をまつる全国の神社の総本社。武具の収蔵で知られる。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-080",
+   "name": "別子銅山跡",
+   "prefecture": "愛媛県",
+   "address": "愛媛県新居浜市",
+   "lat": 33.865278,
+   "lng": 133.328056,
+   "description": "住友家經營283年的銅礦，總產量居日本第二。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%AD%90%E9%8A%85%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Besshi copper mine",
+     "description": "A copper mine run by the Sumitomo family for 283 years, second in Japan in total output."
+    },
+    "zh-Hant": {
+     "description": "住友家經營283年的銅礦，總產量居日本第二。"
+    },
+    "zh-Hans": {
+     "description": "住友家经营283年的铜矿，总产量居日本第二。"
+    },
+    "ja": {
+     "description": "住友家が283年にわたって営んだ銅山。総産銅量は日本第2位。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-081",
+   "name": "龍河洞",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.603164,
+   "lng": 133.745178,
+   "description": "日本三大鐘乳洞之一，洞內留有彌生時代的遺物，為國家史跡及天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%B2%B3%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryūga Cave",
+     "description": "One of Japan's three great limestone caves, with Yayoi remains inside, a Historic Site and Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "日本三大鐘乳洞之一，洞內留有彌生時代的遺物，為國家史跡及天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "日本三大钟乳洞之一，洞内留有弥生时代的遗物，为国家史迹及天然纪念物。"
+    },
+    "ja": {
+     "description": "日本三大鍾乳洞の一つ。弥生時代の遺物も見つかり、国の史跡と天然記念物に指定。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-082",
+   "name": "板付遺跡",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市博多区",
+   "lat": 33.565472,
+   "lng": 130.452806,
+   "description": "日本最早期的水稻耕作與環濠聚落遺跡之一，復原了住居與水田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E4%BB%98%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itazuke Site",
+     "description": "One of the earliest rice-farming and moated villages in Japan, with rebuilt houses and paddies."
+    },
+    "zh-Hant": {
+     "description": "日本最早期的水稻耕作與環濠聚落遺跡之一，復原了住居與水田。"
+    },
+    "zh-Hans": {
+     "description": "日本最早期的水稻耕作与环濠聚落遗迹之一，复原了住居与水田。"
+    },
+    "ja": {
+     "description": "日本で最初期の水稲耕作と環濠集落の遺跡の一つ。住居や水田が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-083",
+   "name": "三井三池炭鉱跡",
+   "prefecture": "福岡県・熊本県",
+   "address": "福岡県大牟田市",
+   "lat": 33.014,
+   "lng": 130.456,
+   "description": "支撐日本近代化的煤礦，1997年閉山，部分設施為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BA%95%E4%B8%89%E6%B1%A0%E7%82%AD%E9%89%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miike coal mine",
+     "description": "A coal mine that powered Japan's modernisation, closed in 1997. Some facilities are World Heritage."
+    },
+    "zh-Hant": {
+     "description": "支撐日本近代化的煤礦，1997年閉山，部分設施為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "支撑日本近代化的煤矿，1997年闭山，部分设施为世界遗产。"
+    },
+    "ja": {
+     "description": "日本の近代化を支えた炭鉱。1997年に閉山し、一部の施設は世界遺産となっている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-084",
+   "name": "八女古墳群",
+   "prefecture": "福岡県",
+   "address": "福岡県八女市",
+   "lat": 33.229858,
+   "lng": 130.552714,
+   "description": "以岩戶山古墳為代表的古墳群，岩戶山古墳為九州北部最大規模。",
+   "source_url": "https://dinov.sakura.ne.jp/wp/?p=752",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "以岩戶山古墳為代表的古墳群，岩戶山古墳為九州北部最大規模。"
+    },
+    "zh-Hans": {
+     "description": "以岩户山古坟为代表的古坟群，岩户山古坟为九州北部最大规模。"
+    },
+    "en": {
+     "description": "A group of tombs on the Yame hills. Iwatoyama is the largest in northern Kyushu.",
+     "name": "Yame Kofun Group"
+    },
+    "ja": {
+     "description": "八女丘陵に広がる古墳群。代表の岩戸山古墳は九州北部で最大規模を誇る。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-085",
+   "name": "大宰府跡",
+   "prefecture": "福岡県",
+   "address": "福岡県太宰府市",
+   "lat": 33.514542,
+   "lng": 130.515144,
+   "description": "7世紀後半起負責外交、軍事與九州內政的官府遺址，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%B0%E5%BA%9C",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "7世紀後半起負責外交、軍事與九州內政的官府遺址，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "7世纪后半起负责外交、军事与九州内政的官府遗址，为特别史迹。"
+    },
+    "en": {
+     "description": "The government headquarters that handled diplomacy, defence and Kyushu affairs from the late 7th century.",
+     "name": "Dazaifu Site"
+    },
+    "ja": {
+     "description": "7世紀後半から外交や軍事、九州の内政を担った役所の跡。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-086",
+   "name": "名護屋城跡",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.530033,
+   "lng": 129.869375,
+   "description": "豐臣秀吉出兵朝鮮時的大本營，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E8%AD%B7%E5%B1%8B%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Castle",
+     "description": "The castle Toyotomi Hideyoshi built as his base for the invasion of Korea, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉出兵朝鮮時的大本營，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉出兵朝鲜时的大本营，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "豊臣秀吉が文禄の役に際して築かせた城の跡。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-087",
+   "name": "吉野ヶ里遺跡",
+   "prefecture": "佐賀県",
+   "address": "佐賀県吉野ヶ里町",
+   "lat": 33.323611,
+   "lng": 130.390694,
+   "description": "彌生時代的大型環濠聚落，復原了望樓與祭殿，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E3%83%B6%E9%87%8C%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoshinogari site",
+     "description": "A huge moated Yayoi settlement with rebuilt watchtowers, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "彌生時代的大型環濠聚落，復原了望樓與祭殿，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "弥生时代的大型环濠聚落，复原了望楼与祭殿，为特别史迹。"
+    },
+    "ja": {
+     "description": "弥生時代の大規模な環濠集落の跡。物見櫓などが復元された国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-088",
+   "name": "泉山磁石場跡",
+   "prefecture": "佐賀県",
+   "address": "佐賀県有田町",
+   "lat": 33.193889,
+   "lng": 129.910278,
+   "description": "有田燒原料陶石的採掘場，為日本瓷器的起點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E5%B1%B1%E7%A3%81%E7%9F%B3%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumiyama Quarry",
+     "description": "The quarry that supplied porcelain stone for Arita ware, where Japanese porcelain began."
+    },
+    "zh-Hant": {
+     "description": "有田燒原料陶石的採掘場，為日本瓷器的起點。"
+    },
+    "zh-Hans": {
+     "description": "有田烧原料陶石的采掘场，为日本瓷器的起点。"
+    },
+    "ja": {
+     "description": "有田焼の原料となる陶石の採掘場。日本の磁器の出発点となった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-089",
+   "name": "出島和蘭商館跡",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.74352,
+   "lng": 129.87302,
+   "description": "江戶時代鎖國期間與荷蘭貿易的扇形人工島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "江戶時代鎖國期間與荷蘭貿易的扇形人工島。"
+    },
+    "zh-Hans": {
+     "description": "江户时代锁国期间与荷兰贸易的扇形人工岛。"
+    },
+    "en": {
+     "description": "A fan-shaped artificial island at Nagasaki, the window for Dutch trade in the Edo period.",
+     "name": "Dejima Dutch Trading Post"
+    },
+    "ja": {
+     "description": "1634年から長崎に築かれた扇形の人工島。オランダ貿易の窓口となった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-090",
+   "name": "泉福寺洞穴",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.204583,
+   "lng": 129.73025,
+   "description": "舊石器時代至彌生時代使用的岩陰遺跡，出土世界最古老級的豆粒文土器。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E7%A6%8F%E5%AF%BA%E6%B4%9E%E7%AA%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "舊石器時代至彌生時代使用的岩陰遺跡，出土世界最古老級的豆粒文土器。"
+    },
+    "zh-Hans": {
+     "description": "旧石器时代至弥生时代使用的岩阴遗迹，出土世界最古老级的豆粒文土器。"
+    },
+    "en": {
+     "description": "A rock shelter used from the Palaeolithic to the Yayoi period, where some of the oldest pottery was found.",
+     "name": "Senpukuji Cave"
+    },
+    "ja": {
+     "description": "旧石器時代から弥生時代まで使われた岩陰遺跡。最古級の豆粒文土器が出土した。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-091",
+   "name": "平戸和蘭商館跡",
+   "prefecture": "長崎県",
+   "address": "長崎県平戸市",
+   "lat": 33.372778,
+   "lng": 129.556944,
+   "description": "江戶初期荷蘭東印度公司設立的貿易據點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%A9%E3%83%B3%E3%83%80%E5%95%86%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "江戶初期荷蘭東印度公司設立的貿易據點。"
+    },
+    "zh-Hans": {
+     "description": "江户初期荷兰东印度公司设立的贸易据点。"
+    },
+    "en": {
+     "description": "The site of the Dutch East India Company's first trading post in Japan.",
+     "name": "Hirado Dutch Trading Post"
+    },
+    "ja": {
+     "description": "オランダ東インド会社が江戸時代初めに設けた貿易の拠点の跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-092",
+   "name": "原の辻遺跡",
+   "prefecture": "長崎県",
+   "address": "長崎県壱岐市",
+   "lat": 33.759444,
+   "lng": 129.753222,
+   "description": "被認為是《魏志倭人傳》所載「一支國」王都的環濠聚落，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E3%81%AE%E8%BE%BB%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harunotsuji Site",
+     "description": "A moated settlement held to be the capital of Iki in the Chinese chronicles, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "被認為是《魏志倭人傳》所載「一支國」王都的環濠聚落，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "被认为是《魏志倭人传》所载「一支国」王都的环濠聚落，为特别史迹。"
+    },
+    "ja": {
+     "description": "「魏志倭人伝」に記された一支国の都とされる環濠集落の跡。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-093",
+   "name": "原城跡",
+   "prefecture": "長崎県",
+   "address": "長崎県南島原市",
+   "lat": 32.6333,
+   "lng": 130.256,
+   "description": "島原之亂中起義軍據守的城，為世界遺產的一部分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "島原之亂中起義軍據守的城，為世界遺產的一部分。"
+    },
+    "zh-Hans": {
+     "description": "岛原之乱中起义军据守的城，为世界遗产的一部分。"
+    },
+    "en": {
+     "description": "The castle held by the rebels of the Shimabara uprising, part of a World Heritage site.",
+     "name": "Hara Castle Ruins"
+    },
+    "ja": {
+     "description": "島原・天草一揆で一揆勢が立てこもった城の跡。世界遺産の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-094",
+   "name": "熊本城",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市中央区",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "description": "加藤清正所築名城，以陡峭的石牆聞名，江戶時代為細川家居城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle",
+     "description": "Kato Kiyomasa's great castle, admired for its stone walls and later held by the Hosokawa family."
+    },
+    "zh-Hant": {
+     "description": "加藤清正所築名城，以陡峭的石牆聞名，江戶時代為細川家居城。"
+    },
+    "zh-Hans": {
+     "description": "加藤清正所筑名城，以陡峭的石墙闻名，江户时代为细川家居城。"
+    },
+    "ja": {
+     "description": "加藤清正が築いた名城。見事な石垣で知られ、江戸時代は細川家の居城だった。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-095",
+   "name": "岡城址",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.969217,
+   "lng": 131.408069,
+   "description": "築於天神山上的山城遺址，相傳為瀧廉太郎〈荒城之月〉的靈感來源。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%9F%8E_%28%E8%B1%8A%E5%BE%8C%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "築於天神山上的山城遺址，相傳為瀧廉太郎〈荒城之月〉的靈感來源。"
+    },
+    "zh-Hans": {
+     "description": "筑于天神山上的山城遗址，相传为泷廉太郎〈荒城之月〉的灵感来源。"
+    },
+    "en": {
+     "description": "A ruined mountain castle associated with Taki Rentaro's song \"Moon over the Ruined Castle\".",
+     "name": "Oka Castle Ruins"
+    },
+    "ja": {
+     "description": "天神山に築かれた山城の跡。滝廉太郎の「荒城の月」ゆかりの地。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-096",
+   "name": "宇佐神宮",
+   "prefecture": "大分県",
+   "address": "大分県宇佐市",
+   "lat": 33.526019,
+   "lng": 131.374627,
+   "description": "全國約44,000座八幡宮的總本社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%BD%90%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usa Jingū",
+     "description": "The head shrine of Japan's roughly 44,000 Hachiman shrines."
+    },
+    "zh-Hant": {
+     "description": "全國約44,000座八幡宮的總本社。"
+    },
+    "zh-Hans": {
+     "description": "全国约44,000座八幡宫的总本社。"
+    },
+    "ja": {
+     "description": "全国に約44,000社ある八幡宮の総本社。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-097",
+   "name": "西都原古墳群",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.117778,
+   "lng": 131.389444,
+   "description": "現存約319座古墳的大型古墳群，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%BD%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitobaru Kofun Cluster",
+     "description": "One of Japan's largest tomb clusters, with 319 surviving mounds, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "現存約319座古墳的大型古墳群，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "现存约319座古坟的大型古坟群，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "高塚墳319基が残る日本最大級の古墳群。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-098",
+   "name": "尚古集成館",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.617306,
+   "lng": 130.57625,
+   "description": "展示島津齊彬集成館事業的博物館，為世界遺產的一部分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%9A%E5%8F%A4%E9%9B%86%E6%88%90%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōko Shūseikan",
+     "description": "A museum of the pioneering industrial works of the lord Shimazu Nariakira, part of a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "展示島津齊彬集成館事業的博物館，為世界遺產的一部分。"
+    },
+    "zh-Hans": {
+     "description": "展示岛津齐彬集成馆事业的博物馆，为世界遗产的一部分。"
+    },
+    "ja": {
+     "description": "島津斉彬の集成館事業を伝える博物館。世界遺産の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-099",
+   "name": "上野原遺跡",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.7119,
+   "lng": 130.802,
+   "description": "繩文時代早期的大型聚落遺跡，今為「上野原繩文之森」公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uenohara",
+     "description": "An early Jomon settlement site, now the Uenohara Jomon no Mori park."
+    },
+    "zh-Hant": {
+     "description": "繩文時代早期的大型聚落遺跡，今為「上野原繩文之森」公園。"
+    },
+    "zh-Hans": {
+     "description": "绳文时代早期的大型聚落遗迹，今为「上野原绳文之森」公园。"
+    },
+    "ja": {
+     "description": "縄文時代早期の集落跡などからなる遺跡。上野原縄文の森として整備されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-100",
+   "name": "首里城",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.217031,
+   "lng": 127.719475,
+   "description": "琉球王國尚氏王朝的居城，以朱紅色的宮殿聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shuri Castle",
+     "description": "The royal castle of the Ryukyu Kingdom, now a public park."
+    },
+    "zh-Hant": {
+     "description": "琉球王國尚氏王朝的居城，以朱紅色的宮殿聞名。"
+    },
+    "zh-Hans": {
+     "description": "琉球王国尚氏王朝的居城，以朱红色的宫殿闻名。"
+    },
+    "ja": {
+     "description": "琉球王国の尚氏の居城。首里城公園として整備されている。"
+    }
+   }
+  },
+  {
+   "id": "shiseki101-101",
+   "name": "斎場御嶽",
+   "prefecture": "沖縄県",
+   "address": "沖縄県南城市",
+   "lat": 26.173333,
+   "lng": 127.826667,
+   "description": "琉球王國地位最高的聖地，15至16世紀尚真王時代的御嶽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E5%A0%B4%E5%BE%A1%E5%B6%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sefa-utaki",
+     "description": "The most sacred site of the Ryukyu Kingdom, dating from the reign of King Sho Shin."
+    },
+    "zh-Hant": {
+     "description": "琉球王國地位最高的聖地，15至16世紀尚真王時代的御嶽。"
+    },
+    "zh-Hans": {
+     "description": "琉球王国地位最高的圣地，15至16世纪尚真王时代的御岳。"
+    },
+    "ja": {
+     "description": "琉球王国で最も格の高い聖地。15世紀から16世紀、尚真王の時代の御嶽とされる。"
+    }
+   }
+  }
+ ]
+}

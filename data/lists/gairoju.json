@@ -1,0 +1,2643 @@
+{
+ "id": "gairoju",
+ "name": "新・日本街路樹百景",
+ "description": "讀賣新聞於1994年為創刊120週年選出的100處行道樹景觀。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%97%A5%E6%9C%AC%E8%A1%97%E8%B7%AF%E6%A8%B9100%E6%99%AF",
+  "https://j100s.com/gairoju.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "讀賣新聞於1994年為創刊120週年選出的100處行道樹景觀。"
+  },
+  "zh-Hans": {
+   "description": "读卖新闻于1994年为创刊120周年选出的100处行道树景观。"
+  },
+  "en": {
+   "name": "100 New Views of Street Trees",
+   "description": "100 tree-lined streets chosen in 1994 for the Yomiuri Shimbun's 120th anniversary."
+  },
+  "ja": {
+   "description": "読売新聞社が創刊120年を記念して1994年に発表した街路樹の景観100か所。",
+   "name": "新・日本街路樹百景"
+  }
+ },
+ "places": [
+  {
+   "id": "gairoju-001",
+   "name": "赤松街道",
+   "prefecture": "北海道",
+   "address": "北海道七飯町",
+   "lat": 41.89569,
+   "lng": 140.69439,
+   "description": "位於北海道的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-002",
+   "name": "二十間道路桜並木",
+   "prefecture": "北海道",
+   "address": "北海道静内町",
+   "lat": 42.34128,
+   "lng": 142.36858,
+   "description": "位於北海道的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-003",
+   "name": "官庁街通り",
+   "prefecture": "青森県",
+   "address": "青森県十和田湖町",
+   "lat": 40.58636,
+   "lng": 141.10906,
+   "description": "位於青森縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-004",
+   "name": "国道7号線バイパス",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.823611,
+   "lng": 140.741278,
+   "description": "位於青森縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%937%E5%8F%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-005",
+   "name": "中尊寺・月見坂の杉並木",
+   "prefecture": "岩手県",
+   "address": "岩手県平泉町",
+   "lat": 39.001528,
+   "lng": 141.102722,
+   "description": "位於岩手縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B0%8A%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-006",
+   "name": "鍋屋敷の松並木",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.70208,
+   "lng": 141.1545,
+   "description": "位於岩手縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-007",
+   "name": "県庁前のトチノキ並木",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.70208,
+   "lng": 141.1545,
+   "description": "位於岩手縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-008",
+   "name": "定禅寺通",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.26822,
+   "lng": 140.86942,
+   "description": "位於宮城縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-009",
+   "name": "一目千本桜",
+   "prefecture": "宮城県",
+   "address": "宮城県大河原町、柴田町",
+   "lat": 38.0675,
+   "lng": 140.813056,
+   "description": "位於宮城縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-010",
+   "name": "武家屋敷通り",
+   "prefecture": "秋田県",
+   "address": "秋田県角館町",
+   "lat": 39.59628,
+   "lng": 140.56203,
+   "description": "位於秋田縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-011",
+   "name": "松・杉並木",
+   "prefecture": "秋田県",
+   "address": "秋田県千畑町",
+   "lat": 39.46164,
+   "lng": 140.58214,
+   "description": "位於秋田縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-012",
+   "name": "羽黒山の杉並木",
+   "prefecture": "山形県",
+   "address": "山形県羽黒町",
+   "lat": 38.7008,
+   "lng": 139.9825,
+   "description": "位於山形縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%BB%92%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-013",
+   "name": "まほろばの緑道",
+   "prefecture": "山形県",
+   "address": "山形県高畠町",
+   "lat": 38.00275,
+   "lng": 140.18908,
+   "description": "位於山形縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-014",
+   "name": "南湖公園の赤松",
+   "prefecture": "福島県",
+   "address": "福島県白河市",
+   "lat": 37.11,
+   "lng": 140.22,
+   "description": "位於福島縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanko Park",
+     "description": "A tree-lined street in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的行道树。"
+    },
+    "ja": {
+     "description": "福島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-015",
+   "name": "学園東大通り",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.08347,
+   "lng": 140.07644,
+   "description": "位於茨城縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-016",
+   "name": "昭和通り",
+   "prefecture": "茨城県",
+   "address": "茨城県ひたちなか市",
+   "lat": 36.39669,
+   "lng": 140.53467,
+   "description": "位於茨城縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-017",
+   "name": "日光杉並木",
+   "prefecture": "栃木県",
+   "address": "栃木県今市市、日光市",
+   "lat": 36.72,
+   "lng": 139.69,
+   "description": "位於栃木縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%89%E4%B8%A6%E6%9C%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cedar Avenue of Nikkō",
+     "description": "A tree-lined street in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的行道树。"
+    },
+    "ja": {
+     "description": "栃木県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-018",
+   "name": "県庁前のトチノキ並木",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.55511,
+   "lng": 139.88256,
+   "description": "位於栃木縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-019",
+   "name": "前橋駅前通りケヤキ並木",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.3895,
+   "lng": 139.06344,
+   "description": "位於群馬縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-020",
+   "name": "いずみ緑道",
+   "prefecture": "群馬県",
+   "address": "群馬県大泉町",
+   "lat": 36.264062,
+   "lng": 139.40532,
+   "description": "位於群馬縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-021",
+   "name": "国道463号線",
+   "prefecture": "埼玉県",
+   "address": "埼玉県浦和市～所沢市",
+   "lat": 35.896878,
+   "lng": 139.767919,
+   "description": "位於埼玉縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93463%E5%8F%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-022",
+   "name": "東京外郭環状道路環境施設帯",
+   "prefecture": "埼玉県",
+   "address": "埼玉県三郷市～和光市",
+   "lat": 35.83014,
+   "lng": 139.87233,
+   "description": "位於埼玉縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-023",
+   "name": "あすみ大通り",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.60728,
+   "lng": 140.10636,
+   "description": "位於千葉縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-024",
+   "name": "常磐平けやき通り",
+   "prefecture": "千葉県",
+   "address": "千葉県松戸市",
+   "lat": 35.78764,
+   "lng": 139.90317,
+   "description": "位於千葉縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-025",
+   "name": "桜田通り",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.69,
+   "lng": 139.75,
+   "description": "位於東京都的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-026",
+   "name": "表参道ケヤキ並木",
+   "prefecture": "東京都",
+   "address": "東京都港区、渋谷区",
+   "lat": 35.65803,
+   "lng": 139.75153,
+   "description": "位於東京都的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-027",
+   "name": "絵画館前イチョウ並木",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.65803,
+   "lng": 139.75153,
+   "description": "位於東京都的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-028",
+   "name": "馬場大門ケヤキ並木",
+   "prefecture": "東京都",
+   "address": "東京都府中市",
+   "lat": 35.6694,
+   "lng": 139.4775,
+   "description": "位於東京都的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-029",
+   "name": "山下公園通り",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.45033,
+   "lng": 139.63422,
+   "description": "位於神奈川縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-030",
+   "name": "国道16号線",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市",
+   "lat": 35.459442,
+   "lng": 139.623516,
+   "description": "位於神奈川縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%9316%E5%8F%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-031",
+   "name": "東海道松並木",
+   "prefecture": "神奈川県",
+   "address": "神奈川県大磯町",
+   "lat": 35.30689,
+   "lng": 139.31131,
+   "description": "位於神奈川縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-032",
+   "name": "門田のハザ並木",
+   "prefecture": "新潟県",
+   "address": "新潟県中之口町",
+   "lat": 37.71736,
+   "lng": 138.968,
+   "description": "位於新潟縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-033",
+   "name": "朝日町のメタセコイア",
+   "prefecture": "新潟県",
+   "address": "新潟県豊栄市",
+   "lat": 37.918613,
+   "lng": 139.22574,
+   "description": "位於新潟縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-034",
+   "name": "市道牛島蜷川1号線",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.69592,
+   "lng": 137.21369,
+   "description": "位於富山縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-035",
+   "name": "八丁道",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.736167,
+   "lng": 137.016472,
+   "description": "位於富山縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%81%E9%81%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hatchō-michi",
+     "description": "A tree-lined street in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的行道树。"
+    },
+    "ja": {
+     "description": "富山県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-036",
+   "name": "百間掘通り",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56106,
+   "lng": 136.6565,
+   "description": "位於石川縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-037",
+   "name": "広坂大通り",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.560745,
+   "lng": 136.6578,
+   "description": "位於石川縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-038",
+   "name": "平泉寺参道",
+   "prefecture": "福井県",
+   "address": "福井県勝山市",
+   "lat": 36.043917,
+   "lng": 136.542111,
+   "description": "位於福井縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B3%89%E5%AF%BA%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-039",
+   "name": "平和通り",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.66214,
+   "lng": 138.56822,
+   "description": "位於山梨縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-040",
+   "name": "アカマツ並木",
+   "prefecture": "山梨県",
+   "address": "山梨県河口湖町",
+   "lat": 35.50125,
+   "lng": 138.76511,
+   "description": "位於山梨縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-041",
+   "name": "松本城北側のカツラ並木",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238889,
+   "lng": 137.969167,
+   "description": "位於長野縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Castle",
+     "description": "A tree-lined street in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的行道树。"
+    },
+    "ja": {
+     "description": "長野県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-042",
+   "name": "旧軽井沢のカラマツ並木",
+   "prefecture": "長野県",
+   "address": "長野県軽井沢町",
+   "lat": 36.34842,
+   "lng": 138.59703,
+   "description": "位於長野縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-043",
+   "name": "本郷町通り",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.421587,
+   "lng": 136.751166,
+   "description": "位於岐阜縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-044",
+   "name": "千本松原",
+   "prefecture": "岐阜県",
+   "address": "岐阜県海津町",
+   "lat": 35.138889,
+   "lng": 136.668889,
+   "description": "位於岐阜縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%9C%AC%E6%9D%BE%E5%8E%9F_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senbonmatsubara",
+     "description": "A tree-lined street in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的行道树。"
+    },
+    "ja": {
+     "description": "岐阜県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-045",
+   "name": "東熊堂線のナンキンハゼ並木",
+   "prefecture": "静岡県",
+   "address": "静岡県沼津市",
+   "lat": 35.122894,
+   "lng": 138.86152,
+   "description": "位於靜岡縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-046",
+   "name": "旧東海道松並木",
+   "prefecture": "静岡県",
+   "address": "静岡県舞阪町",
+   "lat": 34.68742,
+   "lng": 137.60794,
+   "description": "位於靜岡縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-047",
+   "name": "久屋大通",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.173791,
+   "lng": 136.908165,
+   "description": "位於愛知縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%B1%8B%E5%A4%A7%E9%80%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hisaya-odori Avenue",
+     "description": "A tree-lined street in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的行道树。"
+    },
+    "ja": {
+     "description": "愛知県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-048",
+   "name": "クスノキ通り",
+   "prefecture": "愛知県",
+   "address": "愛知県豊橋市",
+   "lat": 34.76917,
+   "lng": 137.39153,
+   "description": "位於愛知縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-049",
+   "name": "中央通り",
+   "prefecture": "三重県",
+   "address": "三重県四日市市",
+   "lat": 34.971084,
+   "lng": 136.612216,
+   "description": "位於三重縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-050",
+   "name": "塩浜の工場街路樹",
+   "prefecture": "三重県",
+   "address": "三重県四日市市",
+   "lat": 34.929366,
+   "lng": 136.61742,
+   "description": "位於三重縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-051",
+   "name": "三多気の山桜並木",
+   "prefecture": "三重県",
+   "address": "三重県美杉村",
+   "lat": 34.521944,
+   "lng": 136.224406,
+   "description": "位於三重縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-052",
+   "name": "官庁街のクスノキ並木",
+   "prefecture": "滋賀県",
+   "address": "滋賀県八日市市",
+   "lat": 35.110433,
+   "lng": 136.201874,
+   "description": "位於滋賀縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-053",
+   "name": "マキノ高原のメタセコイア",
+   "prefecture": "滋賀県",
+   "address": "滋賀県マキノ町",
+   "lat": 35.496222,
+   "lng": 136.033556,
+   "description": "位於滋賀縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AD%E3%83%8E%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Makino-kogen",
+     "description": "A tree-lined street in Shiga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的行道树。"
+    },
+    "ja": {
+     "description": "滋賀県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-054",
+   "name": "烏丸通",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-055",
+   "name": "加茂街道",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.05474,
+   "lng": 135.752822,
+   "description": "位於京都府的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%8C%82%E8%A1%97%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamo Kaidō",
+     "description": "A tree-lined street in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的行道树。"
+    },
+    "ja": {
+     "description": "京都府にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-056",
+   "name": "御堂筋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.69375,
+   "lng": 135.50211,
+   "description": "位於大阪府的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-057",
+   "name": "中之島通",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.692845,
+   "lng": 135.505432,
+   "description": "位於大阪府的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-058",
+   "name": "フェニックス通り",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市",
+   "lat": 34.57333,
+   "lng": 135.483,
+   "description": "位於大阪府的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-059",
+   "name": "ポートピア大通り",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.69017,
+   "lng": 135.19544,
+   "description": "位於兵庫縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-060",
+   "name": "大手前通り",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.81517,
+   "lng": 134.68539,
+   "description": "位於兵庫縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-061",
+   "name": "橘通り",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.73383,
+   "lng": 135.40633,
+   "description": "位於兵庫縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-062",
+   "name": "法隆寺参道",
+   "prefecture": "奈良県",
+   "address": "奈良県斑鳩町",
+   "lat": 34.614444,
+   "lng": 135.734167,
+   "description": "位於奈良縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E9%9A%86%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hōryū-ji Temple",
+     "description": "A tree-lined street in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的行道树。"
+    },
+    "ja": {
+     "description": "奈良県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-063",
+   "name": "橿原神宮参道",
+   "prefecture": "奈良県",
+   "address": "奈良県橿原市",
+   "lat": 34.488333,
+   "lng": 135.786111,
+   "description": "位於奈良縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A9%BF%E5%8E%9F%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashihara Jingū",
+     "description": "A tree-lined street in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的行道树。"
+    },
+    "ja": {
+     "description": "奈良県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-064",
+   "name": "けやき大通",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.23036,
+   "lng": 135.17075,
+   "description": "位於和歌山縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-065",
+   "name": "築地通り",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.23036,
+   "lng": 135.17075,
+   "description": "位於和歌山縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-066",
+   "name": "ときめきラインの松並木",
+   "prefecture": "鳥取県",
+   "address": "鳥取県大山町",
+   "lat": 35.51069,
+   "lng": 133.49606,
+   "description": "位於鳥取縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-067",
+   "name": "シュロ並木",
+   "prefecture": "鳥取県",
+   "address": "鳥取県羽合町",
+   "lat": 35.48992,
+   "lng": 133.86469,
+   "description": "位於鳥取縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-068",
+   "name": "塩見縄手の松並木",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.478303,
+   "lng": 133.050678,
+   "description": "位於島根縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E8%A6%8B%E7%B8%84%E6%89%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiomi Nawate",
+     "description": "A tree-lined street in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的行道树。"
+    },
+    "ja": {
+     "description": "島根県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-069",
+   "name": "チェリーロード",
+   "prefecture": "島根県",
+   "address": "島根県島根町",
+   "lat": 35.56375,
+   "lng": 133.06267,
+   "description": "位於島根縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-070",
+   "name": "西川緑道",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.65511,
+   "lng": 133.91958,
+   "description": "位於岡山縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-071",
+   "name": "美観地区の柳並木",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.58508,
+   "lng": 133.77211,
+   "description": "位於岡山縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-072",
+   "name": "平和大通り",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.3914,
+   "lng": 132.4519,
+   "description": "位於廣島縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-073",
+   "name": "蔵本通り",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.24922,
+   "lng": 132.56572,
+   "description": "位於廣島縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-074",
+   "name": "パークロード",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.17803,
+   "lng": 131.47378,
+   "description": "位於山口縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-075",
+   "name": "常磐通り",
+   "prefecture": "山口県",
+   "address": "山口県宇部市",
+   "lat": 33.95158,
+   "lng": 131.24672,
+   "description": "位於山口縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-076",
+   "name": "ワシントンヤシ並木",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.07028,
+   "lng": 134.55494,
+   "description": "位於德島縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-077",
+   "name": "うだつの町の柳並木",
+   "prefecture": "徳島県",
+   "address": "徳島県脇町",
+   "lat": 34.07061,
+   "lng": 134.14928,
+   "description": "位於德島縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-078",
+   "name": "中央通り",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.341389,
+   "lng": 134.047778,
+   "description": "位於香川縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A_%28%E9%AB%98%E6%9D%BE%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chūō-dōri (Takamatsu)",
+     "description": "A tree-lined street in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的行道树。"
+    },
+    "ja": {
+     "description": "香川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-079",
+   "name": "高松空港線",
+   "prefecture": "香川県",
+   "address": "香川県高松市、香南町",
+   "lat": 34.229944,
+   "lng": 134.028306,
+   "description": "位於香川縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%9C%8C%E9%81%9345%E5%8F%B7%E9%AB%98%E6%9D%BE%E7%A9%BA%E6%B8%AF%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-080",
+   "name": "ワシントンヤシ通り",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.22331,
+   "lng": 132.56056,
+   "description": "位於愛媛縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-081",
+   "name": "ヤマモモ通り",
+   "prefecture": "愛媛県",
+   "address": "愛媛県内子町",
+   "lat": 33.53303,
+   "lng": 132.65828,
+   "description": "位於愛媛縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-082",
+   "name": "追手筋",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.56216,
+   "lng": 133.53747,
+   "description": "位於高知縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%BD%E6%89%8B%E7%AD%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Outesuji",
+     "description": "A tree-lined street in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的行道树。"
+    },
+    "ja": {
+     "description": "高知県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-083",
+   "name": "けやき通り",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.585556,
+   "lng": 130.394444,
+   "description": "位於福岡縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%82%84%E3%81%8D%E9%80%9A%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kokutai Dōro",
+     "description": "A tree-lined street in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的行道树。"
+    },
+    "ja": {
+     "description": "福岡県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-084",
+   "name": "柳坂曽根のハゼ並木",
+   "prefecture": "福岡県",
+   "address": "福岡県久留米市",
+   "lat": 33.31925,
+   "lng": 130.50833,
+   "description": "位於福岡縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-085",
+   "name": "中原－日明通り",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.88342,
+   "lng": 130.87519,
+   "description": "位於福岡縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-086",
+   "name": "東唐津久里線",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.450884,
+   "lng": 129.98092,
+   "description": "位於佐賀縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-087",
+   "name": "虹の松原",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市、浜玉町",
+   "lat": 33.444056,
+   "lng": 130.013556,
+   "description": "位於佐賀縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%81%AE%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijinomatsubara",
+     "description": "A tree-lined street in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的行道树。"
+    },
+    "ja": {
+     "description": "佐賀県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-088",
+   "name": "セントポール通り",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.74953,
+   "lng": 129.87964,
+   "description": "位於長崎縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-089",
+   "name": "姫の松原",
+   "prefecture": "長崎県",
+   "address": "長崎県小値賀町",
+   "lat": 33.191,
+   "lng": 129.05886,
+   "description": "位於長崎縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-090",
+   "name": "第二空港線",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市、益城町",
+   "lat": 32.803,
+   "lng": 130.70786,
+   "description": "位於熊本縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-091",
+   "name": "大津街道",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市、菊陽町",
+   "lat": 32.803,
+   "lng": 130.70786,
+   "description": "位於熊本縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-092",
+   "name": "臨海産業道路",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.245389,
+   "lng": 131.584972,
+   "description": "位於大分縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E7%9C%8C%E9%81%9322%E5%8F%B7%E5%A4%A7%E5%9C%A8%E5%A4%A7%E5%88%86%E6%B8%AF%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-093",
+   "name": "アメリカフウ並木",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.23956,
+   "lng": 131.60936,
+   "description": "位於大分縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-094",
+   "name": "県庁楠並木通り",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.90772,
+   "lng": 131.42019,
+   "description": "位於宮崎縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-095",
+   "name": "フェニックス・ワシントンヤシ並木",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.916628,
+   "lng": 131.423272,
+   "description": "位於宮崎縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93220%E5%8F%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-096",
+   "name": "歴史と文化の道",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.59681,
+   "lng": 130.55714,
+   "description": "位於鹿兒島縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-097",
+   "name": "ナポリ通り",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.59681,
+   "lng": 130.55714,
+   "description": "位於鹿兒島縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-098",
+   "name": "那覇空港通り",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.195833,
+   "lng": 127.645833,
+   "description": "位於沖繩縣的行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%A6%87%E7%A9%BA%E6%B8%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naha Airport",
+     "description": "A tree-lined street in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的行道树。"
+    },
+    "ja": {
+     "description": "沖縄県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-099",
+   "name": "ホウオウボク並木",
+   "prefecture": "沖縄県",
+   "address": "沖縄県糸満市",
+   "lat": 26.1235,
+   "lng": 127.66578,
+   "description": "位於沖繩縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある街路樹。"
+    }
+   }
+  },
+  {
+   "id": "gairoju-100",
+   "name": "ヤシ並木",
+   "prefecture": "沖縄県",
+   "address": "沖縄県北谷町、嘉手納町",
+   "lat": 26.32003,
+   "lng": 127.76386,
+   "description": "位於沖繩縣的行道樹。",
+   "source_url": "https://j100s.com/gairoju.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的行道樹。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的行道树。"
+    },
+    "en": {
+     "description": "A tree-lined street in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある街路樹。"
+    }
+   }
+  }
+ ]
+}

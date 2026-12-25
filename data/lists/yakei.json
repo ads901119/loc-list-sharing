@@ -1,0 +1,2529 @@
+{
+ "id": "yakei",
+ "name": "夜景100選",
+ "description": "夜景100選事務局於2004年經公開徵選後選定的夜景名所。",
+ "source_urls": [
+  "https://j100s.com/yakei.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "夜景100選事務局於2004年經公開徵選後選定的夜景名所。"
+  },
+  "zh-Hans": {
+   "description": "夜景100选事务局于2004年经公开征选后选定的夜景名所。"
+  },
+  "en": {
+   "name": "100 Night Views",
+   "description": "Night view spots chosen in 2004 by a non-profit after public nominations."
+  },
+  "ja": {
+   "description": "夜景100選事務局が公募と審査を経て2004年に選定した夜景の名所。",
+   "name": "夜景100選"
+  }
+ },
+ "places": [
+  {
+   "id": "yakei-001",
+   "name": "函館山（日本三大夜景）",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.759167,
+   "lng": 140.704444,
+   "description": "位於北海道的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hakodate",
+     "description": "A night view spot in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夜景名所。"
+    },
+    "ja": {
+     "description": "北海道にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-002",
+   "name": "藻岩山",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.0225,
+   "lng": 141.322222,
+   "description": "位於北海道的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%BB%E5%B2%A9%E5%B1%B1_%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Moiwa",
+     "description": "A night view spot in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夜景名所。"
+    },
+    "ja": {
+     "description": "北海道にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-003",
+   "name": "天狗山",
+   "prefecture": "北海道",
+   "address": "北海道小樽市",
+   "lat": 43.168389,
+   "lng": 140.969806,
+   "description": "位於北海道的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8B%97%E5%B1%B1_%28%E5%B0%8F%E6%A8%BD%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tengu",
+     "description": "A night view spot in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夜景名所。"
+    },
+    "ja": {
+     "description": "北海道にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-004",
+   "name": "JRタワー展望室T38",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.0619,
+   "lng": 141.3544,
+   "description": "位於北海道的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-005",
+   "name": "釜臥山",
+   "prefecture": "青森県",
+   "address": "青森県むつ市",
+   "lat": 41.278611,
+   "lng": 141.12,
+   "description": "位於青森縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E8%87%A5%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kamafuse",
+     "description": "A night view spot in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的夜景名所。"
+    },
+    "ja": {
+     "description": "青森県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-006",
+   "name": "ホテルヴィラシティー雲谷",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.8228,
+   "lng": 140.7469,
+   "description": "位於青森縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-007",
+   "name": "岩山公園",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.70208,
+   "lng": 141.1545,
+   "description": "位於岩手縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-008",
+   "name": "住友生命仙台中央ビル SS30",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.26822,
+   "lng": 140.86942,
+   "description": "位於宮城縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-009",
+   "name": "セリオン",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.752444,
+   "lng": 140.061944,
+   "description": "位於秋田縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AA%E3%82%AA%E3%83%B3_%28%E7%A7%8B%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-010",
+   "name": "舞鶴公園",
+   "prefecture": "山形県",
+   "address": "山形県天童市",
+   "lat": 38.36211,
+   "lng": 140.37844,
+   "description": "位於山形縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-011",
+   "name": "眺海の森",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.858139,
+   "lng": 139.9805,
+   "description": "位於山形縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%BA%E6%B5%B7%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chōkai no Mori",
+     "description": "A night view spot in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的夜景名所。"
+    },
+    "ja": {
+     "description": "山形県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-012",
+   "name": "信夫山",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.776028,
+   "lng": 140.474306,
+   "description": "位於福島縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E5%A4%AB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shinobu",
+     "description": "A night view spot in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的夜景名所。"
+    },
+    "ja": {
+     "description": "福島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-013",
+   "name": "筑波スカイライン",
+   "prefecture": "茨城県",
+   "address": "茨城県石岡市",
+   "lat": 36.1908,
+   "lng": 140.2872,
+   "description": "位於茨城縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-014",
+   "name": "太平山",
+   "prefecture": "栃木県",
+   "address": "栃木県栃木市",
+   "lat": 36.365028,
+   "lng": 139.690194,
+   "description": "位於栃木縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%B1%B1_%28%E6%A0%83%E6%9C%A8%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōhira",
+     "description": "A night view spot in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的夜景名所。"
+    },
+    "ja": {
+     "description": "栃木県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-015",
+   "name": "織姫公園",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.34017,
+   "lng": 139.44972,
+   "description": "位於栃木縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-016",
+   "name": "群馬県庁展望ホール",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.3895,
+   "lng": 139.06344,
+   "description": "位於群馬縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-017",
+   "name": "大パノラマ夜景展望台",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.3895,
+   "lng": 139.06344,
+   "description": "位於群馬縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-018",
+   "name": "美の山公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市",
+   "lat": 35.99178,
+   "lng": 139.08547,
+   "description": "位於埼玉縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-019",
+   "name": "きみさらずタワー",
+   "prefecture": "千葉県",
+   "address": "千葉県木更津市",
+   "lat": 35.379639,
+   "lng": 139.937667,
+   "description": "位於千葉縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%BF%E3%81%95%E3%82%89%E3%81%9A%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kimisarazu Tower",
+     "description": "A night view spot in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的夜景名所。"
+    },
+    "ja": {
+     "description": "千葉県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-020",
+   "name": "飯岡刑部岬",
+   "prefecture": "千葉県",
+   "address": "千葉県旭市",
+   "lat": 35.70068,
+   "lng": 140.728489,
+   "description": "位於千葉縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-021",
+   "name": "東京タワー",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.658611,
+   "lng": 139.745556,
+   "description": "位於東京都的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Tower",
+     "description": "A night view spot in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的夜景名所。"
+    },
+    "ja": {
+     "description": "東京都にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-022",
+   "name": "六本木ヒルズ大展望台 東京シティビュー",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.660329,
+   "lng": 139.730276,
+   "description": "位於東京都的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-023",
+   "name": "都庁",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.69389,
+   "lng": 139.70342,
+   "description": "位於東京都的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-024",
+   "name": "サンシャイン60",
+   "prefecture": "東京都",
+   "address": "東京都豊島区",
+   "lat": 35.729583,
+   "lng": 139.717778,
+   "description": "位於東京都的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B360",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sunshine 60",
+     "description": "A night view spot in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的夜景名所。"
+    },
+    "ja": {
+     "description": "東京都にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-025",
+   "name": "フジテレビ球体展望室",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.65803,
+   "lng": 139.75153,
+   "description": "位於東京都的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-026",
+   "name": "ランドマークタワー スカイガーデン",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.45033,
+   "lng": 139.63422,
+   "description": "位於神奈川縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-027",
+   "name": "横浜港大さん橋国際客船ターミナル",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.4509,
+   "lng": 139.6471,
+   "description": "位於神奈川縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E3%81%95%E3%82%93%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-028",
+   "name": "湘南平",
+   "prefecture": "神奈川県",
+   "address": "神奈川県平塚市",
+   "lat": 35.320556,
+   "lng": 139.309722,
+   "description": "位於神奈川縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%98%E5%8D%97%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōnandaira",
+     "description": "A night view spot in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的夜景名所。"
+    },
+    "ja": {
+     "description": "神奈川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-029",
+   "name": "菜の花台",
+   "prefecture": "神奈川県",
+   "address": "神奈川県秦野市",
+   "lat": 35.37472,
+   "lng": 139.22011,
+   "description": "位於神奈川縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-030",
+   "name": "笛吹川フルーツ公園（新日本三大夜景）",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.702222,
+   "lng": 138.665278,
+   "description": "位於山梨縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E7%AC%9B%E5%90%B9%E5%B7%9D%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamanashi Fuefukigawa Fruit Park",
+     "description": "A night view spot in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的夜景名所。"
+    },
+    "ja": {
+     "description": "山梨県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-031",
+   "name": "新倉浅間神社",
+   "prefecture": "山梨県",
+   "address": "山梨県富士吉田市",
+   "lat": 35.502049,
+   "lng": 138.79153,
+   "description": "位於山梨縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-032",
+   "name": "朱鷺メッセ展望室",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.91619,
+   "lng": 139.03639,
+   "description": "位於新潟縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-033",
+   "name": "弥彦山",
+   "prefecture": "新潟県",
+   "address": "新潟県弥彦村",
+   "lat": 37.704722,
+   "lng": 138.808889,
+   "description": "位於新潟縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E5%BD%A6%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yahiko",
+     "description": "A night view spot in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的夜景名所。"
+    },
+    "ja": {
+     "description": "新潟県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-034",
+   "name": "富山市役所",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.695889,
+   "lng": 137.213639,
+   "description": "位於富山縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E5%BD%B9%E6%89%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama City Hall",
+     "description": "A night view spot in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的夜景名所。"
+    },
+    "ja": {
+     "description": "富山県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-035",
+   "name": "二上山",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.78301,
+   "lng": 137.016169,
+   "description": "位於富山縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-036",
+   "name": "卯辰山",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.5732,
+   "lng": 136.6778,
+   "description": "位於石川縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%AF%E8%BE%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Utatsu",
+     "description": "A night view spot in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的夜景名所。"
+    },
+    "ja": {
+     "description": "石川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-037",
+   "name": "石川県庁",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56106,
+   "lng": 136.6565,
+   "description": "位於石川縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-038",
+   "name": "村国山",
+   "prefecture": "福井県",
+   "address": "福井県越前市",
+   "lat": 35.906078,
+   "lng": 136.176407,
+   "description": "位於福井縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-039",
+   "name": "姨捨SA",
+   "prefecture": "長野県",
+   "address": "長野県更埴市",
+   "lat": 36.496725,
+   "lng": 138.096889,
+   "description": "位於長野縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%A8%E6%8D%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-040",
+   "name": "城山公園",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.245667,
+   "lng": 137.954306,
+   "description": "位於長野縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%9D%BE%E6%9C%AC%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-041",
+   "name": "立石公園",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.054139,
+   "lng": 138.122556,
+   "description": "位於長野縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E7%9F%B3%E5%85%AC%E5%9C%92_%28%E8%AB%8F%E8%A8%AA%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-042",
+   "name": "金華山",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.433333,
+   "lng": 136.781389,
+   "description": "位於岐阜縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E8%8F%AF%E5%B1%B1_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kinka",
+     "description": "A night view spot in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的夜景名所。"
+    },
+    "ja": {
+     "description": "岐阜県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-043",
+   "name": "池田山",
+   "prefecture": "岐阜県",
+   "address": "岐阜県池田町",
+   "lat": 35.441111,
+   "lng": 136.516944,
+   "description": "位於岐阜縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E5%B1%B1_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ikeda",
+     "description": "A night view spot in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的夜景名所。"
+    },
+    "ja": {
+     "description": "岐阜県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-044",
+   "name": "伊豆スカイライン",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆エリア",
+   "lat": 35.120278,
+   "lng": 139.039722,
+   "description": "位於靜岡縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-045",
+   "name": "熱海城",
+   "prefecture": "静岡県",
+   "address": "静岡県熱海市",
+   "lat": 35.086389,
+   "lng": 139.078611,
+   "description": "位於靜岡縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E6%B5%B7%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atami Castle",
+     "description": "A night view spot in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的夜景名所。"
+    },
+    "ja": {
+     "description": "静岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-046",
+   "name": "富士川SA",
+   "prefecture": "静岡県",
+   "address": "静岡県富士市",
+   "lat": 35.158706,
+   "lng": 138.618322,
+   "description": "位於靜岡縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B7%9D%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-047",
+   "name": "東山スカイタワー",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.156686,
+   "lng": 136.978814,
+   "description": "位於愛知縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E3%82%B9%E3%82%AB%E3%82%A4%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashiyama Sky Tower",
+     "description": "A night view spot in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的夜景名所。"
+    },
+    "ja": {
+     "description": "愛知県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-048",
+   "name": "蔵王山展望台",
+   "prefecture": "愛知県",
+   "address": "愛知県田原市",
+   "lat": 34.66875,
+   "lng": 137.26422,
+   "description": "位於愛知縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-049",
+   "name": "垂坂公園・羽津山緑地",
+   "prefecture": "三重県",
+   "address": "三重県四日市市",
+   "lat": 34.971084,
+   "lng": 136.612216,
+   "description": "位於三重縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-050",
+   "name": "比叡山ドライブウエイ",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.017785,
+   "lng": 135.854812,
+   "description": "位於滋賀縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-051",
+   "name": "将軍塚 東山山頂公園",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-052",
+   "name": "比叡山ドライブウエイ",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-053",
+   "name": "万灯呂山展望台",
+   "prefecture": "京都府",
+   "address": "京都府井手町",
+   "lat": 34.800528,
+   "lng": 135.814479,
+   "description": "位於京都府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-054",
+   "name": "梅田スカイビル空中庭園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.700013,
+   "lng": 135.497728,
+   "description": "位於大阪府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-055",
+   "name": "WTC",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.69375,
+   "lng": 135.50211,
+   "description": "位於大阪府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-056",
+   "name": "信貴生駒スカイライン",
+   "prefecture": "大阪府",
+   "address": "大阪府東大阪市、八尾市",
+   "lat": 34.67936,
+   "lng": 135.60089,
+   "description": "位於大阪府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-057",
+   "name": "東大阪市役所",
+   "prefecture": "大阪府",
+   "address": "大阪府東大阪市",
+   "lat": 34.67936,
+   "lng": 135.60089,
+   "description": "位於大阪府的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-058",
+   "name": "五月山",
+   "prefecture": "大阪府",
+   "address": "大阪府池田市",
+   "lat": 34.8375,
+   "lng": 135.438611,
+   "description": "位於大阪府的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Satsuki",
+     "description": "A night view spot in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夜景名所。"
+    },
+    "ja": {
+     "description": "大阪府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-059",
+   "name": "泉大津PA",
+   "prefecture": "大阪府",
+   "address": "大阪府泉大津市",
+   "lat": 34.508139,
+   "lng": 135.395833,
+   "description": "位於大阪府的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E5%A4%A7%E6%B4%A5%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%AA%E3%82%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-060",
+   "name": "摩耶山（日本三大夜景）",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.716667,
+   "lng": 135.2,
+   "description": "位於兵庫縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%91%A9%E8%80%B6%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Maya",
+     "description": "A night view spot in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夜景名所。"
+    },
+    "ja": {
+     "description": "兵庫県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-061",
+   "name": "六甲ガーデンテラス",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.763611,
+   "lng": 135.246111,
+   "description": "位於兵庫縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%86%E3%83%A9%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rokko Garden Terrace",
+     "description": "A night view spot in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夜景名所。"
+    },
+    "ja": {
+     "description": "兵庫県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-062",
+   "name": "ビーナスブリッジ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.697178,
+   "lng": 135.180744,
+   "description": "位於兵庫縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-063",
+   "name": "芦有ドライブウエイ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県芦屋市",
+   "lat": 34.727,
+   "lng": 135.30411,
+   "description": "位於兵庫縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-064",
+   "name": "淡路SA",
+   "prefecture": "兵庫県",
+   "address": "兵庫県淡路市",
+   "lat": 34.582083,
+   "lng": 135.016361,
+   "description": "位於兵庫縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E8%B7%AF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-065",
+   "name": "若草山（新日本三大夜景）",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.691111,
+   "lng": 135.854444,
+   "description": "位於奈良縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E8%8D%89%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Wakakusa",
+     "description": "A night view spot in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的夜景名所。"
+    },
+    "ja": {
+     "description": "奈良県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-066",
+   "name": "信貴生駒スカイライン",
+   "prefecture": "奈良県",
+   "address": "奈良県生駒市、平群町",
+   "lat": 34.69189,
+   "lng": 135.70053,
+   "description": "位於奈良縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-067",
+   "name": "紀ノ川SA",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.275411,
+   "lng": 135.248683,
+   "description": "位於和歌山縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%80%E3%83%8E%E5%B7%9D%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-068",
+   "name": "鷲ヶ峰コスモスパーク",
+   "prefecture": "和歌山県",
+   "address": "和歌山県有田川町",
+   "lat": 34.05753,
+   "lng": 135.21617,
+   "description": "位於和歌山縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-069",
+   "name": "鷲羽山スカイライン",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.58508,
+   "lng": 133.77211,
+   "description": "位於岡山縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-070",
+   "name": "遙照山総合公園",
+   "prefecture": "岡山県",
+   "address": "岡山県浅口市",
+   "lat": 34.52789,
+   "lng": 133.58486,
+   "description": "位於岡山縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-071",
+   "name": "黄金山",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.367222,
+   "lng": 132.490833,
+   "description": "位於廣島縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E5%B1%B1_%28%E5%BA%83%E5%B3%B6%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōgon",
+     "description": "A night view spot in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的夜景名所。"
+    },
+    "ja": {
+     "description": "広島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-072",
+   "name": "灰ヶ峰",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.270139,
+   "lng": 132.593444,
+   "description": "位於廣島縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%81%B0%E3%83%B6%E5%B3%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Haigamine",
+     "description": "A night view spot in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的夜景名所。"
+    },
+    "ja": {
+     "description": "広島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-073",
+   "name": "千光寺展望台",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.40911,
+   "lng": 133.20544,
+   "description": "位於廣島縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-074",
+   "name": "火の山",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 33.974333,
+   "lng": 130.960639,
+   "description": "位於山口縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E3%81%AE%E5%B1%B1_%28%E5%B1%B1%E5%8F%A3%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hi",
+     "description": "A night view spot in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的夜景名所。"
+    },
+    "ja": {
+     "description": "山口県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-075",
+   "name": "竜王山公園",
+   "prefecture": "山口県",
+   "address": "山口県山陽小野田市",
+   "lat": 34.00317,
+   "lng": 131.18181,
+   "description": "位於山口縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-076",
+   "name": "眉山",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.060833,
+   "lng": 134.516944,
+   "description": "位於德島縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%89%E5%B1%B1_%28%E5%BE%B3%E5%B3%B6%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Bizan",
+     "description": "A night view spot in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的夜景名所。"
+    },
+    "ja": {
+     "description": "徳島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-077",
+   "name": "屋島 獅子の霊厳",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.3437,
+   "lng": 134.101,
+   "description": "位於香川縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E5%B3%B6_%28%E9%AB%98%E6%9D%BE%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-078",
+   "name": "天使のすむ丘 サンアンジェリーナ展望台",
+   "prefecture": "香川県",
+   "address": "香川県宇多津町",
+   "lat": 34.310361,
+   "lng": 133.8255,
+   "description": "位於香川縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-079",
+   "name": "松山総合公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.844494,
+   "lng": 132.741083,
+   "description": "位於愛媛縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E7%B7%8F%E5%90%88%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsuyama Central Park",
+     "description": "A night view spot in Ehime Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的夜景名所。"
+    },
+    "ja": {
+     "description": "愛媛県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-080",
+   "name": "具定展望台",
+   "prefecture": "愛媛県",
+   "address": "愛媛県四国中央市",
+   "lat": 33.98072,
+   "lng": 133.54917,
+   "description": "位於愛媛縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-081",
+   "name": "五台山公園",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.54279,
+   "lng": 133.585875,
+   "description": "位於高知縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-082",
+   "name": "皿倉山（新日本三大夜景）",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.846667,
+   "lng": 130.796389,
+   "description": "位於福岡縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9A%BF%E5%80%89%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sarakura",
+     "description": "A night view spot in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的夜景名所。"
+    },
+    "ja": {
+     "description": "福岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-083",
+   "name": "福岡タワー",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.593306,
+   "lng": 130.3515,
+   "description": "位於福岡縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuoka Tower",
+     "description": "A night view spot in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的夜景名所。"
+    },
+    "ja": {
+     "description": "福岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-084",
+   "name": "油山 片江展望台",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.59014,
+   "lng": 130.40172,
+   "description": "位於福岡縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-085",
+   "name": "米の山展望広場",
+   "prefecture": "福岡県",
+   "address": "福岡県篠栗町",
+   "lat": 33.62392,
+   "lng": 130.52617,
+   "description": "位於福岡縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-086",
+   "name": "稲佐山（日本三大夜景）",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.7527,
+   "lng": 129.8495,
+   "description": "位於長崎縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E4%BD%90%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Inasa",
+     "description": "A night view spot in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的夜景名所。"
+    },
+    "ja": {
+     "description": "長崎県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-087",
+   "name": "弓張岳展望台",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.18,
+   "lng": 129.715,
+   "description": "位於長崎縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-088",
+   "name": "花岡山",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.796528,
+   "lng": 130.685611,
+   "description": "位於熊本縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B2%A1%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hanaoka",
+     "description": "A night view spot in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的夜景名所。"
+    },
+    "ja": {
+     "description": "熊本県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-089",
+   "name": "金峰山",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.813889,
+   "lng": 130.638611,
+   "description": "位於熊本縣的夜景名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B3%B0%E5%B1%B1_%28%E7%86%8A%E6%9C%AC%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kinbo",
+     "description": "A night view spot in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的夜景名所。"
+    },
+    "ja": {
+     "description": "熊本県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-090",
+   "name": "十文字原展望台",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.28461,
+   "lng": 131.49128,
+   "description": "位於大分縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-091",
+   "name": "愛宕山公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.559356,
+   "lng": 131.663776,
+   "description": "位於宮崎縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-092",
+   "name": "金御岳公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都城市",
+   "lat": 31.7195,
+   "lng": 131.06169,
+   "description": "位於宮崎縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-093",
+   "name": "城山展望台",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.59681,
+   "lng": 130.55714,
+   "description": "位於鹿兒島縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-094",
+   "name": "城山公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.741,
+   "lng": 130.76322,
+   "description": "位於鹿兒島縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある夜景の名所。"
+    }
+   }
+  },
+  {
+   "id": "yakei-095",
+   "name": "浦添大公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県浦添市",
+   "lat": 26.24569,
+   "lng": 127.72186,
+   "description": "位於沖繩縣的夜景名所。",
+   "source_url": "https://j100s.com/yakei.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的夜景名所。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的夜景名所。"
+    },
+    "en": {
+     "description": "A night view spot in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある夜景の名所。"
+    }
+   }
+  }
+ ]
+}

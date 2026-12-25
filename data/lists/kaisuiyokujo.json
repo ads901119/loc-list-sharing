@@ -1,0 +1,2646 @@
+{
+ "id": "kaisuiyokujo",
+ "name": "快水浴場百選",
+ "description": "環境省於2006年選定的100處優良海水浴場與湖水浴場。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E5%BF%AB%E6%B0%B4%E6%B5%B4%E5%A0%B4%E7%99%BE%E9%81%B8",
+  "https://j100s.com/kaisuiyokujoh.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "環境省於2006年選定的100處優良海水浴場與湖水浴場。"
+  },
+  "zh-Hans": {
+   "description": "环境省于2006年选定的100处优良海水浴场与湖水浴场。"
+  },
+  "en": {
+   "name": "100 Comfortable Bathing Beaches",
+   "description": "100 bathing beaches selected by the Ministry of the Environment in 2006."
+  },
+  "ja": {
+   "description": "環境省が2006年に選定した全国100か所の水浴場。",
+   "name": "快水浴場百選"
+  }
+ },
+ "places": [
+  {
+   "id": "kaisuiyokujo-001",
+   "name": "元和台海浜公園",
+   "prefecture": "北海道",
+   "address": "北海道乙部町",
+   "lat": 42.008333,
+   "lng": 140.103333,
+   "description": "位於北海道的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%83%E5%92%8C%E5%8F%B0%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-002",
+   "name": "八戸市白浜海水浴場",
+   "prefecture": "青森県",
+   "address": "青森県八戸市",
+   "lat": 40.50966,
+   "lng": 141.491234,
+   "description": "位於青森縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-003",
+   "name": "真崎海岸海水浴場",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.640962,
+   "lng": 141.944165,
+   "description": "位於岩手縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-004",
+   "name": "女遊戸海水浴場",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.640962,
+   "lng": 141.944165,
+   "description": "位於岩手縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-005",
+   "name": "浄土ヶ浜海水浴場",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.650556,
+   "lng": 141.981111,
+   "description": "位於岩手縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%84%E5%9C%9F%E3%83%B6%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jōdogahama",
+     "description": "A bathing beach in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的海水浴场。"
+    },
+    "ja": {
+     "description": "岩手県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-006",
+   "name": "小田の浜海水浴場",
+   "prefecture": "宮城県",
+   "address": "宮城県気仙沼市",
+   "lat": 38.852222,
+   "lng": 141.622222,
+   "description": "位於宮城縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E3%81%AE%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kodanohama",
+     "description": "A bathing beach in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的海水浴场。"
+    },
+    "ja": {
+     "description": "宮城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-007",
+   "name": "お伊勢浜海水浴場",
+   "prefecture": "宮城県",
+   "address": "宮城県気仙沼市",
+   "lat": 38.879197,
+   "lng": 141.566006,
+   "description": "位於宮城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-008",
+   "name": "大谷海水浴場",
+   "prefecture": "宮城県",
+   "address": "宮城県気仙沼市",
+   "lat": 38.813964,
+   "lng": 141.574561,
+   "description": "位於宮城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-009",
+   "name": "小泉海水浴場",
+   "prefecture": "宮城県",
+   "address": "宮城県気仙沼市",
+   "lat": 38.879197,
+   "lng": 141.566006,
+   "description": "位於宮城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-010",
+   "name": "釜谷浜海水浴場",
+   "prefecture": "秋田県",
+   "address": "秋田県三種町",
+   "lat": 40.098889,
+   "lng": 139.96,
+   "description": "位於秋田縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E8%B0%B7%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamayahama Beach",
+     "description": "A bathing beach in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的海水浴场。"
+    },
+    "ja": {
+     "description": "秋田県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-011",
+   "name": "宮沢海水浴場",
+   "prefecture": "秋田県",
+   "address": "秋田県男鹿市",
+   "lat": 40.03597,
+   "lng": 139.91944,
+   "description": "位於秋田縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%B2%A2%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-012",
+   "name": "象潟海水浴場",
+   "prefecture": "秋田県",
+   "address": "秋田県にかほ市",
+   "lat": 39.20633,
+   "lng": 139.89461,
+   "description": "位於秋田縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%A1%E6%BD%9F%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-013",
+   "name": "西浜海水浴場",
+   "prefecture": "山形県",
+   "address": "山形県遊佐町",
+   "lat": 39.064167,
+   "lng": 139.870889,
+   "description": "位於山形縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-014",
+   "name": "由良海水浴場",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.720642,
+   "lng": 139.699222,
+   "description": "位於山形縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-015",
+   "name": "マリンパークねずがせき",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.556861,
+   "lng": 139.544278,
+   "description": "位於山形縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E3%81%AD%E3%81%9A%E3%81%8C%E3%81%9B%E3%81%8D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Marine Park Nezugaseki",
+     "description": "A bathing beach in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的海水浴场。"
+    },
+    "ja": {
+     "description": "山形県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-016",
+   "name": "双葉海水浴場",
+   "prefecture": "福島県",
+   "address": "福島県双葉町",
+   "lat": 37.453655,
+   "lng": 141.000391,
+   "description": "位於福島縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-017",
+   "name": "伊師浜海水浴場",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.679804,
+   "lng": 140.706543,
+   "description": "位於茨城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-018",
+   "name": "河原子海水浴場",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.581847,
+   "lng": 140.641412,
+   "description": "位於茨城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-019",
+   "name": "水木海水浴場",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.581847,
+   "lng": 140.641412,
+   "description": "位於茨城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-020",
+   "name": "大洗サンビーチ",
+   "prefecture": "茨城県",
+   "address": "茨城県大洗町",
+   "lat": 36.316168,
+   "lng": 140.571992,
+   "description": "位於茨城縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-021",
+   "name": "波崎海水浴場",
+   "prefecture": "茨城県",
+   "address": "茨城県神栖市",
+   "lat": 35.75289,
+   "lng": 140.83292,
+   "description": "位於茨城縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%A2%E5%B4%8E%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hasaki Beach",
+     "description": "A bathing beach in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的海水浴场。"
+    },
+    "ja": {
+     "description": "茨城県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-022",
+   "name": "守谷海水浴場",
+   "prefecture": "千葉県",
+   "address": "千葉県勝浦市",
+   "lat": 35.1375,
+   "lng": 140.262222,
+   "description": "位於千葉縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%88%E8%B0%B7%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Moriya Beach",
+     "description": "A bathing beach in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的海水浴场。"
+    },
+    "ja": {
+     "description": "千葉県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-023",
+   "name": "和田浦海水浴場",
+   "prefecture": "千葉県",
+   "address": "千葉県南房総市",
+   "lat": 35.038773,
+   "lng": 140.015038,
+   "description": "位於千葉縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-024",
+   "name": "瀬波海水浴場",
+   "prefecture": "新潟県",
+   "address": "新潟県村上市",
+   "lat": 38.214282,
+   "lng": 139.439474,
+   "description": "位於新潟縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-025",
+   "name": "二ツ亀海水浴場",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.030605,
+   "lng": 138.333669,
+   "description": "位於新潟縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-026",
+   "name": "番神・西番神海水浴場",
+   "prefecture": "新潟県",
+   "address": "新潟県柏崎市",
+   "lat": 37.364229,
+   "lng": 138.533406,
+   "description": "位於新潟縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-027",
+   "name": "宮崎・境海岸海水浴場",
+   "prefecture": "富山県",
+   "address": "富山県朝日町",
+   "lat": 36.975028,
+   "lng": 137.591306,
+   "description": "位於富山縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E3%83%BB%E5%A2%83%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-028",
+   "name": "島尾海水浴場",
+   "prefecture": "富山県",
+   "address": "富山県氷見市",
+   "lat": 36.823981,
+   "lng": 137.008126,
+   "description": "位於富山縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-029",
+   "name": "袖ヶ浜海水浴場",
+   "prefecture": "石川県",
+   "address": "石川県輪島市",
+   "lat": 37.325045,
+   "lng": 136.842237,
+   "description": "位於石川縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-030",
+   "name": "内灘海水浴場",
+   "prefecture": "石川県",
+   "address": "石川県内灘町",
+   "lat": 36.645602,
+   "lng": 136.642799,
+   "description": "位於石川縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-031",
+   "name": "若狭和田海水浴場",
+   "prefecture": "福井県",
+   "address": "福井県高浜町",
+   "lat": 35.493128,
+   "lng": 135.575331,
+   "description": "位於福井縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E5%92%8C%E7%94%B0%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-032",
+   "name": "白浜中央海水浴場",
+   "prefecture": "静岡県",
+   "address": "静岡県下田市",
+   "lat": 34.700278,
+   "lng": 138.975833,
+   "description": "位於靜岡縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E4%B8%AD%E5%A4%AE%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirahama Chūō Beach",
+     "description": "A bathing beach in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的海水浴场。"
+    },
+    "ja": {
+     "description": "静岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-033",
+   "name": "外浦海水浴場",
+   "prefecture": "静岡県",
+   "address": "静岡県下田市",
+   "lat": 34.675278,
+   "lng": 138.9725,
+   "description": "位於靜岡縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%A6%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sotoura Beach",
+     "description": "A bathing beach in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的海水浴场。"
+    },
+    "ja": {
+     "description": "静岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-034",
+   "name": "弓ヶ浜海水浴場",
+   "prefecture": "静岡県",
+   "address": "静岡県南伊豆町",
+   "lat": 34.634335,
+   "lng": 138.890538,
+   "description": "位於靜岡縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%93%E3%83%B6%E6%B5%9C_%28%E9%9D%99%E5%B2%A1%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-035",
+   "name": "大瀬海水浴場",
+   "prefecture": "静岡県",
+   "address": "静岡県沼津市",
+   "lat": 35.029472,
+   "lng": 138.78815,
+   "description": "位於靜岡縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%80%AC%E5%B4%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-036",
+   "name": "御前崎海水浴場",
+   "prefecture": "静岡県",
+   "address": "静岡県御前崎市",
+   "lat": 34.5993,
+   "lng": 138.233,
+   "description": "位於靜岡縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%89%8D%E5%B4%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Omae",
+     "description": "A bathing beach in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的海水浴场。"
+    },
+    "ja": {
+     "description": "静岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-037",
+   "name": "御座白浜海水浴場",
+   "prefecture": "三重県",
+   "address": "三重県志摩市",
+   "lat": 34.274028,
+   "lng": 136.762611,
+   "description": "位於三重縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%BA%A7%E7%99%BD%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goza Shirahama Beach",
+     "description": "A bathing beach in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的海水浴场。"
+    },
+    "ja": {
+     "description": "三重県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-038",
+   "name": "新鹿海水浴場",
+   "prefecture": "三重県",
+   "address": "三重県熊野市",
+   "lat": 33.932407,
+   "lng": 136.139938,
+   "description": "位於三重縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%B9%BF",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-039",
+   "name": "マキノサニービーチ",
+   "prefecture": "滋賀県",
+   "address": "滋賀県高島市",
+   "lat": 35.358225,
+   "lng": 136.020786,
+   "description": "位於滋賀縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-040",
+   "name": "竹野浜海水浴場",
+   "prefecture": "兵庫県",
+   "address": "兵庫県豊岡市",
+   "lat": 35.662472,
+   "lng": 134.761548,
+   "description": "位於兵庫縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E9%87%8E%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takeno Beach",
+     "description": "A bathing beach in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的海水浴场。"
+    },
+    "ja": {
+     "description": "兵庫県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-041",
+   "name": "浦県民サンビーチ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県淡路市",
+   "lat": 34.538611,
+   "lng": 134.994722,
+   "description": "位於兵庫縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E7%9C%8C%E6%B0%91%E3%82%B5%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-042",
+   "name": "大浜海水浴場",
+   "prefecture": "兵庫県",
+   "address": "兵庫県洲本市",
+   "lat": 34.341944,
+   "lng": 134.902583,
+   "description": "位於兵庫縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%9C%E6%B5%B7%E5%B2%B8_%28%E6%B4%B2%E6%9C%AC%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-043",
+   "name": "慶野松原海水浴場",
+   "prefecture": "兵庫県",
+   "address": "兵庫県南あわじ市",
+   "lat": 34.343611,
+   "lng": 134.738333,
+   "description": "位於兵庫縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%85%B6%E9%87%8E%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Keino-matsubara",
+     "description": "A bathing beach in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的海水浴场。"
+    },
+    "ja": {
+     "description": "兵庫県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-044",
+   "name": "那智海水浴場",
+   "prefecture": "和歌山県",
+   "address": "和歌山県那智勝浦町",
+   "lat": 33.628552,
+   "lng": 135.916746,
+   "description": "位於和歌山縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-045",
+   "name": "橋杭海水浴場",
+   "prefecture": "和歌山県",
+   "address": "和歌山県串本町",
+   "lat": 33.484444,
+   "lng": 135.796583,
+   "description": "位於和歌山縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9D%AD%E5%B2%A9",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-046",
+   "name": "白良浜海水浴場",
+   "prefecture": "和歌山県",
+   "address": "和歌山県白浜町",
+   "lat": 33.682917,
+   "lng": 135.343753,
+   "description": "位於和歌山縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%AF%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirarahama",
+     "description": "A bathing beach in Wakayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於和歌山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的海水浴场。"
+    },
+    "ja": {
+     "description": "和歌山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-047",
+   "name": "片男波海水浴場",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.178786,
+   "lng": 135.174813,
+   "description": "位於和歌山縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-048",
+   "name": "浪早海水浴場（浪早ビーチ）",
+   "prefecture": "和歌山県",
+   "address": "和歌山県那智勝浦町",
+   "lat": 33.628552,
+   "lng": 135.916746,
+   "description": "位於和歌山縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-049",
+   "name": "砂丘海水浴場",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.5425,
+   "lng": 134.230278,
+   "description": "位於鳥取縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-050",
+   "name": "白兎海水浴場",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.519257,
+   "lng": 134.112401,
+   "description": "位於鳥取縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-051",
+   "name": "石脇海水浴場",
+   "prefecture": "鳥取県",
+   "address": "鳥取県湯梨浜町",
+   "lat": 35.512477,
+   "lng": 133.953941,
+   "description": "位於鳥取縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-052",
+   "name": "島根県立石見海浜公園",
+   "prefecture": "島根県",
+   "address": "島根県浜田市",
+   "lat": 34.866805,
+   "lng": 132.079712,
+   "description": "位於島根縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-053",
+   "name": "渋川海水浴場",
+   "prefecture": "岡山県",
+   "address": "岡山県玉野市",
+   "lat": 34.453889,
+   "lng": 133.904722,
+   "description": "位於岡山縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-054",
+   "name": "県民の浜海水浴場",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.19717,
+   "lng": 132.73292,
+   "description": "位於廣島縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-055",
+   "name": "片添ヶ浜海水浴場",
+   "prefecture": "山口県",
+   "address": "山口県周防大島町",
+   "lat": 33.91685,
+   "lng": 132.29114,
+   "description": "位於山口縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-056",
+   "name": "室積海水浴場",
+   "prefecture": "山口県",
+   "address": "山口県光市",
+   "lat": 33.940306,
+   "lng": 131.965972,
+   "description": "位於山口縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E7%A9%8D%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-057",
+   "name": "虹ヶ浜海水浴場",
+   "prefecture": "山口県",
+   "address": "山口県光市",
+   "lat": 33.969667,
+   "lng": 131.915417,
+   "description": "位於山口縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%83%B6%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijigahama",
+     "description": "A bathing beach in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的海水浴场。"
+    },
+    "ja": {
+     "description": "山口県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-058",
+   "name": "土井ヶ浜海水浴場",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 34.005674,
+   "lng": 130.945502,
+   "description": "位於山口縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-059",
+   "name": "菊ヶ浜海水浴場",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 34.005674,
+   "lng": 130.945502,
+   "description": "位於山口縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-060",
+   "name": "田井の浜海水浴場",
+   "prefecture": "徳島県",
+   "address": "徳島県美波町",
+   "lat": 33.776748,
+   "lng": 134.578739,
+   "description": "位於德島縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-061",
+   "name": "大砂海水浴場",
+   "prefecture": "徳島県",
+   "address": "徳島県海陽町",
+   "lat": 33.603812,
+   "lng": 134.316976,
+   "description": "位於德島縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-062",
+   "name": "女木島海水浴場",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.395278,
+   "lng": 134.05,
+   "description": "位於香川縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E6%9C%A8%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-063",
+   "name": "沙弥島海水浴場",
+   "prefecture": "香川県",
+   "address": "香川県坂出市",
+   "lat": 34.348611,
+   "lng": 133.822222,
+   "description": "位於香川縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%99%E5%BC%A5%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-064",
+   "name": "本島泊海水浴場",
+   "prefecture": "香川県",
+   "address": "香川県丸亀市",
+   "lat": 34.384167,
+   "lng": 133.769167,
+   "description": "位於香川縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%B3%B6_%28%E9%A6%99%E5%B7%9D%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-065",
+   "name": "松原海水浴場",
+   "prefecture": "愛媛県",
+   "address": "愛媛県上島町",
+   "lat": 34.262737,
+   "lng": 133.211186,
+   "description": "位於愛媛縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-066",
+   "name": "ヤ・シィパーク海水浴場",
+   "prefecture": "高知県",
+   "address": "高知県香南市",
+   "lat": 33.568431,
+   "lng": 133.742746,
+   "description": "位於高知縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-067",
+   "name": "興津海水浴場",
+   "prefecture": "高知県",
+   "address": "高知県四万十町",
+   "lat": 33.164538,
+   "lng": 133.179012,
+   "description": "位於高知縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-068",
+   "name": "波津海水浴場",
+   "prefecture": "福岡県",
+   "address": "福岡県岡垣町",
+   "lat": 33.880316,
+   "lng": 130.555633,
+   "description": "位於福岡縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-069",
+   "name": "芥屋海水浴場",
+   "prefecture": "福岡県",
+   "address": "福岡県糸島市",
+   "lat": 33.549568,
+   "lng": 130.191853,
+   "description": "位於福岡縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-070",
+   "name": "辰ノ島海水浴場",
+   "prefecture": "長崎県",
+   "address": "長崎県壱岐市",
+   "lat": 33.781232,
+   "lng": 129.715025,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-071",
+   "name": "筒城浜海水浴場",
+   "prefecture": "長崎県",
+   "address": "長崎県壱岐市",
+   "lat": 33.781232,
+   "lng": 129.715025,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-072",
+   "name": "根獅子海水浴場",
+   "prefecture": "長崎県",
+   "address": "長崎県平戸市",
+   "lat": 33.33796,
+   "lng": 129.504632,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-073",
+   "name": "白浜海水浴場（佐世保市）",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.124139,
+   "lng": 129.661028,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4_%28%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirahama Beach",
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-074",
+   "name": "高浜海水浴場（長崎市）",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.754249,
+   "lng": 129.867237,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-075",
+   "name": "白浜海水浴場（南島原市）",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.124139,
+   "lng": 129.661028,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4_%28%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirahama Beach",
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-076",
+   "name": "大浜海水浴場（佐世保市）",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.1821,
+   "lng": 129.721559,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-077",
+   "name": "蛤浜海水浴場",
+   "prefecture": "長崎県",
+   "address": "長崎県新上五島町",
+   "lat": 32.961156,
+   "lng": 129.075675,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-078",
+   "name": "高浜海水浴場（五島市）",
+   "prefecture": "長崎県",
+   "address": "長崎県五島市",
+   "lat": 32.692126,
+   "lng": 128.812264,
+   "description": "位於長崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-079",
+   "name": "四郎ヶ浜ビーチ（四郎ケ浜海水浴場）",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.450686,
+   "lng": 130.184684,
+   "description": "位於熊本縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-080",
+   "name": "富岡海水浴場",
+   "prefecture": "熊本県",
+   "address": "熊本県苓北町",
+   "lat": 32.522256,
+   "lng": 130.029398,
+   "description": "位於熊本縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-081",
+   "name": "白鶴浜海水浴場",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.450686,
+   "lng": 130.184684,
+   "description": "位於熊本縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-082",
+   "name": "奈多・狩宿海水浴場",
+   "prefecture": "大分県",
+   "address": "大分県杵築市",
+   "lat": 33.438156,
+   "lng": 131.701133,
+   "description": "位於大分縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-083",
+   "name": "黒島海水浴場",
+   "prefecture": "大分県",
+   "address": "大分県臼杵市",
+   "lat": 33.176667,
+   "lng": 131.838056,
+   "description": "位於大分縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B3%B6_%28%E5%A4%A7%E5%88%86%E7%9C%8C%E8%87%BC%E6%9D%B5%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-084",
+   "name": "瀬会海水浴場",
+   "prefecture": "大分県",
+   "address": "大分県佐伯市",
+   "lat": 33.051722,
+   "lng": 131.939028,
+   "description": "位於大分縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E4%BC%9A%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-085",
+   "name": "下阿蘇海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.70961,
+   "lng": 131.82156,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-086",
+   "name": "須美江海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.578987,
+   "lng": 131.669929,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-087",
+   "name": "伊勢ヶ浜海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日向市",
+   "lat": 32.41451,
+   "lng": 131.649663,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-088",
+   "name": "高鍋海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高鍋町",
+   "lat": 32.127208,
+   "lng": 131.519588,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-089",
+   "name": "青島海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.805222,
+   "lng": 131.475889,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B3%B6_%28%E5%AE%AE%E5%B4%8E%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-090",
+   "name": "富土海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.695954,
+   "lng": 131.429561,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-091",
+   "name": "大堂津海水浴場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.560879,
+   "lng": 131.378107,
+   "description": "位於宮崎縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-092",
+   "name": "脇本海水浴場",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県阿久根市",
+   "lat": 32.06961,
+   "lng": 130.20497,
+   "description": "位於鹿兒島縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%84%87%E6%9C%AC%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-093",
+   "name": "阿久根大島海水浴場",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県阿久根市",
+   "lat": 32.024167,
+   "lng": 130.168333,
+   "description": "位於鹿兒島縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E4%B9%85%E6%A0%B9%E5%A4%A7%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-094",
+   "name": "大浜海浜公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県奄美市",
+   "lat": 28.404927,
+   "lng": 129.45487,
+   "description": "位於鹿兒島縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B5%9C%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōhama Seaside Park",
+     "description": "A bathing beach in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的海水浴场。"
+    },
+    "ja": {
+     "description": "鹿児島県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-095",
+   "name": "国営沖縄記念公園エメラルドビーチ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県本部町",
+   "lat": 26.690972,
+   "lng": 127.877917,
+   "description": "位於沖繩縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%B2%96%E7%B8%84%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okinawa Commemorative National Government Park",
+     "description": "A bathing beach in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的海水浴场。"
+    },
+    "ja": {
+     "description": "沖縄県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-096",
+   "name": "万座ビーチ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県恩納村",
+   "lat": 26.505,
+   "lng": 127.850278,
+   "description": "位於沖繩縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%BA%A7%E6%AF%9B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-097",
+   "name": "リザンシーパークビーチ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県恩納村",
+   "lat": 26.464243,
+   "lng": 127.830718,
+   "description": "位於沖繩縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-098",
+   "name": "サンマリーナビーチ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県恩納村",
+   "lat": 26.464243,
+   "lng": 127.830718,
+   "description": "位於沖繩縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-099",
+   "name": "ムーンビーチ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県恩納村",
+   "lat": 26.451111,
+   "lng": 127.803,
+   "description": "位於沖繩縣的海水浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%BC%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Moon Beach",
+     "description": "A bathing beach in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的海水浴场。"
+    },
+    "ja": {
+     "description": "沖縄県にある水浴場。"
+    }
+   }
+  },
+  {
+   "id": "kaisuiyokujo-100",
+   "name": "ルネッサンスビーチ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県恩納村",
+   "lat": 26.464243,
+   "lng": 127.830718,
+   "description": "位於沖繩縣的海水浴場。",
+   "source_url": "https://j100s.com/kaisuiyokujoh.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的海水浴場。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的海水浴场。"
+    },
+    "en": {
+     "description": "A bathing beach in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある水浴場。"
+    }
+   }
+  }
+ ]
+}

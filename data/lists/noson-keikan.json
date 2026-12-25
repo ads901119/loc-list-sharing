@@ -1,0 +1,2349 @@
+{
+ "id": "noson-keikan",
+ "name": "農村景観百選",
+ "description": "農林水產省於1991年度選定的美麗農村景觀，實際入選89處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E7%BE%8E%E3%81%97%E3%81%84%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%80%E3%82%89%E6%99%AF%E8%A6%B3%E7%99%BE%E9%81%B8",
+  "https://j100s.com/nousonkeikan.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "農林水產省於1991年度選定的美麗農村景觀，實際入選89處。"
+  },
+  "zh-Hans": {
+   "description": "农林水产省于1991年度选定的美丽农村景观，实际入选89处。"
+  },
+  "en": {
+   "name": "100 Rural Landscapes",
+   "description": "Beautiful farm village scenery chosen by the Ministry of Agriculture in fiscal 1991. 89 places were selected."
+  },
+  "ja": {
+   "description": "農林水産省が1991年度に選定した美しい農村景観。実際の選定は89件。",
+   "name": "農村景観百選"
+  }
+ },
+ "places": [
+  {
+   "id": "noson-keikan-001",
+   "name": "美瑛",
+   "prefecture": "北海道",
+   "address": "北海道美瑛町",
+   "lat": 43.5883,
+   "lng": 142.4669,
+   "description": "位於北海道的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-002",
+   "name": "清里",
+   "prefecture": "北海道",
+   "address": "北海道清里町",
+   "lat": 43.83522,
+   "lng": 144.59456,
+   "description": "位於北海道的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-003",
+   "name": "麓郷",
+   "prefecture": "北海道",
+   "address": "北海道富良野市",
+   "lat": 43.34203,
+   "lng": 142.38319,
+   "description": "位於北海道的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-004",
+   "name": "北開陽",
+   "prefecture": "北海道",
+   "address": "北海道中標津町",
+   "lat": 43.55522,
+   "lng": 144.97136,
+   "description": "位於北海道的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-005",
+   "name": "東川",
+   "prefecture": "北海道",
+   "address": "北海道東町",
+   "lat": 43.700291,
+   "lng": 142.516473,
+   "description": "位於北海道的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-006",
+   "name": "宮地",
+   "prefecture": "青森県",
+   "address": "青森県岩木市",
+   "lat": 40.617355,
+   "lng": 140.393844,
+   "description": "位於青森縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-007",
+   "name": "泥障作",
+   "prefecture": "青森県",
+   "address": "青森県南郷村",
+   "lat": 40.40403,
+   "lng": 141.43728,
+   "description": "位於青森縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-008",
+   "name": "八幡崎",
+   "prefecture": "青森県",
+   "address": "青森県尾上村",
+   "lat": 40.617367,
+   "lng": 140.53964,
+   "description": "位於青森縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-009",
+   "name": "南都田",
+   "prefecture": "岩手県",
+   "address": "岩手県丹沢",
+   "lat": 39.049167,
+   "lng": 141.09631,
+   "description": "位於岩手縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-010",
+   "name": "蔵王",
+   "prefecture": "宮城県",
+   "address": "宮城県蔵王町",
+   "lat": 38.118916,
+   "lng": 140.630146,
+   "description": "位於宮城縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-011",
+   "name": "高田原",
+   "prefecture": "宮崎県",
+   "address": "宮崎県国富町",
+   "lat": 31.99064,
+   "lng": 131.3235,
+   "description": "位於宮崎縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-012",
+   "name": "戸川",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日之影町",
+   "lat": 32.65953,
+   "lng": 131.38092,
+   "description": "位於宮崎縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-013",
+   "name": "峰",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西郷村",
+   "lat": 32.44025,
+   "lng": 131.42311,
+   "description": "位於宮崎縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-014",
+   "name": "伊勢居地",
+   "prefecture": "秋田県",
+   "address": "秋田県仁賀保町",
+   "lat": 39.219524,
+   "lng": 139.998029,
+   "description": "位於秋田縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-015",
+   "name": "南由利原",
+   "prefecture": "秋田県",
+   "address": "秋田県尾利町",
+   "lat": 39.383492,
+   "lng": 140.07677,
+   "description": "位於秋田縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-016",
+   "name": "岩井川",
+   "prefecture": "秋田県",
+   "address": "秋田県東成瀬村",
+   "lat": 39.180566,
+   "lng": 140.715779,
+   "description": "位於秋田縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-017",
+   "name": "平野",
+   "prefecture": "山形県",
+   "address": "山形県長井市",
+   "lat": 38.147164,
+   "lng": 139.909476,
+   "description": "位於山形縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-018",
+   "name": "赤湯",
+   "prefecture": "山形県",
+   "address": "山形県南陽市",
+   "lat": 38.057612,
+   "lng": 140.175366,
+   "description": "位於山形縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-019",
+   "name": "金山",
+   "prefecture": "山形県",
+   "address": "山形県金山町",
+   "lat": 38.88344,
+   "lng": 140.33939,
+   "description": "位於山形縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-020",
+   "name": "小姓内",
+   "prefecture": "福島県",
+   "address": "福島県大玉村",
+   "lat": 37.53436,
+   "lng": 140.37117,
+   "description": "位於福島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-021",
+   "name": "中島",
+   "prefecture": "福島県",
+   "address": "福島県新地町",
+   "lat": 37.87631,
+   "lng": 140.91961,
+   "description": "位於福島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-022",
+   "name": "南屋形",
+   "prefecture": "福島県",
+   "address": "福島県鹿島町",
+   "lat": 37.7015,
+   "lng": 140.96606,
+   "description": "位於福島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-023",
+   "name": "御所内",
+   "prefecture": "茨城県",
+   "address": "茨城県水府村",
+   "lat": 36.62417,
+   "lng": 140.48142,
+   "description": "位於茨城縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-024",
+   "name": "多々良",
+   "prefecture": "群馬県",
+   "address": "群馬県館林市",
+   "lat": 36.24483,
+   "lng": 139.54211,
+   "description": "位於群馬縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-025",
+   "name": "都島",
+   "prefecture": "埼玉県",
+   "address": "埼玉県本庄市",
+   "lat": 36.258948,
+   "lng": 139.174702,
+   "description": "位於埼玉縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-026",
+   "name": "所久喜",
+   "prefecture": "埼玉県",
+   "address": "埼玉県久喜市",
+   "lat": 36.063577,
+   "lng": 139.645351,
+   "description": "位於埼玉縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-027",
+   "name": "上平野",
+   "prefecture": "埼玉県",
+   "address": "埼玉県蓮田市",
+   "lat": 36.026283,
+   "lng": 139.614556,
+   "description": "位於埼玉縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-028",
+   "name": "上原",
+   "prefecture": "千葉県",
+   "address": "千葉県大多喜町",
+   "lat": 35.27564,
+   "lng": 140.24726,
+   "description": "位於千葉縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uebara",
+     "description": "A rural landscape in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的农村景观。"
+    },
+    "ja": {
+     "description": "千葉県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-029",
+   "name": "今寺、藤橋",
+   "prefecture": "東京都",
+   "address": "東京都青梅市",
+   "lat": 35.799858,
+   "lng": 139.298342,
+   "description": "位於東京都的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-030",
+   "name": "田名",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市",
+   "lat": 35.555186,
+   "lng": 139.339928,
+   "description": "位於神奈川縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%90%8D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tana",
+     "description": "A rural landscape in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的农村景观。"
+    },
+    "ja": {
+     "description": "神奈川県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-031",
+   "name": "小易",
+   "prefecture": "神奈川県",
+   "address": "神奈川県伊勢原市",
+   "lat": 35.40294,
+   "lng": 139.31497,
+   "description": "位於神奈川縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-032",
+   "name": "結東",
+   "prefecture": "新潟県",
+   "address": "新潟県津南町",
+   "lat": 36.925655,
+   "lng": 138.626272,
+   "description": "位於新潟縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-033",
+   "name": "荻ノ島",
+   "prefecture": "新潟県",
+   "address": "新潟県高柳町",
+   "lat": 37.198611,
+   "lng": 138.626944,
+   "description": "位於新潟縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%BB%E3%83%8E%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-034",
+   "name": "夏井",
+   "prefecture": "新潟県",
+   "address": "新潟県岩室村",
+   "lat": 37.713693,
+   "lng": 138.861223,
+   "description": "位於新潟縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-035",
+   "name": "相倉",
+   "prefecture": "富山県",
+   "address": "富山県平村",
+   "lat": 36.425,
+   "lng": 136.9333,
+   "description": "位於富山縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E5%80%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ainokura Village",
+     "description": "A rural landscape in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的农村景观。"
+    },
+    "ja": {
+     "description": "富山県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-036",
+   "name": "日用",
+   "prefecture": "石川県",
+   "address": "石川県小松市",
+   "lat": 36.40833,
+   "lng": 136.44553,
+   "description": "位於石川縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-037",
+   "name": "宮崎",
+   "prefecture": "福井県",
+   "address": "福井県宮崎村",
+   "lat": 35.94247,
+   "lng": 136.07372,
+   "description": "位於福井縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-038",
+   "name": "梨小ヶ平",
+   "prefecture": "福井県",
+   "address": "福井県越前町",
+   "lat": 35.97425,
+   "lng": 136.12978,
+   "description": "位於福井縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-039",
+   "name": "十日市場",
+   "prefecture": "山梨県",
+   "address": "山梨県都留市",
+   "lat": 35.535367,
+   "lng": 138.88529,
+   "description": "位於山梨縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-040",
+   "name": "富士ヶ嶺",
+   "prefecture": "山梨県",
+   "address": "山梨県上九一村",
+   "lat": 35.414104,
+   "lng": 138.626889,
+   "description": "位於山梨縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-041",
+   "name": "内野",
+   "prefecture": "山梨県",
+   "address": "山梨県忍野村",
+   "lat": 35.461574,
+   "lng": 138.870388,
+   "description": "位於山梨縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-042",
+   "name": "立沢",
+   "prefecture": "長野県",
+   "address": "長野県富士見町",
+   "lat": 35.944188,
+   "lng": 138.283352,
+   "description": "位於長野縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-043",
+   "name": "萩町",
+   "prefecture": "岐阜県",
+   "address": "岐阜県白川村",
+   "lat": 36.27094,
+   "lng": 136.89856,
+   "description": "位於岐阜縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-044",
+   "name": "小郷",
+   "prefecture": "岐阜県",
+   "address": "岐阜県加子母村",
+   "lat": 35.715,
+   "lng": 137.3711,
+   "description": "位於岐阜縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-045",
+   "name": "山口",
+   "prefecture": "静岡県",
+   "address": "静岡県湖西市",
+   "lat": 34.702109,
+   "lng": 137.532735,
+   "description": "位於靜岡縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-046",
+   "name": "富田",
+   "prefecture": "静岡県",
+   "address": "静岡県菊川町",
+   "lat": 34.792802,
+   "lng": 138.099743,
+   "description": "位於靜岡縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-047",
+   "name": "西富士",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.22211,
+   "lng": 138.62161,
+   "description": "位於靜岡縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-048",
+   "name": "明治用水",
+   "prefecture": "愛知県",
+   "address": "愛知県安城市",
+   "lat": 34.986556,
+   "lng": 137.099972,
+   "description": "位於愛知縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meiji Irrigation",
+     "description": "A rural landscape in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的农村景观。"
+    },
+    "ja": {
+     "description": "愛知県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-049",
+   "name": "阿田和",
+   "prefecture": "三重県",
+   "address": "三重県御浜町",
+   "lat": 33.796111,
+   "lng": 136.037778,
+   "description": "位於三重縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%B5%9C%E7%94%BA%E7%AB%8B%E9%98%BF%E7%94%B0%E5%92%8C%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-050",
+   "name": "金堂",
+   "prefecture": "滋賀県",
+   "address": "滋賀県五個荘町",
+   "lat": 35.15342,
+   "lng": 136.19172,
+   "description": "位於滋賀縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-051",
+   "name": "下之郷",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲良町",
+   "lat": 35.201458,
+   "lng": 136.251594,
+   "description": "位於滋賀縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-052",
+   "name": "北嵯峨",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-053",
+   "name": "千歳",
+   "prefecture": "京都府",
+   "address": "京都府亀岡市",
+   "lat": 35.057674,
+   "lng": 135.586228,
+   "description": "位於京都府的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-054",
+   "name": "袖志",
+   "prefecture": "京都府",
+   "address": "京都府丹後町",
+   "lat": 35.763333,
+   "lng": 135.201583,
+   "description": "位於京都府的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%96%E5%BF%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sodeshi",
+     "description": "A rural landscape in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的农村景观。"
+    },
+    "ja": {
+     "description": "京都府にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-055",
+   "name": "大里",
+   "prefecture": "大阪府",
+   "address": "大阪府能勢町",
+   "lat": 34.972353,
+   "lng": 135.409517,
+   "description": "位於大阪府的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-056",
+   "name": "稲渕",
+   "prefecture": "奈良県",
+   "address": "奈良県明日香村",
+   "lat": 34.455556,
+   "lng": 135.824722,
+   "description": "位於奈良縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E6%B8%95",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inabuchi",
+     "description": "A rural landscape in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的农村景观。"
+    },
+    "ja": {
+     "description": "奈良県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-057",
+   "name": "元",
+   "prefecture": "和歌山県",
+   "address": "和歌山県桃山町",
+   "lat": 34.23922,
+   "lng": 135.35108,
+   "description": "位於和歌山縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-058",
+   "name": "西原",
+   "prefecture": "和歌山県",
+   "address": "和歌山県清水町",
+   "lat": 34.08417,
+   "lng": 135.43133,
+   "description": "位於和歌山縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-059",
+   "name": "四郷",
+   "prefecture": "和歌山県",
+   "address": "和歌山県かつらぎ町",
+   "lat": 34.29647,
+   "lng": 135.50375,
+   "description": "位於和歌山縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-060",
+   "name": "東郷池",
+   "prefecture": "鳥取県",
+   "address": "鳥取県東郷町",
+   "lat": 35.476389,
+   "lng": 133.893889,
+   "description": "位於鳥取縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%83%B7%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Tōgō",
+     "description": "A rural landscape in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的农村景观。"
+    },
+    "ja": {
+     "description": "鳥取県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-061",
+   "name": "大原千町",
+   "prefecture": "鳥取県",
+   "address": "鳥取県岸本町",
+   "lat": 35.382762,
+   "lng": 133.455397,
+   "description": "位於鳥取縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-062",
+   "name": "高井谷",
+   "prefecture": "鳥取県",
+   "address": "鳥取県淀川町",
+   "lat": 35.436317,
+   "lng": 133.44001,
+   "description": "位於鳥取縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-063",
+   "name": "黒目",
+   "prefecture": "島根県",
+   "address": "島根県井斐川町",
+   "lat": 35.413814,
+   "lng": 132.860029,
+   "description": "位於島根縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-064",
+   "name": "三須作山",
+   "prefecture": "岡山県",
+   "address": "岡山県総社市",
+   "lat": 34.668647,
+   "lng": 133.768048,
+   "description": "位於岡山縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-065",
+   "name": "吉川",
+   "prefecture": "広島県",
+   "address": "広島県東広島市",
+   "lat": 34.385688,
+   "lng": 132.663212,
+   "description": "位於廣島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-066",
+   "name": "寺領",
+   "prefecture": "広島県",
+   "address": "広島県戸河内町",
+   "lat": 34.601921,
+   "lng": 132.256612,
+   "description": "位於廣島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-067",
+   "name": "砂田",
+   "prefecture": "山口県",
+   "address": "山口県田布施町",
+   "lat": 33.95469,
+   "lng": 132.04142,
+   "description": "位於山口縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-068",
+   "name": "伏馬",
+   "prefecture": "山口県",
+   "address": "山口県むつみ町",
+   "lat": 34.43742,
+   "lng": 131.57775,
+   "description": "位於山口縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-069",
+   "name": "名切",
+   "prefecture": "山口県",
+   "address": "山口県平生町",
+   "lat": 33.93792,
+   "lng": 132.07322,
+   "description": "位於山口縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-070",
+   "name": "赤松",
+   "prefecture": "徳島県",
+   "address": "徳島県日和佐町",
+   "lat": 33.76781,
+   "lng": 134.481044,
+   "description": "位於德島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-071",
+   "name": "豊浜",
+   "prefecture": "香川県",
+   "address": "香川県豊浜町",
+   "lat": 34.0743,
+   "lng": 133.6364,
+   "description": "位於香川縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-072",
+   "name": "遊子",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.191879,
+   "lng": 132.453354,
+   "description": "位於愛媛縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-073",
+   "name": "栃谷",
+   "prefecture": "愛媛県",
+   "address": "愛媛県中山町",
+   "lat": 33.643,
+   "lng": 132.71022,
+   "description": "位於愛媛縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-074",
+   "name": "高岡",
+   "prefecture": "愛媛県",
+   "address": "愛媛県中山町",
+   "lat": 33.643,
+   "lng": 132.71022,
+   "description": "位於愛媛縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-075",
+   "name": "石畳",
+   "prefecture": "愛媛県",
+   "address": "愛媛県内子町",
+   "lat": 33.634296,
+   "lng": 132.630641,
+   "description": "位於愛媛縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-076",
+   "name": "神在居",
+   "prefecture": "高知県",
+   "address": "高知県梼原町",
+   "lat": 33.393076,
+   "lng": 132.954568,
+   "description": "位於高知縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-077",
+   "name": "等覚寺",
+   "prefecture": "福岡県",
+   "address": "福岡県苅田町",
+   "lat": 33.77597,
+   "lng": 130.98047,
+   "description": "位於福岡縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-078",
+   "name": "下石動",
+   "prefecture": "佐賀県",
+   "address": "佐賀県東背振村",
+   "lat": 33.35158,
+   "lng": 130.39817,
+   "description": "位於佐賀縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-079",
+   "name": "江里山",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城町",
+   "lat": 33.29403,
+   "lng": 130.199,
+   "description": "位於佐賀縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-080",
+   "name": "加部島",
+   "prefecture": "佐賀県",
+   "address": "佐賀県呼子町",
+   "lat": 33.555556,
+   "lng": 129.883333,
+   "description": "位於佐賀縣的農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E9%83%A8%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kabe Island",
+     "description": "A rural landscape in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的农村景观。"
+    },
+    "ja": {
+     "description": "佐賀県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-081",
+   "name": "木指",
+   "prefecture": "長崎県",
+   "address": "長崎県古浜町",
+   "lat": 32.827347,
+   "lng": 130.231597,
+   "description": "位於長崎縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-082",
+   "name": "椎根",
+   "prefecture": "長崎県",
+   "address": "長崎県厳原町",
+   "lat": 34.212199,
+   "lng": 129.206597,
+   "description": "位於長崎縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-083",
+   "name": "小野田",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇町",
+   "lat": 32.967681,
+   "lng": 131.086651,
+   "description": "位於熊本縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-084",
+   "name": "白糸",
+   "prefecture": "熊本県",
+   "address": "熊本県矢部町",
+   "lat": 32.68567,
+   "lng": 130.98989,
+   "description": "位於熊本縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-085",
+   "name": "上自在",
+   "prefecture": "大分県",
+   "address": "大分県緒方町",
+   "lat": 32.969828,
+   "lng": 131.453836,
+   "description": "位於大分縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-086",
+   "name": "蒲生",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県喜界町",
+   "lat": 28.31708,
+   "lng": 129.94008,
+   "description": "位於鹿兒島縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-087",
+   "name": "大富",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.33967,
+   "lng": 124.15436,
+   "description": "位於沖繩縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-088",
+   "name": "竹富",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.33967,
+   "lng": 124.15436,
+   "description": "位於沖繩縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある農村景観。"
+    }
+   }
+  },
+  {
+   "id": "noson-keikan-089",
+   "name": "我喜屋",
+   "prefecture": "沖縄県",
+   "address": "沖縄県伊平屋村",
+   "lat": 27.03917,
+   "lng": 127.96867,
+   "description": "位於沖繩縣的農村景觀。",
+   "source_url": "https://j100s.com/nousonkeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的农村景观。"
+    },
+    "en": {
+     "description": "A rural landscape in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある農村景観。"
+    }
+   }
+  }
+ ]
+}

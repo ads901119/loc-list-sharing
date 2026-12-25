@@ -1,0 +1,16 @@
+{
+  "name": "loc-list-sharing",
+  "private": true,
+  "description": "地點清單網站：地圖、列表、去過紀錄、清單分享",
+  "scripts": {
+    "start": "node tests/serve.js 8000",
+    "test": "node tests/local.js",
+    "test:cloud": "firebase emulators:exec --project demo-loc --only auth,firestore \"node tests/cloud.js\"",
+    "build": "python3 tools/build_lists.py && python3 tools/build_i18n.py"
+  },
+  "devDependencies": {
+    "firebase": "13.4.0",
+    "firebase-tools": "16.0.0",
+    "playwright": "^1.50.0"
+  }
+}

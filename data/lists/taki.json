@@ -1,0 +1,2727 @@
+{
+ "id": "taki",
+ "name": "日本の滝百選",
+ "description": "1990年從民眾推薦的527座瀑布中選出的100座代表性瀑布。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%BB%9D%E7%99%BE%E9%81%B8",
+  "https://j100s.com/taki.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "1990年從民眾推薦的527座瀑布中選出的100座代表性瀑布。"
+  },
+  "zh-Hans": {
+   "description": "1990年从民众推荐的527座瀑布中选出的100座代表性瀑布。"
+  },
+  "en": {
+   "name": "100 Waterfalls of Japan",
+   "description": "100 waterfalls chosen in 1990 from 527 nominated by the public."
+  },
+  "ja": {
+   "description": "1990年、一般応募のあった527滝から選ばれた日本を代表する100の滝。",
+   "name": "日本の滝百選"
+  }
+ },
+ "places": [
+  {
+   "id": "taki-001",
+   "name": "羽衣の滝",
+   "prefecture": "北海道",
+   "address": "北海道上川郡東川町",
+   "lat": 43.62852,
+   "lng": 142.78553,
+   "description": "兩條溪流在途中匯合的七段瀑布，位於大雪山西麓的天人峽，為北海道指定名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E8%A1%A3%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hagoromo Falls",
+     "description": "A seven-tiered waterfall where two streams join on the way down, in the Tenninkyo gorge."
+    },
+    "zh-Hant": {
+     "description": "兩條溪流在途中匯合的七段瀑布，位於大雪山西麓的天人峽，為北海道指定名勝。"
+    },
+    "zh-Hans": {
+     "description": "两条溪流在途中汇合的七段瀑布，位于大雪山西麓的天人峡，为北海道指定名胜。"
+    },
+    "ja": {
+     "description": "途中で二つの沢が合わさる7段の滝。大雪山西麓の天人峡にあり、北海道の名勝。"
+    }
+   }
+  },
+  {
+   "id": "taki-002",
+   "name": "飛竜 賀老の滝",
+   "prefecture": "北海道",
+   "address": "北海道島牧郡島牧村",
+   "lat": 42.597167,
+   "lng": 139.996139,
+   "description": "千走川上游落差70公尺的瀑布，相傳有龍棲息，附近湧出天然碳酸泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B3%80%E8%80%81%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "千走川上游落差70公尺的瀑布，相傳有龍棲息，附近湧出天然碳酸泉。"
+    },
+    "zh-Hans": {
+     "description": "千走川上游落差70公尺的瀑布，相传有龙栖息，附近涌出天然碳酸泉。"
+    },
+    "en": {
+     "description": "A 70 m waterfall with a dragon legend and a natural carbonated spring nearby.",
+     "name": "Hiryu Garo Falls"
+    },
+    "ja": {
+     "description": "千走川上流にある落差70mの滝。竜の伝説が残り、近くに天然の炭酸水が湧く。"
+    }
+   }
+  },
+  {
+   "id": "taki-003",
+   "name": "インクラの滝",
+   "prefecture": "北海道",
+   "address": "北海道白老郡白老町",
+   "lat": 42.637828,
+   "lng": 141.336386,
+   "description": "落差約44公尺，名稱來自昔日運送木材的斜坡索道設備。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%AF%E3%83%A9%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inkura Falls",
+     "description": "About 44 m high, named after an incline once used here to haul timber."
+    },
+    "zh-Hant": {
+     "description": "落差約44公尺，名稱來自昔日運送木材的斜坡索道設備。"
+    },
+    "zh-Hans": {
+     "description": "落差约44公尺，名称来自昔日运送木材的斜坡索道设备。"
+    },
+    "ja": {
+     "description": "落差約44m。かつて木材を運んだインクラインの設備が名の由来。"
+    }
+   }
+  },
+  {
+   "id": "taki-004",
+   "name": "流星 銀河の滝",
+   "prefecture": "北海道",
+   "address": "北海道上川郡上川町",
+   "lat": 43.719056,
+   "lng": 142.977167,
+   "description": "層雲峽斷崖上並列的兩道瀑布，流星瀑布約90公尺，銀河瀑布約104公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%A4%E9%9B%B2%E5%B3%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "層雲峽斷崖上並列的兩道瀑布，流星瀑布約90公尺，銀河瀑布約104公尺。"
+    },
+    "zh-Hans": {
+     "description": "层云峡断崖上并列的两道瀑布，流星瀑布约90公尺，银河瀑布约104公尺。"
+    },
+    "en": {
+     "description": "Twin falls on the cliffs of Sounkyo: Ryusei, about 90 m, and Ginga, about 104 m.",
+     "name": "Ryusei and Ginga Falls"
+    },
+    "ja": {
+     "description": "層雲峡の断崖に並ぶ二つの滝。流星の滝は約90m、銀河の滝は約104m。"
+    }
+   }
+  },
+  {
+   "id": "taki-005",
+   "name": "アシリベツの滝",
+   "prefecture": "北海道",
+   "address": "北海道札幌市南区",
+   "lat": 42.917014,
+   "lng": 141.372389,
+   "description": "札幌市南區厚別川上游的瀑布，落差26公尺，位於瀧野鈴蘭丘陵公園內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%99%E3%83%84%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashiribetsu Falls",
+     "description": "A 26 m waterfall on the upper Atsubetsu River, within Takino Suzuran Hillside Park in Sapporo."
+    },
+    "zh-Hant": {
+     "description": "札幌市南區厚別川上游的瀑布，落差26公尺，位於瀧野鈴蘭丘陵公園內。"
+    },
+    "zh-Hans": {
+     "description": "札幌市南区厚别川上游的瀑布，落差26公尺，位于泷野铃兰丘陵公园内。"
+    },
+    "ja": {
+     "description": "札幌市南区、厚別川の上流にかかる落差26mの滝。滝野すずらん丘陵公園の中にある。"
+    }
+   }
+  },
+  {
+   "id": "taki-006",
+   "name": "オシンコシンの滝",
+   "prefecture": "北海道",
+   "address": "北海道斜里郡斜里町",
+   "lat": 44.038194,
+   "lng": 144.935361,
+   "description": "知床最大的瀑布，落差約50公尺，水流分為兩道，又稱雙美瀑布，就在國道旁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oshinkoshin Falls",
+     "description": "Shiretoko's largest waterfall, about 50 m high and split into two streams, right beside the road."
+    },
+    "zh-Hant": {
+     "description": "知床最大的瀑布，落差約50公尺，水流分為兩道，又稱雙美瀑布，就在國道旁。"
+    },
+    "zh-Hans": {
+     "description": "知床最大的瀑布，落差约50公尺，水流分为两道，又称双美瀑布，就在国道旁。"
+    },
+    "ja": {
+     "description": "落差約50mの知床最大の滝。流れが二筋に分かれ「双美の滝」とも呼ばれる。国道のすぐそば。"
+    }
+   }
+  },
+  {
+   "id": "taki-007",
+   "name": "松見の滝",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.558611,
+   "lng": 140.906389,
+   "description": "奧入瀨川支流深處的祕境瀑布，從國道步行約需3小時，須具備登山裝備。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E8%A6%8B%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumi Falls",
+     "description": "A remote waterfall in the forest near Oirase, about three hours on foot from the road."
+    },
+    "zh-Hant": {
+     "description": "奧入瀨川支流深處的祕境瀑布，從國道步行約需3小時，須具備登山裝備。"
+    },
+    "zh-Hans": {
+     "description": "奥入濑川支流深处的秘境瀑布，从国道步行约需3小时，须具备登山装备。"
+    },
+    "ja": {
+     "description": "奥入瀬川の支流・黄瀬川の上流にある秘境の滝。国道から歩いて3時間ほどかかり、登山装備が要る。"
+    }
+   }
+  },
+  {
+   "id": "taki-008",
+   "name": "くろくまの滝",
+   "prefecture": "青森県",
+   "address": "青森県西津軽郡鯵ヶ沢町",
+   "lat": 40.6295,
+   "lng": 140.110472,
+   "description": "落差85公尺，為青森縣最大級的瀑布，形似合掌觀音，自古受到信仰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8F%E3%82%8D%E3%81%8F%E3%81%BE%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurokuma Falls",
+     "description": "One of Aomori's largest at 85 m, long revered for its likeness to a praying Kannon."
+    },
+    "zh-Hant": {
+     "description": "落差85公尺，為青森縣最大級的瀑布，形似合掌觀音，自古受到信仰。"
+    },
+    "zh-Hans": {
+     "description": "落差85公尺，为青森县最大级的瀑布，形似合掌观音，自古受到信仰。"
+    },
+    "ja": {
+     "description": "落差85m、青森県最大級の滝。合掌する観音の姿に見えるとされ、信仰を集めてきた。"
+    }
+   }
+  },
+  {
+   "id": "taki-009",
+   "name": "不動の滝",
+   "prefecture": "岩手県",
+   "address": "岩手県八幡平市",
+   "lat": 40.064472,
+   "lng": 141.060639,
+   "description": "位於櫻松神社境內深處，過去是修驗者的修行場，旁邊有不動明王石像。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%8B%95%E3%81%AE%E6%BB%9D_%28%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fudō Falls",
+     "description": "Behind Sakuramatsu Shrine, once a training place for mountain ascetics."
+    },
+    "zh-Hant": {
+     "description": "位於櫻松神社境內深處，過去是修驗者的修行場，旁邊有不動明王石像。"
+    },
+    "zh-Hans": {
+     "description": "位于樱松神社境内深处，过去是修验者的修行场，旁边有不动明王石像。"
+    },
+    "ja": {
+     "description": "桜松神社の境内奥にある滝。かつての修験者の道場で、左岸に不動明王の石像が立つ。"
+    }
+   }
+  },
+  {
+   "id": "taki-010",
+   "name": "秋保大滝",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市太白区",
+   "lat": 38.274917,
+   "lng": 140.602917,
+   "description": "名取川上游落差55公尺、寬6公尺的豪壯瀑布，為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E4%BF%9D%E5%A4%A7%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akiu Great Falls",
+     "description": "A powerful 55 m waterfall on the upper Natori River, a national Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "名取川上游落差55公尺、寬6公尺的豪壯瀑布，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "名取川上游落差55公尺、宽6公尺的豪壮瀑布，为国家名胜。"
+    },
+    "ja": {
+     "description": "名取川上流にかかる落差55m、幅6mの豪快な滝。国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "taki-011",
+   "name": "三階の滝",
+   "prefecture": "宮城県",
+   "address": "宮城県刈田郡蔵王町",
+   "lat": 38.1345,
+   "lng": 140.529,
+   "description": "分三段落下、總落差181公尺的壯觀瀑布，可從藏王Echo Line的觀景台眺望。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%9A%8E%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sankai Falls",
+     "description": "A grand three-step waterfall of 181 m, seen from a lookout on the Zao Echo Line."
+    },
+    "zh-Hant": {
+     "description": "分三段落下、總落差181公尺的壯觀瀑布，可從藏王Echo Line的觀景台眺望。"
+    },
+    "zh-Hans": {
+     "description": "分三段落下、总落差181公尺的壮观瀑布，可从藏王Echo Line的观景台眺望。"
+    },
+    "ja": {
+     "description": "3段で落差181mを落ちる壮大な滝。蔵王エコーライン沿いの滝見台から望める。"
+    }
+   }
+  },
+  {
+   "id": "taki-012",
+   "name": "茶釜の滝",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角市",
+   "lat": 40.011111,
+   "lng": 140.740833,
+   "description": "夜明島溪谷深處落差約100公尺的瀑布，須溯溪約2小時，被視為百選中最難到達者之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8C%B6%E9%87%9C%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chagama Falls",
+     "description": "About 100 m high, deep in a gorge. Reaching it takes some two hours of stream climbing."
+    },
+    "zh-Hant": {
+     "description": "夜明島溪谷深處落差約100公尺的瀑布，須溯溪約2小時，被視為百選中最難到達者之一。"
+    },
+    "zh-Hans": {
+     "description": "夜明岛溪谷深处落差约100公尺的瀑布，须溯溪约2小时，被视为百选中最难到达者之一。"
+    },
+    "ja": {
+     "description": "夜明島渓谷の奥にある落差約100mの滝。約2時間の沢登りが必要で、百選でも屈指の難所。"
+    }
+   }
+  },
+  {
+   "id": "taki-013",
+   "name": "法体の滝",
+   "prefecture": "秋田県",
+   "address": "秋田県由利本荘市",
+   "lat": 39.107917,
+   "lng": 140.159333,
+   "description": "鳥海山麓落差約57公尺的瀑布，相傳與空海有關，瀑布上方有壺穴群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E4%BD%93%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hottai Falls",
+     "description": "A 57 m waterfall at the foot of Mount Chokai, linked by legend with the monk Kukai."
+    },
+    "zh-Hant": {
+     "description": "鳥海山麓落差約57公尺的瀑布，相傳與空海有關，瀑布上方有壺穴群。"
+    },
+    "zh-Hans": {
+     "description": "鸟海山麓落差约57公尺的瀑布，相传与空海有关，瀑布上方有壶穴群。"
+    },
+    "ja": {
+     "description": "鳥海山麓にある落差約57mの滝。空海にちなむ名とされ、上流に甌穴が見られる。"
+    }
+   }
+  },
+  {
+   "id": "taki-014",
+   "name": "安の滝",
+   "prefecture": "秋田県",
+   "address": "秋田県北秋田市",
+   "lat": 40.22603,
+   "lng": 140.37072,
+   "description": "位於打當川上游溪谷的兩段式瀑布，流傳著悲戀傳說，秋天紅葉優美。",
+   "source_url": "https://j100s.com/taki.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於打當川上游溪谷的兩段式瀑布，流傳著悲戀傳說，秋天紅葉優美。"
+    },
+    "zh-Hans": {
+     "description": "位于打当川上游溪谷的两段式瀑布，流传著悲恋传说，秋天红叶优美。"
+    },
+    "en": {
+     "description": "A two-tiered waterfall in the Nakanomata valley, known for a sad love story and autumn colour.",
+     "name": "Yasu Falls"
+    },
+    "ja": {
+     "description": "中ノ又渓谷の奥にある2段の滝。悲恋の伝説が残り、紅葉の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "taki-015",
+   "name": "七滝",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角郡小坂町",
+   "lat": 40.355556,
+   "lng": 140.783889,
+   "description": "分七段落下、總落差約60公尺，隔著道路就是公路休息站，容易親近。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanataki Falls",
+     "description": "Seven steps totalling about 60 m, easy to see from the roadside station nearby."
+    },
+    "zh-Hant": {
+     "description": "分七段落下、總落差約60公尺，隔著道路就是公路休息站，容易親近。"
+    },
+    "zh-Hans": {
+     "description": "分七段落下、总落差约60公尺，隔著道路就是公路休息站，容易亲近。"
+    },
+    "ja": {
+     "description": "7段で約60mを落ちる滝。道の駅のすぐ近くにあり、気軽に見られる。"
+    }
+   }
+  },
+  {
+   "id": "taki-016",
+   "name": "七ツ滝",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.5633,
+   "lng": 139.929,
+   "description": "落差約90公尺，落在火山岩形成的深谷斷崖上，古時為出羽三山參拜道旁的名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E3%83%84%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanatsu Falls",
+     "description": "About 90 m high on the wall of a deep gorge, near an old pilgrim road to the Dewa mountains."
+    },
+    "zh-Hant": {
+     "description": "落差約90公尺，落在火山岩形成的深谷斷崖上，古時為出羽三山參拜道旁的名勝。"
+    },
+    "zh-Hans": {
+     "description": "落差约90公尺，落在火山岩形成的深谷断崖上，古时为出羽三山参拜道旁的名胜。"
+    },
+    "ja": {
+     "description": "落差約90m。深い峡谷の断崖を落ち、出羽三山へ向かう六十里越街道の近くにある。"
+    }
+   }
+  },
+  {
+   "id": "taki-017",
+   "name": "滑川の大滝",
+   "prefecture": "山形県",
+   "address": "山形県米沢市",
+   "lat": 37.778889,
+   "lng": 140.220833,
+   "description": "落差80公尺、寬40公尺，東北地方最大級的瀑布，位於滑川溫泉上游。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BB%91%E5%B7%9D%E5%A4%A7%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Namekawa Great Falls",
+     "description": "80 m high and 40 m wide, among the largest in Tohoku, at an altitude of about 860 m."
+    },
+    "zh-Hant": {
+     "description": "落差80公尺、寬40公尺，東北地方最大級的瀑布，位於滑川溫泉上游。"
+    },
+    "zh-Hans": {
+     "description": "落差80公尺、宽40公尺，东北地方最大级的瀑布，位于滑川温泉上游。"
+    },
+    "ja": {
+     "description": "落差80m、幅40mで東北最大級の滝。松川の上流、標高860m付近にある。"
+    }
+   }
+  },
+  {
+   "id": "taki-018",
+   "name": "白糸の滝",
+   "prefecture": "山形県",
+   "address": "山形県最上郡戸沢村",
+   "lat": 38.7675,
+   "lng": 140.056944,
+   "description": "最上峽中最大的瀑布，落差約120公尺，瀑下有紅色鳥居，可從遊船上眺望。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%B3%B8%E3%81%AE%E6%BB%9D_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiraito Falls",
+     "description": "The largest fall in the Mogami Gorge at about 120 m, with a red torii at its foot, seen from river boats."
+    },
+    "zh-Hant": {
+     "description": "最上峽中最大的瀑布，落差約120公尺，瀑下有紅色鳥居，可從遊船上眺望。"
+    },
+    "zh-Hans": {
+     "description": "最上峡中最大的瀑布，落差约120公尺，瀑下有红色鸟居，可从游船上眺望。"
+    },
+    "ja": {
+     "description": "最上峡で最大の滝。落差約120mで、赤い鳥居が立ち、舟下りの船からも望める。"
+    }
+   }
+  },
+  {
+   "id": "taki-019",
+   "name": "乙字ケ滝",
+   "prefecture": "福島県",
+   "address": "福島県須賀川市",
+   "lat": 37.247778,
+   "lng": 140.391667,
+   "description": "阿武隈川上寬約百公尺的瀑布，因水流呈「乙」字形而得名，松尾芭蕉曾造訪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%99%E5%AD%97%E3%82%B1%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otsuji Falls",
+     "description": "A wide fall on the Abukuma River shaped like the character 乙, once visited by the poet Basho."
+    },
+    "zh-Hant": {
+     "description": "阿武隈川上寬約百公尺的瀑布，因水流呈「乙」字形而得名，松尾芭蕉曾造訪。"
+    },
+    "zh-Hans": {
+     "description": "阿武隈川上宽约百公尺的瀑布，因水流呈「乙」字形而得名，松尾芭蕉曾造访。"
+    },
+    "ja": {
+     "description": "阿武隈川にかかる幅の広い滝。水が「乙」の字に流れることが名の由来で、松尾芭蕉も訪れた。"
+    }
+   }
+  },
+  {
+   "id": "taki-020",
+   "name": "銚子ケ滝",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.581111,
+   "lng": 140.268056,
+   "description": "安達太良山麓的瀑布，形似酒壺而得名，流傳著龍神降雨的傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E3%82%B1%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chōshi Falls",
+     "description": "A fall at the foot of Mount Adatara, named for its sake-flask shape and tied to a rain legend."
+    },
+    "zh-Hant": {
+     "description": "安達太良山麓的瀑布，形似酒壺而得名，流傳著龍神降雨的傳說。"
+    },
+    "zh-Hans": {
+     "description": "安达太良山麓的瀑布，形似酒壶而得名，流传著龙神降雨的传说。"
+    },
+    "ja": {
+     "description": "安達太良山麓の滝。酒器の銚子に似た形が名の由来で、竜神の雨乞い伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "taki-021",
+   "name": "三条の滝",
+   "prefecture": "福島県",
+   "address": "福島県南会津郡檜枝岐村",
+   "lat": 36.965556,
+   "lng": 139.250278,
+   "description": "尾瀨之水匯集而成的巨瀑，落差100公尺、寬30公尺，融雪時節最為壯觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sanjō Falls",
+     "description": "A huge fall carrying the waters of Oze, 100 m high and 30 m wide, at its best in the snowmelt."
+    },
+    "zh-Hant": {
+     "description": "尾瀨之水匯集而成的巨瀑，落差100公尺、寬30公尺，融雪時節最為壯觀。"
+    },
+    "zh-Hans": {
+     "description": "尾濑之水汇集而成的巨瀑，落差100公尺、宽30公尺，融雪时节最为壮观。"
+    },
+    "ja": {
+     "description": "尾瀬の水を集めて落ちる落差100m、幅30mの大瀑布。雪解けの時期はとくに豪快。"
+    }
+   }
+  },
+  {
+   "id": "taki-022",
+   "name": "袋田の滝",
+   "prefecture": "茨城県",
+   "address": "茨城県久慈郡大子町",
+   "lat": 36.764194,
+   "lng": 140.407361,
+   "description": "四段合計120公尺、寬73公尺，冬天會結成冰瀑，被列為日本三名瀑之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%8B%E7%94%B0%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuroda Falls",
+     "description": "Four tiers totalling 120 m, 73 m wide, and often frozen in winter. Counted among Japan's top three."
+    },
+    "zh-Hant": {
+     "description": "四段合計120公尺、寬73公尺，冬天會結成冰瀑，被列為日本三名瀑之一。"
+    },
+    "zh-Hans": {
+     "description": "四段合计120公尺、宽73公尺，冬天会结成冰瀑，被列为日本三名瀑之一。"
+    },
+    "ja": {
+     "description": "4段で高さ120m、幅73m。冬は氷瀑となり、日本三名瀑の一つに数えられる。"
+    }
+   }
+  },
+  {
+   "id": "taki-023",
+   "name": "華厳の滝",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.737889,
+   "lng": 139.502,
+   "description": "中禪寺湖之水自97公尺高處一瀉而下，日本三名瀑之一，可搭電梯到觀瀑台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E5%8E%B3%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kegon Falls",
+     "description": "Water from Lake Chuzenji drops 97 m in one plunge. An elevator goes down to the viewing platform."
+    },
+    "zh-Hant": {
+     "description": "中禪寺湖之水自97公尺高處一瀉而下，日本三名瀑之一，可搭電梯到觀瀑台。"
+    },
+    "zh-Hans": {
+     "description": "中禅寺湖之水自97公尺高处一泻而下，日本三名瀑之一，可搭电梯到观瀑台。"
+    },
+    "ja": {
+     "description": "中禅寺湖の水が97mを一気に落ちる。日本三名瀑の一つで、エレベーターで観瀑台に下りられる。"
+    }
+   }
+  },
+  {
+   "id": "taki-024",
+   "name": "霧降の滝",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.776972,
+   "lng": 139.627167,
+   "description": "日光三名瀑之一，上下兩段，水沫撞擊岩壁有如霧氣飄落而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E9%99%8D%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kirifuri Falls",
+     "description": "One of Nikko's three famous falls, in two tiers, named \"falling mist\" for its spray."
+    },
+    "zh-Hant": {
+     "description": "日光三名瀑之一，上下兩段，水沫撞擊岩壁有如霧氣飄落而得名。"
+    },
+    "zh-Hans": {
+     "description": "日光三名瀑之一，上下两段，水沫撞击岩壁有如雾气飘落而得名。"
+    },
+    "ja": {
+     "description": "日光三名瀑の一つ。上下2段に分かれ、岩に当たるしぶきが霧のように見えることが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "taki-025",
+   "name": "棚下の不動滝",
+   "prefecture": "群馬県",
+   "address": "群馬県渋川市",
+   "lat": 36.571639,
+   "lng": 139.059083,
+   "description": "由雄瀑與雌瀑組成，雄瀑落差約37公尺，可走到水幕後方，崖下供奉不動明王。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A3%9A%E4%B8%8B%E4%B8%8D%E5%8B%95%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanashita Fudo Waterfalls",
+     "description": "A pair of falls. Visitors can walk behind the 37 m male fall, where Fudo Myoo is enshrined."
+    },
+    "zh-Hant": {
+     "description": "由雄瀑與雌瀑組成，雄瀑落差約37公尺，可走到水幕後方，崖下供奉不動明王。"
+    },
+    "zh-Hans": {
+     "description": "由雄瀑与雌瀑组成，雄瀑落差约37公尺，可走到水幕后方，崖下供奉不动明王。"
+    },
+    "ja": {
+     "description": "雄滝と雌滝からなる。落差約37mの雄滝は裏側を通れ、崖下に不動明王が祀られる。"
+    }
+   }
+  },
+  {
+   "id": "taki-026",
+   "name": "吹割の滝",
+   "prefecture": "群馬県",
+   "address": "群馬県沼田市",
+   "lat": 36.702167,
+   "lng": 139.207417,
+   "description": "高7公尺、寬30公尺，河水落入河床裂縫，有「東洋尼加拉」之稱，為天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E5%89%B2%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukiware Falls",
+     "description": "7 m high and 30 m wide, the river pours into a cleft in its own bed. A Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "高7公尺、寬30公尺，河水落入河床裂縫，有「東洋尼加拉」之稱，為天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "高7公尺、宽30公尺，河水落入河床裂缝，有「东洋尼加拉」之称，为天然纪念物。"
+    },
+    "ja": {
+     "description": "高さ7m、幅30m。川床の割れ目へ水が落ち込む姿から「東洋のナイアガラ」と呼ばれる天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "taki-027",
+   "name": "常布の滝",
+   "prefecture": "群馬県",
+   "address": "群馬県吾妻郡草津町",
+   "lat": 36.645,
+   "lng": 138.563556,
+   "description": "草津白根山麓的瀑布，紅黑色岩壁與綠苔形成獨特景觀，從觀景台遠眺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E5%B8%83%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jōfu Falls",
+     "description": "A fall below Mount Kusatsu-Shirane, striking for its red and black rock and green moss."
+    },
+    "zh-Hant": {
+     "description": "草津白根山麓的瀑布，紅黑色岩壁與綠苔形成獨特景觀，從觀景台遠眺。"
+    },
+    "zh-Hans": {
+     "description": "草津白根山麓的瀑布，红黑色岩壁与绿苔形成独特景观，从观景台远眺。"
+    },
+    "ja": {
+     "description": "草津白根山麓の滝。赤や黒の岩肌と緑の苔が独特の景観をつくる。"
+    }
+   }
+  },
+  {
+   "id": "taki-028",
+   "name": "丸神の蒲",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父郡小鹿野町",
+   "lat": 35.994161,
+   "lng": 138.882092,
+   "description": "小鹿野町山中的多段瀑布，是埼玉縣唯一入選百選的瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E7%A5%9E%E3%81%AE%E6%BB%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "小鹿野町山中的多段瀑布，是埼玉縣唯一入選百選的瀑布。"
+    },
+    "zh-Hans": {
+     "description": "小鹿野町山中的多段瀑布，是埼玉县唯一入选百选的瀑布。"
+    },
+    "en": {
+     "description": "A tiered fall in the hills of Ogano, the only one in Saitama on the list.",
+     "name": "Marugami Falls"
+    },
+    "ja": {
+     "description": "小鹿野町の山中にある段瀑。埼玉県で唯一、百選に選ばれた滝。"
+    }
+   }
+  },
+  {
+   "id": "taki-029",
+   "name": "払沢の滝",
+   "prefecture": "東京都",
+   "address": "東京都西多摩郡檜原村",
+   "lat": 35.727222,
+   "lng": 139.138611,
+   "description": "檜原村的四段瀑布，總落差約60公尺，冬季有時全面結冰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%95%E6%B2%A2%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hossawa Falls",
+     "description": "Four tiers totalling about 60 m in Hinohara, western Tokyo. It sometimes freezes in winter."
+    },
+    "zh-Hant": {
+     "description": "檜原村的四段瀑布，總落差約60公尺，冬季有時全面結冰。"
+    },
+    "zh-Hans": {
+     "description": "桧原村的四段瀑布，总落差约60公尺，冬季有时全面结冰。"
+    },
+    "ja": {
+     "description": "檜原村にある4段、全体で約60mの滝。冬には凍りつくこともある。"
+    }
+   }
+  },
+  {
+   "id": "taki-030",
+   "name": "早戸大滝",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市",
+   "lat": 35.487778,
+   "lng": 139.160833,
+   "description": "丹澤深處落差約50公尺的瀑布，因路途困難、又被大岩遮擋而稱為夢幻大瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E6%88%B8%E5%A4%A7%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hayato Great Falls",
+     "description": "A 50 m fall deep in the Tanzawa Mountains, so hard to reach it is called the phantom fall."
+    },
+    "zh-Hant": {
+     "description": "丹澤深處落差約50公尺的瀑布，因路途困難、又被大岩遮擋而稱為夢幻大瀑布。"
+    },
+    "zh-Hans": {
+     "description": "丹泽深处落差约50公尺的瀑布，因路途困难、又被大岩遮挡而称为梦幻大瀑布。"
+    },
+    "ja": {
+     "description": "丹沢の奥にある落差約50mの滝。たどり着きにくく「幻の大滝」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "taki-031",
+   "name": "洒水の滝",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄上郡山北町",
+   "lat": 35.3525,
+   "lng": 139.061667,
+   "description": "酒匂川支流上的瀑布，同時入選名水百選，自古是修行與信仰之地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%92%E6%B0%B4%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shasui Falls",
+     "description": "A fall on a branch of the Sakawa River, also on the list of 100 Waters and long a place of ascetic practice."
+    },
+    "zh-Hant": {
+     "description": "酒匂川支流上的瀑布，同時入選名水百選，自古是修行與信仰之地。"
+    },
+    "zh-Hans": {
+     "description": "酒匂川支流上的瀑布，同时入选名水百选，自古是修行与信仰之地。"
+    },
+    "ja": {
+     "description": "酒匂川の支流・滝沢川にかかる滝。名水百選にも選ばれ、修行の場としても知られる。"
+    }
+   }
+  },
+  {
+   "id": "taki-032",
+   "name": "七ツ釜五段の滝",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.864556,
+   "lng": 138.732028,
+   "description": "西澤溪谷的代表景點，五段瀑布與碧綠瀑潭相連。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B2%A2%E6%B8%93%E8%B0%B7%E3%81%A8%E6%9D%B1%E6%B2%A2%E6%B8%93%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "西澤溪谷的代表景點，五段瀑布與碧綠瀑潭相連。"
+    },
+    "zh-Hans": {
+     "description": "西泽溪谷的代表景点，五段瀑布与碧绿瀑潭相连。"
+    },
+    "en": {
+     "description": "The highlight of Nishizawa Gorge, five steps linking pools of emerald water.",
+     "name": "Nanatsugama Godan Falls"
+    },
+    "ja": {
+     "description": "西沢渓谷を代表する滝。5段の流れとエメラルド色の滝つぼが連なる。"
+    }
+   }
+  },
+  {
+   "id": "taki-033",
+   "name": "仙娥滝",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.749508,
+   "lng": 138.566183,
+   "description": "昇仙峽最深處的瀑布，落差30公尺，沿花崗岩斷層落下。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%A8%A5%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senga Falls",
+     "description": "A 30 m fall over granite at the upper end of the Shosenkyo gorge."
+    },
+    "zh-Hant": {
+     "description": "昇仙峽最深處的瀑布，落差30公尺，沿花崗岩斷層落下。"
+    },
+    "zh-Hans": {
+     "description": "升仙峡最深处的瀑布，落差30公尺，沿花岗岩断层落下。"
+    },
+    "ja": {
+     "description": "昇仙峡の奥にある落差30mの滝。花崗岩の岩肌を流れ落ちる。"
+    }
+   }
+  },
+  {
+   "id": "taki-034",
+   "name": "北精進ケ滝",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.729444,
+   "lng": 138.325556,
+   "description": "源自地藏岳的多段瀑布，總落差估計121公尺以上，為鳳凰山區最大。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%B2%BE%E9%80%B2%E3%82%B1%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitashōji Falls",
+     "description": "A tiered fall from Mount Jizo, estimated at 121 m or more, the largest in the Hoo mountains."
+    },
+    "zh-Hant": {
+     "description": "源自地藏岳的多段瀑布，總落差估計121公尺以上，為鳳凰山區最大。"
+    },
+    "zh-Hans": {
+     "description": "源自地藏岳的多段瀑布，总落差估计121公尺以上，为凤凰山区最大。"
+    },
+    "ja": {
+     "description": "地蔵ヶ岳を水源とする段瀑。落差は合わせて121m以上と推定され、鳳凰山域で最大。"
+    }
+   }
+  },
+  {
+   "id": "taki-035",
+   "name": "鈴ケ滝",
+   "prefecture": "新潟県",
+   "address": "新潟県岩船郡朝日村",
+   "lat": 38.343889,
+   "lng": 139.665194,
+   "description": "三面川支流上落差55公尺的瀑布，位於朝日連峰西側的山林中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E3%83%B6%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suzuga Falls",
+     "description": "A 55 m fall in the forest on the west side of the Asahi Mountains."
+    },
+    "zh-Hant": {
+     "description": "三面川支流上落差55公尺的瀑布，位於朝日連峰西側的山林中。"
+    },
+    "zh-Hans": {
+     "description": "三面川支流上落差55公尺的瀑布，位于朝日连峰西侧的山林中。"
+    },
+    "ja": {
+     "description": "三面川の支流・高根川上流にある落差55mの滝。朝日連峰の西側の山中にかかる。"
+    }
+   }
+  },
+  {
+   "id": "taki-036",
+   "name": "苗名滝",
+   "prefecture": "新潟県",
+   "address": "新潟県妙高市",
+   "lat": 36.850083,
+   "lng": 138.133083,
+   "description": "落差55公尺，轟鳴有如地震而得名，位於新潟與長野縣境的關川上游。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%97%E5%90%8D%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naena Falls",
+     "description": "A 55 m fall on the Niigata and Nagano border, named for a roar like an earthquake."
+    },
+    "zh-Hant": {
+     "description": "落差55公尺，轟鳴有如地震而得名，位於新潟與長野縣境的關川上游。"
+    },
+    "zh-Hans": {
+     "description": "落差55公尺，轰鸣有如地震而得名，位于新潟与长野县境的关川上游。"
+    },
+    "ja": {
+     "description": "落差55m。地響きのような轟音が名の由来で、新潟・長野県境の関川上流にかかる。"
+    }
+   }
+  },
+  {
+   "id": "taki-037",
+   "name": "惣滝",
+   "prefecture": "新潟県",
+   "address": "新潟県妙高市",
+   "lat": 36.904889,
+   "lng": 138.137139,
+   "description": "妙高山麓落差80公尺的直瀑，從燕溫泉一帶的山道可望見。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%83%A3%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sō Falls",
+     "description": "An 80 m plunge over an andesite cliff on the slopes of Mount Myoko."
+    },
+    "zh-Hant": {
+     "description": "妙高山麓落差80公尺的直瀑，從燕溫泉一帶的山道可望見。"
+    },
+    "zh-Hans": {
+     "description": "妙高山麓落差80公尺的直瀑，从燕温泉一带的山道可望见。"
+    },
+    "ja": {
+     "description": "妙高山麓の大倉沢にかかる落差80mの直瀑。切り立った安山岩の崖を落ちる。"
+    }
+   }
+  },
+  {
+   "id": "taki-038",
+   "name": "称名滝",
+   "prefecture": "富山県",
+   "address": "富山県中新川郡立山町",
+   "lat": 36.575278,
+   "lng": 137.523333,
+   "description": "落差350公尺，日本第一，水從彌陀原台地分四段落下。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%B0%E5%90%8D%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōmyō Falls",
+     "description": "Japan's tallest waterfall at 350 m, falling in four steps from the Midagahara plateau."
+    },
+    "zh-Hant": {
+     "description": "落差350公尺，日本第一，水從彌陀原台地分四段落下。"
+    },
+    "zh-Hans": {
+     "description": "落差350公尺，日本第一，水从弥陀原台地分四段落下。"
+    },
+    "ja": {
+     "description": "落差350mで日本一。弥陀ヶ原台地から4段になって流れ落ちる。"
+    }
+   }
+  },
+  {
+   "id": "taki-039",
+   "name": "姥ケ滝",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.51442,
+   "lng": 136.56558,
+   "description": "位於白山白川鄉白色公路沿線，水流細密分散有如老婦的白髮。",
+   "source_url": "https://j100s.com/taki.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於白山白川鄉白色公路沿線，水流細密分散有如老婦的白髮。"
+    },
+    "zh-Hans": {
+     "description": "位于白山白川乡白色公路沿线，水流细密分散有如老妇的白发。"
+    },
+    "en": {
+     "description": "Along the Hakusan Shirakawa-go White Road, its fine strands are likened to an old woman's white hair.",
+     "name": "Ubagataki Falls"
+    },
+    "ja": {
+     "description": "白山白川郷ホワイトロード沿いの滝。無数に分かれる流れが老婆の白髪に例えられる。"
+    }
+   }
+  },
+  {
+   "id": "taki-040",
+   "name": "龍双ケ滝",
+   "prefecture": "福井県",
+   "address": "福井県今立郡池田町",
+   "lat": 35.922778,
+   "lng": 136.420833,
+   "description": "落差60公尺，水流沿岩面緩緩滑落，福井縣唯一入選百選的瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E5%8F%8C%E3%82%B1%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryūsō Falls",
+     "description": "A 60 m fall that spreads gently over the rock, the only one in Fukui on the list."
+    },
+    "zh-Hant": {
+     "description": "落差60公尺，水流沿岩面緩緩滑落，福井縣唯一入選百選的瀑布。"
+    },
+    "zh-Hans": {
+     "description": "落差60公尺，水流沿岩面缓缓滑落，福井县唯一入选百选的瀑布。"
+    },
+    "ja": {
+     "description": "落差60mの岩肌をなだらかに流れ落ちる分岐瀑。福井県で唯一の百選の滝。"
+    }
+   }
+  },
+  {
+   "id": "taki-041",
+   "name": "米子大瀑布",
+   "prefecture": "長野県",
+   "address": "長野県須坂市",
+   "lat": 36.566667,
+   "lng": 138.405833,
+   "description": "權現瀑布與不動瀑布並列於四阿山的斷崖，落差約82與89公尺，為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%A4%A7%E7%80%91%E5%B8%83",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yonako Falls",
+     "description": "Two great falls of about 82 m and 89 m side by side on the cliffs of Mount Azuma."
+    },
+    "zh-Hant": {
+     "description": "權現瀑布與不動瀑布並列於四阿山的斷崖，落差約82與89公尺，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "权现瀑布与不动瀑布并列于四阿山的断崖，落差约82与89公尺，为国家名胜。"
+    },
+    "ja": {
+     "description": "四阿山の断崖に並ぶ権現滝と不動滝の総称。落差は約82mと約89mで、国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "taki-042",
+   "name": "三本滝",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238,
+   "lng": 137.97197,
+   "description": "乘鞍高原上三條溪流的瀑布匯集於一處，姿態各異。",
+   "source_url": "https://j100s.com/taki.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "乘鞍高原上三條溪流的瀑布匯集於一處，姿態各異。"
+    },
+    "zh-Hans": {
+     "description": "乘鞍高原上三条溪流的瀑布汇集于一处，姿态各异。"
+    },
+    "en": {
+     "description": "In the Norikura Highlands, where falls of three different streams meet in one place.",
+     "name": "Sanbondaki Falls"
+    },
+    "ja": {
+     "description": "乗鞍高原にある滝。三つの沢の滝が一か所に集まり、それぞれ違う姿を見せる。"
+    }
+   }
+  },
+  {
+   "id": "taki-043",
+   "name": "田立の滝",
+   "prefecture": "長野県",
+   "address": "長野県木曽郡南木曽町",
+   "lat": 35.629231,
+   "lng": 137.546922,
+   "description": "南木曾山中大小十餘座瀑布的總稱，以落差40公尺的天河瀑布為主瀑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%AB%8B%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "南木曾山中大小十餘座瀑布的總稱，以落差40公尺的天河瀑布為主瀑。"
+    },
+    "zh-Hans": {
+     "description": "南木曾山中大小十余座瀑布的总称，以落差40公尺的天河瀑布为主瀑。"
+    },
+    "en": {
+     "description": "A series of more than ten falls in the Kiso mountains, led by the 40 m Tenga Falls.",
+     "name": "Tadachi Falls"
+    },
+    "ja": {
+     "description": "南木曽の山中にある十余りの滝の総称。落差40mの天河滝が主瀑。"
+    }
+   }
+  },
+  {
+   "id": "taki-044",
+   "name": "平湯大滝",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.176944,
+   "lng": 137.559444,
+   "description": "奧飛驒平湯溫泉附近的瀑布，落差64公尺，冬季會結成冰瀑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B9%AF%E5%A4%A7%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirayu Falls",
+     "description": "A 64 m fall near Hirayu Onsen, known for autumn leaves and winter ice."
+    },
+    "zh-Hant": {
+     "description": "奧飛驒平湯溫泉附近的瀑布，落差64公尺，冬季會結成冰瀑。"
+    },
+    "zh-Hans": {
+     "description": "奥飞驒平汤温泉附近的瀑布，落差64公尺，冬季会结成冰瀑。"
+    },
+    "ja": {
+     "description": "奥飛騨の平湯にある落差64m、幅約6mの滝。紅葉の名所で、冬は氷瀑となる。"
+    }
+   }
+  },
+  {
+   "id": "taki-045",
+   "name": "養老の滝",
+   "prefecture": "岐阜県",
+   "address": "岐阜県養老郡養老町",
+   "lat": 35.28,
+   "lng": 136.534,
+   "description": "落差32公尺，流傳著孝子見瀑布水變成酒的故事，位於養老公園內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E8%80%81%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yōrō Falls",
+     "description": "A 32 m fall in Yoro Park, known for the tale of a dutiful son who found its water turned to sake."
+    },
+    "zh-Hant": {
+     "description": "落差32公尺，流傳著孝子見瀑布水變成酒的故事，位於養老公園內。"
+    },
+    "zh-Hans": {
+     "description": "落差32公尺，流传著孝子见瀑布水变成酒的故事，位于养老公园内。"
+    },
+    "ja": {
+     "description": "落差32m。滝の水が酒になったという孝子伝説で知られ、養老公園の中にある。"
+    }
+   }
+  },
+  {
+   "id": "taki-046",
+   "name": "根尾の滝",
+   "prefecture": "岐阜県",
+   "address": "岐阜県下呂市",
+   "lat": 35.932222,
+   "lng": 137.370833,
+   "description": "御嶽山麓落差63公尺的瀑布，位於飛驒川支流濁河川。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%B0%BE%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Neo Falls",
+     "description": "A 63 m fall at the foot of Mount Ontake, in an area known for its many waterfalls."
+    },
+    "zh-Hant": {
+     "description": "御嶽山麓落差63公尺的瀑布，位於飛驒川支流濁河川。"
+    },
+    "zh-Hans": {
+     "description": "御岳山麓落差63公尺的瀑布，位于飞驒川支流浊河川。"
+    },
+    "ja": {
+     "description": "御嶽山の麓、濁河川にかかる落差63mの滝。滝の多い小坂地域を代表する。"
+    }
+   }
+  },
+  {
+   "id": "taki-047",
+   "name": "阿弥陀ケ滝",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.95965,
+   "lng": 136.817717,
+   "description": "長良川源流上落差約60公尺的瀑布，由開創白山的泰澄發現，是白山信仰的修行地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%BC%A5%E9%99%80%E3%82%B1%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amidaga Falls",
+     "description": "A 60 m fall at the head of the Nagara River, a training ground of the Hakusan faith."
+    },
+    "zh-Hant": {
+     "description": "長良川源流上落差約60公尺的瀑布，由開創白山的泰澄發現，是白山信仰的修行地。"
+    },
+    "zh-Hans": {
+     "description": "长良川源流上落差约60公尺的瀑布，由开创白山的泰澄发现，是白山信仰的修行地。"
+    },
+    "ja": {
+     "description": "長良川の源流にある落差約60mの滝。白山を開いた泰澄が見つけたと伝わる修験の地。"
+    }
+   }
+  },
+  {
+   "id": "taki-048",
+   "name": "安倍の大滝",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 34.9756,
+   "lng": 138.3825,
+   "description": "安倍川源流的大瀑布，位於梅島溫泉附近，途中須走過吊橋。",
+   "source_url": "https://j100s.com/taki.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "安倍川源流的大瀑布，位於梅島溫泉附近，途中須走過吊橋。"
+    },
+    "zh-Hans": {
+     "description": "安倍川源流的大瀑布，位于梅岛温泉附近，途中须走过吊桥。"
+    },
+    "en": {
+     "description": "A large fall near Umegashima Onsen at the head of the Abe River, reached across a suspension bridge.",
+     "name": "Abe Great Falls"
+    },
+    "ja": {
+     "description": "安倍川の源流域、梅ヶ島温泉の近くにある大滝。つり橋を渡って滝へ向かう。"
+    }
+   }
+  },
+  {
+   "id": "taki-049",
+   "name": "浄蓮の滝",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆市",
+   "lat": 34.871861,
+   "lng": 138.922167,
+   "description": "落差25公尺，從玄武岩柱狀節理落下，因歌曲《天城越》而聞名，附近種植山葵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%84%E8%93%AE%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jōren Falls",
+     "description": "A 25 m fall over basalt columns on the Izu Peninsula, known from the song \"Amagi-goe\"."
+    },
+    "zh-Hant": {
+     "description": "落差25公尺，從玄武岩柱狀節理落下，因歌曲《天城越》而聞名，附近種植山葵。"
+    },
+    "zh-Hans": {
+     "description": "落差25公尺，从玄武岩柱状节理落下，因歌曲《天城越》而闻名，附近种植山葵。"
+    },
+    "ja": {
+     "description": "落差25m。柱状節理の玄武岩を落ちる滝で、歌『天城越え』でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "taki-050",
+   "name": "白糸の滝 音止めの滝",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.3125,
+   "lng": 138.588889,
+   "description": "富士山湧水從寬闊岩壁如絲線般流下，與鄰近的音止瀑布並列，屬世界遺產構成資產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%B3%B8%E3%81%AE%E6%BB%9D_%28%E9%9D%99%E5%B2%A1%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "富士山湧水從寬闊岩壁如絲線般流下，與鄰近的音止瀑布並列，屬世界遺產構成資產。"
+    },
+    "zh-Hans": {
+     "description": "富士山涌水从宽阔岩壁如丝线般流下，与邻近的音止瀑布并列，属世界遗产构成资产。"
+    },
+    "en": {
+     "description": "Mount Fuji spring water falls like silk threads from a wide cliff, beside the powerful Otodome Falls.",
+     "name": "Shiraito and Otodome Falls"
+    },
+    "ja": {
+     "description": "富士山の湧水が幅広い崖から絹糸のように流れ落ちる。隣の音止の滝とともに名高く、世界遺産の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "taki-051",
+   "name": "阿寺の七滝",
+   "prefecture": "愛知県",
+   "address": "愛知県新城市",
+   "lat": 34.950246,
+   "lng": 137.645589,
+   "description": "礫岩斷層上的七段瀑布，總落差62公尺，為國家名勝與天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%AF%BA%E3%81%AE%E4%B8%83%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atera Seven Falls",
+     "description": "Seven steps totalling 62 m over a fault in conglomerate rock, a national scenic spot and Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "礫岩斷層上的七段瀑布，總落差62公尺，為國家名勝與天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "砾岩断层上的七段瀑布，总落差62公尺，为国家名胜与天然纪念物。"
+    },
+    "ja": {
+     "description": "礫岩の断層にかかる7段、合計62mの滝。国の名勝・天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "taki-052",
+   "name": "布引の滝",
+   "prefecture": "三重県",
+   "address": "三重県熊野市",
+   "lat": 33.84333,
+   "lng": 135.92139,
+   "description": "水流如垂掛的布匹般靜靜落下，位於熊野市的自然林中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E3%81%AE%E6%BB%9D_%28%E4%B8%89%E9%87%8D%E7%9C%8C%E7%86%8A%E9%87%8E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nunobiki Falls",
+     "description": "A quiet fall that hangs like a length of cloth in natural forest near Kumano."
+    },
+    "zh-Hant": {
+     "description": "水流如垂掛的布匹般靜靜落下，位於熊野市的自然林中。"
+    },
+    "zh-Hans": {
+     "description": "水流如垂挂的布匹般静静落下，位于熊野市的自然林中。"
+    },
+    "ja": {
+     "description": "布を垂らしたように音もなく静かに流れ落ちる。熊野市の自然林の中にある。"
+    }
+   }
+  },
+  {
+   "id": "taki-053",
+   "name": "赤目四十八滝",
+   "prefecture": "三重県",
+   "address": "三重県名張市",
+   "lat": 34.559167,
+   "lng": 136.091667,
+   "description": "約4公里溪谷中接連不斷的瀑布群總稱，也是山椒魚的棲息地與忍者傳說之地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akame 48 Waterfalls",
+     "description": "A chain of falls along 4 km of gorge, home to giant salamanders and ninja legends."
+    },
+    "zh-Hant": {
+     "description": "約4公里溪谷中接連不斷的瀑布群總稱，也是山椒魚的棲息地與忍者傳說之地。"
+    },
+    "zh-Hans": {
+     "description": "约4公里溪谷中接连不断的瀑布群总称，也是山椒鱼的栖息地与忍者传说之地。"
+    },
+    "ja": {
+     "description": "滝川渓谷の約4kmに連なる滝の総称。オオサンショウウオの生息地で、忍者の修行伝説も残る。"
+    }
+   }
+  },
+  {
+   "id": "taki-054",
+   "name": "七ツ釜滝",
+   "prefecture": "三重県",
+   "address": "三重県多気郡大台町",
+   "lat": 34.209167,
+   "lng": 136.152778,
+   "description": "大杉谷中的多段瀑布，落差120公尺以上，擁有多個瀑潭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E3%83%84%E9%87%9C%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanatsugama Falls",
+     "description": "A stepped fall of more than 120 m with many pools, deep in the Osugi Valley."
+    },
+    "zh-Hant": {
+     "description": "大杉谷中的多段瀑布，落差120公尺以上，擁有多個瀑潭。"
+    },
+    "zh-Hans": {
+     "description": "大杉谷中的多段瀑布，落差120公尺以上，拥有多个瀑潭。"
+    },
+    "ja": {
+     "description": "大杉谷にある段瀑。いくつもの滝つぼをもち、落差は120m以上。"
+    }
+   }
+  },
+  {
+   "id": "taki-055",
+   "name": "八ツ淵の滝",
+   "prefecture": "滋賀県",
+   "address": "滋賀県高島市",
+   "lat": 35.268694,
+   "lng": 135.918917,
+   "description": "武奈岳山腰八個瀑潭的總稱，最大的貴船淵落差約30公尺，沿途有鎖鏈路段。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E3%83%84%E6%B7%B5%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "武奈岳山腰八個瀑潭的總稱，最大的貴船淵落差約30公尺，沿途有鎖鏈路段。"
+    },
+    "zh-Hans": {
+     "description": "武奈岳山腰八个瀑潭的总称，最大的贵船渊落差约30公尺，沿途有锁链路段。"
+    },
+    "en": {
+     "description": "Eight pools and falls on the side of Mount Buna; the largest, Kibune, is about 30 m.",
+     "name": "Yatsubuchi Falls"
+    },
+    "ja": {
+     "description": "武奈ヶ岳の中腹に連なる八つの淵と滝の総称。最大の貴船ヶ淵は落差約30m。"
+    }
+   }
+  },
+  {
+   "id": "taki-056",
+   "name": "金引の滝",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.529444,
+   "lng": 135.1825,
+   "description": "高約40公尺、寬約20公尺，沿花崗岩面滑落，京都府唯一入選百選的瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%BC%95%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanabiki Falls",
+     "description": "About 40 m high and 20 m wide, the only one in Kyoto Prefecture on the list."
+    },
+    "zh-Hant": {
+     "description": "高約40公尺、寬約20公尺，沿花崗岩面滑落，京都府唯一入選百選的瀑布。"
+    },
+    "zh-Hans": {
+     "description": "高约40公尺、宽约20公尺，沿花岗岩面滑落，京都府唯一入选百选的瀑布。"
+    },
+    "ja": {
+     "description": "高さ約40m、幅約20m。岩肌を滑るように流れ、京都府で唯一の百選の滝。"
+    }
+   }
+  },
+  {
+   "id": "taki-057",
+   "name": "箕面の滝",
+   "prefecture": "大阪府",
+   "address": "大阪府箕面市",
+   "lat": 34.853889,
+   "lng": 135.471944,
+   "description": "大阪近郊落差33公尺的瀑布，沿溪步道以紅葉與炸楓葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%95%E9%9D%A2%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minoh Falls",
+     "description": "A 33 m fall near Osaka, reached by a valley path famous for maples and fried maple leaves."
+    },
+    "zh-Hant": {
+     "description": "大阪近郊落差33公尺的瀑布，沿溪步道以紅葉與炸楓葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "大阪近郊落差33公尺的瀑布，沿溪步道以红叶与炸枫叶闻名。"
+    },
+    "ja": {
+     "description": "大阪近郊にある落差33mの滝。滝道は紅葉ともみじの天ぷらで知られる。"
+    }
+   }
+  },
+  {
+   "id": "taki-058",
+   "name": "猿尾滝",
+   "prefecture": "兵庫県",
+   "address": "兵庫県美方郡香美町",
+   "lat": 35.433889,
+   "lng": 134.614444,
+   "description": "但馬三名瀑之一，上下兩段共約60公尺，下段形似猴尾而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E5%B0%BE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saruo Falls",
+     "description": "One of Tajima's three great falls, about 60 m in two tiers, named for a likeness to a monkey's tail."
+    },
+    "zh-Hant": {
+     "description": "但馬三名瀑之一，上下兩段共約60公尺，下段形似猴尾而得名。"
+    },
+    "zh-Hans": {
+     "description": "但马三名瀑之一，上下两段共约60公尺，下段形似猴尾而得名。"
+    },
+    "ja": {
+     "description": "但馬三名瀑の一つ。上下2段で約60m、下段が猿の尾に見えることが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "taki-059",
+   "name": "天滝",
+   "prefecture": "兵庫県",
+   "address": "兵庫県養父市",
+   "lat": 35.335278,
+   "lng": 134.6075,
+   "description": "冰之山東側落差98公尺的瀑布，彷彿自天而降，沿溪谷步道可達。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BB%9D%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tendaki Falls",
+     "description": "A 98 m fall that seems to pour from the sky, at the end of a forest trail."
+    },
+    "zh-Hant": {
+     "description": "冰之山東側落差98公尺的瀑布，彷彿自天而降，沿溪谷步道可達。"
+    },
+    "zh-Hans": {
+     "description": "冰之山东侧落差98公尺的瀑布，仿佛自天而降，沿溪谷步道可达。"
+    },
+    "ja": {
+     "description": "氷ノ山の東にある落差98mの滝。天から降るような姿が名の由来で、渓谷の遊歩道の奥にある。"
+    }
+   }
+  },
+  {
+   "id": "taki-060",
+   "name": "原不動滝",
+   "prefecture": "兵庫県",
+   "address": "兵庫県宍粟市",
+   "lat": 35.197983,
+   "lng": 134.501839,
+   "description": "落差88公尺的三段男瀑與女瀑在瀑潭匯合，可從吊橋上眺望。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E4%B8%8D%E5%8B%95%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harafudou Falls",
+     "description": "The 88 m three-step male fall is joined by a female fall, seen from a suspension bridge."
+    },
+    "zh-Hant": {
+     "description": "落差88公尺的三段男瀑與女瀑在瀑潭匯合，可從吊橋上眺望。"
+    },
+    "zh-Hans": {
+     "description": "落差88公尺的三段男瀑与女瀑在瀑潭汇合，可从吊桥上眺望。"
+    },
+    "ja": {
+     "description": "落差88mを3段で落ちる男滝に女滝が合わさる。つり橋から眺められる。"
+    }
+   }
+  },
+  {
+   "id": "taki-061",
+   "name": "布引の滝",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市中央区",
+   "lat": 34.709722,
+   "lng": 135.193889,
+   "description": "新神戶站後方四座瀑布的總稱，自平安時代起就是歌詠的名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E3%81%AE%E6%BB%9D_%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nunobiki Falls",
+     "description": "Four falls just behind Shin-Kobe Station, celebrated in poetry for centuries."
+    },
+    "zh-Hant": {
+     "description": "新神戶站後方四座瀑布的總稱，自平安時代起就是歌詠的名勝。"
+    },
+    "zh-Hans": {
+     "description": "新神户站后方四座瀑布的总称，自平安时代起就是歌咏的名胜。"
+    },
+    "ja": {
+     "description": "新神戸駅のすぐ裏手にある四つの滝の総称。古くから和歌に詠まれた名勝。"
+    }
+   }
+  },
+  {
+   "id": "taki-062",
+   "name": "双門の滝",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡天川村",
+   "lat": 34.199278,
+   "lng": 135.892472,
+   "description": "大峰山脈深處落差70公尺的瀑布，須經高難度路線才能抵達。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%8C%E9%96%80%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sōmon Falls",
+     "description": "A 70 m fall in the Omine Mountains, reached only by an expert-level route."
+    },
+    "zh-Hant": {
+     "description": "大峰山脈深處落差70公尺的瀑布，須經高難度路線才能抵達。"
+    },
+    "zh-Hans": {
+     "description": "大峰山脉深处落差70公尺的瀑布，须经高难度路线才能抵达。"
+    },
+    "ja": {
+     "description": "弥山の沢にかかる落差70mの滝。上級者向けの険しい道の先にある。"
+    }
+   }
+  },
+  {
+   "id": "taki-063",
+   "name": "不動七重滝",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡下北山村",
+   "lat": 34.096278,
+   "lng": 135.954028,
+   "description": "前鬼川上七段連續的瀑布，總落差約160公尺，可從林道遠望。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E5%8B%95%E4%B8%83%E9%87%8D%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fudō-nanae Falls",
+     "description": "Seven tiers totalling about 160 m on the Zenki River, visible from a forest road."
+    },
+    "zh-Hant": {
+     "description": "前鬼川上七段連續的瀑布，總落差約160公尺，可從林道遠望。"
+    },
+    "zh-Hans": {
+     "description": "前鬼川上七段连续的瀑布，总落差约160公尺，可从林道远望。"
+    },
+    "ja": {
+     "description": "前鬼川にかかる7段の滝。落差は合わせて約160mで、林道から望める。"
+    }
+   }
+  },
+  {
+   "id": "taki-064",
+   "name": "笹の滝",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡十津川村",
+   "lat": 34.060556,
+   "lng": 135.859444,
+   "description": "十津川村花崗岩溪谷中的瀑布，落差約32公尺，主瀑下方化為清澈溪流。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasa Falls",
+     "description": "A 32 m fall in a granite valley in Totsukawa, running on below as a clear stream."
+    },
+    "zh-Hant": {
+     "description": "十津川村花崗岩溪谷中的瀑布，落差約32公尺，主瀑下方化為清澈溪流。"
+    },
+    "zh-Hans": {
+     "description": "十津川村花岗岩溪谷中的瀑布，落差约32公尺，主瀑下方化为清澈溪流。"
+    },
+    "ja": {
+     "description": "十津川村の花崗岩の谷にある落差約32mの滝。主瀑の下は清らかな渓流となる。"
+    }
+   }
+  },
+  {
+   "id": "taki-065",
+   "name": "中の滝",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡上北山村",
+   "lat": 34.183417,
+   "lng": 136.080675,
+   "description": "大台原東之川上游落差約250公尺的瀑布，可從大蛇嵓遠眺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naka Falls",
+     "description": "A fall of about 250 m below the Odaigahara plateau, seen from the Daijagura cliff."
+    },
+    "zh-Hant": {
+     "description": "大台原東之川上游落差約250公尺的瀑布，可從大蛇嵓遠眺。"
+    },
+    "zh-Hans": {
+     "description": "大台原东之川上游落差约250公尺的瀑布，可从大蛇嵓远眺。"
+    },
+    "ja": {
+     "description": "大台ヶ原の東ノ川上流にある落差約250mの滝。大蛇嵓から遠望できる。"
+    }
+   }
+  },
+  {
+   "id": "taki-066",
+   "name": "桑ノ木の滝",
+   "prefecture": "和歌山県",
+   "address": "和歌山県新宮市",
+   "lat": 33.722222,
+   "lng": 135.936,
+   "description": "高田川支流上落差21公尺的瀑布，水幕寬廣優美，名稱來自當地的桑樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E3%83%8E%E6%9C%A8%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuwanoki Falls",
+     "description": "A 21 m fall near Shingu, named for the wild mulberry of its valley."
+    },
+    "zh-Hant": {
+     "description": "高田川支流上落差21公尺的瀑布，水幕寬廣優美，名稱來自當地的桑樹。"
+    },
+    "zh-Hans": {
+     "description": "高田川支流上落差21公尺的瀑布，水幕宽广优美，名称来自当地的桑树。"
+    },
+    "ja": {
+     "description": "高田川の支流にある落差21mの滝。谷に自生するヤマグワが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "taki-067",
+   "name": "八草の滝",
+   "prefecture": "和歌山県",
+   "address": "和歌山県西牟婁郡白浜町",
+   "lat": 33.646111,
+   "lng": 135.478611,
+   "description": "日置川峽附近落差22公尺的直瀑，昔日行人曾從瀑布下方經過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E8%8D%89%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Haso Falls",
+     "description": "A 22 m plunge near the Hiki River gorge. Travellers once passed beneath it."
+    },
+    "zh-Hant": {
+     "description": "日置川峽附近落差22公尺的直瀑，昔日行人曾從瀑布下方經過。"
+    },
+    "zh-Hans": {
+     "description": "日置川峡附近落差22公尺的直瀑，昔日行人曾从瀑布下方经过。"
+    },
+    "ja": {
+     "description": "日置川峡の近くにある落差22mの直瀑。かつては人々が滝の下を通ったという。"
+    }
+   }
+  },
+  {
+   "id": "taki-068",
+   "name": "那智の滝",
+   "prefecture": "和歌山県",
+   "address": "和歌山県東牟婁郡那智勝浦町",
+   "lat": 33.672,
+   "lng": 135.891,
+   "description": "落差133公尺，單段落差號稱日本第一，為飛瀧神社的神體，也是熊野信仰的聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E6%99%BA%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nachi Falls",
+     "description": "Japan's tallest single-drop waterfall at 133 m, itself worshipped as a deity in the Kumano faith."
+    },
+    "zh-Hant": {
+     "description": "落差133公尺，單段落差號稱日本第一，為飛瀧神社的神體，也是熊野信仰的聖地。"
+    },
+    "zh-Hans": {
+     "description": "落差133公尺，单段落差号称日本第一，为飞泷神社的神体，也是熊野信仰的圣地。"
+    },
+    "ja": {
+     "description": "落差133m、一段の滝として日本一とされる。飛瀧神社のご神体で、熊野信仰の聖地。"
+    }
+   }
+  },
+  {
+   "id": "taki-069",
+   "name": "雨滝",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.478333,
+   "lng": 134.404167,
+   "description": "鳥取市國府町落差40公尺的瀑布，周圍林木環繞，附近還有大小瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ame Falls",
+     "description": "A 40 m fall surrounded by deep forest in Kokufu, Tottori."
+    },
+    "zh-Hant": {
+     "description": "鳥取市國府町落差40公尺的瀑布，周圍林木環繞，附近還有大小瀑布。"
+    },
+    "zh-Hans": {
+     "description": "鸟取市国府町落差40公尺的瀑布，周围林木环绕，附近还有大小瀑布。"
+    },
+    "ja": {
+     "description": "鳥取市国府町にある落差40mの滝。豊かな森に囲まれている。"
+    }
+   }
+  },
+  {
+   "id": "taki-070",
+   "name": "大山滝",
+   "prefecture": "鳥取県",
+   "address": "鳥取県東伯郡琴浦町",
+   "lat": 35.374444,
+   "lng": 133.595,
+   "description": "大山東側加勢蛇川上游的兩段瀑布，落差42公尺，沿途會經過吊橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisen Falls",
+     "description": "A 42 m fall on the east side of Mount Daisen, along a trail with a suspension bridge."
+    },
+    "zh-Hant": {
+     "description": "大山東側加勢蛇川上游的兩段瀑布，落差42公尺，沿途會經過吊橋。"
+    },
+    "zh-Hans": {
+     "description": "大山东侧加势蛇川上游的两段瀑布，落差42公尺，沿途会经过吊桥。"
+    },
+    "ja": {
+     "description": "大山の東側にある落差42mの滝。つり橋を渡る遊歩道の先にかかる。"
+    }
+   }
+  },
+  {
+   "id": "taki-071",
+   "name": "壇鏡の滝",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡隠岐の島町",
+   "lat": 36.240556,
+   "lng": 133.236111,
+   "description": "隱岐島上的神瀑，雄瀑與雌瀑夾著壇鏡神社，湧水也入選名水百選。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A3%87%E9%8F%A1%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dangyo Falls",
+     "description": "On the Oki Islands, a pair of falls either side of a shrine, also listed among the 100 Waters."
+    },
+    "zh-Hant": {
+     "description": "隱岐島上的神瀑，雄瀑與雌瀑夾著壇鏡神社，湧水也入選名水百選。"
+    },
+    "zh-Hans": {
+     "description": "隐岐岛上的神瀑，雄瀑与雌瀑夹著坛镜神社，涌水也入选名水百选。"
+    },
+    "ja": {
+     "description": "隠岐の島後にある滝。壇鏡神社の両側に雄滝と雌滝が落ち、湧水は名水百選にも選ばれている。"
+    }
+   }
+  },
+  {
+   "id": "taki-072",
+   "name": "龍頭八重滝",
+   "prefecture": "島根県",
+   "address": "島根県雲南市",
+   "lat": 35.195278,
+   "lng": 132.784444,
+   "description": "龍頭瀑布與八重瀑布的總稱，龍頭瀑布可繞到水幕後方。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E9%A0%AD%E5%85%AB%E9%87%8D%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryuzu Yaedaki Waterfalls",
+     "description": "Ryuzu Falls, which can be viewed from behind, together with the nearby Yaedaki series."
+    },
+    "zh-Hant": {
+     "description": "龍頭瀑布與八重瀑布的總稱，龍頭瀑布可繞到水幕後方。"
+    },
+    "zh-Hans": {
+     "description": "龙头瀑布与八重瀑布的总称，龙头瀑布可绕到水幕后方。"
+    },
+    "ja": {
+     "description": "龍頭ヶ滝と八重滝の総称。龍頭ヶ滝は裏側から滝を眺めることができる。"
+    }
+   }
+  },
+  {
+   "id": "taki-073",
+   "name": "神庭の滝",
+   "prefecture": "岡山県",
+   "address": "岡山県真庭市",
+   "lat": 35.11675,
+   "lng": 133.67941,
+   "description": "落差110公尺、寬20公尺，西日本最大級的瀑布，為國家名勝，周圍有野生猴群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%BA%AD%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanba Falls",
+     "description": "At 110 m, one of western Japan's largest falls and a national scenic spot, with wild monkeys nearby."
+    },
+    "zh-Hant": {
+     "description": "落差110公尺、寬20公尺，西日本最大級的瀑布，為國家名勝，周圍有野生猴群。"
+    },
+    "zh-Hans": {
+     "description": "落差110公尺、宽20公尺，西日本最大级的瀑布，为国家名胜，周围有野生猴群。"
+    },
+    "ja": {
+     "description": "落差110mの西日本最大級の滝。国の名勝で、周辺には野生のサルがすむ。"
+    }
+   }
+  },
+  {
+   "id": "taki-074",
+   "name": "常清滝",
+   "prefecture": "広島県",
+   "address": "広島県三次市",
+   "lat": 34.863056,
+   "lng": 132.726389,
+   "description": "落差126公尺的三段瀑布，廣島縣唯一入選百選，冬天有時結冰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E6%B8%85%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Josei Falls",
+     "description": "A three-step fall of 126 m, the only one in Hiroshima on the list."
+    },
+    "zh-Hant": {
+     "description": "落差126公尺的三段瀑布，廣島縣唯一入選百選，冬天有時結冰。"
+    },
+    "zh-Hans": {
+     "description": "落差126公尺的三段瀑布，广岛县唯一入选百选，冬天有时结冰。"
+    },
+    "ja": {
+     "description": "落差126mの3段の滝。広島県で唯一の百選の滝で、県の名勝。"
+    }
+   }
+  },
+  {
+   "id": "taki-075",
+   "name": "寂地峡五竜の滝",
+   "prefecture": "山口県",
+   "address": "山口県岩国市)",
+   "lat": 34.430714,
+   "lng": 132.055511,
+   "description": "寂地峽中五座瀑布相連，各以龍命名，溪水也入選名水百選。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%82%E5%9C%B0%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goryu Falls, Jakuchi Gorge",
+     "description": "Five linked falls in Jakuchi Gorge, each named after a dragon."
+    },
+    "zh-Hant": {
+     "description": "寂地峽中五座瀑布相連，各以龍命名，溪水也入選名水百選。"
+    },
+    "zh-Hans": {
+     "description": "寂地峡中五座瀑布相连，各以龙命名，溪水也入选名水百选。"
+    },
+    "ja": {
+     "description": "寂地峡に連なる五つの滝。それぞれに竜の名がつき、渓流は名水百選にも選ばれている。"
+    }
+   }
+  },
+  {
+   "id": "taki-076",
+   "name": "大釜の滝",
+   "prefecture": "徳島県",
+   "address": "徳島県那賀郡那賀町",
+   "lat": 33.882222,
+   "lng": 134.281944,
+   "description": "那賀川支流峽谷中落差20公尺的瀑布，深邃瀑潭相傳有大蛇棲息。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%9C%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogama Falls",
+     "description": "A 20 m fall into a deep pool in a gorge in Naka, with a legend of a great serpent."
+    },
+    "zh-Hant": {
+     "description": "那賀川支流峽谷中落差20公尺的瀑布，深邃瀑潭相傳有大蛇棲息。"
+    },
+    "zh-Hans": {
+     "description": "那贺川支流峡谷中落差20公尺的瀑布，深邃瀑潭相传有大蛇栖息。"
+    },
+    "ja": {
+     "description": "那賀町の峡谷にある落差20mの滝。深い滝つぼをもち、大蛇の伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "taki-077",
+   "name": "轟九十九滝",
+   "prefecture": "徳島県",
+   "address": "徳島県海部郡海陽町",
+   "lat": 33.697806,
+   "lng": 134.254303,
+   "description": "轟神社周圍瀑布群的總稱，主瀑落差58公尺，秋祭時神轎會進入瀑潭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BD%9F%E4%B9%9D%E5%8D%81%E4%B9%9D%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Todoroki 99 Waterfalls",
+     "description": "Falls around Todoroki Shrine. The main one is 58 m, and a portable shrine enters its pool each autumn."
+    },
+    "zh-Hant": {
+     "description": "轟神社周圍瀑布群的總稱，主瀑落差58公尺，秋祭時神轎會進入瀑潭。"
+    },
+    "zh-Hans": {
+     "description": "轰神社周围瀑布群的总称，主瀑落差58公尺，秋祭时神轿会进入瀑潭。"
+    },
+    "ja": {
+     "description": "轟神社の周辺に点在する滝の総称。本滝は落差58mで、秋祭りでは神輿が滝つぼに入る。"
+    }
+   }
+  },
+  {
+   "id": "taki-078",
+   "name": "雨乞の滝",
+   "prefecture": "徳島県",
+   "address": "徳島県名西郡神山町",
+   "lat": 33.950556,
+   "lng": 134.335278,
+   "description": "雌瀑45公尺、雄瀑27公尺的夫婦瀑布，因農民在此祈雨而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E4%B9%9E%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amagoi Falls",
+     "description": "A pair of falls, 45 m and 27 m, named for the farmers who once prayed here for rain."
+    },
+    "zh-Hant": {
+     "description": "雌瀑45公尺、雄瀑27公尺的夫婦瀑布，因農民在此祈雨而得名。"
+    },
+    "zh-Hans": {
+     "description": "雌瀑45公尺、雄瀑27公尺的夫妇瀑布，因农民在此祈雨而得名。"
+    },
+    "ja": {
+     "description": "落差45mの雌滝と27mの雄滝が並ぶ夫婦滝。農民がここで雨乞いをしたことが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "taki-079",
+   "name": "雪輪の滝",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.200328,
+   "lng": 132.647697,
+   "description": "滑床溪谷中水流沿寬廣岩面滑下，形成雪花般的水紋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%AA%E8%BC%AA%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yukiwa Falls",
+     "description": "Water slides over a broad slab of rock in Nametoko Gorge, tracing snow-ring patterns."
+    },
+    "zh-Hant": {
+     "description": "滑床溪谷中水流沿寬廣岩面滑下，形成雪花般的水紋。"
+    },
+    "zh-Hans": {
+     "description": "滑床溪谷中水流沿宽广岩面滑下，形成雪花般的水纹。"
+    },
+    "ja": {
+     "description": "滑床渓谷の広い一枚岩を水が滑り落ち、雪の輪のような模様を描く。"
+    }
+   }
+  },
+  {
+   "id": "taki-080",
+   "name": "御来光の滝",
+   "prefecture": "愛媛県",
+   "address": "愛媛県上浮穴郡久万高原町",
+   "lat": 33.760556,
+   "lng": 133.111667,
+   "description": "仁淀川最源流、石鎚山正下方的瀑布，兩段共64公尺，須長途步行才能抵達。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%9D%A5%E5%85%89%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goraikō Falls",
+     "description": "Just below Mount Ishizuchi at the source of the Niyodo River, 64 m in two tiers."
+    },
+    "zh-Hant": {
+     "description": "仁淀川最源流、石鎚山正下方的瀑布，兩段共64公尺，須長途步行才能抵達。"
+    },
+    "zh-Hans": {
+     "description": "仁淀川最源流、石锤山正下方的瀑布，两段共64公尺，须长途步行才能抵达。"
+    },
+    "ja": {
+     "description": "石鎚山の直下、仁淀川の最源流にある滝。上下2段で合わせて64m。"
+    }
+   }
+  },
+  {
+   "id": "taki-081",
+   "name": "龍王の滝",
+   "prefecture": "高知県",
+   "address": "高知県長岡郡大豊町",
+   "lat": 33.768231,
+   "lng": 133.761228,
+   "description": "梶森山腰落差20公尺的瀑布，流傳著化身為美女的大蛇傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E7%8E%8B%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryuo Falls",
+     "description": "A 20 m fall on the side of Mount Kajigamori, with a legend of a girl who was a serpent."
+    },
+    "zh-Hant": {
+     "description": "梶森山腰落差20公尺的瀑布，流傳著化身為美女的大蛇傳說。"
+    },
+    "zh-Hans": {
+     "description": "梶森山腰落差20公尺的瀑布，流传著化身为美女的大蛇传说。"
+    },
+    "ja": {
+     "description": "梶ヶ森の7合目付近にある落差20mの滝。美しい娘に化けた大蛇の伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "taki-082",
+   "name": "轟の滝",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.711975,
+   "lng": 133.834178,
+   "description": "落差82公尺、分三段落下，碧綠瀑潭與玉織姬的平家傳說相傳至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BD%9F%E3%81%AE%E6%BB%9D_%28%E9%AB%98%E7%9F%A5%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Todoro Falls",
+     "description": "An 82 m fall in three steps, with a legend of Princess Tamaori of the Heike clan."
+    },
+    "zh-Hant": {
+     "description": "落差82公尺、分三段落下，碧綠瀑潭與玉織姬的平家傳說相傳至今。"
+    },
+    "zh-Hans": {
+     "description": "落差82公尺、分三段落下，碧绿瀑潭与玉织姬的平家传说相传至今。"
+    },
+    "ja": {
+     "description": "落差82mを3段で落ちる。平家の落人と玉織姫の伝説が残る紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "taki-083",
+   "name": "大樽の滝",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡越知町",
+   "lat": 33.517264,
+   "lng": 133.244033,
+   "description": "越知町深谷中落差34公尺的瀑布，水量豐沛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%BD%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōtaru Falls",
+     "description": "A 34 m fall in a deep valley in Ochi, Kochi."
+    },
+    "zh-Hant": {
+     "description": "越知町深谷中落差34公尺的瀑布，水量豐沛。"
+    },
+    "zh-Hans": {
+     "description": "越知町深谷中落差34公尺的瀑布，水量丰沛。"
+    },
+    "ja": {
+     "description": "越知町の深い谷にかかる落差34mの滝。"
+    }
+   }
+  },
+  {
+   "id": "taki-084",
+   "name": "観音の滝",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.435556,
+   "lng": 130.129722,
+   "description": "唐津市七山落差45公尺的瀑布，沿陡峭花崗岩流下，瀑潭深廣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E3%81%AE%E6%BB%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kannon Falls",
+     "description": "A 45 m fall rushing down steep granite into a large pool in Nanayama, Karatsu."
+    },
+    "zh-Hant": {
+     "description": "唐津市七山落差45公尺的瀑布，沿陡峭花崗岩流下，瀑潭深廣。"
+    },
+    "zh-Hans": {
+     "description": "唐津市七山落差45公尺的瀑布，沿陡峭花岗岩流下，瀑潭深广。"
+    },
+    "ja": {
+     "description": "唐津市七山にある落差45mの滝。急な花崗岩の斜面を流れ下り、大きな滝つぼをつくる。"
+    }
+   }
+  },
+  {
+   "id": "taki-085",
+   "name": "見帰りの滝",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.367778,
+   "lng": 130.039722,
+   "description": "落差約100公尺，周圍種植約4萬株繡球花，每年6月舉行花祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E5%B8%B0%E3%82%8A%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikaeri Falls",
+     "description": "About 100 m high, surrounded by some 40,000 hydrangeas that bloom in June."
+    },
+    "zh-Hant": {
+     "description": "落差約100公尺，周圍種植約4萬株繡球花，每年6月舉行花祭。"
+    },
+    "zh-Hans": {
+     "description": "落差约100公尺，周围种植约4万株绣球花，每年6月举行花祭。"
+    },
+    "ja": {
+     "description": "落差約100m。周辺に約4万株のアジサイが植えられ、6月にあじさいまつりが開かれる。"
+    }
+   }
+  },
+  {
+   "id": "taki-086",
+   "name": "四十三万滝",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市",
+   "lat": 33.005,
+   "lng": 130.940944,
+   "description": "菊池溪谷中落差約15公尺的瀑布，名稱來自推算的一日水量43萬石。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B8%93%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "菊池溪谷中落差約15公尺的瀑布，名稱來自推算的一日水量43萬石。"
+    },
+    "zh-Hans": {
+     "description": "菊池溪谷中落差约15公尺的瀑布，名称来自推算的一日水量43万石。"
+    },
+    "en": {
+     "description": "A 15 m fall in Kikuchi Gorge, named for its great daily volume of water.",
+     "name": "Yonjusanman Falls"
+    },
+    "ja": {
+     "description": "菊池渓谷にある落差約15mの滝。1日の水量が43万石とされることが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "taki-087",
+   "name": "栴壇轟の滝",
+   "prefecture": "熊本県",
+   "address": "熊本県八代市泉町",
+   "lat": 32.50756,
+   "lng": 130.60172,
+   "description": "五家莊的瀑布，落差約70公尺，附近曾生長高大的栴檀樹而得名。",
+   "source_url": "https://j100s.com/taki.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "五家莊的瀑布，落差約70公尺，附近曾生長高大的栴檀樹而得名。"
+    },
+    "zh-Hans": {
+     "description": "五家庄的瀑布，落差约70公尺，附近曾生长高大的栴檀树而得名。"
+    },
+    "en": {
+     "description": "A 70 m fall in the Gokanosho hills, named for the great sendan trees that once stood nearby.",
+     "name": "Sendantodoro Falls"
+    },
+    "ja": {
+     "description": "五家荘にある落差約70mの滝。近くに栴檀の大木があったことが名の由来とされる。"
+    }
+   }
+  },
+  {
+   "id": "taki-088",
+   "name": "鹿目の滝",
+   "prefecture": "熊本県",
+   "address": "熊本県人吉市",
+   "lat": 32.194167,
+   "lng": 130.694778,
+   "description": "由雄瀑、雌瀑與平瀑組成，雄瀑落差36公尺，自柱狀節理間落下。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E7%9B%AE%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaname Falls",
+     "description": "Three falls near Hitoyoshi. The 36 m male fall drops over columnar rock."
+    },
+    "zh-Hant": {
+     "description": "由雄瀑、雌瀑與平瀑組成，雄瀑落差36公尺，自柱狀節理間落下。"
+    },
+    "zh-Hans": {
+     "description": "由雄瀑、雌瀑与平瀑组成，雄瀑落差36公尺，自柱状节理间落下。"
+    },
+    "ja": {
+     "description": "雄滝・雌滝・平滝からなる。雄滝は落差36mで、柱状節理の岩壁を落ちる。"
+    }
+   }
+  },
+  {
+   "id": "taki-089",
+   "name": "数鹿流ケ滝",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇郡南阿蘇村",
+   "lat": 32.888111,
+   "lng": 130.989,
+   "description": "落差約60公尺，阿蘇開拓神話中鹿群被沖走之地，近旁曾有舊阿蘇大橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%95%B0%E9%B9%BF%E6%B5%81%E3%83%B6%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sugaru Falls",
+     "description": "About 60 m high, where deer were swept away in the myth of the draining of Aso."
+    },
+    "zh-Hant": {
+     "description": "落差約60公尺，阿蘇開拓神話中鹿群被沖走之地，近旁曾有舊阿蘇大橋。"
+    },
+    "zh-Hans": {
+     "description": "落差约60公尺，阿苏开拓神话中鹿群被冲走之地，近旁曾有旧阿苏大桥。"
+    },
+    "ja": {
+     "description": "落差約60m。阿蘇の開拓神話で鹿が流されたと伝わる滝。"
+    }
+   }
+  },
+  {
+   "id": "taki-090",
+   "name": "原尻の滝",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市",
+   "lat": 32.965528,
+   "lng": 131.452222,
+   "description": "寬約120公尺、落差約20公尺的弧形瀑布，位於田園之中，有東洋尼加拉之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E5%8E%9F%E5%B0%BB%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harajiri Falls",
+     "description": "A curved fall about 120 m wide and 20 m high, set among rice fields."
+    },
+    "zh-Hant": {
+     "description": "寬約120公尺、落差約20公尺的弧形瀑布，位於田園之中，有東洋尼加拉之稱。"
+    },
+    "zh-Hans": {
+     "description": "宽约120公尺、落差约20公尺的弧形瀑布，位于田园之中，有东洋尼加拉之称。"
+    },
+    "ja": {
+     "description": "幅約120m、落差約20mの弧を描く滝。田園の中に現れ「東洋のナイアガラ」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "taki-091",
+   "name": "震動の滝",
+   "prefecture": "大分県",
+   "address": "大分県玖珠郡九重町",
+   "lat": 33.169139,
+   "lng": 131.225556,
+   "description": "九醉溪上的雄瀑與雌瀑，雄瀑落差83公尺，可從九重夢大吊橋眺望。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%87%E5%8B%95%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shindō Falls",
+     "description": "Twin falls in a deep gorge; the 83 m male fall is seen from the Kokonoe Yume suspension bridge."
+    },
+    "zh-Hant": {
+     "description": "九醉溪上的雄瀑與雌瀑，雄瀑落差83公尺，可從九重夢大吊橋眺望。"
+    },
+    "zh-Hans": {
+     "description": "九醉溪上的雄瀑与雌瀑，雄瀑落差83公尺，可从九重梦大吊桥眺望。"
+    },
+    "ja": {
+     "description": "九酔渓にある雄滝と雌滝。雄滝は落差83mで、九重\"夢\"大吊橋から望める。"
+    }
+   }
+  },
+  {
+   "id": "taki-092",
+   "name": "東椎屋の滝",
+   "prefecture": "大分県",
+   "address": "大分県宇佐市安心院町",
+   "lat": 33.359444,
+   "lng": 131.384167,
+   "description": "自斷崖垂直落下85公尺的端麗瀑布，自古是觀音信仰的靈場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%A4%8E%E5%B1%8B%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashishiiya Falls",
+     "description": "A graceful 85 m vertical fall, long a sacred place of Kannon worship."
+    },
+    "zh-Hant": {
+     "description": "自斷崖垂直落下85公尺的端麗瀑布，自古是觀音信仰的靈場。"
+    },
+    "zh-Hans": {
+     "description": "自断崖垂直落下85公尺的端丽瀑布，自古是观音信仰的灵场。"
+    },
+    "ja": {
+     "description": "断崖を垂直に落ちる落差85mの端正な滝。古くから観音信仰の霊場でもある。"
+    }
+   }
+  },
+  {
+   "id": "taki-093",
+   "name": "西椎屋の滝",
+   "prefecture": "大分県",
+   "address": "大分県玖珠郡玖珠町",
+   "lat": 33.355,
+   "lng": 131.250556,
+   "description": "落差83公尺，與東椎屋、福貴野並稱宇佐三瀑，屬名勝耶馬溪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%A4%8E%E5%B1%8B%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishishiiya Falls",
+     "description": "An 83 m fall, one of the three falls of Usa, within the Yabakei scenic area."
+    },
+    "zh-Hant": {
+     "description": "落差83公尺，與東椎屋、福貴野並稱宇佐三瀑，屬名勝耶馬溪。"
+    },
+    "zh-Hans": {
+     "description": "落差83公尺，与东椎屋、福贵野并称宇佐三瀑，属名胜耶马溪。"
+    },
+    "ja": {
+     "description": "落差83m。東椎屋の滝・福貴野の滝とともに「宇佐の三滝」と呼ばれ、名勝耶馬渓に含まれる。"
+    }
+   }
+  },
+  {
+   "id": "taki-094",
+   "name": "関之尾滝",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都城市",
+   "lat": 31.761111,
+   "lng": 130.987222,
+   "description": "寬約40公尺、落差18公尺，上游岩床有世界級規模的甌穴群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E4%B9%8B%E5%B0%BE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sekinoo Falls",
+     "description": "40 m wide and 18 m high, with a remarkable field of potholes in the rock upstream."
+    },
+    "zh-Hant": {
+     "description": "寬約40公尺、落差18公尺，上游岩床有世界級規模的甌穴群。"
+    },
+    "zh-Hans": {
+     "description": "宽约40公尺、落差18公尺，上游岩床有世界级规模的瓯穴群。"
+    },
+    "ja": {
+     "description": "幅約40m、落差18mの大滝。上流の岩床に世界有数の甌穴群がある。"
+    }
+   }
+  },
+  {
+   "id": "taki-095",
+   "name": "矢研の滝",
+   "prefecture": "宮崎県",
+   "address": "宮崎県児湯郡都農町",
+   "lat": 32.293056,
+   "lng": 131.470556,
+   "description": "尾鈴山瀑布群之一，落差73公尺，相傳神武天皇曾在此磨箭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E7%A0%94%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yatogi Falls",
+     "description": "A 73 m fall among the Osuzu falls, where Emperor Jimmu is said to have sharpened his arrows."
+    },
+    "zh-Hant": {
+     "description": "尾鈴山瀑布群之一，落差73公尺，相傳神武天皇曾在此磨箭。"
+    },
+    "zh-Hans": {
+     "description": "尾铃山瀑布群之一，落差73公尺，相传神武天皇曾在此磨箭。"
+    },
+    "ja": {
+     "description": "国の名勝・尾鈴山瀑布群の一つで落差73m。神武天皇が矢を研いだという伝説がある。"
+    }
+   }
+  },
+  {
+   "id": "taki-096",
+   "name": "真名井の滝",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西臼杵郡高千穂町",
+   "lat": 32.700833,
+   "lng": 131.300556,
+   "description": "自高千穗峽柱狀岩壁落下17公尺，可乘小船接近，是高千穗的代表景色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E5%B3%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "自高千穗峽柱狀岩壁落下17公尺，可乘小船接近，是高千穗的代表景色。"
+    },
+    "zh-Hans": {
+     "description": "自高千穗峡柱状岩壁落下17公尺，可乘小船接近，是高千穗的代表景色。"
+    },
+    "en": {
+     "description": "A 17 m fall into Takachiho Gorge, best known from the rowing boats below.",
+     "name": "Manai Falls"
+    },
+    "ja": {
+     "description": "高千穂峡の柱状節理の崖から落ちる落差17mの滝。貸しボートから見上げる景色が名高い。"
+    }
+   }
+  },
+  {
+   "id": "taki-097",
+   "name": "むかばきの滝",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.625278,
+   "lng": 131.581111,
+   "description": "行縢山岩壁上落差77公尺的瀑布，留有日本武尊的傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%80%E3%81%8B%E3%81%B0%E3%81%8D%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "行縢山岩壁上落差77公尺的瀑布，留有日本武尊的傳說。"
+    },
+    "zh-Hans": {
+     "description": "行縢山岩壁上落差77公尺的瀑布，留有日本武尊的传说。"
+    },
+    "en": {
+     "description": "A 77 m fall on the cliffs of Mount Mukabaki, tied to the legend of Yamato Takeru.",
+     "name": "Mukabaki Falls"
+    },
+    "ja": {
+     "description": "行縢山の岩壁にかかる落差77mの滝。日本武尊の伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "taki-098",
+   "name": "龍門滝",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県姶良郡加治木町",
+   "lat": 31.7525,
+   "lng": 130.668611,
+   "description": "高46公尺、寬43公尺的雄偉瀑布，因讓人聯想到中國龍門瀑布而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E9%96%80%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryumon Falls",
+     "description": "A broad fall 46 m high and 43 m wide, said to be named after Longmen in China."
+    },
+    "zh-Hant": {
+     "description": "高46公尺、寬43公尺的雄偉瀑布，因讓人聯想到中國龍門瀑布而得名。"
+    },
+    "zh-Hans": {
+     "description": "高46公尺、宽43公尺的雄伟瀑布，因让人联想到中国龙门瀑布而得名。"
+    },
+    "ja": {
+     "description": "高さ46m、幅43mの雄大な滝。中国の龍門の滝にちなむ名と伝わる。"
+    }
+   }
+  },
+  {
+   "id": "taki-099",
+   "name": "大川の滝",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県熊毛郡屋久町",
+   "lat": 30.299986,
+   "lng": 130.414136,
+   "description": "屋久島最大級的瀑布，落差88公尺，靠近海岸，可走到瀑潭邊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B7%9D%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōko Falls",
+     "description": "One of Yakushima's largest falls at 88 m, close to the sea, with access to its pool."
+    },
+    "zh-Hant": {
+     "description": "屋久島最大級的瀑布，落差88公尺，靠近海岸，可走到瀑潭邊。"
+    },
+    "zh-Hans": {
+     "description": "屋久岛最大级的瀑布，落差88公尺，靠近海岸，可走到瀑潭边。"
+    },
+    "ja": {
+     "description": "屋久島最大級の滝で落差88m。海岸に近く、滝つぼのそばまで行ける。"
+    }
+   }
+  },
+  {
+   "id": "taki-100",
+   "name": "マリユドウの滝",
+   "prefecture": "沖縄県",
+   "address": "沖縄県八重山郡竹富町",
+   "lat": 24.33967,
+   "lng": 124.15436,
+   "description": "西表島浦內川上游的瀑布，落差約16公尺、寬約20公尺，乘船後再步行前往。",
+   "source_url": "https://j100s.com/taki.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "西表島浦內川上游的瀑布，落差約16公尺、寬約20公尺，乘船後再步行前往。"
+    },
+    "zh-Hans": {
+     "description": "西表岛浦内川上游的瀑布，落差约16公尺、宽约20公尺，乘船后再步行前往。"
+    },
+    "en": {
+     "description": "A fall about 16 m high and 20 m wide on Iriomote Island, reached by river boat and forest trail.",
+     "name": "Mariyudu Falls"
+    },
+    "ja": {
+     "description": "西表島の浦内川上流にある落差約16m、幅約20mの滝。遊覧船と徒歩で向かう。"
+    }
+   }
+  }
+ ]
+}

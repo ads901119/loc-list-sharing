@@ -1,0 +1,2657 @@
+{
+ "id": "shinrinyoku",
+ "name": "全国森林浴の森百選",
+ "description": "林野廳等單位於1986年選定，適合森林浴的100座森林。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9E%97%E6%B5%B4%E3%81%AE%E6%A3%AE100%E9%81%B8",
+  "https://j100s.com/shinrinyoku.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "林野廳等單位於1986年選定，適合森林浴的100座森林。"
+  },
+  "zh-Hans": {
+   "description": "林野厅等单位于1986年选定，适合森林浴的100座森林。"
+  },
+  "en": {
+   "name": "100 Forest Bathing Forests",
+   "description": "100 forests for forest bathing, chosen in 1986 by the Forestry Agency and partners."
+  },
+  "ja": {
+   "description": "林野庁などが1986年に選定した、森林浴に適した100の森。",
+   "name": "全国森林浴の森百選"
+  }
+ },
+ "places": [
+  {
+   "id": "shinrinyoku-001",
+   "name": "野幌森林公園",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.0525,
+   "lng": 141.500556,
+   "description": "位於北海道的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E7%AB%8B%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92%E9%87%8E%E5%B9%8C%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nopporo Shinrin Kouen Prefectural Natural Park",
+     "description": "A forest in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的森林。"
+    },
+    "ja": {
+     "description": "北海道にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-002",
+   "name": "函館山",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.759167,
+   "lng": 140.704444,
+   "description": "位於北海道的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hakodate",
+     "description": "A forest in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的森林。"
+    },
+    "ja": {
+     "description": "北海道にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-003",
+   "name": "利尻島自然休養林",
+   "prefecture": "北海道",
+   "address": "北海道利尻郡利尻町",
+   "lat": 45.191944,
+   "lng": 141.2225,
+   "description": "位於北海道的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B0%BB%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的森林。"
+    },
+    "en": {
+     "description": "A forest in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-004",
+   "name": "網走自然休養林",
+   "prefecture": "北海道",
+   "address": "北海道網走市",
+   "lat": 44.020639,
+   "lng": 144.273556,
+   "description": "位於北海道的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的森林。"
+    },
+    "en": {
+     "description": "A forest in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-005",
+   "name": "浅虫生活環境保全林",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.892502,
+   "lng": 140.875119,
+   "description": "位於青森縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的森林。"
+    },
+    "en": {
+     "description": "A forest in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-006",
+   "name": "十二湖自然休養林",
+   "prefecture": "青森県",
+   "address": "青森県西津軽郡岩崎村",
+   "lat": 40.553578,
+   "lng": 139.981069,
+   "description": "位於青森縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的森林。"
+    },
+    "en": {
+     "description": "A forest in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-007",
+   "name": "安比高原ブナ林",
+   "prefecture": "岩手県",
+   "address": "岩手県二戸郡安代町",
+   "lat": 40.004766,
+   "lng": 140.978292,
+   "description": "位於岩手縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的森林。"
+    },
+    "en": {
+     "description": "A forest in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-008",
+   "name": "耗山国有林 十二神自然観察教育林",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.6397,
+   "lng": 141.9461,
+   "description": "位於岩手縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的森林。"
+    },
+    "en": {
+     "description": "A forest in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-009",
+   "name": "高田松原",
+   "prefecture": "岩手県",
+   "address": "岩手県陸前高田市",
+   "lat": 39.00714,
+   "lng": 141.62692,
+   "description": "位於岩手縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%AB%98%E7%94%B0%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Takatamatsubara",
+     "description": "A forest in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的森林。"
+    },
+    "ja": {
+     "description": "岩手県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-010",
+   "name": "仙台自然休養林",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.26822,
+   "lng": 140.86942,
+   "description": "位於宮城縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的森林。"
+    },
+    "en": {
+     "description": "A forest in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-011",
+   "name": "宮城県県民の森",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市、泉市、利府町",
+   "lat": 38.26822,
+   "lng": 140.86942,
+   "description": "位於宮城縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的森林。"
+    },
+    "en": {
+     "description": "A forest in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-012",
+   "name": "八幡平",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角市",
+   "lat": 39.957778,
+   "lng": 140.854167,
+   "description": "位於秋田縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachimantai",
+     "description": "A forest in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的森林。"
+    },
+    "ja": {
+     "description": "秋田県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-013",
+   "name": "能代海岸の松原",
+   "prefecture": "秋田県",
+   "address": "秋田県能代市",
+   "lat": 40.21178,
+   "lng": 140.02708,
+   "description": "位於秋田縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的森林。"
+    },
+    "en": {
+     "description": "A forest in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-014",
+   "name": "羽黒山・参道の杉並木",
+   "prefecture": "山形県",
+   "address": "山形県東田川郡羽黒町",
+   "lat": 38.7008,
+   "lng": 139.9825,
+   "description": "位於山形縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%BB%92%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的森林。"
+    },
+    "en": {
+     "description": "A forest in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-015",
+   "name": "高館山自然休養林",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.763056,
+   "lng": 139.7475,
+   "description": "位於山形縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%A4%A8%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的森林。"
+    },
+    "en": {
+     "description": "A forest in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-016",
+   "name": "背あぶり山(会津東山自然休養林)",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.472778,
+   "lng": 139.990833,
+   "description": "位於福島縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%83%8C%E7%82%99%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-017",
+   "name": "阿武隈川源流の原生林",
+   "prefecture": "福島県",
+   "address": "福島県西白河郡西郷村",
+   "lat": 37.1619,
+   "lng": 139.9748,
+   "description": "位於福島縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%AD%A6%E9%9A%88%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-018",
+   "name": "奥久慈憩いの森",
+   "prefecture": "茨城県",
+   "address": "茨城県久慈郡大子町",
+   "lat": 36.764167,
+   "lng": 140.363611,
+   "description": "位於茨城縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的森林。"
+    },
+    "en": {
+     "description": "A forest in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-019",
+   "name": "大洗の松林",
+   "prefecture": "茨城県",
+   "address": "茨城県茨城郡大洗町",
+   "lat": 36.31333,
+   "lng": 140.57486,
+   "description": "位於茨城縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的森林。"
+    },
+    "en": {
+     "description": "A forest in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-020",
+   "name": "大沼の森",
+   "prefecture": "栃木県",
+   "address": "栃木県那須郡塩原町",
+   "lat": 36.9693,
+   "lng": 139.8222,
+   "description": "位於栃木縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的森林。"
+    },
+    "en": {
+     "description": "A forest in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-021",
+   "name": "釈迦ヶ岳の栃木県県民の森",
+   "prefecture": "栃木県",
+   "address": "栃木県矢板市",
+   "lat": 36.80672,
+   "lng": 139.92411,
+   "description": "位於栃木縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的森林。"
+    },
+    "en": {
+     "description": "A forest in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-022",
+   "name": "桐生川源流林",
+   "prefecture": "群馬県",
+   "address": "群馬県桐生市",
+   "lat": 36.367222,
+   "lng": 139.371389,
+   "description": "位於群馬縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%90%E7%94%9F%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的森林。"
+    },
+    "en": {
+     "description": "A forest in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-023",
+   "name": "武尊自然休養林",
+   "prefecture": "群馬県",
+   "address": "群馬県利根郡片品村",
+   "lat": 36.7725,
+   "lng": 139.22522,
+   "description": "位於群馬縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的森林。"
+    },
+    "en": {
+     "description": "A forest in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-024",
+   "name": "埼玉県県民の森",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父郡横瀬町",
+   "lat": 35.989528,
+   "lng": 139.157583,
+   "description": "位於埼玉縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%9C%8C%E6%B0%91%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的森林。"
+    },
+    "en": {
+     "description": "A forest in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-025",
+   "name": "両神国民休養地",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父郡両神村",
+   "lat": 36.01303,
+   "lng": 138.97106,
+   "description": "位於埼玉縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的森林。"
+    },
+    "en": {
+     "description": "A forest in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-026",
+   "name": "舘山野鳥の森",
+   "prefecture": "千葉県",
+   "address": "千葉県館山市",
+   "lat": 34.99658,
+   "lng": 139.86997,
+   "description": "位於千葉縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的森林。"
+    },
+    "en": {
+     "description": "A forest in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-027",
+   "name": "鹿野山",
+   "prefecture": "千葉県",
+   "address": "千葉県富津市、君津市",
+   "lat": 35.252778,
+   "lng": 139.961389,
+   "description": "位於千葉縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E9%87%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kanō",
+     "description": "A forest in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的森林。"
+    },
+    "ja": {
+     "description": "千葉県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-028",
+   "name": "高尾山",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.625278,
+   "lng": 139.243611,
+   "description": "位於東京都的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Takao",
+     "description": "A forest in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的森林。"
+    },
+    "ja": {
+     "description": "東京都にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-029",
+   "name": "明治神宮の森",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.676111,
+   "lng": 139.699167,
+   "description": "位於東京都的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meiji Jingū",
+     "description": "A forest in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的森林。"
+    },
+    "ja": {
+     "description": "東京都にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-030",
+   "name": "御岳山",
+   "prefecture": "東京都",
+   "address": "東京都青梅市",
+   "lat": 35.783333,
+   "lng": 139.15,
+   "description": "位於東京都的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B2%B3%E5%B1%B1_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mitake",
+     "description": "A forest in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的森林。"
+    },
+    "ja": {
+     "description": "東京都にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-031",
+   "name": "藤野(相模湖)の雑木林",
+   "prefecture": "神奈川県",
+   "address": "神奈川県津久井郡藤野町",
+   "lat": 35.613889,
+   "lng": 139.183333,
+   "description": "位於神奈川縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%A8%A1%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-032",
+   "name": "真鶴岬",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄下郡真鶴町",
+   "lat": 35.141389,
+   "lng": 139.161111,
+   "description": "位於神奈川縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E9%B6%B4%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Manazuru",
+     "description": "A forest in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的森林。"
+    },
+    "ja": {
+     "description": "神奈川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-033",
+   "name": "西丹沢神奈川県県民の森",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄上郡山北町",
+   "lat": 35.360611,
+   "lng": 139.083833,
+   "description": "位於神奈川縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-034",
+   "name": "青木ヶ原樹海",
+   "prefecture": "山梨県",
+   "address": "山梨県西八代郡上九一色村、西都留郡足和田村、鳴沢村",
+   "lat": 35.47,
+   "lng": 138.619722,
+   "description": "位於山梨縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E3%83%B6%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aokigahara",
+     "description": "A forest in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的森林。"
+    },
+    "ja": {
+     "description": "山梨県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-035",
+   "name": "西沢渓谷歩道",
+   "prefecture": "山梨県",
+   "address": "山梨県東山梨郡三富村",
+   "lat": 35.79283,
+   "lng": 138.73872,
+   "description": "位於山梨縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的森林。"
+    },
+    "en": {
+     "description": "A forest in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-036",
+   "name": "赤沢自然休養林",
+   "prefecture": "長野県",
+   "address": "長野県木曾郡上松町",
+   "lat": 35.726722,
+   "lng": 137.624056,
+   "description": "位於長野縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E6%B2%A2%E8%87%AA%E7%84%B6%E4%BC%91%E9%A4%8A%E6%9E%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akasawa Natural Recreational Forest",
+     "description": "A forest in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的森林。"
+    },
+    "ja": {
+     "description": "長野県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-037",
+   "name": "角間渓谷",
+   "prefecture": "長野県",
+   "address": "長野県小県郡真田町、東部町",
+   "lat": 36.44089,
+   "lng": 138.30361,
+   "description": "位於長野縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的森林。"
+    },
+    "en": {
+     "description": "A forest in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-038",
+   "name": "五頭新潟県県民の森",
+   "prefecture": "新潟県",
+   "address": "新潟県北蒲原郡笹神村、東蒲原郡三川村",
+   "lat": 37.83719,
+   "lng": 139.26831,
+   "description": "位於新潟縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的森林。"
+    },
+    "en": {
+     "description": "A forest in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-039",
+   "name": "弥彦神社社叢",
+   "prefecture": "新潟県",
+   "address": "新潟県東蒲原郡弥彦村",
+   "lat": 37.7066,
+   "lng": 138.826,
+   "description": "位於新潟縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E5%BD%A6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的森林。"
+    },
+    "en": {
+     "description": "A forest in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-040",
+   "name": "とやま県民公園頼成の森",
+   "prefecture": "富山県",
+   "address": "富山県砺波市",
+   "lat": 36.631944,
+   "lng": 137.040833,
+   "description": "位於富山縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%8C%E6%B0%91%E5%85%AC%E5%9C%92%E9%A0%BC%E6%88%90%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的森林。"
+    },
+    "en": {
+     "description": "A forest in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-041",
+   "name": "立山美女平・ブナ坂・下の小平",
+   "prefecture": "富山県",
+   "address": "富山県中新川郡立山町",
+   "lat": 36.66356,
+   "lng": 137.31369,
+   "description": "位於富山縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的森林。"
+    },
+    "en": {
+     "description": "A forest in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-042",
+   "name": "鉢伏山",
+   "prefecture": "石川県",
+   "address": "石川県鳳至郡柳田村",
+   "lat": 37.377778,
+   "lng": 136.970833,
+   "description": "位於石川縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%A2%E4%BC%8F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachibuse Yama",
+     "description": "A forest in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的森林。"
+    },
+    "ja": {
+     "description": "石川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-043",
+   "name": "石川県県民の森",
+   "prefecture": "石川県",
+   "address": "石川県江沼郡山中町",
+   "lat": 36.24653,
+   "lng": 136.37197,
+   "description": "位於石川縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的森林。"
+    },
+    "en": {
+     "description": "A forest in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-044",
+   "name": "九頭竜国民休養地",
+   "prefecture": "福井県",
+   "address": "福井県大野郡和泉村",
+   "lat": 35.90536,
+   "lng": 136.66689,
+   "description": "位於福井縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的森林。"
+    },
+    "en": {
+     "description": "A forest in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-045",
+   "name": "八ヶ峰家族旅行村",
+   "prefecture": "福井県",
+   "address": "福井県遠敷郡名田庄村",
+   "lat": 35.40003,
+   "lng": 135.68211,
+   "description": "位於福井縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的森林。"
+    },
+    "en": {
+     "description": "A forest in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-046",
+   "name": "城山公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.137025,
+   "lng": 137.263842,
+   "description": "位於岐阜縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%AB%98%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroyama Park",
+     "description": "A forest in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的森林。"
+    },
+    "ja": {
+     "description": "岐阜県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-047",
+   "name": "付知峡",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那郡付知町",
+   "lat": 35.698444,
+   "lng": 137.442167,
+   "description": "位於岐阜縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%98%E7%9F%A5%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsukechi Gorge",
+     "description": "A forest in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的森林。"
+    },
+    "ja": {
+     "description": "岐阜県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-048",
+   "name": "富士山自然休養林",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市、富士市、裾野市、御殿場市",
+   "lat": 35.360556,
+   "lng": 138.7275,
+   "description": "位於靜岡縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的森林。"
+    },
+    "en": {
+     "description": "A forest in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-049",
+   "name": "天城山自然休養林",
+   "prefecture": "静岡県",
+   "address": "静岡県田方郡天城湯ヶ島町、中伊豆町、賀茂郡河津町、東伊豆町",
+   "lat": 34.862778,
+   "lng": 139.001667,
+   "description": "位於靜岡縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9F%8E%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的森林。"
+    },
+    "en": {
+     "description": "A forest in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-050",
+   "name": "昭和の森",
+   "prefecture": "愛知県",
+   "address": "愛知県西加茂郡藤岡町",
+   "lat": 35.1668,
+   "lng": 137.198125,
+   "description": "位於愛知縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E3%81%AE%E6%A3%AE_%28%E8%B1%8A%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的森林。"
+    },
+    "en": {
+     "description": "A forest in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-051",
+   "name": "森林公園",
+   "prefecture": "愛知県",
+   "address": "愛知県尾張旭市",
+   "lat": 35.21653,
+   "lng": 137.03536,
+   "description": "位於愛知縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的森林。"
+    },
+    "en": {
+     "description": "A forest in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-052",
+   "name": "愛知県県民の森",
+   "prefecture": "愛知県",
+   "address": "愛知県南設楽郡鳳来町",
+   "lat": 34.93356,
+   "lng": 137.57467,
+   "description": "位於愛知縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的森林。"
+    },
+    "en": {
+     "description": "A forest in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-053",
+   "name": "赤目四十八滝",
+   "prefecture": "三重県",
+   "address": "三重県名張市",
+   "lat": 34.559167,
+   "lng": 136.091667,
+   "description": "位於三重縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akame 48 Waterfalls",
+     "description": "A forest in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的森林。"
+    },
+    "ja": {
+     "description": "三重県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-054",
+   "name": "伊勢三郷山",
+   "prefecture": "三重県",
+   "address": "三重県伊勢市",
+   "lat": 34.4875,
+   "lng": 136.70931,
+   "description": "位於三重縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的森林。"
+    },
+    "en": {
+     "description": "A forest in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-055",
+   "name": "雨山生活環境保全林(臥竜の森)",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲賀郡石部町",
+   "lat": 35.005596,
+   "lng": 136.047226,
+   "description": "位於滋賀縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的森林。"
+    },
+    "en": {
+     "description": "A forest in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-056",
+   "name": "金勝山",
+   "prefecture": "滋賀県",
+   "address": "滋賀県栗太郡栗東町",
+   "lat": 35.02161,
+   "lng": 135.998,
+   "description": "位於滋賀縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的森林。"
+    },
+    "en": {
+     "description": "A forest in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-057",
+   "name": "くつわ池自然公園",
+   "prefecture": "京都府",
+   "address": "京都府綴喜郡宇治田原町",
+   "lat": 34.84486,
+   "lng": 135.86817,
+   "description": "位於京都府的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的森林。"
+    },
+    "en": {
+     "description": "A forest in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-058",
+   "name": "大江山の森",
+   "prefecture": "京都府",
+   "address": "京都府加佐郡大江町",
+   "lat": 35.453333,
+   "lng": 135.106944,
+   "description": "位於京都府的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōeyama",
+     "description": "A forest in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的森林。"
+    },
+    "ja": {
+     "description": "京都府にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-059",
+   "name": "箕面公園",
+   "prefecture": "大阪府",
+   "address": "大阪府箕面市",
+   "lat": 34.841056,
+   "lng": 135.471556,
+   "description": "位於大阪府的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E3%81%AE%E6%A3%AE%E7%AE%95%E9%9D%A2%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的森林。"
+    },
+    "en": {
+     "description": "A forest in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-060",
+   "name": "金剛山",
+   "prefecture": "大阪府",
+   "address": "大阪府南河内郡千早赤阪村",
+   "lat": 34.420278,
+   "lng": 135.671667,
+   "description": "位於大阪府的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E5%B1%B1_%28%E9%87%91%E5%89%9B%E5%B1%B1%E5%9C%B0%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kongō",
+     "description": "A forest in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的森林。"
+    },
+    "ja": {
+     "description": "大阪府にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-061",
+   "name": "天滝渓谷",
+   "prefecture": "兵庫県",
+   "address": "兵庫県養父郡大屋町",
+   "lat": 35.335278,
+   "lng": 134.6075,
+   "description": "位於兵庫縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%BB%9D%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tendaki Ravine",
+     "description": "A forest in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的森林。"
+    },
+    "ja": {
+     "description": "兵庫県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-062",
+   "name": "布引と再度山",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.718583,
+   "lng": 135.177694,
+   "description": "位於兵庫縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%8D%E5%BA%A6%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的森林。"
+    },
+    "en": {
+     "description": "A forest in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-063",
+   "name": "大台ヶ原",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡上北山村",
+   "lat": 34.11,
+   "lng": 136.03,
+   "description": "位於奈良縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8F%B0%E3%83%B6%E5%8E%9F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōdaigahara",
+     "description": "A forest in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的森林。"
+    },
+    "ja": {
+     "description": "奈良県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-064",
+   "name": "玉置山",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡十津川村",
+   "lat": 33.926667,
+   "lng": 135.831667,
+   "description": "位於奈良縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E7%BD%AE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tamaki",
+     "description": "A forest in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的森林。"
+    },
+    "ja": {
+     "description": "奈良県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-065",
+   "name": "高田の里",
+   "prefecture": "和歌山県",
+   "address": "和歌山県新宮市",
+   "lat": 33.730055,
+   "lng": 135.894667,
+   "description": "位於和歌山縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的森林。"
+    },
+    "en": {
+     "description": "A forest in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-066",
+   "name": "歴史の道熊野古道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県東牟婁郡本宮町",
+   "lat": 33.83808,
+   "lng": 135.77311,
+   "description": "位於和歌山縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的森林。"
+    },
+    "en": {
+     "description": "A forest in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-067",
+   "name": "打吹山",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.426444,
+   "lng": 133.821972,
+   "description": "位於鳥取縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%93%E5%90%B9%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Utsubuki",
+     "description": "A forest in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的森林。"
+    },
+    "ja": {
+     "description": "鳥取県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-068",
+   "name": "三徳山",
+   "prefecture": "鳥取県",
+   "address": "鳥取県東伯郡三朝町",
+   "lat": 35.399319,
+   "lng": 133.955761,
+   "description": "位於鳥取縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%BE%B3%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mitoku",
+     "description": "A forest in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的森林。"
+    },
+    "ja": {
+     "description": "鳥取県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-069",
+   "name": "三瓶山",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.140528,
+   "lng": 132.621528,
+   "description": "位於島根縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%93%B6%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sanbe",
+     "description": "A forest in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的森林。"
+    },
+    "ja": {
+     "description": "島根県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-070",
+   "name": "ふれあいの里奥出雲公園",
+   "prefecture": "島根県",
+   "address": "島根県飯石郡掛合町",
+   "lat": 35.19544,
+   "lng": 132.81439,
+   "description": "位於島根縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的森林。"
+    },
+    "en": {
+     "description": "A forest in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-071",
+   "name": "岡山県立森林公園",
+   "prefecture": "岡山県",
+   "address": "岡山県苫田郡奥津町、上斎原村",
+   "lat": 35.19236,
+   "lng": 133.90689,
+   "description": "位於岡山縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的森林。"
+    },
+    "en": {
+     "description": "A forest in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-072",
+   "name": "西栗倉村若杉天然林",
+   "prefecture": "岡山県",
+   "address": "岡山県英田郡西栗倉村",
+   "lat": 35.187044,
+   "lng": 134.327257,
+   "description": "位於岡山縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的森林。"
+    },
+    "en": {
+     "description": "A forest in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-073",
+   "name": "三段峡",
+   "prefecture": "広島県",
+   "address": "広島県山県郡戸河内町、芸北町",
+   "lat": 34.6,
+   "lng": 132.207778,
+   "description": "位於廣島縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%AE%B5%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sandan-kyō",
+     "description": "A forest in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的森林。"
+    },
+    "ja": {
+     "description": "広島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-074",
+   "name": "もみの木森林公園",
+   "prefecture": "広島県",
+   "address": "広島県佐伯郡吉和村",
+   "lat": 34.48692,
+   "lng": 132.14203,
+   "description": "位於廣島縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-075",
+   "name": "室積・虹ヶ浜海岸松林",
+   "prefecture": "山口県",
+   "address": "山口県光市",
+   "lat": 33.930827,
+   "lng": 131.970464,
+   "description": "位於山口縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的森林。"
+    },
+    "en": {
+     "description": "A forest in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-076",
+   "name": "長門峡",
+   "prefecture": "山口県",
+   "address": "山口県阿武郡阿東町",
+   "lat": 34.303083,
+   "lng": 131.57625,
+   "description": "位於山口縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%95%B7%E9%96%80%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Chomonkyo",
+     "description": "A forest in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的森林。"
+    },
+    "ja": {
+     "description": "山口県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-077",
+   "name": "徳島県立青少年の森",
+   "prefecture": "徳島県",
+   "address": "徳島県那賀郡鷲敷町",
+   "lat": 33.8575,
+   "lng": 134.49675,
+   "description": "位於德島縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-078",
+   "name": "大川原生活環境保全林",
+   "prefecture": "徳島県",
+   "address": "徳島県名東郡佐那河内村、勝蒲郡上勝町",
+   "lat": 33.954539,
+   "lng": 134.412328,
+   "description": "位於德島縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B7%9D%E5%8E%9F%E9%AB%98%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-079",
+   "name": "紫雲出山頂園地",
+   "prefecture": "香川県",
+   "address": "香川県三富郡詫間町",
+   "lat": 34.243333,
+   "lng": 133.596667,
+   "description": "位於香川縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E9%9B%B2%E5%87%BA%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-080",
+   "name": "石清尾山塊",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.338234,
+   "lng": 134.022785,
+   "description": "位於香川縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B8%85%E5%B0%BE%E5%B1%B1%E5%A1%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwaseo Mountains",
+     "description": "A forest in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的森林。"
+    },
+    "ja": {
+     "description": "香川県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-081",
+   "name": "滝沢寺緑地公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県東宇和郡城川町",
+   "lat": 33.37978,
+   "lng": 132.75058,
+   "description": "位於愛媛縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-082",
+   "name": "諏訪崎自然休養林",
+   "prefecture": "愛媛県",
+   "address": "愛媛県八幡浜市",
+   "lat": 33.46286,
+   "lng": 132.42336,
+   "description": "位於愛媛縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-083",
+   "name": "足摺岬自然休養林",
+   "prefecture": "高知県",
+   "address": "高知県土佐清水市、幡多郡大月町",
+   "lat": 32.723333,
+   "lng": 133.02,
+   "description": "位於高知縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E6%91%BA%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Ashizuri",
+     "description": "A forest in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的森林。"
+    },
+    "ja": {
+     "description": "高知県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-084",
+   "name": "天狗高原自然休養村",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡東津野村",
+   "lat": 33.474694,
+   "lng": 132.994556,
+   "description": "位於高知縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8B%97%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tengu Highland",
+     "description": "A forest in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的森林。"
+    },
+    "ja": {
+     "description": "高知県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-085",
+   "name": "英彦山",
+   "prefecture": "福岡県",
+   "address": "福岡県田川郡添田町",
+   "lat": 33.48,
+   "lng": 130.9322,
+   "description": "位於福岡縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%B1%E5%BD%A6%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hiko",
+     "description": "A forest in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的森林。"
+    },
+    "ja": {
+     "description": "福岡県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-086",
+   "name": "足立公園",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.869086,
+   "lng": 130.900198,
+   "description": "位於福岡縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的森林。"
+    },
+    "en": {
+     "description": "A forest in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-087",
+   "name": "虹の松原",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市、東松浦郡浜玉町",
+   "lat": 33.444056,
+   "lng": 130.013556,
+   "description": "位於佐賀縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E3%81%AE%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijinomatsubara",
+     "description": "A forest in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的森林。"
+    },
+    "ja": {
+     "description": "佐賀県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-088",
+   "name": "猪掘の滝",
+   "prefecture": "佐賀県",
+   "address": "佐賀県東松浦郡浜玉町",
+   "lat": 33.45075,
+   "lng": 130.04142,
+   "description": "位於佐賀縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的森林。"
+    },
+    "en": {
+     "description": "A forest in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-089",
+   "name": "上山公園",
+   "prefecture": "長崎県",
+   "address": "長崎県諌早市",
+   "lat": 32.840278,
+   "lng": 130.043889,
+   "description": "位於長崎縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的森林。"
+    },
+    "en": {
+     "description": "A forest in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-090",
+   "name": "雲仙あざみ谷",
+   "prefecture": "長崎県",
+   "address": "長崎県南高来郡小浜町",
+   "lat": 32.72992,
+   "lng": 130.2065,
+   "description": "位於長崎縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的森林。"
+    },
+    "en": {
+     "description": "A forest in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-091",
+   "name": "くまもと自然休養林菊池渓谷",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市",
+   "lat": 32.97944,
+   "lng": 130.81325,
+   "description": "位於熊本縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-092",
+   "name": "端海野森林公園",
+   "prefecture": "熊本県",
+   "address": "熊本県球磨郡五木村",
+   "lat": 32.39736,
+   "lng": 130.82783,
+   "description": "位於熊本縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-093",
+   "name": "国東半島両子山遊歩道",
+   "prefecture": "大分県",
+   "address": "大分県西国東郡安岐町",
+   "lat": 33.5,
+   "lng": 131.6,
+   "description": "位於大分縣的森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%9D%B1%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的森林。"
+    },
+    "en": {
+     "description": "A forest in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-094",
+   "name": "祖母山麓川上渓谷",
+   "prefecture": "大分県",
+   "address": "大分県大野郡緒方町",
+   "lat": 32.97028,
+   "lng": 131.47369,
+   "description": "位於大分縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的森林。"
+    },
+    "en": {
+     "description": "A forest in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-095",
+   "name": "えびの高原池めぐりの森",
+   "prefecture": "宮崎県",
+   "address": "宮崎県えびの市",
+   "lat": 32.04536,
+   "lng": 130.81081,
+   "description": "位於宮崎縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的森林。"
+    },
+    "en": {
+     "description": "A forest in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-096",
+   "name": "九州中央山地国定公園綾地区",
+   "prefecture": "宮崎県",
+   "address": "宮崎県東諸県郡綾町",
+   "lat": 32.004463,
+   "lng": 131.240361,
+   "description": "位於宮崎縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的森林。"
+    },
+    "en": {
+     "description": "A forest in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-097",
+   "name": "十曾渓谷",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県大口市",
+   "lat": 32.05717,
+   "lng": 130.61294,
+   "description": "位於鹿兒島縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-098",
+   "name": "屋久杉林",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県熊毛郡屋久町",
+   "lat": 30.23653,
+   "lng": 130.55589,
+   "description": "位於鹿兒島縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的森林。"
+    },
+    "en": {
+     "description": "A forest in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-099",
+   "name": "沖縄県立少年自然の家の森",
+   "prefecture": "沖縄県",
+   "address": "沖縄県石川市",
+   "lat": 26.4,
+   "lng": 127.8,
+   "description": "位於沖繩縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的森林。"
+    },
+    "en": {
+     "description": "A forest in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある森林。"
+    }
+   }
+  },
+  {
+   "id": "shinrinyoku-100",
+   "name": "西表自然休養林",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.33967,
+   "lng": 124.15436,
+   "description": "位於沖繩縣的森林。",
+   "source_url": "https://j100s.com/shinrinyoku.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的森林。"
+    },
+    "en": {
+     "description": "A forest in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある森林。"
+    }
+   }
+  }
+ ]
+}

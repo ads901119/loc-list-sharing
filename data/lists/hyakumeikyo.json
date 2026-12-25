@@ -1,0 +1,2642 @@
+{
+ "id": "hyakumeikyo",
+ "name": "日本百名橋",
+ "description": "橋梁專家松村博1998年著作《日本百名橋》中選出的橋梁。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%99%BE%E5%90%8D%E6%A9%8B",
+  "https://j100s.com/meikyo.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "橋梁專家松村博1998年著作《日本百名橋》中選出的橋梁。"
+  },
+  "zh-Hans": {
+   "description": "桥梁专家松村博1998年著作《日本百名桥》中选出的桥梁。"
+  },
+  "en": {
+   "name": "100 Famous Bridges of Japan",
+   "description": "Bridges from the 1998 book by bridge engineer Hiroshi Matsumura."
+  },
+  "ja": {
+   "description": "橋梁工学の専門家・松村博が1998年の著書『日本百名橋』で選んだ橋。",
+   "name": "日本百名橋"
+  }
+ },
+ "places": [
+  {
+   "id": "hyakumeikyo-001",
+   "name": "豊平橋",
+   "prefecture": "北海道",
+   "address": "北海道札幌市豊平区",
+   "lat": 43.055722,
+   "lng": 141.364472,
+   "description": "位於北海道的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B9%B3%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyohira Bridge",
+     "description": "A bridge in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的桥梁。"
+    },
+    "ja": {
+     "description": "北海道にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-002",
+   "name": "旭橋",
+   "prefecture": "北海道",
+   "address": "北海道旭川市常盤通",
+   "lat": 43.778333,
+   "lng": 142.36,
+   "description": "位於北海道的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E6%A9%8B_%28%E6%97%AD%E5%B7%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahi Bridge",
+     "description": "A bridge in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的桥梁。"
+    },
+    "ja": {
+     "description": "北海道にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-003",
+   "name": "幣舞橋",
+   "prefecture": "北海道",
+   "address": "北海道釧路市北大通り",
+   "lat": 42.981033,
+   "lng": 144.385564,
+   "description": "位於北海道的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%A3%E8%88%9E%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nusamai Bridge",
+     "description": "A bridge in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的桥梁。"
+    },
+    "ja": {
+     "description": "北海道にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-004",
+   "name": "湊橋",
+   "prefecture": "青森県",
+   "address": "青森県八戸市湊町上ノ山",
+   "lat": 40.52344,
+   "lng": 141.52261,
+   "description": "位於青森縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%8A%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-005",
+   "name": "上の橋",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市紺屋町",
+   "lat": 39.705174,
+   "lng": 141.156403,
+   "description": "位於岩手縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E3%83%8E%E6%A9%8B_%28%E5%B2%A9%E6%89%8B%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-006",
+   "name": "蛇の崎橋",
+   "prefecture": "秋田県",
+   "address": "秋田県横手市大町",
+   "lat": 39.317611,
+   "lng": 140.565222,
+   "description": "位於秋田縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%9B%87%E3%81%AE%E5%B4%8E%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Janosaki-bashi",
+     "description": "A bridge in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的桥梁。"
+    },
+    "ja": {
+     "description": "秋田県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-007",
+   "name": "臥龍橋",
+   "prefecture": "山形県",
+   "address": "山形県寒河江市陣ケ峰",
+   "lat": 38.407417,
+   "lng": 140.239611,
+   "description": "位於山形縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%87%A5%E9%BE%8D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-008",
+   "name": "大橋",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市青葉区大手町",
+   "lat": 38.258113,
+   "lng": 140.859862,
+   "description": "位於宮城縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A9%8B_%28%E5%BA%83%E7%80%AC%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōhashi Bridge",
+     "description": "A bridge in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的桥梁。"
+    },
+    "ja": {
+     "description": "宮城県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-009",
+   "name": "信夫橋",
+   "prefecture": "福島県",
+   "address": "福島県福島市柳町",
+   "lat": 37.744306,
+   "lng": 140.463333,
+   "description": "位於福島縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E5%A4%AB%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-010",
+   "name": "十綱橋",
+   "prefecture": "福島県",
+   "address": "福島県福島市湯の上",
+   "lat": 37.830667,
+   "lng": 140.455111,
+   "description": "位於福島縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E7%B6%B1%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Totsuna bridge",
+     "description": "A bridge in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的桥梁。"
+    },
+    "ja": {
+     "description": "福島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-011",
+   "name": "水府橋",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.376361,
+   "lng": 140.480556,
+   "description": "位於茨城縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%BA%9C%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-012",
+   "name": "日光 神橋",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市上鉢石町",
+   "lat": 36.752109,
+   "lng": 139.604243,
+   "description": "位於栃木縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-013",
+   "name": "大渡橋",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市岩神町",
+   "lat": 36.406556,
+   "lng": 139.051056,
+   "description": "位於群馬縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B8%A1%E6%A9%8B_%28%E5%88%A9%E6%A0%B9%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-014",
+   "name": "碓氷第三橋梁",
+   "prefecture": "群馬県",
+   "address": "群馬県碓氷郡松井田町",
+   "lat": 36.358056,
+   "lng": 138.698333,
+   "description": "位於群馬縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%93%E6%B0%B7%E7%AC%AC%E4%B8%89%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usui Bridge No. 3",
+     "description": "A bridge in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的桥梁。"
+    },
+    "ja": {
+     "description": "群馬県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-015",
+   "name": "水郷大橋",
+   "prefecture": "千葉県",
+   "address": "千葉県佐原市笄島",
+   "lat": 35.908056,
+   "lng": 140.490833,
+   "description": "位於千葉縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%83%B7%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suigō Ōhashi Bridge",
+     "description": "A bridge in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的桥梁。"
+    },
+    "ja": {
+     "description": "千葉県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-016",
+   "name": "秩父橋",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市阿保町",
+   "lat": 36.018111,
+   "lng": 139.085972,
+   "description": "位於埼玉縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%A9%E7%88%B6%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chichibu Bridge",
+     "description": "A bridge in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的桥梁。"
+    },
+    "ja": {
+     "description": "埼玉県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-017",
+   "name": "四谷見付橋",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.686,
+   "lng": 139.730667,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-018",
+   "name": "氷川大橋",
+   "prefecture": "東京都",
+   "address": "東京都西多摩郡奥多摩町氷川",
+   "lat": 35.80775,
+   "lng": 139.096278,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E5%B7%9D%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikawa Bridge",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-019",
+   "name": "千住大橋",
+   "prefecture": "東京都",
+   "address": "東京都荒川区千住橋戸町",
+   "lat": 35.739389,
+   "lng": 139.797417,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senju-ōhashi",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-020",
+   "name": "両国橋",
+   "prefecture": "東京都",
+   "address": "東京都墨田区両国",
+   "lat": 35.69431,
+   "lng": 139.788719,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E5%9B%BD%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryōgoku Bridge",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-021",
+   "name": "常盤橋",
+   "prefecture": "東京都",
+   "address": "東京都中央区日本橋本石町",
+   "lat": 35.685278,
+   "lng": 139.770833,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9B%A4%E6%A9%8B_%28%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokiwa Bridge",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-022",
+   "name": "日本橋",
+   "prefecture": "東京都",
+   "address": "東京都中央区日本橋、日本橋室町",
+   "lat": 35.681669,
+   "lng": 139.772831,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%8B_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nihonbashi",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-023",
+   "name": "永代橋",
+   "prefecture": "東京都",
+   "address": "東京都中央区新町、江東区佐賀",
+   "lat": 35.676389,
+   "lng": 139.7875,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BB%A3%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eitai Bridge",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-024",
+   "name": "二重橋",
+   "prefecture": "東京都",
+   "address": "東京都千代田区千代田",
+   "lat": 35.68,
+   "lng": 139.7533,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%87%8D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijūbashi",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-025",
+   "name": "八幡橋（弾正橋）",
+   "prefecture": "東京都",
+   "address": "東京都江東区富岡",
+   "lat": 35.671869,
+   "lng": 139.800639,
+   "description": "位於東京都的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachiman Bridge (Koto, Tokyo)",
+     "description": "A bridge in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的桥梁。"
+    },
+    "ja": {
+     "description": "東京都にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-026",
+   "name": "横浜ベイブリッジ",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市中区大黒埠頭",
+   "lat": 35.454378,
+   "lng": 139.673907,
+   "description": "位於神奈川縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Bay Bridge",
+     "description": "A bridge in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的桥梁。"
+    },
+    "ja": {
+     "description": "神奈川県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-027",
+   "name": "六郷橋",
+   "prefecture": "神奈川県",
+   "address": "神奈川県川崎市多摩区朝日町",
+   "lat": 35.536389,
+   "lng": 139.708333,
+   "description": "位於神奈川縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E9%83%B7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rokugo Bridge",
+     "description": "A bridge in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的桥梁。"
+    },
+    "ja": {
+     "description": "神奈川県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-028",
+   "name": "馬入橋",
+   "prefecture": "神奈川県",
+   "address": "神奈川県平塚市馬入本町",
+   "lat": 35.33175,
+   "lng": 139.36694,
+   "description": "位於神奈川縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E5%85%A5%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-029",
+   "name": "甲斐の猿橋",
+   "prefecture": "山梨県",
+   "address": "山梨県大月市猿橋町",
+   "lat": 35.615722,
+   "lng": 138.980222,
+   "description": "位於山梨縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-030",
+   "name": "万代橋",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市万代",
+   "lat": 37.919444,
+   "lng": 139.053056,
+   "description": "位於新潟縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%AC%E4%BB%A3%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-031",
+   "name": "直江津橋",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市春日新田",
+   "lat": 37.17425,
+   "lng": 138.248694,
+   "description": "位於新潟縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%B1%9F%E6%B4%A5%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naoetsu Bridge",
+     "description": "A bridge in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的桥梁。"
+    },
+    "ja": {
+     "description": "新潟県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-032",
+   "name": "愛本橋",
+   "prefecture": "富山県",
+   "address": "富山県下新川郡宇奈月町愛本",
+   "lat": 36.860278,
+   "lng": 137.553889,
+   "description": "位於富山縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E6%9C%AC%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aimoto Bridge",
+     "description": "A bridge in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的桥梁。"
+    },
+    "ja": {
+     "description": "富山県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-033",
+   "name": "越中 舟橋",
+   "prefecture": "富山県",
+   "address": "富山県富山市七軒町",
+   "lat": 36.693891,
+   "lng": 137.206189,
+   "description": "位於富山縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-034",
+   "name": "犀川大橋",
+   "prefecture": "石川県",
+   "address": "石川県金沢市片町",
+   "lat": 36.558467,
+   "lng": 136.650461,
+   "description": "位於石川縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%80%E5%B7%9D%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saigawa Bridge",
+     "description": "A bridge in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的桥梁。"
+    },
+    "ja": {
+     "description": "石川県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-035",
+   "name": "中津橋",
+   "prefecture": "長野県",
+   "address": "長野県小諸市塩名田",
+   "lat": 36.270556,
+   "lng": 138.418611,
+   "description": "位於長野縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakatsu Bridge",
+     "description": "A bridge in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的桥梁。"
+    },
+    "ja": {
+     "description": "長野県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-036",
+   "name": "桃介橋",
+   "prefecture": "長野県",
+   "address": "長野県木曽郡南木曽町三留野",
+   "lat": 35.600833,
+   "lng": 137.606944,
+   "description": "位於長野縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BB%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momosuke Bridge",
+     "description": "A bridge in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的桥梁。"
+    },
+    "ja": {
+     "description": "長野県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-037",
+   "name": "富士川橋",
+   "prefecture": "静岡県",
+   "address": "静岡県富士市水神",
+   "lat": 35.1549,
+   "lng": 138.62381,
+   "description": "位於靜岡縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B7%9D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fujikawa Bridge",
+     "description": "A bridge in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的桥梁。"
+    },
+    "ja": {
+     "description": "静岡県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-038",
+   "name": "大井川橋",
+   "prefecture": "静岡県",
+   "address": "静岡県島田市河原",
+   "lat": 34.83164,
+   "lng": 138.14528,
+   "description": "位於靜岡縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E5%B7%9D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-039",
+   "name": "浜名橋",
+   "prefecture": "静岡県",
+   "address": "静岡県浜名郡新居町新居",
+   "lat": 34.678917,
+   "lng": 137.597528,
+   "description": "位於靜岡縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E5%90%8D%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-040",
+   "name": "矢作橋",
+   "prefecture": "愛知県",
+   "address": "愛知県岡崎市八帖北町",
+   "lat": 34.959417,
+   "lng": 137.1485,
+   "description": "位於愛知縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E4%BD%9C%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yahagi Bridge",
+     "description": "A bridge in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的桥梁。"
+    },
+    "ja": {
+     "description": "愛知県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-041",
+   "name": "納屋橋",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市中区錦",
+   "lat": 35.167917,
+   "lng": 136.892028,
+   "description": "位於愛知縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%8D%E5%B1%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naya Bridge",
+     "description": "A bridge in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的桥梁。"
+    },
+    "ja": {
+     "description": "愛知県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-042",
+   "name": "枇杷島橋",
+   "prefecture": "愛知県",
+   "address": "愛知県西春日井郡清洲町枇杷島",
+   "lat": 35.192222,
+   "lng": 136.8675,
+   "description": "位於愛知縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9E%87%E6%9D%B7%E5%B3%B6%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Biwajima-bridge",
+     "description": "A bridge in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的桥梁。"
+    },
+    "ja": {
+     "description": "愛知県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-043",
+   "name": "長良大橋",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市茶屋新田",
+   "lat": 35.362056,
+   "lng": 136.68875,
+   "description": "位於岐阜縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagara Bridge (Gifu Prefectural Road Route 31)",
+     "description": "A bridge in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的桥梁。"
+    },
+    "ja": {
+     "description": "岐阜県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-044",
+   "name": "中橋",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市川原町",
+   "lat": 36.14,
+   "lng": 137.259222,
+   "description": "位於岐阜縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%A9%8B_%28%E5%AE%AE%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakabashi Bridge",
+     "description": "A bridge in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的桥梁。"
+    },
+    "ja": {
+     "description": "岐阜県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-045",
+   "name": "永保寺、無際橋",
+   "prefecture": "岐阜県",
+   "address": "岐阜県多治見市虎渓山町",
+   "lat": 35.346769,
+   "lng": 137.130239,
+   "description": "位於岐阜縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BF%9D%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eihō-ji Temple",
+     "description": "A bridge in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的桥梁。"
+    },
+    "ja": {
+     "description": "岐阜県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-046",
+   "name": "伊勢 宇治橋",
+   "prefecture": "三重県",
+   "address": "三重県伊勢市宇治中之切町",
+   "lat": 34.45875,
+   "lng": 136.723194,
+   "description": "位於三重縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E6%A9%8B_%28%E4%BC%8A%E5%8B%A2%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uji Bridge",
+     "description": "A bridge in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的桥梁。"
+    },
+    "ja": {
+     "description": "三重県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-047",
+   "name": "九十九橋",
+   "prefecture": "福井県",
+   "address": "福井県福井市中央",
+   "lat": 36.063222,
+   "lng": 136.211444,
+   "description": "位於福井縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%8D%81%E4%B9%9D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsukumo Bridge",
+     "description": "A bridge in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的桥梁。"
+    },
+    "ja": {
+     "description": "福井県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-048",
+   "name": "瀬田唐橋",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市瀬田橋本町",
+   "lat": 34.973096,
+   "lng": 135.906072,
+   "description": "位於滋賀縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E7%94%B0%E3%81%AE%E5%94%90%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seta no Karahashi",
+     "description": "A bridge in Shiga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的桥梁。"
+    },
+    "ja": {
+     "description": "滋賀県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-049",
+   "name": "大宮橋",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市坂本",
+   "lat": 35.061828,
+   "lng": 135.867044,
+   "description": "位於滋賀縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-050",
+   "name": "谷瀬の吊橋",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡十津川村谷瀬",
+   "lat": 34.101291,
+   "lng": 135.763121,
+   "description": "位於奈良縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E7%80%AC%E3%81%AE%E5%90%8A%E3%82%8A%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-051",
+   "name": "不老橋（三断橋）",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市和歌浦中",
+   "lat": 34.186786,
+   "lng": 135.172708,
+   "description": "位於和歌山縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E8%80%81%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Furōbashi",
+     "description": "A bridge in Wakayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於和歌山縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的桥梁。"
+    },
+    "ja": {
+     "description": "和歌山県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-052",
+   "name": "三条大橋",
+   "prefecture": "京都府",
+   "address": "京都府京都市中京区河原町三条東",
+   "lat": 35.009072,
+   "lng": 135.771736,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sanjō Ōhashi Bridge",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-053",
+   "name": "五条大橋",
+   "prefecture": "京都府",
+   "address": "京都府京都市下京区河原町五条東",
+   "lat": 34.995731,
+   "lng": 135.767886,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9D%A1%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gojō Bridge",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-054",
+   "name": "上賀茂神社 橋殿",
+   "prefecture": "京都府",
+   "address": "京都府京都市北区上賀茂本山",
+   "lat": 35.060278,
+   "lng": 135.752778,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B3%80%E8%8C%82%E5%88%A5%E9%9B%B7%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-055",
+   "name": "渡月橋",
+   "prefecture": "京都府",
+   "address": "京都府京都市西京区嵐山",
+   "lat": 35.012806,
+   "lng": 135.677722,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E6%9C%88%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Togetsu-kyō",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-056",
+   "name": "東福寺 偃月橋",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区本町",
+   "lat": 34.97705,
+   "lng": 135.774094,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%A6%8F%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tōfuku-ji Temple",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-057",
+   "name": "宇治橋",
+   "prefecture": "京都府",
+   "address": "京都府宇治市宇治東内",
+   "lat": 34.892944,
+   "lng": 135.806222,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E6%A9%8B_%28%E5%AE%87%E6%B2%BB%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uji bridge",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-058",
+   "name": "上津屋橋（流れ橋）",
+   "prefecture": "京都府",
+   "address": "京都府八幡市上津屋垣内",
+   "lat": 34.868161,
+   "lng": 135.747903,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%B4%A5%E5%B1%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kozuya Bridge",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-059",
+   "name": "泉大橋",
+   "prefecture": "京都府",
+   "address": "京都府相楽郡木津町木津",
+   "lat": 34.743417,
+   "lng": 135.821611,
+   "description": "位於京都府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumi Bridge",
+     "description": "A bridge in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的桥梁。"
+    },
+    "ja": {
+     "description": "京都府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-060",
+   "name": "長柄橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.721167,
+   "lng": 135.510028,
+   "description": "位於大阪府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%9F%84%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagara Bridge, Osaka",
+     "description": "A bridge in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的桥梁。"
+    },
+    "ja": {
+     "description": "大阪府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-061",
+   "name": "難波橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.692694,
+   "lng": 135.507139,
+   "description": "位於大阪府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A3%E6%B3%A2%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naniwa Bridge",
+     "description": "A bridge in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的桥梁。"
+    },
+    "ja": {
+     "description": "大阪府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-062",
+   "name": "高麗橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.689625,
+   "lng": 135.506519,
+   "description": "位於大阪府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%BA%97%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōrai Bridge",
+     "description": "A bridge in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的桥梁。"
+    },
+    "ja": {
+     "description": "大阪府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-063",
+   "name": "淀屋橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.692972,
+   "lng": 135.500972,
+   "description": "位於大阪府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%80%E5%B1%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yodoya Bridge",
+     "description": "A bridge in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的桥梁。"
+    },
+    "ja": {
+     "description": "大阪府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-064",
+   "name": "心斎橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区南船場",
+   "lat": 34.6725,
+   "lng": 135.5,
+   "description": "位於大阪府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%83%E6%96%8E%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinsaibashi",
+     "description": "A bridge in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的桥梁。"
+    },
+    "ja": {
+     "description": "大阪府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-065",
+   "name": "住吉の反橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市住吉区住吉",
+   "lat": 34.6125,
+   "lng": 135.492222,
+   "description": "位於大阪府的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%8F%8D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sorihashi Bridge",
+     "description": "A bridge in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的桥梁。"
+    },
+    "ja": {
+     "description": "大阪府にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-066",
+   "name": "明石海峡大橋",
+   "prefecture": "兵庫県",
+   "address": "兵庫県明石市",
+   "lat": 34.616389,
+   "lng": 135.020278,
+   "description": "位於兵庫縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akashi Kaikyō Bridge",
+     "description": "A bridge in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的桥梁。"
+    },
+    "ja": {
+     "description": "兵庫県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-067",
+   "name": "餘部橋梁",
+   "prefecture": "兵庫県",
+   "address": "兵庫県城崎郡香住町餘部",
+   "lat": 35.649694,
+   "lng": 134.560278,
+   "description": "位於兵庫縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%99%E9%83%A8%E6%A9%8B%E6%A2%81",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-068",
+   "name": "神子畑橋",
+   "prefecture": "兵庫県",
+   "address": "兵庫県朝来郡朝来町神子畑",
+   "lat": 35.251472,
+   "lng": 134.733139,
+   "description": "位於兵庫縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%AD%90%E7%95%91%E9%8B%B3%E9%89%84%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-069",
+   "name": "武庫大橋",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市甲子園口",
+   "lat": 34.731778,
+   "lng": 135.380333,
+   "description": "位於兵庫縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%BA%AB%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Muko Bridge",
+     "description": "A bridge in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的桥梁。"
+    },
+    "ja": {
+     "description": "兵庫県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-070",
+   "name": "智頭橋",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市元町",
+   "lat": 35.499639,
+   "lng": 134.228111,
+   "description": "位於鳥取縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%99%BA%E9%A0%AD%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chizu bridge",
+     "description": "A bridge in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的桥梁。"
+    },
+    "ja": {
+     "description": "鳥取県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-071",
+   "name": "瀬戸大橋",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市児島",
+   "lat": 34.398333,
+   "lng": 133.81,
+   "description": "位於岡山縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Great Seto Bridge",
+     "description": "A bridge in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的桥梁。"
+    },
+    "ja": {
+     "description": "岡山県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-072",
+   "name": "京橋",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市京橋町",
+   "lat": 34.658056,
+   "lng": 133.933083,
+   "description": "位於岡山縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E6%A9%8B_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyo Bridge",
+     "description": "A bridge in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的桥梁。"
+    },
+    "ja": {
+     "description": "岡山県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-073",
+   "name": "松江大橋",
+   "prefecture": "島根県",
+   "address": "島根県松江市末次本町、白潟本町",
+   "lat": 35.467861,
+   "lng": 133.055083,
+   "description": "位於島根縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A9%8B_%28%E5%A4%A7%E6%A9%8B%E5%B7%9D%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-074",
+   "name": "厳島 反橋",
+   "prefecture": "広島県",
+   "address": "広島県佐伯郡宮島町",
+   "lat": 34.275556,
+   "lng": 132.307778,
+   "description": "位於廣島縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-075",
+   "name": "元安橋",
+   "prefecture": "広島県",
+   "address": "広島県広島市中区大手町",
+   "lat": 34.393889,
+   "lng": 132.453611,
+   "description": "位於廣島縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%83%E5%AE%89%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Motoyasu Bridge",
+     "description": "A bridge in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的桥梁。"
+    },
+    "ja": {
+     "description": "広島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-076",
+   "name": "錦帯橋",
+   "prefecture": "山口県",
+   "address": "山口県岩国市岩国",
+   "lat": 34.167603,
+   "lng": 132.178367,
+   "description": "位於山口縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kintai Bridge",
+     "description": "A bridge in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的桥梁。"
+    },
+    "ja": {
+     "description": "山口県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-077",
+   "name": "平安橋",
+   "prefecture": "山口県",
+   "address": "山口県萩市平安古町、堀内",
+   "lat": 34.409528,
+   "lng": 131.387917,
+   "description": "位於山口縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heian Bridge",
+     "description": "A bridge in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的桥梁。"
+    },
+    "ja": {
+     "description": "山口県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-078",
+   "name": "琴平 鞘橋",
+   "prefecture": "香川県",
+   "address": "香川県琴平町",
+   "lat": 34.19142,
+   "lng": 133.82331,
+   "description": "位於香川縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-079",
+   "name": "三架橋",
+   "prefecture": "香川県",
+   "address": "香川県観音寺市川原町",
+   "lat": 34.131667,
+   "lng": 133.650361,
+   "description": "位於香川縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9E%B6%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sanka Bridge",
+     "description": "A bridge in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的桥梁。"
+    },
+    "ja": {
+     "description": "香川県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-080",
+   "name": "吉野川橋",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市上助任町",
+   "lat": 34.096194,
+   "lng": 134.554861,
+   "description": "位於德島縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B7%9D%E6%A9%8B_%28%E5%BE%B3%E5%B3%B6%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-081",
+   "name": "祖谷の蔓橋",
+   "prefecture": "徳島県",
+   "address": "徳島県三好郡西祖谷村中尾",
+   "lat": 33.86627,
+   "lng": 133.840704,
+   "description": "位於德島縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-082",
+   "name": "長浜大橋",
+   "prefecture": "愛媛県",
+   "address": "愛媛県喜多郡長浜町沖浦",
+   "lat": 33.61,
+   "lng": 132.479778,
+   "description": "位於愛媛縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagahama Bridge",
+     "description": "A bridge in Ehime Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的桥梁。"
+    },
+    "ja": {
+     "description": "愛媛県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-083",
+   "name": "御幸の橋",
+   "prefecture": "愛媛県",
+   "address": "愛媛県喜多郡河辺村神納",
+   "lat": 33.48569,
+   "lng": 132.73853,
+   "description": "位於愛媛縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-084",
+   "name": "播磨屋橋",
+   "prefecture": "高知県",
+   "address": "高知県高知市はりまや町",
+   "lat": 33.559944,
+   "lng": 133.542639,
+   "description": "位於高知縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A3%A8%E5%B1%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harimayabashi Bridge",
+     "description": "A bridge in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的桥梁。"
+    },
+    "ja": {
+     "description": "高知県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-085",
+   "name": "一斗俵沈下橋",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡窪川町一斗俵",
+   "lat": 33.2083,
+   "lng": 133.1356,
+   "description": "位於高知縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-086",
+   "name": "呉橋",
+   "prefecture": "大分県",
+   "address": "大分県宇佐市",
+   "lat": 33.525278,
+   "lng": 131.37325,
+   "description": "位於大分縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%91%89%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kure Bridge",
+     "description": "A bridge in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的桥梁。"
+    },
+    "ja": {
+     "description": "大分県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-087",
+   "name": "耶馬溪橋",
+   "prefecture": "大分県",
+   "address": "大分県下毛郡本耶馬溪町下曽木",
+   "lat": 33.503111,
+   "lng": 131.170137,
+   "description": "位於大分縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%80%B6%E9%A6%AC%E6%B8%93%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-088",
+   "name": "虹澗橋",
+   "prefecture": "大分県",
+   "address": "大分県大野郡三重町、野津町",
+   "lat": 33.011389,
+   "lng": 131.634389,
+   "description": "位於大分縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%99%B9%E6%BE%97%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-089",
+   "name": "常盤橋",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市小倉区京町",
+   "lat": 33.886333,
+   "lng": 130.877472,
+   "description": "位於福岡縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9B%A4%E6%A9%8B_%28%E7%B4%AB%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokiwa Bridge",
+     "description": "A bridge in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的桥梁。"
+    },
+    "ja": {
+     "description": "福岡県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-090",
+   "name": "筑後川昇開橋",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市西浜町",
+   "lat": 33.215,
+   "lng": 130.36194,
+   "description": "位於佐賀縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B7%9D%E6%98%87%E9%96%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikugo River Lift Bridge",
+     "description": "A bridge in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的桥梁。"
+    },
+    "ja": {
+     "description": "佐賀県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-091",
+   "name": "長崎 眼鏡橋",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市古川町魚の町、栄町、諏訪町、古河町",
+   "lat": 32.747207,
+   "lng": 129.880087,
+   "description": "位於長崎縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%BC%E9%8F%A1%E6%A9%8B_%28%E9%95%B7%E5%B4%8E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Megane Bridge",
+     "description": "A bridge in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的桥梁。"
+    },
+    "ja": {
+     "description": "長崎県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-092",
+   "name": "諫早 眼鏡橋",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市宇都町眼鏡橋",
+   "lat": 32.845417,
+   "lng": 130.049083,
+   "description": "位於長崎縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%BC%E9%8F%A1%E6%A9%8B_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Megane-bashi of Isahaya",
+     "description": "A bridge in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的桥梁。"
+    },
+    "ja": {
+     "description": "長崎県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-093",
+   "name": "西海橋",
+   "prefecture": "長崎県",
+   "address": "長崎県西彼杵郡西彼町上杉坂、佐世保市針尾東町",
+   "lat": 33.053056,
+   "lng": 129.757778,
+   "description": "位於長崎縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B5%B7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saikai Bridge",
+     "description": "A bridge in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的桥梁。"
+    },
+    "ja": {
+     "description": "長崎県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-094",
+   "name": "祗園橋",
+   "prefecture": "熊本県",
+   "address": "熊本県本渡市古川町舟之尾町中央",
+   "lat": 32.456389,
+   "lng": 130.188056,
+   "description": "位於熊本縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%87%E5%9C%92%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-095",
+   "name": "通潤橋",
+   "prefecture": "熊本県",
+   "address": "熊本県上益城郡矢部町長原",
+   "lat": 32.681444,
+   "lng": 130.991639,
+   "description": "位於熊本縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%80%9A%E6%BD%A4%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Tsujunkyo",
+     "description": "A bridge in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的桥梁。"
+    },
+    "ja": {
+     "description": "熊本県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-096",
+   "name": "橘橋",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市橘通東",
+   "lat": 31.907505,
+   "lng": 131.422613,
+   "description": "位於宮崎縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-097",
+   "name": "西田橋",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市西千石町",
+   "lat": 31.588824,
+   "lng": 130.54842,
+   "description": "位於鹿兒島縣的橋梁。",
+   "source_url": "https://j100s.com/meikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的桥梁。"
+    },
+    "en": {
+     "description": "A bridge in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある橋。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeikyo-098",
+   "name": "天女橋",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市首里当蔵町",
+   "lat": 26.218497,
+   "lng": 127.718672,
+   "description": "位於沖繩縣的橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%A5%B3%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tennyo Bridge",
+     "description": "A bridge in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的橋梁。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的桥梁。"
+    },
+    "ja": {
+     "description": "沖縄県にある橋。"
+    }
+   }
+  }
+ ]
+}

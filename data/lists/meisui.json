@@ -1,0 +1,2651 @@
+{
+ "id": "meisui",
+ "name": "名水百選",
+ "description": "環境廳（今環境省）於1985年選出的100處湧泉、河川與地下水，重視水質保存、在地守護與歷史由來。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E5%90%8D%E6%B0%B4%E7%99%BE%E9%81%B8",
+  "https://j100s.com/meisui.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "環境廳（今環境省）於1985年選出的100處湧泉、河川與地下水，重視水質保存、在地守護與歷史由來。"
+  },
+  "zh-Hans": {
+   "description": "环境厅（今环境省）于1985年选出的100处涌泉、河川与地下水，重视水质保存、在地守护与历史由来。"
+  },
+  "en": {
+   "name": "100 Remarkable Waters",
+   "description": "100 springs, rivers and groundwaters chosen in 1985 by the Environment Agency for their history and local care."
+  },
+  "ja": {
+   "description": "環境庁（現・環境省）が1985年に選んだ、保全活動や故事来歴のある湧水・河川・地下水100か所。",
+   "name": "名水百選"
+  }
+ },
+ "places": [
+  {
+   "id": "meisui-001",
+   "name": "羊蹄のふきだし湧水",
+   "prefecture": "北海道",
+   "address": "北海道虻田郡京極町",
+   "lat": 42.858228,
+   "lng": 140.870869,
+   "description": "位於北海道的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%8D%E3%81%A0%E3%81%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-002",
+   "name": "甘露泉水",
+   "prefecture": "北海道",
+   "address": "北海道利尻郡東利尻町",
+   "lat": 45.24756,
+   "lng": 141.21458,
+   "description": "位於北海道的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-003",
+   "name": "ナイベツ川湧水",
+   "prefecture": "北海道",
+   "address": "北海道千歳市蘭越",
+   "lat": 42.816028,
+   "lng": 141.594806,
+   "description": "位於北海道的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%88%A5%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-004",
+   "name": "富田の清水",
+   "prefecture": "青森県",
+   "address": "青森県弘前市紙漉町",
+   "lat": 40.595556,
+   "lng": 140.471361,
+   "description": "位於青森縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E3%81%AE%E6%B8%85%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-005",
+   "name": "渾神の清水",
+   "prefecture": "青森県",
+   "address": "青森県平川市唐竹",
+   "lat": 40.547222,
+   "lng": 140.621389,
+   "description": "位於青森縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%BE%E7%A5%9E%E3%81%AE%E6%B8%85%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Igamino Shitsuko",
+     "description": "A noted water source in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的名水。"
+    },
+    "ja": {
+     "description": "青森県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-006",
+   "name": "金沢清水",
+   "prefecture": "岩手県",
+   "address": "岩手県八幡平市松尾寄木",
+   "lat": 39.909333,
+   "lng": 140.987778,
+   "description": "位於岩手縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E6%B8%85%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-007",
+   "name": "龍泉洞地底湖の水",
+   "prefecture": "岩手県",
+   "address": "岩手県下閉伊郡岩泉町",
+   "lat": 39.860533,
+   "lng": 141.797281,
+   "description": "位於岩手縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E6%B3%89%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryusendo Cave",
+     "description": "A noted water source in Iwate Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岩手縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的名水。"
+    },
+    "ja": {
+     "description": "岩手県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-008",
+   "name": "桂葉清水",
+   "prefecture": "宮城県",
+   "address": "宮城県栗原市高清水桂葉",
+   "lat": 38.658694,
+   "lng": 141.009528,
+   "description": "位於宮城縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E8%91%89%E6%B8%85%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-009",
+   "name": "広瀬川",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.2083,
+   "lng": 140.9105,
+   "description": "位於宮城縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirose River",
+     "description": "A noted water source in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的名水。"
+    },
+    "ja": {
+     "description": "宮城県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-010",
+   "name": "六郷湧水群",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北郡美郷町",
+   "lat": 39.421389,
+   "lng": 140.544556,
+   "description": "位於秋田縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E9%83%B7%E6%89%87%E7%8A%B6%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-011",
+   "name": "力水",
+   "prefecture": "秋田県",
+   "address": "秋田県湯沢市古館山",
+   "lat": 39.1644,
+   "lng": 140.4958,
+   "description": "位於秋田縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-012",
+   "name": "月山山麓湧水群",
+   "prefecture": "山形県",
+   "address": "山形県西村山郡西川町",
+   "lat": 38.4265,
+   "lng": 140.14761,
+   "description": "位於山形縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-013",
+   "name": "小見川",
+   "prefecture": "山形県",
+   "address": "山形県東根市羽入",
+   "lat": 38.424271,
+   "lng": 140.343742,
+   "description": "位於山形縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%A6%8B%E5%B7%9D_%28%E6%9D%B1%E6%A0%B9%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-014",
+   "name": "磐梯西山麓湧水群",
+   "prefecture": "福島県",
+   "address": "福島県耶麻郡磐梯町",
+   "lat": 37.577222,
+   "lng": 139.983611,
+   "description": "位於福島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E3%83%B6%E6%B2%A2%E6%B9%A7%E6%B0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-015",
+   "name": "小野川湧水",
+   "prefecture": "福島県",
+   "address": "福島県耶麻郡北塩原村",
+   "lat": 37.68261,
+   "lng": 140.112854,
+   "description": "位於福島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%B7%9D_%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-016",
+   "name": "八溝川湧水群",
+   "prefecture": "茨城県",
+   "address": "茨城県久慈郡大子町",
+   "lat": 36.814314,
+   "lng": 140.370276,
+   "description": "位於茨城縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%BA%9D%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-017",
+   "name": "出流原弁天池湧水",
+   "prefecture": "栃木県",
+   "address": "栃木県佐野市出流原町",
+   "lat": 36.366667,
+   "lng": 139.538889,
+   "description": "位於栃木縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E6%B5%81%E5%8E%9F%E5%BC%81%E5%A4%A9%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izuruhara Benten Pond",
+     "description": "A noted water source in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的名水。"
+    },
+    "ja": {
+     "description": "栃木県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-018",
+   "name": "尚仁沢湧水",
+   "prefecture": "栃木県",
+   "address": "栃木県塩谷郡塩谷町上寺島",
+   "lat": 36.85107,
+   "lng": 139.797036,
+   "description": "位於栃木縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-019",
+   "name": "雄川堰",
+   "prefecture": "群馬県",
+   "address": "群馬県甘楽郡甘楽町",
+   "lat": 36.236364,
+   "lng": 138.919235,
+   "description": "位於群馬縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%84%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogawazeki Irrigation Canal",
+     "description": "A noted water source in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的名水。"
+    },
+    "ja": {
+     "description": "群馬県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-020",
+   "name": "箱島湧水",
+   "prefecture": "群馬県",
+   "address": "群馬県吾妻郡東吾妻町箱島",
+   "lat": 36.537675,
+   "lng": 138.928475,
+   "description": "位於群馬縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E5%B3%B6%E6%B9%A7%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakoshima Spring",
+     "description": "A noted water source in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的名水。"
+    },
+    "ja": {
+     "description": "群馬県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-021",
+   "name": "風布川・日本水",
+   "prefecture": "埼玉県",
+   "address": "埼玉県大里郡寄居町",
+   "lat": 36.096111,
+   "lng": 139.148889,
+   "description": "位於埼玉縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E5%B8%83%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-022",
+   "name": "熊野の清水",
+   "prefecture": "千葉県",
+   "address": "千葉県長生郡長南町佐坪滝ノ上",
+   "lat": 35.348333,
+   "lng": 140.241111,
+   "description": "位於千葉縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E3%81%AE%E6%B8%85%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-023",
+   "name": "お鷹の道・真姿の池湧水群",
+   "prefecture": "東京都",
+   "address": "東京都国分寺市西元町",
+   "lat": 35.69435,
+   "lng": 139.474033,
+   "description": "位於東京都的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E9%B7%B9%E3%81%AE%E9%81%93%E3%83%BB%E7%9C%9F%E5%A7%BF%E3%81%AE%E6%B1%A0%E6%B9%A7%E6%B0%B4%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-024",
+   "name": "御岳渓谷",
+   "prefecture": "東京都",
+   "address": "東京都青梅市",
+   "lat": 35.794616,
+   "lng": 139.184934,
+   "description": "位於東京都的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-025",
+   "name": "秦野盆地湧水群",
+   "prefecture": "神奈川県",
+   "address": "神奈川県秦野市",
+   "lat": 35.37472,
+   "lng": 139.22011,
+   "description": "位於神奈川縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-026",
+   "name": "洒水の滝・滝沢川",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄上郡山北町",
+   "lat": 35.3525,
+   "lng": 139.061667,
+   "description": "位於神奈川縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%92%E6%B0%B4%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-027",
+   "name": "竜ヶ窪の水",
+   "prefecture": "新潟県",
+   "address": "新潟県中魚沼郡津南町",
+   "lat": 36.980556,
+   "lng": 138.628611,
+   "description": "位於新潟縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E3%83%B6%E7%AA%AA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-028",
+   "name": "杜々森湧水",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市西中野俣",
+   "lat": 37.388889,
+   "lng": 138.974722,
+   "description": "位於新潟縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%9C%E3%80%85%E3%81%AE%E6%A3%AE%E5%90%8D%E6%B0%B4%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-029",
+   "name": "黒部川扇状地湧水群",
+   "prefecture": "富山県",
+   "address": "富山県黒部市、下新川郡入善町",
+   "lat": 36.87144,
+   "lng": 137.44775,
+   "description": "位於富山縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-030",
+   "name": "穴の谷の霊水",
+   "prefecture": "富山県",
+   "address": "富山県中新川郡上市町",
+   "lat": 36.721889,
+   "lng": 137.4075,
+   "description": "位於富山縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A9%B4%E3%81%AE%E8%B0%B7%E3%81%AE%E9%9C%8A%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-031",
+   "name": "立山玉殿の湧水",
+   "prefecture": "富山県",
+   "address": "富山県中新川郡立山町",
+   "lat": 36.57745,
+   "lng": 137.59612,
+   "description": "位於富山縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E5%A0%82",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-032",
+   "name": "瓜裂の清水",
+   "prefecture": "富山県",
+   "address": "富山県砺波市",
+   "lat": 36.569778,
+   "lng": 136.989694,
+   "description": "位於富山縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%93%9C%E8%A3%82%E3%81%AE%E6%B8%85%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-033",
+   "name": "弘法池の水",
+   "prefecture": "石川県",
+   "address": "石川県白山市釜清水町",
+   "lat": 36.362614,
+   "lng": 136.612361,
+   "description": "位於石川縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E6%B3%95%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-034",
+   "name": "古和秀水",
+   "prefecture": "石川県",
+   "address": "石川県輪島市門前町鬼屋",
+   "lat": 37.2864,
+   "lng": 136.771,
+   "description": "位於石川縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA%E7%A5%96%E9%99%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-035",
+   "name": "御手洗池",
+   "prefecture": "石川県",
+   "address": "石川県七尾市",
+   "lat": 37.051389,
+   "lng": 136.875,
+   "description": "位於石川縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%89%8B%E6%B4%97%E6%B1%A0_%28%E4%B8%83%E5%B0%BE%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-036",
+   "name": "瓜割ノ滝",
+   "prefecture": "福井県",
+   "address": "福井県三方上中郡若狭町",
+   "lat": 35.461685,
+   "lng": 135.842904,
+   "description": "位於福井縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%93%9C%E5%89%B2%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uriwari Falls",
+     "description": "A noted water source in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的名水。"
+    },
+    "ja": {
+     "description": "福井県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-037",
+   "name": "御清水",
+   "prefecture": "福井県",
+   "address": "福井県大野市泉町",
+   "lat": 35.982217,
+   "lng": 136.484308,
+   "description": "位於福井縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-038",
+   "name": "鵜の瀬",
+   "prefecture": "福井県",
+   "address": "福井県小浜市神宮寺",
+   "lat": 35.49053,
+   "lng": 135.787051,
+   "description": "位於福井縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E6%95%B7%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-039",
+   "name": "忍野八海",
+   "prefecture": "山梨県",
+   "address": "山梨県南都留郡忍野村",
+   "lat": 35.461111,
+   "lng": 138.833333,
+   "description": "位於山梨縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%8D%E9%87%8E%E5%85%AB%E6%B5%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oshino Hakkai",
+     "description": "A noted water source in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的名水。"
+    },
+    "ja": {
+     "description": "山梨県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-040",
+   "name": "八ヶ岳南麓高原湧水群",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.77647,
+   "lng": 138.42364,
+   "description": "位於山梨縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-041",
+   "name": "白州／尾白川",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.800268,
+   "lng": 138.356929,
+   "description": "位於山梨縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E7%99%BD%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-042",
+   "name": "猿庫の泉",
+   "prefecture": "長野県",
+   "address": "長野県飯田市羽場",
+   "lat": 35.51481,
+   "lng": 137.82183,
+   "description": "位於長野縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-043",
+   "name": "安曇野わさび田湧水群",
+   "prefecture": "長野県",
+   "address": "長野県安曇野市",
+   "lat": 36.3039,
+   "lng": 137.9056,
+   "description": "位於長野縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-044",
+   "name": "姫川源流湧水",
+   "prefecture": "長野県",
+   "address": "長野県北安曇郡白馬村",
+   "lat": 36.69806,
+   "lng": 137.86192,
+   "description": "位於長野縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-045",
+   "name": "宗祇水（白雲水）",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.750778,
+   "lng": 136.955889,
+   "description": "位於岐阜縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E7%A5%87%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sōgi-sui",
+     "description": "A noted water source in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的名水。"
+    },
+    "ja": {
+     "description": "岐阜県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-046",
+   "name": "長良川（中流域）",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃市、関市、岐阜市",
+   "lat": 35.54475,
+   "lng": 136.90756,
+   "description": "位於岐阜縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-047",
+   "name": "養老の滝・菊水泉",
+   "prefecture": "岐阜県",
+   "address": "岐阜県養老郡養老町",
+   "lat": 35.28,
+   "lng": 136.534,
+   "description": "位於岐阜縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E8%80%81%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-048",
+   "name": "柿田川湧水群",
+   "prefecture": "静岡県",
+   "address": "静岡県駿東郡清水町",
+   "lat": 35.098489,
+   "lng": 138.900526,
+   "description": "位於靜岡縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E7%94%B0%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-049",
+   "name": "木曽川（中流域）",
+   "prefecture": "愛知県",
+   "address": "愛知県犬山市～可児川合流点",
+   "lat": 35.37861,
+   "lng": 136.9445,
+   "description": "位於愛知縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-050",
+   "name": "智積養水",
+   "prefecture": "三重県",
+   "address": "三重県四日市市",
+   "lat": 34.993611,
+   "lng": 136.541944,
+   "description": "位於三重縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%99%BA%E7%A9%8D%E9%A4%8A%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-051",
+   "name": "恵利原の水穴（天の岩戸）",
+   "prefecture": "三重県",
+   "address": "三重県志摩市磯部町",
+   "lat": 34.408,
+   "lng": 136.7635,
+   "description": "位於三重縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E5%88%A9%E5%8E%9F%E3%81%AE%E6%B0%B4%E7%A9%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Erihara no Mizuana",
+     "description": "A noted water source in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的名水。"
+    },
+    "ja": {
+     "description": "三重県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-052",
+   "name": "十王村の水",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市西今町",
+   "lat": 35.244861,
+   "lng": 136.239056,
+   "description": "位於滋賀縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E7%8E%8B%E6%9D%91%E3%81%AE%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-053",
+   "name": "泉神社湧水",
+   "prefecture": "滋賀県",
+   "address": "滋賀県米原市大清水",
+   "lat": 35.377291,
+   "lng": 136.404855,
+   "description": "位於滋賀縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-054",
+   "name": "伏見の御香水",
+   "prefecture": "京都府",
+   "address": "京都府京都市伏見区",
+   "lat": 34.934722,
+   "lng": 135.7675,
+   "description": "位於京都府的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E9%A6%99%E5%AE%AE%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-055",
+   "name": "磯清水",
+   "prefecture": "京都府",
+   "address": "京都府宮津市文殊",
+   "lat": 35.53556,
+   "lng": 135.1955,
+   "description": "位於京都府的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-056",
+   "name": "離宮の水",
+   "prefecture": "大阪府",
+   "address": "大阪府三島郡島本町",
+   "lat": 34.8849,
+   "lng": 135.673,
+   "description": "位於大阪府的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%84%A1%E7%80%AC%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-057",
+   "name": "宮水",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.73764,
+   "lng": 135.34175,
+   "description": "位於兵庫縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-058",
+   "name": "布引渓流",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.709722,
+   "lng": 135.193889,
+   "description": "位於兵庫縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E3%81%AE%E6%BB%9D_%28%E5%85%B5%E5%BA%AB%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-059",
+   "name": "千種川",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西南部（宍粟市、佐用町、上郡町、赤穂市坂越）",
+   "lat": 34.73045,
+   "lng": 134.38955,
+   "description": "位於兵庫縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%A8%AE%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikusa River",
+     "description": "A noted water source in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的名水。"
+    },
+    "ja": {
+     "description": "兵庫県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-060",
+   "name": "洞川湧水群",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野郡天川村",
+   "lat": 34.248337,
+   "lng": 135.917709,
+   "description": "位於奈良縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-061",
+   "name": "野中の清水",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.828528,
+   "lng": 135.634167,
+   "description": "位於和歌山縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%99%E6%A1%9C%E7%8E%8B%E5%AD%90",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-062",
+   "name": "紀三井寺の三井水",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.182944,
+   "lng": 135.188492,
+   "description": "位於和歌山縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-063",
+   "name": "天の真名井",
+   "prefecture": "鳥取県",
+   "address": "鳥取県米子市",
+   "lat": 35.439167,
+   "lng": 133.440278,
+   "description": "位於鳥取縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E3%81%AE%E7%9C%9F%E5%90%8D%E4%BA%95",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amenomanai",
+     "description": "A noted water source in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的名水。"
+    },
+    "ja": {
+     "description": "鳥取県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-064",
+   "name": "天川の水",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡海士町",
+   "lat": 36.09653,
+   "lng": 133.09681,
+   "description": "位於島根縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-065",
+   "name": "壇鏡の滝湧水",
+   "prefecture": "島根県",
+   "address": "島根県隠岐郡隠岐の島町",
+   "lat": 36.240556,
+   "lng": 133.236111,
+   "description": "位於島根縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A3%87%E9%8F%A1%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dangyo Falls",
+     "description": "A noted water source in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的名水。"
+    },
+    "ja": {
+     "description": "島根県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-066",
+   "name": "塩釜の冷泉",
+   "prefecture": "岡山県",
+   "address": "岡山県真庭市",
+   "lat": 35.301194,
+   "lng": 133.679389,
+   "description": "位於岡山縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E9%87%9C%E3%81%AE%E5%86%B7%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiogama no reisen",
+     "description": "A noted water source in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的名水。"
+    },
+    "ja": {
+     "description": "岡山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-067",
+   "name": "雄町の冷泉",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.65511,
+   "lng": 133.91958,
+   "description": "位於岡山縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-068",
+   "name": "岩井",
+   "prefecture": "岡山県",
+   "address": "岡山県苫田郡鏡野町",
+   "lat": 35.333333,
+   "lng": 133.986111,
+   "description": "位於岡山縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E4%BA%95%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-069",
+   "name": "太田川（中流域）",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.360744,
+   "lng": 132.405556,
+   "description": "位於廣島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōta River",
+     "description": "A noted water source in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的名水。"
+    },
+    "ja": {
+     "description": "広島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-070",
+   "name": "出合清水",
+   "prefecture": "広島県",
+   "address": "広島県安芸郡府中町",
+   "lat": 34.399836,
+   "lng": 132.5098,
+   "description": "位於廣島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%87%BA%E5%B7%9D%E6%B8%85%E6%B0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-071",
+   "name": "別府弁天池湧水",
+   "prefecture": "山口県",
+   "address": "山口県美祢郡秋芳町",
+   "lat": 34.255139,
+   "lng": 131.244889,
+   "description": "位於山口縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%BC%81%E5%A4%A9%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Beppu Benten Pond",
+     "description": "A noted water source in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的名水。"
+    },
+    "ja": {
+     "description": "山口県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-072",
+   "name": "桜井戸",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.16658,
+   "lng": 132.21883,
+   "description": "位於山口縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-073",
+   "name": "寂地川",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.430714,
+   "lng": 132.055511,
+   "description": "位於山口縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%82%E5%9C%B0%E5%B3%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-074",
+   "name": "江川の湧水",
+   "prefecture": "徳島県",
+   "address": "徳島県吉野川市",
+   "lat": 34.09365,
+   "lng": 134.41512,
+   "description": "位於德島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B7%9D_%28%E5%BE%B3%E5%B3%B6%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-075",
+   "name": "剣山御神水",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 33.855331,
+   "lng": 134.091931,
+   "description": "位於德島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%89%A3%E5%B1%B1%E5%BE%A1%E7%A5%9E%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsurugisan Oshikimizu",
+     "description": "A noted water source in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的名水。"
+    },
+    "ja": {
+     "description": "徳島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-076",
+   "name": "湯船の水",
+   "prefecture": "香川県",
+   "address": "香川県小豆郡小豆島町",
+   "lat": 34.506017,
+   "lng": 134.242228,
+   "description": "位於香川縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E8%88%B9%E3%81%AE%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-077",
+   "name": "うちぬき",
+   "prefecture": "愛媛県",
+   "address": "愛媛県西条市",
+   "lat": 33.91956,
+   "lng": 133.18117,
+   "description": "位於愛媛縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-078",
+   "name": "杖の淵",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.791944,
+   "lng": 132.811889,
+   "description": "位於愛媛縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%96%E3%83%8E%E6%B7%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jounofuchi Park",
+     "description": "A noted water source in Ehime Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的名水。"
+    },
+    "ja": {
+     "description": "愛媛県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-079",
+   "name": "観音水",
+   "prefecture": "愛媛県",
+   "address": "愛媛県西予市",
+   "lat": 33.36264,
+   "lng": 132.51086,
+   "description": "位於愛媛縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-080",
+   "name": "四万十川",
+   "prefecture": "高知県",
+   "address": "高知県西部",
+   "lat": 32.933847,
+   "lng": 132.995722,
+   "description": "位於高知縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimanto River",
+     "description": "A noted water source in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的名水。"
+    },
+    "ja": {
+     "description": "高知県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-081",
+   "name": "安徳水",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡越知町",
+   "lat": 33.536825,
+   "lng": 133.207719,
+   "description": "位於高知縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%BE%B3%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-082",
+   "name": "清水湧水",
+   "prefecture": "福岡県",
+   "address": "福岡県うきは市",
+   "lat": 33.329278,
+   "lng": 130.813389,
+   "description": "位於福岡縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E6%B9%A7%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-083",
+   "name": "不老水",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.59014,
+   "lng": 130.40172,
+   "description": "位於福岡縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-084",
+   "name": "竜門の清水",
+   "prefecture": "佐賀県",
+   "address": "佐賀県西松浦郡西有田町",
+   "lat": 33.2127,
+   "lng": 129.8583,
+   "description": "位於佐賀縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-085",
+   "name": "清水川",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城市",
+   "lat": 33.304333,
+   "lng": 130.203444,
+   "description": "位於佐賀縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiyomizu River",
+     "description": "A noted water source in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的名水。"
+    },
+    "ja": {
+     "description": "佐賀県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-086",
+   "name": "島原湧水群",
+   "prefecture": "長崎県",
+   "address": "長崎県島原市",
+   "lat": 32.78814,
+   "lng": 130.37025,
+   "description": "位於長崎縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-087",
+   "name": "轟渓流",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市",
+   "lat": 32.896947,
+   "lng": 130.143812,
+   "description": "位於長崎縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E5%B7%9D_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-088",
+   "name": "轟水源",
+   "prefecture": "熊本県",
+   "address": "熊本県宇土市",
+   "lat": 32.688,
+   "lng": 130.65978,
+   "description": "位於熊本縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-089",
+   "name": "白川水源",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇郡南阿蘇村",
+   "lat": 32.824479,
+   "lng": 131.094545,
+   "description": "位於熊本縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D_%28%E7%86%8A%E6%9C%AC%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirakawa Spring",
+     "description": "A noted water source in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的名水。"
+    },
+    "ja": {
+     "description": "熊本県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-090",
+   "name": "菊池水源",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市",
+   "lat": 33.005,
+   "lng": 130.940944,
+   "description": "位於熊本縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B8%93%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-091",
+   "name": "池山水源",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇郡産山村",
+   "lat": 32.9956,
+   "lng": 131.2167,
+   "description": "位於熊本縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-092",
+   "name": "男池湧水群",
+   "prefecture": "大分県",
+   "address": "大分県由布市",
+   "lat": 33.123806,
+   "lng": 131.294222,
+   "description": "位於大分縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E6%B1%A0%E6%B9%A7%E6%B0%B4%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oike Springs",
+     "description": "A noted water source in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的名水。"
+    },
+    "ja": {
+     "description": "大分県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-093",
+   "name": "竹田湧水群",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.9736,
+   "lng": 131.3978,
+   "description": "位於大分縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-094",
+   "name": "白山川",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市（稲積水中鍾乳洞）",
+   "lat": 32.939469,
+   "lng": 131.534787,
+   "description": "位於大分縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakusan River",
+     "description": "A noted water source in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的名水。"
+    },
+    "ja": {
+     "description": "大分県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-095",
+   "name": "出の山湧水",
+   "prefecture": "宮崎県",
+   "address": "宮崎県小林市",
+   "lat": 31.980833,
+   "lng": 130.945556,
+   "description": "位於宮崎縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E3%81%AE%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-096",
+   "name": "綾川湧水群",
+   "prefecture": "宮崎県",
+   "address": "宮崎県東諸県郡綾町",
+   "lat": 32.004463,
+   "lng": 131.240361,
+   "description": "位於宮崎縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-097",
+   "name": "屋久島宮之浦岳流水",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県熊毛郡屋久町",
+   "lat": 30.42549,
+   "lng": 130.565584,
+   "description": "位於鹿兒島縣的名水。",
+   "source_url": "https://j100s.com/meisui.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-098",
+   "name": "霧島山麓丸池湧水",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県姶良郡湧水町",
+   "lat": 31.949167,
+   "lng": 130.722222,
+   "description": "位於鹿兒島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E6%B1%A0_%28%E6%B9%A7%E6%B0%B4%E7%94%BA%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-099",
+   "name": "清水の湧水",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県川辺郡川辺町",
+   "lat": 31.417778,
+   "lng": 130.424722,
+   "description": "位於鹿兒島縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B2%A9%E5%B1%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的名水。"
+    },
+    "en": {
+     "description": "A noted water source in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある名水。"
+    }
+   }
+  },
+  {
+   "id": "meisui-100",
+   "name": "垣花樋川",
+   "prefecture": "沖縄県",
+   "address": "沖縄県南城市",
+   "lat": 26.148361,
+   "lng": 127.795639,
+   "description": "位於沖繩縣的名水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9E%A3%E8%8A%B1%E6%A8%8B%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakinohana Spring",
+     "description": "A noted water source in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的名水。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的名水。"
+    },
+    "ja": {
+     "description": "沖縄県にある名水。"
+    }
+   }
+  }
+ ]
+}

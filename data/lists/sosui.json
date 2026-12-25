@@ -1,0 +1,2914 @@
+{
+ "id": "sosui",
+ "name": "疎水百選",
+ "description": "農林水產省於2006年選定，支撐日本農業的代表性灌溉水路。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E7%96%8F%E6%B0%B4%E7%99%BE%E9%81%B8",
+  "https://j100s.com/sosui.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "農林水產省於2006年選定，支撐日本農業的代表性灌溉水路。"
+  },
+  "zh-Hans": {
+   "description": "农林水产省于2006年选定，支撑日本农业的代表性灌溉水路。"
+  },
+  "en": {
+   "name": "100 Irrigation Canals",
+   "description": "Canals that sustained Japanese farming, selected by the Ministry of Agriculture in 2006."
+  },
+  "ja": {
+   "description": "農林水産省が2006年に選定した、日本の農業を支えてきた代表的な用水。",
+   "name": "疎水百選"
+  }
+ },
+ "places": [
+  {
+   "id": "sosui-001",
+   "name": "北海幹線用水",
+   "prefecture": "北海道",
+   "address": "北海道赤平市",
+   "lat": 43.568388,
+   "lng": 142.010779,
+   "description": "位於北海道的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E5%B9%B9%E7%B7%9A%E7%94%A8%E6%B0%B4%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-002",
+   "name": "旭川聖台用水",
+   "prefecture": "北海道",
+   "address": "北海道美瑛町",
+   "lat": 43.611944,
+   "lng": 142.524167,
+   "description": "位於北海道的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E5%8F%B0%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-003",
+   "name": "篠津中央篠津運河用水",
+   "prefecture": "北海道",
+   "address": "北海道江別市",
+   "lat": 43.159322,
+   "lng": 141.50803,
+   "description": "位於北海道的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E6%B4%A5%E4%B8%AD%E5%A4%AE%E7%AF%A0%E6%B4%A5%E9%81%8B%E6%B2%B3%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-004",
+   "name": "稲生川用水",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.634044,
+   "lng": 141.256741,
+   "description": "位於青森縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%94%9F%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-005",
+   "name": "土淵堰",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.651667,
+   "lng": 140.460556,
+   "description": "位於青森縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B7%B5%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuchibuchi Seki Dam",
+     "description": "An irrigation canal in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的灌溉水路。"
+    },
+    "ja": {
+     "description": "青森県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-006",
+   "name": "岩木川右岸用水",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市",
+   "lat": 40.808725,
+   "lng": 140.450439,
+   "description": "位於青森縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-007",
+   "name": "照井堰用水",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.951358,
+   "lng": 141.020709,
+   "description": "位於岩手縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%85%A7%E4%BA%95%E5%A0%B0%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-008",
+   "name": "鹿妻穴堰",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.697757,
+   "lng": 141.134102,
+   "description": "位於岩手縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-009",
+   "name": "胆沢平野",
+   "prefecture": "岩手県",
+   "address": "岩手県奥州市",
+   "lat": 39.11711,
+   "lng": 141.06994,
+   "description": "位於岩手縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-010",
+   "name": "大堰用水路・立花頭首工",
+   "prefecture": "岩手県",
+   "address": "岩手県北上市",
+   "lat": 39.292403,
+   "lng": 141.113605,
+   "description": "位於岩手縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-011",
+   "name": "奥寺堰",
+   "prefecture": "岩手県",
+   "address": "岩手県北上市",
+   "lat": 39.292403,
+   "lng": 141.113605,
+   "description": "位於岩手縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-012",
+   "name": "愛宕堰",
+   "prefecture": "宮城県",
+   "address": "宮城県角田市",
+   "lat": 37.999142,
+   "lng": 140.78367,
+   "description": "位於宮城縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-013",
+   "name": "大堰(内川)",
+   "prefecture": "宮城県",
+   "address": "宮城県大崎市",
+   "lat": 38.684053,
+   "lng": 140.847135,
+   "description": "位於宮城縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%B7%9D_%28%E5%A4%A7%E5%B4%8E%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-014",
+   "name": "上郷温水路群",
+   "prefecture": "秋田県",
+   "address": "秋田県にかほ市",
+   "lat": 39.20306,
+   "lng": 139.90764,
+   "description": "位於秋田縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-015",
+   "name": "田沢疏水",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.643917,
+   "lng": 140.57788,
+   "description": "位於秋田縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-016",
+   "name": "寒河江川用水(二の堰・高松堰)",
+   "prefecture": "山形県",
+   "address": "山形県河北町",
+   "lat": 38.38062,
+   "lng": 140.32331,
+   "description": "位於山形縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-017",
+   "name": "北楯大堰",
+   "prefecture": "山形県",
+   "address": "山形県庄内町",
+   "lat": 38.789778,
+   "lng": 140.020417,
+   "description": "位於山形縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%A5%AF%E5%A4%A7%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitadate Ozeki.",
+     "description": "An irrigation canal in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的灌溉水路。"
+    },
+    "ja": {
+     "description": "山形県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-018",
+   "name": "金山大堰",
+   "prefecture": "山形県",
+   "address": "山形県金山町",
+   "lat": 38.886373,
+   "lng": 140.329767,
+   "description": "位於山形縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-019",
+   "name": "山形五堰",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.242763,
+   "lng": 140.3795,
+   "description": "位於山形縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E4%BA%94%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-020",
+   "name": "安積疏水",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.47007,
+   "lng": 140.29611,
+   "description": "位於福島縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%A9%8D%E7%96%8F%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asaka Canal",
+     "description": "An irrigation canal in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的灌溉水路。"
+    },
+    "ja": {
+     "description": "福島県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-021",
+   "name": "会津大川用水",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.498665,
+   "lng": 139.922182,
+   "description": "位於福島縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-022",
+   "name": "備前堀用水",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.32036,
+   "lng": 140.560627,
+   "description": "位於茨城縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%A0%80_%28%E8%8C%A8%E5%9F%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-023",
+   "name": "福岡堰",
+   "prefecture": "茨城県",
+   "address": "茨城県つくばみらい市",
+   "lat": 36.042778,
+   "lng": 140.026667,
+   "description": "位於茨城縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuoka Dam",
+     "description": "An irrigation canal in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的灌溉水路。"
+    },
+    "ja": {
+     "description": "茨城県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-024",
+   "name": "那須野ヶ原用水",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 37.03827,
+   "lng": 139.986645,
+   "description": "位於栃木縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E7%96%8F%E6%B0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-025",
+   "name": "おだきさん",
+   "prefecture": "栃木県",
+   "address": "栃木県市貝町",
+   "lat": 36.57414,
+   "lng": 140.108346,
+   "description": "位於栃木縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-026",
+   "name": "渡良瀬川沿岸",
+   "prefecture": "群馬県",
+   "address": "群馬県",
+   "lat": 36.6852,
+   "lng": 139.3535,
+   "description": "位於群馬縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%89%AF%E7%80%AC%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-027",
+   "name": "広瀬用水(広瀬川)",
+   "prefecture": "群馬県",
+   "address": "群馬県伊勢崎市",
+   "lat": 36.2525,
+   "lng": 139.26468,
+   "description": "位於群馬縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-028",
+   "name": "雄川堰",
+   "prefecture": "群馬県",
+   "address": "群馬県甘楽町",
+   "lat": 36.23075,
+   "lng": 138.913944,
+   "description": "位於群馬縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%84%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-029",
+   "name": "長野堰用水",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.357116,
+   "lng": 138.946963,
+   "description": "位於群馬縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naganozeki canal",
+     "description": "An irrigation canal in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的灌溉水路。"
+    },
+    "ja": {
+     "description": "群馬県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-030",
+   "name": "群馬用水",
+   "prefecture": "群馬県",
+   "address": "群馬県渋川市",
+   "lat": 36.53444,
+   "lng": 139.03522,
+   "description": "位於群馬縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-031",
+   "name": "見沼代用水",
+   "prefecture": "埼玉県",
+   "address": "埼玉県行田市",
+   "lat": 36.181874,
+   "lng": 139.472943,
+   "description": "位於埼玉縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E4%BB%A3%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minuma Substitute Irrigation Canal",
+     "description": "An irrigation canal in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的灌溉水路。"
+    },
+    "ja": {
+     "description": "埼玉県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-032",
+   "name": "葛西用水",
+   "prefecture": "埼玉県",
+   "address": "埼玉県",
+   "lat": 35.769278,
+   "lng": 139.845042,
+   "description": "位於埼玉縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E7%94%A8%E6%B0%B4%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasai Canal",
+     "description": "An irrigation canal in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的灌溉水路。"
+    },
+    "ja": {
+     "description": "埼玉県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-033",
+   "name": "備前渠用水",
+   "prefecture": "埼玉県",
+   "address": "埼玉県熊谷市",
+   "lat": 36.20179,
+   "lng": 139.40463,
+   "description": "位於埼玉縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E6%B8%A0%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bizenkyo Canal",
+     "description": "An irrigation canal in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的灌溉水路。"
+    },
+    "ja": {
+     "description": "埼玉県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-034",
+   "name": "印旛沼",
+   "prefecture": "千葉県",
+   "address": "千葉県佐倉市",
+   "lat": 35.747222,
+   "lng": 140.191667,
+   "description": "位於千葉縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E6%97%9B%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Inba",
+     "description": "An irrigation canal in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的灌溉水路。"
+    },
+    "ja": {
+     "description": "千葉県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-035",
+   "name": "大利根用水",
+   "prefecture": "千葉県",
+   "address": "千葉県東庄町",
+   "lat": 35.806182,
+   "lng": 140.670594,
+   "description": "位於千葉縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-036",
+   "name": "両総用水",
+   "prefecture": "千葉県",
+   "address": "千葉県香取市",
+   "lat": 35.906773,
+   "lng": 140.489353,
+   "description": "位於千葉縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E7%B7%8F%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryoso Aqueduct",
+     "description": "An irrigation canal in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的灌溉水路。"
+    },
+    "ja": {
+     "description": "千葉県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-037",
+   "name": "府中用水",
+   "prefecture": "東京都",
+   "address": "東京都調布市",
+   "lat": 35.63637,
+   "lng": 139.5542,
+   "description": "位於東京都的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fuchū Yōsui",
+     "description": "An irrigation canal in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的灌溉水路。"
+    },
+    "ja": {
+     "description": "東京都にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-038",
+   "name": "荻窪用水",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.272973,
+   "lng": 139.165551,
+   "description": "位於神奈川縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-039",
+   "name": "文命用水",
+   "prefecture": "神奈川県",
+   "address": "神奈川県開成町",
+   "lat": 35.327166,
+   "lng": 139.127223,
+   "description": "位於神奈川縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-040",
+   "name": "村山六ヶ村堰疏水",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.911329,
+   "lng": 138.419575,
+   "description": "位於山梨縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B1%B1%E5%85%AD%E3%83%B6%E6%9D%91%E5%A0%B0%E7%96%8F%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Murayama Rokkamura-segi Irrigation Canal",
+     "description": "An irrigation canal in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的灌溉水路。"
+    },
+    "ja": {
+     "description": "山梨県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-041",
+   "name": "差出堰",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.697083,
+   "lng": 138.685056,
+   "description": "位於山梨縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-042",
+   "name": "五郎兵衛用水",
+   "prefecture": "長野県",
+   "address": "長野県佐久市",
+   "lat": 36.228835,
+   "lng": 138.358437,
+   "description": "位於長野縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E9%83%8E%E5%85%B5%E8%A1%9B%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gorobē Yōsui",
+     "description": "An irrigation canal in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的灌溉水路。"
+    },
+    "ja": {
+     "description": "長野県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-043",
+   "name": "塩沢堰",
+   "prefecture": "長野県",
+   "address": "長野県立科町",
+   "lat": 36.136483,
+   "lng": 138.268283,
+   "description": "位於長野縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%B3%E7%A5%9E%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-044",
+   "name": "八ヶ郷用水",
+   "prefecture": "長野県",
+   "address": "長野県中野市",
+   "lat": 36.75889,
+   "lng": 138.39675,
+   "description": "位於長野縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E3%83%B6%E9%83%B7%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakkagō Canal",
+     "description": "An irrigation canal in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的灌溉水路。"
+    },
+    "ja": {
+     "description": "長野県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-045",
+   "name": "善光寺平用水",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.624444,
+   "lng": 138.181667,
+   "description": "位於長野縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-046",
+   "name": "拾ヶ堰",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.253986,
+   "lng": 137.950056,
+   "description": "位於長野縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%8B%BE%E3%83%B6%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-047",
+   "name": "大井川用水(大井川右岸用水)",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 35.6334,
+   "lng": 138.2196,
+   "description": "位於靜岡縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-048",
+   "name": "源兵衛川",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.1075,
+   "lng": 138.917222,
+   "description": "位於靜岡縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%83%B7%E6%B8%A9%E6%B0%B4%E6%B1%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-049",
+   "name": "深良用水",
+   "prefecture": "静岡県",
+   "address": "静岡県裾野市",
+   "lat": 35.21667,
+   "lng": 138.95,
+   "description": "位於靜岡縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E8%89%AF%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukara Irrigation Canal",
+     "description": "An irrigation canal in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的灌溉水路。"
+    },
+    "ja": {
+     "description": "静岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-050",
+   "name": "加治川用水",
+   "prefecture": "新潟県",
+   "address": "新潟県新発田市",
+   "lat": 37.814722,
+   "lng": 139.4925,
+   "description": "位於新潟縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-051",
+   "name": "亀田郷",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市江南区",
+   "lat": 37.89,
+   "lng": 139.1,
+   "description": "位於新潟縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E7%94%B0%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamedago",
+     "description": "An irrigation canal in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的灌溉水路。"
+    },
+    "ja": {
+     "description": "新潟県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-052",
+   "name": "十二貫野用水",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.85725,
+   "lng": 137.55531,
+   "description": "位於富山縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-053",
+   "name": "常西合口用水",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.603765,
+   "lng": 137.312842,
+   "description": "位於富山縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E8%A5%BF%E5%90%88%E5%8F%A3%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jōsai Gōguchi Yōsui",
+     "description": "An irrigation canal in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的灌溉水路。"
+    },
+    "ja": {
+     "description": "富山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-054",
+   "name": "鷹栖口用水(砺波平野疏水群)",
+   "prefecture": "富山県",
+   "address": "富山県砺波市",
+   "lat": 36.636508,
+   "lng": 136.972346,
+   "description": "位於富山縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-055",
+   "name": "舟倉用水",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.57986,
+   "lng": 137.20489,
+   "description": "位於富山縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-056",
+   "name": "辰巳用水",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.559167,
+   "lng": 136.666389,
+   "description": "位於石川縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BE%B0%E5%B7%B3%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tatsumi Canal",
+     "description": "An irrigation canal in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的灌溉水路。"
+    },
+    "ja": {
+     "description": "石川県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-057",
+   "name": "金沢疏水群(大野庄用水・鞍月用水・長坂用水)",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.564157,
+   "lng": 136.650872,
+   "description": "位於石川縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-058",
+   "name": "手取川疏水群(手取川七ヶ用水・宮竹用水)",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.437184,
+   "lng": 136.632419,
+   "description": "位於石川縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-059",
+   "name": "九頭竜川下流",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 35.8635,
+   "lng": 136.8224,
+   "description": "位於福井縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%A0%AD%E7%AB%9C%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-060",
+   "name": "足羽川用水",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.020263,
+   "lng": 136.296509,
+   "description": "位於福井縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%BE%BD%E5%B7%9D%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-061",
+   "name": "瀬戸川用水",
+   "prefecture": "岐阜県",
+   "address": "岐阜県飛騨市",
+   "lat": 36.237556,
+   "lng": 137.186917,
+   "description": "位於岐阜縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%B7%9D%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Setogawa Canal",
+     "description": "An irrigation canal in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的灌溉水路。"
+    },
+    "ja": {
+     "description": "岐阜県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-062",
+   "name": "席田用水",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大野町",
+   "lat": 35.493334,
+   "lng": 136.654911,
+   "description": "位於岐阜縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-063",
+   "name": "愛知用水",
+   "prefecture": "愛知県",
+   "address": "愛知県南知多町",
+   "lat": 34.7147,
+   "lng": 136.9433,
+   "description": "位於愛知縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aichi Canal",
+     "description": "An irrigation canal in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的灌溉水路。"
+    },
+    "ja": {
+     "description": "愛知県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-064",
+   "name": "豊川用水",
+   "prefecture": "愛知県",
+   "address": "愛知県新城市",
+   "lat": 34.943653,
+   "lng": 137.599956,
+   "description": "位於愛知縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-065",
+   "name": "明治用水",
+   "prefecture": "愛知県",
+   "address": "愛知県安城市",
+   "lat": 34.986556,
+   "lng": 137.099972,
+   "description": "位於愛知縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meiji Irrigation",
+     "description": "An irrigation canal in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的灌溉水路。"
+    },
+    "ja": {
+     "description": "愛知県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-066",
+   "name": "濃尾用水",
+   "prefecture": "愛知県",
+   "address": "愛知県",
+   "lat": 35.388111,
+   "lng": 136.934917,
+   "description": "位於愛知縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-067",
+   "name": "枝下(しだれ)用水",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.084399,
+   "lng": 137.163358,
+   "description": "位於愛知縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-068",
+   "name": "立梅用水",
+   "prefecture": "三重県",
+   "address": "三重県松阪市",
+   "lat": 34.6082,
+   "lng": 136.5687,
+   "description": "位於三重縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AB%9B%E7%94%B0%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-069",
+   "name": "南家城川口井水",
+   "prefecture": "三重県",
+   "address": "三重県津市",
+   "lat": 34.614791,
+   "lng": 136.318668,
+   "description": "位於三重縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%AE%B6%E5%9F%8E%E5%B7%9D%E5%8F%A3%E4%BA%95%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minamiieki-kawaguchi-yusui Irrigation System",
+     "description": "An irrigation canal in Mie Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於三重縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的灌溉水路。"
+    },
+    "ja": {
+     "description": "三重県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-070",
+   "name": "愛知川用水",
+   "prefecture": "滋賀県",
+   "address": "滋賀県東近江市",
+   "lat": 35.2157,
+   "lng": 136.11363,
+   "description": "位於滋賀縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-071",
+   "name": "野洲川流域",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲賀市",
+   "lat": 35.0067,
+   "lng": 136.398,
+   "description": "位於滋賀縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%B4%B2%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-072",
+   "name": "犬上川沿岸",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.264694,
+   "lng": 136.218573,
+   "description": "位於滋賀縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E4%B8%8A%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-073",
+   "name": "湖北用水",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.43874,
+   "lng": 136.258766,
+   "description": "位於滋賀縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-074",
+   "name": "洛西用水",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区",
+   "lat": 35.012806,
+   "lng": 135.677722,
+   "description": "位於京都府的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E6%9C%88%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-075",
+   "name": "琵琶湖疏水",
+   "prefecture": "京都府",
+   "address": "京都府",
+   "lat": 35.01125,
+   "lng": 135.85575,
+   "description": "位於京都府的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E7%96%8F%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Biwa Canal",
+     "description": "An irrigation canal in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的灌溉水路。"
+    },
+    "ja": {
+     "description": "京都府にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-076",
+   "name": "大和川分水 築留掛かり",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市城東区",
+   "lat": 34.686749,
+   "lng": 135.563965,
+   "description": "位於大阪府的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%80%AC%E5%B7%9D_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-077",
+   "name": "東播用水",
+   "prefecture": "兵庫県",
+   "address": "兵庫県三木市",
+   "lat": 34.773333,
+   "lng": 135.071667,
+   "description": "位於兵庫縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-078",
+   "name": "淡山疏水",
+   "prefecture": "兵庫県",
+   "address": "兵庫県三木市",
+   "lat": 34.790278,
+   "lng": 135.055806,
+   "description": "位於兵庫縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E5%B1%B1%E7%96%8F%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanzansosui Irrigation System",
+     "description": "An irrigation canal in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的灌溉水路。"
+    },
+    "ja": {
+     "description": "兵庫県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-079",
+   "name": "東条川用水",
+   "prefecture": "兵庫県",
+   "address": "兵庫県加東市",
+   "lat": 34.880351,
+   "lng": 134.929844,
+   "description": "位於兵庫縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%9D%A1%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-080",
+   "name": "大和平野",
+   "prefecture": "奈良県",
+   "address": "奈良県三宅町",
+   "lat": 34.5763,
+   "lng": 135.7831,
+   "description": "位於奈良縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E7%9B%86%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-081",
+   "name": "小田井用水",
+   "prefecture": "和歌山県",
+   "address": "和歌山県橋本市",
+   "lat": 34.328534,
+   "lng": 135.611025,
+   "description": "位於和歌山縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-082",
+   "name": "大井手用水",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.487536,
+   "lng": 134.214499,
+   "description": "位於鳥取縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-083",
+   "name": "天川疏水",
+   "prefecture": "島根県",
+   "address": "島根県海士町",
+   "lat": 36.096967,
+   "lng": 133.107473,
+   "description": "位於島根縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-084",
+   "name": "高瀬川",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.36944,
+   "lng": 132.757567,
+   "description": "位於島根縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-085",
+   "name": "東西用水(高梁川・笠井堰掛)",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.611378,
+   "lng": 133.75016,
+   "description": "位於岡山縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-086",
+   "name": "西川用水",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市北区",
+   "lat": 34.660806,
+   "lng": 133.922833,
+   "description": "位於岡山縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-087",
+   "name": "芦田川用水",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.491733,
+   "lng": 133.370767,
+   "description": "位於廣島縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-088",
+   "name": "寝太郎堰(寝太郎用水)",
+   "prefecture": "山口県",
+   "address": "山口県山陽小野田市",
+   "lat": 34.053278,
+   "lng": 131.159806,
+   "description": "位於山口縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-089",
+   "name": "藍場川(大溝)",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.416,
+   "lng": 131.401978,
+   "description": "位於山口縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-090",
+   "name": "那賀川用水",
+   "prefecture": "徳島県",
+   "address": "徳島県阿南市",
+   "lat": 33.9436,
+   "lng": 134.6987,
+   "description": "位於德島縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%B3%80%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-091",
+   "name": "香川用水",
+   "prefecture": "香川県",
+   "address": "香川県観音寺市",
+   "lat": 34.08333,
+   "lng": 133.71667,
+   "description": "位於香川縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagawa Waterworks",
+     "description": "An irrigation canal in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的灌溉水路。"
+    },
+    "ja": {
+     "description": "香川県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-092",
+   "name": "銅山川疏水",
+   "prefecture": "愛媛県",
+   "address": "愛媛県四国中央市",
+   "lat": 33.936667,
+   "lng": 133.571111,
+   "description": "位於愛媛縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-093",
+   "name": "道前道後用水",
+   "prefecture": "愛媛県",
+   "address": "愛媛県久万高原町",
+   "lat": 33.717778,
+   "lng": 133.0325,
+   "description": "位於愛媛縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-094",
+   "name": "山田堰井筋",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.60386,
+   "lng": 133.68625,
+   "description": "位於高知縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-095",
+   "name": "大石用水",
+   "prefecture": "福岡県",
+   "address": "福岡県うきは市",
+   "lat": 33.341479,
+   "lng": 130.772707,
+   "description": "位於福岡縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-096",
+   "name": "裂田の溝(さくたのうなで)",
+   "prefecture": "福岡県",
+   "address": "福岡県那珂川市",
+   "lat": 33.510781,
+   "lng": 130.424429,
+   "description": "位於福岡縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-097",
+   "name": "堀川用水",
+   "prefecture": "福岡県",
+   "address": "福岡県朝倉市",
+   "lat": 33.365371,
+   "lng": 130.759267,
+   "description": "位於福岡縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%B7%9D%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Horikawa Aqueduct",
+     "description": "An irrigation canal in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的灌溉水路。"
+    },
+    "ja": {
+     "description": "福岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-098",
+   "name": "柳川の堀割",
+   "prefecture": "福岡県",
+   "address": "福岡県柳川市",
+   "lat": 33.164594,
+   "lng": 130.408688,
+   "description": "位於福岡縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-099",
+   "name": "大井手堰(石井樋～多布施川)",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.260353,
+   "lng": 130.291124,
+   "description": "位於佐賀縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-100",
+   "name": "小野用水",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市",
+   "lat": 32.84797,
+   "lng": 130.058617,
+   "description": "位於長崎縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-101",
+   "name": "上井手用水",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村",
+   "lat": 32.848353,
+   "lng": 131.055208,
+   "description": "位於熊本縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-102",
+   "name": "幸野溝・百太郎溝",
+   "prefecture": "熊本県",
+   "address": "熊本県多良木町",
+   "lat": 32.281153,
+   "lng": 130.960282,
+   "description": "位於熊本縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E5%A4%AA%E9%83%8E%E6%BA%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-103",
+   "name": "南阿蘇村疏水群",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村",
+   "lat": 32.848353,
+   "lng": 131.055208,
+   "description": "位於熊本縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-104",
+   "name": "通潤用水",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町",
+   "lat": 32.681667,
+   "lng": 130.993611,
+   "description": "位於熊本縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E6%BD%A4%E7%94%A8%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsūjun Irrigation Canal",
+     "description": "An irrigation canal in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的灌溉水路。"
+    },
+    "ja": {
+     "description": "熊本県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-105",
+   "name": "緒方疏水",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市",
+   "lat": 32.963889,
+   "lng": 131.451111,
+   "description": "位於大分縣的灌溉水路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%B0%BB%E3%81%AE%E6%BB%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-106",
+   "name": "城原井路(神田頭首工)",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.958863,
+   "lng": 131.329677,
+   "description": "位於大分縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-107",
+   "name": "杉安堰",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.108636,
+   "lng": 131.404677,
+   "description": "位於宮崎縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-108",
+   "name": "清水篠井手用水",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.751119,
+   "lng": 130.75916,
+   "description": "位於鹿兒島縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-109",
+   "name": "筒羽野の疏水",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県湧水町",
+   "lat": 32.01478,
+   "lng": 130.74461,
+   "description": "位於鹿兒島縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある用水。"
+    }
+   }
+  },
+  {
+   "id": "sosui-110",
+   "name": "宮古用水",
+   "prefecture": "沖縄県",
+   "address": "沖縄県宮古島市",
+   "lat": 24.804722,
+   "lng": 125.281111,
+   "description": "位於沖繩縣的灌溉水路。",
+   "source_url": "https://j100s.com/sosui.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的灌溉水路。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的灌溉水路。"
+    },
+    "en": {
+     "description": "An irrigation canal in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある用水。"
+    }
+   }
+  }
+ ]
+}

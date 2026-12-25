@@ -1,0 +1,2696 @@
+{
+ "id": "toshi-koen",
+ "name": "日本の都市公園100選",
+ "description": "1989年從民眾推薦的653座公園中選出的100座都市公園。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%83%BD%E5%B8%82%E5%85%AC%E5%9C%92100%E9%81%B8",
+  "https://j100s.com/toshikouen.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "1989年從民眾推薦的653座公園中選出的100座都市公園。"
+  },
+  "zh-Hans": {
+   "description": "1989年从民众推荐的653座公园中选出的100座都市公园。"
+  },
+  "en": {
+   "name": "100 Urban Parks",
+   "description": "100 city parks chosen in 1989 from 653 nominated by the public."
+  },
+  "ja": {
+   "description": "1989年、一般応募のあった653公園から選ばれた100の都市公園。",
+   "name": "日本の都市公園100選"
+  }
+ },
+ "places": [
+  {
+   "id": "toshi-koen-001",
+   "name": "常磐公園",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.776778,
+   "lng": 142.359667,
+   "description": "位於北海道的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%A3%90%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokiwa Park",
+     "description": "An urban park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的都市公园。"
+    },
+    "ja": {
+     "description": "北海道にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-002",
+   "name": "北海道子供の国",
+   "prefecture": "北海道",
+   "address": "北海道砂川市",
+   "lat": 43.49483,
+   "lng": 141.90347,
+   "description": "位於北海道的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-003",
+   "name": "大通公園",
+   "prefecture": "北海道",
+   "address": "北海道札幌市中央区",
+   "lat": 43.059722,
+   "lng": 141.346389,
+   "description": "位於北海道的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odori Park",
+     "description": "An urban park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的都市公园。"
+    },
+    "ja": {
+     "description": "北海道にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-004",
+   "name": "中島公園",
+   "prefecture": "北海道",
+   "address": "北海道札幌市中央区",
+   "lat": 43.047346,
+   "lng": 141.354378,
+   "description": "位於北海道的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakajima Park",
+     "description": "An urban park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的都市公园。"
+    },
+    "ja": {
+     "description": "北海道にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-005",
+   "name": "鷹揚公園",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.608028,
+   "lng": 140.463806,
+   "description": "位於青森縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-006",
+   "name": "合浦公園",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.83,
+   "lng": 140.779167,
+   "description": "位於青森縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%88%E6%B5%A6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gappo Park",
+     "description": "An urban park in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的都市公园。"
+    },
+    "ja": {
+     "description": "青森県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-007",
+   "name": "岩手公園",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.69995,
+   "lng": 141.15011,
+   "description": "位於岩手縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-008",
+   "name": "高田松原公園",
+   "prefecture": "岩手県",
+   "address": "岩手県陸前高田市",
+   "lat": 39.00714,
+   "lng": 141.62692,
+   "description": "位於岩手縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%AB%98%E7%94%B0%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-009",
+   "name": "松島公園",
+   "prefecture": "宮城県",
+   "address": "宮城県松島町、塩竃町、七ヶ浜町、利府町、鳴瀬町",
+   "lat": 38.369278,
+   "lng": 141.058,
+   "description": "位於宮城縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6_%28%E6%9D%BE%E5%B3%B6%E7%94%BA%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-010",
+   "name": "榴岡公園",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市宮城野区",
+   "lat": 38.260611,
+   "lng": 140.896972,
+   "description": "位於宮城縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A6%B4%E5%B2%A1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsutsujigaoka Park",
+     "description": "An urban park in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的都市公园。"
+    },
+    "ja": {
+     "description": "宮城県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-011",
+   "name": "千秋公園",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.723481,
+   "lng": 140.123242,
+   "description": "位於秋田縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E7%94%B0%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-012",
+   "name": "霞城公園",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.255417,
+   "lng": 140.328056,
+   "description": "位於山形縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kajō Park",
+     "description": "An urban park in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的都市公园。"
+    },
+    "ja": {
+     "description": "山形県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-013",
+   "name": "日和山公園",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.919139,
+   "lng": 139.828,
+   "description": "位於山形縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%92%8C%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%85%92%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiyoriyama Park",
+     "description": "An urban park in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的都市公园。"
+    },
+    "ja": {
+     "description": "山形県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-014",
+   "name": "翠ヶ丘公園",
+   "prefecture": "福島県",
+   "address": "福島県須賀川市",
+   "lat": 37.291583,
+   "lng": 140.381167,
+   "description": "位於福島縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BF%A0%E3%83%B6%E4%B8%98%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-015",
+   "name": "偕楽園",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.37306,
+   "lng": 140.456214,
+   "description": "位於茨城縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kairaku-en",
+     "description": "An urban park in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的都市公园。"
+    },
+    "ja": {
+     "description": "茨城県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-016",
+   "name": "長峰公園",
+   "prefecture": "栃木県",
+   "address": "栃木県矢板市",
+   "lat": 36.80672,
+   "lng": 139.92411,
+   "description": "位於栃木縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-017",
+   "name": "栃木県井頭公園",
+   "prefecture": "栃木県",
+   "address": "栃木県真岡市",
+   "lat": 36.490333,
+   "lng": 140.000917,
+   "description": "位於栃木縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E9%A0%AD%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Igashira Park",
+     "description": "An urban park in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的都市公园。"
+    },
+    "ja": {
+     "description": "栃木県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-018",
+   "name": "華蔵寺公園",
+   "prefecture": "群馬県",
+   "address": "群馬県伊勢崎市",
+   "lat": 36.342222,
+   "lng": 139.198889,
+   "description": "位於群馬縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E8%94%B5%E5%AF%BA%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kezōji Park",
+     "description": "An urban park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的都市公园。"
+    },
+    "ja": {
+     "description": "群馬県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-019",
+   "name": "敷島公園",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.417278,
+   "lng": 139.051853,
+   "description": "位於群馬縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%95%B7%E5%B3%B6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shikishima Park",
+     "description": "An urban park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的都市公园。"
+    },
+    "ja": {
+     "description": "群馬県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-020",
+   "name": "大宮公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県大宮市",
+   "lat": 35.919,
+   "lng": 139.631,
+   "description": "位於埼玉縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōmiya Park",
+     "description": "An urban park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的都市公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-021",
+   "name": "国営武蔵丘森林公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県比企郡滑川町",
+   "lat": 36.066,
+   "lng": 139.36097,
+   "description": "位於埼玉縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-022",
+   "name": "さきたま古墳公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県行田市",
+   "lat": 36.128333,
+   "lng": 139.479444,
+   "description": "位於埼玉縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8D%E3%81%9F%E3%81%BE%E5%8F%A4%E5%A2%B3%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakitama Kofun Park",
+     "description": "An urban park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的都市公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-023",
+   "name": "川口市立グリーンセンター",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川口市",
+   "lat": 35.845833,
+   "lng": 139.726389,
+   "description": "位於埼玉縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8F%A3%E5%B8%82%E7%AB%8B%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawaguchi Green Center",
+     "description": "An urban park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的都市公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-024",
+   "name": "昭和の森",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市緑区",
+   "lat": 35.515556,
+   "lng": 140.281333,
+   "description": "位於千葉縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E6%98%AD%E5%92%8C%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōwa no Mori",
+     "description": "An urban park in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的都市公园。"
+    },
+    "ja": {
+     "description": "千葉県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-025",
+   "name": "富津公園",
+   "prefecture": "千葉県",
+   "address": "千葉県富津市",
+   "lat": 35.311944,
+   "lng": 139.799167,
+   "description": "位於千葉縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E5%AF%8C%E6%B4%A5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Futtsu Park",
+     "description": "An urban park in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的都市公园。"
+    },
+    "ja": {
+     "description": "千葉県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-026",
+   "name": "音無親水公園",
+   "prefecture": "東京都",
+   "address": "東京都北区",
+   "lat": 35.752531,
+   "lng": 139.736018,
+   "description": "位於東京都的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E7%84%A1%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otonashi Water Park",
+     "description": "An urban park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的都市公园。"
+    },
+    "ja": {
+     "description": "東京都にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-027",
+   "name": "東京都立日比谷公園",
+   "prefecture": "東京都",
+   "address": "東京都日比谷区",
+   "lat": 35.67148,
+   "lng": 139.755387,
+   "description": "位於東京都的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%AF%94%E8%B0%B7%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hibiya Park",
+     "description": "An urban park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的都市公园。"
+    },
+    "ja": {
+     "description": "東京都にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-028",
+   "name": "東京都立上野恩賜公園",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.714167,
+   "lng": 139.7725,
+   "description": "位於東京都的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueno Imperial Grant Park",
+     "description": "An urban park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的都市公园。"
+    },
+    "ja": {
+     "description": "東京都にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-029",
+   "name": "東京都立水元公園",
+   "prefecture": "東京都",
+   "address": "東京都葛飾区",
+   "lat": 35.786408,
+   "lng": 139.869253,
+   "description": "位於東京都的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mizumoto Park",
+     "description": "An urban park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的都市公园。"
+    },
+    "ja": {
+     "description": "東京都にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-030",
+   "name": "代々木公園",
+   "prefecture": "東京都",
+   "address": "東京都代々木区",
+   "lat": 35.671975,
+   "lng": 139.697685,
+   "description": "位於東京都的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoyogi Park",
+     "description": "An urban park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的都市公园。"
+    },
+    "ja": {
+     "description": "東京都にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-031",
+   "name": "国営昭和記念公園",
+   "prefecture": "東京都",
+   "address": "東京都立川市、昭島市",
+   "lat": 35.707417,
+   "lng": 139.394306,
+   "description": "位於東京都的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%98%AD%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōwa Memorial Park",
+     "description": "An urban park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的都市公园。"
+    },
+    "ja": {
+     "description": "東京都にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-032",
+   "name": "東高根森林公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県川崎市宮前区",
+   "lat": 35.604444,
+   "lng": 139.586389,
+   "description": "位於神奈川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E6%9D%B1%E9%AB%98%E6%A0%B9%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashitakane Site",
+     "description": "An urban park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的都市公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-033",
+   "name": "山下公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市中区",
+   "lat": 35.445778,
+   "lng": 139.64975,
+   "description": "位於神奈川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamashita Park",
+     "description": "An urban park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的都市公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-034",
+   "name": "港の見える丘公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市中区",
+   "lat": 35.439889,
+   "lng": 139.655,
+   "description": "位於神奈川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harbor View Park",
+     "description": "An urban park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的都市公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-035",
+   "name": "三笠公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.285194,
+   "lng": 139.673806,
+   "description": "位於神奈川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%AC%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikasa Park",
+     "description": "An urban park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的都市公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-036",
+   "name": "秦野中央運動公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県秦野市",
+   "lat": 35.37472,
+   "lng": 139.22011,
+   "description": "位於神奈川縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-037",
+   "name": "七沢森林公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県厚木市",
+   "lat": 35.44807,
+   "lng": 139.3016,
+   "description": "位於神奈川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E4%B8%83%E6%B2%A2%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-038",
+   "name": "五十公野公園",
+   "prefecture": "新潟県",
+   "address": "新潟県新発田市",
+   "lat": 37.939444,
+   "lng": 139.355278,
+   "description": "位於新潟縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8D%81%E5%85%AC%E9%87%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ijimino Park",
+     "description": "An urban park in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的都市公园。"
+    },
+    "ja": {
+     "description": "新潟県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-039",
+   "name": "白山公園",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.914722,
+   "lng": 139.039167,
+   "description": "位於新潟縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%96%B0%E6%BD%9F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakusan Park",
+     "description": "An urban park in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的都市公园。"
+    },
+    "ja": {
+     "description": "新潟県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-040",
+   "name": "悠久山公園",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.4303,
+   "lng": 138.8825,
+   "description": "位於新潟縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%82%A0%E4%B9%85%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yūkyūzan Park",
+     "description": "An urban park in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的都市公园。"
+    },
+    "ja": {
+     "description": "新潟県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-041",
+   "name": "県民公園太閤山ランド",
+   "prefecture": "富山県",
+   "address": "富山県射水郡小杉町",
+   "lat": 36.696667,
+   "lng": 137.105,
+   "description": "位於富山縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%96%A4%E5%B1%B1%E3%83%A9%E3%83%B3%E3%83%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taikouyama Land",
+     "description": "An urban park in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的都市公园。"
+    },
+    "ja": {
+     "description": "富山県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-042",
+   "name": "高岡古城公園",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.749167,
+   "lng": 137.020556,
+   "description": "位於富山縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-043",
+   "name": "兼六園",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.561944,
+   "lng": 136.6625,
+   "description": "位於石川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%BC%E5%85%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kenroku-en",
+     "description": "An urban park in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的都市公园。"
+    },
+    "ja": {
+     "description": "石川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-044",
+   "name": "越前陶芸公園",
+   "prefecture": "福井県",
+   "address": "福井県丹生郡宮崎村",
+   "lat": 35.94247,
+   "lng": 136.07372,
+   "description": "位於福井縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-045",
+   "name": "山梨県小瀬スポーツ公園",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.622778,
+   "lng": 138.586667,
+   "description": "位於山梨縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E7%9C%8C%E5%B0%8F%E7%80%AC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kose Sports Park",
+     "description": "An urban park in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的都市公园。"
+    },
+    "ja": {
+     "description": "山梨県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-046",
+   "name": "鳥居平やまびこ公園",
+   "prefecture": "長野県",
+   "address": "長野県岡谷市",
+   "lat": 36.069444,
+   "lng": 138.031389,
+   "description": "位於長野縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%B1%85%E5%B9%B3%E3%82%84%E3%81%BE%E3%81%B3%E3%81%93%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toriidaira Yamabiko Park",
+     "description": "An urban park in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的都市公园。"
+    },
+    "ja": {
+     "description": "長野県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-047",
+   "name": "中央公園",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238,
+   "lng": 137.97197,
+   "description": "位於長野縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-048",
+   "name": "国営木曽三川公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県海津郡海津町",
+   "lat": 35.146747,
+   "lng": 136.667972,
+   "description": "位於岐阜縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%9C%A8%E6%9B%BD%E4%B8%89%E5%B7%9D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiso Sansen Park",
+     "description": "An urban park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的都市公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-049",
+   "name": "城山公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.137,
+   "lng": 137.263833,
+   "description": "位於岐阜縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%AB%98%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroyama Park",
+     "description": "An urban park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的都市公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-050",
+   "name": "姫の沢公園",
+   "prefecture": "静岡県",
+   "address": "静岡県熱海市",
+   "lat": 35.117647,
+   "lng": 139.050497,
+   "description": "位於靜岡縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E3%81%AE%E6%B2%A2%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himenosawa Park",
+     "description": "An urban park in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的都市公园。"
+    },
+    "ja": {
+     "description": "静岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-051",
+   "name": "城北公園",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市",
+   "lat": 34.989361,
+   "lng": 138.378611,
+   "description": "位於靜岡縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%8C%97%E5%85%AC%E5%9C%92_%28%E9%9D%99%E5%B2%A1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Johoku Park",
+     "description": "An urban park in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的都市公园。"
+    },
+    "ja": {
+     "description": "静岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-052",
+   "name": "館山寺総合公園",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市",
+   "lat": 34.71089,
+   "lng": 137.72619,
+   "description": "位於靜岡縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-053",
+   "name": "岡崎公園",
+   "prefecture": "愛知県",
+   "address": "愛知県岡崎市",
+   "lat": 34.956539,
+   "lng": 137.159331,
+   "description": "位於愛知縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-054",
+   "name": "東山公園",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.156889,
+   "lng": 136.981225,
+   "description": "位於愛知縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashiyama Park",
+     "description": "An urban park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的都市公园。"
+    },
+    "ja": {
+     "description": "愛知県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-055",
+   "name": "大高緑地",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.063532,
+   "lng": 136.954451,
+   "description": "位於愛知縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%AB%98%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōdaka Ryokuchi",
+     "description": "An urban park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的都市公园。"
+    },
+    "ja": {
+     "description": "愛知県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-056",
+   "name": "名城公園",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.186,
+   "lng": 136.9,
+   "description": "位於愛知縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meijō Park",
+     "description": "An urban park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的都市公园。"
+    },
+    "ja": {
+     "description": "愛知県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-057",
+   "name": "落合公園",
+   "prefecture": "愛知県",
+   "address": "愛知県春日井市",
+   "lat": 35.271267,
+   "lng": 136.989633,
+   "description": "位於愛知縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%BD%E5%90%88%E5%85%AC%E5%9C%92_%28%E6%98%A5%E6%97%A5%E4%BA%95%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ochiai Park",
+     "description": "An urban park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的都市公园。"
+    },
+    "ja": {
+     "description": "愛知県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-058",
+   "name": "中部台運動公園",
+   "prefecture": "三重県",
+   "address": "三重県松阪市",
+   "lat": 34.57794,
+   "lng": 136.52758,
+   "description": "位於三重縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-059",
+   "name": "金亀公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.276422,
+   "lng": 136.251889,
+   "description": "位於滋賀縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-060",
+   "name": "湖岸緑地",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市ほか",
+   "lat": 35.017785,
+   "lng": 135.854812,
+   "description": "位於滋賀縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-061",
+   "name": "円山公園",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.003333,
+   "lng": 135.781389,
+   "description": "位於京都府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maruyama Park",
+     "description": "An urban park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的都市公园。"
+    },
+    "ja": {
+     "description": "京都府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-062",
+   "name": "宝ヶ池公園",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.058278,
+   "lng": 135.783,
+   "description": "位於京都府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E3%81%8C%E6%B1%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takaragaike Park",
+     "description": "An urban park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的都市公园。"
+    },
+    "ja": {
+     "description": "京都府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-063",
+   "name": "京都府立山城総合運動公園",
+   "prefecture": "京都府",
+   "address": "京都府宇治市",
+   "lat": 34.869722,
+   "lng": 135.803889,
+   "description": "位於京都府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%BA%9C%E7%AB%8B%E5%B1%B1%E5%9F%8E%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamashiro Park Taiyogaoka Stadium",
+     "description": "An urban park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的都市公园。"
+    },
+    "ja": {
+     "description": "京都府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-064",
+   "name": "大阪城公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.687378,
+   "lng": 135.525844,
+   "description": "位於大阪府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Castle Park",
+     "description": "An urban park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的都市公园。"
+    },
+    "ja": {
+     "description": "大阪府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-065",
+   "name": "中之島公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.693056,
+   "lng": 135.506417,
+   "description": "位於大阪府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakanoshima Park",
+     "description": "An urban park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的都市公园。"
+    },
+    "ja": {
+     "description": "大阪府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-066",
+   "name": "服部緑地",
+   "prefecture": "大阪府",
+   "address": "大阪府豊中市",
+   "lat": 34.776536,
+   "lng": 135.484964,
+   "description": "位於大阪府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hattori Ryokuchi Park",
+     "description": "An urban park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的都市公园。"
+    },
+    "ja": {
+     "description": "大阪府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-067",
+   "name": "五月山緑地",
+   "prefecture": "大阪府",
+   "address": "大阪府池田市",
+   "lat": 34.830386,
+   "lng": 135.426033,
+   "description": "位於大阪府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-068",
+   "name": "大仙公園",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市",
+   "lat": 34.558639,
+   "lng": 135.482333,
+   "description": "位於大阪府的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisen Park",
+     "description": "An urban park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的都市公园。"
+    },
+    "ja": {
+     "description": "大阪府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-069",
+   "name": "中央公園",
+   "prefecture": "大阪府",
+   "address": "大阪府岸和田市",
+   "lat": 34.46053,
+   "lng": 135.37092,
+   "description": "位於大阪府的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-070",
+   "name": "兵庫県立甲山森林公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.772389,
+   "lng": 135.334556,
+   "description": "位於兵庫縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E7%94%B2%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hyogo prefectural Kabutoyama Forest Park",
+     "description": "An urban park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的都市公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-071",
+   "name": "神戸市立須磨離宮公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.653889,
+   "lng": 135.1175,
+   "description": "位於兵庫縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E9%9B%A2%E5%AE%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suma Rikyu Park",
+     "description": "An urban park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的都市公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-072",
+   "name": "兵庫県立明石公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県明石市",
+   "lat": 34.653611,
+   "lng": 134.989167,
+   "description": "位於兵庫縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E6%98%8E%E7%9F%B3%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akashi Park",
+     "description": "An urban park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的都市公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-073",
+   "name": "奈良公園",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685556,
+   "lng": 135.843333,
+   "description": "位於奈良縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nara Park",
+     "description": "An urban park in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的都市公园。"
+    },
+    "ja": {
+     "description": "奈良県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-074",
+   "name": "平草原公園",
+   "prefecture": "和歌山県",
+   "address": "和歌山県西牟婁郡白浜町",
+   "lat": 33.67814,
+   "lng": 135.34811,
+   "description": "位於和歌山縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-075",
+   "name": "打吹公園",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.429917,
+   "lng": 133.821972,
+   "description": "位於鳥取縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%93%E5%90%B9%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsubuki Park",
+     "description": "An urban park in Tottori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鳥取縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的都市公园。"
+    },
+    "ja": {
+     "description": "鳥取県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-076",
+   "name": "県立浜山公園",
+   "prefecture": "島根県",
+   "address": "島根県出雲市ほか",
+   "lat": 35.36703,
+   "lng": 132.75467,
+   "description": "位於島根縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-077",
+   "name": "後楽園",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.667664,
+   "lng": 133.935056,
+   "description": "位於岡山縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōraku-en",
+     "description": "An urban park in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的都市公园。"
+    },
+    "ja": {
+     "description": "岡山県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-078",
+   "name": "平和記念公園",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.392728,
+   "lng": 132.452374,
+   "description": "位於廣島縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Peace Memorial Park",
+     "description": "An urban park in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的都市公园。"
+    },
+    "ja": {
+     "description": "広島県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-079",
+   "name": "中央公園",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.249055,
+   "lng": 132.56446,
+   "description": "位於廣島縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-080",
+   "name": "維新百年忌年公園",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.17803,
+   "lng": 131.47378,
+   "description": "位於山口縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-081",
+   "name": "常磐公園",
+   "prefecture": "山口県",
+   "address": "山口県宇部市",
+   "lat": 33.95158,
+   "lng": 131.24672,
+   "description": "位於山口縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-082",
+   "name": "徳島中央公園",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.075222,
+   "lng": 134.555083,
+   "description": "位於德島縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Central Park",
+     "description": "An urban park in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的都市公园。"
+    },
+    "ja": {
+     "description": "徳島県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-083",
+   "name": "栗林公園",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.329583,
+   "lng": 134.043889,
+   "description": "位於香川縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ritsurin Garden",
+     "description": "An urban park in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的都市公园。"
+    },
+    "ja": {
+     "description": "香川県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-084",
+   "name": "城山公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.84475,
+   "lng": 132.765361,
+   "description": "位於愛媛縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%9D%BE%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroyama Park",
+     "description": "An urban park in Ehime Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的都市公园。"
+    },
+    "ja": {
+     "description": "愛媛県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-085",
+   "name": "南楽園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県北宇和郡津島町",
+   "lat": 33.133306,
+   "lng": 132.504833,
+   "description": "位於愛媛縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-086",
+   "name": "春野総合運動公園",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.509667,
+   "lng": 133.501306,
+   "description": "位於高知縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E7%9C%8C%E7%AB%8B%E6%98%A5%E9%87%8E%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kochi Athletic Recreation Park",
+     "description": "An urban park in Kochi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於高知縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的都市公园。"
+    },
+    "ja": {
+     "description": "高知県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-087",
+   "name": "響灘緑地",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.918167,
+   "lng": 130.727222,
+   "description": "位於福岡縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E3%83%BB%E9%9F%BF%E7%81%98%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hibikinada Green Park",
+     "description": "An urban park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的都市公园。"
+    },
+    "ja": {
+     "description": "福岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-088",
+   "name": "天地山公園",
+   "prefecture": "福岡県",
+   "address": "福岡県豊前市",
+   "lat": 33.6115,
+   "lng": 131.13019,
+   "description": "位於福岡縣的都市公園。",
+   "source_url": "https://j100s.com/toshikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-089",
+   "name": "海の中道海浜公園",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.659222,
+   "lng": 130.353472,
+   "description": "位於福岡縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%B5%B7%E3%81%AE%E4%B8%AD%E9%81%93%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uminonakamichi Seaside Park",
+     "description": "An urban park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的都市公园。"
+    },
+    "ja": {
+     "description": "福岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-090",
+   "name": "南公園",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.575222,
+   "lng": 130.389167,
+   "description": "位於福岡縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōyasumi",
+     "description": "An urban park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的都市公园。"
+    },
+    "ja": {
+     "description": "福岡県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-091",
+   "name": "佐賀城公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.2444,
+   "lng": 130.3015,
+   "description": "位於佐賀縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saga Castle Park",
+     "description": "An urban park in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的都市公园。"
+    },
+    "ja": {
+     "description": "佐賀県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-092",
+   "name": "上山公園",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市",
+   "lat": 32.840278,
+   "lng": 130.043889,
+   "description": "位於長崎縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-093",
+   "name": "水前寺江津湖公園",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.768333,
+   "lng": 130.756667,
+   "description": "位於熊本縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%89%8D%E5%AF%BA%E6%B1%9F%E6%B4%A5%E6%B9%96%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suizenji Ezuko Park",
+     "description": "An urban park in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的都市公园。"
+    },
+    "ja": {
+     "description": "熊本県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-094",
+   "name": "うしぶか公園",
+   "prefecture": "熊本県",
+   "address": "熊本県牛深市",
+   "lat": 32.19879,
+   "lng": 130.02035,
+   "description": "位於熊本縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%97%E3%81%B6%E3%81%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ushibuka Park",
+     "description": "An urban park in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的都市公园。"
+    },
+    "ja": {
+     "description": "熊本県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-095",
+   "name": "高尾山自然公園",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.211667,
+   "lng": 131.655556,
+   "description": "位於大分縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%B1%B1%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-096",
+   "name": "宮崎県総合運動公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.82575,
+   "lng": 131.449528,
+   "description": "位於宮崎縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyazaki Prefectural Comprehensive Sports Park",
+     "description": "An urban park in Miyazaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮崎縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的都市公园。"
+    },
+    "ja": {
+     "description": "宮崎県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-097",
+   "name": "特別史跡公園西都原古墳群",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.117778,
+   "lng": 131.389444,
+   "description": "位於宮崎縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%BD%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitobaru Kofun Cluster",
+     "description": "An urban park in Miyazaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮崎縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的都市公园。"
+    },
+    "ja": {
+     "description": "宮崎県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-098",
+   "name": "吉野公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.633583,
+   "lng": 130.594778,
+   "description": "位於鹿兒島縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%90%89%E9%87%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagoshima Prefectural Yoshino Park",
+     "description": "An urban park in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的都市公园。"
+    },
+    "ja": {
+     "description": "鹿児島県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-099",
+   "name": "国営沖縄記念公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県国頭郡本部町",
+   "lat": 26.690972,
+   "lng": 127.877917,
+   "description": "位於沖繩縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%B2%96%E7%B8%84%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okinawa Commemorative National Government Park",
+     "description": "An urban park in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的都市公园。"
+    },
+    "ja": {
+     "description": "沖縄県にある都市公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-koen-100",
+   "name": "東平安名崎公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県宮古郡城辺町",
+   "lat": 24.719167,
+   "lng": 125.468611,
+   "description": "位於沖繩縣的都市公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%AE%89%E5%90%8D%E5%B2%AC",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的都市公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的都市公园。"
+    },
+    "en": {
+     "description": "An urban park in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある都市公園。"
+    }
+   }
+  }
+ ]
+}

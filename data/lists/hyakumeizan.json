@@ -1,0 +1,2727 @@
+{
+ "id": "hyakumeizan",
+ "name": "日本百名山",
+ "description": "作家深田久彌從親自登過的山中，以山格、歷史與個性選出的100座名峰，1964年成書。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%99%BE%E5%90%8D%E5%B1%B1",
+  "https://j100s.com/meizan.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "作家深田久彌從親自登過的山中，以山格、歷史與個性選出的100座名峰，1964年成書。"
+  },
+  "zh-Hans": {
+   "description": "作家深田久弥从亲自登过的山中，以山格、历史与个性选出的100座名峰，1964年成书。"
+  },
+  "en": {
+   "name": "100 Famous Japanese Mountains",
+   "description": "100 peaks chosen by the writer Kyuya Fukada from mountains he had climbed, published in 1964."
+  },
+  "ja": {
+   "description": "文筆家・深田久弥が自ら登った山から選んだ100座。1964年に刊行された随筆集による。",
+   "name": "日本百名山"
+  }
+ },
+ "places": [
+  {
+   "id": "hyakumeizan-001",
+   "name": "利尻岳",
+   "prefecture": "北海道",
+   "address": "北海道利尻富士町",
+   "lat": 45.178611,
+   "lng": 141.241944,
+   "description": "直接從日本海升起的獨立火山，標高1721公尺，整座利尻島就是它的山體。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B0%BB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Rishiri",
+     "description": "A lone 1,721 m volcano rising straight from the Sea of Japan; the whole of Rishiri Island is its body."
+    },
+    "zh-Hant": {
+     "description": "直接從日本海升起的獨立火山，標高1721公尺，整座利尻島就是它的山體。"
+    },
+    "zh-Hans": {
+     "description": "直接从日本海升起的独立火山，标高1721公尺，整座利尻岛就是它的山体。"
+    },
+    "ja": {
+     "description": "日本海からそのまま立ち上がる標高1721mの独立峰。利尻島全体がこの火山の山体にあたる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-002",
+   "name": "羅臼岳",
+   "prefecture": "北海道",
+   "address": "北海道羅臼町",
+   "lat": 44.075833,
+   "lng": 145.122222,
+   "description": "知床半島的最高峰，標高約1660公尺的火山，位於世界自然遺產知床的範圍內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%85%E8%87%BC%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Rausu",
+     "description": "The highest peak of the Shiretoko Peninsula, a volcano of about 1,660 m within the World Heritage area."
+    },
+    "zh-Hant": {
+     "description": "知床半島的最高峰，標高約1660公尺的火山，位於世界自然遺產知床的範圍內。"
+    },
+    "zh-Hans": {
+     "description": "知床半岛的最高峰，标高约1660公尺的火山，位于世界自然遗产知床的范围内。"
+    },
+    "ja": {
+     "description": "知床半島の最高峰で標高約1660mの火山。世界自然遺産「知床」の域内にある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-003",
+   "name": "斜里岳",
+   "prefecture": "北海道",
+   "address": "北海道斜里町",
+   "lat": 43.765556,
+   "lng": 144.717778,
+   "description": "聳立在知床半島根部的火山，標高1547公尺，橫跨斜里、清里與標津三町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%9C%E9%87%8C%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shari",
+     "description": "A 1,547 m volcano at the base of the Shiretoko Peninsula, shared by three towns."
+    },
+    "zh-Hant": {
+     "description": "聳立在知床半島根部的火山，標高1547公尺，橫跨斜里、清里與標津三町。"
+    },
+    "zh-Hans": {
+     "description": "耸立在知床半岛根部的火山，标高1547公尺，横跨斜里、清里与标津三町。"
+    },
+    "ja": {
+     "description": "知床半島の付け根にそびえる標高1547mの火山。斜里・清里・標津の3町にまたがる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-004",
+   "name": "阿寒岳",
+   "prefecture": "北海道",
+   "address": "北海道釧路市",
+   "lat": 43.386306,
+   "lng": 144.008806,
+   "description": "道東阿寒火山區的山，百名山以標高1499公尺的雌阿寒岳為代表，至今仍是活火山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%8C%E9%98%BF%E5%AF%92%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Meakan",
+     "description": "A mountain of the Akan volcanic area in eastern Hokkaido, represented by Mount Meakan, an active 1,499 m volcano."
+    },
+    "zh-Hant": {
+     "description": "道東阿寒火山區的山，百名山以標高1499公尺的雌阿寒岳為代表，至今仍是活火山。"
+    },
+    "zh-Hans": {
+     "description": "道东阿寒火山区的山，百名山以标高1499公尺的雌阿寒岳为代表，至今仍是活火山。"
+    },
+    "ja": {
+     "description": "道東の阿寒カルデラ周辺の山。百名山では標高1499mの活火山・雌阿寒岳が代表とされる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-005",
+   "name": "大雪山",
+   "prefecture": "北海道",
+   "address": "北海道東川町",
+   "lat": 43.663583,
+   "lng": 142.854139,
+   "description": "位於北海道中央的巨大火山群，主峰旭岳標高2291公尺，是北海道最高點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%9B%AA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisetsuzan Volcanic Group",
+     "description": "A vast volcanic massif in central Hokkaido. Its main peak, Asahidake, is the island's highest at 2,291 m."
+    },
+    "zh-Hant": {
+     "description": "位於北海道中央的巨大火山群，主峰旭岳標高2291公尺，是北海道最高點。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道中央的巨大火山群，主峰旭岳标高2291公尺，是北海道最高点。"
+    },
+    "ja": {
+     "description": "北海道の中央に広がる巨大な火山群。主峰の旭岳は標高2291mで北海道の最高峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-006",
+   "name": "トムラウシ",
+   "prefecture": "北海道",
+   "address": "北海道新得町",
+   "lat": 43.527111,
+   "lng": 142.848778,
+   "description": "大雪山系南部的深山，標高2141公尺，位於美瑛町與新得町交界，離登山口很遠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A0%E3%83%A9%E3%82%A6%E3%82%B7%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tomuraushi",
+     "description": "A remote 2,141 m peak in the southern Daisetsuzan range, on the border of Biei and Shintoku."
+    },
+    "zh-Hant": {
+     "description": "大雪山系南部的深山，標高2141公尺，位於美瑛町與新得町交界，離登山口很遠。"
+    },
+    "zh-Hans": {
+     "description": "大雪山系南部的深山，标高2141公尺，位于美瑛町与新得町交界，离登山口很远。"
+    },
+    "ja": {
+     "description": "大雪山系南部、美瑛町と新得町の境にそびえる標高2141mの奥深い山。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-007",
+   "name": "十勝岳",
+   "prefecture": "北海道",
+   "address": "北海道上富良野町",
+   "lat": 43.417833,
+   "lng": 142.686278,
+   "description": "標高2077公尺的活火山，橫跨美瑛、上富良野與新得，山腳有溫泉地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%8B%9D%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tokachi",
+     "description": "An active 2,077 m volcano shared by three towns, with hot springs at its foot."
+    },
+    "zh-Hant": {
+     "description": "標高2077公尺的活火山，橫跨美瑛、上富良野與新得，山腳有溫泉地。"
+    },
+    "zh-Hans": {
+     "description": "标高2077公尺的活火山，横跨美瑛、上富良野与新得，山脚有温泉地。"
+    },
+    "ja": {
+     "description": "美瑛・上富良野・新得の3町にまたがる標高2077mの活火山。山麓に温泉がある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-008",
+   "name": "幌尻岳",
+   "prefecture": "北海道",
+   "address": "北海道平取町",
+   "lat": 42.719444,
+   "lng": 142.682778,
+   "description": "日高山脈的主峰與最高峰，標高2052公尺，山上留有冰河侵蝕的圈谷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%8C%E5%B0%BB%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Poroshiri",
+     "description": "The main and highest peak of the Hidaka Mountains at 2,052 m, with cirques carved by glaciers."
+    },
+    "zh-Hant": {
+     "description": "日高山脈的主峰與最高峰，標高2052公尺，山上留有冰河侵蝕的圈谷。"
+    },
+    "zh-Hans": {
+     "description": "日高山脉的主峰与最高峰，标高2052公尺，山上留有冰河侵蚀的圈谷。"
+    },
+    "ja": {
+     "description": "日高山脈の主峰で最高峰、標高2052m。氷河が削ったカールが残る。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-009",
+   "name": "後方羊蹄山",
+   "prefecture": "北海道",
+   "address": "北海道京極町",
+   "lat": 42.826667,
+   "lng": 140.811389,
+   "description": "即羊蹄山，標高1898公尺的圓錐形火山，因山形優美又稱蝦夷富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8A%E8%B9%84%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yōtei",
+     "description": "Better known as Mount Yotei, a 1,898 m cone-shaped volcano also called Ezo Fuji."
+    },
+    "zh-Hant": {
+     "description": "即羊蹄山，標高1898公尺的圓錐形火山，因山形優美又稱蝦夷富士。"
+    },
+    "zh-Hans": {
+     "description": "即羊蹄山，标高1898公尺的圆锥形火山，因山形优美又称虾夷富士。"
+    },
+    "ja": {
+     "description": "羊蹄山のこと。標高1898mの円錐形の成層火山で、蝦夷富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-010",
+   "name": "岩木山",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.655889,
+   "lng": 140.303083,
+   "description": "青森縣最高峰，標高1625公尺的獨立火山，又稱津輕富士，自古是信仰之山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9C%A8%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Iwaki",
+     "description": "Aomori's highest peak, a lone 1,625 m volcano long revered and also called Tsugaru Fuji."
+    },
+    "zh-Hant": {
+     "description": "青森縣最高峰，標高1625公尺的獨立火山，又稱津輕富士，自古是信仰之山。"
+    },
+    "zh-Hans": {
+     "description": "青森县最高峰，标高1625公尺的独立火山，又称津轻富士，自古是信仰之山。"
+    },
+    "ja": {
+     "description": "標高1625mの独立峰で青森県の最高峰。津軽富士とも呼ばれ、古くから信仰を集める。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-011",
+   "name": "八甲田山",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.658833,
+   "lng": 140.87725,
+   "description": "青森市南方的火山群總稱，由18座山組成，主峰大岳標高1584公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%94%B2%E7%94%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakkōda Mountains",
+     "description": "A group of 18 volcanic peaks south of Aomori City. The main peak, Odake, stands 1,584 m high."
+    },
+    "zh-Hant": {
+     "description": "青森市南方的火山群總稱，由18座山組成，主峰大岳標高1584公尺。"
+    },
+    "zh-Hans": {
+     "description": "青森市南方的火山群总称，由18座山组成，主峰大岳标高1584公尺。"
+    },
+    "ja": {
+     "description": "青森市の南にそびえる18の山々からなる火山群の総称。主峰の大岳は標高1584m。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-012",
+   "name": "八幡平",
+   "prefecture": "岩手県・秋田県",
+   "address": "岩手県八幡平市",
+   "lat": 39.957778,
+   "lng": 140.854167,
+   "description": "橫跨岩手與秋田的平緩火山高原，標高約1613公尺，散布著沼澤與濕原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachimantai",
+     "description": "A gentle volcanic plateau of about 1,613 m on the Iwate and Akita border, dotted with ponds and bogs."
+    },
+    "zh-Hant": {
+     "description": "橫跨岩手與秋田的平緩火山高原，標高約1613公尺，散布著沼澤與濕原。"
+    },
+    "zh-Hans": {
+     "description": "横跨岩手与秋田的平缓火山高原，标高约1613公尺，散布著沼泽与湿原。"
+    },
+    "ja": {
+     "description": "岩手・秋田県境に広がるなだらかな台地状の火山。標高約1613mで、沼や湿原が点在する。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-013",
+   "name": "岩手山",
+   "prefecture": "岩手県",
+   "address": "岩手県八幡平市",
+   "lat": 39.852556,
+   "lng": 141.001028,
+   "description": "岩手縣最高峰，標高2038公尺的成層火山，又稱南部富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%89%8B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Iwate",
+     "description": "Iwate's highest peak, a 2,038 m stratovolcano also known as Nanbu Fuji."
+    },
+    "zh-Hant": {
+     "description": "岩手縣最高峰，標高2038公尺的成層火山，又稱南部富士。"
+    },
+    "zh-Hans": {
+     "description": "岩手县最高峰，标高2038公尺的成层火山，又称南部富士。"
+    },
+    "ja": {
+     "description": "岩手県の最高峰で標高2038mの成層火山。南部富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-014",
+   "name": "早池峰",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.558611,
+   "lng": 141.488611,
+   "description": "北上山地最高峰，標高1917公尺，以早池峰薄雪草等特有高山植物聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E6%B1%A0%E5%B3%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hayachine",
+     "description": "The highest of the Kitakami Mountains at 1,917 m, known for alpine plants found only here."
+    },
+    "zh-Hant": {
+     "description": "北上山地最高峰，標高1917公尺，以早池峰薄雪草等特有高山植物聞名。"
+    },
+    "zh-Hans": {
+     "description": "北上山地最高峰，标高1917公尺，以早池峰薄雪草等特有高山植物闻名。"
+    },
+    "ja": {
+     "description": "標高1917mの北上山地最高峰。ハヤチネウスユキソウなど固有の高山植物で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-015",
+   "name": "鳥海山",
+   "prefecture": "秋田県・山形県",
+   "address": "山形県遊佐町",
+   "lat": 39.099361,
+   "lng": 140.048889,
+   "description": "橫跨山形與秋田的活火山，標高2236公尺，山腳直抵日本海，又稱出羽富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%B7%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Chōkai",
+     "description": "An active 2,236 m volcano on the Yamagata and Akita border whose slopes reach the Sea of Japan."
+    },
+    "zh-Hant": {
+     "description": "橫跨山形與秋田的活火山，標高2236公尺，山腳直抵日本海，又稱出羽富士。"
+    },
+    "zh-Hans": {
+     "description": "横跨山形与秋田的活火山，标高2236公尺，山脚直抵日本海，又称出羽富士。"
+    },
+    "ja": {
+     "description": "山形・秋田県境にある標高2236mの活火山。裾野は日本海に達し、出羽富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-016",
+   "name": "月山",
+   "prefecture": "山形県",
+   "address": "山形県庄内町",
+   "lat": 38.548889,
+   "lng": 140.026944,
+   "description": "標高1984公尺的平緩火山，出羽三山之一，是修驗道的聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Gassan",
+     "description": "A broad 1,984 m volcano, one of the three sacred mountains of Dewa and a centre of mountain worship."
+    },
+    "zh-Hant": {
+     "description": "標高1984公尺的平緩火山，出羽三山之一，是修驗道的聖地。"
+    },
+    "zh-Hans": {
+     "description": "标高1984公尺的平缓火山，出羽三山之一，是修验道的圣地。"
+    },
+    "ja": {
+     "description": "標高1984mのなだらかな火山。出羽三山の一つで、修験道の聖地。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-017",
+   "name": "朝日岳",
+   "prefecture": "山形県・新潟県",
+   "address": "山形県朝日町",
+   "lat": 38.2605,
+   "lng": 139.922333,
+   "description": "朝日山地的主峰，大朝日岳標高1870公尺，山頂位於山形縣內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E5%B2%B3_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%E3%83%BB%E6%96%B0%E6%BD%9F%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asahi",
+     "description": "The main peak of the Asahi Mountains. Oasahidake reaches 1,870 m, with its summit in Yamagata."
+    },
+    "zh-Hant": {
+     "description": "朝日山地的主峰，大朝日岳標高1870公尺，山頂位於山形縣內。"
+    },
+    "zh-Hans": {
+     "description": "朝日山地的主峰，大朝日岳标高1870公尺，山顶位于山形县内。"
+    },
+    "ja": {
+     "description": "朝日山地の主峰。大朝日岳は標高1870mで、山頂は山形県側にある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-018",
+   "name": "蔵王山",
+   "prefecture": "宮城県・山形県",
+   "address": "山形県上山市",
+   "lat": 38.141,
+   "lng": 140.443,
+   "description": "宮城與山形縣境的火山群，最高點熊野岳標高1841公尺，以火口湖御釜與樹冰聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E9%80%A3%E5%B3%B0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "宮城與山形縣境的火山群，最高點熊野岳標高1841公尺，以火口湖御釜與樹冰聞名。"
+    },
+    "zh-Hans": {
+     "description": "宫城与山形县境的火山群，最高点熊野岳标高1841公尺，以火口湖御釜与树冰闻名。"
+    },
+    "en": {
+     "description": "A volcanic range topped by 1,841 m Kumanodake, famous for the Okama crater lake and winter ice trees.",
+     "name": "Mount Zao"
+    },
+    "ja": {
+     "description": "宮城・山形県境に連なる火山群。最高点は標高1841mの熊野岳で、火口湖の御釜や樹氷で有名。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-019",
+   "name": "飯豊山",
+   "prefecture": "山形県・福島県・新潟県",
+   "address": "福島県喜多方市",
+   "lat": 37.854722,
+   "lng": 139.707222,
+   "description": "橫跨三縣的飯豐山地主峰，標高2105公尺；山地最高點為2128公尺的大日岳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E8%B1%8A%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Iide",
+     "description": "The main peak of the Iide Mountains at 2,105 m. The range's highest point is Dainichidake, 2,128 m."
+    },
+    "zh-Hant": {
+     "description": "橫跨三縣的飯豐山地主峰，標高2105公尺；山地最高點為2128公尺的大日岳。"
+    },
+    "zh-Hans": {
+     "description": "横跨三县的饭丰山地主峰，标高2105公尺；山地最高点为2128公尺的大日岳。"
+    },
+    "ja": {
+     "description": "3県にまたがる飯豊山地の主峰で標高2105m。山地の最高点は2128mの大日岳。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-020",
+   "name": "吾妻山",
+   "prefecture": "山形県・福島県",
+   "address": "福島県北塩原村",
+   "lat": 37.738056,
+   "lng": 140.140556,
+   "description": "福島與山形縣境的火山群，最高峰西吾妻山標高2035公尺，屬磐梯朝日國立公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%BE%E5%A6%BB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Azuma",
+     "description": "A volcanic group on the Fukushima and Yamagata border. Its highest peak, Nishi-Azuma, is 2,035 m."
+    },
+    "zh-Hant": {
+     "description": "福島與山形縣境的火山群，最高峰西吾妻山標高2035公尺，屬磐梯朝日國立公園。"
+    },
+    "zh-Hans": {
+     "description": "福岛与山形县境的火山群，最高峰西吾妻山标高2035公尺，属磐梯朝日国立公园。"
+    },
+    "ja": {
+     "description": "福島・山形県境に広がる火山群。最高峰の西吾妻山は標高2035m。磐梯朝日国立公園に属する。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-021",
+   "name": "安達太良山",
+   "prefecture": "福島県",
+   "address": "福島県二本松市",
+   "lat": 37.6333,
+   "lng": 140.2833,
+   "description": "福島縣中部的活火山，位於磐梯朝日國立公園南端，因高村光太郎的《智惠子抄》而廣為人知。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E9%81%94%E5%A4%AA%E8%89%AF%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Adatara",
+     "description": "An active volcano in central Fukushima, known from Kotaro Takamura's Chieko poems."
+    },
+    "zh-Hant": {
+     "description": "福島縣中部的活火山，位於磐梯朝日國立公園南端，因高村光太郎的《智惠子抄》而廣為人知。"
+    },
+    "zh-Hans": {
+     "description": "福岛县中部的活火山，位于磐梯朝日国立公园南端，因高村光太郎的《智惠子抄》而广为人知。"
+    },
+    "ja": {
+     "description": "福島県中部の活火山。磐梯朝日国立公園の南端にあり、高村光太郎の『智恵子抄』でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-022",
+   "name": "磐梯山",
+   "prefecture": "福島県",
+   "address": "福島県猪苗代町",
+   "lat": 37.601111,
+   "lng": 140.072222,
+   "description": "標高1816公尺的活火山，1888年大噴發改變了山形，並造就北側的湖沼群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Bandai",
+     "description": "An active 1,816 m volcano. Its 1888 eruption reshaped the peak and created the lakes to its north."
+    },
+    "zh-Hant": {
+     "description": "標高1816公尺的活火山，1888年大噴發改變了山形，並造就北側的湖沼群。"
+    },
+    "zh-Hans": {
+     "description": "标高1816公尺的活火山，1888年大喷发改变了山形，并造就北侧的湖沼群。"
+    },
+    "ja": {
+     "description": "標高1816mの活火山。1888年の噴火で山容が変わり、北麓に多くの湖沼が生まれた。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-023",
+   "name": "会津駒ヶ岳",
+   "prefecture": "福島県",
+   "address": "福島県檜枝岐村",
+   "lat": 37.047611,
+   "lng": 139.353778,
+   "description": "檜枝岐村的山，標高2133公尺，屬尾瀨國立公園，山頂一帶有濕原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E9%A7%92%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Aizu-Komagatake",
+     "description": "A 2,133 m mountain in Hinoemata, part of Oze National Park, with bogs near the top."
+    },
+    "zh-Hant": {
+     "description": "檜枝岐村的山，標高2133公尺，屬尾瀨國立公園，山頂一帶有濕原。"
+    },
+    "zh-Hans": {
+     "description": "桧枝岐村的山，标高2133公尺，属尾濑国立公园，山顶一带有湿原。"
+    },
+    "ja": {
+     "description": "檜枝岐村にある標高2133mの山。尾瀬国立公園に属し、山頂付近に湿原が広がる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-024",
+   "name": "那須岳",
+   "prefecture": "福島県・栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 37.15,
+   "lng": 139.95,
+   "description": "那須連山的總稱，主峰茶臼岳是仍在噴氣的活火山，最高點三本槍岳標高1917公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nasu",
+     "description": "The Nasu range. Its main peak, Chausudake, still vents steam; the highest point is 1,917 m."
+    },
+    "zh-Hant": {
+     "description": "那須連山的總稱，主峰茶臼岳是仍在噴氣的活火山，最高點三本槍岳標高1917公尺。"
+    },
+    "zh-Hans": {
+     "description": "那须连山的总称，主峰茶臼岳是仍在喷气的活火山，最高点三本枪岳标高1917公尺。"
+    },
+    "ja": {
+     "description": "那須連山の総称。主峰の茶臼岳は噴気を上げる活火山で、最高点は標高1917mの三本槍岳。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-025",
+   "name": "魚沼駒ヶ岳",
+   "prefecture": "新潟県",
+   "address": "新潟県南魚沼市",
+   "lat": 37.123611,
+   "lng": 139.075278,
+   "description": "又名越後駒岳，標高2003公尺，與八海山、中之岳並稱越後三山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%BE%8C%E9%A7%92%E3%83%B6%E5%B2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "又名越後駒岳，標高2003公尺，與八海山、中之岳並稱越後三山。"
+    },
+    "zh-Hans": {
+     "description": "又名越后驹岳，标高2003公尺，与八海山、中之岳并称越后三山。"
+    },
+    "en": {
+     "description": "Also called Echigo-Komagatake, a 2,003 m peak and one of the three mountains of Echigo.",
+     "name": "Mount Echigo-Komagatake"
+    },
+    "ja": {
+     "description": "越後駒ヶ岳とも呼ばれる標高2003mの山。八海山・中ノ岳とともに越後三山に数えられる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-026",
+   "name": "平ヶ岳",
+   "prefecture": "群馬県・新潟県",
+   "address": "群馬県みなかみ町",
+   "lat": 37.0019,
+   "lng": 139.1708,
+   "description": "新潟與群馬縣境的深山，標高2141公尺，平坦的山頂上有濕原與池塘。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E3%83%B6%E5%B2%B3_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%E3%83%BB%E6%96%B0%E6%BD%9F%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hiragatake",
+     "description": "A remote 2,141 m mountain on the Niigata and Gunma border with bogs and ponds on its flat top."
+    },
+    "zh-Hant": {
+     "description": "新潟與群馬縣境的深山，標高2141公尺，平坦的山頂上有濕原與池塘。"
+    },
+    "zh-Hans": {
+     "description": "新潟与群马县境的深山，标高2141公尺，平坦的山顶上有湿原与池塘。"
+    },
+    "ja": {
+     "description": "新潟・群馬県境の奥深くにある標高2141mの山。平らな山頂に湿原と池塘が広がる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-027",
+   "name": "巻機山",
+   "prefecture": "群馬県・新潟県",
+   "address": "新潟県南魚沼市",
+   "lat": 36.978611,
+   "lng": 138.964167,
+   "description": "三國山脈中標高1967公尺的山，曾受織布業者信仰，山頂一帶是和緩的草原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%BB%E6%A9%9F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Makihata",
+     "description": "A 1,967 m peak in the Mikuni range, once revered by weavers, with gentle grassland at the top."
+    },
+    "zh-Hant": {
+     "description": "三國山脈中標高1967公尺的山，曾受織布業者信仰，山頂一帶是和緩的草原。"
+    },
+    "zh-Hans": {
+     "description": "三国山脉中标高1967公尺的山，曾受织布业者信仰，山顶一带是和缓的草原。"
+    },
+    "ja": {
+     "description": "三国山脈にある標高1967mの山。機織りの守り神として信仰され、山頂部はなだらかな草原。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-028",
+   "name": "燧岳",
+   "prefecture": "福島県",
+   "address": "福島県檜枝岐村",
+   "lat": 36.955,
+   "lng": 139.285278,
+   "description": "標高2356公尺的火山，東北地方最高峰，山腳就是尾瀨沼與尾瀨之原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%87%A7%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hiuchigatake",
+     "description": "A 2,356 m volcano, the highest in the Tohoku region, overlooking the Oze marshlands."
+    },
+    "zh-Hant": {
+     "description": "標高2356公尺的火山，東北地方最高峰，山腳就是尾瀨沼與尾瀨之原。"
+    },
+    "zh-Hans": {
+     "description": "标高2356公尺的火山，东北地方最高峰，山脚就是尾濑沼与尾濑之原。"
+    },
+    "ja": {
+     "description": "標高2356mの火山で東北地方の最高峰。麓に尾瀬沼と尾瀬ヶ原が広がる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-029",
+   "name": "至仏山",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.903472,
+   "lng": 139.17325,
+   "description": "位於尾瀨之原西側，標高2228公尺，蛇紋岩山體孕育出特殊的高山植物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%87%B3%E4%BB%8F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shibutsu",
+     "description": "A 2,228 m peak west of the Oze marshland whose serpentine rock supports unusual alpine plants."
+    },
+    "zh-Hant": {
+     "description": "位於尾瀨之原西側，標高2228公尺，蛇紋岩山體孕育出特殊的高山植物。"
+    },
+    "zh-Hans": {
+     "description": "位于尾濑之原西侧，标高2228公尺，蛇纹岩山体孕育出特殊的高山植物。"
+    },
+    "ja": {
+     "description": "尾瀬ヶ原の西にある標高2228mの山。蛇紋岩の地質で、独特の高山植物が育つ。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-030",
+   "name": "谷川岳",
+   "prefecture": "群馬県・新潟県",
+   "address": "新潟県湯沢町",
+   "lat": 36.8372,
+   "lng": 138.9297,
+   "description": "群馬與新潟縣境的雙峰山，最高點1977公尺，以一之倉澤等險峻岩壁聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E5%B7%9D%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tanigawa",
+     "description": "A twin-peaked mountain of 1,977 m, known for sheer rock walls such as Ichinokurasawa."
+    },
+    "zh-Hant": {
+     "description": "群馬與新潟縣境的雙峰山，最高點1977公尺，以一之倉澤等險峻岩壁聞名。"
+    },
+    "zh-Hans": {
+     "description": "群马与新潟县境的双峰山，最高点1977公尺，以一之仓泽等险峻岩壁闻名。"
+    },
+    "ja": {
+     "description": "群馬・新潟県境の双耳峰で最高点は1977m。一ノ倉沢などの険しい岩壁で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-031",
+   "name": "雨飾山",
+   "prefecture": "新潟県・長野県",
+   "address": "長野県小谷村",
+   "lat": 36.901944,
+   "lng": 137.9625,
+   "description": "長野與新潟縣境的山，標高1963公尺，屬妙高戶隱連山國立公園，山腳有溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%A8%E9%A3%BE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Amakazari",
+     "description": "A 1,963 m peak on the Nagano and Niigata border, with hot springs at its foot."
+    },
+    "zh-Hant": {
+     "description": "長野與新潟縣境的山，標高1963公尺，屬妙高戶隱連山國立公園，山腳有溫泉。"
+    },
+    "zh-Hans": {
+     "description": "长野与新潟县境的山，标高1963公尺，属妙高户隐连山国立公园，山脚有温泉。"
+    },
+    "ja": {
+     "description": "長野・新潟県境にある標高1963mの山。妙高戸隠連山国立公園に属し、山麓に温泉がある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-032",
+   "name": "苗場山",
+   "prefecture": "新潟県・長野県",
+   "address": "新潟県津南町",
+   "lat": 36.845833,
+   "lng": 138.690278,
+   "description": "標高2145公尺的火山，山頂是廣大的高層濕原，因池塘狀似秧田而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%97%E5%A0%B4%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Naeba",
+     "description": "A 2,145 m volcano with a wide summit marsh whose ponds look like rice seedling beds."
+    },
+    "zh-Hant": {
+     "description": "標高2145公尺的火山，山頂是廣大的高層濕原，因池塘狀似秧田而得名。"
+    },
+    "zh-Hans": {
+     "description": "标高2145公尺的火山，山顶是广大的高层湿原，因池塘状似秧田而得名。"
+    },
+    "ja": {
+     "description": "標高2145mの火山。山頂に広大な湿原があり、池塘が苗代のように見える。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-033",
+   "name": "妙高山",
+   "prefecture": "新潟県",
+   "address": "新潟県妙高市",
+   "lat": 36.891278,
+   "lng": 138.113417,
+   "description": "標高2454公尺的成層火山，又稱越後富士，也是北信五岳之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E9%AB%98%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Myōkō",
+     "description": "A 2,454 m stratovolcano nicknamed Echigo Fuji and one of the five peaks of northern Shinshu."
+    },
+    "zh-Hant": {
+     "description": "標高2454公尺的成層火山，又稱越後富士，也是北信五岳之一。"
+    },
+    "zh-Hans": {
+     "description": "标高2454公尺的成层火山，又称越后富士，也是北信五岳之一。"
+    },
+    "ja": {
+     "description": "標高2454mの成層火山。越後富士とも呼ばれ、北信五岳の一つ。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-034",
+   "name": "火打山",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 36.922778,
+   "lng": 138.068056,
+   "description": "頸城山塊的最高峰，標高2462公尺，山形和緩，是雷鳥的棲息地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E6%89%93%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hiuchi",
+     "description": "The highest of the Kubiki Mountains at 2,462 m, a gentle peak where rock ptarmigan live."
+    },
+    "zh-Hant": {
+     "description": "頸城山塊的最高峰，標高2462公尺，山形和緩，是雷鳥的棲息地。"
+    },
+    "zh-Hans": {
+     "description": "颈城山块的最高峰，标高2462公尺，山形和缓，是雷鸟的栖息地。"
+    },
+    "ja": {
+     "description": "標高2462mの頸城山塊最高峰。穏やかな山容で、ライチョウの生息地でもある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-035",
+   "name": "高妻山",
+   "prefecture": "新潟県・長野県",
+   "address": "長野県長野市",
+   "lat": 36.8,
+   "lng": 138.051944,
+   "description": "戶隱連峰的最高峰，標高2353公尺，位於長野市與妙高市交界。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%A6%BB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Takatsuma",
+     "description": "The highest of the Togakushi range at 2,353 m, on the border of Nagano and Myoko cities."
+    },
+    "zh-Hant": {
+     "description": "戶隱連峰的最高峰，標高2353公尺，位於長野市與妙高市交界。"
+    },
+    "zh-Hans": {
+     "description": "户隐连峰的最高峰，标高2353公尺，位于长野市与妙高市交界。"
+    },
+    "ja": {
+     "description": "標高2353mの戸隠連峰最高峰。長野市と妙高市の境にある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-036",
+   "name": "男体山",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.7619,
+   "lng": 139.4939,
+   "description": "聳立在中禪寺湖畔的圓錐形火山，標高2486公尺，自古是日光山岳信仰的中心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E4%BD%93%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nantai",
+     "description": "A 2,486 m cone beside Lake Chuzenji, long the centre of mountain worship at Nikko."
+    },
+    "zh-Hant": {
+     "description": "聳立在中禪寺湖畔的圓錐形火山，標高2486公尺，自古是日光山岳信仰的中心。"
+    },
+    "zh-Hans": {
+     "description": "耸立在中禅寺湖畔的圆锥形火山，标高2486公尺，自古是日光山岳信仰的中心。"
+    },
+    "ja": {
+     "description": "中禅寺湖畔にそびえる標高2486mの円錐形の火山。日光の山岳信仰の中心となってきた。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-037",
+   "name": "奥白根山",
+   "prefecture": "栃木県・群馬県",
+   "address": "群馬県片品村",
+   "lat": 36.7983,
+   "lng": 139.3742,
+   "description": "即日光白根山，標高2578公尺，是關東以北的最高峰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E7%99%BD%E6%A0%B9%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "即日光白根山，標高2578公尺，是關東以北的最高峰。"
+    },
+    "zh-Hans": {
+     "description": "即日光白根山，标高2578公尺，是关东以北的最高峰。"
+    },
+    "en": {
+     "description": "Also called Nikko-Shirane, 2,578 m high, the tallest mountain in and north of the Kanto region.",
+     "name": "Mount Nikko-Shirane"
+    },
+    "ja": {
+     "description": "日光白根山のこと。標高2578mで、関東以北の最高峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-038",
+   "name": "皇海山",
+   "prefecture": "栃木県・群馬県",
+   "address": "群馬県沼田市",
+   "lat": 36.69,
+   "lng": 139.336944,
+   "description": "足尾山地的代表山峰，標高2144公尺，位於日光市與沼田市交界。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9A%87%E6%B5%B7%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sukai",
+     "description": "A 2,144 m peak of the Ashio Mountains on the border of Nikko and Numata cities."
+    },
+    "zh-Hant": {
+     "description": "足尾山地的代表山峰，標高2144公尺，位於日光市與沼田市交界。"
+    },
+    "zh-Hans": {
+     "description": "足尾山地的代表山峰，标高2144公尺，位于日光市与沼田市交界。"
+    },
+    "ja": {
+     "description": "足尾山地を代表する標高2144mの山。日光市と沼田市の境にある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-039",
+   "name": "武尊山",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.805278,
+   "lng": 139.1325,
+   "description": "群馬縣北部的古老火山，標高2158公尺，山名據說來自日本武尊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%B0%8A%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hotaka",
+     "description": "An old 2,158 m volcano in northern Gunma, said to be named after the hero Yamato Takeru."
+    },
+    "zh-Hant": {
+     "description": "群馬縣北部的古老火山，標高2158公尺，山名據說來自日本武尊。"
+    },
+    "zh-Hans": {
+     "description": "群马县北部的古老火山，标高2158公尺，山名据说来自日本武尊。"
+    },
+    "ja": {
+     "description": "群馬県北部にある標高2158mの古い火山。山名は日本武尊に由来するとされる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-040",
+   "name": "赤城山",
+   "prefecture": "群馬県",
+   "address": "群馬県桐生市",
+   "lat": 36.5608,
+   "lng": 139.1936,
+   "description": "擁有破火山口湖的火山，最高峰黑檜山標高1828公尺，上毛三山之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%9F%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Akagi",
+     "description": "A volcano with a caldera lake. Its highest peak, Kurobi, is 1,828 m; one of Gunma's three famous mountains."
+    },
+    "zh-Hant": {
+     "description": "擁有破火山口湖的火山，最高峰黑檜山標高1828公尺，上毛三山之一。"
+    },
+    "zh-Hans": {
+     "description": "拥有破火山口湖的火山，最高峰黑桧山标高1828公尺，上毛三山之一。"
+    },
+    "ja": {
+     "description": "カルデラ湖をもつ火山。最高峰の黒檜山は標高1828mで、上毛三山の一つ。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-041",
+   "name": "草津白根山",
+   "prefecture": "群馬県",
+   "address": "群馬県草津町",
+   "lat": 36.6453,
+   "lng": 138.5283,
+   "description": "草津溫泉旁的活火山，標高2171公尺，以乳藍色的火口湖湯釜聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E7%99%BD%E6%A0%B9%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kusatsu-Shirane",
+     "description": "An active 2,171 m volcano near Kusatsu Onsen, known for the milky blue Yugama crater lake."
+    },
+    "zh-Hant": {
+     "description": "草津溫泉旁的活火山，標高2171公尺，以乳藍色的火口湖湯釜聞名。"
+    },
+    "zh-Hans": {
+     "description": "草津温泉旁的活火山，标高2171公尺，以乳蓝色的火口湖汤釜闻名。"
+    },
+    "ja": {
+     "description": "草津温泉の近くにある標高2171mの活火山。乳青色の火口湖・湯釜で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-042",
+   "name": "四阿山",
+   "prefecture": "群馬県・長野県",
+   "address": "群馬県嬬恋村",
+   "lat": 36.541667,
+   "lng": 138.413056,
+   "description": "長野與群馬縣境的火山，標高2354公尺，西側山腳是菅平高原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E9%98%BF%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Azumaya",
+     "description": "A 2,354 m volcano on the Nagano and Gunma border, with the Sugadaira Highlands to its west."
+    },
+    "zh-Hant": {
+     "description": "長野與群馬縣境的火山，標高2354公尺，西側山腳是菅平高原。"
+    },
+    "zh-Hans": {
+     "description": "长野与群马县境的火山，标高2354公尺，西侧山脚是菅平高原。"
+    },
+    "ja": {
+     "description": "長野・群馬県境にある標高2354mの火山。西麓に菅平高原が広がる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-043",
+   "name": "浅間山",
+   "prefecture": "群馬県・長野県",
+   "address": "群馬県嬬恋村",
+   "lat": 36.406389,
+   "lng": 138.523056,
+   "description": "標高2568公尺的活火山，日本噴發最頻繁的火山之一，1783年的大噴發災情慘重。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%96%93%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Asama",
+     "description": "One of Japan's most active volcanoes at 2,568 m. Its 1783 eruption caused great damage."
+    },
+    "zh-Hant": {
+     "description": "標高2568公尺的活火山，日本噴發最頻繁的火山之一，1783年的大噴發災情慘重。"
+    },
+    "zh-Hans": {
+     "description": "标高2568公尺的活火山，日本喷发最频繁的火山之一，1783年的大喷发灾情惨重。"
+    },
+    "ja": {
+     "description": "標高2568mの活火山。噴火を繰り返し、1783年の天明噴火では大きな被害が出た。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-044",
+   "name": "筑波山",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.225333,
+   "lng": 140.106861,
+   "description": "由男體山與女體山組成的雙峰，標高877公尺，是百名山中最低的一座。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tsukuba",
+     "description": "A twin-peaked mountain of 877 m, the lowest of the 100 Famous Mountains."
+    },
+    "zh-Hant": {
+     "description": "由男體山與女體山組成的雙峰，標高877公尺，是百名山中最低的一座。"
+    },
+    "zh-Hans": {
+     "description": "由男体山与女体山组成的双峰，标高877公尺，是百名山中最低的一座。"
+    },
+    "ja": {
+     "description": "男体山と女体山からなる双耳峰。標高877mは百名山で最も低い。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-045",
+   "name": "白馬岳",
+   "prefecture": "富山県・長野県",
+   "address": "長野県白馬村",
+   "lat": 36.758472,
+   "lng": 137.758556,
+   "description": "後立山連峰的代表山峰，標高2932公尺，以大雪溪與高山植物花田聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%A6%AC%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shirouma",
+     "description": "A 2,932 m peak known for its great snow valley and fields of alpine flowers."
+    },
+    "zh-Hant": {
+     "description": "後立山連峰的代表山峰，標高2932公尺，以大雪溪與高山植物花田聞名。"
+    },
+    "zh-Hans": {
+     "description": "后立山连峰的代表山峰，标高2932公尺，以大雪溪与高山植物花田闻名。"
+    },
+    "ja": {
+     "description": "後立山連峰を代表する標高2932mの山。大雪渓と高山植物のお花畑で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-046",
+   "name": "五竜岳",
+   "prefecture": "富山県・長野県",
+   "address": "富山県黒部市",
+   "lat": 36.658333,
+   "lng": 137.752778,
+   "description": "後立山連峰中標高2814公尺的岩峰，橫跨黑部市與大町市，山勢雄壯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%AB%9C%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Goryu",
+     "description": "A rugged 2,814 m peak of the Ushiro-Tateyama range, between Kurobe and Omachi."
+    },
+    "zh-Hant": {
+     "description": "後立山連峰中標高2814公尺的岩峰，橫跨黑部市與大町市，山勢雄壯。"
+    },
+    "zh-Hans": {
+     "description": "后立山连峰中标高2814公尺的岩峰，横跨黑部市与大町市，山势雄壮。"
+    },
+    "ja": {
+     "description": "後立山連峰にある標高2814mの山。黒部市と大町市にまたがり、岩の目立つ力強い山容をもつ。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-047",
+   "name": "鹿島槍岳",
+   "prefecture": "富山県・長野県",
+   "address": "長野県大町市",
+   "lat": 36.624444,
+   "lng": 137.746944,
+   "description": "由南峰與北峰組成的雙峰，標高2889公尺，後立山連峰的名峰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E6%A7%8D%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kashimayari",
+     "description": "A graceful 2,889 m mountain with twin north and south peaks in the Ushiro-Tateyama range."
+    },
+    "zh-Hant": {
+     "description": "由南峰與北峰組成的雙峰，標高2889公尺，後立山連峰的名峰。"
+    },
+    "zh-Hans": {
+     "description": "由南峰与北峰组成的双峰，标高2889公尺，后立山连峰的名峰。"
+    },
+    "ja": {
+     "description": "南峰と北峰からなる標高2889mの双耳峰。後立山連峰の名峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-048",
+   "name": "剱岳",
+   "prefecture": "富山県",
+   "address": "富山県上市町",
+   "lat": 36.623333,
+   "lng": 137.616944,
+   "description": "標高2999公尺的岩石山，被視為日本一般登山路線中最險峻的山之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%89%B1%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tsurugi",
+     "description": "A 2,999 m fortress of rock, regarded as one of Japan's hardest peaks with a regular hiking route."
+    },
+    "zh-Hant": {
+     "description": "標高2999公尺的岩石山，被視為日本一般登山路線中最險峻的山之一。"
+    },
+    "zh-Hans": {
+     "description": "标高2999公尺的岩石山，被视为日本一般登山路线中最险峻的山之一。"
+    },
+    "ja": {
+     "description": "標高2999mの岩の殿堂。一般登山道のある山では国内屈指の難しさとされる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-049",
+   "name": "立山本峰",
+   "prefecture": "富山県",
+   "address": "富山県立山町",
+   "lat": 36.575833,
+   "lng": 137.619722,
+   "description": "由雄山、大汝山與富士之折立組成，最高點3015公尺，日本三靈山之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "由雄山、大汝山與富士之折立組成，最高點3015公尺，日本三靈山之一。"
+    },
+    "zh-Hans": {
+     "description": "由雄山、大汝山与富士之折立组成，最高点3015公尺，日本三灵山之一。"
+    },
+    "en": {
+     "description": "Three summits reaching 3,015 m, counted among Japan's three holy mountains.",
+     "name": "Mount Tate"
+    },
+    "ja": {
+     "description": "雄山・大汝山・富士ノ折立の3峰からなり、最高点は3015m。日本三霊山の一つ。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-050",
+   "name": "薬師岳",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.468889,
+   "lng": 137.544722,
+   "description": "標高2926公尺，山體寬厚雄偉，東側留有列為特別天然紀念物的圈谷群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%96%AC%E5%B8%AB%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yakushi",
+     "description": "A massive 2,926 m mountain whose eastern cirques are a Special Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "標高2926公尺，山體寬厚雄偉，東側留有列為特別天然紀念物的圈谷群。"
+    },
+    "zh-Hans": {
+     "description": "标高2926公尺，山体宽厚雄伟，东侧留有列为特别天然纪念物的圈谷群。"
+    },
+    "ja": {
+     "description": "標高2926mのどっしりとした山。東面のカール群は国の特別天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-051",
+   "name": "黒部五郎岳",
+   "prefecture": "富山県・岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.3925,
+   "lng": 137.54,
+   "description": "橫跨富山與岐阜的山，標高2840公尺，東側有開闊的圈谷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E4%BA%94%E9%83%8E%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kurobegorō",
+     "description": "A 2,840 m peak on the Toyama and Gifu border with a large cirque on its east side."
+    },
+    "zh-Hant": {
+     "description": "橫跨富山與岐阜的山，標高2840公尺，東側有開闊的圈谷。"
+    },
+    "zh-Hans": {
+     "description": "横跨富山与岐阜的山，标高2840公尺，东侧有开阔的圈谷。"
+    },
+    "ja": {
+     "description": "富山・岐阜県境にある標高2840mの山。東側に大きなカールが開ける。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-052",
+   "name": "黒岳",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.426389,
+   "lng": 137.602778,
+   "description": "即水晶岳，標高2986公尺，位於北阿爾卑斯最深處，因出產水晶而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%99%B6%E5%B2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "即水晶岳，標高2986公尺，位於北阿爾卑斯最深處，因出產水晶而得名。"
+    },
+    "zh-Hans": {
+     "description": "即水晶岳，标高2986公尺，位于北阿尔卑斯最深处，因出产水晶而得名。"
+    },
+    "en": {
+     "description": "Also called Suishodake, \"crystal peak\", a 2,986 m mountain deep in the Northern Alps.",
+     "name": "Mount Suisho"
+    },
+    "ja": {
+     "description": "水晶岳のこと。北アルプス最奥部にある標高2986mの山で、水晶が採れたことが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-053",
+   "name": "鷲羽岳",
+   "prefecture": "富山県・長野県",
+   "address": "富山県富山市",
+   "lat": 36.403056,
+   "lng": 137.605278,
+   "description": "標高2924公尺，形如展翅的鷲，南側有火口湖鷲羽池，為黑部川的源頭一帶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B2%E7%BE%BD%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Washiba",
+     "description": "A 2,924 m peak likened to an eagle's wings, near the source of the Kurobe River."
+    },
+    "zh-Hant": {
+     "description": "標高2924公尺，形如展翅的鷲，南側有火口湖鷲羽池，為黑部川的源頭一帶。"
+    },
+    "zh-Hans": {
+     "description": "标高2924公尺，形如展翅的鹫，南侧有火口湖鹫羽池，为黑部川的源头一带。"
+    },
+    "ja": {
+     "description": "標高2924m。翼を広げた鷲に例えられる山容で、南に火口湖の鷲羽池がある。黒部川の源流域。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-054",
+   "name": "槍ヶ岳",
+   "prefecture": "長野県・岐阜県",
+   "address": "長野県大町市",
+   "lat": 36.341944,
+   "lng": 137.6475,
+   "description": "標高3180公尺，日本第五高峰，尖聳如槍的山頂是北阿爾卑斯的象徵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A7%8D%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yari",
+     "description": "Japan's fifth highest peak at 3,180 m. Its spear-like summit is a symbol of the Northern Alps."
+    },
+    "zh-Hant": {
+     "description": "標高3180公尺，日本第五高峰，尖聳如槍的山頂是北阿爾卑斯的象徵。"
+    },
+    "zh-Hans": {
+     "description": "标高3180公尺，日本第五高峰，尖耸如枪的山顶是北阿尔卑斯的象征。"
+    },
+    "ja": {
+     "description": "標高3180m、日本第5位の高峰。槍の穂先のような山頂は北アルプスの象徴。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-055",
+   "name": "穂高岳",
+   "prefecture": "長野県・岐阜県",
+   "address": "長野県松本市",
+   "lat": 36.289167,
+   "lng": 137.648056,
+   "description": "以標高3190公尺、日本第三高的奧穗高岳為主峰的岩峰群，聳立於上高地之上。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A9%82%E9%AB%98%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hotaka Mountains",
+     "description": "A group of rocky peaks above Kamikochi, led by 3,190 m Okuhotaka, Japan's third highest."
+    },
+    "zh-Hant": {
+     "description": "以標高3190公尺、日本第三高的奧穗高岳為主峰的岩峰群，聳立於上高地之上。"
+    },
+    "zh-Hans": {
+     "description": "以标高3190公尺、日本第三高的奥穗高岳为主峰的岩峰群，耸立于上高地之上。"
+    },
+    "ja": {
+     "description": "日本第3位の奥穂高岳（3190m）を主峰とする岩峰群。上高地の奥にそびえる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-056",
+   "name": "常念岳",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.325556,
+   "lng": 137.7275,
+   "description": "標高2857公尺，從安曇野望去呈美麗的金字塔形。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E5%BF%B5%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Jōnen",
+     "description": "A 2,857 m peak loved for its pyramid shape seen from the Azumino plain."
+    },
+    "zh-Hant": {
+     "description": "標高2857公尺，從安曇野望去呈美麗的金字塔形。"
+    },
+    "zh-Hans": {
+     "description": "标高2857公尺，从安昙野望去呈美丽的金字塔形。"
+    },
+    "ja": {
+     "description": "標高2857m。安曇野から見える美しいピラミッド形で親しまれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-057",
+   "name": "笠ヶ岳",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.315556,
+   "lng": 137.550278,
+   "description": "完全位於岐阜縣內，標高約2898公尺，山形有如斗笠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kasa",
+     "description": "A mountain of about 2,898 m in Gifu, named for its resemblance to a woven hat."
+    },
+    "zh-Hant": {
+     "description": "完全位於岐阜縣內，標高約2898公尺，山形有如斗笠。"
+    },
+    "zh-Hans": {
+     "description": "完全位于岐阜县内，标高约2898公尺，山形有如斗笠。"
+    },
+    "ja": {
+     "description": "岐阜県内にある標高約2898mの山。笠を伏せたような山容が名の由来。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-058",
+   "name": "焼岳",
+   "prefecture": "長野県・岐阜県",
+   "address": "長野県松本市",
+   "lat": 36.226944,
+   "lng": 137.586944,
+   "description": "標高2455公尺的活火山，1915年噴發堵住梓川，形成上高地的大正池。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%84%BC%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yake",
+     "description": "An active 2,455 m volcano. Its 1915 eruption dammed the Azusa River and formed Taisho Pond."
+    },
+    "zh-Hant": {
+     "description": "標高2455公尺的活火山，1915年噴發堵住梓川，形成上高地的大正池。"
+    },
+    "zh-Hans": {
+     "description": "标高2455公尺的活火山，1915年喷发堵住梓川，形成上高地的大正池。"
+    },
+    "ja": {
+     "description": "標高2455mの活火山。1915年の噴火で梓川がせき止められ、上高地の大正池ができた。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-059",
+   "name": "乗鞍岳",
+   "prefecture": "長野県・岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.106389,
+   "lng": 137.553611,
+   "description": "以標高3026公尺的劍峰為主峰的火山群，巴士可達約2700公尺處，是容易親近的三千公尺級名山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%97%E9%9E%8D%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Norikura",
+     "description": "A volcanic group topped by 3,026 m Kengamine. Buses climb to about 2,700 m."
+    },
+    "zh-Hant": {
+     "description": "以標高3026公尺的劍峰為主峰的火山群，巴士可達約2700公尺處，是容易親近的三千公尺級名山。"
+    },
+    "zh-Hans": {
+     "description": "以标高3026公尺的剑峰为主峰的火山群，巴士可达约2700公尺处，是容易亲近的三千公尺级名山。"
+    },
+    "ja": {
+     "description": "標高3026mの剣ヶ峰を主峰とする火山群。標高約2700mまでバスで行ける。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-060",
+   "name": "御嶽山",
+   "prefecture": "長野県・岐阜県",
+   "address": "長野県王滝村",
+   "lat": 35.892778,
+   "lng": 137.480278,
+   "description": "標高3067公尺的獨立活火山，自古為御嶽信仰的聖山，2014年曾發生噴發災害。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B6%BD%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ontake",
+     "description": "A lone active volcano of 3,067 m and a sacred peak. A deadly eruption occurred in 2014."
+    },
+    "zh-Hant": {
+     "description": "標高3067公尺的獨立活火山，自古為御嶽信仰的聖山，2014年曾發生噴發災害。"
+    },
+    "zh-Hans": {
+     "description": "标高3067公尺的独立活火山，自古为御岳信仰的圣山，2014年曾发生喷发灾害。"
+    },
+    "ja": {
+     "description": "標高3067mの独立した活火山。御嶽信仰の霊山で、2014年に噴火災害があった。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-061",
+   "name": "美ヶ原",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.225797,
+   "lng": 138.107442,
+   "description": "標高2034公尺的熔岩台地，山頂是寬廣的牧場高原，可眺望四周群山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E3%83%B6%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsukushigahara",
+     "description": "A 2,034 m lava plateau with open pasture and wide views of the surrounding ranges."
+    },
+    "zh-Hant": {
+     "description": "標高2034公尺的熔岩台地，山頂是寬廣的牧場高原，可眺望四周群山。"
+    },
+    "zh-Hans": {
+     "description": "标高2034公尺的熔岩台地，山顶是宽广的牧场高原，可眺望四周群山。"
+    },
+    "ja": {
+     "description": "標高2034mの溶岩台地。山上に牧場が広がり、周囲の山々を見渡せる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-062",
+   "name": "霧ヶ峰",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.1,
+   "lng": 138.167,
+   "description": "主峰車山標高1925公尺的和緩火山，有大片草原與濕原，夏季開滿萱草。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E3%83%B6%E5%B3%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kirigamine",
+     "description": "A gentle volcano topped by 1,925 m Kurumayama, with grasslands and marshes full of summer lilies."
+    },
+    "zh-Hant": {
+     "description": "主峰車山標高1925公尺的和緩火山，有大片草原與濕原，夏季開滿萱草。"
+    },
+    "zh-Hans": {
+     "description": "主峰车山标高1925公尺的和缓火山，有大片草原与湿原，夏季开满萱草。"
+    },
+    "ja": {
+     "description": "主峰の車山は標高1925m。なだらかな火山で草原と湿原が広がり、夏はニッコウキスゲが咲く。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-063",
+   "name": "蓼科山",
+   "prefecture": "長野県",
+   "address": "長野県茅野市",
+   "lat": 36.103611,
+   "lng": 138.295,
+   "description": "位於八岳連峰北端，標高2531公尺，圓錐山形優美，又稱諏訪富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%93%BC%E7%A7%91%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tateshina",
+     "description": "A 2,531 m volcano at the north end of Yatsugatake, called Suwa Fuji for its neat cone."
+    },
+    "zh-Hant": {
+     "description": "位於八岳連峰北端，標高2531公尺，圓錐山形優美，又稱諏訪富士。"
+    },
+    "zh-Hans": {
+     "description": "位于八岳连峰北端，标高2531公尺，圆锥山形优美，又称诹访富士。"
+    },
+    "ja": {
+     "description": "八ヶ岳連峰の北端にある標高2531mの火山。整った円錐形から諏訪富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-064",
+   "name": "八ヶ岳",
+   "prefecture": "山梨県・長野県",
+   "address": "長野県原村",
+   "lat": 35.9708,
+   "lng": 138.37,
+   "description": "南北綿延於長野與山梨的火山群，最高峰赤岳標高2899公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Southern Yatsugatake Volcanic Group",
+     "description": "A volcanic chain running from Nagano into Yamanashi. Its highest peak, Akadake, is 2,899 m."
+    },
+    "zh-Hant": {
+     "description": "南北綿延於長野與山梨的火山群，最高峰赤岳標高2899公尺。"
+    },
+    "zh-Hans": {
+     "description": "南北绵延于长野与山梨的火山群，最高峰赤岳标高2899公尺。"
+    },
+    "ja": {
+     "description": "長野から山梨へ南北に連なる火山群。最高峰の赤岳は標高2899m。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-065",
+   "name": "両神山",
+   "prefecture": "埼玉県",
+   "address": "埼玉県小鹿野町",
+   "lat": 36.023333,
+   "lng": 138.841389,
+   "description": "標高1723公尺，鋸齒狀的岩稜十分醒目，是秩父的信仰之山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E7%A5%9E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ryōkami",
+     "description": "A 1,723 m sacred peak in Chichibu with a jagged, saw-toothed ridge."
+    },
+    "zh-Hant": {
+     "description": "標高1723公尺，鋸齒狀的岩稜十分醒目，是秩父的信仰之山。"
+    },
+    "zh-Hans": {
+     "description": "标高1723公尺，锯齿状的岩棱十分醒目，是秩父的信仰之山。"
+    },
+    "ja": {
+     "description": "標高1723m。のこぎりの歯のような岩稜が特徴で、秩父の信仰の山。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-066",
+   "name": "雲取山",
+   "prefecture": "埼玉県・東京都・山梨県",
+   "address": "埼玉県秩父市",
+   "lat": 35.8553,
+   "lng": 138.9436,
+   "description": "位於東京、埼玉與山梨交界，標高2017公尺，是東京都的最高峰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E5%8F%96%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kumotori",
+     "description": "Tokyo's highest peak, 2,017 m, where Tokyo, Saitama and Yamanashi meet."
+    },
+    "zh-Hant": {
+     "description": "位於東京、埼玉與山梨交界，標高2017公尺，是東京都的最高峰。"
+    },
+    "zh-Hans": {
+     "description": "位于东京、埼玉与山梨交界，标高2017公尺，是东京都的最高峰。"
+    },
+    "ja": {
+     "description": "東京・埼玉・山梨の境にある標高2017mの山。東京都の最高峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-067",
+   "name": "甲武信岳",
+   "prefecture": "埼玉県・山梨県・長野県",
+   "address": "山梨県山梨市",
+   "lat": 35.908889,
+   "lng": 138.728889,
+   "description": "位於甲斐、武藏、信濃三國交界而得名，標高2475公尺，千曲川發源於此。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%AD%A6%E4%BF%A1%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kobushi",
+     "description": "A 2,475 m peak where three old provinces met, and the source of the Chikuma River."
+    },
+    "zh-Hant": {
+     "description": "位於甲斐、武藏、信濃三國交界而得名，標高2475公尺，千曲川發源於此。"
+    },
+    "zh-Hans": {
+     "description": "位于甲斐、武藏、信浓三国交界而得名，标高2475公尺，千曲川发源于此。"
+    },
+    "ja": {
+     "description": "甲斐・武蔵・信濃の国境にあることが名の由来とされる標高2475mの山。千曲川の源流がある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-068",
+   "name": "金峰山",
+   "prefecture": "山梨県・長野県",
+   "address": "山梨県甲府市",
+   "lat": 35.871389,
+   "lng": 138.625278,
+   "description": "奧秩父的代表山峰，標高2599公尺，山頂有名為五丈岩的巨岩。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B3%B0%E5%B1%B1_%28%E5%B1%B1%E6%A2%A8%E7%9C%8C%E3%83%BB%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kinpu",
+     "description": "A leading peak of Okuchichibu at 2,599 m, crowned by a huge rock called Gojoiwa."
+    },
+    "zh-Hant": {
+     "description": "奧秩父的代表山峰，標高2599公尺，山頂有名為五丈岩的巨岩。"
+    },
+    "zh-Hans": {
+     "description": "奥秩父的代表山峰，标高2599公尺，山顶有名为五丈岩的巨岩。"
+    },
+    "ja": {
+     "description": "奥秩父を代表する標高2599mの山。山頂に五丈岩と呼ばれる巨岩がある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-069",
+   "name": "瑞牆山",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.8933,
+   "lng": 138.5919,
+   "description": "標高2230公尺，花崗岩奇峰林立，是知名的攀岩場地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E7%89%86%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mizugaki",
+     "description": "A 2,230 m mountain of clustered granite spires, popular with rock climbers."
+    },
+    "zh-Hant": {
+     "description": "標高2230公尺，花崗岩奇峰林立，是知名的攀岩場地。"
+    },
+    "zh-Hans": {
+     "description": "标高2230公尺，花岗岩奇峰林立，是知名的攀岩场地。"
+    },
+    "ja": {
+     "description": "標高2230m。花崗岩の岩峰が林立し、クライミングの名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-070",
+   "name": "大菩薩岳",
+   "prefecture": "山梨県",
+   "address": "山梨県甲州市",
+   "lat": 35.748611,
+   "lng": 138.845278,
+   "description": "標高2057公尺，因中里介山的小說《大菩薩峠》而聞名，山口可遠眺富士山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%8F%A9%E8%96%A9%E5%B6%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "標高2057公尺，因中里介山的小說《大菩薩峠》而聞名，山口可遠眺富士山。"
+    },
+    "zh-Hans": {
+     "description": "标高2057公尺，因中里介山的小说《大菩萨峠》而闻名，山口可远眺富士山。"
+    },
+    "en": {
+     "description": "A 2,057 m peak made famous by a novel about its pass, with views of Mount Fuji.",
+     "name": "Mount Daibosatsu"
+    },
+    "ja": {
+     "description": "標高2057m。中里介山の小説『大菩薩峠』で知られ、峠付近から富士山を望む。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-071",
+   "name": "丹沢山",
+   "prefecture": "神奈川県",
+   "address": "神奈川県山北町",
+   "lat": 35.474278,
+   "lng": 139.162667,
+   "description": "丹澤山地的山，本峰標高1567公尺，山地最高峰為1673公尺的蛭岳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B2%A2%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tanzawa",
+     "description": "A 1,567 m peak in Kanagawa's Tanzawa Mountains, whose highest point is 1,673 m Hirugatake."
+    },
+    "zh-Hant": {
+     "description": "丹澤山地的山，本峰標高1567公尺，山地最高峰為1673公尺的蛭岳。"
+    },
+    "zh-Hans": {
+     "description": "丹泽山地的山，本峰标高1567公尺，山地最高峰为1673公尺的蛭岳。"
+    },
+    "ja": {
+     "description": "神奈川県の丹沢山地にある標高1567mの山。山地の最高峰は1673mの蛭ヶ岳。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-072",
+   "name": "富士山",
+   "prefecture": "山梨県・静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.360556,
+   "lng": 138.7275,
+   "description": "日本最高峰，標高3776公尺的活火山，以優美的圓錐山形著稱，2013年登錄世界文化遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Fuji",
+     "description": "Japan's highest peak, a 3,776 m active volcano famed for its shape and a World Heritage Site since 2013."
+    },
+    "zh-Hant": {
+     "description": "日本最高峰，標高3776公尺的活火山，以優美的圓錐山形著稱，2013年登錄世界文化遺產。"
+    },
+    "zh-Hans": {
+     "description": "日本最高峰，标高3776公尺的活火山，以优美的圆锥山形著称，2013年登录世界文化遗产。"
+    },
+    "ja": {
+     "description": "標高3776m、日本最高峰の活火山。美しい円錐形で知られ、2013年に世界文化遺産に登録された。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-073",
+   "name": "天城山",
+   "prefecture": "静岡県",
+   "address": "静岡県東伊豆町",
+   "lat": 34.862778,
+   "lng": 139.001667,
+   "description": "伊豆半島中央的連山總稱，最高峰萬三郎岳標高1405公尺，有山毛櫸與石楠林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%9F%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Amagi",
+     "description": "The central range of the Izu Peninsula, topped by 1,405 m Banzaburo, with beech and rhododendron woods."
+    },
+    "zh-Hant": {
+     "description": "伊豆半島中央的連山總稱，最高峰萬三郎岳標高1405公尺，有山毛櫸與石楠林。"
+    },
+    "zh-Hans": {
+     "description": "伊豆半岛中央的连山总称，最高峰万三郎岳标高1405公尺，有山毛榉与石楠林。"
+    },
+    "ja": {
+     "description": "伊豆半島中央部の連山の総称。最高峰の万三郎岳は標高1405mで、ブナやシャクナゲの林がある。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-074",
+   "name": "木曽駒ヶ岳",
+   "prefecture": "長野県",
+   "address": "長野県上松町",
+   "lat": 35.789444,
+   "lng": 137.804444,
+   "description": "中央阿爾卑斯最高峰，標高2956公尺，可搭纜車直達千疊敷圈谷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%BD%E9%A7%92%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kisokoma",
+     "description": "The highest of the Central Alps at 2,956 m. A ropeway goes up to the Senjojiki cirque."
+    },
+    "zh-Hant": {
+     "description": "中央阿爾卑斯最高峰，標高2956公尺，可搭纜車直達千疊敷圈谷。"
+    },
+    "zh-Hans": {
+     "description": "中央阿尔卑斯最高峰，标高2956公尺，可搭缆车直达千叠敷圈谷。"
+    },
+    "ja": {
+     "description": "標高2956mの中央アルプス最高峰。ロープウェイで千畳敷カールまで上がれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-075",
+   "name": "空木岳",
+   "prefecture": "長野県",
+   "address": "長野県駒ヶ根市",
+   "lat": 35.718889,
+   "lng": 137.817222,
+   "description": "標高2864公尺的中央阿爾卑斯名峰，山頂附近散布白色花崗岩。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%9C%A8%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Utsugi",
+     "description": "A 2,864 m peak of the Central Alps, with white granite scattered near its summit."
+    },
+    "zh-Hant": {
+     "description": "標高2864公尺的中央阿爾卑斯名峰，山頂附近散布白色花崗岩。"
+    },
+    "zh-Hans": {
+     "description": "标高2864公尺的中央阿尔卑斯名峰，山顶附近散布白色花岗岩。"
+    },
+    "ja": {
+     "description": "標高2864mの中央アルプスの名峰。山頂付近に白い花崗岩が点在する。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-076",
+   "name": "恵那山",
+   "prefecture": "長野県・岐阜県",
+   "address": "長野県阿智村",
+   "lat": 35.443611,
+   "lng": 137.597222,
+   "description": "中央阿爾卑斯最南端的山，標高2191公尺，傳說與天照大神的胞衣有關。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E9%82%A3%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ena",
+     "description": "A 2,191 m mountain at the southern end of the Central Alps, tied to a legend of the goddess Amaterasu."
+    },
+    "zh-Hant": {
+     "description": "中央阿爾卑斯最南端的山，標高2191公尺，傳說與天照大神的胞衣有關。"
+    },
+    "zh-Hans": {
+     "description": "中央阿尔卑斯最南端的山，标高2191公尺，传说与天照大神的胞衣有关。"
+    },
+    "ja": {
+     "description": "中央アルプス最南端の標高2191mの山。天照大神の胞衣を納めたという伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-077",
+   "name": "甲斐駒ヶ岳",
+   "prefecture": "山梨県・長野県",
+   "address": "山梨県北杜市",
+   "lat": 35.757778,
+   "lng": 138.236667,
+   "description": "標高2967公尺的花崗岩名峰，白色山頂在南阿爾卑斯北端格外醒目。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E9%A7%92%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kaikoma",
+     "description": "A 2,967 m granite peak whose white summit stands out in the northern Southern Alps."
+    },
+    "zh-Hant": {
+     "description": "標高2967公尺的花崗岩名峰，白色山頂在南阿爾卑斯北端格外醒目。"
+    },
+    "zh-Hans": {
+     "description": "标高2967公尺的花岗岩名峰，白色山顶在南阿尔卑斯北端格外醒目。"
+    },
+    "ja": {
+     "description": "標高2967m。白い花崗岩の山頂が目を引く南アルプス北部の名峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-078",
+   "name": "仙丈岳",
+   "prefecture": "山梨県・長野県",
+   "address": "長野県伊那市",
+   "lat": 35.72,
+   "lng": 138.183611,
+   "description": "標高3033公尺，山容和緩並有多個圈谷，被稱為南阿爾卑斯的女王。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E4%B8%88%E3%83%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Senjō",
+     "description": "A gentle 3,033 m peak with several cirques, called the Queen of the Southern Alps."
+    },
+    "zh-Hant": {
+     "description": "標高3033公尺，山容和緩並有多個圈谷，被稱為南阿爾卑斯的女王。"
+    },
+    "zh-Hans": {
+     "description": "标高3033公尺，山容和缓并有多个圈谷，被称为南阿尔卑斯的女王。"
+    },
+    "ja": {
+     "description": "標高3033m。複数のカールを抱く穏やかな山容から「南アルプスの女王」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-079",
+   "name": "鳳凰山",
+   "prefecture": "山梨県",
+   "address": "山梨県韮崎市",
+   "lat": 35.701667,
+   "lng": 138.304722,
+   "description": "地藏岳、觀音岳與藥師岳三山的總稱，最高點約2840公尺，以地藏岳的尖塔岩聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B3%E5%87%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hōō",
+     "description": "Three peaks reaching about 2,840 m, known for the rock spire called the Obelisk."
+    },
+    "zh-Hant": {
+     "description": "地藏岳、觀音岳與藥師岳三山的總稱，最高點約2840公尺，以地藏岳的尖塔岩聞名。"
+    },
+    "zh-Hans": {
+     "description": "地藏岳、观音岳与药师岳三山的总称，最高点约2840公尺，以地藏岳的尖塔岩闻名。"
+    },
+    "ja": {
+     "description": "地蔵ヶ岳・観音岳・薬師岳の総称。最高点は約2840mで、地蔵ヶ岳のオベリスクが有名。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-080",
+   "name": "北岳",
+   "prefecture": "山梨県",
+   "address": "山梨県南アルプス市",
+   "lat": 35.674444,
+   "lng": 138.238889,
+   "description": "標高3193公尺，僅次於富士山的日本第二高峰，也是特有種北岳草的唯一產地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kita",
+     "description": "Japan's second highest peak at 3,193 m, home to a flower that grows nowhere else."
+    },
+    "zh-Hant": {
+     "description": "標高3193公尺，僅次於富士山的日本第二高峰，也是特有種北岳草的唯一產地。"
+    },
+    "zh-Hans": {
+     "description": "标高3193公尺，仅次于富士山的日本第二高峰，也是特有种北岳草的唯一产地。"
+    },
+    "ja": {
+     "description": "標高3193m、富士山に次ぐ日本第2位の高峰。固有種キタダケソウが咲く。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-081",
+   "name": "間ノ岳",
+   "prefecture": "山梨県・静岡県",
+   "address": "山梨県南アルプス市",
+   "lat": 35.646111,
+   "lng": 138.228333,
+   "description": "標高3190公尺，與奧穗高岳並列日本第三高，與北岳以高聳稜線相連。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%93%E3%83%8E%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ainodake",
+     "description": "Tied for Japan's third highest at 3,190 m, linked to Mount Kita by a high ridge."
+    },
+    "zh-Hant": {
+     "description": "標高3190公尺，與奧穗高岳並列日本第三高，與北岳以高聳稜線相連。"
+    },
+    "zh-Hans": {
+     "description": "标高3190公尺，与奥穗高岳并列日本第三高，与北岳以高耸棱线相连。"
+    },
+    "ja": {
+     "description": "標高3190mで、奥穂高岳と並ぶ日本第3位の高峰。北岳と高い稜線で結ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-082",
+   "name": "塩見岳",
+   "prefecture": "長野県・静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 35.573889,
+   "lng": 138.183056,
+   "description": "標高3052公尺的雙峰，位於南阿爾卑斯中央，岩石山頂狀如頭盔。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E8%A6%8B%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shiomi",
+     "description": "A 3,052 m twin peak in the middle of the Southern Alps with a helmet-like rocky top."
+    },
+    "zh-Hant": {
+     "description": "標高3052公尺的雙峰，位於南阿爾卑斯中央，岩石山頂狀如頭盔。"
+    },
+    "zh-Hans": {
+     "description": "标高3052公尺的双峰，位于南阿尔卑斯中央，岩石山顶状如头盔。"
+    },
+    "ja": {
+     "description": "南アルプス中央部にある標高3052mの双耳峰。兜のような岩の山頂をもつ。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-083",
+   "name": "悪沢岳",
+   "prefecture": "長野県・静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 35.500833,
+   "lng": 138.1825,
+   "description": "荒川三山的最高峰，標高3141公尺，又稱荒川東岳，是日本第六高峰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Warusawa",
+     "description": "The highest of the three Arakawa peaks at 3,141 m, and Japan's sixth highest mountain."
+    },
+    "zh-Hant": {
+     "description": "荒川三山的最高峰，標高3141公尺，又稱荒川東岳，是日本第六高峰。"
+    },
+    "zh-Hans": {
+     "description": "荒川三山的最高峰，标高3141公尺，又称荒川东岳，是日本第六高峰。"
+    },
+    "ja": {
+     "description": "荒川三山の最高峰で標高3141m。荒川東岳とも呼ばれ、日本第6位の高峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-084",
+   "name": "赤石岳",
+   "prefecture": "長野県・静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 35.461111,
+   "lng": 138.157222,
+   "description": "標高約3120公尺，南阿爾卑斯南部的主峰，赤石山脈之名由此而來。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9F%B3%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Akaishi",
+     "description": "The main peak of the southern Southern Alps at about 3,120 m, which gave the Akaishi range its name."
+    },
+    "zh-Hant": {
+     "description": "標高約3120公尺，南阿爾卑斯南部的主峰，赤石山脈之名由此而來。"
+    },
+    "zh-Hans": {
+     "description": "标高约3120公尺，南阿尔卑斯南部的主峰，赤石山脉之名由此而来。"
+    },
+    "ja": {
+     "description": "標高約3120m、南アルプス南部の主峰。赤石山脈の名の由来となった。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-085",
+   "name": "聖岳",
+   "prefecture": "長野県・静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 35.422778,
+   "lng": 138.139722,
+   "description": "標高3013公尺，是日本最南端的三千公尺級高峰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%81%96%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hijiri",
+     "description": "At 3,013 m, the southernmost 3,000 m peak in Japan."
+    },
+    "zh-Hant": {
+     "description": "標高3013公尺，是日本最南端的三千公尺級高峰。"
+    },
+    "zh-Hans": {
+     "description": "标高3013公尺，是日本最南端的三千公尺级高峰。"
+    },
+    "ja": {
+     "description": "標高3013m。日本最南の3000m峰。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-086",
+   "name": "光岳",
+   "prefecture": "長野県・静岡県",
+   "address": "静岡県川根本町",
+   "lat": 35.338167,
+   "lng": 138.083778,
+   "description": "南阿爾卑斯最南部的山，標高約2592公尺，山頂附近的光岩在夕陽下閃耀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tekari",
+     "description": "A peak of about 2,592 m at the far south of the Southern Alps, named for a pale shining rock."
+    },
+    "zh-Hant": {
+     "description": "南阿爾卑斯最南部的山，標高約2592公尺，山頂附近的光岩在夕陽下閃耀。"
+    },
+    "zh-Hans": {
+     "description": "南阿尔卑斯最南部的山，标高约2592公尺，山顶附近的光岩在夕阳下闪耀。"
+    },
+    "ja": {
+     "description": "南アルプス最南部にある標高約2592mの山。山頂近くの光岩が名の由来とされる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-087",
+   "name": "白山",
+   "prefecture": "石川県・岐阜県",
+   "address": "石川県白山市",
+   "lat": 36.155,
+   "lng": 136.771389,
+   "description": "標高2702公尺的活火山，日本三靈山之一，也以豐富的高山植物聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Haku",
+     "description": "An active 2,702 m volcano, one of Japan's three holy mountains and rich in alpine plants."
+    },
+    "zh-Hant": {
+     "description": "標高2702公尺的活火山，日本三靈山之一，也以豐富的高山植物聞名。"
+    },
+    "zh-Hans": {
+     "description": "标高2702公尺的活火山，日本三灵山之一，也以丰富的高山植物闻名。"
+    },
+    "ja": {
+     "description": "標高2702mの活火山。日本三霊山の一つで、高山植物の宝庫としても知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-088",
+   "name": "荒島岳",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 35.934167,
+   "lng": 136.601389,
+   "description": "聳立於大野盆地東南的獨立峰，標高1523公尺，又稱大野富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B3%B6%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Arashima",
+     "description": "A lone 1,523 m peak southeast of Ono, also called Ono Fuji."
+    },
+    "zh-Hant": {
+     "description": "聳立於大野盆地東南的獨立峰，標高1523公尺，又稱大野富士。"
+    },
+    "zh-Hans": {
+     "description": "耸立于大野盆地东南的独立峰，标高1523公尺，又称大野富士。"
+    },
+    "ja": {
+     "description": "大野市街の南東にそびえる標高1523mの独立峰。大野富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-089",
+   "name": "伊吹山",
+   "prefecture": "岐阜県・滋賀県",
+   "address": "滋賀県米原市",
+   "lat": 35.417778,
+   "lng": 136.406389,
+   "description": "滋賀縣最高峰，標高1377公尺，山頂夏季花田遼闊，也以大雪紀錄著稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%90%B9%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ibuki",
+     "description": "Shiga's highest peak at 1,377 m, known for summer flower fields and record snowfall."
+    },
+    "zh-Hant": {
+     "description": "滋賀縣最高峰，標高1377公尺，山頂夏季花田遼闊，也以大雪紀錄著稱。"
+    },
+    "zh-Hans": {
+     "description": "滋贺县最高峰，标高1377公尺，山顶夏季花田辽阔，也以大雪纪录著称。"
+    },
+    "ja": {
+     "description": "標高1377mの滋賀県最高峰。山頂に花畑が広がり、豪雪の記録でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-090",
+   "name": "大台ヶ原山",
+   "prefecture": "三重県・奈良県",
+   "address": "奈良県上北山村",
+   "lat": 34.11,
+   "lng": 136.03,
+   "description": "奈良與三重縣境的台地狀山區，最高峰日出岳標高1695公尺，是日本少見的多雨地帶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8F%B0%E3%83%B6%E5%8E%9F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōdaigahara",
+     "description": "A plateau on the Nara and Mie border topped by 1,695 m Hidegatake, among the wettest places in Japan."
+    },
+    "zh-Hant": {
+     "description": "奈良與三重縣境的台地狀山區，最高峰日出岳標高1695公尺，是日本少見的多雨地帶。"
+    },
+    "zh-Hans": {
+     "description": "奈良与三重县境的台地状山区，最高峰日出岳标高1695公尺，是日本少见的多雨地带。"
+    },
+    "ja": {
+     "description": "奈良・三重県境の台地状の山。最高峰の日出ヶ岳は標高1695mで、国内有数の多雨地帯。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-091",
+   "name": "大峰山",
+   "prefecture": "奈良県",
+   "address": "奈良県天川村",
+   "lat": 34.252378,
+   "lng": 135.940933,
+   "description": "紀伊山地的山脈，最高峰八經岳標高1915公尺，是修驗道的根本道場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B3%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ōmine",
+     "description": "Mountains of the Kii range topped by 1,915 m Hakkyogatake, the heartland of Shugendo practice."
+    },
+    "zh-Hant": {
+     "description": "紀伊山地的山脈，最高峰八經岳標高1915公尺，是修驗道的根本道場。"
+    },
+    "zh-Hans": {
+     "description": "纪伊山地的山脉，最高峰八经岳标高1915公尺，是修验道的根本道场。"
+    },
+    "ja": {
+     "description": "紀伊山地の山々。最高峰の八経ヶ岳は標高1915mで、修験道の根本道場として知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-092",
+   "name": "大山",
+   "prefecture": "鳥取県",
+   "address": "鳥取県大山町",
+   "lat": 35.3711,
+   "lng": 133.5464,
+   "description": "中國地方最高峰，標高1729公尺的火山，從西側望去有如富士，又稱伯耆富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1_%28%E9%B3%A5%E5%8F%96%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisen",
+     "description": "The highest mountain in the Chugoku region at 1,729 m, called Hoki Fuji for its western profile."
+    },
+    "zh-Hant": {
+     "description": "中國地方最高峰，標高1729公尺的火山，從西側望去有如富士，又稱伯耆富士。"
+    },
+    "zh-Hans": {
+     "description": "中国地方最高峰，标高1729公尺的火山，从西侧望去有如富士，又称伯耆富士。"
+    },
+    "ja": {
+     "description": "標高1729mの火山で中国地方の最高峰。西側からの姿は富士山に似て、伯耆富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-093",
+   "name": "剣山",
+   "prefecture": "徳島県",
+   "address": "徳島県那賀町",
+   "lat": 33.853611,
+   "lng": 134.094167,
+   "description": "德島縣最高峰、四國第二高峰，標高1955公尺，山頂是和緩的竹原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%89%A3%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tsurugi",
+     "description": "Tokushima's highest and Shikoku's second highest peak at 1,955 m, with a gentle grassy top."
+    },
+    "zh-Hant": {
+     "description": "德島縣最高峰、四國第二高峰，標高1955公尺，山頂是和緩的竹原。"
+    },
+    "zh-Hans": {
+     "description": "德岛县最高峰、四国第二高峰，标高1955公尺，山顶是和缓的竹原。"
+    },
+    "ja": {
+     "description": "標高1955m、徳島県の最高峰で四国第2位の高峰。山頂はなだらかな笹原。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-094",
+   "name": "石鎚山",
+   "prefecture": "愛媛県",
+   "address": "愛媛県西条市",
+   "lat": 33.7667,
+   "lng": 133.1167,
+   "description": "西日本最高峰，標高1982公尺，以鎖鏈攀登的險路與山岳信仰聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E9%8E%9A%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ishizuchi",
+     "description": "The highest peak in western Japan at 1,982 m, known for chain climbs and mountain worship."
+    },
+    "zh-Hant": {
+     "description": "西日本最高峰，標高1982公尺，以鎖鏈攀登的險路與山岳信仰聞名。"
+    },
+    "zh-Hans": {
+     "description": "西日本最高峰，标高1982公尺，以锁链攀登的险路与山岳信仰闻名。"
+    },
+    "ja": {
+     "description": "標高1982mの西日本最高峰。鎖場のある険しい道と山岳信仰で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-095",
+   "name": "九重山",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 33.085833,
+   "lng": 131.248889,
+   "description": "九州本土最高的火山群，最高峰中岳標高1791公尺，初夏開滿深山霧島杜鵑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuju Mountains",
+     "description": "The highest volcanic group on mainland Kyushu, topped by 1,791 m Nakadake, pink with azaleas in early summer."
+    },
+    "zh-Hant": {
+     "description": "九州本土最高的火山群，最高峰中岳標高1791公尺，初夏開滿深山霧島杜鵑。"
+    },
+    "zh-Hans": {
+     "description": "九州本土最高的火山群，最高峰中岳标高1791公尺，初夏开满深山雾岛杜鹃。"
+    },
+    "ja": {
+     "description": "九州本土で最も高い火山群。最高峰の中岳は標高1791mで、初夏にミヤマキリシマが咲く。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-096",
+   "name": "祖母山",
+   "prefecture": "大分県・宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.8281,
+   "lng": 131.3469,
+   "description": "大分與宮崎縣境的山，標高1756公尺，保有豐富原生林，屬祖母傾山系。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%96%E6%AF%8D%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sobo",
+     "description": "A 1,756 m peak on the Oita and Miyazaki border with rich natural forest."
+    },
+    "zh-Hant": {
+     "description": "大分與宮崎縣境的山，標高1756公尺，保有豐富原生林，屬祖母傾山系。"
+    },
+    "zh-Hans": {
+     "description": "大分与宫崎县境的山，标高1756公尺，保有丰富原生林，属祖母倾山系。"
+    },
+    "ja": {
+     "description": "大分・宮崎県境にある標高1756mの山。祖母傾山系に属し、豊かな自然林が残る。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-097",
+   "name": "阿蘇山",
+   "prefecture": "熊本県",
+   "address": "熊本県高森町",
+   "lat": 32.884167,
+   "lng": 131.103889,
+   "description": "擁有世界級破火山口的活火山，最高峰高岳標高1592公尺，中岳仍持續噴煙。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Aso",
+     "description": "An active volcano inside one of the world's great calderas. Its highest peak, Takadake, is 1,592 m."
+    },
+    "zh-Hant": {
+     "description": "擁有世界級破火山口的活火山，最高峰高岳標高1592公尺，中岳仍持續噴煙。"
+    },
+    "zh-Hans": {
+     "description": "拥有世界级破火山口的活火山，最高峰高岳标高1592公尺，中岳仍持续喷烟。"
+    },
+    "ja": {
+     "description": "世界有数のカルデラをもつ活火山。最高峰の高岳は標高1592mで、中岳は噴煙を上げる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-098",
+   "name": "霧島山",
+   "prefecture": "宮崎県・鹿児島県",
+   "address": "宮崎県小林市",
+   "lat": 31.934167,
+   "lng": 130.861667,
+   "description": "宮崎與鹿兒島縣境的火山群，最高峰韓國岳標高1700公尺，散布許多火口湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kirishima",
+     "description": "A volcanic group on the Miyazaki and Kagoshima border, topped by 1,700 m Karakunidake and dotted with crater lakes."
+    },
+    "zh-Hant": {
+     "description": "宮崎與鹿兒島縣境的火山群，最高峰韓國岳標高1700公尺，散布許多火口湖。"
+    },
+    "zh-Hans": {
+     "description": "宫崎与鹿儿岛县境的火山群，最高峰韩国岳标高1700公尺，散布许多火口湖。"
+    },
+    "ja": {
+     "description": "宮崎・鹿児島県境に広がる火山群。最高峰の韓国岳は標高1700mで、火口湖が点在する。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-099",
+   "name": "開聞岳",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県指宿市",
+   "lat": 31.18,
+   "lng": 130.528333,
+   "description": "薩摩半島南端的火山，標高924公尺，圓錐山形優美，又稱薩摩富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E8%81%9E%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kaimon",
+     "description": "A 924 m volcano at the southern tip of the Satsuma Peninsula, called Satsuma Fuji for its cone."
+    },
+    "zh-Hant": {
+     "description": "薩摩半島南端的火山，標高924公尺，圓錐山形優美，又稱薩摩富士。"
+    },
+    "zh-Hans": {
+     "description": "萨摩半岛南端的火山，标高924公尺，圆锥山形优美，又称萨摩富士。"
+    },
+    "ja": {
+     "description": "薩摩半島の南端にある標高924mの火山。美しい円錐形から薩摩富士とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hyakumeizan-100",
+   "name": "宮ノ浦岳",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.3333,
+   "lng": 130.5167,
+   "description": "屋久島中央的高峰，標高1936公尺，九州地方最高峰，位於世界自然遺產屋久島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E4%B9%8B%E6%B5%A6%E5%B2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "屋久島中央的高峰，標高1936公尺，九州地方最高峰，位於世界自然遺產屋久島。"
+    },
+    "zh-Hans": {
+     "description": "屋久岛中央的高峰，标高1936公尺，九州地方最高峰，位于世界自然遗产屋久岛。"
+    },
+    "en": {
+     "description": "The highest peak in the Kyushu region at 1,936 m, in the centre of World Heritage Yakushima.",
+     "name": "Mount Miyanoura"
+    },
+    "ja": {
+     "description": "標高1936m、屋久島の中央にそびえる九州地方の最高峰。島は世界自然遺産に登録されている。"
+    }
+   }
+  }
+ ]
+}

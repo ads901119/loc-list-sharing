@@ -1,0 +1,3124 @@
+{
+ "id": "ikimono-no-sato",
+ "name": "ふるさといきものの里100選",
+ "description": "環境廳於1989年選定的在地生物棲地，如螢火蟲、蜻蜓與蝴蝶，實際共119處。",
+ "source_urls": [
+  "https://j100s.com/ikimononosato.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "環境廳於1989年選定的在地生物棲地，如螢火蟲、蜻蜓與蝴蝶，實際共119處。"
+  },
+  "zh-Hans": {
+   "description": "环境厅于1989年选定的在地生物栖地，如萤火虫、蜻蜓与蝴蝶，实际共119处。"
+  },
+  "en": {
+   "name": "100 Homelands of Living Things",
+   "description": "Habitats of familiar creatures such as fireflies and dragonflies, chosen in 1989. The list has 119 entries."
+  },
+  "ja": {
+   "description": "環境庁が1989年に選定した、ホタルやトンボなど身近な生き物の生息地。実際は119か所。",
+   "name": "ふるさといきものの里100選"
+  }
+ },
+ "places": [
+  {
+   "id": "ikimono-no-sato-001",
+   "name": "西岡水源地",
+   "prefecture": "北海道",
+   "address": "北海道札幌市豊平区",
+   "lat": 43.0619,
+   "lng": 141.3544,
+   "description": "位於北海道的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-002",
+   "name": "網走カエルの里",
+   "prefecture": "北海道",
+   "address": "北海道網走市",
+   "lat": 44.020639,
+   "lng": 144.273556,
+   "description": "位於北海道的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-003",
+   "name": "丸瀬布町森林公園いこいの森",
+   "prefecture": "北海道",
+   "address": "北海道紋別郡丸瀬布町",
+   "lat": 44.00478,
+   "lng": 143.33708,
+   "description": "位於北海道的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-004",
+   "name": "栗山町御大師山",
+   "prefecture": "北海道",
+   "address": "北海道夕張郡栗山村",
+   "lat": 43.0547,
+   "lng": 141.793736,
+   "description": "位於北海道的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-005",
+   "name": "弘前市子どもの森",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.60311,
+   "lng": 140.46383,
+   "description": "位於青森縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-006",
+   "name": "天間舘神社コウモリ小舎",
+   "prefecture": "青森県",
+   "address": "青森県上北郡天間林村",
+   "lat": 40.7455,
+   "lng": 141.15669,
+   "description": "位於青森縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-007",
+   "name": "花巻市花巻温泉釜渕の滝",
+   "prefecture": "岩手県",
+   "address": "岩手県花巻市",
+   "lat": 39.38861,
+   "lng": 141.11692,
+   "description": "位於岩手縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-008",
+   "name": "秋田川チョウセンアカシジミの里",
+   "prefecture": "岩手県",
+   "address": "岩手県九戸郡野田村",
+   "lat": 40.11031,
+   "lng": 141.81769,
+   "description": "位於岩手縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-009",
+   "name": "東和町の源氏ボタル生息地",
+   "prefecture": "宮城県",
+   "address": "宮城県登米郡東和町",
+   "lat": 38.74267,
+   "lng": 141.31714,
+   "description": "位於宮城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-010",
+   "name": "東沢ゲンジボタル保護地",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.25542,
+   "lng": 140.33961,
+   "description": "位於山形縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-011",
+   "name": "小野川 ホタルの里",
+   "prefecture": "山形県",
+   "address": "山形県米沢市",
+   "lat": 37.9222,
+   "lng": 140.1167,
+   "description": "位於山形縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-012",
+   "name": "ギフチョウ・ヒメギフチョウ混棲地域",
+   "prefecture": "山形県",
+   "address": "山形県北村山郡大石田町",
+   "lat": 38.59383,
+   "lng": 140.37267,
+   "description": "位於山形縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-013",
+   "name": "人と蝶ふれあう里",
+   "prefecture": "山形県",
+   "address": "山形県西置賜郡小国町",
+   "lat": 38.06144,
+   "lng": 139.74336,
+   "description": "位於山形縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-014",
+   "name": "川西町チョウとトンボと古墳の公園",
+   "prefecture": "山形県",
+   "address": "山形県東置賜郡川西町",
+   "lat": 38.0045,
+   "lng": 140.04581,
+   "description": "位於山形縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-015",
+   "name": "白井新田のハッチョウトンボ棲息地",
+   "prefecture": "山形県",
+   "address": "山形県飽海郡遊佐町",
+   "lat": 39.040924,
+   "lng": 139.948951,
+   "description": "位於山形縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-016",
+   "name": "郡山市麓山公園弁天池",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.4003,
+   "lng": 140.3597,
+   "description": "位於福島縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-017",
+   "name": "横根オオムラサキ棲息地",
+   "prefecture": "茨城県",
+   "address": "茨城県下妻市",
+   "lat": 36.199983,
+   "lng": 139.985434,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-018",
+   "name": "あやめ蛍の里",
+   "prefecture": "茨城県",
+   "address": "茨城県行方郡潮来町",
+   "lat": 35.937617,
+   "lng": 140.551934,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-019",
+   "name": "七ツ洞",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.36583,
+   "lng": 140.47125,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-020",
+   "name": "常照寺池",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.36583,
+   "lng": 140.47125,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-021",
+   "name": "ゆかりの森",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.08347,
+   "lng": 140.07644,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-022",
+   "name": "氷河期の里",
+   "prefecture": "茨城県",
+   "address": "茨城県久慈郡大子町",
+   "lat": 36.764167,
+   "lng": 140.363611,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-023",
+   "name": "ハッチョウトンボの里",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.59914,
+   "lng": 140.6515,
+   "description": "位於茨城縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-024",
+   "name": "ミヤコタナゴ保護地",
+   "prefecture": "栃木県",
+   "address": "栃木県大田原市",
+   "lat": 36.87097,
+   "lng": 140.01594,
+   "description": "位於栃木縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-025",
+   "name": "イトヨ棲息地",
+   "prefecture": "栃木県",
+   "address": "栃木県大田原市",
+   "lat": 36.87097,
+   "lng": 140.01594,
+   "description": "位於栃木縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-026",
+   "name": "名草ほたるの里",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.34017,
+   "lng": 139.44972,
+   "description": "位於栃木縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-027",
+   "name": "黒川",
+   "prefecture": "群馬県",
+   "address": "群馬県桐生市",
+   "lat": 36.40533,
+   "lng": 139.33047,
+   "description": "位於群馬縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-028",
+   "name": "ホタルの里",
+   "prefecture": "群馬県",
+   "address": "群馬県太田市",
+   "lat": 36.29114,
+   "lng": 139.37539,
+   "description": "位於群馬縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-029",
+   "name": "おらが里のホタル観賞地",
+   "prefecture": "群馬県",
+   "address": "群馬県利根郡月夜野町",
+   "lat": 36.67864,
+   "lng": 138.99906,
+   "description": "位於群馬縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-030",
+   "name": "箱島鳴沢ホタル園",
+   "prefecture": "群馬県",
+   "address": "群馬県吾妻郡東村",
+   "lat": 36.537778,
+   "lng": 138.928611,
+   "description": "位於群馬縣的生物棲地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E5%B3%B6%E6%B9%A7%E6%B0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-031",
+   "name": "ムサシトミヨ生息地",
+   "prefecture": "埼玉県",
+   "address": "埼玉県熊谷市",
+   "lat": 36.14739,
+   "lng": 139.38864,
+   "description": "位於埼玉縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-032",
+   "name": "ほたるの里",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川口市",
+   "lat": 35.80758,
+   "lng": 139.72414,
+   "description": "位於埼玉縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-033",
+   "name": "オオムラサキの森",
+   "prefecture": "埼玉県",
+   "address": "埼玉県比企郡嵐山町",
+   "lat": 36.05653,
+   "lng": 139.3205,
+   "description": "位於埼玉縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-034",
+   "name": "源氏ぼたるの里",
+   "prefecture": "千葉県",
+   "address": "千葉県夷隅郡大原町",
+   "lat": 35.25389,
+   "lng": 140.38511,
+   "description": "位於千葉縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-035",
+   "name": "杉並区善福寺公園",
+   "prefecture": "東京都",
+   "address": "東京都杉並区",
+   "lat": 35.71313,
+   "lng": 139.597176,
+   "description": "位於東京都的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-036",
+   "name": "横浜自然観察の森",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市栄区",
+   "lat": 35.3425,
+   "lng": 139.586111,
+   "description": "位於神奈川縣的生物棲地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E8%87%AA%E7%84%B6%E8%A6%B3%E5%AF%9F%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Nature Sanctuary",
+     "description": "A wildlife habitat in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的生物栖地。"
+    },
+    "ja": {
+     "description": "神奈川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-037",
+   "name": "鎌倉市大町逆川",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.3192,
+   "lng": 139.5472,
+   "description": "位於神奈川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-038",
+   "name": "秦野市ホタル生息地",
+   "prefecture": "神奈川県",
+   "address": "神奈川県秦野市",
+   "lat": 35.37472,
+   "lng": 139.22011,
+   "description": "位於神奈川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-039",
+   "name": "七沢ホタルの里",
+   "prefecture": "神奈川県",
+   "address": "神奈川県厚木市",
+   "lat": 35.448962,
+   "lng": 139.266011,
+   "description": "位於神奈川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-040",
+   "name": "ホタルの里 寄",
+   "prefecture": "神奈川県",
+   "address": "神奈川県足柄上郡松田町",
+   "lat": 35.348056,
+   "lng": 139.139444,
+   "description": "位於神奈川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-041",
+   "name": "松葉沢ホタル生息地",
+   "prefecture": "神奈川県",
+   "address": "神奈川県愛甲郡愛川町",
+   "lat": 35.52881,
+   "lng": 139.32164,
+   "description": "位於神奈川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-042",
+   "name": "ほたるの里越路町",
+   "prefecture": "新潟県",
+   "address": "新潟県三島郡越路町",
+   "lat": 37.39406,
+   "lng": 138.78886,
+   "description": "位於新潟縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-043",
+   "name": "あしつき公園",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.75406,
+   "lng": 137.02567,
+   "description": "位於富山縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-044",
+   "name": "羽咋市ホクリクサンショウウオの里",
+   "prefecture": "石川県",
+   "address": "石川県羽咋市",
+   "lat": 36.89361,
+   "lng": 136.77897,
+   "description": "位於石川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-045",
+   "name": "一乗谷ゲンジボタルの里",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.06406,
+   "lng": 136.21958,
+   "description": "位於福井縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-046",
+   "name": "国蝶オオムラサキ観察遊歩道",
+   "prefecture": "山梨県",
+   "address": "山梨県北巨摩郡長坂町",
+   "lat": 35.82625,
+   "lng": 138.36642,
+   "description": "位於山梨縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-047",
+   "name": "ホタルの里一色",
+   "prefecture": "山梨県",
+   "address": "山梨県西八代郡下部町",
+   "lat": 35.44667,
+   "lng": 138.47975,
+   "description": "位於山梨縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-048",
+   "name": "小田川ほたるの里",
+   "prefecture": "山梨県",
+   "address": "山梨県韮崎市",
+   "lat": 35.75871,
+   "lng": 138.431019,
+   "description": "位於山梨縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-049",
+   "name": "上川源氏ホタルの里づくり",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.036256,
+   "lng": 138.105015,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-050",
+   "name": "立石公園 国蝶オオムラサキの里づくり",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.03914,
+   "lng": 138.11403,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-051",
+   "name": "ほたるの里たつの",
+   "prefecture": "長野県",
+   "address": "長野県上伊那郡辰野町",
+   "lat": 35.98242,
+   "lng": 137.98756,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-052",
+   "name": "飯田市ギフチョウ公園",
+   "prefecture": "長野県",
+   "address": "長野県飯田市",
+   "lat": 35.51481,
+   "lng": 137.82183,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-053",
+   "name": "大妻籠花菖蒲園",
+   "prefecture": "長野県",
+   "address": "長野県木曽郡南木曽町",
+   "lat": 35.60367,
+   "lng": 137.60883,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-054",
+   "name": "大町市農具川ゲンジボタルの里",
+   "prefecture": "長野県",
+   "address": "長野県大町市",
+   "lat": 36.50297,
+   "lng": 137.85117,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-055",
+   "name": "長野市安茂里地籍犀川左岸 コムラサキ集団生息地",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.63925,
+   "lng": 138.158504,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-056",
+   "name": "木島平村柳久保地区",
+   "prefecture": "長野県",
+   "address": "長野県下高井郡杵島平村",
+   "lat": 36.860405,
+   "lng": 138.464316,
+   "description": "位於長野縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-057",
+   "name": "岐阜市西郷板屋川ホタルの里",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.42625,
+   "lng": 136.75944,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-058",
+   "name": "トンボ天国",
+   "prefecture": "岐阜県",
+   "address": "岐阜県羽島郡笠松町",
+   "lat": 35.36717,
+   "lng": 136.76322,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-059",
+   "name": "杭瀬川の蛍生息地",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市",
+   "lat": 35.35994,
+   "lng": 136.61269,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-060",
+   "name": "本巣町源氏ボタル",
+   "prefecture": "岐阜県",
+   "address": "岐阜県本巣郡本巣町",
+   "lat": 35.48306,
+   "lng": 136.67878,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-061",
+   "name": "寺田川",
+   "prefecture": "岐阜県",
+   "address": "岐阜県関市",
+   "lat": 35.508176,
+   "lng": 136.916584,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-062",
+   "name": "美濃市神洞ホタルの里",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃市",
+   "lat": 35.54475,
+   "lng": 136.90756,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-063",
+   "name": "三和町源氏ボタル生息地",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃加茂市",
+   "lat": 35.44022,
+   "lng": 137.01567,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-064",
+   "name": "堀田川のホタル",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那郡蛭川村",
+   "lat": 35.52281,
+   "lng": 137.38192,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-065",
+   "name": "門和佐川流域のゲンジボタル",
+   "prefecture": "岐阜県",
+   "address": "岐阜県益田郡下呂町",
+   "lat": 35.708563,
+   "lng": 137.288203,
+   "description": "位於岐阜縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-066",
+   "name": "桶ヶ谷沼",
+   "prefecture": "静岡県",
+   "address": "静岡県磐田市",
+   "lat": 34.741667,
+   "lng": 137.883333,
+   "description": "位於靜岡縣的生物棲地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%B6%E3%83%B6%E8%B0%B7%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okegaya Marsh",
+     "description": "A wildlife habitat in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的生物栖地。"
+    },
+    "ja": {
+     "description": "静岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-067",
+   "name": "川根町 野守の池",
+   "prefecture": "静岡県",
+   "address": "静岡県榛原郡川根町",
+   "lat": 34.94281,
+   "lng": 138.07725,
+   "description": "位於靜岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-068",
+   "name": "上石野 ホタルの里",
+   "prefecture": "静岡県",
+   "address": "静岡県袋井市",
+   "lat": 34.75017,
+   "lng": 137.92467,
+   "description": "位於靜岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-069",
+   "name": "柿田川",
+   "prefecture": "静岡県",
+   "address": "静岡県駿東郡清水町",
+   "lat": 35.098489,
+   "lng": 138.900526,
+   "description": "位於靜岡縣的生物棲地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E7%94%B0%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakita River",
+     "description": "A wildlife habitat in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的生物栖地。"
+    },
+    "ja": {
+     "description": "静岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-070",
+   "name": "小田貫湿原",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.368889,
+   "lng": 138.551389,
+   "description": "位於靜岡縣的生物棲地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E8%B2%AB%E6%B9%BF%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kodanuki Wetland",
+     "description": "A wildlife habitat in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的生物栖地。"
+    },
+    "ja": {
+     "description": "静岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-071",
+   "name": "岡崎市源氏蛍発生地",
+   "prefecture": "愛知県",
+   "address": "愛知県岡崎市",
+   "lat": 34.95472,
+   "lng": 137.17303,
+   "description": "位於愛知縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-072",
+   "name": "ほたるの飛びかう町づくり",
+   "prefecture": "愛知県",
+   "address": "愛知県知多郡阿久比町",
+   "lat": 34.93286,
+   "lng": 136.91533,
+   "description": "位於愛知縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-073",
+   "name": "石山源氏蛍",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.017785,
+   "lng": 135.854812,
+   "description": "位於滋賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-074",
+   "name": "守山市鳩の森公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県守山市",
+   "lat": 35.05892,
+   "lng": 135.99425,
+   "description": "位於滋賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-075",
+   "name": "愛知川河辺林",
+   "prefecture": "滋賀県",
+   "address": "滋賀県八日市市、湖東町",
+   "lat": 35.12939,
+   "lng": 136.24619,
+   "description": "位於滋賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-076",
+   "name": "かぶと山蝶の楽園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県坂田郡近江町",
+   "lat": 35.33728,
+   "lng": 136.30414,
+   "description": "位於滋賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-077",
+   "name": "ホタルの町山東町",
+   "prefecture": "滋賀県",
+   "address": "滋賀県坂田郡山東町",
+   "lat": 35.36156,
+   "lng": 136.37017,
+   "description": "位於滋賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-078",
+   "name": "八木町ホタルの里",
+   "prefecture": "京都府",
+   "address": "京都府船井郡八木町",
+   "lat": 35.070327,
+   "lng": 135.525022,
+   "description": "位於京都府的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-079",
+   "name": "ガラシャの里 味土野",
+   "prefecture": "京都府",
+   "address": "京都府竹野郡弥栄町",
+   "lat": 35.674586,
+   "lng": 135.170806,
+   "description": "位於京都府的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-080",
+   "name": "住吉川上流",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市東灘区",
+   "lat": 34.69017,
+   "lng": 135.19544,
+   "description": "位於兵庫縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-081",
+   "name": "あまがさきホタルの里",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.73383,
+   "lng": 135.40633,
+   "description": "位於兵庫縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-082",
+   "name": "山口町のモリアオガエル",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.73764,
+   "lng": 135.34175,
+   "description": "位於兵庫縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-083",
+   "name": "米地川",
+   "prefecture": "兵庫県",
+   "address": "兵庫県養父郡養父町",
+   "lat": 35.379583,
+   "lng": 134.776694,
+   "description": "位於兵庫縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-084",
+   "name": "ホタルの森",
+   "prefecture": "兵庫県",
+   "address": "兵庫県多紀郡丹南町",
+   "lat": 35.06661,
+   "lng": 135.18497,
+   "description": "位於兵庫縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-085",
+   "name": "山の辺の道トンボ・チョウ・ホタルの里",
+   "prefecture": "奈良県",
+   "address": "奈良県天理市",
+   "lat": 34.5967,
+   "lng": 135.8372,
+   "description": "位於奈良縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-086",
+   "name": "明日香国蝶オオムラサキの里",
+   "prefecture": "奈良県",
+   "address": "奈良県高市郡明日香村",
+   "lat": 34.471306,
+   "lng": 135.820722,
+   "description": "位於奈良縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-087",
+   "name": "かつらぎ町天野の里",
+   "prefecture": "和歌山県",
+   "address": "和歌山県伊都郡かつらぎ町",
+   "lat": 34.29647,
+   "lng": 135.50375,
+   "description": "位於和歌山縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-088",
+   "name": "源氏ホタルを育てる会",
+   "prefecture": "和歌山県",
+   "address": "和歌山県那賀郡貴志川町",
+   "lat": 34.21828,
+   "lng": 135.31406,
+   "description": "位於和歌山縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-089",
+   "name": "鳥取市ホタルの里",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.49439,
+   "lng": 134.22161,
+   "description": "位於鳥取縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-090",
+   "name": "猪目川のカジカガエル",
+   "prefecture": "島根県",
+   "address": "島根県平田市",
+   "lat": 35.43511,
+   "lng": 132.82242,
+   "description": "位於島根縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-091",
+   "name": "ほくぼうホタルの里",
+   "prefecture": "岡山県",
+   "address": "岡山県上房郡北房町",
+   "lat": 34.96161,
+   "lng": 133.63292,
+   "description": "位於岡山縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-092",
+   "name": "谷迫川ホタルの里",
+   "prefecture": "広島県",
+   "address": "広島県広島市安芸区",
+   "lat": 34.3914,
+   "lng": 132.4519,
+   "description": "位於廣島縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-093",
+   "name": "おくはたホタルの里",
+   "prefecture": "広島県",
+   "address": "広島県広島市安佐南区",
+   "lat": 34.3914,
+   "lng": 132.4519,
+   "description": "位於廣島縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-094",
+   "name": "ホタルの里づくり",
+   "prefecture": "広島県",
+   "address": "広島県東広島市",
+   "lat": 34.4264,
+   "lng": 132.7433,
+   "description": "位於廣島縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-095",
+   "name": "宮野ホタルの里",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.17803,
+   "lng": 131.47378,
+   "description": "位於山口縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-096",
+   "name": "一の坂川ホタルロード",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.17803,
+   "lng": 131.47378,
+   "description": "位於山口縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-097",
+   "name": "木屋川ゲンジボタル",
+   "prefecture": "山口県",
+   "address": "山口県豊浦郡豊田町",
+   "lat": 34.21092,
+   "lng": 131.069617,
+   "description": "位於山口縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-098",
+   "name": "美郷のホタル生息地",
+   "prefecture": "徳島県",
+   "address": "徳島県麻植郡美郷村",
+   "lat": 34.01411,
+   "lng": 134.28755,
+   "description": "位於德島縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-099",
+   "name": "塩江町ホタルの里",
+   "prefecture": "香川県",
+   "address": "香川県香川郡塩江町",
+   "lat": 34.19639,
+   "lng": 134.0415,
+   "description": "位於香川縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-100",
+   "name": "今治市ホタルの里",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.06617,
+   "lng": 132.99778,
+   "description": "位於愛媛縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-101",
+   "name": "双海町翠地区ほたるの里",
+   "prefecture": "愛媛県",
+   "address": "愛媛県伊予郡双海町",
+   "lat": 33.68722,
+   "lng": 132.63844,
+   "description": "位於愛媛縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-102",
+   "name": "トンボ自然公園",
+   "prefecture": "高知県",
+   "address": "高知県中村市",
+   "lat": 32.98548,
+   "lng": 132.916888,
+   "description": "位於高知縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-103",
+   "name": "室見川中上流一帯のほたる",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市早良区",
+   "lat": 33.59014,
+   "lng": 130.40172,
+   "description": "位於福岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-104",
+   "name": "小熊野川ホタルの里",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市小倉北区",
+   "lat": 33.88342,
+   "lng": 130.87519,
+   "description": "位於福岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-105",
+   "name": "ホタルの里若宮町",
+   "prefecture": "福岡県",
+   "address": "福岡県鞍手郡若宮町",
+   "lat": 33.73158,
+   "lng": 130.62778,
+   "description": "位於福岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-106",
+   "name": "牛頸ホタルの里",
+   "prefecture": "福岡県",
+   "address": "福岡県大野城市",
+   "lat": 33.503888,
+   "lng": 130.470892,
+   "description": "位於福岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-107",
+   "name": "ホタルの里",
+   "prefecture": "福岡県",
+   "address": "福岡県直方市",
+   "lat": 33.74414,
+   "lng": 130.72967,
+   "description": "位於福岡縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-108",
+   "name": "祇園川のゲンジボタル",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城郡小城町",
+   "lat": 33.29403,
+   "lng": 130.199,
+   "description": "位於佐賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-109",
+   "name": "ホタルの里有田町",
+   "prefecture": "佐賀県",
+   "address": "佐賀県西松浦郡有田町",
+   "lat": 33.21064,
+   "lng": 129.84903,
+   "description": "位於佐賀縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-110",
+   "name": "本河内高部貯水池上流",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.749607,
+   "lng": 129.897547,
+   "description": "位於長崎縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-111",
+   "name": "熊本市江津湖ホタルの里",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.803,
+   "lng": 130.70786,
+   "description": "位於熊本縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-112",
+   "name": "山鹿市一ツ目池のホタル",
+   "prefecture": "熊本県",
+   "address": "熊本県山鹿市",
+   "lat": 33.0175,
+   "lng": 130.69125,
+   "description": "位於熊本縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-113",
+   "name": "轟公園と下津深江川",
+   "prefecture": "熊本県",
+   "address": "熊本県天草郡天草町",
+   "lat": 32.37458,
+   "lng": 129.99667,
+   "description": "位於熊本縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-114",
+   "name": "菊池ホタルの里",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市",
+   "lat": 32.97944,
+   "lng": 130.81325,
+   "description": "位於熊本縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-115",
+   "name": "松島町永浦島のハクセンシオマネキ",
+   "prefecture": "熊本県",
+   "address": "熊本県天草郡松島町",
+   "lat": 32.50608,
+   "lng": 130.42725,
+   "description": "位於熊本縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-116",
+   "name": "宝泉寺温泉ゲンジボタル生息地",
+   "prefecture": "大分県",
+   "address": "大分県玖珠郡九重町",
+   "lat": 33.22844,
+   "lng": 131.18878,
+   "description": "位於大分縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-117",
+   "name": "大分市七瀬川ホタル保護地区",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.23956,
+   "lng": 131.60936,
+   "description": "位於大分縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-118",
+   "name": "小林市出の山公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県小林市",
+   "lat": 31.99672,
+   "lng": 130.97258,
+   "description": "位於宮崎縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にあるいきものの里。"
+    }
+   }
+  },
+  {
+   "id": "ikimono-no-sato-119",
+   "name": "ツマベニチョウの舞う里",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県指宿市、山川町",
+   "lat": 31.2528,
+   "lng": 130.6331,
+   "description": "位於鹿兒島縣的生物棲地。",
+   "source_url": "https://j100s.com/ikimononosato.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的生物棲地。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的生物栖地。"
+    },
+    "en": {
+     "description": "A wildlife habitat in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にあるいきものの里。"
+    }
+   }
+  }
+ ]
+}

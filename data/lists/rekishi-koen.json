@@ -1,0 +1,6682 @@
+{
+ "id": "rekishi-koen",
+ "name": "日本の歴史公園100選",
+ "description": "為紀念都市公園法50週年而選定的歷史公園，分兩次選定共250處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%AD%B4%E5%8F%B2%E5%85%AC%E5%9C%92100%E9%81%B8",
+  "https://j100s.com/rekishikouen.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "為紀念都市公園法50週年而選定的歷史公園，分兩次選定共250處。"
+  },
+  "zh-Hans": {
+   "description": "为纪念都市公园法50周年而选定的历史公园，分两次选定共250处。"
+  },
+  "en": {
+   "name": "100 Historical Parks",
+   "description": "Historical parks chosen for the 50th anniversary of the City Park Act: 250 in two rounds."
+  },
+  "ja": {
+   "description": "都市公園法施行50周年を記念して選定された歴史公園。2回で計250か所。",
+   "name": "日本の歴史公園100選"
+  }
+ },
+ "places": [
+  {
+   "id": "rekishi-koen-001",
+   "name": "大通公園",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.059722,
+   "lng": 141.346389,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odori Park",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-002",
+   "name": "中島公園",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.047346,
+   "lng": 141.354378,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakajima Park",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-003",
+   "name": "函館公園",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.756667,
+   "lng": 140.716111,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakodate Park",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-004",
+   "name": "見晴公園",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.791944,
+   "lng": 140.802778,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%99%B4%E5%85%AC%E5%9C%92_%28%E5%87%BD%E9%A4%A8%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miharashi Park",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-005",
+   "name": "五稜郭公園",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.7969,
+   "lng": 140.756961,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A8%9C%E9%83%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goryōkaku",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-006",
+   "name": "元町公園",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.765278,
+   "lng": 140.709444,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Motomachi Park",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-007",
+   "name": "函館山緑地",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.759167,
+   "lng": 140.704444,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hakodate",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-008",
+   "name": "春採公園",
+   "prefecture": "北海道",
+   "address": "北海道釧路市",
+   "lat": 42.973333,
+   "lng": 144.404167,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%8E%A1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-009",
+   "name": "緑ヶ丘公園",
+   "prefecture": "北海道",
+   "address": "北海道帯広市",
+   "lat": 42.905778,
+   "lng": 143.186806,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B7%91%E3%83%B6%E4%B8%98%E5%85%AC%E5%9C%92_%28%E5%B8%AF%E5%BA%83%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Midorigaoka Park",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-010",
+   "name": "明治公園",
+   "prefecture": "北海道",
+   "address": "北海道根室市",
+   "lat": 43.334722,
+   "lng": 145.598611,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E5%85%AC%E5%9C%92_%28%E6%A0%B9%E5%AE%A4%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-011",
+   "name": "戸切地陣屋跡史跡公園",
+   "prefecture": "北海道",
+   "address": "北海道北斗市",
+   "lat": 41.854222,
+   "lng": 140.619389,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E5%88%87%E5%9C%B0%E9%99%A3%E5%B1%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hekirichi Bastion Fort",
+     "description": "A historical park in Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-012",
+   "name": "松前公園",
+   "prefecture": "北海道",
+   "address": "北海道松前町",
+   "lat": 41.430325,
+   "lng": 140.1086,
+   "description": "位於北海道的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%89%8D%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-013",
+   "name": "青森県総合運動公園(遺跡区域)",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.80636,
+   "lng": 140.70617,
+   "description": "位於青森縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E7%9C%8C%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aomori Prefectural General Sports Park",
+     "description": "A historical park in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的历史公园。"
+    },
+    "ja": {
+     "description": "青森県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-014",
+   "name": "合浦公園",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.83,
+   "lng": 140.779167,
+   "description": "位於青森縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%88%E6%B5%A6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gappo Park",
+     "description": "A historical park in Aomori Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於青森縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的历史公园。"
+    },
+    "ja": {
+     "description": "青森県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-015",
+   "name": "鷹揚公園",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.608028,
+   "lng": 140.463806,
+   "description": "位於青森縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-016",
+   "name": "城山公園",
+   "prefecture": "青森県",
+   "address": "青森県三戸町",
+   "lat": 40.38119,
+   "lng": 141.264186,
+   "description": "位於青森縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%88%B8%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-017",
+   "name": "岩手公園",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.69995,
+   "lng": 141.15011,
+   "description": "位於岩手縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-018",
+   "name": "高田松原公園",
+   "prefecture": "岩手県",
+   "address": "岩手県陸前高田市",
+   "lat": 39.02042,
+   "lng": 141.63306,
+   "description": "位於岩手縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-019",
+   "name": "青葉山公園",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.25475,
+   "lng": 140.856972,
+   "description": "位於宮城縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E8%91%89%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aobayama park",
+     "description": "A historical park in Miyagi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮城縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的历史公园。"
+    },
+    "ja": {
+     "description": "宮城県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-020",
+   "name": "西公園・定禅寺通緑地・勾当台公園",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.262167,
+   "lng": 140.861778,
+   "description": "位於宮城縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%85%AC%E5%9C%92_%28%E4%BB%99%E5%8F%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-021",
+   "name": "益岡公園",
+   "prefecture": "宮城県",
+   "address": "宮城県白石市",
+   "lat": 38.00244,
+   "lng": 140.61989,
+   "description": "位於宮城縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-022",
+   "name": "高清水公園(秋田城史跡公園)",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.74,
+   "lng": 140.083333,
+   "description": "位於秋田縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takashimizu Park",
+     "description": "A historical park in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的历史公园。"
+    },
+    "ja": {
+     "description": "秋田県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-023",
+   "name": "千秋公園",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.723481,
+   "lng": 140.123242,
+   "description": "位於秋田縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E7%94%B0%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-024",
+   "name": "横手公園",
+   "prefecture": "秋田県",
+   "address": "秋田県横手市",
+   "lat": 39.321061,
+   "lng": 140.569228,
+   "description": "位於秋田縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%89%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokote Park",
+     "description": "A historical park in Akita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於秋田縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的历史公园。"
+    },
+    "ja": {
+     "description": "秋田県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-025",
+   "name": "本荘公園",
+   "prefecture": "秋田県",
+   "address": "秋田県由利本荘市",
+   "lat": 39.384722,
+   "lng": 140.0475,
+   "description": "位於秋田縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E8%8D%98%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-026",
+   "name": "中央公園",
+   "prefecture": "秋田県",
+   "address": "秋田県小坂町",
+   "lat": 40.3331,
+   "lng": 140.7361,
+   "description": "位於秋田縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-027",
+   "name": "霞城公園",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.255417,
+   "lng": 140.328056,
+   "description": "位於山形縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kajō Park",
+     "description": "A historical park in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的历史公园。"
+    },
+    "ja": {
+     "description": "山形県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-028",
+   "name": "鶴岡公園",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.728167,
+   "lng": 139.825417,
+   "description": "位於山形縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuruoka Park",
+     "description": "A historical park in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的历史公园。"
+    },
+    "ja": {
+     "description": "山形県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-029",
+   "name": "日和山公園",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.919139,
+   "lng": 139.828,
+   "description": "位於山形縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%92%8C%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%85%92%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiyoriyama Park",
+     "description": "A historical park in Yamagata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山形縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的历史公园。"
+    },
+    "ja": {
+     "description": "山形県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-030",
+   "name": "鶴ヶ城公園",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.487778,
+   "lng": 139.929722,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%BE%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-031",
+   "name": "開成山公園",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.398056,
+   "lng": 140.358056,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaiseizan Park",
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-032",
+   "name": "麓山公園",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.394028,
+   "lng": 140.375306,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BA%93%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hayama Park",
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-033",
+   "name": "南湖公園",
+   "prefecture": "福島県",
+   "address": "福島県白河市",
+   "lat": 37.11,
+   "lng": 140.22,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanko Park",
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-034",
+   "name": "城山公園",
+   "prefecture": "福島県",
+   "address": "福島県白河市",
+   "lat": 37.12631,
+   "lng": 140.21092,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-035",
+   "name": "馬陵公園",
+   "prefecture": "福島県",
+   "address": "福島県相馬市",
+   "lat": 37.79667,
+   "lng": 140.91964,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-036",
+   "name": "霞ヶ城公園",
+   "prefecture": "福島県",
+   "address": "福島県二本松市",
+   "lat": 37.58486,
+   "lng": 140.43117,
+   "description": "位於福島縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-037",
+   "name": "偕楽園",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.37306,
+   "lng": 140.456214,
+   "description": "位於茨城縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kairaku-en",
+     "description": "A historical park in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的历史公园。"
+    },
+    "ja": {
+     "description": "茨城県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-038",
+   "name": "弘道館公園",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.375278,
+   "lng": 140.476944,
+   "description": "位於茨城縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E9%81%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōdōkan",
+     "description": "A historical park in Ibaraki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於茨城縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的历史公园。"
+    },
+    "ja": {
+     "description": "茨城県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-039",
+   "name": "宇都宮城址公園",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.554444,
+   "lng": 139.885833,
+   "description": "位於栃木縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsunomiya Castle Ruins Park",
+     "description": "A historical park in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的历史公园。"
+    },
+    "ja": {
+     "description": "栃木県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-040",
+   "name": "栃木県日光田母沢御用邸記念公園",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.7525,
+   "lng": 139.591389,
+   "description": "位於栃木縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E7%94%B0%E6%AF%8D%E6%B2%A2%E5%BE%A1%E7%94%A8%E9%82%B8%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nikkō Tamozawa Imperial Villa Memorial Park",
+     "description": "A historical park in Tochigi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於栃木縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的历史公园。"
+    },
+    "ja": {
+     "description": "栃木県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-041",
+   "name": "大室公園",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.387472,
+   "lng": 139.200528,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%A4%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōmuro Park",
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-042",
+   "name": "上毛野はにわの里公園",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.378889,
+   "lng": 138.986111,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%AF%9B%E9%87%8E%E3%81%AF%E3%81%AB%E3%82%8F%E3%81%AE%E9%87%8C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamitsukeno Haniwa no Sato Park",
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-043",
+   "name": "西山公園",
+   "prefecture": "群馬県",
+   "address": "群馬県太田市",
+   "lat": 36.29114,
+   "lng": 139.37539,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-044",
+   "name": "沼田公園",
+   "prefecture": "群馬県",
+   "address": "群馬県沼田市",
+   "lat": 36.648417,
+   "lng": 139.040111,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E7%94%B0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Numata Park",
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-045",
+   "name": "群馬県立つつじが岡公園",
+   "prefecture": "群馬県",
+   "address": "群馬県館林市",
+   "lat": 36.242556,
+   "lng": 139.553083,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%A4%E3%81%98%E3%81%8C%E5%B2%A1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsutsujigaoka Park",
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-046",
+   "name": "甘楽総合公園",
+   "prefecture": "群馬県",
+   "address": "群馬県甘楽町",
+   "lat": 36.243,
+   "lng": 138.92175,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-047",
+   "name": "矢瀬親水公園",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.697556,
+   "lng": 138.98125,
+   "description": "位於群馬縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%9C%88%E5%A4%9C%E9%87%8E%E7%9F%A2%E7%80%AC%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roadside station Tsukiyono-Yaze Shinsui koen",
+     "description": "A historical park in Gunma Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於群馬縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的历史公园。"
+    },
+    "ja": {
+     "description": "群馬県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-048",
+   "name": "見沼通船堀公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市",
+   "lat": 35.863028,
+   "lng": 139.707556,
+   "description": "位於埼玉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%8B%E6%B2%BC%E9%80%9A%E8%88%B9%E5%A0%80%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minuma Tsūsenbori Park",
+     "description": "A historical park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的历史公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-049",
+   "name": "さきたま古墳公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県行田市",
+   "lat": 36.128333,
+   "lng": 139.479444,
+   "description": "位於埼玉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8D%E3%81%9F%E3%81%BE%E5%8F%A4%E5%A2%B3%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakitama Kofun Park",
+     "description": "A historical park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的历史公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-050",
+   "name": "水子貝塚公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県富士見市",
+   "lat": 35.8455,
+   "lng": 139.561194,
+   "description": "位於埼玉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%AD%90%E8%B2%9D%E5%A1%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mizuko Shell Mound",
+     "description": "A historical park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的历史公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-051",
+   "name": "鉢形城公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県寄居町",
+   "lat": 36.1092,
+   "lng": 139.196,
+   "description": "位於埼玉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%A2%E5%BD%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachigata Castle",
+     "description": "A historical park in Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的历史公园。"
+    },
+    "ja": {
+     "description": "埼玉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-052",
+   "name": "加曽利貝塚公園",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.623333,
+   "lng": 140.164722,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasori Shell Mound",
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-053",
+   "name": "城山公園",
+   "prefecture": "千葉県",
+   "address": "千葉県館山市",
+   "lat": 34.99658,
+   "lng": 139.86997,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-054",
+   "name": "戸定が丘歴史公園",
+   "prefecture": "千葉県",
+   "address": "千葉県松戸市",
+   "lat": 35.77727,
+   "lng": 139.89941,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E5%AE%9A%E9%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tojō Park",
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-055",
+   "name": "三里塚記念公園",
+   "prefecture": "千葉県",
+   "address": "千葉県成田市",
+   "lat": 35.751089,
+   "lng": 140.387349,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-056",
+   "name": "諏訪尾余緑地及び鏑木緑地保全地区",
+   "prefecture": "千葉県",
+   "address": "千葉県佐倉市",
+   "lat": 35.72347,
+   "lng": 140.22394,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-057",
+   "name": "佐倉城址公園",
+   "prefecture": "千葉県",
+   "address": "千葉県佐倉市",
+   "lat": 35.721989,
+   "lng": 140.216717,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakura Castle",
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-058",
+   "name": "横利根閘門ふれあい公園",
+   "prefecture": "千葉県",
+   "address": "千葉県香取市",
+   "lat": 35.89772,
+   "lng": 140.49919,
+   "description": "位於千葉縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於千葉縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Chiba Prefecture."
+    },
+    "ja": {
+     "description": "千葉県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-059",
+   "name": "日比谷公園",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.673798,
+   "lng": 139.756283,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%AF%94%E8%B0%B7%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hibiya Park",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-060",
+   "name": "浜離宮恩賜庭園",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.66,
+   "lng": 139.762,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%9B%A2%E5%AE%AE%E6%81%A9%E8%B3%9C%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamarikyu Gardens",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-061",
+   "name": "中央区立十思公園",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.69061,
+   "lng": 139.77711,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%80%9D%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-062",
+   "name": "旧古河庭園",
+   "prefecture": "東京都",
+   "address": "東京都北区",
+   "lat": 35.74297,
+   "lng": 139.74669,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyu-Furukawa Gardens",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-063",
+   "name": "北区立飛鳥山公園",
+   "prefecture": "東京都",
+   "address": "東京都北区",
+   "lat": 35.75056,
+   "lng": 139.73889,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asukayama Park",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-064",
+   "name": "新宿御苑",
+   "prefecture": "東京都",
+   "address": "東京都新宿区、渋谷区",
+   "lat": 35.687169,
+   "lng": 139.710644,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinjuku Gyoen",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-065",
+   "name": "甘泉園公園",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.7117,
+   "lng": 139.7161,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%98%E6%B3%89%E5%9C%92%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kansen-en Park",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-066",
+   "name": "新江戸川公園",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.713111,
+   "lng": 139.722611,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%82%A5%E5%BE%8C%E7%B4%B0%E5%B7%9D%E5%BA%AD%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-067",
+   "name": "文京区立元町公園",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.708,
+   "lng": 139.75225,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-068",
+   "name": "小石川後楽園",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.705111,
+   "lng": 139.749889,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koishikawa Kōrakuen Garden",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-069",
+   "name": "六義園",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.733056,
+   "lng": 139.746667,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rikugi Garden",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-070",
+   "name": "上野恩賜公園",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.714167,
+   "lng": 139.7725,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueno Imperial Grant Park",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-071",
+   "name": "旧岩崎邸庭園",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.70972,
+   "lng": 139.76778,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%B2%A9%E5%B4%8E%E9%82%B8%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyu-Iwasaki-tei Garden",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-072",
+   "name": "旧安田庭園",
+   "prefecture": "東京都",
+   "address": "東京都墨田区",
+   "lat": 35.698361,
+   "lng": 139.793694,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%AE%89%E7%94%B0%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyū Yasuda Garden",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-073",
+   "name": "町田市立薬師池公園",
+   "prefecture": "東京都",
+   "address": "東京都町田市",
+   "lat": 35.578889,
+   "lng": 139.447778,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%96%AC%E5%B8%AB%E6%B1%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yakushi-ike Park",
+     "description": "A historical park in Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-074",
+   "name": "下宅部遺跡はっけんのもり",
+   "prefecture": "東京都",
+   "address": "東京都東村山市",
+   "lat": 35.758903,
+   "lng": 139.470588,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-075",
+   "name": "国分寺市立歴史公園",
+   "prefecture": "東京都",
+   "address": "東京都国分寺市",
+   "lat": 35.692428,
+   "lng": 139.471811,
+   "description": "位於東京都的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-076",
+   "name": "横浜公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.444294,
+   "lng": 139.640397,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-077",
+   "name": "元町公園、港の見える丘公園、山手イタリア山庭園、山手公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.436722,
+   "lng": 139.643556,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%89%8B%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E5%B1%B1%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamate Italian Garden",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-078",
+   "name": "根岸森林公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.423056,
+   "lng": 139.638611,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%B2%B8%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Negishi Forest Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-079",
+   "name": "山下公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.445778,
+   "lng": 139.64975,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamashita Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-080",
+   "name": "大塚歳勝土公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.551417,
+   "lng": 139.580556,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E3%83%BB%E6%AD%B3%E5%8B%9D%E5%9C%9F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-081",
+   "name": "三笠公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.285194,
+   "lng": 139.673806,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%AC%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikasa Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-082",
+   "name": "ペリー公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.224167,
+   "lng": 139.711944,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%AA%E3%83%BC%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Perry Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-083",
+   "name": "鎌倉海浜公園稲村ガ崎地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.310556,
+   "lng": 139.543889,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamakura Seaside Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-084",
+   "name": "旧華頂宮邸庭園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.3192,
+   "lng": 139.5472,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-085",
+   "name": "小田原城址公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.25075,
+   "lng": 139.154778,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odawara Castle Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-086",
+   "name": "石垣山一夜城歴史公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.235417,
+   "lng": 139.127778,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B1%B1%E4%B8%80%E5%A4%9C%E5%9F%8E%E6%AD%B4%E5%8F%B2%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishigakiyama Ichiyajō Historical Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-087",
+   "name": "西海子公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.26461,
+   "lng": 139.15222,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-088",
+   "name": "小田原市郷土文化館松永記念館の庭園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.249694,
+   "lng": 139.154917,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82%E9%83%B7%E5%9C%9F%E6%96%87%E5%8C%96%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odawara Local Culture Museum",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-089",
+   "name": "秦野市立桜土手古墳公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県秦野市",
+   "lat": 35.37472,
+   "lng": 139.22011,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-090",
+   "name": "大磯城山公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県大磯町",
+   "lat": 35.306111,
+   "lng": 139.290361,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E5%A4%A7%E7%A3%AF%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oiso Joyama Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-091",
+   "name": "恩賜箱根公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.196389,
+   "lng": 139.025917,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E6%81%A9%E8%B3%9C%E7%AE%B1%E6%A0%B9%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onshi Hakone Park",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-092",
+   "name": "湯河原万葉公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県湯河原町",
+   "lat": 35.144972,
+   "lng": 139.071611,
+   "description": "位於神奈川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E5%85%AC%E5%9C%92_%28%E6%B9%AF%E6%B2%B3%E5%8E%9F%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Man'yō Park (Yugawara)",
+     "description": "A historical park in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的历史公园。"
+    },
+    "ja": {
+     "description": "神奈川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-093",
+   "name": "白山公園",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.914722,
+   "lng": 139.039167,
+   "description": "位於新潟縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%96%B0%E6%BD%9F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakusan Park",
+     "description": "A historical park in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的历史公园。"
+    },
+    "ja": {
+     "description": "新潟県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-094",
+   "name": "新発田城址公園",
+   "prefecture": "新潟県",
+   "address": "新潟県新発田市",
+   "lat": 37.954167,
+   "lng": 139.324722,
+   "description": "位於新潟縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%99%BA%E7%94%B0%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shibata Castle Ruins Park",
+     "description": "A historical park in Niigata Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於新潟縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的历史公园。"
+    },
+    "ja": {
+     "description": "新潟県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-095",
+   "name": "奉先堂公園",
+   "prefecture": "新潟県",
+   "address": "新潟県新発田市",
+   "lat": 37.930556,
+   "lng": 139.351667,
+   "description": "位於新潟縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8D%81%E5%85%AC%E9%87%8E%E5%BE%A1%E8%8C%B6%E5%B1%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-096",
+   "name": "斐太史跡公園",
+   "prefecture": "新潟県",
+   "address": "新潟県妙高市",
+   "lat": 37.02519,
+   "lng": 138.25353,
+   "description": "位於新潟縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-097",
+   "name": "高田公園",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.14786,
+   "lng": 138.23608,
+   "description": "位於新潟縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-098",
+   "name": "瓢湖水きん公園",
+   "prefecture": "新潟県",
+   "address": "新潟県阿賀野市",
+   "lat": 37.83444,
+   "lng": 139.226,
+   "description": "位於新潟縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-099",
+   "name": "富岩運河及び富岩運河環水公園",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.709444,
+   "lng": 137.213333,
+   "description": "位於富山縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fugan Canal Kansui Park",
+     "description": "A historical park in Toyama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於富山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的历史公园。"
+    },
+    "ja": {
+     "description": "富山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-100",
+   "name": "高岡古城公園",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.749167,
+   "lng": 137.020556,
+   "description": "位於富山縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-101",
+   "name": "兼六園及び金沢城公園",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.5643,
+   "lng": 136.6592,
+   "description": "位於石川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa Castle",
+     "description": "A historical park in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的历史公园。"
+    },
+    "ja": {
+     "description": "石川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-102",
+   "name": "卯辰山公園",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.573056,
+   "lng": 136.677778,
+   "description": "位於石川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%AF%E8%BE%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Utatsu",
+     "description": "A historical park in Ishikawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的历史公园。"
+    },
+    "ja": {
+     "description": "石川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-103",
+   "name": "安宅公園",
+   "prefecture": "石川県",
+   "address": "石川県小松市",
+   "lat": 36.40833,
+   "lng": 136.44553,
+   "description": "位於石川縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-104",
+   "name": "史跡岡津製塩遺跡",
+   "prefecture": "福井県",
+   "address": "福井県小浜市",
+   "lat": 35.481667,
+   "lng": 135.655556,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%9B%9B%E5%B1%B1_%28%E7%A6%8F%E4%BA%95%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okozu Salt Works",
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-105",
+   "name": "北の庄城址公園",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.06406,
+   "lng": 136.21958,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-106",
+   "name": "養浩館庭園",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.0685,
+   "lng": 136.224417,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E6%B5%A9%E9%A4%A8%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yōkōkan Garden",
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-107",
+   "name": "金ケ崎公園",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.64519,
+   "lng": 136.0555,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-108",
+   "name": "亀山公園",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 35.986588,
+   "lng": 136.483042,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E_%28%E8%B6%8A%E5%89%8D%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-109",
+   "name": "西山公園",
+   "prefecture": "福井県",
+   "address": "福井県鯖江市",
+   "lat": 35.950583,
+   "lng": 136.182278,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%AF%96%E6%B1%9F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishiyama park",
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-110",
+   "name": "霞ヶ城公園",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.16694,
+   "lng": 136.23144,
+   "description": "位於福井縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-111",
+   "name": "曽根丘陵公園",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.592222,
+   "lng": 138.5825,
+   "description": "位於山梨縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%A0%B9%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sone Kyūryō Park",
+     "description": "A historical park in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的历史公园。"
+    },
+    "ja": {
+     "description": "山梨県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-112",
+   "name": "舞鶴城公園",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.665289,
+   "lng": 138.571339,
+   "description": "位於山梨縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%BA%9C%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-113",
+   "name": "万力公園",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.691389,
+   "lng": 138.681111,
+   "description": "位於山梨縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%8A%9B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Manriki Park",
+     "description": "A historical park in Yamanashi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山梨縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的历史公园。"
+    },
+    "ja": {
+     "description": "山梨県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-114",
+   "name": "信玄堤公園",
+   "prefecture": "山梨県",
+   "address": "山梨県甲斐市",
+   "lat": 35.66081,
+   "lng": 138.51578,
+   "description": "位於山梨縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-115",
+   "name": "松代城公園",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.566108,
+   "lng": 138.196006,
+   "description": "位於長野縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%BB%A3%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsushiro Castle",
+     "description": "A historical park in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的历史公园。"
+    },
+    "ja": {
+     "description": "長野県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-116",
+   "name": "松本城公園",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238889,
+   "lng": 137.969167,
+   "description": "位於長野縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Castle",
+     "description": "A historical park in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的历史公园。"
+    },
+    "ja": {
+     "description": "長野県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-117",
+   "name": "上田城跡公園",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.403778,
+   "lng": 138.244417,
+   "description": "位於長野縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ruins of Ueda Castle Park",
+     "description": "A historical park in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的历史公园。"
+    },
+    "ja": {
+     "description": "長野県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-118",
+   "name": "小諸公園小諸城址懐古園",
+   "prefecture": "長野県",
+   "address": "長野県小諸市",
+   "lat": 36.327336,
+   "lng": 138.417247,
+   "description": "位於長野縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%AB%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komoro Castle",
+     "description": "A historical park in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的历史公园。"
+    },
+    "ja": {
+     "description": "長野県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-119",
+   "name": "高遠城址公園",
+   "prefecture": "長野県",
+   "address": "長野県伊那市",
+   "lat": 35.833472,
+   "lng": 138.062306,
+   "description": "位於長野縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%81%A0%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takatō Castle Site Park",
+     "description": "A historical park in Nagano Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長野縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的历史公园。"
+    },
+    "ja": {
+     "description": "長野県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-120",
+   "name": "岐阜公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.433361,
+   "lng": 136.775222,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gifu Park",
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-121",
+   "name": "大垣公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市",
+   "lat": 35.361208,
+   "lng": 136.615447,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9E%A3%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōgaki Park",
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-122",
+   "name": "美濃国分寺緑地",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市",
+   "lat": 35.38695,
+   "lng": 136.551847,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%BF%83%E5%9B%BD%E5%88%86%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mino Kokubun-ji Temple",
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-123",
+   "name": "城山公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.137,
+   "lng": 137.263833,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%AB%98%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroyama Park",
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-124",
+   "name": "風土記の丘史跡公園古代集落の里",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.14603,
+   "lng": 137.25217,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-125",
+   "name": "旗本徳山陣屋公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県各務原市",
+   "lat": 35.39881,
+   "lng": 136.84842,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-126",
+   "name": "国営木曽三川公園(木曽三川公園センター・三派川地区センター)",
+   "prefecture": "岐阜県",
+   "address": "岐阜県海津市、愛知県一宮市",
+   "lat": 35.146747,
+   "lng": 136.667972,
+   "description": "位於岐阜縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%9C%A8%E6%9B%BD%E4%B8%89%E5%B7%9D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiso Sansen Park",
+     "description": "A historical park in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岐阜縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的历史公园。"
+    },
+    "ja": {
+     "description": "岐阜県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-127",
+   "name": "駿府城公園",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市",
+   "lat": 34.978889,
+   "lng": 138.383333,
+   "description": "位於靜岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A7%BF%E5%BA%9C%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumpu Castle Park",
+     "description": "A historical park in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的历史公园。"
+    },
+    "ja": {
+     "description": "静岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-128",
+   "name": "登呂公園",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市",
+   "lat": 34.9756,
+   "lng": 138.3825,
+   "description": "位於靜岡縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-129",
+   "name": "沼津御用邸記念公園",
+   "prefecture": "静岡県",
+   "address": "静岡県沼津市",
+   "lat": 35.072853,
+   "lng": 138.871508,
+   "description": "位於靜岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E5%BE%A1%E7%94%A8%E9%82%B8%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Numazu Imperial Villa Memorial Park",
+     "description": "A historical park in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的历史公园。"
+    },
+    "ja": {
+     "description": "静岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-130",
+   "name": "三島市立公園楽寿園",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.122928,
+   "lng": 138.911767,
+   "description": "位於靜岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A5%BD%E5%AF%BF%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rakuju-en",
+     "description": "A historical park in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的历史公园。"
+    },
+    "ja": {
+     "description": "静岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-131",
+   "name": "秩父宮記念公園",
+   "prefecture": "静岡県",
+   "address": "静岡県御殿場市",
+   "lat": 35.288722,
+   "lng": 138.952028,
+   "description": "位於靜岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%A9%E7%88%B6%E5%AE%AE%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chichibunomiya Memorial Park",
+     "description": "A historical park in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於靜岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的历史公园。"
+    },
+    "ja": {
+     "description": "静岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-132",
+   "name": "鶴舞公園",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.155667,
+   "lng": 136.918472,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%88%9E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuruma Park",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-133",
+   "name": "名城公園",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.186,
+   "lng": 136.9,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meijō Park",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-134",
+   "name": "徳川園",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.184444,
+   "lng": 136.932583,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B7%9D%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokugawa Garden",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-135",
+   "name": "久屋大通公園",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.168708,
+   "lng": 136.908383,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%B1%8B%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hisaya Ōdori Park",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-136",
+   "name": "豊橋公園",
+   "prefecture": "愛知県",
+   "address": "愛知県豊橋市",
+   "lat": 34.770061,
+   "lng": 137.396436,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyohashi Park",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-137",
+   "name": "岡崎公園",
+   "prefecture": "愛知県",
+   "address": "愛知県岡崎市",
+   "lat": 34.956539,
+   "lng": 137.159331,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-138",
+   "name": "二子山公園",
+   "prefecture": "愛知県",
+   "address": "愛知県春日井市",
+   "lat": 35.226758,
+   "lng": 136.936219,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AD%90%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%98%A5%E6%97%A5%E4%BA%95%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Futagoyama Park (Kasugai)",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-139",
+   "name": "天王川公園",
+   "prefecture": "愛知県",
+   "address": "愛知県津島市",
+   "lat": 35.173586,
+   "lng": 136.721308,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E5%B7%9D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tennōgawa Park",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-140",
+   "name": "青塚古墳史跡公園",
+   "prefecture": "愛知県",
+   "address": "愛知県犬山市",
+   "lat": 35.326397,
+   "lng": 136.928942,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E7%8A%AC%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aotsuka Kofun",
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-141",
+   "name": "古戦場公園",
+   "prefecture": "愛知県",
+   "address": "愛知県長久手市",
+   "lat": 35.18411,
+   "lng": 137.04872,
+   "description": "位於愛知縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-142",
+   "name": "松阪公園",
+   "prefecture": "三重県",
+   "address": "三重県松阪市",
+   "lat": 34.709167,
+   "lng": 136.525833,
+   "description": "位於三重縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%9D%82%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-143",
+   "name": "九華公園",
+   "prefecture": "三重県",
+   "address": "三重県桑名市",
+   "lat": 35.06219,
+   "lng": 136.68367,
+   "description": "位於三重縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-144",
+   "name": "柳が崎湖畔公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.026389,
+   "lng": 135.868583,
+   "description": "位於滋賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E3%81%8C%E5%B4%8E%E6%B9%96%E7%95%94%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yanagasaki Lakeside Park",
+     "description": "A historical park in Shiga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的历史公园。"
+    },
+    "ja": {
+     "description": "滋賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-145",
+   "name": "膳所城跡公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 34.995272,
+   "lng": 135.895358,
+   "description": "位於滋賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%86%B3%E6%89%80%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Zeze Castle",
+     "description": "A historical park in Shiga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於滋賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的历史公园。"
+    },
+    "ja": {
+     "description": "滋賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-146",
+   "name": "金亀公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.276422,
+   "lng": 136.251889,
+   "description": "位於滋賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-147",
+   "name": "豊公園",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.3775,
+   "lng": 136.261111,
+   "description": "位於滋賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%9F%8E_%28%E8%BF%91%E6%B1%9F%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-148",
+   "name": "岡崎公園",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.014222,
+   "lng": 135.782861,
+   "description": "位於京都府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%85%AC%E5%9C%92_%28%E4%BA%AC%E9%83%BD%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okazaki Park",
+     "description": "A historical park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的历史公园。"
+    },
+    "ja": {
+     "description": "京都府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-149",
+   "name": "福知山城公園",
+   "prefecture": "京都府",
+   "address": "京都府福知山市",
+   "lat": 35.296753,
+   "lng": 135.129625,
+   "description": "位於京都府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuchiyama Castle",
+     "description": "A historical park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的历史公园。"
+    },
+    "ja": {
+     "description": "京都府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-150",
+   "name": "天橋立公園",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.569361,
+   "lng": 135.191528,
+   "description": "位於京都府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%A9%8B%E7%AB%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amanohashidate",
+     "description": "A historical park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的历史公园。"
+    },
+    "ja": {
+     "description": "京都府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-151",
+   "name": "大極殿公園",
+   "prefecture": "京都府",
+   "address": "京都府向日市",
+   "lat": 34.94872,
+   "lng": 135.69828,
+   "description": "位於京都府的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-152",
+   "name": "勝竜寺城公園",
+   "prefecture": "京都府",
+   "address": "京都府長岡京市",
+   "lat": 34.918114,
+   "lng": 135.700692,
+   "description": "位於京都府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E7%AB%9C%E5%AF%BA%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shōryūji Castle",
+     "description": "A historical park in Kyoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於京都府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的历史公园。"
+    },
+    "ja": {
+     "description": "京都府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-153",
+   "name": "大阪城公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.687378,
+   "lng": 135.525844,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Castle Park",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-154",
+   "name": "加賀屋緑地",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.69375,
+   "lng": 135.50211,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-155",
+   "name": "毛馬桜之宮公園(藤田邸跡公園)",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.699167,
+   "lng": 135.523333,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E4%B9%8B%E5%AE%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakuranomiya Park",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-156",
+   "name": "住吉公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.6124,
+   "lng": 135.48848,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumiyoshi Park",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-157",
+   "name": "大仙公園",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市",
+   "lat": 34.558639,
+   "lng": 135.482333,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisen Park",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-158",
+   "name": "浜寺公園",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市、高石市",
+   "lat": 34.541556,
+   "lng": 135.44075,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E5%AF%BA%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamadera Park",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-159",
+   "name": "服部緑地",
+   "prefecture": "大阪府",
+   "address": "大阪府豊中市",
+   "lat": 34.776536,
+   "lng": 135.484964,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%8D%E9%83%A8%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hattori Ryokuchi Park",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-160",
+   "name": "五月山緑地",
+   "prefecture": "大阪府",
+   "address": "大阪府池田市",
+   "lat": 34.82975,
+   "lng": 135.43225,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E5%B1%B1%E7%B7%91%E5%9C%B0%E9%83%BD%E5%B8%82%E7%B7%91%E5%8C%96%E6%A4%8D%E7%89%A9%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Satsukiyama Ryokuchi Urban Greenery Botanical Garden",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-161",
+   "name": "百済寺跡公園",
+   "prefecture": "大阪府",
+   "address": "大阪府枚方市",
+   "lat": 34.815306,
+   "lng": 135.661056,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E6%B8%88%E5%AF%BA_%28%E6%9E%9A%E6%96%B9%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kudara-ji",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-162",
+   "name": "山田池公園",
+   "prefecture": "大阪府",
+   "address": "大阪府枚方市",
+   "lat": 34.82275,
+   "lng": 135.688694,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E6%B1%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-163",
+   "name": "長野公園",
+   "prefecture": "大阪府",
+   "address": "大阪府河内長野市",
+   "lat": 34.45808,
+   "lng": 135.56414,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-164",
+   "name": "箕面公園",
+   "prefecture": "大阪府",
+   "address": "大阪府箕面市",
+   "lat": 34.841056,
+   "lng": 135.471556,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E3%81%AE%E6%A3%AE%E7%AE%95%E9%9D%A2%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-165",
+   "name": "狭山池公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪狭山市",
+   "lat": 34.502722,
+   "lng": 135.550083,
+   "description": "位於大阪府的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%AD%E5%B1%B1%E6%B1%A0_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sayama Pond",
+     "description": "A historical park in Osaka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大阪府的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的历史公园。"
+    },
+    "ja": {
+     "description": "大阪府にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-166",
+   "name": "東遊園地",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.688056,
+   "lng": 135.196389,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%81%8A%E5%9C%92%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobe East Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-167",
+   "name": "須磨浦公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.642444,
+   "lng": 135.097833,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E6%B5%A6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumaura Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-168",
+   "name": "瑞宝寺公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.795611,
+   "lng": 135.255361,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E5%AE%9D%E5%AF%BA%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Zuihōji Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-169",
+   "name": "相楽園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.6925,
+   "lng": 135.182,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sōraku-en",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-170",
+   "name": "再度公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.721667,
+   "lng": 135.175,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%8D%E5%BA%A6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Futatabi Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-171",
+   "name": "舞子公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.63125,
+   "lng": 135.035722,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E5%AD%90%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hyogo Prefectural Maiko Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-172",
+   "name": "姫路公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.838248,
+   "lng": 134.692866,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeji Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-173",
+   "name": "田能遺跡(田能資料館)",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.769861,
+   "lng": 135.4405,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E8%83%BD%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tano Site",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-174",
+   "name": "明石公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県明石市",
+   "lat": 34.653611,
+   "lng": 134.989167,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E6%98%8E%E7%9F%B3%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akashi Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-175",
+   "name": "夙川河川敷緑地(夙川公園)",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.735556,
+   "lng": 135.328944,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%99%E5%B7%9D%E6%B2%B3%E5%B7%9D%E6%95%B7%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shukugawa Park",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-176",
+   "name": "赤穂城址公園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県赤穂市",
+   "lat": 34.745669,
+   "lng": 134.388983,
+   "description": "位於兵庫縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akō Castle",
+     "description": "A historical park in Hyogo Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於兵庫縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的历史公园。"
+    },
+    "ja": {
+     "description": "兵庫県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-177",
+   "name": "奈良公園",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685556,
+   "lng": 135.843333,
+   "description": "位於奈良縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nara Park",
+     "description": "A historical park in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的历史公园。"
+    },
+    "ja": {
+     "description": "奈良県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-178",
+   "name": "宇陀市榛原鳥見山公園",
+   "prefecture": "奈良県",
+   "address": "奈良県宇陀市",
+   "lat": 34.5502,
+   "lng": 135.940469,
+   "description": "位於奈良縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E8%A6%8B%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-179",
+   "name": "国営飛鳥歴史公園",
+   "prefecture": "奈良県",
+   "address": "奈良県明日香村",
+   "lat": 34.465556,
+   "lng": 135.803694,
+   "description": "位於奈良縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E9%A3%9B%E9%B3%A5%E6%AD%B4%E5%8F%B2%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asuka Historical National Government Park",
+     "description": "A historical park in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的历史公园。"
+    },
+    "ja": {
+     "description": "奈良県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-180",
+   "name": "馬見丘陵公園",
+   "prefecture": "奈良県",
+   "address": "奈良県広陵町、河合町",
+   "lat": 34.560889,
+   "lng": 135.737972,
+   "description": "位於奈良縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E8%A6%8B%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Umami Kyūryō Park",
+     "description": "A historical park in Nara Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於奈良縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的历史公园。"
+    },
+    "ja": {
+     "description": "奈良県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-181",
+   "name": "和歌公園",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.23036,
+   "lng": 135.17075,
+   "description": "位於和歌山縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-182",
+   "name": "伯耆国分寺跡・法華寺畑遺跡歴史公園",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.432556,
+   "lng": 133.789806,
+   "description": "位於鳥取縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%AF%E8%80%86%E5%9B%BD%E5%88%86%E5%AF%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-183",
+   "name": "田和山史跡公園",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.46811,
+   "lng": 133.04853,
+   "description": "位於島根縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-184",
+   "name": "出雲玉作史跡公園",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.416345,
+   "lng": 133.012386,
+   "description": "位於島根縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E7%8E%89%E4%BD%9C%E5%8F%B2%E8%B7%A1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumo Tamatsukuri Historical Park",
+     "description": "A historical park in Shimane Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於島根縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的历史公园。"
+    },
+    "ja": {
+     "description": "島根県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-185",
+   "name": "城山公園",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.474978,
+   "lng": 133.050556,
+   "description": "位於島根縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-186",
+   "name": "高松城址公園",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.693,
+   "lng": 133.822,
+   "description": "位於岡山縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E5%9F%8E_%28%E5%82%99%E4%B8%AD%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takamatsu Castle",
+     "description": "A historical park in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的历史公园。"
+    },
+    "ja": {
+     "description": "岡山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-187",
+   "name": "後楽園及び烏城公園",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.667664,
+   "lng": 133.935056,
+   "description": "位於岡山縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kōraku-en",
+     "description": "A historical park in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的历史公园。"
+    },
+    "ja": {
+     "description": "岡山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-188",
+   "name": "鶴山公園",
+   "prefecture": "岡山県",
+   "address": "岡山県津山市",
+   "lat": 35.061528,
+   "lng": 134.005611,
+   "description": "位於岡山縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakuzan Park",
+     "description": "A historical park in Okayama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於岡山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的历史公园。"
+    },
+    "ja": {
+     "description": "岡山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-189",
+   "name": "かもがた町家公園",
+   "prefecture": "岡山県",
+   "address": "岡山県浅口市",
+   "lat": 34.52789,
+   "lng": 133.58486,
+   "description": "位於岡山縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-190",
+   "name": "吉備真備公園",
+   "prefecture": "岡山県",
+   "address": "岡山県矢掛町",
+   "lat": 34.6275,
+   "lng": 133.5872,
+   "description": "位於岡山縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-191",
+   "name": "縮景園",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.399722,
+   "lng": 132.467472,
+   "description": "位於廣島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%AE%E6%99%AF%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shukkei-en",
+     "description": "A historical park in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的历史公园。"
+    },
+    "ja": {
+     "description": "広島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-192",
+   "name": "中央公園",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.401389,
+   "lng": 132.454667,
+   "description": "位於廣島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Chūō Park",
+     "description": "A historical park in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的历史公园。"
+    },
+    "ja": {
+     "description": "広島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-193",
+   "name": "平和記念公園",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.392728,
+   "lng": 132.452374,
+   "description": "位於廣島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Peace Memorial Park",
+     "description": "A historical park in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的历史公园。"
+    },
+    "ja": {
+     "description": "広島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-194",
+   "name": "入船山公園",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.240278,
+   "lng": 132.563889,
+   "description": "位於廣島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E8%88%B9%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Irifuneyama Park",
+     "description": "A historical park in Hiroshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於廣島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的历史公园。"
+    },
+    "ja": {
+     "description": "広島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-195",
+   "name": "三ツ城公園",
+   "prefecture": "広島県",
+   "address": "広島県東広島市",
+   "lat": 34.416333,
+   "lng": 132.733889,
+   "description": "位於廣島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E3%83%84%E5%9F%8E%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-196",
+   "name": "綾羅木郷遺跡公園",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 34.012778,
+   "lng": 130.924528,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E7%BE%85%E6%9C%A8%E9%83%B7%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ayaragigō Site",
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-197",
+   "name": "渡辺翁記念公園",
+   "prefecture": "山口県",
+   "address": "山口県宇部市",
+   "lat": 33.95158,
+   "lng": 131.24672,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-198",
+   "name": "香山公園",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.189833,
+   "lng": 131.471778,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-199",
+   "name": "指月公園",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.417592,
+   "lng": 131.382478,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-200",
+   "name": "防府市三田尻塩田記念産業公園",
+   "prefecture": "山口県",
+   "address": "山口県防府市",
+   "lat": 34.01775,
+   "lng": 131.559583,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%94%B0%E5%B0%BB%E5%A1%A9%E7%94%B0%E8%A8%98%E5%BF%B5%E7%94%A3%E6%A5%AD%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitajiri Saltpan Memorial Industrial Park",
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-201",
+   "name": "吉香公園",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.170103,
+   "lng": 132.175761,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%A6%99%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kikkō Park",
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-202",
+   "name": "伊藤公記念公園",
+   "prefecture": "山口県",
+   "address": "山口県光市",
+   "lat": 33.96186,
+   "lng": 131.94219,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-203",
+   "name": "茶臼山古墳歴史の広場",
+   "prefecture": "山口県",
+   "address": "山口県柳井市",
+   "lat": 33.96386,
+   "lng": 132.10156,
+   "description": "位於山口縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-204",
+   "name": "徳島中央公園",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.075222,
+   "lng": 134.555083,
+   "description": "位於德島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Central Park",
+     "description": "A historical park in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的历史公园。"
+    },
+    "ja": {
+     "description": "徳島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-205",
+   "name": "ドイツ村公園",
+   "prefecture": "徳島県",
+   "address": "徳島県鳴門市",
+   "lat": 34.159083,
+   "lng": 134.496528,
+   "description": "位於德島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A4%E3%83%84%E6%9D%91%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "German Village Park",
+     "description": "A historical park in Tokushima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於德島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的历史公园。"
+    },
+    "ja": {
+     "description": "徳島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-206",
+   "name": "高松市立玉藻公園",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.34281,
+   "lng": 134.04661,
+   "description": "位於香川縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-207",
+   "name": "栗林公園",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.329583,
+   "lng": 134.043889,
+   "description": "位於香川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ritsurin Garden",
+     "description": "A historical park in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的历史公园。"
+    },
+    "ja": {
+     "description": "香川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-208",
+   "name": "亀山公園",
+   "prefecture": "香川県",
+   "address": "香川県丸亀市",
+   "lat": 34.286191,
+   "lng": 133.800194,
+   "description": "位於香川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-209",
+   "name": "琴弾公園",
+   "prefecture": "香川県",
+   "address": "香川県観音寺市",
+   "lat": 34.133558,
+   "lng": 133.642225,
+   "description": "位於香川縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E5%BC%BE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kotohiki Park",
+     "description": "A historical park in Kagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於香川縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的历史公园。"
+    },
+    "ja": {
+     "description": "香川県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-210",
+   "name": "道後公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.848306,
+   "lng": 132.786806,
+   "description": "位於愛媛縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dōgo Park",
+     "description": "A historical park in Ehime Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的历史公园。"
+    },
+    "ja": {
+     "description": "愛媛県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-211",
+   "name": "城山公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.84475,
+   "lng": 132.765361,
+   "description": "位於愛媛縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E6%9D%BE%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroyama Park",
+     "description": "A historical park in Ehime Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於愛媛縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的历史公园。"
+    },
+    "ja": {
+     "description": "愛媛県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-212",
+   "name": "吹揚公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.063336,
+   "lng": 133.006806,
+   "description": "位於愛媛縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B2%BB%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-213",
+   "name": "城山公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.2195,
+   "lng": 132.565,
+   "description": "位於愛媛縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-214",
+   "name": "城山公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市",
+   "lat": 33.5094,
+   "lng": 132.541,
+   "description": "位於愛媛縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-215",
+   "name": "高知公園",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.561111,
+   "lng": 133.531389,
+   "description": "位於高知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-216",
+   "name": "桂浜公園",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.497194,
+   "lng": 133.575028,
+   "description": "位於高知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E6%B5%9C",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-217",
+   "name": "為松公園",
+   "prefecture": "高知県",
+   "address": "高知県四万十市",
+   "lat": 32.996936,
+   "lng": 132.929342,
+   "description": "位於高知縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%9F%8E_%28%E5%9C%9F%E4%BD%90%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-218",
+   "name": "櫓山荘公園",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.88342,
+   "lng": 130.87519,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-219",
+   "name": "勝山公園",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.88342,
+   "lng": 130.87519,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-220",
+   "name": "舞鶴公園",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.586366,
+   "lng": 130.385192,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maizuru Kōen",
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-221",
+   "name": "友泉亭公園",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.562824,
+   "lng": 130.376349,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%8B%E6%B3%89%E4%BA%AD%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yūsentei Park",
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-222",
+   "name": "大濠公園",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.58609,
+   "lng": 130.37643,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ōhori Park",
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-223",
+   "name": "宮浦石炭記念公園",
+   "prefecture": "福岡県",
+   "address": "福岡県大牟田市",
+   "lat": 33.03028,
+   "lng": 130.44597,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-224",
+   "name": "石炭記念公園",
+   "prefecture": "福岡県",
+   "address": "福岡県田川市",
+   "lat": 33.641111,
+   "lng": 130.815278,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%82%AD%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Coal-mining Memorial Park",
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-225",
+   "name": "平原歴史公園",
+   "prefecture": "福岡県",
+   "address": "福岡県糸島市",
+   "lat": 33.542306,
+   "lng": 130.228417,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%8E%9F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-226",
+   "name": "平塚川添遺跡公園",
+   "prefecture": "福岡県",
+   "address": "福岡県朝倉市",
+   "lat": 33.394399,
+   "lng": 130.651069,
+   "description": "位於福岡縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%A1%9A%E5%B7%9D%E6%B7%BB%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiratsuka Kawazoe Site",
+     "description": "A historical park in Fukuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於福岡縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的历史公园。"
+    },
+    "ja": {
+     "description": "福岡県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-227",
+   "name": "佐賀城公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.2444,
+   "lng": 130.3015,
+   "description": "位於佐賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saga Castle Park",
+     "description": "A historical park in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的历史公园。"
+    },
+    "ja": {
+     "description": "佐賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-228",
+   "name": "石井樋公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.2635,
+   "lng": 130.30083,
+   "description": "位於佐賀縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-229",
+   "name": "旭ヶ岡公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県鹿島市",
+   "lat": 33.103889,
+   "lng": 130.093889,
+   "description": "位於佐賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E3%83%B6%E5%B2%A1%E5%85%AC%E5%9C%92_%28%E9%B9%BF%E5%B3%B6%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-230",
+   "name": "小城公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城市",
+   "lat": 33.289139,
+   "lng": 130.196694,
+   "description": "位於佐賀縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogi Park",
+     "description": "A historical park in Saga Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於佐賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的历史公园。"
+    },
+    "ja": {
+     "description": "佐賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-231",
+   "name": "吉野ヶ里歴史公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県神埼市、佐賀県吉野ヶ里町",
+   "lat": 33.31189,
+   "lng": 130.37147,
+   "description": "位於佐賀縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-232",
+   "name": "佐野記念公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.2635,
+   "lng": 130.30083,
+   "description": "位於佐賀縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-233",
+   "name": "島原城跡公園",
+   "prefecture": "長崎県",
+   "address": "長崎県島原市",
+   "lat": 32.789161,
+   "lng": 130.367222,
+   "description": "位於長崎縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimabara Castle",
+     "description": "A historical park in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的历史公园。"
+    },
+    "ja": {
+     "description": "長崎県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-234",
+   "name": "上山公園",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市",
+   "lat": 32.840278,
+   "lng": 130.043889,
+   "description": "位於長崎縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-235",
+   "name": "大村公園",
+   "prefecture": "長崎県",
+   "address": "長崎県大村市",
+   "lat": 32.898056,
+   "lng": 129.958611,
+   "description": "位於長崎縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omura Park",
+     "description": "A historical park in Nagasaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於長崎縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的历史公园。"
+    },
+    "ja": {
+     "description": "長崎県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-236",
+   "name": "熊本城公園",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "description": "位於熊本縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle",
+     "description": "A historical park in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的历史公园。"
+    },
+    "ja": {
+     "description": "熊本県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-237",
+   "name": "歴史公園鞠智城",
+   "prefecture": "熊本県",
+   "address": "熊本県山鹿市、菊池市",
+   "lat": 33.001278,
+   "lng": 130.788833,
+   "description": "位於熊本縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9E%A0%E6%99%BA%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kikuchi Castle",
+     "description": "A historical park in Kumamoto Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於熊本縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的历史公园。"
+    },
+    "ja": {
+     "description": "熊本県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-238",
+   "name": "別府公園",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.281694,
+   "lng": 131.491194,
+   "description": "位於大分縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Beppu Park",
+     "description": "A historical park in Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於大分縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的历史公园。"
+    },
+    "ja": {
+     "description": "大分県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-239",
+   "name": "臼杵公園",
+   "prefecture": "大分県",
+   "address": "大分県臼杵市",
+   "lat": 33.1218,
+   "lng": 131.804,
+   "description": "位於大分縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%87%BC%E6%9D%B5%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-240",
+   "name": "岡城跡",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.9736,
+   "lng": 131.3978,
+   "description": "位於大分縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-241",
+   "name": "三島公園",
+   "prefecture": "大分県",
+   "address": "大分県玖珠町",
+   "lat": 33.303056,
+   "lng": 131.156667,
+   "description": "位於大分縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E9%99%A3%E5%B1%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-242",
+   "name": "蓮ヶ池史跡公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.90772,
+   "lng": 131.42019,
+   "description": "位於宮崎縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-243",
+   "name": "城山公園",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.58228,
+   "lng": 131.66489,
+   "description": "位於宮崎縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-244",
+   "name": "特別史跡公園西都原古墳群",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.117778,
+   "lng": 131.389444,
+   "description": "位於宮崎縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%BD%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitobaru Kofun Cluster",
+     "description": "A historical park in Miyazaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮崎縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的历史公园。"
+    },
+    "ja": {
+     "description": "宮崎県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-245",
+   "name": "石橋記念公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.604333,
+   "lng": 130.5685,
+   "description": "位於鹿兒島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%A9%8B%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishibashi Park",
+     "description": "A historical park in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的历史公园。"
+    },
+    "ja": {
+     "description": "鹿児島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-246",
+   "name": "鹿児島県上野原縄文の森",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.712472,
+   "lng": 130.801139,
+   "description": "位於鹿兒島縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E4%B8%8A%E9%87%8E%E5%8E%9F%E7%B8%84%E6%96%87%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uenohara Jōmon no Mori",
+     "description": "A historical park in Kagoshima Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的历史公园。"
+    },
+    "ja": {
+     "description": "鹿児島県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-247",
+   "name": "国営沖縄記念公園(首里城地区)及び首里城公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.2122,
+   "lng": 127.6792,
+   "description": "位於沖繩縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-248",
+   "name": "識名公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.20417,
+   "lng": 127.71528,
+   "description": "位於沖繩縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AD%98%E5%90%8D%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-249",
+   "name": "浦添大公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県浦添市",
+   "lat": 26.24569,
+   "lng": 127.72186,
+   "description": "位於沖繩縣的歷史公園。",
+   "source_url": "https://j100s.com/rekishikouen.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的历史公园。"
+    },
+    "en": {
+     "description": "A historical park in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある歴史公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishi-koen-250",
+   "name": "座喜味城跡公園",
+   "prefecture": "沖縄県",
+   "address": "沖縄県読谷村",
+   "lat": 26.408139,
+   "lng": 127.742194,
+   "description": "位於沖繩縣的歷史公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%A7%E5%96%9C%E5%91%B3%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Zakimi Castle",
+     "description": "A historical park in Okinawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於沖繩縣的歷史公園。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的历史公园。"
+    },
+    "ja": {
+     "description": "沖縄県にある歴史公園。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2629 @@
+{
+ "id": "suigen-no-mori",
+ "name": "水源の森百選",
+ "description": "林野廳於1995年選定，長期由地方守護的水源森林。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%BA%90%E3%81%AE%E6%A3%AE%E7%99%BE%E9%81%B8",
+  "https://j100s.com/suigennomori.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "林野廳於1995年選定，長期由地方守護的水源森林。"
+  },
+  "zh-Hans": {
+   "description": "林野厅于1995年选定，长期由地方守护的水源森林。"
+  },
+  "en": {
+   "name": "100 Water Source Forests",
+   "description": "Forests protecting water sources, chosen by the Forestry Agency in 1995."
+  },
+  "ja": {
+   "description": "林野庁が1995年に選定した、地域に守られてきた水源の森。",
+   "name": "水源の森百選"
+  }
+ },
+ "places": [
+  {
+   "id": "suigen-no-mori-001",
+   "name": "奧定山渓国有林水源の森",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.0619,
+   "lng": 141.3544,
+   "description": "位於北海道的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-002",
+   "name": "亀田川水源の森",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.76867,
+   "lng": 140.72892,
+   "description": "位於北海道的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-003",
+   "name": "当別水源の森",
+   "prefecture": "北海道",
+   "address": "北海道石狩郡当別町",
+   "lat": 43.22367,
+   "lng": 141.517,
+   "description": "位於北海道的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於北海道的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于北海道的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Hokkaido."
+    },
+    "ja": {
+     "description": "北海道にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-004",
+   "name": "青垣の山",
+   "prefecture": "青森県",
+   "address": "青森県東津軽郡平内町",
+   "lat": 40.92606,
+   "lng": 140.95589,
+   "description": "位於青森縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-005",
+   "name": "町民の森",
+   "prefecture": "青森県",
+   "address": "青森県三戸郡田子町",
+   "lat": 40.33994,
+   "lng": 141.152,
+   "description": "位於青森縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於青森縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于青森县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Aomori Prefecture."
+    },
+    "ja": {
+     "description": "青森県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-006",
+   "name": "焼石連峰水源の森",
+   "prefecture": "岩手県",
+   "address": "岩手県奥州市",
+   "lat": 39.14447,
+   "lng": 141.13914,
+   "description": "位於岩手縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-007",
+   "name": "早池峰水源の森",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市、稗貫郡大迫町、下閉伊郡川井村",
+   "lat": 39.33203,
+   "lng": 141.53289,
+   "description": "位於岩手縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岩手縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岩手县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Iwate Prefecture."
+    },
+    "ja": {
+     "description": "岩手県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-008",
+   "name": "沼ヶ森水源の森",
+   "prefecture": "宮城県",
+   "address": "宮城県栗原市",
+   "lat": 38.73011,
+   "lng": 141.02147,
+   "description": "位於宮城縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-009",
+   "name": "谷山水源の森",
+   "prefecture": "宮城県",
+   "address": "宮城県柴田郡村田町",
+   "lat": 38.11853,
+   "lng": 140.72242,
+   "description": "位於宮城縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮城縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫城县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Miyagi Prefecture."
+    },
+    "ja": {
+     "description": "宮城県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-010",
+   "name": "大滝沢国有林",
+   "prefecture": "秋田県",
+   "address": "秋田県湯沢市",
+   "lat": 39.1644,
+   "lng": 140.4958,
+   "description": "位於秋田縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-011",
+   "name": "白神山系水沢川源流の森",
+   "prefecture": "秋田県",
+   "address": "秋田県山本郡峰浜村",
+   "lat": 40.31872,
+   "lng": 140.03861,
+   "description": "位於秋田縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-012",
+   "name": "七滝水源かん養保安林",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北郡美郷町",
+   "lat": 39.46158,
+   "lng": 140.58214,
+   "description": "位於秋田縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於秋田縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Akita Prefecture."
+    },
+    "ja": {
+     "description": "秋田県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-013",
+   "name": "不動沢水源林",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.25542,
+   "lng": 140.33961,
+   "description": "位於山形縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-014",
+   "name": "月山行人清水の森",
+   "prefecture": "山形県",
+   "address": "山形県西村山郡西川町",
+   "lat": 38.4265,
+   "lng": 140.14761,
+   "description": "位於山形縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山形縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山形县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamagata Prefecture."
+    },
+    "ja": {
+     "description": "山形県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-015",
+   "name": "水源の森高清水",
+   "prefecture": "福島県",
+   "address": "福島県南会津郡南郷村",
+   "lat": 37.22328,
+   "lng": 139.53819,
+   "description": "位於福島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-016",
+   "name": "蓋沼水源の森",
+   "prefecture": "福島県",
+   "address": "福島県大沼郡会津高田町",
+   "lat": 37.45983,
+   "lng": 139.84114,
+   "description": "位於福島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-017",
+   "name": "遠藤ヶ滝水源の森",
+   "prefecture": "福島県",
+   "address": "福島県安達郡大玉村",
+   "lat": 37.53436,
+   "lng": 140.37117,
+   "description": "位於福島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukushima Prefecture."
+    },
+    "ja": {
+     "description": "福島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-018",
+   "name": "八溝水源の森",
+   "prefecture": "茨城県",
+   "address": "茨城県久慈郡大子町",
+   "lat": 36.764167,
+   "lng": 140.363611,
+   "description": "位於茨城縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於茨城縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Ibaraki Prefecture."
+    },
+    "ja": {
+     "description": "茨城県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-019",
+   "name": "入山・細野水源の森",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.55511,
+   "lng": 139.88256,
+   "description": "位於栃木縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-020",
+   "name": "高原山水源の森",
+   "prefecture": "栃木県",
+   "address": "栃木県塩谷郡塩谷町、矢板市",
+   "lat": 36.7789,
+   "lng": 139.8569,
+   "description": "位於栃木縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-021",
+   "name": "七千山水源の森",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.96172,
+   "lng": 140.04606,
+   "description": "位於栃木縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於栃木縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于栃木县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tochigi Prefecture."
+    },
+    "ja": {
+     "description": "栃木県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-022",
+   "name": "桐生川源流林",
+   "prefecture": "群馬県",
+   "address": "群馬県桐生市",
+   "lat": 36.40533,
+   "lng": 139.33047,
+   "description": "位於群馬縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-023",
+   "name": "赤城水源の森",
+   "prefecture": "群馬県",
+   "address": "群馬県沼田市",
+   "lat": 36.643928,
+   "lng": 139.042753,
+   "description": "位於群馬縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-024",
+   "name": "奧利根水源の森",
+   "prefecture": "群馬県",
+   "address": "群馬県利根郡みなかみ町",
+   "lat": 36.67856,
+   "lng": 138.99914,
+   "description": "位於群馬縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於群馬縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于群马县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Gunma Prefecture."
+    },
+    "ja": {
+     "description": "群馬県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-025",
+   "name": "日本水の森",
+   "prefecture": "埼玉県",
+   "address": "埼玉県大里郡寄居町",
+   "lat": 36.11833,
+   "lng": 139.19297,
+   "description": "位於埼玉縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-026",
+   "name": "城峰神の泉水源の森",
+   "prefecture": "埼玉県",
+   "address": "埼玉県児玉郡神泉村",
+   "lat": 36.14942,
+   "lng": 139.05567,
+   "description": "位於埼玉縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於埼玉縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Saitama Prefecture."
+    },
+    "ja": {
+     "description": "埼玉県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-027",
+   "name": "清和県民の森",
+   "prefecture": "千葉県",
+   "address": "千葉県君津市",
+   "lat": 35.176111,
+   "lng": 140.011667,
+   "description": "位於千葉縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E7%AB%8B%E6%B8%85%E5%92%8C%E7%9C%8C%E6%B0%91%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seiwa Kenmon no Mori",
+     "description": "A water source forest in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县的水源森林。"
+    },
+    "ja": {
+     "description": "千葉県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-028",
+   "name": "東京水道水源林",
+   "prefecture": "山梨県・東京都",
+   "address": "山梨県甲州市、北都留郡丹波山村、小菅村、東京都西多摩郡奥多摩町",
+   "lat": 35.70433,
+   "lng": 138.72942,
+   "description": "位於山梨縣、東京都的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣、東京都的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县、东京都的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamanashi and Tokyo Prefectures."
+    },
+    "ja": {
+     "description": "山梨県・東京都にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-029",
+   "name": "横浜市有道志水源かん養林",
+   "prefecture": "山梨県",
+   "address": "山梨県南都留郡道志村",
+   "lat": 35.5281,
+   "lng": 139.0336,
+   "description": "位於山梨縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-030",
+   "name": "御岳昇仙峡水源の森",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.66214,
+   "lng": 138.56822,
+   "description": "位於山梨縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-031",
+   "name": "笛吹川水源の森",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.55293,
+   "lng": 138.47659,
+   "description": "位於山梨縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%9B%E5%90%B9%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-032",
+   "name": "小金沢水源の森",
+   "prefecture": "山梨県",
+   "address": "山梨県大月市",
+   "lat": 35.6106,
+   "lng": 138.94,
+   "description": "位於山梨縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山梨縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山梨县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamanashi Prefecture."
+    },
+    "ja": {
+     "description": "山梨県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-033",
+   "name": "奥多摩町川乗水源林",
+   "prefecture": "東京都",
+   "address": "東京都西多摩郡奥多摩町",
+   "lat": 35.80956,
+   "lng": 139.09619,
+   "description": "位於東京都的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-034",
+   "name": "檜原村都民の森水源林",
+   "prefecture": "東京都",
+   "address": "東京都西多摩郡檜原村",
+   "lat": 35.72681,
+   "lng": 139.14889,
+   "description": "位於東京都的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於東京都的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tokyo."
+    },
+    "ja": {
+     "description": "東京都にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-035",
+   "name": "東丹沢県民の森",
+   "prefecture": "神奈川県",
+   "address": "神奈川県愛甲郡清川村",
+   "lat": 35.48236,
+   "lng": 139.27639,
+   "description": "位於神奈川縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-036",
+   "name": "足柄・桧山水源林",
+   "prefecture": "神奈川県",
+   "address": "神奈川県南足柄市",
+   "lat": 35.32072,
+   "lng": 139.09964,
+   "description": "位於神奈川縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於神奈川縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kanagawa Prefecture."
+    },
+    "ja": {
+     "description": "神奈川県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-037",
+   "name": "朝日スーパーラインふるさとの森",
+   "prefecture": "新潟県",
+   "address": "新潟県岩船郡朝日村",
+   "lat": 38.479282,
+   "lng": 139.607231,
+   "description": "位於新潟縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於新潟縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于新潟县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Niigata Prefecture."
+    },
+    "ja": {
+     "description": "新潟県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-038",
+   "name": "ありみね",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.69592,
+   "lng": 137.21369,
+   "description": "位於富山縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-039",
+   "name": "利賀ふれあいの森",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.55744,
+   "lng": 136.87547,
+   "description": "位於富山縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-040",
+   "name": "赤祖父山のブナ林",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.5082,
+   "lng": 136.9688,
+   "description": "位於富山縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A5%96%E7%88%B6%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於富山縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于富山县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Toyama Prefecture."
+    },
+    "ja": {
+     "description": "富山県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-041",
+   "name": "小原山水源の森",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.51442,
+   "lng": 136.56558,
+   "description": "位於石川縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-042",
+   "name": "宝達山水源の森",
+   "prefecture": "石川県",
+   "address": "石川県羽咋郡宝達志水町",
+   "lat": 36.797566,
+   "lng": 136.816364,
+   "description": "位於石川縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於石川縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Ishikawa Prefecture."
+    },
+    "ja": {
+     "description": "石川県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-043",
+   "name": "八ヶ峰水源の森",
+   "prefecture": "福井県",
+   "address": "福井県遠敷郡名田庄村",
+   "lat": 35.40003,
+   "lng": 135.68211,
+   "description": "位於福井縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-044",
+   "name": "九頭辰国民休養の森",
+   "prefecture": "福井県",
+   "address": "福井県大野郡和泉村",
+   "lat": 35.90536,
+   "lng": 136.66689,
+   "description": "位於福井縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-045",
+   "name": "上根来水源の森",
+   "prefecture": "福井県",
+   "address": "福井県小浜市",
+   "lat": 35.403958,
+   "lng": 135.795766,
+   "description": "位於福井縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福井縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福井县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukui Prefecture."
+    },
+    "ja": {
+     "description": "福井県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-046",
+   "name": "横川山",
+   "prefecture": "長野県",
+   "address": "長野県岡谷市",
+   "lat": 36.06711,
+   "lng": 138.04931,
+   "description": "位於長野縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-047",
+   "name": "千曲川源流の森",
+   "prefecture": "長野県",
+   "address": "長野県南佐久郡川上村",
+   "lat": 35.97542,
+   "lng": 138.57833,
+   "description": "位於長野縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-048",
+   "name": "奥裾花",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.64867,
+   "lng": 138.19469,
+   "description": "位於長野縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長野縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长野县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Nagano Prefecture."
+    },
+    "ja": {
+     "description": "長野県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-049",
+   "name": "青少年の森",
+   "prefecture": "岐阜県",
+   "address": "岐阜県山県市",
+   "lat": 35.50611,
+   "lng": 136.78136,
+   "description": "位於岐阜縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-050",
+   "name": "馬瀬黒石水源の森",
+   "prefecture": "岐阜県",
+   "address": "岐阜県下呂市",
+   "lat": 35.928329,
+   "lng": 137.137786,
+   "description": "位於岐阜縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-051",
+   "name": "大浅柄山水源の森",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.74856,
+   "lng": 136.96433,
+   "description": "位於岐阜縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岐阜縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岐阜县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Gifu Prefecture."
+    },
+    "ja": {
+     "description": "岐阜県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-052",
+   "name": "天子の森",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.22211,
+   "lng": 138.62161,
+   "description": "位於靜岡縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-053",
+   "name": "天城山水源の森",
+   "prefecture": "静岡県",
+   "address": "静岡県賀茂郡河津町",
+   "lat": 34.757,
+   "lng": 138.98761,
+   "description": "位於靜岡縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-054",
+   "name": "函南原生林",
+   "prefecture": "静岡県",
+   "address": "静岡県田方郡函南町",
+   "lat": 35.08894,
+   "lng": 138.95339,
+   "description": "位於靜岡縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於靜岡縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于静冈县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shizuoka Prefecture."
+    },
+    "ja": {
+     "description": "静岡県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-055",
+   "name": "段戸裏谷原生林",
+   "prefecture": "愛知県",
+   "address": "愛知県北設楽郡設楽町",
+   "lat": 35.0972,
+   "lng": 137.5714,
+   "description": "位於愛知縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-056",
+   "name": "愛知県民の森",
+   "prefecture": "愛知県",
+   "address": "愛知県新城市",
+   "lat": 34.994639,
+   "lng": 137.626453,
+   "description": "位於愛知縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E7%9C%8C%E6%B0%91%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛知縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱知县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Aichi Prefecture."
+    },
+    "ja": {
+     "description": "愛知県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-057",
+   "name": "西教山水源の森",
+   "prefecture": "三重県",
+   "address": "三重県伊賀市",
+   "lat": 34.74986,
+   "lng": 136.14228,
+   "description": "位於三重縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於三重縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于三重县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Mie Prefecture."
+    },
+    "ja": {
+     "description": "三重県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-058",
+   "name": "比叡山の森林",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.066667,
+   "lng": 135.838333,
+   "description": "位於滋賀縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%94%E5%8F%A1%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-059",
+   "name": "上の荘の森",
+   "prefecture": "滋賀県",
+   "address": "滋賀県伊香郡西浅井町",
+   "lat": 35.55698,
+   "lng": 136.12676,
+   "description": "位於滋賀縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%96%80%E6%B0%B4%E6%BA%90%E3%81%AE%E6%A3%AE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於滋賀縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于滋贺县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shiga Prefecture."
+    },
+    "ja": {
+     "description": "滋賀県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-060",
+   "name": "与保呂水源の森",
+   "prefecture": "京都府",
+   "address": "京都府舞鶴市",
+   "lat": 35.47475,
+   "lng": 135.38597,
+   "description": "位於京都府的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-061",
+   "name": "武地谷水源の森",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.01161,
+   "lng": 135.76811,
+   "description": "位於京都府的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-062",
+   "name": "鞍馬山・貴船山",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.1167,
+   "lng": 135.765,
+   "description": "位於京都府的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9E%8D%E9%A6%AC%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於京都府的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于京都府的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kyoto Prefecture."
+    },
+    "ja": {
+     "description": "京都府にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-063",
+   "name": "川久保水源の森",
+   "prefecture": "大阪府",
+   "address": "大阪府高槻市",
+   "lat": 34.909513,
+   "lng": 135.623579,
+   "description": "位於大阪府的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-064",
+   "name": "奥山雨山自然公園",
+   "prefecture": "大阪府",
+   "address": "大阪府泉南郡熊取町",
+   "lat": 34.4014,
+   "lng": 135.3558,
+   "description": "位於大阪府的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大阪府的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪府的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Osaka Prefecture."
+    },
+    "ja": {
+     "description": "大阪府にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-065",
+   "name": "音水水源の森",
+   "prefecture": "兵庫県",
+   "address": "兵庫県宍粟市",
+   "lat": 35.00439,
+   "lng": 134.54939,
+   "description": "位於兵庫縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於兵庫縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于兵库县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Hyogo Prefecture."
+    },
+    "ja": {
+     "description": "兵庫県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-066",
+   "name": "鶴ヶ池の森",
+   "prefecture": "奈良県",
+   "address": "奈良県宇陀市室生区",
+   "lat": 34.534545,
+   "lng": 136.040403,
+   "description": "位於奈良縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於奈良縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Nara Prefecture."
+    },
+    "ja": {
+     "description": "奈良県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-067",
+   "name": "護摩壇山自然の森",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.72797,
+   "lng": 135.37772,
+   "description": "位於和歌山縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於和歌山縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于和歌山县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Wakayama Prefecture."
+    },
+    "ja": {
+     "description": "和歌山県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-068",
+   "name": "芦津水辺の森",
+   "prefecture": "鳥取県",
+   "address": "鳥取県八頭郡智頭町",
+   "lat": 35.276148,
+   "lng": 134.313257,
+   "description": "位於鳥取縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E6%B4%A5%E6%B8%93%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-069",
+   "name": "出立山町民の森",
+   "prefecture": "鳥取県",
+   "address": "鳥取県日野郡日南町",
+   "lat": 35.16325,
+   "lng": 133.30619,
+   "description": "位於鳥取縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鳥取縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鸟取县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tottori Prefecture."
+    },
+    "ja": {
+     "description": "鳥取県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-070",
+   "name": "玉峰山水源の森",
+   "prefecture": "島根県",
+   "address": "島根県仁多郡奥出雲町",
+   "lat": 35.19733,
+   "lng": 133.00231,
+   "description": "位於島根縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-071",
+   "name": "八川水源の森",
+   "prefecture": "島根県",
+   "address": "島根県仁多郡奥出雲町",
+   "lat": 35.116014,
+   "lng": 133.111283,
+   "description": "位於島根縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於島根縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于岛根县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Shimane Prefecture."
+    },
+    "ja": {
+     "description": "島根県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-072",
+   "name": "岡山県立森林公園",
+   "prefecture": "岡山県",
+   "address": "岡山県苫田郡鏡野町",
+   "lat": 35.09181,
+   "lng": 133.93303,
+   "description": "位於岡山縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-073",
+   "name": "毛無山ブナ林",
+   "prefecture": "岡山県",
+   "address": "岡山県真庭郡新庄村",
+   "lat": 35.235683,
+   "lng": 133.514694,
+   "description": "位於岡山縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%9B%E7%84%A1%E5%B1%B1_%28%E9%B3%A5%E5%8F%96%E7%9C%8C%E3%83%BB%E5%B2%A1%E5%B1%B1%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於岡山縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冈山县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Okayama Prefecture."
+    },
+    "ja": {
+     "description": "岡山県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-074",
+   "name": "冠山水源の森",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.34822,
+   "lng": 132.33158,
+   "description": "位於廣島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-075",
+   "name": "比婆山水源の森",
+   "prefecture": "広島県",
+   "address": "広島県庄原市",
+   "lat": 34.85775,
+   "lng": 133.01728,
+   "description": "位於廣島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於廣島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Hiroshima Prefecture."
+    },
+    "ja": {
+     "description": "広島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-076",
+   "name": "水源の森木谷山",
+   "prefecture": "山口県",
+   "address": "山口県玖珂郡錦町",
+   "lat": 34.26431,
+   "lng": 131.95986,
+   "description": "位於山口縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-077",
+   "name": "十種ヶ峰水源の森",
+   "prefecture": "山口県",
+   "address": "山口県阿武郡阿東町",
+   "lat": 34.42353,
+   "lng": 131.39988,
+   "description": "位於山口縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%AD%A6%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於山口縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于山口县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Yamaguchi Prefecture."
+    },
+    "ja": {
+     "description": "山口県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-078",
+   "name": "剣山水源の森",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 34.026028,
+   "lng": 133.807167,
+   "description": "位於德島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-079",
+   "name": "轟山水源の森",
+   "prefecture": "徳島県",
+   "address": "徳島県海部郡海南町",
+   "lat": 33.60206,
+   "lng": 134.35186,
+   "description": "位於德島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於德島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于德岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Tokushima Prefecture."
+    },
+    "ja": {
+     "description": "徳島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-080",
+   "name": "大滝山水源の森",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.34281,
+   "lng": 134.04661,
+   "description": "位於香川縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-081",
+   "name": "柏原渓谷",
+   "prefecture": "香川県",
+   "address": "香川県綾歌郡綾上町",
+   "lat": 34.33598,
+   "lng": 133.86739,
+   "description": "位於香川縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於香川縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于香川县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kagawa Prefecture."
+    },
+    "ja": {
+     "description": "香川県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-082",
+   "name": "今治越智地方水源の森",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.06617,
+   "lng": 132.99778,
+   "description": "位於愛媛縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-083",
+   "name": "面河水源の森",
+   "prefecture": "愛媛県",
+   "address": "愛媛県上浮穴郡面河村",
+   "lat": 33.69036,
+   "lng": 133.03486,
+   "description": "位於愛媛縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-084",
+   "name": "滑床水源の森",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.22331,
+   "lng": 132.56056,
+   "description": "位於愛媛縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於愛媛縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于爱媛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Ehime Prefecture."
+    },
+    "ja": {
+     "description": "愛媛県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-085",
+   "name": "吉野川源流の森",
+   "prefecture": "高知県",
+   "address": "高知県吾川郡いの町",
+   "lat": 33.54869,
+   "lng": 133.42778,
+   "description": "位於高知縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-086",
+   "name": "四万十川源流の森",
+   "prefecture": "高知県",
+   "address": "高知県高岡郡津野町",
+   "lat": 33.44658,
+   "lng": 133.19931,
+   "description": "位於高知縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於高知縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于高知县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kochi Prefecture."
+    },
+    "ja": {
+     "description": "高知県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-087",
+   "name": "滝のある水源の森",
+   "prefecture": "福岡県",
+   "address": "福岡県うきは市",
+   "lat": 33.34744,
+   "lng": 130.75503,
+   "description": "位於福岡縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-088",
+   "name": "福智山水源林",
+   "prefecture": "福岡県",
+   "address": "福岡県直方市",
+   "lat": 33.74414,
+   "lng": 130.72967,
+   "description": "位於福岡縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於福岡縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于福冈县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Fukuoka Prefecture."
+    },
+    "ja": {
+     "description": "福岡県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-089",
+   "name": "龍門水源(竜門水源)・黒髪の森",
+   "prefecture": "佐賀県",
+   "address": "佐賀県西松浦郡西有田町",
+   "lat": 33.2127,
+   "lng": 129.8583,
+   "description": "位於佐賀縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-090",
+   "name": "多良岳水源の森",
+   "prefecture": "佐賀県",
+   "address": "佐賀県藤津郡太良町",
+   "lat": 33.007711,
+   "lng": 130.123232,
+   "description": "位於佐賀縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於佐賀縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于佐贺县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Saga Prefecture."
+    },
+    "ja": {
+     "description": "佐賀県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-091",
+   "name": "轟の森林",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市",
+   "lat": 32.896947,
+   "lng": 130.143812,
+   "description": "位於長崎縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E5%B7%9D_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-092",
+   "name": "雉鳴水源の森",
+   "prefecture": "長崎県",
+   "address": "長崎県対馬市",
+   "lat": 34.20278,
+   "lng": 129.28753,
+   "description": "位於長崎縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於長崎縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于长崎县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Nagasaki Prefecture."
+    },
+    "ja": {
+     "description": "長崎県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-093",
+   "name": "菊池渓谷自然休養林",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市",
+   "lat": 32.97944,
+   "lng": 130.81325,
+   "description": "位於熊本縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於熊本縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于熊本县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kumamoto Prefecture."
+    },
+    "ja": {
+     "description": "熊本県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-094",
+   "name": "黒岳水源の森",
+   "prefecture": "大分県",
+   "address": "大分県由布市",
+   "lat": 33.18008,
+   "lng": 131.42678,
+   "description": "位於大分縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-095",
+   "name": "山下池の水源の森",
+   "prefecture": "大分県",
+   "address": "大分県由布市",
+   "lat": 33.201389,
+   "lng": 131.295278,
+   "description": "位於大分縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於大分縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于大分县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Oita Prefecture."
+    },
+    "ja": {
+     "description": "大分県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-096",
+   "name": "綾の照葉樹林",
+   "prefecture": "宮崎県",
+   "address": "宮崎県東諸県郡綾町",
+   "lat": 32.0567,
+   "lng": 131.1906,
+   "description": "位於宮崎縣的水源森林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E3%81%AE%E7%85%A7%E8%91%89%E6%A8%B9%E6%9E%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aya",
+     "description": "A water source forest in Miyazaki Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宮崎縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的水源森林。"
+    },
+    "ja": {
+     "description": "宮崎県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-097",
+   "name": "庭田水源の森",
+   "prefecture": "宮崎県",
+   "address": "宮崎県東臼杵郡東郷町",
+   "lat": 32.423009,
+   "lng": 131.630396,
+   "description": "位於宮崎縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於宮崎縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于宫崎县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Miyazaki Prefecture."
+    },
+    "ja": {
+     "description": "宮崎県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-098",
+   "name": "奧十曽風致探勝林",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県大口市",
+   "lat": 32.05717,
+   "lng": 130.61294,
+   "description": "位於鹿兒島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-099",
+   "name": "宮之浦岳国有林",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県熊毛郡上尾久町",
+   "lat": 30.42549,
+   "lng": 130.565584,
+   "description": "位於鹿兒島縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於鹿兒島縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Kagoshima Prefecture."
+    },
+    "ja": {
+     "description": "鹿児島県にある水源の森。"
+    }
+   }
+  },
+  {
+   "id": "suigen-no-mori-100",
+   "name": "大川の森",
+   "prefecture": "沖縄県",
+   "address": "沖縄県国頭郡国頭村",
+   "lat": 26.74569,
+   "lng": 128.17803,
+   "description": "位於沖繩縣的水源森林。",
+   "source_url": "https://j100s.com/suigennomori.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "zh-Hant": {
+     "description": "位於沖繩縣的水源森林。"
+    },
+    "zh-Hans": {
+     "description": "位于冲绳县的水源森林。"
+    },
+    "en": {
+     "description": "A water source forest in Okinawa Prefecture."
+    },
+    "ja": {
+     "description": "沖縄県にある水源の森。"
+    }
+   }
+  }
+ ]
+}

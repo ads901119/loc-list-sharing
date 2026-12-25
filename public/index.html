@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>足跡清單</title>
+<meta name="description" content="日本百選等地點清單：看地圖、搜尋、記錄去過的地方，也能建立和分享自己的清單。繁中、簡中、英文、日文。">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <button id="home" data-act="home" data-ta="回到所有清單" aria-label="回到所有清單"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 6.5c-4 0-6.6 2.9-6.6 6.5 0 4.7 6.6 11.500 6.600 11.500s6.600-6.800 6.600-11.500c0-3.600-2.600-6.500-6.600-6.500z" fill="currentColor"/><circle cx="16" cy="13" r="2.500" fill="var(--head)"/></svg><b data-t="足跡清單">足跡清單</b></button>
+  <div class="search"><input id="q" type="search" placeholder="搜尋地點、清單、縣市" autocomplete="off" data-ta="搜尋地點、清單、縣市" aria-label="搜尋地點、清單、縣市"></div>
+  <nav><button data-act="home" id="nav-lists" data-t="清單">清單</button><button data-act="log" id="nav-log" data-t="紀錄">紀錄</button></nav>
+  <select id="lang" aria-label="Language 語言 言語"><option value="zh-Hant">繁體中文</option><option value="zh-Hans">简体中文</option><option value="en">English</option><option value="ja">日本語</option></select>
+  <button id="account" data-act="account" data-t="登入" hidden>登入</button>
+</header>
+<main>
+  <section id="panel" aria-live="off"><p class="pad mute" data-t="正在載入清單…">正在載入清單…</p></section>
+  <section id="mapwrap"><div id="map" role="region" data-ta="地圖" aria-label="地圖"></div><p id="mapmsg" hidden></p><div id="pickbar" hidden><span data-t="在地圖上點一下，設定地點位置">在地圖上點一下，設定地點位置</span> <button data-act="pickcancel" data-t="取消">取消</button></div></section>
+</main>
+<div id="switch" role="group" data-ta="切換檢視" aria-label="切換檢視"><button data-act="showlist" id="sw-list" aria-pressed="true" data-t="列表">列表</button><button data-act="showmap" id="sw-map" aria-pressed="false" data-t="地圖">地圖</button></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg"></dialog>
+<input type="file" id="file" accept=".json,.csv,application/json,text/csv" hidden>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="util.js"></script>
+<script src="store.js"></script>
+<script src="lib/maplibre-gl.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
