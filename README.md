@@ -69,6 +69,7 @@ npx firebase deploy --only hosting,firestore:rules --project 你的專案ID
 - **清單資料：** 改 `data/lists/*.json`，再執行 `python3 tools/build_lists.py`。已上線的清單 `id` 和地點 `id` 不能改，去過紀錄是用它們對應的。
 - **介面文字：** 改 `tools/texts.txt`（每行是 `繁中|英文|日文`），再執行 `python3 tools/build_i18n.py`。簡中由 OpenCC 轉換，需要 `pip install opencc-python-reimplemented`。
 - **底圖：** 見 `tools/map/README.md`。
+- **放大後的街道細節：** 縮放到約 11 級以上時，由 [OpenFreeMap](https://openfreemap.org/) 即時提供。這是免費、不用金鑰的服務，但不保證一直可用；連不上時會繼續顯示網站自己的底圖。要換來源，改 `public/map.js` 開頭的 `STREETS`，任何 OpenMapTiles 格式的 TileJSON 網址都可以。
 
 清單檔格式：
 
@@ -93,7 +94,8 @@ npm run test:cloud    # 登入、同步、分享、存取規則（Firebase 模�
 
 - 地點資料：[Wikipedia](https://ja.wikipedia.org/)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed)）、[Wikidata](https://www.wikidata.org/)（CC0）、「大字・町丁目位置参照情報 国土交通省」、[j100s.com](https://j100s.com/)
 - 底圖：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（ODbL）、[Overture Maps Foundation](https://overturemaps.org/)；地形 [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
-- 詳細地圖：[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)
+- 街道細節：[OpenFreeMap](https://openfreemap.org/)、© [OpenMapTiles](https://www.openmaptiles.org/)、© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- 地理院地圖：[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)
 - [MapLibre GL JS](https://maplibre.org/)（BSD-3-Clause，見 `public/lib/maplibre-LICENSE.txt`）
 
 請保留網站上的來源標示。

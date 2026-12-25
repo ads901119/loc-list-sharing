@@ -181,8 +181,6 @@ const TEXT = {
  "雲端功能無法使用，紀錄先存在這個瀏覽器。": ["云端功能无法使用，记录先存在这个浏览器。", "Cloud features aren't available, so records are kept in this browser.", "クラウド機能を利用できないため、記録はこのブラウザーに保存します。"],
  "瀏覽器擋住了登入視窗，請允許彈出式視窗後再試一次。": ["浏览器挡住了登录窗口，请允许弹出式窗口后再试一次。", "The browser blocked the sign-in window. Allow pop-ups and try again.", "ログイン画面がブロックされました。ポップアップを許可してもう一度お試しください。"],
  "沒有登入成功，請再試一次。": ["没有登录成功，请再试一次。", "Sign-in didn't work. Try again.", "ログインできませんでした。もう一度お試しください。"],
- "簡潔地圖": ["简洁地图", "Simple map", "シンプルな地図"],
- "詳細地圖": ["详细地图", "Detailed map", "詳しい地図"],
  "附近": ["附近", "Nearby", "近く"],
  "目前位置": ["目前位置", "My location", "現在地"],
  "地圖中心": ["地图中心", "Map centre", "地図の中心"],
@@ -221,6 +219,8 @@ const TEXT = {
  "‹ 我的清單": ["‹ 我的清单", "‹ My lists", "‹ マイリスト"],
  "‹ 全部清單": ["‹ 全部清单", "‹ All lists", "‹ すべてのリスト"],
  "回到首頁": ["回到首页", "Back to home", "ホームに戻る"],
+ "地理院地圖": ["地理院地图", "GSI map", "地理院地図"],
+ "一般地圖": ["一般地图", "Standard map", "標準地図"],
 };
 // Prefecture names: Japanese -> [zh-Hant, zh-Hans, en]
 const PREF_TEXT = {"沖縄県": ["沖繩縣", "冲绳县", "Okinawa"],

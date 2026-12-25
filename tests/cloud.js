@@ -7,7 +7,7 @@ const SDK = path.dirname(require.resolve('firebase/package.json'));
   const person = async (h = '') => { const c = await b.newContext({ locale: 'zh-TW', viewport: { width: 1280, height: 800 } }), p = await c.newPage(); p.on('pageerror', e => errs.push(e.message));
     await p.route('https://www.gstatic.com/firebasejs/**', r => r.fulfill({ contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' }, body: fs.readFileSync(path.join(SDK, r.request().url().split('/').pop())) }));
     await p.route('**/config.js', r => r.fulfill({ contentType: 'text/javascript', body: `window.FIREBASE_CONFIG={apiKey:'x',authDomain:'x',projectId:'demo-loc',appId:'x'};window.FIREBASE_READY=s=>{s.A.connectAuthEmulator(s.auth,'http://127.0.0.1:9099',{disableWarnings:true});s.F.connectFirestoreEmulator(s.db,'127.0.0.1',8088)}` }));
-    await p.goto('http://localhost:8124/' + h); await p.waitForSelector('.row, .go, .top'); await p.waitForFunction(() => Store.mode !== 'wait'); return p; };
+    await p.route('https://tiles.openfreemap.org/**', r => r.abort()); await p.goto('http://localhost:8124/' + h); await p.waitForSelector('.row, .go, .top'); await p.waitForFunction(() => Store.mode !== 'wait'); return p; };
   const signIn = async (p, n) => { await p.evaluate(n => Store.A.signInWithCredential(Store.auth, Store.A.GoogleAuthProvider.credential(JSON.stringify({ sub: n, email: n + '@example.com', name: n, email_verified: true }))), n); await p.waitForFunction(() => Store.mode === 'cloud'); };
   const nap = (p, n = 500) => p.waitForTimeout(n), text = p => p.innerText('#panel');
   const a = await person('#p-hyakumeijo--hyakumeijo-057');
