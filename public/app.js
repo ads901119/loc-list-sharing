@@ -3,7 +3,7 @@
 const SITE = location.origin + location.pathname;
 const Lists = new Map();            // id -> {id,name,description,places,kind:'builtin'|'mine'|'pub',owner,count,loaded}
 let Gaz = [], groups = new Map(), byKey = new Map(), visited = new Map(), booted = false;
-const S = { view: 'home', list: null, place: null, q: '', all: false, filter: 'all', pref: '', sort: 'order', n: 100, back: null, base: { view: 'home' }, keys: [], draft: null, edit: null };
+const S = { view: 'home', list: null, place: null, q: '', all: false, filter: 'all', pref: '', sort: 'order', n: 100, back: null, base: { view: 'home' }, near: { list: '', from: 'me', at: null }, keys: [], draft: null, edit: null };
 const panel = $('#panel');
 const keyOf = (l, p) => l + '/' + p;
 
@@ -93,16 +93,26 @@ function hits(ps) {
   let r = ps.filter(p => (!t.length || t.every(x => p.s.includes(x))) && (S.filter === 'all' || !!rec(p) === (S.filter === 'done')) && (!S.pref || prefsOf(p).includes(S.pref)));
   if (S.sort === 'pref') { const o = p => { const i = PREFS.indexOf(prefsOf(p)[0]); return i < 0 ? 99 : i; }; r = [...r].sort((a, b) => o(a) - o(b)); }
   if (S.sort === 'near' && MapView.map) { const c = MapView.map.getCenter(); r = [...r].sort((a, b) => (has(a) ? km(a, c) : 1e9) - (has(b) ? km(b, c) : 1e9)); }
+  if (S.sort === 'me' && Geo.at) r = byDist(r, Geo.at);
   if (q && S.sort === 'order') r = [...r].sort((a, b) => (b.sn.startsWith(q) - a.sn.startsWith(q)));
   return r;
 }
 const uniq = ps => { const s = new Set(); return ps.filter(p => { const g = groups.get(p.key); return s.has(g) ? false : s.add(g); }); };
-const allPlaces = () => [...Lists.values()].filter(l => l.loaded && (l.kind !== 'pub' || saved().includes(l.id))).flatMap(l => l.places);
+const openLists = () => [...Lists.values()].filter(l => l.loaded && (l.kind !== 'pub' || saved().includes(l.id)));
+const allPlaces = () => openLists().flatMap(l => l.places);
+const byDist = (ps, c) => ps.map(p => [has(p) ? km(p, c) : 1e9, p]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+// The nearby page: one list or all of them, measured from the visitor or from the map centre. The centre is kept while a place
+// is open, because opening a place moves the map. Of the same place in several lists, one with an exact position goes first.
+const nearList = () => openLists().find(l => l.id === S.near.list);
+const nearPlaces = () => { const l = nearList(), ps = hits(l ? l.places : allPlaces()).filter(has); return l ? ps : uniq([...ps.filter(p => !vague(p)), ...ps.filter(vague)]); };
+const nearAt = () => S.near.from === 'me' ? Geo.at : S.near.at ||= MapView.map?.getCenter() || null;
+function fitNear() { const at = Geo.at; if (S.view === 'near' && S.near.from === 'me' && MapView.covers(at)) MapView.fit([at, ...byDist(nearPlaces(), at).slice(0, 8)]); }
 const cur = () => Lists.get(S.list);
 function scope() {
   if (S.view === 'edit') return [];
   if (S.base.view === 'list') return hits(cur()?.places || []);
   if (S.base.view === 'log') return [...visited.keys()].map(g => g[0]);
+  if (S.base.view === 'near') return nearPlaces();
   return uniq(hits(allPlaces()));
 }
 let lastFeat = '';
@@ -119,10 +129,15 @@ function listRow(l) {
   const n = l.loaded ? done(l) : 0;
   return `<button class="row" data-act="list" data-id="${esc(l.id)}"><span class="t"><b lang="${la(l)}">${esc(pn(l))}</b>${l.kind === 'pub' ? `<small>${esc(T('{0} 分享', author(l)))}</small>` : l.shared ? `<small>${T('已公開分享')}</small>` : ''}<span class="bar"><i style="width:${pct(n, l.count)}%"></i></span></span><span class="num">${l.loaded ? `<i>${n}</i> / ` : ''}${l.count ?? ''}</span></button>`;
 }
-function placeRow(p, showList) {
+function far(p, at) {
+  const d = km(p, at), m = Math.round(d * 100) * 10; if (vague(p)) return T('約 {0}', Math.max(1, Math.round(d)) + ' km');
+  return m < 1000 ? m + ' m' : (d < 9.95 ? d.toFixed(1) : Math.round(d)) + ' km';
+}
+const geoText = () => ({ off: T('允許使用位置後，會依照離你的距離排序。位置只在這個頁面使用，不會儲存或上傳。'), wait: T('正在取得目前位置…'), denied: T('瀏覽器沒有允許使用位置。請在瀏覽器的網站設定裡允許，或改用地圖中心。'), fail: T('現在取不到位置，請再試一次，或改用地圖中心。'), none: T('這個瀏覽器不支援定位，請改用地圖中心。') }[Geo.state] || '');
+function placeRow(p, showList, at) {
   const r = rec(p), g = groups.get(p.key) || [p], names = [...new Set(g.map(x => Lists.get(x.list)).filter(Boolean).map(pn))];
   const sub = [prefs(p.prefecture), showList ? names.join(sepr()) : '', r?.d ? r.d.replaceAll('-', '/') : '', has(p) ? '' : T('沒有座標')].filter(Boolean).join('　');
-  return `<div class="pl"><button class="stamp" data-act="toggle" data-key="${esc(p.key)}" aria-pressed="${!!r}" aria-label="${r ? T('取消去過') : T('標記去過')}：${esc(pn(p))}"><i>済</i></button><button class="row" data-act="place" data-key="${esc(p.key)}"><span class="t"><b lang="${la(p)}">${esc(pn(p))}</b><small>${esc(sub)}</small></span></button></div>`;
+  return `<div class="pl"><button class="stamp" data-act="toggle" data-key="${esc(p.key)}" aria-pressed="${!!r}" aria-label="${r ? T('取消去過') : T('標記去過')}：${esc(pn(p))}"><i>済</i></button><button class="row" data-act="place" data-key="${esc(p.key)}"><span class="t"><b lang="${la(p)}">${esc(pn(p))}</b><small>${esc(sub)}</small></span>${at && has(p) ? `<span class="km">${esc(far(p, at))}</span>` : ''}</button></div>`;
 }
 const more = n => n > S.n ? `<p class="pad"><button class="b" data-act="more">${T('再顯示 {0} 個（還有 {1} 個）', Math.min(200, n - S.n), n - S.n)}</button></p>` : '';
 const section = (t, ls, extra = '') => ls.length || extra ? `<div class="sec"><h2>${t}</h2>${extra}</div>${ls.map(listRow).join('')}` : '';
@@ -154,9 +169,10 @@ const V = {
     const B = [l.kind !== 'mine' || l.shared ? `<button class="b" data-act="link">${T('複製連結')}</button>` : '', l.kind === 'mine' ? `<button class="b" data-act="share">${l.shared ? T('停止分享') : T('公開分享')}</button><button class="b" data-act="edit">${T('編輯')}</button>` : `<button class="b" data-act="copy">${T('複製成我的清單')}</button>`, l.kind === 'pub' ? `<button class="b" data-act="save">${sv ? T('取消收藏') : T('收藏')}</button>` : '', `<button class="b" data-act="explist">${T('匯出清單')}</button>`, l.kind === 'pub' && Store.admin ? `<button class="b d" data-act="takedown">${T('移除這份分享')}</button>` : ''].join('');
     return `<div class="top">${head}${l.kind === 'pub' ? `<p class="mute small">${esc(T('{0} 分享', author(l)))}</p>` : ''}${l.description ? `<p class="desc small" lang="${la(l, 1)}">${esc(pd(l))}</p>` : ''}
       <div><span class="num" style="font-size:16px">${T('{0} / {1} 去過', `<i>${n}</i>`, +l.count)}</span><span class="bar"><i style="width:${pct(n, l.count)}%"></i></span></div><div class="btns">${B}</div>${seg()}
-      <div class="two"><select id="pref" aria-label="${T('都道府縣')}"><option value="">${T('全部都道府縣')}</option>${pf.map(p => `<option value="${esc(p)}" ${p === S.pref ? 'selected' : ''}>${esc(prefs(p))}</option>`).join('')}</select><select id="sort" aria-label="${T('排序')}">${[['order', T('清單順序')], ['pref', T('由北到南')], ['near', T('離地圖中心近')]].map(([k, t]) => `<option value="${k}" ${k === S.sort ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div>`
+      <div class="two"><select id="pref" aria-label="${T('都道府縣')}"><option value="">${T('全部都道府縣')}</option>${pf.map(p => `<option value="${esc(p)}" ${p === S.pref ? 'selected' : ''}>${esc(prefs(p))}</option>`).join('')}</select><select id="sort" aria-label="${T('排序')}">${[['order', T('清單順序')], ['pref', T('由北到南')], ['near', T('離地圖中心近')], ['me', T('離目前位置近')]].map(([k, t]) => `<option value="${k}" ${k === S.sort ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div>`
       + (S.q.trim() ? `<p class="pad small mute">${T('在這份清單找到 {0} 個。', ps.length)} <button data-act="searchall" style="text-decoration:underline">${T('搜尋所有清單')}</button></p>` : '')
-      + ps.slice(0, S.n).map(p => placeRow(p)).join('') + more(ps.length) + (ps.length ? '' : `<p class="pad">${l.count ? T('沒有符合條件的地點。') : T('這份清單還沒有地點。')}</p>`)
+      + (S.sort === 'me' && !Geo.at ? `<p class="pad small mute">${geoText()}</p>` : '')
+      + ps.slice(0, S.n).map(p => placeRow(p, false, S.sort === 'me' ? Geo.at : null)).join('') + more(ps.length) + (ps.length ? '' : `<p class="pad">${l.count ? T('沒有符合條件的地點。') : T('這份清單還沒有地點。')}</p>`)
       + (l.source_urls.length ? `<p class="pad small">${T('資料來源：')}${l.source_urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 50))}</a>`).join('、')}</p>` : '');
   },
   place() {
@@ -173,6 +189,14 @@ const V = {
       ${src.length ? `<p class="small">${T('資料來源：')}${src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0])}</a>`).join('、')}</p>` : ''}</div>`;
   },
   spot() { const ps = S.keys.map(k => byKey.get(k)).filter(Boolean); return `<div class="top"><button class="back" data-act="goback">${T('‹ 返回')}</button><h2>${T('這個位置有 {0} 個地點', ps.length)}</h2>${ps.some(vague) ? `<p class="small mute">${T('空心圓是概略位置：目前只知道所在的市町村、地區或路段，所以會疊在一起。')}</p>` : ''}</div>` + ps.map(p => placeRow(p, true)).join(''); },
+  near() {
+    const me = S.near.from === 'me', at = nearAt(), l = nearList(), ps = at ? byDist(nearPlaces(), at) : [];
+    const note = me ? (at ? '' : geoText()) : at ? T('移動地圖，列表會跟著更新。') : $('#mapmsg').hidden ? T('正在載入…') : $('#mapmsg').textContent;
+    return `<div class="top"><h1>${T('附近的地點')}</h1><div class="seg" role="group" aria-label="${T('從哪裡算距離')}">${[['me', T('目前位置')], ['center', T('地圖中心')]].map(([k, t]) => `<button data-act="nearfrom" data-id="${k}" aria-pressed="${S.near.from === k}">${t}</button>`).join('')}</div>
+      <select id="nl" aria-label="${T('要看的清單')}"><option value="">${T('全部清單')}</option>${openLists().map(x => `<option value="${esc(x.id)}" ${x === l ? 'selected' : ''}>${esc(pn(x))}</option>`).join('')}</select>${seg()}${note ? `<p class="small mute" role="status">${esc(note)}</p>` : ''}
+      ${me && !at ? `<div class="btns">${['wait', 'none'].includes(Geo.state) ? '' : `<button class="b p" data-act="locate">${T('使用目前位置')}</button>`}<button class="b" data-act="nearfrom" data-id="center">${T('改用地圖中心')}</button></div>` : ''}</div>`
+      + ps.slice(0, S.n).map(p => placeRow(p, !l, at)).join('') + more(ps.length) + (at && !ps.length ? `<p class="pad">${T('沒有符合條件的地點。')}</p>` : '');
+  },
   log() {
     const v = [...visited].map(([g, r]) => ({ p: g.find(x => !x.gone) || g[0], r })).sort((a, b) => (b.r.d || '').localeCompare(a.r.d || '') || (b.r.t || '').localeCompare(a.r.t || ''));
     const pc = new Map(); for (const { p } of v) for (const x of prefsOf(p)) if (PREFS.includes(x)) pc.set(x, (pc.get(x) || 0) + 1);
@@ -202,7 +226,7 @@ function render() {
   const r = S.view + S.list + S.place, keep = r === lastRoute ? panel.scrollTop : 0; lastRoute = r;
   const open = panel.querySelector('details')?.open;
   panel.innerHTML = V[S.view](); panel.scrollTop = keep; if (open && panel.querySelector('details')) panel.querySelector('details').open = true;
-  $('#nav-lists').toggleAttribute('aria-current', S.view !== 'log'); $('#nav-log').toggleAttribute('aria-current', S.view === 'log');
+  const bv = S.base.view; $('#nav-lists').toggleAttribute('aria-current', bv === 'home' || bv === 'list'); $('#nav-near').toggleAttribute('aria-current', bv === 'near'); $('#nav-log').toggleAttribute('aria-current', bv === 'log');
   document.body.classList.toggle('detail', S.view === 'place' || S.view === 'spot');
   drawMap(); MapView.select(S.view === 'place' ? byKey.get(S.place) : null);
 }
@@ -212,9 +236,9 @@ const typing = () => panel.contains(document.activeElement) && /^(INPUT|TEXTAREA
 function refresh() {
   syncLists(); index();
   if (S.view === 'edit') return drawMap();
-  if (typing() || held) { owed = true; return drawMap(); }
-  owed = false; render();
+  redraw();
 }
+function redraw() { if (typing() || held) { owed = true; return drawMap(); } owed = false; render(); }
 const settle = () => setTimeout(() => { if (owed && !held && !typing() && S.view !== 'edit') { owed = false; render(); } });
 panel.addEventListener('focusout', settle);
 // A redraw between press and release would swallow the click, so it waits for the release.
@@ -222,7 +246,7 @@ addEventListener('pointerdown', () => { held = true; }, true);
 for (const e of ['pointerup', 'pointercancel']) addEventListener(e, () => { setTimeout(() => { held = false; settle(); }); }, true);
 
 // ---------- navigation ----------
-function hash() { return S.view === 'list' ? 'list-' + S.list : S.view === 'place' ? 'p-' + S.place.replace('/', '--') : S.view === 'log' ? 'log' : ''; }
+function hash() { return S.view === 'list' ? 'list-' + S.list : S.view === 'place' ? 'p-' + S.place.replace('/', '--') : S.view === 'log' || S.view === 'near' ? S.view : ''; }
 const safeHash = h => /^[\w-]*$/.test(h) ? h : '';
 function go(o, push = true) {
   if (S.view === 'edit' && o.view !== 'edit' && S.draft?.dirty && !o.force) return ask(T('放棄還沒儲存的修改？'), T('放棄修改'), () => go({ ...o, force: true }, push));
@@ -230,8 +254,8 @@ function go(o, push = true) {
   if (o.view === 'place') { if (S.view !== 'place') S.back = { view: S.view === 'edit' ? 'home' : S.view, list: S.list, top: panel.scrollTop }; }
   else if (o.view === 'spot') { S.back = null; if (o.keys) S.keys = o.keys; }
   else { S.n = 100; if (o.list !== S.list || o.view !== 'list') { S.pref = ''; S.sort = 'order'; S.filter = 'all'; } S.back = null; }
-  if (o.view === 'home' || o.view === 'log' || o.view === 'list') S.base = { view: o.view, list: o.list };
-  S.view = o.view; if (o.draft) { S.draft = o.draft; S.edit = null; } if (o.view === 'list') S.list = o.list; if (o.place) S.place = o.place; if (o.view === 'home' || o.view === 'log') S.list = null;
+  if (['home', 'near', 'log', 'list'].includes(o.view)) { S.base = { view: o.view, list: o.list }; if (o.view !== 'near') S.near.at = null; }
+  S.view = o.view; if (o.draft) { S.draft = o.draft; S.edit = null; } if (o.view === 'list') S.list = o.list; if (o.place) S.place = o.place; if (['home', 'near', 'log'].includes(o.view)) S.list = null;
   if (o.view === 'list') { want(S.list); }
   render();
   if (push) { const h = safeHash(hash()); if (location.hash.slice(1) !== h) location.hash = h; }
@@ -241,7 +265,7 @@ function route() {
   const h = location.hash.slice(1); let m; if (routed && h === safeHash(hash())) return; routed = true;
   if (m = h.match(/^list-(.+)$/)) go({ view: 'list', list: m[1] }, false), cur()?.loaded && MapView.fit(cur().places);
   else if (m = h.match(/^p-(.+?)--(.+)$/)) { const k = m[1] + '/' + m[2]; if (Lists.get(m[1])?.kind === 'pub') want(m[1]); go({ view: 'place', place: k }, false); const p = byKey.get(k); if (p) MapView.fly(p); }
-  else if (h === 'log') go({ view: 'log' }, false); else go({ view: 'home' }, false);
+  else if (h === 'log' || h === 'near') go({ view: h }, false); else go({ view: 'home' }, false);
 }
 addEventListener('popstate', route); addEventListener('hashchange', route);
 function openPlace(k) { if (S.view === 'edit') return; const p = byKey.get(k); if (!p) return; go({ view: 'place', place: k }); MapView.fly(p); }
@@ -319,6 +343,8 @@ const swi = () => { const m = document.body.classList.contains('showmap'); $('#s
 const A = {
   home() { S.q = $('#q').value = ''; go({ view: 'home' }); }, log() { S.q = $('#q').value = ''; go({ view: 'log' }); },
   list(d) { S.q = $('#q').value = ''; go({ view: 'list', list: d.id }); if (cur()?.loaded) MapView.fit(cur().places); },
+  near() { S.q = $('#q').value = ''; S.near.at = null; go({ view: 'near' }); fitNear(); },
+  nearfrom(d) { S.near.from = d.id; S.near.at = null; S.n = 100; if (d.id === 'me') Geo.start(); render(); fitNear(); }, locate() { A.nearfrom({ id: 'me' }); },
   place(d) { openPlace(d.key); }, toggle(d) { const p = byKey.get(d.key); if (p) toggle(p); },
   goback() { const b = S.back || S.base; const k = { f: S.filter, p: S.pref, s: S.sort, n: S.n }; go(b); Object.assign(S, { filter: k.f, pref: k.p, sort: k.s, n: k.n }); render(); panel.scrollTop = b.top || 0; },
   more() { S.n += 200; render(); }, filter(d) { S.filter = d.id; S.n = 100; render(); }, searchall() { const q = S.q; go({ view: 'home' }); S.q = q; render(); },
@@ -357,7 +383,8 @@ let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeo
 $('#q').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { const f = scope().filter(has); if (f.length && f.length < 500) MapView.fit(f); } });
 panel.addEventListener('change', e => {
   const t = e.target, p = byKey.get(S.place);
-  if (t.id === 'pref') { S.pref = t.value; S.n = 100; render(); MapView.fit(scope()); } else if (t.id === 'sort') { S.sort = t.value; render(); }
+  if (t.id === 'pref') { S.pref = t.value; S.n = 100; render(); MapView.fit(scope()); } else if (t.id === 'sort') { S.sort = t.value; if (S.sort === 'me') Geo.start(); render(); }
+  else if (t.id === 'nl') { S.near.list = t.value; S.n = 100; render(); fitNear(); }
   else if (t.id === 'ds' && S.draft) { S.draft.shared = t.checked; S.draft.dirty = true; }
   else if ((t.id === 'vd' || t.id === 'vn') && p) { const r = rec(p); if (!r) return; const on = groups.get(p.key).find(x => Store.docs.get('V_' + x.list)?.items?.[x.id] === r) || p; if (t.id === 'vd' && t.value > today()) return toast(T('日期不能晚於今天。')); const v = { d: $('#vd').value, n: $('#vn').value }; setTimeout(() => mark(on, v).then(ok => ok === true && toast(T('已儲存')))); }
 });
@@ -366,6 +393,18 @@ panel.addEventListener('input', e => { const t = e.target, D = { dn: 'name', dd:
 MapView.onplace = openPlace;
 MapView.onspot = keys => { if (S.view !== 'edit') go({ view: 'spot', keys }); };
 MapView.onpick = c => { if (!S.edit) return; S.edit.coords = `${c.lat}, ${c.lng}`; S.draft.dirty = true; pick(false); document.body.classList.remove('showmap'); swi(); render(); toast(T('已設定位置')); };
+
+// ---------- position ----------
+let locating = false;
+const flyMe = () => MapView.covers(Geo.at) ? MapView.toMe() : toast(T('你目前的位置不在這張地圖的範圍內。'));
+MapView.onlocate = () => { if (Geo.at) return flyMe(); locating = true; Geo.start(); };
+MapView.onmoved = () => { if (S.view === 'near' && S.near.from === 'center') { S.near.at = null; redraw(); } };
+Geo.onchange = first => {
+  MapView.setMe(); const asked = locating && Geo.state !== 'wait'; if (asked) locating = false;
+  if (S.view === 'near' && S.near.from === 'me' || S.view === 'list' && S.sort === 'me') redraw();
+  if (asked) Geo.at ? flyMe() : toast({ denied: T('瀏覽器沒有允許使用位置，請在瀏覽器的網站設定裡允許。'), fail: T('現在取不到位置，請再試一次。'), none: T('這個瀏覽器不支援定位。') }[Geo.state]);
+  else if (first) fitNear();
+};
 
 // ---------- language ----------
 function statics() {
@@ -380,12 +419,12 @@ Store.onchange = () => { const b = $('#account'); b.hidden = !Store.cloud; b.dat
 addEventListener('beforeunload', e => { if (S.view === 'edit' && S.draft?.dirty) e.preventDefault(); });
 Store.ontrouble = k => toast({ slow: T('你的紀錄還沒讀取到，網路可能較慢。讀取完成前不能新增紀錄。'), lost: T('和資料庫的連線中斷了，請重新整理頁面。'), wait: T('還在讀取你的紀錄，請稍候再試。'), big: T('這份資料太大，沒有儲存。請把清單拆成幾份，或縮短介紹和筆記。'), full: T('這個網站的用量已滿，這次沒有儲存。請稍後再試。'), save: T('沒有儲存成功，請再試一次。'), offline: T('目前連不上網路，恢復連線後會自動儲存，請先不要關閉頁面。'), cloud: T('雲端功能無法使用，紀錄先存在這個瀏覽器。'), popup: T('瀏覽器擋住了登入視窗，請允許彈出式視窗後再試一次。'), signin: T('沒有登入成功，請再試一次。'), localfull: T('這個瀏覽器無法儲存資料，請匯出備份。') }[k]);
 const boot = async () => {
-  MapView.start().then(() => { lastFeat = ''; drawMap(); MapView.map.once('load', () => { if (S.view === 'list' && cur()) MapView.fit(cur().places); if (S.view === 'place') MapView.fly(byKey.get(S.place) || {}); }); }).catch(() => { const m = $('#mapmsg'); m.hidden = false; m.textContent = T('這個瀏覽器無法顯示地圖，列表仍可使用。'); });
+  MapView.start().then(() => { lastFeat = ''; drawMap(); if (S.view === 'near') redraw(); MapView.map.once('load', () => { fitNear(); if (S.view === 'list' && cur()) MapView.fit(cur().places); if (S.view === 'place') MapView.fly(byKey.get(S.place) || {}); }); }).catch(() => { const m = $('#mapmsg'); m.hidden = false; m.textContent = T('這個瀏覽器無法顯示地圖，列表仍可使用。'); });
   const st = Store.start();
   fetch('map/places.json').then(r => r.json()).then(g => { Gaz = g.map(x => [...x, norm([x[0], x[5], x[6], x[7]].join(' '))]); MapView.setTowns(g); }).catch(() => {});
   try { await loadBuiltin(); } catch { toast(T('內建清單沒有載入，請重新整理頁面。')); }
   booted = true; refresh();
-  route();
+  route(); Geo.resume();
   await st;
 };
 boot();

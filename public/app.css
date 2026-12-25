@@ -34,6 +34,7 @@ h1{font-size:26px;line-height:1.2;margin:0;font-weight:900;overflow-wrap:anywher
 .row:hover,.row.on{background:var(--soft)}
 .row>span.t{flex:1;display:grid;gap:1px}.row b{font-weight:700;overflow-wrap:anywhere}.row small{font-size:14px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .num{font-variant-numeric:tabular-nums;font-size:14px;color:var(--mute);white-space:nowrap}.num i{font-style:normal;font-weight:700;color:var(--shu)}
+.km{flex:none;font-weight:700;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .bar{display:block;height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--shu)}
 .pl{display:flex;border-bottom:1px solid var(--line)}.pl .row{border:0;padding-left:4px}.pl:hover{background:var(--soft)}
 .stamp{flex:none;width:58px;min-height:56px;display:grid;place-items:center;border-radius:0}
@@ -60,15 +61,17 @@ label.ck{display:flex;gap:10px;align-items:start;padding:6px 0}label.ck input{wi
 dialog{border:0;border-radius:14px;padding:20px;width:min(480px,92vw);max-height:86vh;overflow:auto;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0009}
 dialog form,dialog>div{display:grid;gap:14px}
 .maplibregl-ctrl-group button.base{width:auto;padding:0 12px;min-height:36px;color:#18202b;font:500 14px/1 inherit;font-family:inherit}
+.maplibregl-ctrl-group button.gps{display:grid;place-items:center;padding:0;color:#18202b}.maplibregl-ctrl-group button.gps[aria-pressed=true]{color:#0b6fd6}
 .maplibregl-ctrl-attrib{font-size:13px}.maplibregl-popup-content{color:#18202b;font:500 14px/1.4 "Noto Sans JP",sans-serif;padding:6px 10px}
 @media(max-width:760px){
- header{flex-wrap:wrap;padding:6px 10px}#home b{font-size:18px}.search{order:9;flex:1 1 180px;max-width:none;margin:0 0 4px}nav{flex:1 0 auto;justify-content:end}nav button{padding:0 8px}#lang{order:10;padding:4px;width:104px;margin-bottom:4px;font-size:16px}
+ header{flex-wrap:wrap;padding:6px 10px}#home{gap:6px;padding:0}#home b{font-size:16px}#home svg{width:27px}.search{order:9;flex:1 1 180px;max-width:none;margin:0 0 4px}nav{flex:1 0 auto;justify-content:end}nav button{padding:0 5px}#lang{order:10;padding:4px;width:104px;margin-bottom:4px;font-size:16px}
  main{display:block;position:relative}#panel,#mapwrap{position:absolute;inset:0;border:0}#panel{padding-bottom:80px;z-index:2}
  body:not(.showmap) #mapwrap{visibility:hidden}body.showmap #panel{display:none}
  body.showmap.detail #panel{display:block;top:auto;height:52%;z-index:3;border-radius:16px 16px 0 0;box-shadow:0 -6px 24px #0004;padding-bottom:70px}
  #switch{display:flex;position:fixed;z-index:5;bottom:16px;left:50%;transform:translateX(-50%);background:var(--head);border-radius:26px;padding:4px;color:#fff;box-shadow:0 4px 14px #0005}
  #switch button{border-radius:22px;padding:0 20px}#switch [aria-pressed=true]{background:#fff;color:#1c3f7c;font-weight:700}
  #toast{bottom:80px}
+ .maplibregl-ctrl-group button{width:40px;height:40px;min-height:40px}
  .maplibregl-ctrl-bottom-right,.maplibregl-ctrl-bottom-left{bottom:0}
 }
 @media(prefers-reduced-motion:no-preference){.stamp[aria-pressed=true] i{animation:st .18s ease-out}@keyframes st{from{transform:rotate(-10deg) scale(1.5);opacity:.3}}}
