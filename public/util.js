@@ -13,6 +13,15 @@ const norm = s => { let o = ''; for (const c of String(s ?? '').normalize('NFKC'
   if (/[\s・･.,、。\-ー‐()（）「」『』]/.test(c)) continue;
   const n = c.charCodeAt(0); o += VMAP[c] || (n >= 0x30a1 && n <= 0x30f6 ? String.fromCharCode(n - 0x60) : c); } return o; };
 
+// A data file of this site. A passing fault of the network or the server is tried again twice, after 0.5 and 1.5 seconds.
+async function getFile(u) {
+  for (let i = 0; ; i++) {
+    const r = await fetch(u).catch(e => { if (i === 2) throw e; });
+    if (r?.ok) return r; if (r && (i === 2 || r.status < 500 && r.status !== 429)) throw Error(u + ' ' + r.status);
+    await new Promise(f => setTimeout(f, i ? 1500 : 500));
+  }
+}
+
 const km = (a, b) => { const r = Math.PI / 180, x = (b.lng - a.lng) * r * Math.cos((a.lat + b.lat) / 2 * r), y = (b.lat - a.lat) * r; return Math.hypot(x, y) * 6371; };
 const has = p => Number.isFinite(p.lat) && Number.isFinite(p.lng);
 const PREFS = '北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');

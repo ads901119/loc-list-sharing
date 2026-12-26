@@ -7,8 +7,8 @@ const MapView = {
   map: null, data: { type: 'FeatureCollection', features: [] }, onpick() {}, onplace() {}, onspot() {}, onlocate() {}, onmoved() {}, onadd() {}, canadd() { return true; }, sel: null, spot: null,
   dark() { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; },
   async tiles() {
-    const idx = await (await fetch('map/index.json')).json(), V = new Set(idx.v), O = new Set(idx.o), H = new Set(idx.h), cache = new Map();
-    const piece = async f => { const r = await fetch('map/' + f); if (!r.ok) throw Error('map ' + r.status); return r.arrayBuffer(); };
+    const idx = await (await getFile('map/index.json')).json(), V = new Set(idx.v), O = new Set(idx.o), H = new Set(idx.h), cache = new Map();
+    const piece = async f => (await getFile('map/' + f)).arrayBuffer();
     const load = n => { if (!cache.has(n)) { const p = (async () => {
         let b = new Uint8Array(await piece(`v${n}.bin`));
         if (b[0] === 0x1f && b[1] === 0x8b) b = new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());

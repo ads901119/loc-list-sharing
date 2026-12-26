@@ -27,6 +27,8 @@ const SDK = path.dirname(require.resolve('firebase/package.json'));
   await v.click('[data-act=save]'); await v.click('#home'); assert(/追蹤的清單/.test(await text(v)) && /小店/.test(await text(v))); await v.click('#browse'); await v.click('[data-act=kind][data-id=pub]'); assert.equal(await v.getAttribute(`.fo[data-id="${id}"]`, 'aria-pressed'), 'true');
   await a.click('#home'); await a.click('#browse'); await a.click('[data-act=kind][data-id=pub]'); assert(/小店/.test(await text(a))); assert.equal(await a.$('.fo'), null); await a.click(`[data-act=list][data-id="${id}"]`);
   await v.click('#account'); assert(/Google/.test(await v.innerText('#dlg'))); await v.click('[data-m=x]');
+  // on a phone, signing in is in the menu
+  await v.setViewportSize({ width: 360, height: 740 }); assert(!await v.isVisible('#account')); assert(await v.$eval('#menu', e => e.classList.contains('dot'))); assert(await a.$eval('#menu', e => !e.classList.contains('dot'))); await v.click('#menu'); await v.click('#account'); assert(/Google/.test(await v.innerText('#dlg'))); assert(!await v.isVisible('#account')); await v.click('[data-m=x]'); await v.setViewportSize({ width: 1280, height: 800 }); assert(await v.isVisible('#account'));
   // a spot from the map added to the shared list reaches the visitor, and so does its undo
   await a.evaluate(() => MapView.onadd({ name: '店 2', lat: 35.1, lng: 135.1 })); assert(await a.isVisible('#as')); await a.click('[data-m=y]'); await nap(a, 1000); await v.click(`[data-act=list][data-id="${id}"]`); await nap(v, 800); assert(/店 2/.test(await text(v))); await a.click('#toast button'); await nap(a, 1000); assert(/店 1/.test(await text(v)) && !/店 2/.test(await text(v)));
   // rules

@@ -65,8 +65,7 @@ async function want(id) {
   } catch { l.err = true; if (S.list === id) render(); } finally { l.busy = false; }
 }
 async function loadBuiltin() {
-  const r = await fetch('lists/all.json'); if (!r.ok) throw Error('lists ' + r.status);
-  for (const l of await r.json()) Lists.set(l.id, Object.assign(bind(clean(l, l.id)), { kind: 'builtin', sample: l.sample }));
+  for (const l of await (await getFile('lists/all.json')).json()) Lists.set(l.id, Object.assign(bind(clean(l, l.id)), { kind: 'builtin', sample: l.sample }));
 }
 
 // ---------- records ----------
@@ -282,11 +281,15 @@ function go(o, push = true) {
   else { S.n = 100; if (o.list !== S.list || o.view !== 'list') { S.pref = ''; S.sort = 'order'; S.filter = 'all'; } S.back = null; }
   if ('from' in o) S.from = o.from;
   if (['home', 'all', 'near', 'log', 'list'].includes(o.view)) { S.base = { view: o.view, list: o.list }; if (o.view !== 'near') S.near.at = null; }
+  if (!fromField) findBar();
   S.view = o.view; if (o.draft) { S.draft = o.draft; S.edit = null; } if (o.view === 'list') S.list = o.list; if (o.place) S.place = o.place; if (['home', 'all', 'near', 'log'].includes(o.view)) S.list = null;
   if (o.view === 'list') { want(S.list); }
   render();
   if (push) { const h = safeHash(hash()); if (location.hash.slice(1) !== h) location.hash = h; }
 }
+// On a phone the search field takes the place of the header row while it has words or has just been opened.
+let fromField = false;
+const phone = () => innerWidth <= 760, findBar = (on = !!$('#q').value) => $('header').classList.toggle('find', on);
 let routed = false;
 function route() {
   const h = location.hash.slice(1); let m; if (routed && h === safeHash(hash())) return; const from = routed ? origin() : null; routed = true;
@@ -391,6 +394,8 @@ const swi = () => { const m = document.body.classList.contains('showmap'); $('#s
 
 // ---------- actions ----------
 const A = {
+  findon() { findBar(true); $('#q').focus(); },
+  findoff() { clearTimeout(qt); const had = S.q; S.q = $('#q').value = ''; findBar(); $('#qo').focus(); if (had && S.view !== 'edit') { S.n = 100; render(); } },
   home() { S.q = $('#q').value = ''; go({ view: 'home' }); }, log() { S.q = $('#q').value = ''; go({ view: 'log' }); },
   all() { S.q = $('#q').value = ''; go({ view: 'all' }); }, kind(d) { S.kind = d.id; render(); }, up() { up(); },
   list(d) { const from = origin(); S.q = $('#q').value = ''; go({ view: 'list', list: d.id, from }); if (cur()?.loaded) MapView.fit(cur().places); },
@@ -430,7 +435,8 @@ const A = {
     const a = S.draft.places, i = a.findIndex(x => x.id === p.id); i < 0 ? a.push(p) : a[i] = { ...p, coord_precision: a[i].lat === p.lat && a[i].lng === p.lng ? a[i].coord_precision : p.coord_precision, coord_level: a[i].lat === p.lat && a[i].lng === p.lng ? a[i].coord_level : null }; S.edit = null; S.draft.dirty = true; render(); MapView.fly(p); },
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b && !b.disabled) A[b.dataset.act]?.(b.dataset, b); });
-let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { S.q = e.target.value; S.n = 100; if (S.view === 'edit') return; if (S.view === 'place' || S.view === 'spot') go(S.base); if (innerWidth <= 760) { document.body.classList.remove('showmap'); swi(); } render(); }, 160); });
+let qt; $('#find').addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing && phone()) { e.preventDefault(); e.stopPropagation(); A.findoff(); } });
+$('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { S.q = e.target.value; S.n = 100; if (S.view === 'edit') return; if (S.view === 'place' || S.view === 'spot') { fromField = true; go(S.base); fromField = false; } if (phone()) { document.body.classList.remove('showmap'); swi(); } render(); }, 160); });
 $('#q').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { const f = scope().filter(has); if (f.length && f.length < 500) MapView.fit(f); } });
 panel.addEventListener('change', e => {
   const t = e.target, p = byKey.get(S.place);
@@ -466,13 +472,13 @@ $('#lang').addEventListener('change', e => { setLang(e.target.value); MapView.cl
 statics();
 
 // ---------- start ----------
-Store.onchange = () => { const b = $('#account'); b.hidden = !Store.cloud; b.dataset.t = Store.user ? '帳號' : '登入'; b.textContent = T(b.dataset.t); sought.clear(); refresh(); };
+Store.onchange = () => { const b = $('#account'); b.hidden = !Store.cloud; b.dataset.t = Store.user ? '帳號' : '登入'; b.textContent = T(b.dataset.t); $('#menu').classList.toggle('dot', Store.cloud && !Store.user); sought.clear(); refresh(); };
 addEventListener('beforeunload', e => { if (S.view === 'edit' && S.draft?.dirty) e.preventDefault(); });
 Store.ontrouble = k => toast({ slow: T('你的紀錄還沒讀取到，網路可能較慢。讀取完成前不能新增紀錄。'), lost: T('和資料庫的連線中斷了，請重新整理頁面。'), wait: T('還在讀取你的紀錄，請稍候再試。'), big: T('這份資料太大，沒有儲存。請把清單拆成幾份，或縮短介紹和筆記。'), full: T('這個網站的用量已滿，這次沒有儲存。請稍後再試。'), save: T('沒有儲存成功，請再試一次。'), offline: T('目前連不上網路，恢復連線後會自動儲存，請先不要關閉頁面。'), cloud: T('雲端功能無法使用，紀錄先存在這個瀏覽器。'), popup: T('瀏覽器擋住了登入視窗，請允許彈出式視窗後再試一次。'), signin: T('沒有登入成功，請再試一次。'), localfull: T('這個瀏覽器無法儲存資料，請匯出備份。') }[k]);
 const boot = async () => {
   MapView.start().then(() => { lastFeat = ''; drawMap(); if (S.view === 'near') redraw(); MapView.map.once('load', () => { fitNear(); if (S.view === 'list' && cur()) MapView.fit(cur().places); if (S.view === 'place') MapView.fly(byKey.get(S.place) || {}); }); }).catch(() => { const m = $('#mapmsg'); m.hidden = false; m.textContent = T('這個瀏覽器無法顯示地圖，列表仍可使用。'); });
   const st = Store.start();
-  fetch('map/places.json').then(r => r.json()).then(g => { Gaz = g.map(x => [...x, norm([x[0], x[5], x[6], x[7]].join(' '))]); MapView.setTowns(g); }).catch(() => {});
+  getFile('map/places.json').then(r => r.json()).then(g => { Gaz = g.map(x => [...x, norm([x[0], x[5], x[6], x[7]].join(' '))]); MapView.setTowns(g); }).catch(() => {});
   try { await loadBuiltin(); } catch { toast(T('內建清單沒有載入，請重新整理頁面。')); }
   booted = true; refresh();
   route(); Geo.resume();

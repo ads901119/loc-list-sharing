@@ -1,6 +1,10 @@
 // Interface language. The Traditional Chinese text is the key; each row holds [zh-Hans, en, ja].
 const TEXT = {
- "足跡清單": ["足迹清单", "Footprint Lists", "足あとリスト"],
+ "足跡": ["足迹", "Footprints", "足あと"],
+ "搜尋": ["搜索", "Search", "検索"],
+ "關閉搜尋": ["关闭搜索", "Close search", "検索を閉じる"],
+ "選單": ["菜单", "Menu", "メニュー"],
+ "語言": ["语言", "Language", "言語"],
  "清單": ["清单", "Lists", "リスト"],
  "紀錄": ["记录", "My log", "記録"],
  "列表": ["列表", "List", "一覧"],
