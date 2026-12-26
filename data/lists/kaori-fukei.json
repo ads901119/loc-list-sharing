@@ -28,12 +28,12 @@
    "name": "ふらののラベンダー",
    "prefecture": "北海道",
    "address": "北海道富良野市、上富良野町、中富良野町、南富良野町",
-   "lat": 43.34203,
-   "lng": 142.38319,
+   "lat": 43.4173,
+   "lng": 142.42548,
    "description": "夏季紫色花田綿延，薰衣草香瀰漫富良野盆地。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "夏季紫色花田綿延，薰衣草香瀰漫富良野盆地。"
@@ -55,12 +55,12 @@
    "name": "北見のハッカとハーブ",
    "prefecture": "北海道",
    "address": "北海道北見市",
-   "lat": 43.8031,
-   "lng": 143.8947,
+   "lat": 43.79973,
+   "lng": 143.89379,
    "description": "昔日曾生產全球約七成薄荷的城市，如今以香草造鎮。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "昔日曾生產全球約七成薄荷的城市，如今以香草造鎮。"
@@ -82,11 +82,11 @@
    "name": "登別地獄谷の湯けむり",
    "prefecture": "北海道",
    "address": "北海道登別市",
-   "lat": 42.495056,
-   "lng": 141.144056,
+   "lat": 42.49824,
+   "lng": 141.14798,
    "description": "火山爆裂口噴湧蒸氣，硫磺氣味撲鼻。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -109,12 +109,12 @@
    "name": "釧路の海霧（うみぎり）",
    "prefecture": "北海道",
    "address": "北海道釧路市",
-   "lat": 42.98489,
-   "lng": 144.38172,
+   "lat": 42.97279,
+   "lng": 144.37346,
    "description": "6至8月籠罩海岸的海霧，帶來潮水氣息。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "6至8月籠罩海岸的海霧，帶來潮水氣息。"
@@ -136,8 +136,8 @@
    "name": "尾上サワラの生け垣",
    "prefecture": "青森県",
    "address": "青森県尾上町",
-   "lat": 40.615858,
-   "lng": 140.580928,
+   "lat": 40.614,
+   "lng": 140.58068,
    "description": "修剪花柏綠籬時飄散清香，由條例守護的街景。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
@@ -163,12 +163,12 @@
    "name": "南部町長谷ぼたん園",
    "prefecture": "青森県",
    "address": "青森県南部町",
-   "lat": 40.4206,
-   "lng": 141.3303,
+   "lat": 40.39133,
+   "lng": 141.29596,
    "description": "以八甲田山為背景，5月下旬起大朵牡丹盛開。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以八甲田山為背景，5月下旬起大朵牡丹盛開。"
@@ -217,12 +217,12 @@
    "name": "盛岡の南部煎べい",
    "prefecture": "岩手県",
    "address": "岩手県盛岡市",
-   "lat": 39.70208,
-   "lng": 141.1545,
+   "lat": 39.70228,
+   "lng": 141.15618,
    "description": "店門前現烤南部煎餅的焦香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "店門前現烤南部煎餅的焦香。"
@@ -244,12 +244,12 @@
    "name": "南くりこま一迫のゆり",
    "prefecture": "宮城県",
    "address": "宮城県一迫町",
-   "lat": 38.73964,
-   "lng": 140.94706,
+   "lat": 38.74415,
+   "lng": 140.9422,
    "description": "約15萬株百合，6月中旬至7月下旬盛開。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "約15萬株百合，6月中旬至7月下旬盛開。"
@@ -325,12 +325,12 @@
    "name": "小坂町明治百年通りのアカシア",
    "prefecture": "秋田県",
    "address": "秋田県小坂町",
-   "lat": 40.3331,
-   "lng": 140.7361,
+   "lat": 40.32697,
+   "lng": 140.74449,
    "description": "礦山之町大量栽植的刺槐，初夏花香滿街。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "礦山之町大量栽植的刺槐，初夏花香滿街。"
@@ -352,12 +352,12 @@
    "name": "大潟菜の花ロード",
    "prefecture": "秋田県",
    "address": "秋田県大潟村",
-   "lat": 40.01781,
-   "lng": 139.95994,
+   "lat": 39.99131,
+   "lng": 139.97374,
    "description": "約14公頃油菜花田，沿八郎潟干拓地道路延伸。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約14公頃油菜花田，沿八郎潟干拓地道路延伸。"
@@ -406,12 +406,12 @@
    "name": "大石田町そばの里",
    "prefecture": "山形県",
    "address": "山形県大石田町",
-   "lat": 38.59383,
-   "lng": 140.37267,
+   "lat": 38.58885,
+   "lng": 140.37308,
    "description": "店家與民宅皆飄散蕎麥香的最上川畔小鎮。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "店家與民宅皆飄散蕎麥香的最上川畔小鎮。"
@@ -541,12 +541,12 @@
    "name": "今市竜蔵寺の藤と線香",
    "prefecture": "栃木県",
    "address": "栃木県今市市",
-   "lat": 36.728233,
-   "lng": 139.699015,
+   "lat": 36.6981,
+   "lng": 139.75729,
    "description": "六尺長的紫藤花與四季不絕的線香香氣。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "六尺長的紫藤花與四季不絕的線香香氣。"
@@ -568,12 +568,12 @@
    "name": "日光霧降高原のニッコウキスゲ",
    "prefecture": "栃木県",
    "address": "栃木県日光市",
-   "lat": 36.71983,
-   "lng": 139.69817,
+   "lat": 36.80676,
+   "lng": 139.59269,
    "description": "6月下旬起黃色萱草覆滿高原，全國知名群落。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "6月下旬起黃色萱草覆滿高原，全國知名群落。"
@@ -595,12 +595,12 @@
    "name": "那須八幡のツツジ",
    "prefecture": "栃木県",
    "address": "栃木県那須町",
-   "lat": 37.01975,
-   "lng": 140.12097,
+   "lat": 37.1116,
+   "lng": 140.00518,
    "description": "約10萬株野生杜鵑，5月染紅山坡。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約10萬株野生杜鵑，5月染紅山坡。"
@@ -676,12 +676,12 @@
    "name": "草加せんべい醤油のかおり",
    "prefecture": "埼玉県",
    "address": "埼玉県草加市",
-   "lat": 35.82539,
-   "lng": 139.80533,
+   "lat": 35.83578,
+   "lng": 139.80684,
    "description": "醬油烤煎餅的焦香飄散日光街道宿場町。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "醬油烤煎餅的焦香飄散日光街道宿場町。"
@@ -757,12 +757,12 @@
    "name": "神田古書店街",
    "prefecture": "東京都",
    "address": "東京都千代田区",
-   "lat": 35.69,
-   "lng": 139.75,
+   "lat": 35.69575,
+   "lng": 139.75882,
    "description": "世界最大規模的古書街，舊紙氣息濃厚。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "世界最大規模的古書街，舊紙氣息濃厚。"
@@ -784,12 +784,12 @@
    "name": "江東区新木場の貯木場",
    "prefecture": "東京都",
    "address": "東京都江東区",
-   "lat": 35.672292,
-   "lng": 139.807364,
+   "lat": 35.63658,
+   "lng": 139.82978,
    "description": "製材廠林立，木頭清香四溢的臨海街區。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%A0%B4",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "製材廠林立，木頭清香四溢的臨海街區。"
@@ -892,12 +892,12 @@
    "name": "砺波平野のチューリップ",
    "prefecture": "富山県",
    "address": "富山県砺波市",
-   "lat": 36.64747,
-   "lng": 136.96214,
+   "lat": 36.63884,
+   "lng": 136.96113,
    "description": "春季53公頃的鬱金香花田。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "春季53公頃的鬱金香花田。"
@@ -946,12 +946,12 @@
    "name": "富山の和漢薬のかおり",
    "prefecture": "富山県",
    "address": "富山県富山市",
-   "lat": 36.69592,
-   "lng": 137.21369,
+   "lat": 36.68853,
+   "lng": 137.21768,
    "description": "以「越中富山賣藥」聞名之城，處處飄散漢方藥香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以「越中富山賣藥」聞名之城，處處飄散漢方藥香。"
@@ -973,12 +973,12 @@
    "name": "輪島の朝市",
    "prefecture": "石川県",
    "address": "石川県輪島市",
-   "lat": 37.390553,
-   "lng": 136.899097,
+   "lat": 37.39577,
+   "lng": 136.90331,
    "description": "千年以上歷史的日本三大朝市之一，海產氣味濃厚。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "千年以上歷史的日本三大朝市之一，海產氣味濃厚。"
@@ -1027,12 +1027,12 @@
    "name": "勝沼・一宮のぶどう畑とワイン",
    "prefecture": "山梨県",
    "address": "山梨県勝沼町、一宮町",
-   "lat": 35.663177,
-   "lng": 138.728018,
+   "lat": 35.67443,
+   "lng": 138.7368,
    "description": "日本葡萄栽培與釀酒發祥地，酒桶香氣四溢。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本葡萄栽培與釀酒發祥地，酒桶香氣四溢。"
@@ -1081,12 +1081,12 @@
    "name": "松本大名町通りのシナノキ",
    "prefecture": "長野県",
    "address": "長野県松本市",
-   "lat": 36.238,
-   "lng": 137.97197,
+   "lat": 36.23594,
+   "lng": 137.96968,
    "description": "約200公尺椴樹行道樹，6月淡黃小花飄香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約200公尺椴樹行道樹，6月淡黃小花飄香。"
@@ -1135,12 +1135,12 @@
    "name": "霧ヶ峰の高原と風",
    "prefecture": "長野県",
    "address": "長野県諏訪市、下諏訪町",
-   "lat": 36.03914,
-   "lng": 138.11403,
+   "lat": 36.09832,
+   "lng": 138.16842,
    "description": "蓮華杜鵑與日光黃菅綻放、涼風吹拂的高原。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "蓮華杜鵑與日光黃菅綻放、涼風吹拂的高原。"
@@ -1162,8 +1162,8 @@
    "name": "加子母村の檜とササユリ",
    "prefecture": "岐阜県",
    "address": "岐阜県加子母村",
-   "lat": 35.733716,
-   "lng": 137.401406,
+   "lat": 35.71515,
+   "lng": 137.37097,
    "description": "東濃檜產地，村內受條例保護的笹百合。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
@@ -1189,12 +1189,12 @@
    "name": "飛騨高山の朝市と古い町並",
    "prefecture": "岐阜県",
    "address": "岐阜県高山市",
-   "lat": 36.14603,
-   "lng": 137.25217,
+   "lat": 36.14191,
+   "lng": 137.25941,
    "description": "兩處朝市與古街，飄散糰子與煎餅香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "兩處朝市與古街，飄散糰子與煎餅香。"
@@ -1216,12 +1216,12 @@
    "name": "種蔵棚田の雨上がりの石積",
    "prefecture": "岐阜県",
    "address": "岐阜県宮川村",
-   "lat": 36.354172,
-   "lng": 137.194607,
+   "lat": 36.34793,
+   "lng": 137.18539,
    "description": "夏日驟雨過後，溫熱石牆蒸騰起獨特氣味。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "夏日驟雨過後，溫熱石牆蒸騰起獨特氣味。"
@@ -1243,12 +1243,12 @@
    "name": "豊田香りの公園",
    "prefecture": "静岡県",
    "address": "静岡県豊田町",
-   "lat": 34.74324,
-   "lng": 137.828422,
+   "lat": 34.7151,
+   "lng": 137.81987,
    "description": "以金桂與香草妝點四季的公園，並設香氣博物館。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以金桂與香草妝點四季的公園，並設香氣博物館。"
@@ -1270,8 +1270,8 @@
    "name": "牧之原・川根路のお茶",
    "prefecture": "静岡県",
    "address": "静岡県牧之原地区、川根地区（島田市、掛川市、御前崎町、相良町、榛原町、吉田町、金谷町、浜岡町、小笠町、菊川町、川根町、中川根町、本川根町）",
-   "lat": 34.79726,
-   "lng": 138.210857,
+   "lat": 34.81439,
+   "lng": 138.13417,
    "description": "日本代表性茶產地，製茶廠飄散新茶香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
@@ -1297,12 +1297,12 @@
    "name": "松崎町桜葉の塩漬け",
    "prefecture": "静岡県",
    "address": "静岡県松崎町",
-   "lat": 34.75275,
-   "lng": 138.77872,
+   "lat": 34.7528,
+   "lng": 138.77868,
    "description": "占全國約七成產量，醃漬季節甜香滿鎮。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "占全國約七成產量，醃漬季節甜香滿鎮。"
@@ -1324,12 +1324,12 @@
    "name": "浜松のうなぎ",
    "prefecture": "静岡県",
    "address": "静岡県浜松市",
-   "lat": 34.71089,
-   "lng": 137.72619,
+   "lat": 34.70405,
+   "lng": 137.73468,
    "description": "街頭鰻魚店飄出的蒲燒醬香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "街頭鰻魚店飄出的蒲燒醬香。"
@@ -1351,12 +1351,12 @@
    "name": "半田の酢と酒、蔵の町",
    "prefecture": "愛知県",
    "address": "愛知県半田市",
-   "lat": 34.8919,
-   "lng": 136.9381,
+   "lat": 34.89298,
+   "lng": 136.93456,
    "description": "黑牆倉庫林立，自江戶時代釀醋至今。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "黑牆倉庫林立，自江戶時代釀醋至今。"
@@ -1378,11 +1378,11 @@
    "name": "答志島和具浦漁港の塩ワカメづくり",
    "prefecture": "三重県",
    "address": "三重県鳥羽市",
-   "lat": 34.520278,
-   "lng": 136.877611,
+   "lat": 34.52274,
+   "lng": 136.89898,
    "description": "2至4月港邊並排大鍋，煮製鹽漬海帶芽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%94%E5%BF%97%E5%B3%B6",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1405,12 +1405,12 @@
    "name": "大台ヶ原のブナの原生林",
    "prefecture": "三重県",
    "address": "三重県宮川村",
-   "lat": 34.36233,
-   "lng": 136.33594,
+   "lat": 34.18521,
+   "lng": 136.10919,
    "description": "多雨山地的山毛櫸原始林與諸多瀑布。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "多雨山地的山毛櫸原始林與諸多瀑布。"
@@ -1486,12 +1486,12 @@
    "name": "古窯信楽の登り窯",
    "prefecture": "滋賀県",
    "address": "滋賀県信楽町",
-   "lat": 34.878,
-   "lng": 136.05858,
+   "lat": 34.88026,
+   "lng": 136.05668,
    "description": "六古窯之一信樂，登窯升起的煙氣。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "六古窯之一信樂，登窯升起的煙氣。"
@@ -1513,12 +1513,12 @@
    "name": "祇園界隈のおしろいとびん付け油のかおり",
    "prefecture": "京都府",
    "address": "京都府京都市",
-   "lat": 35.01161,
-   "lng": 135.76811,
+   "lat": 35.00196,
+   "lng": 135.77472,
    "description": "花見小路一帶，舞妓擦身而過留下的白粉與髮油香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "花見小路一帶，舞妓擦身而過留下的白粉與髮油香。"
@@ -1567,12 +1567,12 @@
    "name": "伏見の酒蔵",
    "prefecture": "京都府",
    "address": "京都府京都市",
-   "lat": 35.01161,
-   "lng": 135.76811,
+   "lat": 34.92888,
+   "lng": 135.76163,
    "description": "酒造點綴的水鄉，冬季飄散新酒香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "酒造點綴的水鄉，冬季飄散新酒香。"
@@ -1648,12 +1648,12 @@
    "name": "鶴橋駅周辺のにぎわい",
    "prefecture": "大阪府",
    "address": "大阪府大阪市",
-   "lat": 34.69375,
-   "lng": 135.50211,
+   "lat": 34.66507,
+   "lng": 135.53073,
    "description": "烤肉與泡菜香氣四溢的庶民商店街。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "烤肉與泡菜香氣四溢的庶民商店街。"
@@ -1702,12 +1702,12 @@
    "name": "一宮町の線香づくり",
    "prefecture": "兵庫県",
    "address": "兵庫県津名郡一宮町",
-   "lat": 34.47433,
-   "lng": 134.84661,
+   "lat": 34.46495,
+   "lng": 134.8281,
    "description": "約占全國七成產量的線香之鄉。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約占全國七成產量的線香之鄉。"
@@ -1729,12 +1729,12 @@
    "name": "灘五郷の酒づくり",
    "prefecture": "兵庫県",
    "address": "兵庫県神戸市、西宮市",
-   "lat": 34.69017,
-   "lng": 135.19544,
+   "lat": 34.71019,
+   "lng": 135.2617,
    "description": "產量約占全國四分之一的清酒之鄉。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "產量約占全國四分之一的清酒之鄉。"
@@ -1756,12 +1756,12 @@
    "name": "山崎大歳神社の千年藤",
    "prefecture": "兵庫県",
    "address": "兵庫県山崎町",
-   "lat": 35.005885,
-   "lng": 134.540578,
+   "lat": 35.00886,
+   "lng": 134.543,
    "description": "相傳植於960年的巨藤，花期香滿神社。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "相傳植於960年的巨藤，花期香滿神社。"
@@ -1783,12 +1783,12 @@
    "name": "ならの墨づくり",
    "prefecture": "奈良県",
    "address": "奈良県奈良市",
-   "lat": 34.685,
-   "lng": 135.80478,
+   "lat": 34.68073,
+   "lng": 135.82751,
    "description": "以煤煙、膠與香料製墨的古都工坊。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以煤煙、膠與香料製墨的古都工坊。"
@@ -1810,12 +1810,12 @@
    "name": "なら燈花会のろうそく",
    "prefecture": "奈良県",
    "address": "奈良県奈良市",
-   "lat": 34.685,
-   "lng": 135.80478,
+   "lat": 34.6817,
+   "lng": 135.83911,
    "description": "8月夜裡，無數燭光映照奈良公園。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "8月夜裡，無數燭光映照奈良公園。"
@@ -1837,11 +1837,11 @@
    "name": "高野山奥之院の杉と線香",
    "prefecture": "和歌山県",
    "address": "和歌山県高野町",
-   "lat": 34.214083,
-   "lng": 135.584167,
+   "lat": 34.21734,
+   "lng": 135.60383,
    "description": "約2公里參道，杉林間線香繚繞。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E5%B3%AF%E5%AF%BA",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1864,12 +1864,12 @@
    "name": "桃源郷一目十万本の桃の花",
    "prefecture": "和歌山県",
    "address": "和歌山県桃山町",
-   "lat": 34.23922,
-   "lng": 135.35108,
+   "lat": 34.24849,
+   "lng": 135.35319,
    "description": "紀之川畔、近畿最大規模的桃園，春季一片粉紅。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "紀之川畔、近畿最大規模的桃園，春季一片粉紅。"
@@ -1945,12 +1945,12 @@
    "name": "吉備丘陵の白桃",
    "prefecture": "岡山県",
    "address": "岡山県岡山市、倉敷市、山陽町",
-   "lat": 34.65511,
-   "lng": 133.91958,
+   "lat": 34.67645,
+   "lng": 133.86625,
    "description": "丘陵上的桃園，春有花香，夏有果香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "丘陵上的桃園，春有花香，夏有果香。"
@@ -2053,12 +2053,12 @@
    "name": "萩城下町夏みかんの花",
    "prefecture": "山口県",
    "address": "山口県萩市",
-   "lat": 34.40811,
-   "lng": 131.39917,
+   "lat": 34.41121,
+   "lng": 131.39468,
    "description": "5月花季，夏蜜柑花香籠罩整座城下町。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "5月花季，夏蜜柑花香籠罩整座城下町。"
@@ -2080,12 +2080,12 @@
    "name": "吉野川流域の藍染めのかおり",
    "prefecture": "徳島県",
    "address": "徳島県藍住町",
-   "lat": 34.12664,
-   "lng": 134.49511,
+   "lat": 34.11572,
+   "lng": 134.48249,
    "description": "江戶時代以來的藍染產地，藍發酵的獨特氣味。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "江戶時代以來的藍染產地，藍發酵的獨特氣味。"
@@ -2107,12 +2107,12 @@
    "name": "上勝町の阿波番茶",
    "prefecture": "徳島県",
    "address": "徳島県上勝町",
-   "lat": 33.88914,
-   "lng": 134.40208,
+   "lat": 33.88056,
+   "lng": 134.39037,
    "description": "盛夏採葉、乳酸發酵後日曬的阿波番茶。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "盛夏採葉、乳酸發酵後日曬的阿波番茶。"
@@ -2161,12 +2161,12 @@
    "name": "内子町の町並と和ろうそく",
    "prefecture": "愛媛県",
    "address": "愛媛県内子町",
-   "lat": 33.53303,
-   "lng": 132.65828,
+   "lat": 33.55648,
+   "lng": 132.65344,
    "description": "以木蠟致富的街區，今仍手工製作和蠟燭。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以木蠟致富的街區，今仍手工製作和蠟燭。"
@@ -2188,12 +2188,12 @@
    "name": "西条王至森寺の金木犀",
    "prefecture": "愛媛県",
    "address": "愛媛県西条市",
-   "lat": 33.91956,
-   "lng": 133.18117,
+   "lat": 33.90919,
+   "lng": 133.2137,
    "description": "高約16公尺的金桂巨木，國天然紀念物。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高約16公尺的金桂巨木，國天然紀念物。"
@@ -2215,12 +2215,12 @@
    "name": "愛媛県愛媛西宇和の温州みかん",
    "prefecture": "愛媛県",
    "address": "愛媛県八幡浜市",
-   "lat": 33.459228,
-   "lng": 132.42536,
+   "lat": 33.46353,
+   "lng": 132.41107,
    "description": "4至5月傍晚，沿海梯田飄散蜜柑花香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "4至5月傍晚，沿海梯田飄散蜜柑花香。"
@@ -2242,11 +2242,11 @@
    "name": "四万十川の沈下橋をわたる風",
    "prefecture": "高知県",
    "address": "高知県四万十川流域（中村市、西土佐村、十和村、大正町、窪川町、大野見村、東津野村、梼原町）",
-   "lat": 32.933847,
-   "lng": 132.995722,
+   "lat": 33.01518,
+   "lng": 132.88395,
    "description": "四萬十川上無欄杆的沉下橋，清流之風吹拂。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2269,12 +2269,12 @@
    "name": "梼原神在居の千枚田",
    "prefecture": "高知県",
    "address": "高知県梼原町",
-   "lat": 33.394677,
-   "lng": 132.931113,
+   "lat": 33.39145,
+   "lng": 132.95517,
    "description": "標高約600公尺斜面，隨四季變換水、土與稻草香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "標高約600公尺斜面，隨四季變換水、土與稻草香。"
@@ -2350,12 +2350,12 @@
    "name": "柳川川下りとうなぎのせいろ蒸し",
    "prefecture": "福岡県",
    "address": "福岡県柳川市",
-   "lat": 33.16306,
-   "lng": 130.40581,
+   "lat": 33.15972,
+   "lng": 130.39854,
    "description": "遊船過後，鰻魚店飄出的甜鹹醬香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "遊船過後，鰻魚店飄出的甜鹹醬香。"
@@ -2404,12 +2404,12 @@
    "name": "伊万里焼土と炎のかおり",
    "prefecture": "佐賀県",
    "address": "佐賀県伊万里市",
-   "lat": 33.26475,
-   "lng": 129.88081,
+   "lat": 33.23386,
+   "lng": 129.89432,
    "description": "大川內山窯煙裊裊，土與火的氣息。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大川內山窯煙裊裊，土與火的氣息。"
@@ -2431,12 +2431,12 @@
    "name": "野母崎水仙の里公園と潮",
    "prefecture": "長崎県",
    "address": "長崎県野母崎町",
-   "lat": 32.5815,
-   "lng": 129.75944,
+   "lat": 32.59317,
+   "lng": 129.76004,
    "description": "冬季約1,000萬球水仙，花香與海風相融。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "冬季約1,000萬球水仙，花香與海風相融。"
@@ -2458,12 +2458,12 @@
    "name": "大学山の照葉樹林",
    "prefecture": "熊本県",
    "address": "熊本県水俣市",
-   "lat": 32.21186,
-   "lng": 130.40875,
+   "lat": 32.18343,
+   "lng": 130.53989,
    "description": "椎樹與櫟樹巨木參天的常綠闊葉林。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "椎樹與櫟樹巨木參天的常綠闊葉林。"
@@ -2485,12 +2485,12 @@
    "name": "河浦崎津天主堂と海",
    "prefecture": "熊本県",
    "address": "熊本県河浦町",
-   "lat": 32.338645,
-   "lng": 130.067004,
+   "lat": 32.31236,
+   "lng": 130.02578,
    "description": "羊角灣畔漁村中的天主堂，世界遺產聚落。",
    "source_url": "https://j100s.com/kaorifuukei.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "羊角灣畔漁村中的天主堂，世界遺產聚落。"
@@ -2512,12 +2512,12 @@
    "name": "別府八湯の湯けむり",
    "prefecture": "大分県",
    "address": "大分県別府市",
-   "lat": 33.28461,
-   "lng": 131.49128,
+   "lat": 33.31569,
+   "lng": 131.4853,
    "description": "八處溫泉地，各有不同的蒸氣與氣味。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八處溫泉地，各有不同的蒸氣與氣味。"
@@ -2539,12 +2539,12 @@
    "name": "大分野津原香りの森",
    "prefecture": "大分県",
    "address": "大分県野津原町",
-   "lat": 33.163827,
-   "lng": 131.52732,
+   "lat": 33.15942,
+   "lng": 131.54701,
    "description": "薰衣草、玫瑰與香草四季飄香的森林。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "薰衣草、玫瑰與香草四季飄香的森林。"
@@ -2566,12 +2566,12 @@
    "name": "臼杵・竹田の城下町のカボス",
    "prefecture": "大分県",
    "address": "大分県臼杵市、竹田市",
-   "lat": 33.12611,
-   "lng": 131.80525,
+   "lat": 33.11764,
+   "lng": 131.79931,
    "description": "城下町夏秋飄散的香酸柑橘「臭橙」清香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "城下町夏秋飄散的香酸柑橘「臭橙」清香。"
@@ -2593,8 +2593,8 @@
    "name": "くじゅう四季の草原、野焼きのかおり",
    "prefecture": "大分県",
    "address": "大分県久住町、九重町",
-   "lat": 33.085833,
-   "lng": 131.248889,
+   "lat": 33.06395,
+   "lng": 131.26361,
    "description": "高原杜鵑、乾草與早春燒荒的氣味。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%E5%B1%B1",
    "coord_precision": "approximate",
@@ -2620,11 +2620,11 @@
    "name": "五ヶ瀬川の鮎焼き",
    "prefecture": "宮崎県",
    "address": "宮崎県延岡市",
-   "lat": 32.59138,
-   "lng": 131.70719,
+   "lat": 32.57141,
+   "lng": 131.65284,
    "description": "秋季河灘魚梁旁烤香魚的香氣，約300年傳統。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E3%83%B6%E7%80%AC%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2647,12 +2647,12 @@
    "name": "屋久島の照葉樹林と鯖節",
    "prefecture": "鹿児島県",
    "address": "鹿児島県上屋久町",
-   "lat": 30.42094,
-   "lng": 130.56858,
+   "lat": 30.45395,
+   "lng": 130.48835,
    "description": "森林吹來的風中，夾帶島上特產鯖魚乾的燻香。",
    "source_url": "https://j100s.com/kaorifuukei.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "森林吹來的風中，夾帶島上特產鯖魚乾的燻香。"

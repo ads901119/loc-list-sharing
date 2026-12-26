@@ -82,12 +82,12 @@
    "name": "屏風山保安林",
    "prefecture": "青森県",
    "address": "青森県西津軽郡木造町、車力村（つがる市）",
-   "lat": 40.80883,
-   "lng": 140.38019,
+   "lat": 40.87851,
+   "lng": 140.30421,
    "description": "守護津輕農田免受海風與飛砂侵襲的防風林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "守護津輕農田免受海風與飛砂侵襲的防風林。"
@@ -163,12 +163,12 @@
    "name": "野牛浜",
    "prefecture": "青森県",
    "address": "青森県下北郡東通村",
-   "lat": 41.343176,
-   "lng": 141.336742,
+   "lat": 41.36171,
+   "lng": 141.35688,
    "description": "面向津輕海峽的東通村海灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "面向津輕海峽的東通村海灘。"
@@ -217,12 +217,12 @@
    "name": "根浜海岸",
    "prefecture": "岩手県",
    "address": "岩手県釜石市",
-   "lat": 39.27581,
-   "lng": 141.88569,
+   "lat": 39.32771,
+   "lng": 141.90173,
    "description": "大槌灣畔的松林海灘，亦為海水浴場。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大槌灣畔的松林海灘，亦為海水浴場。"
@@ -298,12 +298,12 @@
    "name": "御伊勢浜",
    "prefecture": "宮城県",
    "address": "宮城県気仙沼市",
-   "lat": 38.830491,
-   "lng": 141.587776,
+   "lat": 38.82509,
+   "lng": 141.58643,
    "description": "以夕陽美景聞名的氣仙沼海灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以夕陽美景聞名的氣仙沼海灘。"
@@ -352,12 +352,12 @@
    "name": "小泉海岸",
    "prefecture": "宮城県",
    "address": "宮城県本吉郡本吉町",
-   "lat": 38.79428,
-   "lng": 141.50514,
+   "lat": 38.76964,
+   "lng": 141.51298,
    "description": "筆直綿長的三陸沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "筆直綿長的三陸沙灘。"
@@ -406,12 +406,12 @@
    "name": "能代海岸砂防林",
    "prefecture": "秋田県",
    "address": "秋田県能代市",
-   "lat": 40.21178,
-   "lng": 140.02708,
+   "lat": 40.20709,
+   "lng": 140.01605,
    "description": "約700萬株黑松構成的海岸防砂林「風之松原」。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約700萬株黑松構成的海岸防砂林「風之松原」。"
@@ -433,12 +433,12 @@
    "name": "西目海岸",
    "prefecture": "秋田県",
    "address": "秋田県由利郡西目町（由利本荘市）",
-   "lat": 39.304667,
-   "lng": 140.024393,
+   "lat": 39.34608,
+   "lng": 139.9987,
    "description": "由利本莊市面向日本海的松林海岸。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由利本莊市面向日本海的松林海岸。"
@@ -460,12 +460,12 @@
    "name": "庄内海岸砂防林",
    "prefecture": "山形県",
    "address": "山形県酒田市、鶴岡市、飽海郡遊佐町",
-   "lat": 38.91486,
-   "lng": 139.83672,
+   "lat": 38.93669,
+   "lng": 139.8306,
    "description": "江戶時代起由先人在庄內沙丘植成的黑松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "江戶時代起由先人在庄內沙丘植成的黑松林。"
@@ -514,12 +514,12 @@
    "name": "新舞子浜",
    "prefecture": "福島県",
    "address": "福島県いわき市",
-   "lat": 37.0505,
-   "lng": 140.88772,
+   "lat": 37.03829,
+   "lng": 140.9714,
    "description": "磐城市沿海的長沙灘與黑松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "磐城市沿海的長沙灘與黑松林。"
@@ -568,12 +568,12 @@
    "name": "五浦海岸",
    "prefecture": "茨城県",
    "address": "茨城県北茨城市",
-   "lat": 36.80189,
-   "lng": 140.75103,
+   "lat": 36.83514,
+   "lng": 140.80356,
    "description": "斷崖與五處海灣相連，岡倉天心的六角堂矗立於此。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "斷崖與五處海灣相連，岡倉天心的六角堂矗立於此。"
@@ -595,12 +595,12 @@
    "name": "鵜の岬海岸",
    "prefecture": "茨城県",
    "address": "茨城県多賀郡十王町（日立市）",
-   "lat": 36.67817,
-   "lng": 140.68344,
+   "lat": 36.66298,
+   "lng": 140.71309,
    "description": "海鸕鷀飛來的岬角，為日本唯一鵜飼用海鵜捕獲地。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "海鸕鷀飛來的岬角，為日本唯一鵜飼用海鵜捕獲地。"
@@ -622,12 +622,12 @@
    "name": "村松海岸",
    "prefecture": "茨城県",
    "address": "茨城県那珂郡東海村",
-   "lat": 36.450245,
-   "lng": 140.587747,
+   "lat": 36.44932,
+   "lng": 140.59859,
    "description": "東海村綿延的海岸松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "東海村綿延的海岸松林。"
@@ -730,12 +730,12 @@
    "name": "東条海岸",
    "prefecture": "千葉県",
    "address": "千葉県鴨川市",
-   "lat": 35.11406,
-   "lng": 140.09892,
+   "lat": 35.11831,
+   "lng": 140.12381,
    "description": "鴨川海洋世界前的外房沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鴨川海洋世界前的外房沙灘。"
@@ -864,12 +864,12 @@
    "name": "湘南海岸",
    "prefecture": "神奈川県",
    "address": "神奈川県藤沢市、茅ヶ崎市、平塚市、中郡大磯町",
-   "lat": 35.33878,
-   "lng": 139.49089,
+   "lat": 35.319,
+   "lng": 139.38698,
    "description": "相模灣沿岸的長沙灘，防風林與公路並行。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "相模灣沿岸的長沙灘，防風林與公路並行。"
@@ -971,12 +971,12 @@
    "name": "古志の松原",
    "prefecture": "富山県",
    "address": "富山県富山市",
-   "lat": 36.69592,
-   "lng": 137.21369,
+   "lat": 36.76098,
+   "lng": 137.27019,
    "description": "富山市濱黑崎的松樹林蔭道，為縣天然紀念物。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富山市濱黑崎的松樹林蔭道，為縣天然紀念物。"
@@ -998,12 +998,12 @@
    "name": "松田江の長浜",
    "prefecture": "富山県",
    "address": "富山県氷見市、高岡市",
-   "lat": 36.85592,
-   "lng": 136.973,
+   "lat": 36.84595,
+   "lng": 136.99647,
    "description": "富山灣畔的長沙灘，隔海可望立山連峰。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富山灣畔的長沙灘，隔海可望立山連峰。"
@@ -1025,12 +1025,12 @@
    "name": "増穂浦海岸",
    "prefecture": "石川県",
    "address": "石川県富来町（志賀町）",
-   "lat": 37.14425,
-   "lng": 136.72544,
+   "lat": 37.14009,
+   "lng": 136.72486,
    "description": "冬季櫻貝等眾多貝殼漂上岸的「櫻貝之濱」。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "冬季櫻貝等眾多貝殼漂上岸的「櫻貝之濱」。"
@@ -1079,12 +1079,12 @@
    "name": "安宅海岸",
    "prefecture": "石川県",
    "address": "石川県小松市",
-   "lat": 36.40833,
-   "lng": 136.44553,
+   "lat": 36.42006,
+   "lng": 136.41723,
    "description": "歌舞伎《勸進帳》舞台「安宅關」所在的松林海岸。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "歌舞伎《勸進帳》舞台「安宅關」所在的松林海岸。"
@@ -1106,12 +1106,12 @@
    "name": "加賀海岸",
    "prefecture": "石川県",
    "address": "石川県加賀市",
-   "lat": 36.30278,
-   "lng": 136.31503,
+   "lat": 36.32286,
+   "lng": 136.27883,
    "description": "越前加賀海岸國定公園的防砂林與沙丘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "越前加賀海岸國定公園的防砂林與沙丘。"
@@ -1214,12 +1214,12 @@
    "name": "千本松原",
    "prefecture": "静岡県",
    "address": "静岡県沼津市",
-   "lat": 35.09558,
-   "lng": 138.86344,
+   "lat": 35.11366,
+   "lng": 138.81878,
    "description": "自沼津延伸向富士的駿河灣松林，若山牧水鍾愛之地。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自沼津延伸向富士的駿河灣松林，若山牧水鍾愛之地。"
@@ -1268,12 +1268,12 @@
    "name": "遠州大砂丘",
    "prefecture": "静岡県",
    "address": "静岡県湖西市、浜松市、磐田市、磐田郡竜洋町など",
-   "lat": 34.71844,
-   "lng": 137.53161,
+   "lat": 34.66059,
+   "lng": 137.74163,
    "description": "遠州灘綿延的沙丘，中田島沙丘為其一部分。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "遠州灘綿延的沙丘，中田島沙丘為其一部分。"
@@ -1322,8 +1322,8 @@
    "name": "伊良湖開拓海岸防災林",
    "prefecture": "愛知県",
    "address": "愛知県渥美郡渥美町（田原市）",
-   "lat": 34.581186,
-   "lng": 137.015375,
+   "lat": 34.5879,
+   "lng": 137.07474,
    "description": "渥美半島上長約11公里的防風松林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E5%B2%AC",
    "coord_precision": "approximate",
@@ -1430,12 +1430,12 @@
    "name": "湖西の松林",
    "prefecture": "滋賀県",
    "address": "滋賀県高島郡今津町、マキノ町（高島市）",
-   "lat": 35.40725,
-   "lng": 136.02858,
+   "lat": 35.42828,
+   "lng": 136.0423,
    "description": "琵琶湖西北岸綿延的松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "琵琶湖西北岸綿延的松林。"
@@ -1511,12 +1511,12 @@
    "name": "掛津海岸",
    "prefecture": "京都府",
    "address": "京都府竹野郡網野町（京丹後市）",
-   "lat": 35.702542,
-   "lng": 135.056825,
+   "lat": 35.70203,
+   "lng": 135.05051,
    "description": "含鳴沙名濱「琴引濱」在內的丹後海岸。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "含鳴沙名濱「琴引濱」在內的丹後海岸。"
@@ -1700,12 +1700,12 @@
    "name": "吹上の浜",
    "prefecture": "兵庫県",
    "address": "兵庫県三原郡南淡町（南あわじ市）",
-   "lat": 34.25803,
-   "lng": 134.72178,
+   "lat": 34.21592,
+   "lng": 134.71689,
    "description": "淡路島南端附近的松林沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "淡路島南端附近的松林沙灘。"
@@ -1727,12 +1727,12 @@
    "name": "煙樹海岸",
    "prefecture": "和歌山県",
    "address": "和歌山県日高郡美浜町",
-   "lat": 33.89372,
-   "lng": 135.13328,
+   "lat": 33.89102,
+   "lng": 135.12881,
    "description": "約6公里的海灘，擁有近畿最大規模松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約6公里的海灘，擁有近畿最大規模松林。"
@@ -1754,12 +1754,12 @@
    "name": "七里御浜",
    "prefecture": "和歌山県",
    "address": "和歌山県新宮市",
-   "lat": 33.72417,
-   "lng": 135.99256,
+   "lat": 33.71287,
+   "lng": 136.0021,
    "description": "熊野川河口南側、新宮市的海灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "熊野川河口南側、新宮市的海灘。"
@@ -1808,12 +1808,12 @@
    "name": "弓ヶ浜",
    "prefecture": "鳥取県",
    "address": "鳥取県米子市夜見町、境港市佐斐神町など",
-   "lat": 35.464619,
-   "lng": 133.296185,
+   "lat": 35.47406,
+   "lng": 133.3014,
    "description": "隔開中海與日本海的弓形沙洲，可望大山。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "隔開中海與日本海的弓形沙洲，可望大山。"
@@ -1835,12 +1835,12 @@
    "name": "島根半島海中公園",
    "prefecture": "島根県",
    "address": "島根県簸川郡大社町（出雲市）",
-   "lat": 35.39067,
-   "lng": 132.68603,
+   "lat": 35.43509,
+   "lng": 132.63023,
    "description": "日御碕一帶流紋岩斷崖相連的海域。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日御碕一帶流紋岩斷崖相連的海域。"
@@ -1862,12 +1862,12 @@
    "name": "浜田海岸",
    "prefecture": "島根県",
    "address": "島根県浜田市",
-   "lat": 34.89922,
-   "lng": 132.07983,
+   "lat": 34.94388,
+   "lng": 132.10679,
    "description": "濱田市的縣立自然公園海岸，石見疊浦亦在其中。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "濱田市的縣立自然公園海岸，石見疊浦亦在其中。"
@@ -1889,12 +1889,12 @@
    "name": "屋那の松原",
    "prefecture": "島根県",
    "address": "島根県隠岐郡都万村（隠岐の島町）",
-   "lat": 36.19722,
-   "lng": 133.23492,
+   "lat": 36.19076,
+   "lng": 133.23597,
    "description": "隱岐島後西南端的松林海岸。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "隱岐島後西南端的松林海岸。"
@@ -1916,12 +1916,12 @@
    "name": "春日の松群",
    "prefecture": "島根県",
    "address": "島根県隠岐郡布施村（隠岐の島町）",
-   "lat": 36.20911,
-   "lng": 133.32178,
+   "lat": 36.29203,
+   "lng": 133.35536,
    "description": "隱岐島後布施地區的海岸松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "隱岐島後布施地區的海岸松林。"
@@ -1970,12 +1970,12 @@
    "name": "桂浜",
    "prefecture": "広島県",
    "address": "広島県安芸郡倉橋町（呉市）",
-   "lat": 34.10431,
-   "lng": 132.50481,
+   "lat": 34.10215,
+   "lng": 132.51124,
    "description": "倉橋島上的松林沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "倉橋島上的松林沙灘。"
@@ -1997,12 +1997,12 @@
    "name": "包ヶ浦海岸",
    "prefecture": "広島県",
    "address": "広島県佐伯郡宮島町（廿日市市）",
-   "lat": 34.29907,
-   "lng": 132.32186,
+   "lat": 34.29614,
+   "lng": 132.34133,
    "description": "宮島東北岸的自然公園沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宮島東北岸的自然公園沙灘。"
@@ -2051,12 +2051,12 @@
    "name": "大里松原",
    "prefecture": "徳島県",
    "address": "徳島県海部郡海南町（海陽町）",
-   "lat": 33.610542,
-   "lng": 134.364359,
+   "lat": 33.60947,
+   "lng": 134.3703,
    "description": "德島縣南端、海陽町的松原。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "德島縣南端、海陽町的松原。"
@@ -2132,12 +2132,12 @@
    "name": "観音寺松原",
    "prefecture": "香川県",
    "address": "香川県観音寺市",
-   "lat": 34.1283,
-   "lng": 133.6628,
+   "lat": 34.13352,
+   "lng": 133.64225,
    "description": "琴彈公園內的松原，以「錢形砂繪」聞名。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "琴彈公園內的松原，以「錢形砂繪」聞名。"
@@ -2159,12 +2159,12 @@
    "name": "志島ヶ原海岸",
    "prefecture": "愛媛県",
    "address": "愛媛県今治市",
-   "lat": 34.06617,
-   "lng": 132.99778,
+   "lat": 34.01667,
+   "lng": 133.0471,
    "description": "今治市櫻井地區的海岸松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "今治市櫻井地區的海岸松林。"
@@ -2186,12 +2186,12 @@
    "name": "琴ヶ浜",
    "prefecture": "高知県",
    "address": "高知県安芸郡芸西村",
-   "lat": 33.52689,
-   "lng": 133.80889,
+   "lat": 33.51733,
+   "lng": 133.80359,
    "description": "以賞月聞名的土佐灣長沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以賞月聞名的土佐灣長沙灘。"
@@ -2240,12 +2240,12 @@
    "name": "小室の浜",
    "prefecture": "高知県",
    "address": "高知県高岡郡窪川町（四万十町）",
-   "lat": 33.2083,
-   "lng": 133.1356,
+   "lat": 33.16359,
+   "lng": 133.20764,
    "description": "興津岬西側的白沙青松海灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "興津岬西側的白沙青松海灘。"
@@ -2267,12 +2267,12 @@
    "name": "三里松原",
    "prefecture": "福岡県",
    "address": "福岡県遠賀郡岡垣町、芦屋町",
-   "lat": 33.85361,
-   "lng": 130.61114,
+   "lat": 33.87287,
+   "lng": 130.60874,
    "description": "響灘沿岸綿延約12公里的松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "響灘沿岸綿延約12公里的松林。"
@@ -2294,12 +2294,12 @@
    "name": "さつき松原",
    "prefecture": "福岡県",
    "address": "福岡県宗像郡玄海町(宗像市)",
-   "lat": 33.87717,
-   "lng": 130.532289,
+   "lat": 33.86597,
+   "lng": 130.52441,
    "description": "玄界灘畔、宗像市的長松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "玄界灘畔、宗像市的長松林。"
@@ -2375,12 +2375,12 @@
    "name": "幣の松原（にぎの松原）",
    "prefecture": "福岡県",
    "address": "福岡県糸島郡志摩町",
-   "lat": 33.5835,
-   "lng": 130.18333,
+   "lat": 33.58949,
+   "lng": 130.12386,
    "description": "玄界灘畔約6公里的弓形白沙松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "玄界灘畔約6公里的弓形白沙松林。"
@@ -2429,12 +2429,12 @@
    "name": "野田浜",
    "prefecture": "長崎県",
    "address": "長崎県南高来郡加津佐町（南島原市）",
-   "lat": 32.63128,
-   "lng": 130.15925,
+   "lat": 32.62956,
+   "lng": 130.15232,
    "description": "南島原市加津佐的松林沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "南島原市加津佐的松林沙灘。"
@@ -2456,12 +2456,12 @@
    "name": "千々石海岸",
    "prefecture": "長崎県",
    "address": "長崎県南高来郡千々石町（雲仙市）",
-   "lat": 32.78378,
-   "lng": 130.20211,
+   "lat": 32.78982,
+   "lng": 130.18605,
    "description": "橘灣畔、雲仙市千千石的松林沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "橘灣畔、雲仙市千千石的松林沙灘。"
@@ -2483,12 +2483,12 @@
    "name": "筒城浜",
    "prefecture": "長崎県",
    "address": "長崎県壱岐郡石田町(壱岐市)",
-   "lat": 33.74778,
-   "lng": 129.75394,
+   "lat": 33.75591,
+   "lng": 129.78906,
    "description": "壹岐東南岸、壹岐機場旁的白沙青松海灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "壹岐東南岸、壹岐機場旁的白沙青松海灘。"
@@ -2510,12 +2510,12 @@
    "name": "有明海岸松並木",
    "prefecture": "熊本県",
    "address": "熊本県荒尾市",
-   "lat": 32.98672,
-   "lng": 130.43319,
+   "lat": 32.9701,
+   "lng": 130.43109,
    "description": "荒尾市有明海沿岸的松林道。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "荒尾市有明海沿岸的松林道。"
@@ -2564,12 +2564,12 @@
    "name": "白鶴ヶ浜",
    "prefecture": "熊本県",
    "address": "熊本県天草郡天草町（天草市）",
-   "lat": 32.37458,
-   "lng": 129.99667,
+   "lat": 32.37842,
+   "lng": 129.99499,
    "description": "長約1公里的天然白沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "長約1公里的天然白沙灘。"
@@ -2591,12 +2591,12 @@
    "name": "奈多海岸",
    "prefecture": "大分県",
    "address": "大分県杵築市",
-   "lat": 33.438156,
-   "lng": 131.701133,
+   "lat": 33.42911,
+   "lng": 131.7076,
    "description": "八幡奈多宮前約2公里的白沙灘與老松。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八幡奈多宮前約2公里的白沙灘與老松。"
@@ -2618,12 +2618,12 @@
    "name": "波当津海岸",
    "prefecture": "大分県",
    "address": "大分県南海部郡蒲江町（佐伯市）",
-   "lat": 32.79792,
-   "lng": 131.92622,
+   "lat": 32.74924,
+   "lng": 131.87248,
    "description": "日豐海岸國定公園內、大分縣最南端的沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日豐海岸國定公園內、大分縣最南端的沙灘。"
@@ -2645,12 +2645,12 @@
    "name": "伊勢ヶ浜・小倉ヶ浜",
    "prefecture": "宮崎県",
    "address": "宮崎県日向市",
-   "lat": 32.41451,
-   "lng": 131.649663,
+   "lat": 32.41307,
+   "lng": 131.65141,
    "description": "日向市的岬灣海灘與綿長沙灘。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日向市的岬灣海灘與綿長沙灘。"
@@ -2672,12 +2672,12 @@
    "name": "住吉海岸",
    "prefecture": "宮崎県",
    "address": "宮崎県宮崎市",
-   "lat": 31.90772,
-   "lng": 131.42019,
+   "lat": 31.96743,
+   "lng": 131.47889,
    "description": "宮崎市北部、日向灘畔的長松林海岸。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宮崎市北部、日向灘畔的長松林海岸。"
@@ -2726,12 +2726,12 @@
    "name": "くにの松原",
    "prefecture": "鹿児島県",
    "address": "鹿児島県肝属郡高山町（肝付町）、東串良町、曽於郡大崎町",
-   "lat": 31.34436,
-   "lng": 130.94522,
+   "lat": 31.42322,
+   "lng": 131.03796,
    "description": "志布志灣畔綿延約10公里的松林。",
    "source_url": "https://j100s.com/hakusyaseisyo.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "志布志灣畔綿延約10公里的松林。"

@@ -93,7 +93,9 @@ npm run test:cloud    # 登入、同步、分享、存取規則（Firebase 模�
 
 ## 資料來源與授權
 
-- 地點資料：[Wikipedia](https://ja.wikipedia.org/)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed)）、[Wikidata](https://www.wikidata.org/)（CC0）、「大字・町丁目位置参照情報 国土交通省」、[j100s.com](https://j100s.com/)
+- 地點資料：[Wikipedia](https://ja.wikipedia.org/)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed)）、[Wikidata](https://www.wikidata.org/)（CC0）、[j100s.com](https://j100s.com/)
+- 地點座標：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（[ODbL](https://opendatacommons.org/licenses/odbl/1-0/)）、[Overture Maps Foundation](https://docs.overturemaps.org/attribution/)（地點資料來自 Meta 和 Microsoft（CDLA-Permissive 2.0）、Foursquare（Apache 2.0））、「大字・町丁目位置参照情報 国土交通省」、国土地理院、Wikidata
+- `data/lists/` 和 `public/lists/all.json` 裡的地點座標依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供；重新發布或改作座標資料時，請沿用同樣的授權並標示來源。
 - 底圖：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（ODbL）、[Overture Maps Foundation](https://overturemaps.org/)；地形 [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
 - 街道細節：[OpenFreeMap](https://openfreemap.org/)、© [OpenMapTiles](https://www.openmaptiles.org/)、© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - 地理院地圖：[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)

@@ -28,12 +28,12 @@
    "name": "美瑛",
    "prefecture": "北海道",
    "address": "北海道美瑛町",
-   "lat": 43.5883,
-   "lng": 142.4669,
+   "lat": 43.60519,
+   "lng": 142.45661,
    "description": "如拼布般的丘陵田園，為北海道代表性風景。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "如拼布般的丘陵田園，為北海道代表性風景。"
@@ -55,12 +55,12 @@
    "name": "清里",
    "prefecture": "北海道",
    "address": "北海道清里町",
-   "lat": 43.83522,
-   "lng": 144.59456,
+   "lat": 43.79599,
+   "lng": 144.57589,
    "description": "斜里岳山麓、旱田廣布的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "斜里岳山麓、旱田廣布的農村。"
@@ -82,12 +82,12 @@
    "name": "麓郷",
    "prefecture": "北海道",
    "address": "北海道富良野市",
-   "lat": 43.34203,
-   "lng": 142.38319,
+   "lat": 43.30123,
+   "lng": 142.52217,
    "description": "富良野的農村聚落，以電視劇《來自北國》外景地聞名。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富良野的農村聚落，以電視劇《來自北國》外景地聞名。"
@@ -109,12 +109,12 @@
    "name": "北開陽",
    "prefecture": "北海道",
    "address": "北海道中標津町",
-   "lat": 43.55522,
-   "lng": 144.97136,
+   "lat": 43.63336,
+   "lng": 144.86171,
    "description": "根釧台地上格子狀防風林與牧草地的雄偉景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "根釧台地上格子狀防風林與牧草地的雄偉景觀。"
@@ -136,12 +136,12 @@
    "name": "東川",
    "prefecture": "北海道",
    "address": "北海道東町",
-   "lat": 43.700291,
-   "lng": 142.516473,
+   "lat": 43.69911,
+   "lng": 142.51041,
    "description": "大雪山雪融水滋養的稻田之鄉，全町使用地下水。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "大雪山雪融水滋養的稻田之鄉，全町使用地下水。"
@@ -163,12 +163,12 @@
    "name": "宮地",
    "prefecture": "青森県",
    "address": "青森県岩木市",
-   "lat": 40.617355,
-   "lng": 140.393844,
+   "lat": 40.6211,
+   "lng": 140.39849,
    "description": "岩木山麓的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "岩木山麓的農村聚落。"
@@ -190,12 +190,12 @@
    "name": "泥障作",
    "prefecture": "青森県",
    "address": "青森県南郷村",
-   "lat": 40.40403,
-   "lng": 141.43728,
+   "lat": 40.42677,
+   "lng": 141.45166,
    "description": "舊南鄉村丘陵上的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊南鄉村丘陵上的農村聚落。"
@@ -217,12 +217,12 @@
    "name": "八幡崎",
    "prefecture": "青森県",
    "address": "青森県尾上村",
-   "lat": 40.617367,
-   "lng": 140.53964,
+   "lat": 40.61876,
+   "lng": 140.54082,
    "description": "津輕平原上的農村聚落，附近有繩文時代八幡崎遺跡。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "津輕平原上的農村聚落，附近有繩文時代八幡崎遺跡。"
@@ -244,12 +244,12 @@
    "name": "南都田",
    "prefecture": "岩手県",
    "address": "岩手県丹沢",
-   "lat": 39.049167,
-   "lng": 141.09631,
+   "lat": 39.13589,
+   "lng": 141.09287,
    "description": "胆澤扇狀地上，農家散布於水田中的散居景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "胆澤扇狀地上，農家散布於水田中的散居景觀。"
@@ -298,12 +298,12 @@
    "name": "高田原",
    "prefecture": "宮崎県",
    "address": "宮崎県国富町",
-   "lat": 31.99064,
-   "lng": 131.3235,
+   "lat": 32.02171,
+   "lng": 131.29028,
    "description": "宮崎縣國富町的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "宮崎縣國富町的田園聚落。"
@@ -325,12 +325,12 @@
    "name": "戸川",
    "prefecture": "宮崎県",
    "address": "宮崎県日之影町",
-   "lat": 32.65953,
-   "lng": 131.38092,
+   "lat": 32.69948,
+   "lng": 131.4041,
    "description": "梯田與倉庫皆以石砌成的「石垣之村」。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "梯田與倉庫皆以石砌成的「石垣之村」。"
@@ -379,12 +379,12 @@
    "name": "伊勢居地",
    "prefecture": "秋田県",
    "address": "秋田県仁賀保町",
-   "lat": 39.219524,
-   "lng": 139.998029,
+   "lat": 39.24459,
+   "lng": 139.96209,
    "description": "鳥海山北麓的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鳥海山北麓的農村聚落。"
@@ -406,12 +406,12 @@
    "name": "南由利原",
    "prefecture": "秋田県",
    "address": "秋田県尾利町",
-   "lat": 39.383492,
-   "lng": 140.07677,
+   "lat": 39.2383,
+   "lng": 140.06818,
    "description": "鳥海山北方高原上的開拓農地。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鳥海山北方高原上的開拓農地。"
@@ -433,12 +433,12 @@
    "name": "岩井川",
    "prefecture": "秋田県",
    "address": "秋田県東成瀬村",
-   "lat": 39.180566,
-   "lng": 140.715779,
+   "lat": 39.17862,
+   "lng": 140.69466,
    "description": "奧羽山脈深處、成瀨川畔的山村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "奧羽山脈深處、成瀨川畔的山村聚落。"
@@ -460,8 +460,8 @@
    "name": "平野",
    "prefecture": "山形県",
    "address": "山形県長井市",
-   "lat": 38.147164,
-   "lng": 139.909476,
+   "lat": 38.09207,
+   "lng": 140.00641,
    "description": "長井盆地西側的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
@@ -487,8 +487,8 @@
    "name": "赤湯",
    "prefecture": "山形県",
    "address": "山形県南陽市",
-   "lat": 38.057612,
-   "lng": 140.175366,
+   "lat": 38.04975,
+   "lng": 140.16793,
    "description": "溫泉町赤湯周邊的農村景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
@@ -514,12 +514,12 @@
    "name": "金山",
    "prefecture": "山形県",
    "address": "山形県金山町",
-   "lat": 38.88344,
-   "lng": 140.33939,
+   "lat": 38.88355,
+   "lng": 140.33877,
    "description": "金山杉與白牆金山型住宅構成的優美之町。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "金山杉與白牆金山型住宅構成的優美之町。"
@@ -541,12 +541,12 @@
    "name": "小姓内",
    "prefecture": "福島県",
    "address": "福島県大玉村",
-   "lat": 37.53436,
-   "lng": 140.37117,
+   "lat": 37.52068,
+   "lng": 140.36293,
    "description": "安達太良山麓的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "安達太良山麓的田園聚落。"
@@ -568,12 +568,12 @@
    "name": "中島",
    "prefecture": "福島県",
    "address": "福島県新地町",
-   "lat": 37.87631,
-   "lng": 140.91961,
+   "lat": 37.87715,
+   "lng": 140.92294,
    "description": "福島縣北端、太平洋沿岸的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "福島縣北端、太平洋沿岸的農村聚落。"
@@ -595,12 +595,12 @@
    "name": "南屋形",
    "prefecture": "福島県",
    "address": "福島県鹿島町",
-   "lat": 37.7015,
-   "lng": 140.96606,
+   "lat": 37.7131,
+   "lng": 140.9724,
    "description": "舊鹿島町（今南相馬市）的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊鹿島町（今南相馬市）的農村。"
@@ -649,12 +649,12 @@
    "name": "多々良",
    "prefecture": "群馬県",
    "address": "群馬県館林市",
-   "lat": 36.24483,
-   "lng": 139.54211,
+   "lat": 36.2734,
+   "lng": 139.50054,
    "description": "館林市多多良沼一帶的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "館林市多多良沼一帶的農村。"
@@ -676,12 +676,12 @@
    "name": "都島",
    "prefecture": "埼玉県",
    "address": "埼玉県本庄市",
-   "lat": 36.258948,
-   "lng": 139.174702,
+   "lat": 36.25858,
+   "lng": 139.17757,
    "description": "本庄市平原上的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "本庄市平原上的農村。"
@@ -703,12 +703,12 @@
    "name": "所久喜",
    "prefecture": "埼玉県",
    "address": "埼玉県久喜市",
-   "lat": 36.063577,
-   "lng": 139.645351,
+   "lat": 36.06345,
+   "lng": 139.64702,
    "description": "久喜市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "久喜市的農村聚落。"
@@ -730,12 +730,12 @@
    "name": "上平野",
    "prefecture": "埼玉県",
    "address": "埼玉県蓮田市",
-   "lat": 36.026283,
-   "lng": 139.614556,
+   "lat": 36.02417,
+   "lng": 139.61397,
    "description": "蓮田市保留的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "蓮田市保留的農村聚落。"
@@ -838,12 +838,12 @@
    "name": "小易",
    "prefecture": "神奈川県",
    "address": "神奈川県伊勢原市",
-   "lat": 35.40294,
-   "lng": 139.31497,
+   "lat": 35.41793,
+   "lng": 139.27034,
    "description": "大山山麓伊勢原市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "大山山麓伊勢原市的農村聚落。"
@@ -865,12 +865,12 @@
    "name": "結東",
    "prefecture": "新潟県",
    "address": "新潟県津南町",
-   "lat": 36.925655,
-   "lng": 138.626272,
+   "lat": 36.92297,
+   "lng": 138.64014,
    "description": "秋山鄉溪谷中，以石牆築成的「石垣田」。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "秋山鄉溪谷中，以石牆築成的「石垣田」。"
@@ -919,12 +919,12 @@
    "name": "夏井",
    "prefecture": "新潟県",
    "address": "新潟県岩室村",
-   "lat": 37.713693,
-   "lng": 138.861223,
+   "lat": 37.71369,
+   "lng": 138.86122,
    "description": "彌彥山麓、舊岩室村的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "彌彥山麓、舊岩室村的農村。"
@@ -973,12 +973,12 @@
    "name": "日用",
    "prefecture": "石川県",
    "address": "石川県小松市",
-   "lat": 36.40833,
-   "lng": 136.44553,
+   "lat": 36.31988,
+   "lng": 136.46556,
    "description": "杉林與青苔相映的「苔之里」。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "杉林與青苔相映的「苔之里」。"
@@ -1000,12 +1000,12 @@
    "name": "宮崎",
    "prefecture": "福井県",
    "address": "福井県宮崎村",
-   "lat": 35.94247,
-   "lng": 136.07372,
+   "lat": 35.94237,
+   "lng": 136.07024,
    "description": "越前燒產地的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "越前燒產地的農村。"
@@ -1027,12 +1027,12 @@
    "name": "梨小ヶ平",
    "prefecture": "福井県",
    "address": "福井県越前町",
-   "lat": 35.97425,
-   "lng": 136.12978,
+   "lat": 35.98867,
+   "lng": 135.96864,
    "description": "俯瞰日本海的水仙梯田。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "俯瞰日本海的水仙梯田。"
@@ -1054,12 +1054,12 @@
    "name": "十日市場",
    "prefecture": "山梨県",
    "address": "山梨県都留市",
-   "lat": 35.535367,
-   "lng": 138.88529,
+   "lat": 35.54245,
+   "lng": 138.88393,
    "description": "富士山湧水豐富的都留市聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富士山湧水豐富的都留市聚落。"
@@ -1081,12 +1081,12 @@
    "name": "富士ヶ嶺",
    "prefecture": "山梨県",
    "address": "山梨県上九一村",
-   "lat": 35.414104,
-   "lng": 138.626889,
+   "lat": 35.41528,
+   "lng": 138.61908,
    "description": "富士山西麓的高原農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富士山西麓的高原農村。"
@@ -1108,12 +1108,12 @@
    "name": "内野",
    "prefecture": "山梨県",
    "address": "山梨県忍野村",
-   "lat": 35.461574,
-   "lng": 138.870388,
+   "lat": 35.45995,
+   "lng": 138.85742,
    "description": "可仰望富士山的忍野盆地田園。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "可仰望富士山的忍野盆地田園。"
@@ -1135,12 +1135,12 @@
    "name": "立沢",
    "prefecture": "長野県",
    "address": "長野県富士見町",
-   "lat": 35.944188,
-   "lng": 138.283352,
+   "lat": 35.93659,
+   "lng": 138.26712,
    "description": "八岳山麓高原上的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八岳山麓高原上的農村聚落。"
@@ -1162,12 +1162,12 @@
    "name": "萩町",
    "prefecture": "岐阜県",
    "address": "岐阜県白川村",
-   "lat": 36.27094,
-   "lng": 136.89856,
+   "lat": 36.25735,
+   "lng": 136.90683,
    "description": "世界遺產白川鄉的合掌造聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "世界遺產白川鄉的合掌造聚落。"
@@ -1189,12 +1189,12 @@
    "name": "小郷",
    "prefecture": "岐阜県",
    "address": "岐阜県加子母村",
-   "lat": 35.715,
-   "lng": 137.3711,
+   "lat": 35.75104,
+   "lng": 137.33534,
    "description": "以東濃檜聞名的加子母山村，有國天然紀念物加子母大杉。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以東濃檜聞名的加子母山村，有國天然紀念物加子母大杉。"
@@ -1216,12 +1216,12 @@
    "name": "山口",
    "prefecture": "静岡県",
    "address": "静岡県湖西市",
-   "lat": 34.702109,
-   "lng": 137.532735,
+   "lat": 34.70211,
+   "lng": 137.53274,
    "description": "湖西市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "湖西市的農村聚落。"
@@ -1243,12 +1243,12 @@
    "name": "富田",
    "prefecture": "静岡県",
    "address": "静岡県菊川町",
-   "lat": 34.792802,
-   "lng": 138.099743,
+   "lat": 34.79227,
+   "lng": 138.10578,
    "description": "靜岡縣菊川的茶鄉農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "靜岡縣菊川的茶鄉農村。"
@@ -1270,12 +1270,12 @@
    "name": "西富士",
    "prefecture": "静岡県",
    "address": "静岡県富士宮市",
-   "lat": 35.22211,
-   "lng": 138.62161,
+   "lat": 35.36103,
+   "lng": 138.59105,
    "description": "富士山西麓、富士宮市的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "富士山西麓、富士宮市的農村。"
@@ -1351,12 +1351,12 @@
    "name": "金堂",
    "prefecture": "滋賀県",
    "address": "滋賀県五個荘町",
-   "lat": 35.15342,
-   "lng": 136.19172,
+   "lat": 35.15533,
+   "lng": 136.18069,
    "description": "近江商人白牆宅邸與水路相映的重要傳統建築群。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "近江商人白牆宅邸與水路相映的重要傳統建築群。"
@@ -1378,12 +1378,12 @@
    "name": "下之郷",
    "prefecture": "滋賀県",
    "address": "滋賀県甲良町",
-   "lat": 35.201458,
-   "lng": 136.251594,
+   "lat": 35.20221,
+   "lng": 136.25255,
    "description": "善用水路水岸景觀的甲良町聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "善用水路水岸景觀的甲良町聚落。"
@@ -1405,12 +1405,12 @@
    "name": "北嵯峨",
    "prefecture": "京都府",
    "address": "京都府京都市",
-   "lat": 35.01161,
-   "lng": 135.76811,
+   "lat": 35.03157,
+   "lng": 135.68094,
    "description": "京都嵯峨野保留的田園風景。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "京都嵯峨野保留的田園風景。"
@@ -1432,12 +1432,12 @@
    "name": "千歳",
    "prefecture": "京都府",
    "address": "京都府亀岡市",
-   "lat": 35.057674,
-   "lng": 135.586228,
+   "lat": 35.0581,
+   "lng": 135.57629,
    "description": "丹波國分寺遺址與出雲大神宮所在的田園。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "丹波國分寺遺址與出雲大神宮所在的田園。"
@@ -1486,12 +1486,12 @@
    "name": "大里",
    "prefecture": "大阪府",
    "address": "大阪府能勢町",
-   "lat": 34.972353,
-   "lng": 135.409517,
+   "lat": 34.97099,
+   "lng": 135.41027,
    "description": "能勢町的田園聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "能勢町的田園聚落。"
@@ -1540,12 +1540,12 @@
    "name": "元",
    "prefecture": "和歌山県",
    "address": "和歌山県桃山町",
-   "lat": 34.23922,
-   "lng": 135.35108,
+   "lat": 34.24004,
+   "lng": 135.35442,
    "description": "桃子產地桃山町的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "桃子產地桃山町的農村。"
@@ -1594,12 +1594,12 @@
    "name": "四郷",
    "prefecture": "和歌山県",
    "address": "和歌山県かつらぎ町",
-   "lat": 34.29647,
-   "lng": 135.50375,
+   "lat": 34.34329,
+   "lng": 135.47859,
    "description": "秋季家家戶戶懸掛串柿的山里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "秋季家家戶戶懸掛串柿的山里。"
@@ -1648,8 +1648,8 @@
    "name": "大原千町",
    "prefecture": "鳥取県",
    "address": "鳥取県岸本町",
-   "lat": 35.382762,
-   "lng": 133.455397,
+   "lat": 35.38254,
+   "lng": 133.45312,
    "description": "可遠眺大山的水田地帶，盛產八鄉米。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
@@ -1675,12 +1675,12 @@
    "name": "高井谷",
    "prefecture": "鳥取県",
    "address": "鳥取県淀川町",
-   "lat": 35.436317,
-   "lng": 133.44001,
+   "lat": 35.43779,
+   "lng": 133.43856,
    "description": "鳥取縣山間的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鳥取縣山間的農村聚落。"
@@ -1702,12 +1702,12 @@
    "name": "黒目",
    "prefecture": "島根県",
    "address": "島根県井斐川町",
-   "lat": 35.413814,
-   "lng": 132.860029,
+   "lat": 35.41381,
+   "lng": 132.86003,
    "description": "出雲平原上，以「築地松」環繞農家的散居景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "出雲平原上，以「築地松」環繞農家的散居景觀。"
@@ -1729,12 +1729,12 @@
    "name": "三須作山",
    "prefecture": "岡山県",
    "address": "岡山県総社市",
-   "lat": 34.668647,
-   "lng": 133.768048,
+   "lat": 34.66392,
+   "lng": 133.76864,
    "description": "作山古墳與備中國分寺所在的吉備路田園。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "作山古墳與備中國分寺所在的吉備路田園。"
@@ -1756,8 +1756,8 @@
    "name": "吉川",
    "prefecture": "広島県",
    "address": "広島県東広島市",
-   "lat": 34.385688,
-   "lng": 132.663212,
+   "lat": 34.38569,
+   "lng": 132.66321,
    "description": "東廣島市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
@@ -1783,8 +1783,8 @@
    "name": "寺領",
    "prefecture": "広島県",
    "address": "広島県戸河内町",
-   "lat": 34.601921,
-   "lng": 132.256612,
+   "lat": 34.60062,
+   "lng": 132.24926,
    "description": "太田川上游山間的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
@@ -1810,12 +1810,12 @@
    "name": "砂田",
    "prefecture": "山口県",
    "address": "山口県田布施町",
-   "lat": 33.95469,
-   "lng": 132.04142,
+   "lat": 33.95606,
+   "lng": 132.04302,
    "description": "山口縣田布施町的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "山口縣田布施町的農村聚落。"
@@ -1837,12 +1837,12 @@
    "name": "伏馬",
    "prefecture": "山口県",
    "address": "山口県むつみ町",
-   "lat": 34.43742,
-   "lng": 131.57775,
+   "lat": 34.450679,
+   "lng": 131.599925,
    "description": "阿武高原上萩市的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "阿武高原上萩市的農村聚落。"
@@ -1864,12 +1864,12 @@
    "name": "名切",
    "prefecture": "山口県",
    "address": "山口県平生町",
-   "lat": 33.93792,
-   "lng": 132.07322,
+   "lat": 33.90758,
+   "lng": 132.07456,
    "description": "面向瀨戶內海的平生町農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "面向瀨戶內海的平生町農村聚落。"
@@ -1891,8 +1891,8 @@
    "name": "赤松",
    "prefecture": "徳島県",
    "address": "徳島県日和佐町",
-   "lat": 33.76781,
-   "lng": 134.481044,
+   "lat": 33.77534,
+   "lng": 134.50104,
    "description": "秋季以吹筒煙火祭聞名的美波町山里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
@@ -1918,12 +1918,12 @@
    "name": "豊浜",
    "prefecture": "香川県",
    "address": "香川県豊浜町",
-   "lat": 34.0743,
-   "lng": 133.6364,
+   "lat": 34.06828,
+   "lng": 133.64578,
    "description": "以梨子栽培聞名的觀音寺市農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "以梨子栽培聞名的觀音寺市農村。"
@@ -1945,12 +1945,12 @@
    "name": "遊子",
    "prefecture": "愛媛県",
    "address": "愛媛県宇和島市",
-   "lat": 33.191879,
-   "lng": 132.453354,
+   "lat": 33.203,
+   "lng": 132.45348,
    "description": "自海岸直上90公尺的石砌段田。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自海岸直上90公尺的石砌段田。"
@@ -1972,12 +1972,12 @@
    "name": "栃谷",
    "prefecture": "愛媛県",
    "address": "愛媛県中山町",
-   "lat": 33.643,
-   "lng": 132.71022,
+   "lat": 33.64079,
+   "lng": 132.72777,
    "description": "伊予市中山的山間聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "伊予市中山的山間聚落。"
@@ -1999,12 +1999,12 @@
    "name": "高岡",
    "prefecture": "愛媛県",
    "address": "愛媛県中山町",
-   "lat": 33.643,
-   "lng": 132.71022,
+   "lat": 33.63271,
+   "lng": 132.69775,
    "description": "伊予市中山的山間聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "伊予市中山的山間聚落。"
@@ -2026,12 +2026,12 @@
    "name": "石畳",
    "prefecture": "愛媛県",
    "address": "愛媛県内子町",
-   "lat": 33.634296,
-   "lng": 132.630641,
+   "lat": 33.63869,
+   "lng": 132.64034,
    "description": "水車與有頂橋的內子町山里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "水車與有頂橋的內子町山里。"
@@ -2053,12 +2053,12 @@
    "name": "神在居",
    "prefecture": "高知県",
    "address": "高知県梼原町",
-   "lat": 33.393076,
-   "lng": 132.954568,
+   "lat": 33.39145,
+   "lng": 132.95517,
    "description": "層層相疊的「千枚田」，梯田認養制度的發源地。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "層層相疊的「千枚田」，梯田認養制度的發源地。"
@@ -2080,12 +2080,12 @@
    "name": "等覚寺",
    "prefecture": "福岡県",
    "address": "福岡県苅田町",
-   "lat": 33.77597,
-   "lng": 130.98047,
+   "lat": 33.77332,
+   "lng": 130.92845,
    "description": "山頂附近的梯田聚落，傳承修驗道「松會」神事。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "山頂附近的梯田聚落，傳承修驗道「松會」神事。"
@@ -2107,12 +2107,12 @@
    "name": "下石動",
    "prefecture": "佐賀県",
    "address": "佐賀県東背振村",
-   "lat": 33.35158,
-   "lng": 130.39817,
+   "lat": 33.35685,
+   "lng": 130.40542,
    "description": "背振山南麓、吉野里遺跡附近的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "背振山南麓、吉野里遺跡附近的農村。"
@@ -2134,12 +2134,12 @@
    "name": "江里山",
    "prefecture": "佐賀県",
    "address": "佐賀県小城町",
-   "lat": 33.29403,
-   "lng": 130.199,
+   "lat": 33.32808,
+   "lng": 130.19156,
    "description": "天山山腹的石砌梯田之里。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "天山山腹的石砌梯田之里。"
@@ -2188,12 +2188,12 @@
    "name": "木指",
    "prefecture": "長崎県",
    "address": "長崎県古浜町",
-   "lat": 32.827347,
-   "lng": 130.231597,
+   "lat": 32.71487,
+   "lng": 130.19603,
    "description": "雲仙小濱面向橘灣的梯田聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雲仙小濱面向橘灣的梯田聚落。"
@@ -2215,12 +2215,12 @@
    "name": "椎根",
    "prefecture": "長崎県",
    "address": "長崎県厳原町",
-   "lat": 34.212199,
-   "lng": 129.206597,
+   "lat": 34.22366,
+   "lng": 129.19295,
    "description": "以石板鋪屋頂的「石屋根」倉庫聞名。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以石板鋪屋頂的「石屋根」倉庫聞名。"
@@ -2242,12 +2242,12 @@
    "name": "小野田",
    "prefecture": "熊本県",
    "address": "熊本県阿蘇町",
-   "lat": 32.967681,
-   "lng": 131.086651,
+   "lat": 32.96768,
+   "lng": 131.08665,
    "description": "阿蘇火山口內、外輪山環繞的水田地帶。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "阿蘇火山口內、外輪山環繞的水田地帶。"
@@ -2269,12 +2269,12 @@
    "name": "白糸",
    "prefecture": "熊本県",
    "address": "熊本県矢部町",
-   "lat": 32.68567,
-   "lng": 130.98989,
+   "lat": 32.66854,
+   "lng": 130.99111,
    "description": "通潤橋引水灌溉的白糸台地梯田，重要文化景觀。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "通潤橋引水灌溉的白糸台地梯田，重要文化景觀。"
@@ -2296,12 +2296,12 @@
    "name": "上自在",
    "prefecture": "大分県",
    "address": "大分県緒方町",
-   "lat": 32.969828,
-   "lng": 131.453836,
+   "lat": 32.96983,
+   "lng": 131.45384,
    "description": "緒方平原的田園，水路縱橫。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "緒方平原的田園，水路縱橫。"
@@ -2323,12 +2323,12 @@
    "name": "蒲生",
    "prefecture": "鹿児島県",
    "address": "鹿児島県喜界町",
-   "lat": 28.31708,
-   "lng": 129.94008,
+   "lat": 28.29293,
+   "lng": 129.97635,
    "description": "珊瑚礁隆起之島喜界島的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "珊瑚礁隆起之島喜界島的農村聚落。"
@@ -2350,12 +2350,12 @@
    "name": "大富",
    "prefecture": "沖縄県",
    "address": "沖縄県竹富町",
-   "lat": 24.33967,
-   "lng": 124.15436,
+   "lat": 24.28401,
+   "lng": 123.87888,
    "description": "西表島東部、仲間川附近的農村。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "西表島東部、仲間川附近的農村。"
@@ -2377,12 +2377,12 @@
    "name": "竹富",
    "prefecture": "沖縄県",
    "address": "沖縄県竹富町",
-   "lat": 24.33967,
-   "lng": 124.15436,
+   "lat": 24.33013,
+   "lng": 124.08539,
    "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。"
@@ -2404,12 +2404,12 @@
    "name": "我喜屋",
    "prefecture": "沖縄県",
    "address": "沖縄県伊平屋村",
-   "lat": 27.03917,
-   "lng": 127.96867,
+   "lat": 27.03707,
+   "lng": 127.96218,
    "description": "沖繩縣伊平屋島的農村聚落。",
    "source_url": "https://j100s.com/nousonkeikan.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沖繩縣伊平屋島的農村聚落。"

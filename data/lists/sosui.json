@@ -163,12 +163,12 @@
    "name": "岩木川右岸用水",
    "prefecture": "青森県",
    "address": "青森県五所川原市",
-   "lat": 40.808725,
-   "lng": 140.450439,
+   "lat": 40.70627,
+   "lng": 140.47256,
    "description": "岩木川右岸、灌溉五所川原一帶農田的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "岩木川右岸、灌溉五所川原一帶農田的水路。"
@@ -217,12 +217,12 @@
    "name": "鹿妻穴堰",
    "prefecture": "岩手県",
    "address": "岩手県盛岡市",
-   "lat": 39.697757,
-   "lng": 141.134102,
+   "lat": 39.68974,
+   "lng": 141.05081,
    "description": "為安定取水，鑿穿雫石川畔岩山而建的水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "為安定取水，鑿穿雫石川畔岩山而建的水路。"
@@ -244,12 +244,12 @@
    "name": "胆沢平野",
    "prefecture": "岩手県",
    "address": "岩手県奥州市",
-   "lat": 39.11711,
-   "lng": 141.06994,
+   "lat": 39.12846,
+   "lng": 141.02096,
    "description": "日本最大級沖積扇「膽澤扇狀地」上的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本最大級沖積扇「膽澤扇狀地」上的灌溉水路。"
@@ -271,12 +271,12 @@
    "name": "大堰用水路・立花頭首工",
    "prefecture": "岩手県",
    "address": "岩手県北上市",
-   "lat": 39.292403,
-   "lng": 141.113605,
+   "lat": 39.28063,
+   "lng": 141.14603,
    "description": "北上市以立花頭首工取水的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "北上市以立花頭首工取水的灌溉水路。"
@@ -298,12 +298,12 @@
    "name": "奥寺堰",
    "prefecture": "岩手県",
    "address": "岩手県北上市",
-   "lat": 39.292403,
-   "lng": 141.113605,
+   "lat": 39.3308,
+   "lng": 141.08164,
    "description": "流經北上市一帶的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "流經北上市一帶的灌溉水路。"
@@ -325,12 +325,12 @@
    "name": "愛宕堰",
    "prefecture": "宮城県",
    "address": "宮城県仙台市",
-   "lat": 38.246992,
-   "lng": 140.883368,
+   "lat": 38.24534,
+   "lng": 140.88178,
    "description": "自仙台廣瀨川取水的水堰，七鄉堀與六鄉堀由此流出。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自仙台廣瀨川取水的水堰，七鄉堀與六鄉堀由此流出。"
@@ -352,11 +352,11 @@
    "name": "大堰(内川)",
    "prefecture": "宮城県",
    "address": "宮城県大崎市",
-   "lat": 38.684053,
-   "lng": 140.847135,
+   "lat": 38.65574,
+   "lng": 140.86466,
    "description": "流經大崎市區的人工河川，設有深潭供魚棲息上溯。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%B7%9D_%28%E5%A4%A7%E5%B4%8E%E5%B8%82%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -379,12 +379,12 @@
    "name": "上郷温水路群",
    "prefecture": "秋田県",
    "address": "秋田県にかほ市",
-   "lat": 39.20306,
-   "lng": 139.90764,
+   "lat": 39.19129,
+   "lng": 139.9465,
    "description": "為讓冰冷融雪水升溫而建的日本首座溫水路群，為土木遺產。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "為讓冰冷融雪水升溫而建的日本首座溫水路群，為土木遺產。"
@@ -406,12 +406,12 @@
    "name": "田沢疏水",
    "prefecture": "秋田県",
    "address": "秋田県仙北市",
-   "lat": 39.643917,
-   "lng": 140.57788,
+   "lat": 39.58776,
+   "lng": 140.61858,
    "description": "引田澤湖一帶水源，進行綜合開拓而建的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "引田澤湖一帶水源，進行綜合開拓而建的灌溉水路。"
@@ -433,11 +433,11 @@
    "name": "寒河江川用水(二の堰・高松堰)",
    "prefecture": "山形県",
    "address": "山形県河北町",
-   "lat": 38.38062,
-   "lng": 140.32331,
+   "lat": 38.39558,
+   "lng": 140.27017,
    "description": "由以清澈聞名的寒河江川引水的二之堰與高松堰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -487,12 +487,12 @@
    "name": "金山大堰",
    "prefecture": "山形県",
    "address": "山形県金山町",
-   "lat": 38.886373,
-   "lng": 140.329767,
+   "lat": 38.88372,
+   "lng": 140.34037,
    "description": "流經金山町街區的石砌水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "流經金山町街區的石砌水路。"
@@ -568,12 +568,12 @@
    "name": "会津大川用水",
    "prefecture": "福島県",
    "address": "福島県会津若松市",
-   "lat": 37.498665,
-   "lng": 139.922182,
+   "lat": 37.45063,
+   "lng": 139.90318,
    "description": "由阿賀川（大川）引水、灌溉會津盆地的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "由阿賀川（大川）引水、灌溉會津盆地的水路。"
@@ -702,8 +702,8 @@
    "name": "渡良瀬川沿岸",
    "prefecture": "群馬県",
    "address": "群馬県",
-   "lat": 36.6852,
-   "lng": 139.3535,
+   "lat": 36.39604,
+   "lng": 139.33288,
    "description": "由渡良瀨川引水、灌溉群馬與栃木農田的水路群。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%89%AF%E7%80%AC%E5%B7%9D",
    "coord_precision": "approximate",
@@ -729,11 +729,11 @@
    "name": "広瀬用水(広瀬川)",
    "prefecture": "群馬県",
    "address": "群馬県伊勢崎市",
-   "lat": 36.2525,
-   "lng": 139.26468,
+   "lat": 36.29425,
+   "lng": 139.20618,
    "description": "流經前橋市街與伊勢崎的廣瀨川，兼作灌溉水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -756,11 +756,11 @@
    "name": "雄川堰",
    "prefecture": "群馬県",
    "address": "群馬県甘楽町",
-   "lat": 36.23075,
-   "lng": 138.913944,
+   "lat": 36.23566,
+   "lng": 138.91903,
    "description": "流經城下町小幡的水渠，由雄川取水。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%84%E5%B7%9D_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -810,12 +810,12 @@
    "name": "群馬用水",
    "prefecture": "群馬県",
    "address": "群馬県渋川市",
-   "lat": 36.53444,
-   "lng": 139.03522,
+   "lat": 36.55808,
+   "lng": 139.03809,
    "description": "引利根川水，灌溉赤城山南麓與榛名山東麓。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "引利根川水，灌溉赤城山南麓與榛名山東麓。"
@@ -945,12 +945,12 @@
    "name": "大利根用水",
    "prefecture": "千葉県",
    "address": "千葉県東庄町",
-   "lat": 35.806182,
-   "lng": 140.670594,
+   "lat": 35.84608,
+   "lng": 140.64872,
    "description": "將利根川水引至九十九里平野北部的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "將利根川水引至九十九里平野北部的水路。"
@@ -1026,12 +1026,12 @@
    "name": "荻窪用水",
    "prefecture": "神奈川県",
    "address": "神奈川県小田原市",
-   "lat": 35.272973,
-   "lng": 139.165551,
+   "lat": 35.26127,
+   "lng": 139.14522,
    "description": "由箱根早川取水、流至小田原荻窪，全長約10.3公里。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由箱根早川取水、流至小田原荻窪，全長約10.3公里。"
@@ -1053,12 +1053,12 @@
    "name": "文命用水",
    "prefecture": "神奈川県",
    "address": "神奈川県開成町",
-   "lat": 35.327166,
-   "lng": 139.127223,
+   "lat": 35.34263,
+   "lng": 139.12262,
    "description": "灌溉足柄平野開成町一帶水田的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "灌溉足柄平野開成町一帶水田的水路。"
@@ -1269,12 +1269,12 @@
    "name": "大井川用水(大井川右岸用水)",
    "prefecture": "静岡県",
    "address": "静岡県島田市",
-   "lat": 34.83409,
-   "lng": 138.165511,
+   "lat": 34.8999,
+   "lng": 138.11087,
    "description": "由大井川引水、灌溉右岸平野的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "由大井川引水、灌溉右岸平野的水路。"
@@ -1296,11 +1296,11 @@
    "name": "源兵衛川",
    "prefecture": "静岡県",
    "address": "静岡県三島市",
-   "lat": 35.1075,
-   "lng": 138.917222,
+   "lat": 35.11743,
+   "lng": 138.91266,
    "description": "源自樂壽園小濱池富士湧水、流經三島市區的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%83%B7%E6%B8%A9%E6%B0%B4%E6%B1%A0",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1350,12 +1350,12 @@
    "name": "加治川用水",
    "prefecture": "新潟県",
    "address": "新潟県新発田市",
-   "lat": 37.814722,
-   "lng": 139.4925,
+   "lat": 37.89781,
+   "lng": 139.38641,
    "description": "由加治川引水、灌溉新發田一帶的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%B2%BB%E5%B7%9D%E6%B2%BB%E6%B0%B4%E3%83%80%E3%83%A0",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "由加治川引水、灌溉新發田一帶的水路。"
@@ -1404,12 +1404,12 @@
    "name": "十二貫野用水",
    "prefecture": "富山県",
    "address": "富山県黒部市",
-   "lat": 36.85725,
-   "lng": 137.55531,
+   "lat": 36.85228,
+   "lng": 137.49213,
    "description": "1841年由椎名道三完成、長約24公里的山間水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "1841年由椎名道三完成、長約24公里的山間水路。"
@@ -1458,12 +1458,12 @@
    "name": "鷹栖口用水(砺波平野疏水群)",
    "prefecture": "富山県",
    "address": "富山県砺波市",
-   "lat": 36.636508,
-   "lng": 136.972346,
+   "lat": 36.62675,
+   "lng": 136.92335,
    "description": "流經砺波平野散居村的水路群之一。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "流經砺波平野散居村的水路群之一。"
@@ -1485,12 +1485,12 @@
    "name": "舟倉用水",
    "prefecture": "富山県",
    "address": "富山県富山市",
-   "lat": 36.57986,
-   "lng": 137.20489,
+   "lat": 36.56338,
+   "lng": 137.22985,
    "description": "江戶時代引長棟川水，灌溉缺水的船峅台地。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "江戶時代引長棟川水，灌溉缺水的船峅台地。"
@@ -1539,12 +1539,12 @@
    "name": "金沢疏水群(大野庄用水・鞍月用水・長坂用水)",
    "prefecture": "石川県",
    "address": "石川県金沢市",
-   "lat": 36.564157,
-   "lng": 136.650872,
+   "lat": 36.56399,
+   "lng": 136.64991,
    "description": "流經金澤武家屋敷與街區的大野庄、鞍月、長坂等用水。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "流經金澤武家屋敷與街區的大野庄、鞍月、長坂等用水。"
@@ -1593,12 +1593,12 @@
    "name": "九頭竜川下流",
    "prefecture": "福井県",
    "address": "福井県永平寺町",
-   "lat": 36.090991,
-   "lng": 136.301597,
+   "lat": 36.10504,
+   "lng": 136.32073,
    "description": "由九頭龍川引水、灌溉福井平野的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由九頭龍川引水、灌溉福井平野的水路。"
@@ -1674,12 +1674,12 @@
    "name": "席田用水",
    "prefecture": "岐阜県",
    "address": "岐阜県本巣市",
-   "lat": 35.493334,
-   "lng": 136.654911,
+   "lat": 35.48483,
+   "lng": 136.667,
    "description": "由根尾川取水，灌溉本巢市一帶。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由根尾川取水，灌溉本巢市一帶。"
@@ -1809,12 +1809,12 @@
    "name": "枝下(しだれ)用水",
    "prefecture": "愛知県",
    "address": "愛知県豊田市",
-   "lat": 35.084399,
-   "lng": 137.163358,
+   "lat": 35.09246,
+   "lng": 137.15072,
    "description": "由西澤真藏投入私財完成的豐田市水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由西澤真藏投入私財完成的豐田市水路。"
@@ -1836,11 +1836,11 @@
    "name": "立梅用水",
    "prefecture": "三重県",
    "address": "三重県松阪市",
-   "lat": 34.6082,
-   "lng": 136.5687,
+   "lat": 34.470834,
+   "lng": 136.448545,
    "description": "櫛田川水系的水路，由西村彥左衛門推動，為世界灌溉設施遺產。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%AB%9B%E7%94%B0%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1890,12 +1890,12 @@
    "name": "愛知川用水",
    "prefecture": "滋賀県",
    "address": "滋賀県東近江市",
-   "lat": 35.2157,
-   "lng": 136.11363,
+   "lat": 35.1069,
+   "lng": 136.20718,
    "description": "由愛知川引水，灌溉湖東平野的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E5%B7%9D",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "由愛知川引水，灌溉湖東平野的水路。"
@@ -1917,8 +1917,8 @@
    "name": "野洲川流域",
    "prefecture": "滋賀県",
    "address": "滋賀県甲賀市",
-   "lat": 35.0067,
-   "lng": 136.398,
+   "lat": 34.94865,
+   "lng": 136.2234,
    "description": "由野洲川引水，灌溉甲賀至湖南平野。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%B4%B2%E5%B7%9D",
    "coord_precision": "approximate",
@@ -1944,8 +1944,8 @@
    "name": "犬上川沿岸",
    "prefecture": "滋賀県",
    "address": "滋賀県彦根市",
-   "lat": 35.264694,
-   "lng": 136.218573,
+   "lat": 35.21922,
+   "lng": 136.26743,
    "description": "由犬上川引水，灌溉彥根一帶水田。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E4%B8%8A%E5%B7%9D",
    "coord_precision": "approximate",
@@ -1971,12 +1971,12 @@
    "name": "湖北用水",
    "prefecture": "滋賀県",
    "address": "滋賀県長浜市",
-   "lat": 35.43874,
-   "lng": 136.258766,
+   "lat": 35.48823,
+   "lng": 136.23476,
    "description": "灌溉琵琶湖北岸長濱一帶平野的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "灌溉琵琶湖北岸長濱一帶平野的水路。"
@@ -2052,12 +2052,12 @@
    "name": "大和川分水 築留掛かり",
    "prefecture": "大阪府",
    "address": "大阪府柏原市",
-   "lat": 34.584503,
-   "lng": 135.630064,
+   "lat": 34.58041,
+   "lng": 135.62761,
    "description": "自大和川分水、流經八尾與東大阪的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自大和川分水、流經八尾與東大阪的灌溉水路。"
@@ -2133,8 +2133,8 @@
    "name": "東条川用水",
    "prefecture": "兵庫県",
    "address": "兵庫県加東市",
-   "lat": 34.880351,
-   "lng": 134.929844,
+   "lat": 34.92971,
+   "lng": 135.07198,
    "description": "由東條川引水，灌溉加東與小野一帶。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%9D%A1%E5%B7%9D",
    "coord_precision": "approximate",
@@ -2187,12 +2187,12 @@
    "name": "小田井用水",
    "prefecture": "和歌山県",
    "address": "和歌山県橋本市",
-   "lat": 34.328534,
-   "lng": 135.611025,
+   "lat": 34.28308,
+   "lng": 135.44829,
    "description": "江戶時代由大畑才藏開鑿，三座紅磚拱形渡槽留存至今。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "江戶時代由大畑才藏開鑿，三座紅磚拱形渡槽留存至今。"
@@ -2214,12 +2214,12 @@
    "name": "大井手用水",
    "prefecture": "鳥取県",
    "address": "鳥取県鳥取市",
-   "lat": 35.487536,
-   "lng": 134.214499,
+   "lat": 35.46388,
+   "lng": 134.19691,
    "description": "鹿野藩主龜井茲矩開鑿，引千代川水灌溉。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鹿野藩主龜井茲矩開鑿，引千代川水灌溉。"
@@ -2241,12 +2241,12 @@
    "name": "天川疏水",
    "prefecture": "島根県",
    "address": "島根県海士町",
-   "lat": 36.096967,
-   "lng": 133.107473,
+   "lat": 36.08409,
+   "lng": 133.11292,
    "description": "隱岐中之島海士町的灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "隱岐中之島海士町的灌溉水路。"
@@ -2268,12 +2268,12 @@
    "name": "高瀬川",
    "prefecture": "島根県",
    "address": "島根県出雲市",
-   "lat": 35.36944,
-   "lng": 132.757567,
+   "lat": 35.3655,
+   "lng": 132.75839,
    "description": "由大梶七兵衛開鑿、流經出雲市區的水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由大梶七兵衛開鑿、流經出雲市區的水路。"
@@ -2349,12 +2349,12 @@
    "name": "芦田川用水",
    "prefecture": "広島県",
    "address": "広島県福山市",
-   "lat": 34.491733,
-   "lng": 133.370767,
+   "lat": 34.50305,
+   "lng": 133.34222,
    "description": "由蘆田川引水，灌溉福山平野。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "由蘆田川引水，灌溉福山平野。"
@@ -2376,12 +2376,12 @@
    "name": "寝太郎堰(寝太郎用水)",
    "prefecture": "山口県",
    "address": "山口県山陽小野田市",
-   "lat": 34.053278,
-   "lng": 131.159806,
+   "lat": 34.06639,
+   "lng": 131.17325,
    "description": "厚狹地區的水堰，與「三年寢太郎」民話相關。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E7%8B%AD%E9%A7%85",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "厚狹地區的水堰，與「三年寢太郎」民話相關。"
@@ -2403,12 +2403,12 @@
    "name": "藍場川(大溝)",
    "prefecture": "山口県",
    "address": "山口県萩市",
-   "lat": 34.416,
-   "lng": 131.401978,
+   "lat": 34.40313,
+   "lng": 131.40649,
    "description": "18世紀流經萩城下町的人工河川，由藩主毛利宗廣開鑿。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "18世紀流經萩城下町的人工河川，由藩主毛利宗廣開鑿。"
@@ -2430,12 +2430,12 @@
    "name": "那賀川用水",
    "prefecture": "徳島県",
    "address": "徳島県阿南市",
-   "lat": 33.9436,
-   "lng": 134.6987,
+   "lat": 33.93904,
+   "lng": 134.6301,
    "description": "由那賀川引水，灌溉阿南平野。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%B3%80%E5%B7%9D",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "由那賀川引水，灌溉阿南平野。"
@@ -2538,12 +2538,12 @@
    "name": "山田堰井筋",
    "prefecture": "高知県",
    "address": "高知県香美市",
-   "lat": 33.60386,
-   "lng": 133.68625,
+   "lat": 33.61164,
+   "lng": 133.71337,
    "description": "野中兼山於江戶初期築堰引物部川水的水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "野中兼山於江戶初期築堰引物部川水的水路。"
@@ -2565,12 +2565,12 @@
    "name": "大石用水",
    "prefecture": "福岡県",
    "address": "福岡県うきは市",
-   "lat": 33.341479,
-   "lng": 130.772707,
+   "lat": 33.34744,
+   "lng": 130.79334,
    "description": "17世紀由五位庄屋推動建成的大石堰所引水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "17世紀由五位庄屋推動建成的大石堰所引水路。"
@@ -2592,12 +2592,12 @@
    "name": "裂田の溝(さくたのうなで)",
    "prefecture": "福岡県",
    "address": "福岡県那珂川市",
-   "lat": 33.510781,
-   "lng": 130.424429,
+   "lat": 33.49816,
+   "lng": 130.42995,
    "description": "《日本書紀》中亦有記載的古老灌溉水路。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "《日本書紀》中亦有記載的古老灌溉水路。"
@@ -2645,12 +2645,12 @@
    "name": "柳川の堀割",
    "prefecture": "福岡県",
    "address": "福岡県柳川市",
-   "lat": 33.164594,
-   "lng": 130.408688,
+   "lat": 33.16393,
+   "lng": 130.41353,
    "description": "柳川城下町縱橫的水渠，以泛舟遊船聞名。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "柳川城下町縱橫的水渠，以泛舟遊船聞名。"
@@ -2672,12 +2672,12 @@
    "name": "大井手堰(石井樋～多布施川)",
    "prefecture": "佐賀県",
    "address": "佐賀県佐賀市",
-   "lat": 33.260353,
-   "lng": 130.291124,
+   "lat": 33.30425,
+   "lng": 130.27229,
    "description": "成富兵庫茂安於江戶初期築石井樋，引水至佐賀城下。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "成富兵庫茂安於江戶初期築石井樋，引水至佐賀城下。"
@@ -2699,12 +2699,12 @@
    "name": "小野用水",
    "prefecture": "長崎県",
    "address": "長崎県諫早市",
-   "lat": 32.84797,
-   "lng": 130.058617,
+   "lat": 32.83146,
+   "lng": 130.09169,
    "description": "灌溉諫早平野小野地區的水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "灌溉諫早平野小野地區的水路。"
@@ -2726,12 +2726,12 @@
    "name": "上井手用水",
    "prefecture": "熊本県",
    "address": "熊本県大津町",
-   "lat": 32.882718,
-   "lng": 130.887339,
+   "lat": 32.86871,
+   "lng": 130.9088,
    "description": "由白川取水的水路，1637年由細川忠利完成。",
    "source_url": "https://j100s.com/sosui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "由白川取水的水路，1637年由細川忠利完成。"
@@ -2780,12 +2780,12 @@
    "name": "南阿蘇村疏水群",
    "prefecture": "熊本県",
    "address": "熊本県南阿蘇村",
-   "lat": 32.848353,
-   "lng": 131.055208,
+   "lat": 32.82447,
+   "lng": 131.09453,
    "description": "引阿蘇南麓湧泉灌溉水田的水路群。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "引阿蘇南麓湧泉灌溉水田的水路群。"
@@ -2861,12 +2861,12 @@
    "name": "城原井路(神田頭首工)",
    "prefecture": "大分県",
    "address": "大分県竹田市",
-   "lat": 32.958863,
-   "lng": 131.329677,
+   "lat": 33.00433,
+   "lng": 131.33366,
    "description": "第3代藩主中川久清延攬熊澤蕃山開鑿的竹田水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "第3代藩主中川久清延攬熊澤蕃山開鑿的竹田水路。"
@@ -2888,12 +2888,12 @@
    "name": "杉安堰",
    "prefecture": "宮崎県",
    "address": "宮崎県西都市",
-   "lat": 32.108636,
-   "lng": 131.404677,
+   "lat": 32.14674,
+   "lng": 131.37607,
    "description": "灌溉西都市平野的水堰與水路。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "灌溉西都市平野的水堰與水路。"
@@ -2942,12 +2942,12 @@
    "name": "筒羽野の疏水",
    "prefecture": "鹿児島県",
    "address": "鹿児島県湧水町",
-   "lat": 32.01478,
-   "lng": 130.74461,
+   "lat": 31.99745,
+   "lng": 130.75363,
    "description": "以丸池湧泉為水源，灌溉90公頃農田。",
    "source_url": "https://j100s.com/sosui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以丸池湧泉為水源，灌溉90公頃農田。"
@@ -2969,11 +2969,11 @@
    "name": "宮古用水",
    "prefecture": "沖縄県",
    "address": "沖縄県宮古島市",
-   "lat": 24.804722,
-   "lng": 125.281111,
+   "lat": 24.73912,
+   "lng": 125.39486,
    "description": "以地下水壩蓄水、灌溉宮古島農地的水路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B3%B6",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {

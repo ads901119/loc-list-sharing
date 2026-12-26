@@ -54,11 +54,11 @@
    "name": "卯原内サンゴ草群落",
    "prefecture": "北海道",
    "address": "北海道網走市",
-   "lat": 44.05,
-   "lng": 144.15,
+   "lat": 44.01436,
+   "lng": 144.11727,
    "description": "能取湖畔的鹽生植物群落，每年9月染成一片鮮紅。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%8F%96%E6%B9%96",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -81,8 +81,8 @@
    "name": "サンゴ岬",
    "prefecture": "北海道",
    "address": "北海道佐呂間町",
-   "lat": 44.133333,
-   "lng": 143.833333,
+   "lat": 44.10234,
+   "lng": 143.90375,
    "description": "日本最大鹹水湖佐呂間湖畔的海岬，秋天珊瑚草轉紅。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AD%E3%83%9E%E6%B9%96",
    "coord_precision": "approximate",
@@ -243,12 +243,12 @@
    "name": "久慈渓流",
    "prefecture": "岩手県",
    "address": "岩手県久慈市",
-   "lat": 40.190555,
-   "lng": 141.765127,
+   "lat": 40.17697,
+   "lng": 141.64221,
    "description": "久慈川沿岸的溪谷，秋天紅葉映照溪水。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "久慈川沿岸的溪谷，秋天紅葉映照溪水。"
@@ -297,12 +297,12 @@
    "name": "阿武隈ライン",
    "prefecture": "宮城県",
    "address": "宮城県丸森町",
-   "lat": 37.902272,
-   "lng": 140.755075,
+   "lat": 37.93132,
+   "lng": 140.72573,
    "description": "丸森町的阿武隈川溪谷，可乘遊船賞紅葉。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "丸森町的阿武隈川溪谷，可乘遊船賞紅葉。"
@@ -486,12 +486,12 @@
    "name": "御前山",
    "prefecture": "茨城県",
    "address": "茨城県城里町",
-   "lat": 36.536595,
-   "lng": 140.331716,
+   "lat": 36.54567,
+   "lng": 140.33162,
    "description": "那珂川沿岸的里山，屬縣立自然公園。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "那珂川沿岸的里山，屬縣立自然公園。"
@@ -540,12 +540,12 @@
    "name": "いろは坂",
    "prefecture": "栃木県",
    "address": "栃木県日光市",
-   "lat": 36.739432,
-   "lng": 139.636627,
+   "lat": 36.73289,
+   "lng": 139.51994,
    "description": "自日光馬返通往中禪寺湖畔的山路，連續急彎與新綠、紅葉聞名。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自日光馬返通往中禪寺湖畔的山路，連續急彎與新綠、紅葉聞名。"
@@ -648,12 +648,12 @@
    "name": "中津峡",
    "prefecture": "埼玉県",
    "address": "埼玉県秩父市",
-   "lat": 35.999674,
-   "lng": 139.07845,
+   "lat": 35.98251,
+   "lng": 138.83848,
    "description": "奧秩父的溪谷，為縣指定名勝，紅葉最盛期約在11月上旬。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "奧秩父的溪谷，為縣指定名勝，紅葉最盛期約在11月上旬。"
@@ -729,12 +729,12 @@
    "name": "平和公園",
    "prefecture": "千葉県",
    "address": "千葉県千葉市若葉区",
-   "lat": 35.626021,
-   "lng": 140.17853,
+   "lat": 35.5776,
+   "lng": 140.22647,
    "description": "千葉市若葉區的泉自然公園，園內有梅林、櫻花廣場與楓樹谷。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "千葉市若葉區的泉自然公園，園內有梅林、櫻花廣場與楓樹谷。"
@@ -891,11 +891,11 @@
    "name": "阿賀野川ライン",
    "prefecture": "新潟県",
    "address": "新潟県阿賀町",
-   "lat": 37.7,
-   "lng": 139.433333,
+   "lat": 37.68858,
+   "lng": 139.43541,
    "description": "阿賀町的阿賀野川溪谷，可乘遊船賞兩岸紅葉。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E9%87%8E%E5%B7%9D%E3%83%A9%E3%82%A4%E3%83%B3%E7%9C%8C%E7%AB%8B%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -918,12 +918,12 @@
    "name": "笹ヶ峰",
    "prefecture": "新潟県",
    "address": "新潟県妙高市",
-   "lat": 37.018533,
-   "lng": 138.255158,
+   "lat": 36.85901,
+   "lng": 138.07584,
    "description": "妙高山麓的高原，有牧場與笹峰水壩湖。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "妙高山麓的高原，有牧場與笹峰水壩湖。"
@@ -999,12 +999,12 @@
    "name": "白山スーパー林道",
    "prefecture": "石川県",
    "address": "石川県白山市",
-   "lat": 36.495254,
-   "lng": 136.572901,
+   "lat": 36.25762,
+   "lng": 136.80455,
    "description": "現名白山白川鄉白色公路，連接白山市與白川村，全長33.3公里的收費山岳道路。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "現名白山白川鄉白色公路，連接白山市與白川村，全長33.3公里的收費山岳道路。"
@@ -1134,12 +1134,12 @@
    "name": "紅葉台展望台",
    "prefecture": "山梨県",
    "address": "山梨県富士河口湖町",
-   "lat": 35.495443,
-   "lng": 138.722152,
+   "lat": 35.48408,
+   "lng": 138.67928,
    "description": "可俯瞰青木原樹海、富士山與西湖的展望名所。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "可俯瞰青木原樹海、富士山與西湖的展望名所。"
@@ -1215,8 +1215,8 @@
    "name": "戸隠高原",
    "prefecture": "長野県",
    "address": "長野県長野市",
-   "lat": 36.770278,
-   "lng": 138.055,
+   "lat": 36.74908,
+   "lng": 138.06373,
    "description": "戶隱山麓的高原，留有鬼女紅葉的傳說。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E9%9A%A0%E5%B1%B1",
    "coord_precision": "approximate",
@@ -1296,12 +1296,12 @@
    "name": "蘇水峡",
    "prefecture": "岐阜県",
    "address": "岐阜県八百津町",
-   "lat": 35.489528,
-   "lng": 137.155366,
+   "lat": 35.46804,
+   "lng": 137.16021,
    "description": "八百津町木曾川上的峽谷，位於丸山水壩下游。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八百津町木曾川上的峽谷，位於丸山水壩下游。"
@@ -1323,12 +1323,12 @@
    "name": "滑沢渓谷",
    "prefecture": "静岡県",
    "address": "静岡県伊豆市",
-   "lat": 34.939331,
-   "lng": 138.94689,
+   "lat": 34.84777,
+   "lng": 138.918,
    "description": "伊豆天城的溪谷，清流滑過岩床。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "伊豆天城的溪谷，清流滑過岩床。"
@@ -1350,12 +1350,12 @@
    "name": "接岨峡",
    "prefecture": "静岡県",
    "address": "静岡県川根本町",
-   "lat": 35.086945,
-   "lng": 138.120772,
+   "lat": 35.17522,
+   "lng": 138.18816,
    "description": "大井川上游的峽谷，附近有接岨峽溫泉與井川線鐵路。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大井川上游的峽谷，附近有接岨峽溫泉與井川線鐵路。"
@@ -1377,12 +1377,12 @@
    "name": "大入渓谷",
    "prefecture": "愛知県",
    "address": "愛知県",
-   "lat": 35.06502,
-   "lng": 137.75645,
+   "lat": 35.11529,
+   "lng": 137.762,
    "description": "奧三河的溪谷，屬天龍奧三河國定公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%85%A5%E5%B7%9D",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "奧三河的溪谷，屬天龍奧三河國定公園。"
@@ -1431,12 +1431,12 @@
    "name": "香落谷",
    "prefecture": "三重県",
    "address": "三重県名張市",
-   "lat": 34.623686,
-   "lng": 136.107185,
+   "lat": 34.56894,
+   "lng": 136.12168,
    "description": "名張市的溪谷，屏風岩、小太郎岩等奇岩林立。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "名張市的溪谷，屏風岩、小太郎岩等奇岩林立。"
@@ -1458,12 +1458,12 @@
    "name": "香肌峡",
    "prefecture": "三重県",
    "address": "三重県松阪市",
-   "lat": 34.42794,
-   "lng": 136.33233,
+   "lat": 34.42167,
+   "lng": 136.29356,
    "description": "櫛田川上游約40公里的峽谷，因茶葉、香菇、香魚的香氣而得名。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "櫛田川上游約40公里的峽谷，因茶葉、香菇、香魚的香氣而得名。"
@@ -1485,12 +1485,12 @@
    "name": "生杉ブナ原生林",
    "prefecture": "滋賀県",
    "address": "滋賀県高島市",
-   "lat": 35.35428,
-   "lng": 135.91747,
+   "lat": 35.35268,
+   "lng": 135.77207,
    "description": "琵琶湖源流安曇川上游的山毛櫸原生林。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "琵琶湖源流安曇川上游的山毛櫸原生林。"
@@ -1647,12 +1647,12 @@
    "name": "犬鳴山渓谷",
    "prefecture": "大阪府",
    "address": "大阪府泉佐野市",
-   "lat": 34.407956,
-   "lng": 135.320108,
+   "lat": 34.3412,
+   "lng": 135.37963,
    "description": "泉佐野的溪谷，沿途有七座瀑布，為修驗道修行地。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "泉佐野的溪谷，沿途有七座瀑布，為修驗道修行地。"
@@ -1674,12 +1674,12 @@
    "name": "音水渓谷",
    "prefecture": "兵庫県",
    "address": "兵庫県宍粟市",
-   "lat": 35.249556,
-   "lng": 134.503947,
+   "lat": 35.23928,
+   "lng": 134.51765,
    "description": "宍粟市引原川上游的溪谷，以原生林與瀑布聞名。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宍粟市引原川上游的溪谷，以原生林與瀑布聞名。"
@@ -1836,12 +1836,12 @@
    "name": "百間山渓谷",
    "prefecture": "和歌山県",
    "address": "和歌山県田辺市",
-   "lat": 33.72969,
-   "lng": 135.48956,
+   "lat": 33.71933,
+   "lng": 135.61687,
    "description": "田邊市熊野地區的溪谷，山中棲息日本髭羚。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "田邊市熊野地區的溪谷，山中棲息日本髭羚。"
@@ -1917,12 +1917,12 @@
    "name": "双川峡",
    "prefecture": "島根県",
    "address": "島根県益田市",
-   "lat": 34.673252,
-   "lng": 131.844707,
+   "lat": 34.70426,
+   "lng": 132.06036,
    "description": "益田市匹見川沿岸的溪谷。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "益田市匹見川沿岸的溪谷。"
@@ -1971,11 +1971,11 @@
    "name": "宇甘渓",
    "prefecture": "岡山県",
    "address": "岡山県岡山市北区",
-   "lat": 34.795801,
-   "lng": 133.935946,
+   "lat": 34.848087,
+   "lng": 133.833992,
    "description": "宇甘川刻成約4公里的溪谷，為岡山的賞楓勝地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E7%94%98%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2025,12 +2025,12 @@
    "name": "深山渓",
    "prefecture": "広島県",
    "address": "広島県安芸太田町",
-   "lat": 34.58472,
-   "lng": 132.243754,
+   "lat": 34.61301,
+   "lng": 132.30722,
    "description": "安藝太田町的溪谷，與三段峽相鄰。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "安藝太田町的溪谷，與三段峽相鄰。"
@@ -2052,12 +2052,12 @@
    "name": "三室山公園",
    "prefecture": "広島県",
    "address": "広島県",
-   "lat": null,
-   "lng": null,
+   "lat": 34.5835,
+   "lng": 133.23064,
    "description": "廣島縣的山間公園，以紅葉聞名。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": null,
-   "coord_level": null,
+   "coord_precision": "approximate",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "廣島縣的山間公園，以紅葉聞名。"
@@ -2106,12 +2106,12 @@
    "name": "長野山緑地公園",
    "prefecture": "山口県",
    "address": "山口県周南市",
-   "lat": 34.058419,
-   "lng": 131.804212,
+   "lat": 34.2754,
+   "lng": 131.87736,
    "description": "周南市北部的山上公園，可遠眺群山。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "周南市北部的山上公園，可遠眺群山。"
@@ -2241,12 +2241,12 @@
    "name": "白滝公園",
    "prefecture": "愛媛県",
    "address": "愛媛県大洲市",
-   "lat": 33.58472,
-   "lng": 132.523013,
+   "lat": 33.58107,
+   "lng": 132.52942,
    "description": "以瀑布與紅葉聞名，每年11月23日舉行琉璃姬祭。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以瀑布與紅葉聞名，每年11月23日舉行琉璃姬祭。"
@@ -2268,12 +2268,12 @@
    "name": "小田深山渓谷",
    "prefecture": "愛媛県",
    "address": "愛媛県内子町",
-   "lat": 33.567192,
-   "lng": 132.805486,
+   "lat": 33.53666,
+   "lng": 132.89128,
    "description": "內子町深山中的溪谷，周邊保有山毛櫸原生林。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "內子町深山中的溪谷，周邊保有山毛櫸原生林。"
@@ -2295,12 +2295,12 @@
    "name": "別府峡",
    "prefecture": "高知県",
    "address": "高知県香美市",
-   "lat": 33.762336,
-   "lng": 134.026587,
+   "lat": 33.7679,
+   "lng": 134.03307,
    "description": "香美市物部川上游的峽谷，屬劍山國定公園。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "香美市物部川上游的峽谷，屬劍山國定公園。"
@@ -2322,12 +2322,12 @@
    "name": "大北川渓谷",
    "prefecture": "高知県",
    "address": "高知県大川村",
-   "lat": 33.79535,
-   "lng": 133.413174,
+   "lat": 33.81699,
+   "lng": 133.44111,
    "description": "四國山地中的溪谷，位於吉野川支流大北川。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "四國山地中的溪谷，位於吉野川支流大北川。"
@@ -2376,12 +2376,12 @@
    "name": "深倉峡",
    "prefecture": "福岡県",
    "address": "福岡県添田町",
-   "lat": 33.534824,
-   "lng": 130.868137,
+   "lat": 33.46803,
+   "lng": 130.87565,
    "description": "英彥山麓的峽谷，奇岩林立。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "英彥山麓的峽谷，奇岩林立。"
@@ -2403,12 +2403,12 @@
    "name": "有田公園",
    "prefecture": "佐賀県",
    "address": "佐賀県有田町",
-   "lat": 33.190038,
-   "lng": 129.880594,
+   "lat": 33.188905,
+   "lng": 129.899678,
    "description": "有田燒之鄉的公園，可俯瞰陶瓷小鎮。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "有田燒之鄉的公園，可俯瞰陶瓷小鎮。"
@@ -2457,12 +2457,12 @@
    "name": "仁田峠",
    "prefecture": "長崎県",
    "address": "長崎県雲仙市",
-   "lat": 32.827347,
-   "lng": 130.231597,
+   "lat": 32.75055,
+   "lng": 130.28487,
    "description": "雲仙岳的峠，可搭纜車賞整片山坡的紅葉。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雲仙岳的峠，可搭纜車賞整片山坡的紅葉。"
@@ -2484,12 +2484,12 @@
    "name": "ミルマツナ",
    "prefecture": "長崎県",
    "address": "長崎県諫早市",
-   "lat": 32.885931,
-   "lng": 130.185928,
+   "lat": 32.87302,
+   "lng": 130.10586,
    "description": "「海鰻松菜」即七面草，生長於諫早灣沿岸，秋天轉紅。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%AB%E6%97%A9%E6%B9%BE",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "「海鰻松菜」即七面草，生長於諫早灣沿岸，秋天轉紅。"
@@ -2511,12 +2511,12 @@
    "name": "吉無田高原",
    "prefecture": "熊本県",
    "address": "熊本県御船町",
-   "lat": 32.721974,
-   "lng": 130.805029,
+   "lat": 32.77141,
+   "lng": 130.93092,
    "description": "御船町的草原高原，可遠眺阿蘇外輪山。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "御船町的草原高原，可遠眺阿蘇外輪山。"
@@ -2538,12 +2538,12 @@
    "name": "蘇陽峡",
    "prefecture": "熊本県",
    "address": "熊本県山都町",
-   "lat": 32.72131,
-   "lng": 131.16158,
+   "lat": 32.72089,
+   "lng": 131.18651,
    "description": "五瀨川刻成的U字形峽谷，寬200至300公尺，秋天舉行紅葉祭。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "五瀨川刻成的U字形峽谷，寬200至300公尺，秋天舉行紅葉祭。"
@@ -2592,12 +2592,12 @@
    "name": "藤河内渓谷",
    "prefecture": "大分県",
    "address": "大分県佐伯市",
-   "lat": 32.858,
-   "lng": 131.65647,
+   "lat": 32.7838,
+   "lng": 131.54552,
    "description": "花崗岩受侵蝕形成甌穴的溪谷，屬祖母傾國定公園。",
    "source_url": "https://j100s.com/kouyou.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "花崗岩受侵蝕形成甌穴的溪谷，屬祖母傾國定公園。"
@@ -2619,12 +2619,12 @@
    "name": "クルソン峡",
    "prefecture": "宮崎県",
    "address": "宮崎県えびの市",
-   "lat": 32.047986,
-   "lng": 130.809479,
+   "lat": 32.08967,
+   "lng": 130.92719,
    "description": "川內川上游約10公里的峽谷，原生林中棲息山女魚。",
    "source_url": "https://j100s.com/kouyou.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "川內川上游約10公里的峽谷，原生林中棲息山女魚。"
@@ -2646,11 +2646,11 @@
    "name": "五ヶ瀬渓谷",
    "prefecture": "宮崎県",
    "address": "宮崎県高千穂町",
-   "lat": 32.708167,
-   "lng": 131.298944,
+   "lat": 32.70261,
+   "lng": 131.30083,
    "description": "以高千穗峽聞名的五瀨川峽谷，為國家名勝暨天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E5%B3%A1",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {

@@ -401,12 +401,12 @@
    "name": "苅田峠",
    "prefecture": "宮城県",
    "address": "宮城県蔵王町",
-   "lat": 38.118916,
-   "lng": 140.630146,
+   "lat": 38.12358,
+   "lng": 140.45277,
    "description": "橫越藏王連峰的山岳道路「藏王回聲線」上的峠，前往火山湖御釜的道路由此分出。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "橫越藏王連峰的山岳道路「藏王回聲線」上的峠，前往火山湖御釜的道路由此分出。"
@@ -695,12 +695,12 @@
    "name": "妻坂峠",
    "prefecture": "埼玉県",
    "address": "埼玉県飯能市",
-   "lat": 35.859346,
-   "lng": 139.301082,
+   "lat": 35.93337,
+   "lng": 139.12154,
    "description": "飯能市與橫瀨町交界的峠，位於武川岳與大持山之間的登山路線上。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "飯能市與橫瀨町交界的峠，位於武川岳與大持山之間的登山路線上。"
@@ -721,12 +721,12 @@
    "name": "境ノ明神峠",
    "prefecture": "茨城県",
    "address": "茨城県大子町",
-   "lat": 36.787434,
-   "lng": 140.360037,
+   "lat": 36.77329,
+   "lng": 140.25494,
    "description": "茨城縣大子町與栃木縣那珂川町交界的縣境之峠。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "茨城縣大子町與栃木縣那珂川町交界的縣境之峠。"
@@ -747,12 +747,12 @@
    "name": "横根峠",
    "prefecture": "千葉県",
    "address": "千葉県鴨川市",
-   "lat": 35.116877,
-   "lng": 140.063336,
+   "lat": 35.14098,
+   "lng": 139.9121,
    "description": "房總半島上連接鴨川與保田的長狹街道之峠。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "房總半島上連接鴨川與保田的長狹街道之峠。"
@@ -988,12 +988,12 @@
    "name": "朴峠",
    "prefecture": "富山県",
    "address": "富山県南砺市",
-   "lat": 36.540772,
-   "lng": 136.914127,
+   "lat": 36.4534,
+   "lng": 136.92027,
    "description": "連接五箇山與城端的古街道之峠，民謠中也唱出其艱險。",
    "source_url": "https://j100s.com/touge.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "連接五箇山與城端的古街道之峠，民謠中也唱出其艱險。"
@@ -1121,12 +1121,12 @@
    "name": "関田峠",
    "prefecture": "長野県",
    "address": "長野県飯山市",
-   "lat": 36.874878,
-   "lng": 138.381319,
+   "lat": 36.99337,
+   "lng": 138.3935,
    "description": "長野飯山市與新潟上越市交界的峠，標高1100公尺，冬季封閉。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "長野飯山市與新潟上越市交界的峠，標高1100公尺，冬季封閉。"
@@ -1200,11 +1200,11 @@
    "name": "徳本峠",
    "prefecture": "長野県",
    "address": "長野県松本市",
-   "lat": 36.221111,
-   "lng": 137.640556,
+   "lat": 36.228093,
+   "lng": 137.678259,
    "description": "昔日前往上高地的主要登山路，名稱據說源自當地的牛隻看守小屋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E6%B2%A2%E5%B2%B3",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1307,12 +1307,12 @@
    "name": "権兵衛峠",
    "prefecture": "長野県",
    "address": "長野県塩尻市",
-   "lat": 36.109807,
-   "lng": 137.957904,
+   "lat": 35.87452,
+   "lng": 137.85662,
    "description": "連接木曾谷與伊那谷的峠，標高1522公尺，現由權兵衛隧道貫通。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接木曾谷與伊那谷的峠，標高1522公尺，現由權兵衛隧道貫通。"
@@ -1468,12 +1468,12 @@
    "name": "本坂峠",
    "prefecture": "愛知県",
    "address": "愛知県豊橋市",
-   "lat": 34.757711,
-   "lng": 137.393729,
+   "lat": 34.7989,
+   "lng": 137.49326,
    "description": "姬街道上的峠，標高約330公尺，位於靜岡與愛知縣境。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "姬街道上的峠，標高約330公尺，位於靜岡與愛知縣境。"
@@ -1574,12 +1574,12 @@
    "name": "磨針峠",
    "prefecture": "滋賀県",
    "address": "滋賀県彦根市",
-   "lat": 35.256909,
-   "lng": 136.24588,
+   "lat": 35.29342,
+   "lng": 136.29141,
    "description": "彥根的中山道之峠，昔日的茶屋「望湖堂」以眺望琵琶湖聞名。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "彥根的中山道之峠，昔日的茶屋「望湖堂」以眺望琵琶湖聞名。"
@@ -1704,12 +1704,12 @@
    "name": "札立峠",
    "prefecture": "和歌山県",
    "address": "和歌山県有田川町",
-   "lat": 34.077196,
-   "lng": 135.287678,
+   "lat": 34.11625,
+   "lng": 135.34649,
    "description": "和歌山縣有田川町的峠，縣道野上清水線經過此處。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "和歌山縣有田川町的峠，縣道野上清水線經過此處。"
@@ -1864,12 +1864,12 @@
    "name": "和泉葛城越",
    "prefecture": "大阪府",
    "address": "大阪府岸和田市",
-   "lat": 34.459366,
-   "lng": 135.391546,
+   "lat": 34.34798,
+   "lng": 135.43435,
    "description": "翻越和泉葛城山一帶、連接大阪岸和田與紀州的山道。",
    "source_url": "https://j100s.com/touge.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "翻越和泉葛城山一帶、連接大阪岸和田與紀州的山道。"
@@ -2051,12 +2051,12 @@
    "name": "物見峠",
    "prefecture": "岡山県",
    "address": "岡山県津山市",
-   "lat": 35.214802,
-   "lng": 134.145461,
+   "lat": 35.22512,
+   "lng": 134.1638,
    "description": "連接岡山津山與鳥取智頭的峠，舊稱智頭備前街道。",
    "source_url": "https://j100s.com/touge.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接岡山津山與鳥取智頭的峠，舊稱智頭備前街道。"
@@ -2104,12 +2104,12 @@
    "name": "欽明寺峠",
    "prefecture": "山口県",
    "address": "山口県岩国市",
-   "lat": 34.16191,
-   "lng": 132.196356,
+   "lat": 34.11322,
+   "lng": 132.11495,
    "description": "岩國市的峠，江戶時代山陽道往來的要道。",
    "source_url": "https://j100s.com/touge.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "岩國市的峠，江戶時代山陽道往來的要道。"
@@ -2130,12 +2130,12 @@
    "name": "桟敷峠",
    "prefecture": "徳島県",
    "address": "徳島県三好市",
-   "lat": 33.953701,
-   "lng": 133.812185,
+   "lat": 33.97463,
+   "lng": 133.9491,
    "description": "連接東三好町與祖谷地區的峠，可眺望四國山地。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接東三好町與祖谷地區的峠，可眺望四國山地。"
@@ -2209,12 +2209,12 @@
    "name": "相栗峠",
    "prefecture": "香川県",
    "address": "香川県高松市",
-   "lat": 34.33446,
-   "lng": 134.049051,
+   "lat": 34.11792,
+   "lng": 134.07518,
    "description": "香川與德島縣境的峠，標高約580公尺。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "香川與德島縣境的峠，標高約580公尺。"
@@ -2340,12 +2340,12 @@
    "name": "仁田峠",
    "prefecture": "長崎県",
    "address": "長崎県雲仙市",
-   "lat": 32.827347,
-   "lng": 130.231597,
+   "lat": 32.75055,
+   "lng": 130.28487,
    "description": "雲仙岳的峠，5月深山霧島杜鵑盛開，由此可搭纜車。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雲仙岳的峠，5月深山霧島杜鵑盛開，由此可搭纜車。"
@@ -2392,12 +2392,12 @@
    "name": "高森峠",
    "prefecture": "熊本県",
    "address": "熊本県高森町",
-   "lat": 32.828346,
-   "lng": 131.226685,
+   "lat": 32.81032,
+   "lng": 131.13909,
    "description": "阿蘇外輪山上的峠，以「千本櫻」聞名。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "阿蘇外輪山上的峠，以「千本櫻」聞名。"
@@ -2418,12 +2418,12 @@
    "name": "日ノ尾峠",
    "prefecture": "熊本県",
    "address": "熊本県阿蘇市",
-   "lat": 32.953243,
-   "lng": 131.08137,
+   "lat": 32.88561,
+   "lng": 131.13179,
    "description": "阿蘇市與高森町之間的峠，位於阿蘇五岳之間。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "阿蘇市與高森町之間的峠，位於阿蘇五岳之間。"
@@ -2444,12 +2444,12 @@
    "name": "湯山峠",
    "prefecture": "熊本県",
    "address": "熊本県水上村",
-   "lat": 32.332238,
-   "lng": 131.06596,
+   "lat": 32.34674,
+   "lng": 131.08991,
    "description": "熊本水上村與宮崎椎葉村交界的山岳之峠，國道388號經此，路況險峻。",
    "source_url": "https://j100s.com/touge.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "熊本水上村與宮崎椎葉村交界的山岳之峠，國道388號經此，路況險峻。"
@@ -2548,12 +2548,12 @@
    "name": "国見峠",
    "prefecture": "宮崎県",
    "address": "宮崎県五ヶ瀬町",
-   "lat": 32.647769,
-   "lng": 131.222105,
+   "lat": 32.56501,
+   "lng": 131.14475,
    "description": "五瀨町與椎葉村交界的峠，隧道開通前為國道265號的險路。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "五瀨町與椎葉村交界的峠，隧道開通前為國道265號的險路。"
@@ -2574,12 +2574,12 @@
    "name": "中山峠",
    "prefecture": "宮崎県",
    "address": "宮崎県椎葉村",
-   "lat": 32.497095,
-   "lng": 131.160122,
+   "lat": 32.43391,
+   "lng": 131.21778,
    "description": "椎葉村的峠，林道連接耳川與小丸川兩流域。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "椎葉村的峠，林道連接耳川與小丸川兩流域。"
@@ -2600,12 +2600,12 @@
    "name": "耳取峠",
    "prefecture": "鹿児島県",
    "address": "鹿児島県南さつま市",
-   "lat": 31.42254,
-   "lng": 130.323126,
+   "lat": 31.26589,
+   "lng": 130.246,
    "description": "南薩摩的峠，展望所可遠眺枕崎市街與開聞岳。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "南薩摩的峠，展望所可遠眺枕崎市街與開聞岳。"
@@ -2653,12 +2653,12 @@
    "name": "多幸山 フェーレー岩",
    "prefecture": "沖縄県",
    "address": "沖縄県恩納村",
-   "lat": 26.464243,
-   "lng": 127.830718,
+   "lat": 26.43014,
+   "lng": 127.77242,
    "description": "沖繩舊街道「國頭方西海道」上的奇岩，相傳曾有盜賊出沒。",
    "source_url": "https://j100s.com/touge.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沖繩舊街道「國頭方西海道」上的奇岩，相傳曾有盜賊出沒。"

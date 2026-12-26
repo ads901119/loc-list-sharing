@@ -30,12 +30,12 @@
    "name": "黄金岬",
    "prefecture": "北海道",
    "address": "北海道留萌市",
-   "lat": 43.947091,
-   "lng": 141.632852,
+   "lat": 43.94653,
+   "lng": 141.62798,
    "description": "留萌的日本海岬角，夕陽映著玄武岩礁沉入海中。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "留萌的日本海岬角，夕陽映著玄武岩礁沉入海中。"
@@ -111,12 +111,12 @@
    "name": "馬坂",
    "prefecture": "北海道",
    "address": "北海道江差町",
-   "lat": 41.86914,
-   "lng": 140.12744,
+   "lat": 41.86707,
+   "lng": 140.12378,
    "description": "江差町的坡道，可望日本海落日。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "江差町的坡道，可望日本海落日。"
@@ -192,12 +192,12 @@
    "name": "岡崎",
    "prefecture": "青森県",
    "address": "青森県深浦町",
-   "lat": 40.633429,
-   "lng": 139.915671,
+   "lat": 40.64112,
+   "lng": 139.91482,
    "description": "深浦町面向日本海的海岸，可望夕陽入海。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "深浦町面向日本海的海岸，可望夕陽入海。"
@@ -246,11 +246,11 @@
    "name": "子の口（奥入瀬渓流）",
    "prefecture": "青森県",
    "address": "青森県十和田市",
-   "lat": 40.525278,
-   "lng": 140.9745,
+   "lat": 40.47886,
+   "lng": 140.94062,
    "description": "十和田湖水流入奧入瀨溪流之處，隔湖眺望夕陽。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -327,8 +327,8 @@
    "name": "象潟海岸",
    "prefecture": "秋田県",
    "address": "秋田県にかほ市",
-   "lat": 39.22,
-   "lng": 139.907778,
+   "lat": 39.20641,
+   "lng": 139.89472,
    "description": "昔日海中群島，1804年地震後隆起為陸，芭蕉曾來訪吟詠。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%A1%E6%BD%9F",
    "coord_precision": "approximate",
@@ -435,8 +435,8 @@
    "name": "鏡ヶ浦（北条海岸）",
    "prefecture": "千葉県",
    "address": "千葉県館山市",
-   "lat": 35.009722,
-   "lng": 139.845833,
+   "lat": 35.00027,
+   "lng": 139.85848,
    "description": "館山灣平靜如鏡而得此名，可隔海遠望富士山。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%A8%E5%B1%B1%E6%B9%BE",
    "coord_precision": "exact",
@@ -543,12 +543,12 @@
    "name": "七浦海岸",
    "prefecture": "新潟県",
    "address": "新潟県佐渡市",
-   "lat": 37.983262,
-   "lng": 138.242236,
+   "lat": 37.99652,
+   "lng": 138.23544,
    "description": "佐渡二見半島的海岸，夕陽落在夫婦岩旁。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "佐渡二見半島的海岸，夕陽落在夫婦岩旁。"
@@ -597,12 +597,12 @@
    "name": "黒部海岸",
    "prefecture": "富山県",
    "address": "富山県黒部市",
-   "lat": 36.87144,
-   "lng": 137.44775,
+   "lat": 36.89189,
+   "lng": 137.41407,
    "description": "黑部市面向富山灣的海岸。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "黑部市面向富山灣的海岸。"
@@ -651,12 +651,12 @@
    "name": "仁江の海岸",
    "prefecture": "石川県",
    "address": "石川県珠洲市",
-   "lat": 37.474674,
-   "lng": 137.110113,
+   "lat": 37.47977,
+   "lng": 137.10143,
    "description": "能登外浦海岸，珠洲仍傳承揚濱式製鹽。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "能登外浦海岸，珠洲仍傳承揚濱式製鹽。"
@@ -786,12 +786,12 @@
    "name": "城山公園",
    "prefecture": "福井県",
    "address": "福井県高浜町",
-   "lat": 35.494129,
-   "lng": 135.552702,
+   "lat": 35.49458,
+   "lng": 135.5529,
    "description": "高濱城遺址所在的岬角，海蝕洞「明鏡洞」可窺海平線。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高濱城遺址所在的岬角，海蝕洞「明鏡洞」可窺海平線。"
@@ -813,12 +813,12 @@
    "name": "見晴台",
    "prefecture": "長野県",
    "address": "長野県野沢温泉村",
-   "lat": 36.9228,
-   "lng": 138.4406,
+   "lat": 36.93408,
+   "lng": 138.45751,
    "description": "滑雪與溫泉之鄉野澤溫泉村的眺望處，夕陽落入群山。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "滑雪與溫泉之鄉野澤溫泉村的眺望處，夕陽落入群山。"
@@ -840,12 +840,12 @@
    "name": "大田子浜海岸",
    "prefecture": "静岡県",
    "address": "静岡県西伊豆町",
-   "lat": 34.806992,
-   "lng": 138.776939,
+   "lat": 34.80886,
+   "lng": 138.76592,
    "description": "西伊豆的海岸，奇岩剪影映襯駿河灣夕陽。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "西伊豆的海岸，奇岩剪影映襯駿河灣夕陽。"
@@ -894,12 +894,12 @@
    "name": "夕日と風が見えるん台",
    "prefecture": "静岡県",
    "address": "静岡県御前崎市",
-   "lat": 34.60442,
-   "lng": 138.216064,
+   "lat": 34.59801,
+   "lng": 138.21891,
    "description": "御前崎海岸的展望臺，迎著遠州灘的風與夕陽。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "御前崎海岸的展望臺，迎著遠州灘的風與夕陽。"
@@ -921,8 +921,8 @@
    "name": "万葉の丘",
    "prefecture": "愛知県",
    "address": "愛知県南知多町（篠島）",
-   "lat": 34.676389,
-   "lng": 137.003056,
+   "lat": 34.66924,
+   "lng": 137.00285,
    "description": "三河灣篠島上的山丘，島上流傳與《萬葉集》相關的和歌。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B3%B6",
    "coord_precision": "approximate",
@@ -1029,8 +1029,8 @@
    "name": "目戸山海岸",
    "prefecture": "三重県",
    "address": "三重県志摩市",
-   "lat": 34.303261,
-   "lng": 136.746612,
+   "lat": 34.29537,
+   "lng": 136.74819,
    "description": "志摩半島面向英虞灣口的海岸。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
@@ -1056,12 +1056,12 @@
    "name": "びわ湖岸道路",
    "prefecture": "滋賀県",
    "address": "滋賀県長浜市",
-   "lat": 35.3808,
-   "lng": 136.2783,
+   "lat": 35.40161,
+   "lng": 136.21596,
    "description": "沿琵琶湖東北岸延伸的道路，隔湖望夕陽沉入對岸群山。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沿琵琶湖東北岸延伸的道路，隔湖望夕陽沉入對岸群山。"
@@ -1299,12 +1299,12 @@
    "name": "旧港",
    "prefecture": "大阪府",
    "address": "大阪府岸和田市",
-   "lat": 34.468322,
-   "lng": 135.371338,
+   "lat": 34.46753,
+   "lng": 135.36972,
    "description": "岸和田的舊港再開發區，商場與水岸相鄰。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E3%82%AB%E3%83%B3%E3%82%AB%E3%83%B3%E3%83%99%E3%82%A4%E3%82%B5%E3%82%A4%E3%83%89%E3%83%A2%E3%83%BC%E3%83%AB",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "岸和田的舊港再開發區，商場與水岸相鄰。"
@@ -1380,12 +1380,12 @@
    "name": "サザンビーチ",
    "prefecture": "大阪府",
    "address": "大阪府泉南市",
-   "lat": 34.38293,
-   "lng": 135.268806,
+   "lat": 34.38066,
+   "lng": 135.25965,
    "description": "泉南市臨空城的海水浴場，正對大阪灣落日。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8A%E3%82%93%E3%81%8F%E3%81%86%E5%8D%97%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "泉南市臨空城的海水浴場，正對大阪灣落日。"
@@ -1407,8 +1407,8 @@
    "name": "マーブルビーチ",
    "prefecture": "大阪府",
    "address": "大阪府泉南市",
-   "lat": 34.412469,
-   "lng": 135.295489,
+   "lat": 34.38548,
+   "lng": 135.26908,
    "description": "臨空公園沿岸鋪滿白色大理石卵石的海濱。",
    "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8A%E3%82%93%E3%81%8F%E3%81%86%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",
@@ -1542,12 +1542,12 @@
    "name": "室津",
    "prefecture": "兵庫県",
    "address": "兵庫県淡路市",
-   "lat": 34.509471,
-   "lng": 134.880954,
+   "lat": 34.52041,
+   "lng": 134.87715,
    "description": "淡路島中部、面向播磨灘的海岸聚落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E6%B4%A5_%28%E6%B7%A1%E8%B7%AF%E5%B8%82%29",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "淡路島中部、面向播磨灘的海岸聚落。"
@@ -1569,12 +1569,12 @@
    "name": "富島",
    "prefecture": "兵庫県",
    "address": "兵庫県淡路市",
-   "lat": 34.545744,
-   "lng": 134.927859,
+   "lat": 34.54704,
+   "lng": 134.9304,
    "description": "淡路島北部、面向播磨灘的港町。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "淡路島北部、面向播磨灘的港町。"
@@ -1704,12 +1704,12 @@
    "name": "テクノ中央交差点",
    "prefecture": "兵庫県",
    "address": "兵庫県播磨科学公園都市（上郡町、佐用町、たつの市）",
-   "lat": 34.935833,
-   "lng": 134.442222,
+   "lat": 34.93133,
+   "lng": 134.44265,
    "description": "播磨科學公園都市中心的路口，筆直道路盡頭日落。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "播磨科學公園都市中心的路口，筆直道路盡頭日落。"
@@ -1758,12 +1758,12 @@
    "name": "赤穂御崎",
    "prefecture": "兵庫県",
    "address": "兵庫県赤穂市",
-   "lat": 34.733041,
-   "lng": 134.401028,
+   "lat": 34.72646,
+   "lng": 134.40814,
    "description": "瀨戶內海國立公園的岬角，燈塔、溫泉與臨海神社相鄰。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "瀨戶內海國立公園的岬角，燈塔、溫泉與臨海神社相鄰。"
@@ -1785,12 +1785,12 @@
    "name": "今子浦",
    "prefecture": "兵庫県",
    "address": "兵庫県香美町",
-   "lat": 35.649014,
-   "lng": 134.643483,
+   "lat": 35.6579,
+   "lng": 134.64875,
    "description": "名勝香住海岸的入江，夏季可見漁火。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AD%90%E6%B5%A6",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "名勝香住海岸的入江，夏季可見漁火。"
@@ -1812,12 +1812,12 @@
    "name": "平城宮朱雀門",
    "prefecture": "奈良県",
    "address": "奈良県奈良市",
-   "lat": 34.685622,
-   "lng": 135.795327,
+   "lat": 34.68693,
+   "lng": 135.79428,
    "description": "平城宮正門於1998年復原，夕陽剪影令人懷想古都。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "平城宮正門於1998年復原，夕陽剪影令人懷想古都。"
@@ -2028,11 +2028,11 @@
    "name": "大門",
    "prefecture": "和歌山県",
    "address": "和歌山県高野町",
-   "lat": 34.214083,
-   "lng": 135.584167,
+   "lat": 34.21315,
+   "lng": 135.57286,
    "description": "高野山西口的總門，於此可望夕陽沒入群山。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E5%B3%AF%E5%AF%BA",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2163,12 +2163,12 @@
    "name": "見晴らしの丘公園",
    "prefecture": "島根県",
    "address": "島根県出雲市",
-   "lat": 35.288412,
-   "lng": 132.651282,
+   "lat": 35.29469,
+   "lng": 132.63807,
    "description": "出雲市日本海旁山丘上的露營公園。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "出雲市日本海旁山丘上的露營公園。"
@@ -2271,12 +2271,12 @@
    "name": "牛窓フェリー乗り場",
    "prefecture": "岡山県",
    "address": "岡山県瀬戸内市",
-   "lat": 34.628302,
-   "lng": 134.159125,
+   "lat": 34.61469,
+   "lng": 134.16465,
    "description": "有「日本愛琴海」之稱的牛窗港口，橄欖與帆船相伴。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E7%AA%93%E6%B8%AF",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "有「日本愛琴海」之稱的牛窗港口，橄欖與帆船相伴。"
@@ -2352,12 +2352,12 @@
    "name": "白石島",
    "prefecture": "岡山県",
    "address": "岡山県笠岡市",
-   "lat": 34.403117,
-   "lng": 133.515124,
+   "lat": 34.40291,
+   "lng": 133.51523,
    "description": "全島列為國家名勝，奇岩與海水浴場相映。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "全島列為國家名勝，奇岩與海水浴場相映。"
@@ -2460,12 +2460,12 @@
    "name": "菊ヶ浜",
    "prefecture": "山口県",
    "address": "山口県萩市",
-   "lat": 34.416139,
-   "lng": 131.384439,
+   "lat": 34.41805,
+   "lng": 131.3935,
    "description": "萩城遺跡與指月山旁的白沙灘。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E3%83%B6%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "萩城遺跡與指月山旁的白沙灘。"
@@ -2487,12 +2487,12 @@
    "name": "きららビーチ焼野",
    "prefecture": "山口県",
    "address": "山口県山陽小野田市",
-   "lat": 33.957696,
-   "lng": 131.172307,
+   "lat": 33.94684,
+   "lng": 131.16549,
    "description": "山陽小野田市面向周防灘的人工海灘。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "山陽小野田市面向周防灘的人工海灘。"
@@ -2541,12 +2541,12 @@
    "name": "夕陽ヶ丘から屋形崎",
    "prefecture": "香川県",
    "address": "香川県小豆島（土庄町、小豆島町）",
-   "lat": 34.521765,
-   "lng": 134.21754,
+   "lat": 34.5239,
+   "lng": 134.2186,
    "description": "小豆島西北岸沿線，隔瀨戶內海望夕陽。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "小豆島西北岸沿線，隔瀨戶內海望夕陽。"
@@ -2568,12 +2568,12 @@
    "name": "三都半島",
    "prefecture": "香川県",
    "address": "香川県小豆島（土庄町、小豆島町）",
-   "lat": 34.428182,
-   "lng": 134.237439,
+   "lat": 34.43553,
+   "lng": 134.24444,
    "description": "小豆島南部突出的半島，面向瀨戶內海。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "小豆島南部突出的半島，面向瀨戶內海。"
@@ -2676,8 +2676,8 @@
    "name": "仁尾海岸緑地",
    "prefecture": "香川県",
    "address": "香川県三豊市",
-   "lat": 34.191931,
-   "lng": 133.659521,
+   "lat": 34.19877,
+   "lng": 133.64031,
    "description": "三豐市仁尾町面向燧灘的海岸綠地。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
    "coord_precision": "approximate",
@@ -2757,11 +2757,11 @@
    "name": "鴨ノ越",
    "prefecture": "香川県",
    "address": "香川県三豊市",
-   "lat": 34.218333,
-   "lng": 133.609167,
+   "lat": 34.22245,
+   "lng": 133.61225,
    "description": "莊內半島的海岸，退潮時可望沙洲相連的小島。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2811,12 +2811,12 @@
    "name": "上灘漁港",
    "prefecture": "愛媛県",
    "address": "愛媛県伊予市",
-   "lat": 33.673651,
-   "lng": 132.666341,
+   "lat": 33.68975,
+   "lng": 132.6361,
    "description": "雙海町的小漁港，伊予灘夕陽聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E4%B8%8A%E7%81%98%E9%A7%85",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雙海町的小漁港，伊予灘夕陽聞名。"
@@ -2919,12 +2919,12 @@
    "name": "西海国立公園鯛の鼻",
    "prefecture": "長崎県",
    "address": "長崎県平戸市",
-   "lat": 33.36806,
-   "lng": 129.55372,
+   "lat": 33.31844,
+   "lng": 129.46447,
    "description": "安滿岳南側山稜末端，可望根獅子之濱、生月島與五島列島。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "安滿岳南側山稜末端，可望根獅子之濱、生月島與五島列島。"
@@ -2946,12 +2946,12 @@
    "name": "根獅子",
    "prefecture": "長崎県",
    "address": "長崎県平戸市",
-   "lat": 33.291245,
-   "lng": 129.436929,
+   "lat": 33.29183,
+   "lng": 129.44673,
    "description": "平戶島西岸的白沙海灘，與潛伏基督徒歷史相連的聚落。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "平戶島西岸的白沙海灘，與潛伏基督徒歷史相連的聚落。"
@@ -3027,12 +3027,12 @@
    "name": "渕ノ元",
    "prefecture": "長崎県",
    "address": "長崎県五島市",
-   "lat": 32.753086,
-   "lng": 128.657583,
+   "lat": 32.76922,
+   "lng": 128.64862,
    "description": "福江島的海岸，海邊立有基督徒墓地的十字架。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "福江島的海岸，海邊立有基督徒墓地的十字架。"
@@ -3135,12 +3135,12 @@
    "name": "西平椿公園",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.309582,
-   "lng": 129.99847,
+   "lat": 32.34737,
+   "lng": 129.97941,
    "description": "約兩萬株山茶生長的東海岸公園，榕樹巨木引人注目。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約兩萬株山茶生長的東海岸公園，榕樹巨木引人注目。"
@@ -3162,12 +3162,12 @@
    "name": "鬼海ヶ浦展望所",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.400982,
-   "lng": 130.016866,
+   "lat": 32.41429,
+   "lng": 130.00316,
    "description": "天草西海岸斷崖上的展望處，俯瞰東海。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "天草西海岸斷崖上的展望處，俯瞰東海。"
@@ -3189,12 +3189,12 @@
    "name": "黒石海岸",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.19469,
-   "lng": 130.02678,
+   "lat": 32.23416,
+   "lng": 130.0126,
    "description": "天草市魚貫一帶的海岸，隔東海望夕陽。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "天草市魚貫一帶的海岸，隔東海望夕陽。"
@@ -3216,12 +3216,12 @@
    "name": "小森海岸",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.19469,
-   "lng": 130.02678,
+   "lat": 32.16891,
+   "lng": 130.01791,
    "description": "天草市牛深一帶的海岸，隔東海望夕陽。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "天草市牛深一帶的海岸，隔東海望夕陽。"
@@ -3243,12 +3243,12 @@
    "name": "下田の夕陽",
    "prefecture": "熊本県",
    "address": "熊本県天草市天草町",
-   "lat": 32.418184,
-   "lng": 130.022299,
+   "lat": 32.4281,
+   "lng": 130.00754,
    "description": "下田溫泉附近的海岸，視野開闊約180度。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%94%B0%E6%B8%A9%E6%B3%89_%28%E7%86%8A%E6%9C%AC%E7%9C%8C%29",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "下田溫泉附近的海岸，視野開闊約180度。"
@@ -3270,12 +3270,12 @@
    "name": "大ヶ瀬の夕陽",
    "prefecture": "熊本県",
    "address": "熊本県天草市天草町",
-   "lat": 32.309582,
-   "lng": 129.99847,
+   "lat": 32.34737,
+   "lng": 129.97941,
    "description": "夕陽沉入大瀨岩礁背後的天草西海岸景觀。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "夕陽沉入大瀨岩礁背後的天草西海岸景觀。"
@@ -3297,12 +3297,12 @@
    "name": "烏帽子坑跡の夕陽",
    "prefecture": "熊本県",
    "address": "熊本県天草市牛深町",
-   "lat": 32.208765,
-   "lng": 130.010513,
+   "lat": 32.19649,
+   "lng": 130.02047,
    "description": "海中小島留有明治時期海底煤礦的磚造坑口。",
    "source_url": "https://www.area-best.com/yuhi/yuhi100.htm",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "海中小島留有明治時期海底煤礦的磚造坑口。"

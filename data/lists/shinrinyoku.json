@@ -82,8 +82,8 @@
    "name": "利尻島自然休養林",
    "prefecture": "北海道",
    "address": "北海道利尻郡利尻町",
-   "lat": 45.191944,
-   "lng": 141.2225,
+   "lat": 45.18322,
+   "lng": 141.19257,
    "description": "日本海上的火山島，利尻山下的森林中有姬沼等步道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%B0%BB%E5%B3%B6",
    "coord_precision": "approximate",
@@ -109,12 +109,12 @@
    "name": "網走自然休養林",
    "prefecture": "北海道",
    "address": "北海道網走市",
-   "lat": 44.020639,
-   "lng": 144.273556,
+   "lat": 44.11317,
+   "lng": 144.24341,
    "description": "網走湖畔的森林，春天水芭蕉盛開。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "網走湖畔的森林，春天水芭蕉盛開。"
@@ -136,12 +136,12 @@
    "name": "浅虫生活環境保全林",
    "prefecture": "青森県",
    "address": "青森県青森市",
-   "lat": 40.892502,
-   "lng": 140.875119,
+   "lat": 40.89937,
+   "lng": 140.86754,
    "description": "淺蟲溫泉旁的森林，可俯瞰陸奧灣。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "淺蟲溫泉旁的森林，可俯瞰陸奧灣。"
@@ -190,12 +190,12 @@
    "name": "安比高原ブナ林",
    "prefecture": "岩手県",
    "address": "岩手県二戸郡安代町",
-   "lat": 40.004766,
-   "lng": 140.978292,
+   "lat": 39.99598,
+   "lng": 140.93945,
    "description": "昭和初期採伐後再生的山毛櫸次生林，樹幹整齊筆直。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "昭和初期採伐後再生的山毛櫸次生林，樹幹整齊筆直。"
@@ -217,12 +217,12 @@
    "name": "耗山国有林 十二神自然観察教育林",
    "prefecture": "岩手県",
    "address": "岩手県宮古市",
-   "lat": 39.6397,
-   "lng": 141.9461,
+   "lat": 39.53859,
+   "lng": 141.97493,
    "description": "宮古市十二神山的自然觀察教育林，標高731公尺。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宮古市十二神山的自然觀察教育林，標高731公尺。"
@@ -271,12 +271,12 @@
    "name": "仙台自然休養林",
    "prefecture": "宮城県",
    "address": "宮城県仙台市",
-   "lat": 38.26822,
-   "lng": 140.86942,
+   "lat": 38.23911,
+   "lng": 140.81431,
    "description": "仙台近郊太白山一帶的森林，設有自然觀察之森。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "仙台近郊太白山一帶的森林，設有自然觀察之森。"
@@ -298,12 +298,12 @@
    "name": "宮城県県民の森",
    "prefecture": "宮城県",
    "address": "宮城県仙台市、泉市、利府町",
-   "lat": 38.26822,
-   "lng": 140.86942,
+   "lat": 38.3214,
+   "lng": 140.93683,
    "description": "橫跨仙台市與利府町的縣民之森，為都市近郊的綠地。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "橫跨仙台市與利府町的縣民之森，為都市近郊的綠地。"
@@ -352,12 +352,12 @@
    "name": "能代海岸の松原",
    "prefecture": "秋田県",
    "address": "秋田県能代市",
-   "lat": 40.21178,
-   "lng": 140.02708,
+   "lat": 40.20709,
+   "lng": 140.01605,
    "description": "約700萬棵黑松構成的海岸防災林，又稱「風之松原」。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約700萬棵黑松構成的海岸防災林，又稱「風之松原」。"
@@ -487,12 +487,12 @@
    "name": "奥久慈憩いの森",
    "prefecture": "茨城県",
    "address": "茨城県久慈郡大子町",
-   "lat": 36.764167,
-   "lng": 140.363611,
+   "lat": 36.76533,
+   "lng": 140.46175,
    "description": "大子町的森林，1989年於此舉行全國育樹祭。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大子町的森林，1989年於此舉行全國育樹祭。"
@@ -514,12 +514,12 @@
    "name": "大洗の松林",
    "prefecture": "茨城県",
    "address": "茨城県茨城郡大洗町",
-   "lat": 36.31333,
-   "lng": 140.57486,
+   "lat": 36.31987,
+   "lng": 140.59122,
    "description": "大洗海岸的松林，沿太平洋沙灘延展。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大洗海岸的松林，沿太平洋沙灘延展。"
@@ -541,12 +541,12 @@
    "name": "大沼の森",
    "prefecture": "栃木県",
    "address": "栃木県那須郡塩原町",
-   "lat": 36.9693,
-   "lng": 139.8222,
+   "lat": 36.94959,
+   "lng": 139.80077,
    "description": "鹽原溫泉附近的森林，環繞大沼設有步道。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鹽原溫泉附近的森林，環繞大沼設有步道。"
@@ -568,12 +568,12 @@
    "name": "釈迦ヶ岳の栃木県県民の森",
    "prefecture": "栃木県",
    "address": "栃木県矢板市",
-   "lat": 36.80672,
-   "lng": 139.92411,
+   "lat": 36.86307,
+   "lng": 139.83538,
    "description": "矢板市釋迦岳山麓的縣民之森。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "矢板市釋迦岳山麓的縣民之森。"
@@ -595,11 +595,11 @@
    "name": "桐生川源流林",
    "prefecture": "群馬県",
    "address": "群馬県桐生市",
-   "lat": 36.367222,
-   "lng": 139.371389,
+   "lat": 36.490594,
+   "lng": 139.412277,
    "description": "桐生川源頭的森林，為國家清流與森林之地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%90%E7%94%9F%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -622,12 +622,12 @@
    "name": "武尊自然休養林",
    "prefecture": "群馬県",
    "address": "群馬県利根郡片品村",
-   "lat": 36.7725,
-   "lng": 139.22522,
+   "lat": 36.80954,
+   "lng": 139.19035,
    "description": "武尊山東麓的森林，附近有牧場與滑雪場。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "武尊山東麓的森林，附近有牧場與滑雪場。"
@@ -676,12 +676,12 @@
    "name": "両神国民休養地",
    "prefecture": "埼玉県",
    "address": "埼玉県秩父郡両神村",
-   "lat": 36.01303,
-   "lng": 138.97106,
+   "lat": 36.00261,
+   "lng": 138.97326,
    "description": "兩神山麓的休養地，有溫泉與步道。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "兩神山麓的休養地，有溫泉與步道。"
@@ -703,12 +703,12 @@
    "name": "舘山野鳥の森",
    "prefecture": "千葉県",
    "address": "千葉県館山市",
-   "lat": 34.99658,
-   "lng": 139.86997,
+   "lat": 34.92422,
+   "lng": 139.83697,
    "description": "安房神社旁山林中的賞鳥設施，為縣立森林。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "安房神社旁山林中的賞鳥設施，為縣立森林。"
@@ -838,12 +838,12 @@
    "name": "藤野(相模湖)の雑木林",
    "prefecture": "神奈川県",
    "address": "神奈川県津久井郡藤野町",
-   "lat": 35.613889,
-   "lng": 139.183333,
+   "lat": 35.61588,
+   "lng": 139.15244,
    "description": "相模湖周邊的雜木林，湖為戰後日本最早的水壩湖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%A8%A1%E6%B9%96",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "相模湖周邊的雜木林，湖為戰後日本最早的水壩湖。"
@@ -892,12 +892,12 @@
    "name": "西丹沢神奈川県県民の森",
    "prefecture": "神奈川県",
    "address": "神奈川県足柄上郡山北町",
-   "lat": 35.360611,
-   "lng": 139.083833,
+   "lat": 35.45008,
+   "lng": 139.07755,
    "description": "西丹澤箒澤的縣民之森，附近有樹齡約2000年的箒杉。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "西丹澤箒澤的縣民之森，附近有樹齡約2000年的箒杉。"
@@ -946,12 +946,12 @@
    "name": "西沢渓谷歩道",
    "prefecture": "山梨県",
    "address": "山梨県東山梨郡三富村",
-   "lat": 35.79283,
-   "lng": 138.73872,
+   "lat": 35.86768,
+   "lng": 138.73908,
    "description": "笛吹川源流的溪谷步道，以七釜五段瀑布聞名。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "笛吹川源流的溪谷步道，以七釜五段瀑布聞名。"
@@ -1000,12 +1000,12 @@
    "name": "角間渓谷",
    "prefecture": "長野県",
    "address": "長野県小県郡真田町、東部町",
-   "lat": 36.44089,
-   "lng": 138.30361,
+   "lat": 36.45571,
+   "lng": 138.35477,
    "description": "相傳真田忍者修行的溪谷，奇岩林立。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "相傳真田忍者修行的溪谷，奇岩林立。"
@@ -1027,12 +1027,12 @@
    "name": "五頭新潟県県民の森",
    "prefecture": "新潟県",
    "address": "新潟県北蒲原郡笹神村、東蒲原郡三川村",
-   "lat": 37.83719,
-   "lng": 139.26831,
+   "lat": 37.76855,
+   "lng": 139.36621,
    "description": "五頭連峰山麓的縣民之森。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "五頭連峰山麓的縣民之森。"
@@ -1108,12 +1108,12 @@
    "name": "立山美女平・ブナ坂・下の小平",
    "prefecture": "富山県",
    "address": "富山県中新川郡立山町",
-   "lat": 36.66356,
-   "lng": 137.31369,
+   "lat": 36.58335,
+   "lng": 137.4586,
    "description": "標高977公尺一帶的立山杉與山毛櫸森林，為立山黑部路線的入口。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "標高977公尺一帶的立山杉與山毛櫸森林，為立山黑部路線的入口。"
@@ -1162,12 +1162,12 @@
    "name": "石川県県民の森",
    "prefecture": "石川県",
    "address": "石川県江沼郡山中町",
-   "lat": 36.24653,
-   "lng": 136.37197,
+   "lat": 36.21427,
+   "lng": 136.44336,
    "description": "加賀市山中溫泉深處的縣民之森。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "加賀市山中溫泉深處的縣民之森。"
@@ -1189,12 +1189,12 @@
    "name": "九頭竜国民休養地",
    "prefecture": "福井県",
    "address": "福井県大野郡和泉村",
-   "lat": 35.90536,
-   "lng": 136.66689,
+   "lat": 35.8991,
+   "lng": 136.65191,
    "description": "九頭龍湖附近的休養地，設有滑雪場與露營場。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "九頭龍湖附近的休養地，設有滑雪場與露營場。"
@@ -1216,12 +1216,12 @@
    "name": "八ヶ峰家族旅行村",
    "prefecture": "福井県",
    "address": "福井県遠敷郡名田庄村",
-   "lat": 35.40003,
-   "lng": 135.68211,
+   "lat": 35.35965,
+   "lng": 135.68377,
    "description": "八峰山麓的家族旅行村，雜木林適合健行。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八峰山麓的家族旅行村，雜木林適合健行。"
@@ -1297,8 +1297,8 @@
    "name": "富士山自然休養林",
    "prefecture": "静岡県",
    "address": "静岡県富士宮市、富士市、裾野市、御殿場市",
-   "lat": 35.360556,
-   "lng": 138.7275,
+   "lat": 35.29786,
+   "lng": 138.71698,
    "description": "富士山南麓的自然休養林，四市共有。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
    "coord_precision": "approximate",
@@ -1378,12 +1378,12 @@
    "name": "森林公園",
    "prefecture": "愛知県",
    "address": "愛知県尾張旭市",
-   "lat": 35.21653,
-   "lng": 137.03536,
+   "lat": 35.23484,
+   "lng": 137.05233,
    "description": "名古屋近郊約428公頃的縣立森林公園，有植物園與運動設施。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "名古屋近郊約428公頃的縣立森林公園，有植物園與運動設施。"
@@ -1405,12 +1405,12 @@
    "name": "愛知県県民の森",
    "prefecture": "愛知県",
    "address": "愛知県南設楽郡鳳来町",
-   "lat": 34.93356,
-   "lng": 137.57467,
+   "lat": 34.99478,
+   "lng": 137.62626,
    "description": "鳳來寺山附近的縣民之森，1979年舉行全國植樹祭。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鳳來寺山附近的縣民之森，1979年舉行全國植樹祭。"
@@ -1459,12 +1459,12 @@
    "name": "伊勢三郷山",
    "prefecture": "三重県",
    "address": "三重県伊勢市",
-   "lat": 34.4875,
-   "lng": 136.70931,
+   "lat": 34.47442,
+   "lng": 136.68717,
    "description": "伊勢市郊外的里山森林。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "伊勢市郊外的里山森林。"
@@ -1486,12 +1486,12 @@
    "name": "雨山生活環境保全林(臥竜の森)",
    "prefecture": "滋賀県",
    "address": "滋賀県甲賀郡石部町",
-   "lat": 35.005596,
-   "lng": 136.047226,
+   "lat": 35.00185,
+   "lng": 136.04238,
    "description": "湖南市雨山的生活環境保全林。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "湖南市雨山的生活環境保全林。"
@@ -1513,12 +1513,12 @@
    "name": "金勝山",
    "prefecture": "滋賀県",
    "address": "滋賀県栗太郡栗東町",
-   "lat": 35.02161,
-   "lng": 135.998,
+   "lat": 34.96314,
+   "lng": 136.02273,
    "description": "栗東市的山，奇岩與石佛散布山中，可眺望琵琶湖。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "栗東市的山，奇岩與石佛散布山中，可眺望琵琶湖。"
@@ -1540,12 +1540,12 @@
    "name": "くつわ池自然公園",
    "prefecture": "京都府",
    "address": "京都府綴喜郡宇治田原町",
-   "lat": 34.84486,
-   "lng": 135.86817,
+   "lat": 34.8564,
+   "lng": 135.83703,
    "description": "宇治田原町的自然公園，以池塘為中心。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宇治田原町的自然公園，以池塘為中心。"
@@ -1702,8 +1702,8 @@
    "name": "大台ヶ原",
    "prefecture": "奈良県",
    "address": "奈良県吉野郡上北山村",
-   "lat": 34.11,
-   "lng": 136.03,
+   "lat": 34.18521,
+   "lng": 136.10919,
    "description": "日本屈指可數的多雨地帶，保有原始森林與苔蘚。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8F%B0%E3%83%B6%E5%8E%9F%E5%B1%B1",
    "coord_precision": "exact",
@@ -1756,8 +1756,8 @@
    "name": "高田の里",
    "prefecture": "和歌山県",
    "address": "和歌山県新宮市",
-   "lat": 33.730055,
-   "lng": 135.894667,
+   "lat": 33.72783,
+   "lng": 135.91099,
    "description": "新宮市高田地區的里山與溪流。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
@@ -1783,12 +1783,12 @@
    "name": "歴史の道熊野古道",
    "prefecture": "和歌山県",
    "address": "和歌山県東牟婁郡本宮町",
-   "lat": 33.83808,
-   "lng": 135.77311,
+   "lat": 33.86013,
+   "lng": 135.75677,
    "description": "通往熊野本宮大社的參拜古道，世界遺產的一部分。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "通往熊野本宮大社的參拜古道，世界遺產的一部分。"
@@ -1891,12 +1891,12 @@
    "name": "ふれあいの里奥出雲公園",
    "prefecture": "島根県",
    "address": "島根県飯石郡掛合町",
-   "lat": 35.19544,
-   "lng": 132.81439,
+   "lat": 35.14303,
+   "lng": 132.71543,
    "description": "雲南市掛合町的公園，位於中國山地。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雲南市掛合町的公園，位於中國山地。"
@@ -1918,12 +1918,12 @@
    "name": "岡山県立森林公園",
    "prefecture": "岡山県",
    "address": "岡山県苫田郡奥津町、上斎原村",
-   "lat": 35.19236,
-   "lng": 133.90689,
+   "lat": 35.28046,
+   "lng": 133.87827,
    "description": "鏡野町的縣立森林公園，濕原與落葉松林優美。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鏡野町的縣立森林公園，濕原與落葉松林優美。"
@@ -1945,12 +1945,12 @@
    "name": "西栗倉村若杉天然林",
    "prefecture": "岡山県",
    "address": "岡山県英田郡西栗倉村",
-   "lat": 35.187044,
-   "lng": 134.327257,
+   "lat": 35.23927,
+   "lng": 134.39066,
    "description": "標高950至1200公尺的天然林，為國定公園特別保護地區。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "標高950至1200公尺的天然林，為國定公園特別保護地區。"
@@ -1999,12 +1999,12 @@
    "name": "もみの木森林公園",
    "prefecture": "広島県",
    "address": "広島県佐伯郡吉和村",
-   "lat": 34.48692,
-   "lng": 132.14203,
+   "lat": 34.48287,
+   "lng": 132.17517,
    "description": "廿日市市吉和的廣大森林公園，設有住宿與遊具。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "廿日市市吉和的廣大森林公園，設有住宿與遊具。"
@@ -2026,12 +2026,12 @@
    "name": "室積・虹ヶ浜海岸松林",
    "prefecture": "山口県",
    "address": "山口県光市",
-   "lat": 33.930827,
-   "lng": 131.970464,
+   "lat": 33.9318,
+   "lng": 131.96869,
    "description": "光市的兩片海岸，綿延約5公里的黑松林與白沙。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "光市的兩片海岸，綿延約5公里的黑松林與白沙。"
@@ -2080,12 +2080,12 @@
    "name": "徳島県立青少年の森",
    "prefecture": "徳島県",
    "address": "徳島県那賀郡鷲敷町",
-   "lat": 33.8575,
-   "lng": 134.49675,
+   "lat": 33.83719,
+   "lng": 134.51619,
    "description": "那賀町的森林公園，面積62公頃。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "那賀町的森林公園，面積62公頃。"
@@ -2188,12 +2188,12 @@
    "name": "滝沢寺緑地公園",
    "prefecture": "愛媛県",
    "address": "愛媛県東宇和郡城川町",
-   "lat": 33.37978,
-   "lng": 132.75058,
+   "lat": 33.36129,
+   "lng": 132.71007,
    "description": "西予市城川町龍澤寺周圍的綠地公園。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "西予市城川町龍澤寺周圍的綠地公園。"
@@ -2215,12 +2215,12 @@
    "name": "諏訪崎自然休養林",
    "prefecture": "愛媛県",
    "address": "愛媛県八幡浜市",
-   "lat": 33.46286,
-   "lng": 132.42336,
+   "lat": 33.44252,
+   "lng": 132.38225,
    "description": "八幡濱市突出宇和海的海岬森林。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八幡濱市突出宇和海的海岬森林。"
@@ -2323,12 +2323,12 @@
    "name": "足立公園",
    "prefecture": "福岡県",
    "address": "福岡県北九州市",
-   "lat": 33.869086,
-   "lng": 130.900198,
+   "lat": 33.86801,
+   "lng": 130.90415,
    "description": "北九州市小倉足立山麓的公園。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "北九州市小倉足立山麓的公園。"
@@ -2377,12 +2377,12 @@
    "name": "猪掘の滝",
    "prefecture": "佐賀県",
    "address": "佐賀県東松浦郡浜玉町",
-   "lat": 33.45075,
-   "lng": 130.04142,
+   "lat": 33.41624,
+   "lng": 130.08678,
    "description": "唐津市濱玉町山中的瀑布，周圍林木環抱。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "唐津市濱玉町山中的瀑布，周圍林木環抱。"
@@ -2431,12 +2431,12 @@
    "name": "雲仙あざみ谷",
    "prefecture": "長崎県",
    "address": "長崎県南高来郡小浜町",
-   "lat": 32.72992,
-   "lng": 130.2065,
+   "lat": 32.76012,
+   "lng": 130.28871,
    "description": "雲仙岳中的山谷，有普賢岳登山路線經過。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雲仙岳中的山谷，有普賢岳登山路線經過。"
@@ -2458,12 +2458,12 @@
    "name": "くまもと自然休養林菊池渓谷",
    "prefecture": "熊本県",
    "address": "熊本県菊池市",
-   "lat": 32.97944,
-   "lng": 130.81325,
+   "lat": 33.005,
+   "lng": 130.94094,
    "description": "菊池川源流的溪谷，原生林中瀑布與深潭相連。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "菊池川源流的溪谷，原生林中瀑布與深潭相連。"
@@ -2485,12 +2485,12 @@
    "name": "端海野森林公園",
    "prefecture": "熊本県",
    "address": "熊本県球磨郡五木村",
-   "lat": 32.39736,
-   "lng": 130.82783,
+   "lat": 32.48832,
+   "lng": 130.7989,
    "description": "五木村標高約1000公尺的森林公園，設有露營場。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "五木村標高約1000公尺的森林公園，設有露營場。"
@@ -2512,11 +2512,11 @@
    "name": "国東半島両子山遊歩道",
    "prefecture": "大分県",
    "address": "大分県西国東郡安岐町",
-   "lat": 33.5,
-   "lng": 131.6,
+   "lat": 33.58305,
+   "lng": 131.60156,
    "description": "佛教文化興盛的國東半島，兩子山上的步道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%9D%B1%E5%8D%8A%E5%B3%B6",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2539,12 +2539,12 @@
    "name": "祖母山麓川上渓谷",
    "prefecture": "大分県",
    "address": "大分県大野郡緒方町",
-   "lat": 32.97028,
-   "lng": 131.47369,
+   "lat": 32.8254,
+   "lng": 131.3918,
    "description": "祖母山北麓的溪谷，屬祖母傾國定公園。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "祖母山北麓的溪谷，屬祖母傾國定公園。"
@@ -2566,12 +2566,12 @@
    "name": "えびの高原池めぐりの森",
    "prefecture": "宮崎県",
    "address": "宮崎県えびの市",
-   "lat": 32.04536,
-   "lng": 130.81081,
+   "lat": 31.95611,
+   "lng": 130.84746,
    "description": "繞行火山湖群的步道，途經赤松與日本冷杉林。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "繞行火山湖群的步道，途經赤松與日本冷杉林。"
@@ -2593,12 +2593,12 @@
    "name": "九州中央山地国定公園綾地区",
    "prefecture": "宮崎県",
    "address": "宮崎県東諸県郡綾町",
-   "lat": 32.004463,
-   "lng": 131.240361,
+   "lat": 32.0286,
+   "lng": 131.19443,
    "description": "日本最大規模的照葉樹林，照葉大吊橋可俯瞰林海。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本最大規模的照葉樹林，照葉大吊橋可俯瞰林海。"
@@ -2620,12 +2620,12 @@
    "name": "十曾渓谷",
    "prefecture": "鹿児島県",
    "address": "鹿児島県大口市",
-   "lat": 32.05717,
-   "lng": 130.61294,
+   "lat": 32.12492,
+   "lng": 130.6281,
    "description": "伊佐市十曾池一帶的溪谷。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "伊佐市十曾池一帶的溪谷。"
@@ -2647,12 +2647,12 @@
    "name": "屋久杉林",
    "prefecture": "鹿児島県",
    "address": "鹿児島県熊毛郡屋久町",
-   "lat": 30.23653,
-   "lng": 130.55589,
+   "lat": 30.30463,
+   "lng": 130.57549,
    "description": "屋久島上樹齡逾千年的杉樹森林，設有完善步道。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "屋久島上樹齡逾千年的杉樹森林，設有完善步道。"
@@ -2674,12 +2674,12 @@
    "name": "沖縄県立少年自然の家の森",
    "prefecture": "沖縄県",
    "address": "沖縄県石川市",
-   "lat": 26.4,
-   "lng": 127.8,
+   "lat": 26.44346,
+   "lng": 127.83512,
    "description": "石川岳山麓的青少年之家森林，提供登山步道。",
    "source_url": "https://j100s.com/shinrinyoku.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石川岳山麓的青少年之家森林，提供登山步道。"
@@ -2701,12 +2701,12 @@
    "name": "西表自然休養林",
    "prefecture": "沖縄県",
    "address": "沖縄県竹富町",
-   "lat": 24.33967,
-   "lng": 124.15436,
+   "lat": 24.29896,
+   "lng": 123.85123,
    "description": "西表島仲間川沿岸的亞熱帶森林，設有步道。",
    "source_url": "https://j100s.com/shinrinyoku.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "西表島仲間川沿岸的亞熱帶森林，設有步道。"

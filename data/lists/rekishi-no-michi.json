@@ -28,12 +28,12 @@
    "id": "rekishi-no-michi-001",
    "name": "福山街道",
    "prefecture": "北海道",
-   "address": "北海道函館市",
-   "lat": 41.789464,
-   "lng": 140.731883,
+   "address": "北海道上ノ国町",
+   "lat": 41.80336,
+   "lng": 140.10331,
    "description": "自中世城館「勝山館」一帶通過的上之國町古道，松前藩主亦曾行經。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93228%E5%8F%B7",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -56,12 +56,12 @@
    "name": "奥州街道―蓑ケ坂・長坂・高山越",
    "prefecture": "青森県",
    "address": "青森県三戸町",
-   "lat": 40.380224,
-   "lng": 141.255849,
+   "lat": 40.3428,
+   "lng": 141.25623,
    "description": "日本最長街道，自江戶日本橋通往津輕半島，沿途留有一里塚。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本最長街道，自江戶日本橋通往津輕半島，沿途留有一里塚。"
@@ -110,12 +110,12 @@
    "name": "鹿角・南部街道―梨ノ木峠越",
    "prefecture": "秋田県・岩手県",
    "address": "岩手県八幡平市",
-   "lat": 40.10206,
-   "lng": 141.05231,
+   "lat": 40.12627,
+   "lng": 141.00298,
    "description": "連接盛岡與鹿角的古道，尚存梨木峠至湯谷峽谷的舊道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接盛岡與鹿角的古道，尚存梨木峠至湯谷峽谷的舊道。"
@@ -191,12 +191,12 @@
    "name": "出羽・仙台街道―中山越・山刀伐峠越",
    "prefecture": "宮城県・山形県",
    "address": "山形県最上町",
-   "lat": 38.761212,
-   "lng": 140.512569,
+   "lat": 38.6905,
+   "lng": 140.52842,
    "description": "松尾芭蕉《奧之細道》中所行的山路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "松尾芭蕉《奧之細道》中所行的山路。"
@@ -218,12 +218,12 @@
    "name": "陸奥上街道",
    "prefecture": "宮城県",
    "address": "宮城県大崎市",
-   "lat": 38.65197,
-   "lng": 140.87669,
+   "lat": 38.68664,
+   "lng": 140.87173,
    "description": "1689年芭蕉走過的街道，約4.5公里已整備。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "1689年芭蕉走過的街道，約4.5公里已整備。"
@@ -245,12 +245,12 @@
    "name": "羽州街道―金山峠越",
    "prefecture": "宮城県・山形県",
    "address": "山形県上山市",
-   "lat": 38.15317,
-   "lng": 140.281287,
+   "lat": 38.05524,
+   "lng": 140.29677,
    "description": "羽州街道翻越奧羽山脈的山口，路旁有名泉「鏡清水」。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "羽州街道翻越奧羽山脈的山口，路旁有名泉「鏡清水」。"
@@ -272,11 +272,11 @@
    "name": "貞山堀運河",
    "prefecture": "宮城県",
    "address": "宮城県岩沼市",
-   "lat": 38.05,
-   "lng": 140.91667,
+   "lat": 38.12089,
+   "lng": 140.92725,
    "description": "仙台灣沿岸的運河，以伊達政宗諡號命名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%B2%9E%E5%B1%B1%E9%81%8B%E6%B2%B3",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -353,12 +353,12 @@
    "name": "越後・米沢街道―黒沢峠・大里峠・鷹ノ巣峠越",
    "prefecture": "山形県・新潟県",
    "address": "山形県小国町",
-   "lat": 38.057893,
-   "lng": 139.749134,
+   "lat": 38.01502,
+   "lng": 139.81017,
    "description": "連接米澤與新潟，翻越13座山口，又稱「十三峠」。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "連接米澤與新潟，翻越13座山口，又稱「十三峠」。"
@@ -461,12 +461,12 @@
    "name": "下野街道",
    "prefecture": "福島県",
    "address": "福島県下郷町",
-   "lat": 37.262207,
-   "lng": 139.884792,
+   "lat": 37.33363,
+   "lng": 139.86066,
    "description": "會津通往今市的街道，途中有茅草屋宿場大內宿。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "會津通往今市的街道，途中有茅草屋宿場大內宿。"
@@ -542,8 +542,8 @@
    "name": "松之山街道",
    "prefecture": "新潟県",
    "address": "新潟県十日町市",
-   "lat": 37.082774,
-   "lng": 138.601122,
+   "lat": 37.13805,
+   "lng": 138.65133,
    "description": "連接高田與鹽澤，相傳為上杉謙信的軍用道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
@@ -569,12 +569,12 @@
    "name": "松本・千国街道",
    "prefecture": "新潟県・長野県",
    "address": "長野県小谷村",
-   "lat": 36.760884,
-   "lng": 137.883424,
+   "lat": 36.75511,
+   "lng": 137.88316,
    "description": "將日本海的鹽運往信州的「鹽之道」。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "將日本海的鹽運往信州的「鹽之道」。"
@@ -596,12 +596,12 @@
    "name": "陸前浜街道―十王坂越",
    "prefecture": "茨城県",
    "address": "茨城県日立市",
-   "lat": 36.67817,
-   "lng": 140.68344,
+   "lat": 36.6775,
+   "lng": 140.69459,
    "description": "水戶通往磐城的太平洋沿岸街道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "水戶通往磐城的太平洋沿岸街道。"
@@ -650,11 +650,11 @@
    "name": "中山道―碓氷峠越",
    "prefecture": "群馬県・長野県",
    "address": "群馬県安中市",
-   "lat": 36.34,
-   "lng": 138.65,
+   "lat": 36.36935,
+   "lng": 138.65667,
    "description": "中山道上最險峻的山口之一，關東與信濃的門戶。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%93%E6%B0%B7%E5%B3%A0",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -677,12 +677,12 @@
    "name": "下仁田街道",
    "prefecture": "群馬県",
    "address": "群馬県下仁田町",
-   "lat": 36.210705,
-   "lng": 138.767375,
+   "lat": 36.21398,
+   "lng": 138.78481,
    "description": "中山道的脇往還，自本莊通往下仁田、信州。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "中山道的脇往還，自本莊通往下仁田、信州。"
@@ -812,12 +812,12 @@
    "name": "鎌倉街道―上総道",
    "prefecture": "千葉県",
    "address": "千葉県袖ケ浦市",
-   "lat": 35.43,
-   "lng": 139.95442,
+   "lat": 35.4282,
+   "lng": 140.06766,
    "description": "袖浦市保留的鎌倉時代通往鎌倉的道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "袖浦市保留的鎌倉時代通往鎌倉的道路。"
@@ -947,12 +947,12 @@
    "name": "本坂通",
    "prefecture": "静岡県・愛知県",
    "address": "愛知県豊橋市",
-   "lat": 34.757711,
-   "lng": 137.393729,
+   "lat": 34.80099,
+   "lng": 137.48735,
    "description": "避開濱名湖渡口的東海道脇道，又稱「姬街道」。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "避開濱名湖渡口的東海道脇道，又稱「姬街道」。"
@@ -1028,12 +1028,12 @@
    "name": "臼ケ峰往来",
    "prefecture": "富山県・石川県",
    "address": "富山県氷見市",
-   "lat": 36.85488,
-   "lng": 136.964154,
+   "lat": 36.84778,
+   "lng": 136.86167,
    "description": "連接越中與能登的古道，相傳大伴家持亦曾越過。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接越中與能登的古道，相傳大伴家持亦曾越過。"
@@ -1055,12 +1055,12 @@
    "name": "石動山道",
    "prefecture": "富山県・石川県",
    "address": "富山県氷見市",
-   "lat": 36.85488,
-   "lng": 136.964154,
+   "lat": 36.94327,
+   "lng": 136.98043,
    "description": "通往修驗靈山石動山的參拜之路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "通往修驗靈山石動山的參拜之路。"
@@ -1163,12 +1163,12 @@
    "name": "富士吉田口登山道",
    "prefecture": "山梨県",
    "address": "山梨県富士吉田市",
-   "lat": 35.490722,
-   "lng": 138.805591,
+   "lat": 35.41347,
+   "lng": 138.75859,
    "description": "江戶時代富士講信徒最常使用的登山道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "江戶時代富士講信徒最常使用的登山道。"
@@ -1217,12 +1217,12 @@
    "name": "棒道",
    "prefecture": "山梨県",
    "address": "山梨県北杜市",
-   "lat": 35.86244,
-   "lng": 138.31894,
+   "lat": 35.888,
+   "lng": 138.3381,
    "description": "相傳武田信玄所闢、筆直如棒的軍用道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "相傳武田信玄所闢、筆直如棒的軍用道路。"
@@ -1271,12 +1271,12 @@
    "name": "伊勢本街道―飼坂峠越",
    "prefecture": "三重県・奈良県",
    "address": "三重県津市",
-   "lat": 34.55569,
-   "lng": 136.26369,
+   "lat": 34.51238,
+   "lng": 136.28865,
    "description": "自大和通往伊勢神宮的參拜道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自大和通往伊勢神宮的參拜道路。"
@@ -1325,12 +1325,12 @@
    "name": "柳生街道",
    "prefecture": "奈良県",
    "address": "奈良県奈良市",
-   "lat": 34.685472,
-   "lng": 135.80656,
+   "lat": 34.67302,
+   "lng": 135.86641,
    "description": "奈良通往柳生之里，沿途石佛林立的石板路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "奈良通往柳生之里，沿途石佛林立的石板路。"
@@ -1379,12 +1379,12 @@
    "name": "宮津街道―普甲峠越",
    "prefecture": "京都府",
    "address": "京都府宮津市",
-   "lat": 35.539397,
-   "lng": 135.19652,
+   "lat": 35.47649,
+   "lng": 135.16178,
    "description": "翻越大江山山地、連接宮津與京都方向的山路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "翻越大江山山地、連接宮津與京都方向的山路。"
@@ -1405,26 +1405,26 @@
    "id": "rekishi-no-michi-052",
    "name": "山陰道―細野峠越",
    "prefecture": "京都府",
-   "address": "京都府京丹波町",
-   "lat": 35.213061,
-   "lng": 135.387922,
-   "description": "京丹波町保留的山陰道山路。",
+   "address": "京都府福知山市",
+   "lat": 35.19574,
+   "lng": 135.27948,
+   "description": "福知山市保留的舊山陰道山路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
-     "description": "京丹波町保留的山陰道山路。"
+     "description": "福知山市保留的舊山陰道山路。"
     },
     "zh-Hans": {
-     "description": "京丹波町保留的山阴道山路。"
+     "description": "福知山市保留的旧山阴道山路。"
     },
     "en": {
-     "description": "A pass on the old San'in Road in Kyotamba.",
+     "description": "A pass on the old San'in Road in Fukuchiyama.",
      "name": "San'indo: Hosono Pass"
     },
     "ja": {
-     "description": "京丹波町に残る山陰道の峠越え。"
+     "description": "福知山市に残る旧山陰道の峠越え。"
     }
    }
   },
@@ -1433,12 +1433,12 @@
    "name": "竹内街道",
    "prefecture": "大阪府",
    "address": "大阪府太子町",
-   "lat": 34.522092,
-   "lng": 135.639621,
+   "lat": 34.52442,
+   "lng": 135.64402,
    "description": "連接河內與大和、日本最古老的官道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接河內與大和、日本最古老的官道。"
@@ -1487,12 +1487,12 @@
    "name": "大山道",
    "prefecture": "鳥取県・岡山県",
    "address": "鳥取県大山町",
-   "lat": 35.48168,
-   "lng": 133.501691,
+   "lat": 35.39416,
+   "lng": 133.52934,
    "description": "通往伯耆大山大山寺的參拜道，也曾為牛馬市之路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "通往伯耆大山大山寺的參拜道，也曾為牛馬市之路。"
@@ -1541,12 +1541,12 @@
    "name": "石見銀山街道",
    "prefecture": "島根県",
    "address": "島根県大田市",
-   "lat": 35.144868,
-   "lng": 132.474764,
+   "lat": 35.11167,
+   "lng": 132.4486,
    "description": "將石見銀山的銀運往港口之路，世界遺產的一部分。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "將石見銀山的銀運往港口之路，世界遺產的一部分。"
@@ -1568,12 +1568,12 @@
    "name": "広瀬・清水街道",
    "prefecture": "島根県",
    "address": "島根県安来市",
-   "lat": 35.36528,
-   "lng": 133.17244,
+   "lat": 35.40171,
+   "lng": 133.28141,
    "description": "連接安來廣瀨與清水寺方面的街道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "連接安來廣瀨與清水寺方面的街道。"
@@ -1622,12 +1622,12 @@
    "name": "萩往還",
    "prefecture": "山口県",
    "address": "山口県山口市",
-   "lat": 34.166415,
-   "lng": 131.473828,
+   "lat": 34.1839,
+   "lng": 131.47844,
    "description": "毛利氏於1604年起整備、連接萩與瀨戶內海側的參勤之道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "毛利氏於1604年起整備、連接萩與瀨戶內海側的參勤之道。"
@@ -1649,12 +1649,12 @@
    "name": "赤間関街道―中道筋・雲雀峠越",
    "prefecture": "山口県",
    "address": "山口県萩市",
-   "lat": 34.416,
-   "lng": 131.401978,
+   "lat": 34.30035,
+   "lng": 131.37808,
    "description": "連接萩與下關的內陸最短路線，吉田松陰曾行經。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接萩與下關的內陸最短路線，吉田松陰曾行經。"
@@ -1757,12 +1757,12 @@
    "name": "野根山街道",
    "prefecture": "高知県",
    "address": "高知県奈半利町",
-   "lat": 33.42695,
-   "lng": 134.060088,
+   "lat": 33.48041,
+   "lng": 134.16109,
    "description": "奈良時代開闢、沿山脊而行的官道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "奈良時代開闢、沿山脊而行的官道。"
@@ -1784,12 +1784,12 @@
    "name": "長崎街道―冷水峠越",
    "prefecture": "福岡県",
    "address": "福岡県筑紫野市",
-   "lat": 33.48635,
-   "lng": 130.528352,
+   "lat": 33.51638,
+   "lng": 130.6272,
    "description": "長崎街道最大難所，山家宿與內野宿位於兩側。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "長崎街道最大難所，山家宿與內野宿位於兩側。"
@@ -1810,13 +1810,13 @@
    "id": "rekishi-no-michi-067",
    "name": "肥前・筑前街道―脊振坂越",
    "prefecture": "福岡県・佐賀県",
-   "address": "佐賀県神埼市",
-   "lat": 33.389038,
-   "lng": 130.330861,
+   "address": "福岡県那珂川市、佐賀県吉野ヶ里町",
+   "lat": 33.41439,
+   "lng": 130.40449,
    "description": "翻越背振山地、連接博多與神埼的中世道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "翻越背振山地、連接博多與神埼的中世道路。"
@@ -1838,12 +1838,12 @@
    "name": "太閤道―唐津街道",
    "prefecture": "佐賀県",
    "address": "佐賀県玄海町",
-   "lat": 33.474964,
-   "lng": 129.868125,
+   "lat": 33.48973,
+   "lng": 129.88788,
    "description": "通往豐臣秀吉名護屋城的道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "通往豐臣秀吉名護屋城的道路。"
@@ -1892,12 +1892,12 @@
    "name": "豊後街道―鶴崎路",
    "prefecture": "熊本県",
    "address": "熊本県大津町",
-   "lat": 32.882718,
-   "lng": 130.887339,
+   "lat": 32.9185,
+   "lng": 130.97355,
    "description": "加藤清正開闢、自熊本通往鶴崎的參勤之道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "加藤清正開闢、自熊本通往鶴崎的參勤之道。"
@@ -1919,12 +1919,12 @@
    "name": "豊前街道―小倉路",
    "prefecture": "熊本県",
    "address": "熊本県山鹿市",
-   "lat": 33.013268,
-   "lng": 130.704342,
+   "lat": 33.01516,
+   "lng": 130.68852,
    "description": "熊本經山鹿、南關通往小倉的參勤交代之道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "熊本經山鹿、南關通往小倉的參勤交代之道。"
@@ -1945,9 +1945,9 @@
    "id": "rekishi-no-michi-072",
    "name": "薩摩・肥後街道",
    "prefecture": "熊本県・鹿児島県",
-   "address": "鹿児島県さつま町",
-   "lat": 31.96423,
-   "lng": 130.55072,
+   "address": "鹿児島県出水市",
+   "lat": 32.1262,
+   "lng": 130.34953,
    "description": "薩摩與肥後之間的街道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9",
    "coord_precision": "approximate",
@@ -1973,12 +1973,12 @@
    "name": "菊池川水運",
    "prefecture": "熊本県",
    "address": "熊本県玉名市",
-   "lat": 32.92265,
-   "lng": 130.560281,
+   "lat": 32.92367,
+   "lng": 130.5622,
    "description": "將流域稻米集中至高瀨、運往大坂的水路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "將流域稻米集中至高瀨、運往大坂的水路。"
@@ -2000,12 +2000,12 @@
    "name": "東目筋・大口筋",
    "prefecture": "鹿児島県",
    "address": "鹿児島県姶良市",
-   "lat": 31.73828,
-   "lng": 130.6615,
+   "lat": 31.7547,
+   "lng": 130.66598,
    "description": "薩摩藩的街道，保留龍門司坂與白銀坂的石板路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "薩摩藩的街道，保留龍門司坂與白銀坂的石板路。"
@@ -2027,12 +2027,12 @@
    "name": "日田・中津街道",
    "prefecture": "大分県",
    "address": "大分県中津市",
-   "lat": 33.55448,
-   "lng": 131.192718,
+   "lat": 33.46448,
+   "lng": 131.12236,
    "description": "連接幕府領日田與中津的街道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接幕府領日田與中津的街道。"
@@ -2053,13 +2053,13 @@
    "id": "rekishi-no-michi-076",
    "name": "日田・竹田街道",
    "prefecture": "大分県",
-   "address": "大分県竹田市",
-   "lat": 33.02072,
-   "lng": 131.29447,
+   "address": "大分県日田市",
+   "lat": 33.28388,
+   "lng": 130.97771,
    "description": "連接天領日田與岡藩竹田的街道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "連接天領日田與岡藩竹田的街道。"
@@ -2081,8 +2081,8 @@
    "name": "飫肥街道",
    "prefecture": "宮崎県",
    "address": "宮崎県日南市",
-   "lat": 31.624384,
-   "lng": 131.357482,
+   "lat": 31.76343,
+   "lng": 131.36079,
    "description": "飫肥藩的幹線道路，連接飫肥與清武。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
@@ -2108,12 +2108,12 @@
    "name": "国頭・中頭方西海道",
    "prefecture": "沖縄県",
    "address": "沖縄県浦添市",
-   "lat": 26.248315,
-   "lng": 127.713305,
+   "lat": 26.24389,
+   "lng": 127.7255,
    "description": "自首里通往北方的琉球王國宿道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自首里通往北方的琉球王國宿道。"
@@ -2135,12 +2135,12 @@
    "name": "様似山道、猿留山道",
    "prefecture": "北海道",
    "address": "北海道様似町・えりも町",
-   "lat": 42.12783,
-   "lng": 142.93367,
+   "lat": 42.08384,
+   "lng": 143.01821,
    "description": "1799年江戶幕府為北方警備所開的北海道首批山道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "1799年江戶幕府為北方警備所開的北海道首批山道。"
@@ -2189,8 +2189,8 @@
    "name": "浜街道",
    "prefecture": "岩手県",
    "address": "岩手県田野畑村・釜石市・大船渡市・陸前高田市",
-   "lat": 39.202008,
-   "lng": 141.796257,
+   "lat": 39.17584,
+   "lng": 141.85599,
    "description": "縱貫三陸海岸的舊街道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
@@ -2216,8 +2216,8 @@
    "name": "仙北街道",
    "prefecture": "岩手県・秋田県",
    "address": "岩手県奥州市、秋田県東成瀬村",
-   "lat": 39.100823,
-   "lng": 140.70999,
+   "lat": 39.09182,
+   "lng": 140.8223,
    "description": "自水澤翻越奧羽山脈至秋田仙北的古道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8C%97%E8%A1%97%E9%81%93",
    "coord_precision": "approximate",
@@ -2243,12 +2243,12 @@
    "name": "陸奥上街道",
    "prefecture": "岩手県",
    "address": "岩手県一関市萩荘",
-   "lat": 38.911182,
-   "lng": 141.032568,
+   "lat": 38.89576,
+   "lng": 141.10209,
    "description": "一關往岩出山方向、芭蕉所行的上街道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%99%B8%E5%A5%A5%E4%B8%8A%E8%A1%97%E9%81%93",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "一關往岩出山方向、芭蕉所行的上街道。"
@@ -2324,8 +2324,8 @@
    "name": "南郷道",
    "prefecture": "茨城県",
    "address": "茨城県常陸大宮市盛金",
-   "lat": 36.680048,
-   "lng": 140.377944,
+   "lat": 36.68005,
+   "lng": 140.37794,
    "description": "自水戶北上久慈川流域的脇往還。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
@@ -2377,12 +2377,12 @@
    "name": "西五十里道・鶴子道",
    "prefecture": "新潟県",
    "address": "新潟県佐渡市沢根五十里",
-   "lat": 38.024351,
-   "lng": 138.280653,
+   "lat": 38.02021,
+   "lng": 138.26622,
    "description": "佐渡鶴子銀山與相川金銀山的運送道路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%AD%90%E9%8A%80%E5%B1%B1",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "佐渡鶴子銀山與相川金銀山的運送道路。"
@@ -2404,12 +2404,12 @@
    "name": "会津街道―六十里越",
    "prefecture": "新潟県",
    "address": "新潟県魚沼市大倉沢",
-   "lat": 37.309352,
-   "lng": 139.005613,
+   "lat": 37.30446,
+   "lng": 139.21724,
    "description": "越後與會津之間、豪雪地帶的險峻山路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "越後與會津之間、豪雪地帶的險峻山路。"
@@ -2512,12 +2512,12 @@
    "name": "みのぶ道",
    "prefecture": "山梨県・静岡県",
    "address": "山梨県身延町・早川町・南部町、静岡県富士市・静岡市",
-   "lat": 35.3975,
-   "lng": 138.4164,
+   "lat": 35.36924,
+   "lng": 138.42656,
    "description": "自駿河經日蓮宗總本山久遠寺至甲府的80公里道路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E5%B1%B1",
    "coord_precision": "approximate",
-   "coord_level": "site",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "自駿河經日蓮宗總本山久遠寺至甲府的80公里道路。"
@@ -2593,8 +2593,8 @@
    "name": "信州飯田街道",
    "prefecture": "愛知県",
    "address": "愛知県瀬戸市上品野町",
-   "lat": 35.253966,
-   "lng": 137.144301,
+   "lat": 35.25397,
+   "lng": 137.1443,
    "description": "馬匹運鹽至山間的「中馬街道」。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
@@ -2647,11 +2647,11 @@
    "name": "山陰道―唐櫃越・老ノ坂",
    "prefecture": "京都府",
    "address": "京都府京都市・亀岡市",
-   "lat": 34.980278,
-   "lng": 135.640556,
+   "lat": 34.98756,
+   "lng": 135.6363,
    "description": "明智光秀前往本能寺時所行經的京都門戶。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9E%9D%E5%B1%B1",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2755,8 +2755,8 @@
    "name": "岩国往来",
    "prefecture": "山口県",
    "address": "山口県岩国市本郷町本郷",
-   "lat": 34.290528,
-   "lng": 132.043276,
+   "lat": 34.29053,
+   "lng": 132.04328,
    "description": "將山代地區和紙等運往岩國城下的道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
@@ -2809,12 +2809,12 @@
    "name": "八幡浜街道―夜昼峠越・笠置峠越・三机往還道",
    "prefecture": "愛媛県",
    "address": "愛媛県大洲市・八幡浜市・西予市・伊方町",
-   "lat": 33.467945,
-   "lng": 132.479206,
+   "lat": 33.40463,
+   "lng": 132.46397,
    "description": "宇和島藩主參勤與九州遍路者所行之道。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宇和島藩主參勤與九州遍路者所行之道。"
@@ -2836,12 +2836,12 @@
    "name": "土佐塩の道",
    "prefecture": "高知県",
    "address": "高知県香美市物部町",
-   "lat": 33.728836,
-   "lng": 133.917152,
+   "lat": 33.61367,
+   "lng": 133.7886,
    "description": "自土佐灣鹽田將鹽運往物部山村的約30公里道路。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自土佐灣鹽田將鹽運往物部山村的約30公里道路。"
@@ -2944,12 +2944,12 @@
    "name": "日向往還",
    "prefecture": "熊本県",
    "address": "熊本県山都町・御船町",
-   "lat": 32.68142,
-   "lng": 131.162816,
+   "lat": 32.73546,
+   "lng": 130.865,
    "description": "連接熊本與延岡，八勢眼鏡橋等石橋猶存。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接熊本與延岡，八勢眼鏡橋等石橋猶存。"
@@ -2971,12 +2971,12 @@
    "name": "緑川水運",
    "prefecture": "熊本県",
    "address": "熊本県山都町・美里町・甲佐町・熊本市・宇土市",
-   "lat": 32.65156,
-   "lng": 130.81139,
+   "lat": 32.73858,
+   "lng": 130.67858,
    "description": "運送年貢米等的緑川水路，留有川尻米倉遺跡。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "運送年貢米等的緑川水路，留有川尻米倉遺跡。"
@@ -3052,12 +3052,12 @@
    "name": "薩摩街道―東目筋",
    "prefecture": "宮崎県",
    "address": "宮崎県宮崎市高岡町・都城市",
-   "lat": 31.936666,
-   "lng": 131.28095,
+   "lat": 31.91593,
+   "lng": 131.22842,
    "description": "薩摩藩東行的高岡筋，設有去川關所。",
    "source_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/kinenbutsu/rekishinomichi/index.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "薩摩藩東行的高岡筋，設有去川關所。"

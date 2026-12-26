@@ -55,12 +55,12 @@
    "name": "白滝黒曜石",
    "prefecture": "北海道",
    "address": "北海道遠軽町",
-   "lat": 43.880165,
-   "lng": 143.177523,
+   "lat": 43.94019,
+   "lng": 143.12389,
    "description": "日本代表性的黑曜石產地，舊石器時代以此製作石器，出土文物列為國寶。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本代表性的黑曜石產地，舊石器時代以此製作石器，出土文物列為國寶。"
@@ -217,11 +217,11 @@
    "name": "恐山の金鉱床",
    "prefecture": "青森県",
    "address": "青森県むつ市",
-   "lat": 41.279,
-   "lng": 141.12,
+   "lat": 41.32749,
+   "lng": 141.08806,
    "description": "下北半島的活火山，日本三大靈場之一，火山作用形成的金礦床亦聞名於世。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%81%90%E5%B1%B1",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -595,12 +595,12 @@
    "name": "跡倉クリッペ",
    "prefecture": "群馬県",
    "address": "群馬県下仁田町",
-   "lat": 36.210705,
-   "lng": 138.767375,
+   "lat": 36.2018,
+   "lng": 138.77619,
    "description": "古老地層被推移覆蓋在年輕地層之上的「無根之山」，可在下仁田地質公園觀察滑動面。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "古老地層被推移覆蓋在年輕地層之上的「無根之山」，可在下仁田地質公園觀察滑動面。"
@@ -892,12 +892,12 @@
    "name": "佐渡小木海岸",
    "prefecture": "新潟県",
    "address": "新潟県佐渡市",
-   "lat": 38.030605,
-   "lng": 138.333669,
+   "lat": 37.80606,
+   "lng": 138.24275,
    "description": "約8公里的海岸由玄武岩等海蝕崖構成，為國家名勝暨天然紀念物，也是盆舟的發源地。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約8公里的海岸由玄武岩等海蝕崖構成，為國家名勝暨天然紀念物，也是盆舟的發源地。"
@@ -946,12 +946,12 @@
    "name": "糸魚川－静岡構造線（糸魚川）",
    "prefecture": "新潟県",
    "address": "新潟県糸魚川市",
-   "lat": 37.036411,
-   "lng": 137.89725,
+   "lat": 36.96965,
+   "lng": 137.87198,
    "description": "將日本列島地質分為東北與西南的大斷層線，此處可見其起點。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "將日本列島地質分為東北與西南的大斷層線，此處可見其起點。"
@@ -973,12 +973,12 @@
    "name": "小滝・青海川ヒスイ峡",
    "prefecture": "新潟県",
    "address": "新潟県糸魚川市",
-   "lat": 36.899448,
-   "lng": 137.764571,
+   "lat": 36.92653,
+   "lng": 137.81804,
    "description": "日本代表性的翡翠產地，繩文時代的翡翠據說皆源自糸魚川，為國家天然紀念物。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本代表性的翡翠產地，繩文時代的翡翠據說皆源自糸魚川，為國家天然紀念物。"
@@ -1027,11 +1027,11 @@
    "name": "立山カルデラ",
    "prefecture": "富山県",
    "address": "富山県立山町",
-   "lat": 36.582278,
-   "lng": 137.445861,
+   "lat": 36.56486,
+   "lng": 137.56075,
    "description": "立山西側的巨大崩塌窪地，長年進行防砂工程，博物館介紹其歷史。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B1%B1%E3%82%AB%E3%83%AB%E3%83%87%E3%83%A9%E7%A0%82%E9%98%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1054,11 +1054,11 @@
    "name": "白峰百万貫岩",
    "prefecture": "石川県",
    "address": "石川県白山市",
-   "lat": 36.4887,
-   "lng": 136.4796,
+   "lat": 36.13229,
+   "lng": 136.66115,
    "description": "1934年手取川大洪水沖來的巨岩，為縣天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%8F%96%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1243,12 +1243,12 @@
    "name": "中央構造線（大鹿村）",
    "prefecture": "長野県",
    "address": "長野県大鹿村",
-   "lat": 35.628408,
-   "lng": 138.077124,
+   "lat": 35.55637,
+   "lng": 138.03836,
    "description": "大鹿村內可觀察中央構造線的露頭，並設有專題博物館。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大鹿村內可觀察中央構造線的露頭，並設有專題博物館。"
@@ -1729,12 +1729,12 @@
    "name": "久井の岩海",
    "prefecture": "広島県",
    "address": "広島県三原市",
-   "lat": 34.51686,
-   "lng": 133.02781,
+   "lat": 34.53747,
+   "lng": 133.07849,
    "description": "斜坡上覆滿巨石的「岩海」，與矢野岩海同為國家天然紀念物。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "斜坡上覆滿巨石的「岩海」，與矢野岩海同為國家天然紀念物。"
@@ -1810,12 +1810,12 @@
    "name": "宍喰浦舌状漣痕",
    "prefecture": "徳島県",
    "address": "徳島県海陽町",
-   "lat": 33.56733,
-   "lng": 134.30317,
+   "lat": 33.56018,
+   "lng": 134.31161,
    "description": "海底水流留下的舌狀波痕化石，1979年指定為國家天然紀念物。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "海底水流留下的舌狀波痕化石，1979年指定為國家天然紀念物。"
@@ -1837,12 +1837,12 @@
    "name": "サヌカイト",
    "prefecture": "香川県",
    "address": "香川県坂出市",
-   "lat": 34.317039,
-   "lng": 133.852775,
+   "lat": 34.30883,
+   "lng": 133.87654,
    "description": "敲擊時會發出清脆聲響的安山岩，又稱「噹噹石」，為古代石器的材料。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "敲擊時會發出清脆聲響的安山岩，又稱「噹噹石」，為古代石器的材料。"
@@ -1945,12 +1945,12 @@
    "name": "久礼メランジュ",
    "prefecture": "高知県",
    "address": "高知県中土佐町",
-   "lat": 33.342773,
-   "lng": 133.136598,
+   "lat": 33.3289,
+   "lng": 133.24922,
    "description": "四萬十帶中不同岩塊混雜而成的地層，露出於中土佐町海岸。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "四萬十帶中不同岩塊混雜而成的地層，露出於中土佐町海岸。"
@@ -2107,12 +2107,12 @@
    "name": "市木不整合",
    "prefecture": "宮崎県",
    "address": "宮崎県串間市",
-   "lat": 31.462386,
-   "lng": 131.231402,
+   "lat": 31.47196,
+   "lng": 131.36273,
    "description": "宮崎層群傾斜覆蓋於日南層群之上，兩者相隔約1300萬年。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "宮崎層群傾斜覆蓋於日南層群之上，兩者相隔約1300萬年。"
@@ -2242,12 +2242,12 @@
    "name": "大東隆起環礁",
    "prefecture": "沖縄県",
    "address": "沖縄県北大東村",
-   "lat": 25.947544,
-   "lng": 131.302378,
+   "lat": 25.94451,
+   "lng": 131.30757,
    "description": "從未與大陸相連的隆起環礁，常作為地形學教科書的範例。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "從未與大陸相連的隆起環礁，常作為地形學教科書的範例。"
@@ -2377,12 +2377,12 @@
    "name": "大船渡の中古生界",
    "prefecture": "岩手県",
    "address": "岩手県大船渡市",
-   "lat": 39.078426,
-   "lng": 141.737664,
+   "lat": 39.12944,
+   "lng": 141.67221,
    "description": "保存古生代與中生代地層及化石的地區，位於三陸海岸。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "保存古生代與中生代地層及化石的地區，位於三陸海岸。"
@@ -2512,12 +2512,12 @@
    "name": "五浦海岸",
    "prefecture": "茨城県",
    "address": "茨城県北茨城市",
-   "lat": 36.80528,
-   "lng": 140.736669,
+   "lat": 36.83514,
+   "lng": 140.80356,
    "description": "有「關東松島」之稱的海岸，岡倉天心曾居於此，並建造六角堂。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "有「關東松島」之稱的海岸，岡倉天心曾居於此，並建造六角堂。"
@@ -2539,12 +2539,12 @@
    "name": "大谷石",
    "prefecture": "栃木県",
    "address": "栃木県宇都宮市",
-   "lat": 36.558474,
-   "lng": 139.882407,
+   "lat": 36.59996,
+   "lng": 139.82475,
    "description": "宇都宮大谷町出產的輕質凝灰岩，用於石牆與倉庫，舊採石場現為資料館。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宇都宮大谷町出產的輕質凝灰岩，用於石牆與倉庫，舊採石場現為資料館。"
@@ -2620,12 +2620,12 @@
    "name": "秩父・ようばけ",
    "prefecture": "埼玉県",
    "address": "埼玉県小鹿野町",
-   "lat": 36.023045,
-   "lng": 138.966173,
+   "lat": 36.01853,
+   "lng": 139.04534,
    "description": "約1550萬年前的地層露頭，為國家天然紀念物。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約1550萬年前的地層露頭，為國家天然紀念物。"
@@ -2673,9 +2673,9 @@
    "id": "chishitsu-099",
    "name": "信濃川河岸段丘と活褶曲",
    "prefecture": "新潟県",
-   "address": "新潟県新潟市中央区",
-   "lat": 37.943279,
-   "lng": 139.065456,
+   "address": "新潟県津南町",
+   "lat": 36.99356,
+   "lng": 138.66125,
    "description": "信濃川中游沿岸發達的河階地形，津南町的河階規模為日本最大。",
    "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E6%BF%83%E5%B7%9D",
    "coord_precision": "approximate",
@@ -2701,12 +2701,12 @@
    "name": "能登珪藻土",
    "prefecture": "石川県",
    "address": "石川県珠洲市",
-   "lat": 37.459574,
-   "lng": 137.240903,
+   "lat": 37.44112,
+   "lng": 137.32491,
    "description": "奧能登蘊藏豐富的矽藻土，用以製作傳統的切割式炭爐。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "奧能登蘊藏豐富的矽藻土，用以製作傳統的切割式炭爐。"
@@ -2728,11 +2728,11 @@
    "name": "犀川沿い大桑層",
    "prefecture": "石川県",
    "address": "石川県金沢市",
-   "lat": 36.60117,
-   "lng": 136.58765,
+   "lat": 36.52851,
+   "lng": 136.68403,
    "description": "犀川河床可見的第四紀前期地層，盛產貝類化石。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%80%E5%B7%9D_%28%E7%9F%B3%E5%B7%9D%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2755,12 +2755,12 @@
    "name": "ふくい恐竜渓谷",
    "prefecture": "福井県",
    "address": "福井県勝山市",
-   "lat": 36.066401,
-   "lng": 136.500169,
+   "lat": 36.12192,
+   "lng": 136.5443,
    "description": "勝山市的恐龍化石產地，全市曾為日本地質公園。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "勝山市的恐龍化石產地，全市曾為日本地質公園。"
@@ -2836,12 +2836,12 @@
    "name": "鵜沼のチャート",
    "prefecture": "岐阜県・愛知県",
    "address": "岐阜県各務原市",
-   "lat": 35.404863,
-   "lng": 136.863481,
+   "lat": 35.4012,
+   "lng": 136.95624,
    "description": "木曾川岸的侏羅紀層狀矽質岩，盛產放射蟲化石。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "木曾川岸的侏羅紀層狀矽質岩，盛產放射蟲化石。"
@@ -3079,12 +3079,12 @@
    "name": "竜串・見残し海岸",
    "prefecture": "高知県",
    "address": "高知県土佐清水市",
-   "lat": 32.788876,
-   "lng": 132.870696,
+   "lat": 32.78821,
+   "lng": 132.86043,
    "description": "足摺岬附近的奇岩海岸，屬足摺宇和海國立公園。",
    "source_url": "https://j100s.com/chishitsu.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "足摺岬附近的奇岩海岸，屬足摺宇和海國立公園。"
@@ -3187,12 +3187,12 @@
    "name": "肥後変成帯",
    "prefecture": "熊本県",
    "address": "熊本県美里町",
-   "lat": 32.622009,
-   "lng": 130.844505,
+   "lat": 32.63309,
+   "lng": 130.84968,
    "description": "分布於熊本縣中部美里町一帶的變質岩地帶。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "分布於熊本縣中部美里町一帶的變質岩地帶。"
@@ -3214,12 +3214,12 @@
    "name": "竹田の阿蘇火砕流堆積物",
    "prefecture": "大分県",
    "address": "大分県竹田市",
-   "lat": 32.958863,
-   "lng": 131.329677,
+   "lat": 32.98443,
+   "lng": 131.40952,
    "description": "阿蘇巨大噴發的火山碎屑流堆積物，為國家天然紀念物。",
    "source_url": "https://j100s.com/chishitsu.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "阿蘇巨大噴發的火山碎屑流堆積物，為國家天然紀念物。"

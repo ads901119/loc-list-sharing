@@ -28,12 +28,12 @@
    "name": "赤松街道",
    "prefecture": "北海道",
    "address": "北海道七飯町",
-   "lat": 41.89569,
-   "lng": 140.69439,
+   "lat": 41.90042,
+   "lng": 140.68917,
    "description": "舊國道5號沿線約14公里、1200株的赤松行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊國道5號沿線約14公里、1200株的赤松行道樹。"
@@ -55,12 +55,12 @@
    "name": "二十間道路桜並木",
    "prefecture": "北海道",
    "address": "北海道静内町",
-   "lat": 42.34128,
-   "lng": 142.36858,
+   "lat": 42.39567,
+   "lng": 142.44231,
    "description": "被譽為「日本第一櫻花行道」的筆直大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "被譽為「日本第一櫻花行道」的筆直大道。"
@@ -82,12 +82,12 @@
    "name": "官庁街通り",
    "prefecture": "青森県",
    "address": "青森県十和田湖町",
-   "lat": 40.58636,
-   "lng": 141.10906,
+   "lat": 40.61236,
+   "lng": 141.20612,
    "description": "十和田市的染井吉野櫻大道，又稱「駒街道」。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "十和田市的染井吉野櫻大道，又稱「駒街道」。"
@@ -109,11 +109,11 @@
    "name": "国道7号線バイパス",
    "prefecture": "青森県",
    "address": "青森県弘前市",
-   "lat": 40.823611,
-   "lng": 140.741278,
+   "lat": 40.60987,
+   "lng": 140.49875,
    "description": "弘前市內國道7號旁道的行道樹。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%937%E5%8F%B7",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -163,12 +163,12 @@
    "name": "鍋屋敷の松並木",
    "prefecture": "岩手県",
    "address": "岩手県盛岡市",
-   "lat": 39.70208,
-   "lng": 141.1545,
+   "lat": 39.76807,
+   "lng": 141.1335,
    "description": "盛岡市北部的松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "盛岡市北部的松樹行道。"
@@ -190,12 +190,12 @@
    "name": "県庁前のトチノキ並木",
    "prefecture": "岩手県",
    "address": "岩手県盛岡市",
-   "lat": 39.70208,
-   "lng": 141.1545,
+   "lat": 39.70289,
+   "lng": 141.15274,
    "description": "岩手縣廳前的日本七葉樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "岩手縣廳前的日本七葉樹行道。"
@@ -217,12 +217,12 @@
    "name": "定禅寺通",
    "prefecture": "宮城県",
    "address": "宮城県仙台市",
-   "lat": 38.26822,
-   "lng": 140.86942,
+   "lat": 38.26597,
+   "lng": 140.86987,
    "description": "「杜之都」仙台代表性的欅木林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "「杜之都」仙台代表性的欅木林蔭道。"
@@ -244,11 +244,11 @@
    "name": "一目千本桜",
    "prefecture": "宮城県",
    "address": "宮城県大河原町、柴田町",
-   "lat": 38.0675,
-   "lng": 140.813056,
+   "lat": 38.061874,
+   "lng": 140.770712,
    "description": "白石川堤防上約1200株的櫻花行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -271,12 +271,12 @@
    "name": "武家屋敷通り",
    "prefecture": "秋田県",
    "address": "秋田県角館町",
-   "lat": 39.59628,
-   "lng": 140.56203,
+   "lat": 39.59612,
+   "lng": 140.56517,
    "description": "黑板牆與垂枝櫻相映的武家町大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "黑板牆與垂枝櫻相映的武家町大道。"
@@ -298,12 +298,12 @@
    "name": "松・杉並木",
    "prefecture": "秋田県",
    "address": "秋田県千畑町",
-   "lat": 39.46164,
-   "lng": 140.58214,
+   "lat": 39.46689,
+   "lng": 140.59933,
    "description": "千畑地區與坂本理一郎有關的松杉行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "千畑地區與坂本理一郎有關的松杉行道。"
@@ -325,11 +325,11 @@
    "name": "羽黒山の杉並木",
    "prefecture": "山形県",
    "address": "山形県羽黒町",
-   "lat": 38.7008,
-   "lng": 139.9825,
+   "lat": 38.70453,
+   "lng": 139.97201,
    "description": "羽黑山參道旁的杉樹行道，附近有國寶五重塔。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E9%BB%92%E5%B1%B1_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -352,12 +352,12 @@
    "name": "まほろばの緑道",
    "prefecture": "山形県",
    "address": "山形県高畠町",
-   "lat": 38.00275,
-   "lng": 140.18908,
+   "lat": 38.00299,
+   "lng": 140.16016,
    "description": "舊山形交通高畠線廢線遺跡改建的綠道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊山形交通高畠線廢線遺跡改建的綠道。"
@@ -406,12 +406,12 @@
    "name": "学園東大通り",
    "prefecture": "茨城県",
    "address": "茨城県つくば市",
-   "lat": 36.08347,
-   "lng": 140.07644,
+   "lat": 36.09608,
+   "lng": 140.11094,
    "description": "筑波研究學園都市中，長9公里的三角楓行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "筑波研究學園都市中，長9公里的三角楓行道。"
@@ -433,12 +433,12 @@
    "name": "昭和通り",
    "prefecture": "茨城県",
    "address": "茨城県ひたちなか市",
-   "lat": 36.39669,
-   "lng": 140.53467,
+   "lat": 36.39681,
+   "lng": 140.54998,
    "description": "常陸那珂市中心街道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "常陸那珂市中心街道的行道樹。"
@@ -487,12 +487,12 @@
    "name": "県庁前のトチノキ並木",
    "prefecture": "栃木県",
    "address": "栃木県宇都宮市",
-   "lat": 36.55511,
-   "lng": 139.88256,
+   "lat": 36.56354,
+   "lng": 139.88327,
    "description": "栃木縣廳前的日本七葉樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "栃木縣廳前的日本七葉樹行道。"
@@ -514,12 +514,12 @@
    "name": "前橋駅前通りケヤキ並木",
    "prefecture": "群馬県",
    "address": "群馬県前橋市",
-   "lat": 36.3895,
-   "lng": 139.06344,
+   "lat": 36.3843,
+   "lng": 139.07264,
    "description": "前橋車站前筆直延伸的欅木行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "前橋車站前筆直延伸的欅木行道。"
@@ -541,12 +541,12 @@
    "name": "いずみ緑道",
    "prefecture": "群馬県",
    "address": "群馬県大泉町",
-   "lat": 36.264062,
-   "lng": 139.40532,
+   "lat": 36.25082,
+   "lng": 139.40501,
    "description": "西小泉車站前延伸的步道，點綴雕刻與水路。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "西小泉車站前延伸的步道，點綴雕刻與水路。"
@@ -568,11 +568,11 @@
    "name": "国道463号線",
    "prefecture": "埼玉県",
    "address": "埼玉県浦和市～所沢市",
-   "lat": 35.896878,
-   "lng": 139.767919,
+   "lat": 35.81038,
+   "lng": 139.53159,
    "description": "約17公里、日本最長的欅木行道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%93463%E5%8F%B7",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -595,12 +595,12 @@
    "name": "東京外郭環状道路環境施設帯",
    "prefecture": "埼玉県",
    "address": "埼玉県三郷市～和光市",
-   "lat": 35.83014,
-   "lng": 139.87233,
+   "lat": 35.84914,
+   "lng": 139.76569,
    "description": "東京外環道路兩側保護環境的綠帶。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "東京外環道路兩側保護環境的綠帶。"
@@ -622,12 +622,12 @@
    "name": "あすみ大通り",
    "prefecture": "千葉県",
    "address": "千葉県千葉市",
-   "lat": 35.60728,
-   "lng": 140.10636,
+   "lat": 35.51859,
+   "lng": 140.26904,
    "description": "橫貫千葉市Asumigaoka住宅區的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "橫貫千葉市Asumigaoka住宅區的林蔭大道。"
@@ -649,12 +649,12 @@
    "name": "常磐平けやき通り",
    "prefecture": "千葉県",
    "address": "千葉県松戸市",
-   "lat": 35.78764,
-   "lng": 139.90317,
+   "lat": 35.79783,
+   "lng": 139.95222,
    "description": "松戶市常盤平住宅區的欅木隧道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "松戶市常盤平住宅區的欅木隧道。"
@@ -676,12 +676,12 @@
    "name": "桜田通り",
    "prefecture": "東京都",
    "address": "東京都千代田区",
-   "lat": 35.69,
-   "lng": 139.75,
+   "lat": 35.6749,
+   "lng": 139.75156,
    "description": "自櫻田門延伸、穿越霞關官廳街的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自櫻田門延伸、穿越霞關官廳街的林蔭道。"
@@ -703,12 +703,12 @@
    "name": "表参道ケヤキ並木",
    "prefecture": "東京都",
    "address": "東京都港区、渋谷区",
-   "lat": 35.65803,
-   "lng": 139.75153,
+   "lat": 35.66677,
+   "lng": 139.70901,
    "description": "明治神宮的參道，欅木林蔭的時尚街。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "明治神宮的參道，欅木林蔭的時尚街。"
@@ -730,12 +730,12 @@
    "name": "絵画館前イチョウ並木",
    "prefecture": "東京都",
    "address": "東京都港区",
-   "lat": 35.65803,
-   "lng": 139.75153,
+   "lat": 35.67369,
+   "lng": 139.72026,
    "description": "通往聖德記念繪畫館的銀杏行道，秋季一片金黃。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "通往聖德記念繪畫館的銀杏行道，秋季一片金黃。"
@@ -757,12 +757,12 @@
    "name": "馬場大門ケヤキ並木",
    "prefecture": "東京都",
    "address": "東京都府中市",
-   "lat": 35.6694,
-   "lng": 139.4775,
+   "lat": 35.67252,
+   "lng": 139.47926,
    "description": "大國魂神社參道，國家天然紀念物。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大國魂神社參道，國家天然紀念物。"
@@ -784,12 +784,12 @@
    "name": "山下公園通り",
    "prefecture": "神奈川県",
    "address": "神奈川県横浜市",
-   "lat": 35.45033,
-   "lng": 139.63422,
+   "lat": 35.44434,
+   "lng": 139.65103,
    "description": "山下公園旁的銀杏行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "山下公園旁的銀杏行道。"
@@ -811,8 +811,8 @@
    "name": "国道16号線",
    "prefecture": "神奈川県",
    "address": "神奈川県相模原市",
-   "lat": 35.459442,
-   "lng": 139.623516,
+   "lat": 35.57187,
+   "lng": 139.37644,
    "description": "相模原市區國道16號的林蔭道。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%9316%E5%8F%B7",
    "coord_precision": "approximate",
@@ -838,12 +838,12 @@
    "name": "東海道松並木",
    "prefecture": "神奈川県",
    "address": "神奈川県大磯町",
-   "lat": 35.30689,
-   "lng": 139.31131,
+   "lat": 35.3079,
+   "lng": 139.30776,
    "description": "大磯町保留江戶時代風貌的東海道松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大磯町保留江戶時代風貌的東海道松樹行道。"
@@ -865,12 +865,12 @@
    "name": "門田のハザ並木",
    "prefecture": "新潟県",
    "address": "新潟県中之口町",
-   "lat": 37.71736,
-   "lng": 138.968,
+   "lat": 37.71001,
+   "lng": 138.9697,
    "description": "曬稻用的「稻架木」行道，越後平原的象徵。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "曬稻用的「稻架木」行道，越後平原的象徵。"
@@ -892,12 +892,12 @@
    "name": "朝日町のメタセコイア",
    "prefecture": "新潟県",
    "address": "新潟県豊栄市",
-   "lat": 37.918613,
-   "lng": 139.22574,
+   "lat": 37.91884,
+   "lng": 139.22395,
    "description": "新潟市北區朝日町的水杉行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "新潟市北區朝日町的水杉行道。"
@@ -919,12 +919,12 @@
    "name": "市道牛島蜷川1号線",
    "prefecture": "富山県",
    "address": "富山県富山市",
-   "lat": 36.69592,
-   "lng": 137.21369,
+   "lat": 36.68527,
+   "lng": 137.21203,
    "description": "富山市市道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富山市市道的行道樹。"
@@ -972,12 +972,12 @@
    "name": "百間掘通り",
    "prefecture": "石川県",
    "address": "石川県金沢市",
-   "lat": 36.56106,
-   "lng": 136.6565,
+   "lat": 36.56284,
+   "lng": 136.66041,
    "description": "位於金澤城與兼六園之間的舊護城河道路。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "位於金澤城與兼六園之間的舊護城河道路。"
@@ -999,12 +999,12 @@
    "name": "広坂大通り",
    "prefecture": "石川県",
    "address": "石川県金沢市",
-   "lat": 36.560745,
-   "lng": 136.6578,
+   "lat": 36.56185,
+   "lng": 136.65719,
    "description": "金澤廣坂一帶的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "金澤廣坂一帶的林蔭大道。"
@@ -1053,12 +1053,12 @@
    "name": "平和通り",
    "prefecture": "山梨県",
    "address": "山梨県甲府市",
-   "lat": 35.66214,
-   "lng": 138.56822,
+   "lat": 35.65762,
+   "lng": 138.56667,
    "description": "貫穿甲府市中心的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "貫穿甲府市中心的林蔭大道。"
@@ -1134,12 +1134,12 @@
    "name": "旧軽井沢のカラマツ並木",
    "prefecture": "長野県",
    "address": "長野県軽井沢町",
-   "lat": 36.34842,
-   "lng": 138.59703,
+   "lat": 36.36338,
+   "lng": 138.63042,
    "description": "舊輕井澤別墅區的落葉松行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊輕井澤別墅區的落葉松行道。"
@@ -1161,12 +1161,12 @@
    "name": "本郷町通り",
    "prefecture": "岐阜県",
    "address": "岐阜県岐阜市",
-   "lat": 35.421587,
-   "lng": 136.751166,
+   "lat": 35.42136,
+   "lng": 136.74775,
    "description": "岐阜市約600公尺的欅木行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "岐阜市約600公尺的欅木行道。"
@@ -1215,7 +1215,7 @@
    "name": "東熊堂線のナンキンハゼ並木",
    "prefecture": "静岡県",
    "address": "静岡県沼津市",
-   "lat": 35.122894,
+   "lat": 35.12289,
    "lng": 138.86152,
    "description": "沼津市東熊堂線的烏桕行道。",
    "source_url": "https://j100s.com/gairoju.html",
@@ -1242,12 +1242,12 @@
    "name": "旧東海道松並木",
    "prefecture": "静岡県",
    "address": "静岡県舞阪町",
-   "lat": 34.68742,
-   "lng": 137.60794,
+   "lat": 34.68381,
+   "lng": 137.62266,
    "description": "舞坂宿入口處保留的東海道松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舞坂宿入口處保留的東海道松樹行道。"
@@ -1296,12 +1296,12 @@
    "name": "クスノキ通り",
    "prefecture": "愛知県",
    "address": "愛知県豊橋市",
-   "lat": 34.76917,
-   "lng": 137.39153,
+   "lat": 34.76572,
+   "lng": 137.39561,
    "description": "豐橋市的樟樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "豐橋市的樟樹行道。"
@@ -1323,12 +1323,12 @@
    "name": "中央通り",
    "prefecture": "三重県",
    "address": "三重県四日市市",
-   "lat": 34.971084,
-   "lng": 136.612216,
+   "lat": 34.96748,
+   "lng": 136.61433,
    "description": "四日市市中心大道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "四日市市中心大道的行道樹。"
@@ -1350,8 +1350,8 @@
    "name": "塩浜の工場街路樹",
    "prefecture": "三重県",
    "address": "三重県四日市市",
-   "lat": 34.929366,
-   "lng": 136.61742,
+   "lat": 34.93654,
+   "lng": 136.63486,
    "description": "四日市工業區塩濱的工廠行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
@@ -1377,12 +1377,12 @@
    "name": "三多気の山桜並木",
    "prefecture": "三重県",
    "address": "三重県美杉村",
-   "lat": 34.521944,
-   "lng": 136.224406,
+   "lat": 34.5213,
+   "lng": 136.21985,
    "description": "美杉山村中的山櫻行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "美杉山村中的山櫻行道。"
@@ -1404,12 +1404,12 @@
    "name": "官庁街のクスノキ並木",
    "prefecture": "滋賀県",
    "address": "滋賀県八日市市",
-   "lat": 35.110433,
-   "lng": 136.201874,
+   "lat": 35.11247,
+   "lng": 136.20851,
    "description": "舊八日市市官廳街的樟樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊八日市市官廳街的樟樹行道。"
@@ -1458,12 +1458,12 @@
    "name": "烏丸通",
    "prefecture": "京都府",
    "address": "京都府京都市",
-   "lat": 35.01161,
-   "lng": 135.76811,
+   "lat": 35.00738,
+   "lng": 135.7597,
    "description": "貫穿京都南北的主要街道之一。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "貫穿京都南北的主要街道之一。"
@@ -1512,12 +1512,12 @@
    "name": "御堂筋",
    "prefecture": "大阪府",
    "address": "大阪府大阪市",
-   "lat": 34.69375,
-   "lng": 135.50211,
+   "lat": 34.68401,
+   "lng": 135.50065,
    "description": "約970株銀杏的大阪主幹道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約970株銀杏的大阪主幹道。"
@@ -1539,12 +1539,12 @@
    "name": "中之島通",
    "prefecture": "大阪府",
    "address": "大阪府大阪市",
-   "lat": 34.692845,
-   "lng": 135.505432,
+   "lat": 34.69409,
+   "lng": 135.49676,
    "description": "沿大阪中之島北緣延伸的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沿大阪中之島北緣延伸的林蔭道。"
@@ -1566,12 +1566,12 @@
    "name": "フェニックス通り",
    "prefecture": "大阪府",
    "address": "大阪府堺市",
-   "lat": 34.57333,
-   "lng": 135.483,
+   "lat": 34.57676,
+   "lng": 135.47015,
    "description": "中央分隔帶種植125株加拿利海棗的大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "中央分隔帶種植125株加拿利海棗的大道。"
@@ -1593,12 +1593,12 @@
    "name": "ポートピア大通り",
    "prefecture": "兵庫県",
    "address": "兵庫県神戸市",
-   "lat": 34.69017,
-   "lng": 135.19544,
+   "lat": 34.66878,
+   "lng": 135.2104,
    "description": "1981年完成的神戶港灣人工島大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "1981年完成的神戶港灣人工島大道。"
@@ -1620,12 +1620,12 @@
    "name": "大手前通り",
    "prefecture": "兵庫県",
    "address": "兵庫県姫路市",
-   "lat": 34.81517,
-   "lng": 134.68539,
+   "lat": 34.83098,
+   "lng": 134.69132,
    "description": "姬路車站通往姬路城，樟樹與銀杏夾道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "姬路車站通往姬路城，樟樹與銀杏夾道。"
@@ -1647,12 +1647,12 @@
    "name": "橘通り",
    "prefecture": "兵庫県",
    "address": "兵庫県尼崎市",
-   "lat": 34.73383,
-   "lng": 135.40633,
+   "lat": 34.73268,
+   "lng": 135.40649,
    "description": "尼崎市與公園一體整備的欅木行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "尼崎市與公園一體整備的欅木行道。"
@@ -1728,12 +1728,12 @@
    "name": "けやき大通",
    "prefecture": "和歌山県",
    "address": "和歌山県和歌山市",
-   "lat": 34.23036,
-   "lng": 135.17075,
+   "lat": 34.22992,
+   "lng": 135.1788,
    "description": "和歌山市的欅木大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "和歌山市的欅木大道。"
@@ -1755,12 +1755,12 @@
    "name": "築地通り",
    "prefecture": "和歌山県",
    "address": "和歌山県和歌山市",
-   "lat": 34.23036,
-   "lng": 135.17075,
+   "lat": 34.23526,
+   "lng": 135.17694,
    "description": "和歌山市中心街道的行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "和歌山市中心街道的行道樹。"
@@ -1809,12 +1809,12 @@
    "name": "シュロ並木",
    "prefecture": "鳥取県",
    "address": "鳥取県羽合町",
-   "lat": 35.48992,
-   "lng": 133.86469,
+   "lat": 35.47739,
+   "lng": 133.87874,
    "description": "羽合溫泉附近、500多株唐棕櫚行道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "羽合溫泉附近、500多株唐棕櫚行道。"
@@ -1863,12 +1863,12 @@
    "name": "チェリーロード",
    "prefecture": "島根県",
    "address": "島根県島根町",
-   "lat": 35.56375,
-   "lng": 133.06267,
+   "lat": 35.57489,
+   "lng": 133.08229,
    "description": "島根半島海岸線的櫻花道路。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "島根半島海岸線的櫻花道路。"
@@ -1890,12 +1890,12 @@
    "name": "西川緑道",
    "prefecture": "岡山県",
    "address": "岡山県岡山市",
-   "lat": 34.65511,
-   "lng": 133.91958,
+   "lat": 34.66079,
+   "lng": 133.92289,
    "description": "岡山市中心，沿西川用水延伸的綠道公園。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "岡山市中心，沿西川用水延伸的綠道公園。"
@@ -1917,12 +1917,12 @@
    "name": "美観地区の柳並木",
    "prefecture": "岡山県",
    "address": "岡山県倉敷市",
-   "lat": 34.58508,
-   "lng": 133.77211,
+   "lat": 34.59584,
+   "lng": 133.77173,
    "description": "倉敷川畔白牆倉庫與垂柳的風景。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "倉敷川畔白牆倉庫與垂柳的風景。"
@@ -1944,12 +1944,12 @@
    "name": "平和大通り",
    "prefecture": "広島県",
    "address": "広島県広島市",
-   "lat": 34.3914,
-   "lng": 132.4519,
+   "lat": 34.38991,
+   "lng": 132.4554,
    "description": "貫穿廣島中心、寬100公尺的和平象徵大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "貫穿廣島中心、寬100公尺的和平象徵大道。"
@@ -1971,12 +1971,12 @@
    "name": "蔵本通り",
    "prefecture": "広島県",
    "address": "広島県呉市",
-   "lat": 34.24922,
-   "lng": 132.56572,
+   "lat": 34.24682,
+   "lng": 132.56381,
    "description": "吳市中心的林蔭街道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "吳市中心的林蔭街道。"
@@ -1998,12 +1998,12 @@
    "name": "パークロード",
    "prefecture": "山口県",
    "address": "山口県山口市",
-   "lat": 34.17803,
-   "lng": 131.47378,
+   "lat": 34.18147,
+   "lng": 131.47633,
    "description": "美術館、圖書館林立的山口市林蔭道，日本道百選。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "美術館、圖書館林立的山口市林蔭道，日本道百選。"
@@ -2025,12 +2025,12 @@
    "name": "常磐通り",
    "prefecture": "山口県",
    "address": "山口県宇部市",
-   "lat": 33.95158,
-   "lng": 131.24672,
+   "lat": 33.95093,
+   "lng": 131.24694,
    "description": "宇部市中心的林蔭大道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宇部市中心的林蔭大道。"
@@ -2052,12 +2052,12 @@
    "name": "ワシントンヤシ並木",
    "prefecture": "徳島県",
    "address": "徳島県徳島市",
-   "lat": 34.07028,
-   "lng": 134.55494,
+   "lat": 34.07314,
+   "lng": 134.55023,
    "description": "德島市的華盛頓棕櫚行道，充滿南國風情。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "德島市的華盛頓棕櫚行道，充滿南國風情。"
@@ -2079,12 +2079,12 @@
    "name": "うだつの町の柳並木",
    "prefecture": "徳島県",
    "address": "徳島県脇町",
-   "lat": 34.07061,
-   "lng": 134.14928,
+   "lat": 34.06791,
+   "lng": 134.1489,
    "description": "脇町卯建街道旁大谷川畔的柳樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "脇町卯建街道旁大谷川畔的柳樹行道。"
@@ -2160,12 +2160,12 @@
    "name": "ワシントンヤシ通り",
    "prefecture": "愛媛県",
    "address": "愛媛県宇和島市",
-   "lat": 33.22331,
-   "lng": 132.56056,
+   "lat": 33.22571,
+   "lng": 132.56802,
    "description": "宇和島市的華盛頓棕櫚行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宇和島市的華盛頓棕櫚行道。"
@@ -2187,12 +2187,12 @@
    "name": "ヤマモモ通り",
    "prefecture": "愛媛県",
    "address": "愛媛県内子町",
-   "lat": 33.53303,
-   "lng": 132.65828,
+   "lat": 33.54878,
+   "lng": 132.64632,
    "description": "內子車站前短短的楊梅行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "內子車站前短短的楊梅行道。"
@@ -2268,12 +2268,12 @@
    "name": "柳坂曽根のハゼ並木",
    "prefecture": "福岡県",
    "address": "福岡県久留米市",
-   "lat": 33.31925,
-   "lng": 130.50833,
+   "lat": 33.31252,
+   "lng": 130.59148,
    "description": "耳納連山麓的野漆樹行道，秋季火紅。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "耳納連山麓的野漆樹行道，秋季火紅。"
@@ -2295,12 +2295,12 @@
    "name": "中原－日明通り",
    "prefecture": "福岡県",
    "address": "福岡県北九州市",
-   "lat": 33.88342,
-   "lng": 130.87519,
+   "lat": 33.89193,
+   "lng": 130.85246,
    "description": "北九州市中原至日明的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "北九州市中原至日明的林蔭道。"
@@ -2322,8 +2322,8 @@
    "name": "東唐津久里線",
    "prefecture": "佐賀県",
    "address": "佐賀県唐津市",
-   "lat": 33.450884,
-   "lng": 129.98092,
+   "lat": 33.42757,
+   "lng": 129.99263,
    "description": "唐津市東唐津至久里的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
    "coord_precision": "approximate",
@@ -2376,12 +2376,12 @@
    "name": "セントポール通り",
    "prefecture": "長崎県",
    "address": "長崎県長崎市",
-   "lat": 32.74953,
-   "lng": 129.87964,
+   "lat": 32.77175,
+   "lng": 129.86398,
    "description": "長崎市的林蔭道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "長崎市的林蔭道。"
@@ -2403,12 +2403,12 @@
    "name": "姫の松原",
    "prefecture": "長崎県",
    "address": "長崎県小値賀町",
-   "lat": 33.191,
-   "lng": 129.05886,
+   "lat": 33.20147,
+   "lng": 129.05901,
    "description": "五島列島北方、小值賀島上的松樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "五島列島北方、小值賀島上的松樹行道。"
@@ -2430,12 +2430,12 @@
    "name": "第二空港線",
    "prefecture": "熊本県",
    "address": "熊本県熊本市、益城町",
-   "lat": 32.803,
-   "lng": 130.70786,
+   "lat": 32.80459,
+   "lng": 130.80656,
    "description": "連接熊本市區與機場的林蔭道路。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連接熊本市區與機場的林蔭道路。"
@@ -2457,12 +2457,12 @@
    "name": "大津街道",
    "prefecture": "熊本県",
    "address": "熊本県熊本市、菊陽町",
-   "lat": 32.803,
-   "lng": 130.70786,
+   "lat": 32.86723,
+   "lng": 130.8061,
    "description": "熊本與菊陽之間保留的舊街道行道樹。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "熊本與菊陽之間保留的舊街道行道樹。"
@@ -2538,12 +2538,12 @@
    "name": "県庁楠並木通り",
    "prefecture": "宮崎県",
    "address": "宮崎県宮崎市",
-   "lat": 31.90772,
-   "lng": 131.42019,
+   "lat": 31.91063,
+   "lng": 131.42316,
    "description": "宮崎縣廳前的樟樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "宮崎縣廳前的樟樹行道。"
@@ -2592,12 +2592,12 @@
    "name": "歴史と文化の道",
    "prefecture": "鹿児島県",
    "address": "鹿児島県鹿児島市",
-   "lat": 31.59681,
-   "lng": 130.55714,
+   "lat": 31.59677,
+   "lng": 130.55503,
    "description": "鶴丸城遺址前，瓦斯燈照明的歷史街道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鶴丸城遺址前，瓦斯燈照明的歷史街道。"
@@ -2619,12 +2619,12 @@
    "name": "ナポリ通り",
    "prefecture": "鹿児島県",
    "address": "鹿児島県鹿児島市",
-   "lat": 31.59681,
-   "lng": 130.55714,
+   "lat": 31.58346,
+   "lng": 130.54943,
    "description": "自鹿兒島中央車站延伸，以姊妹市拿坡里命名。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自鹿兒島中央車站延伸，以姊妹市拿坡里命名。"
@@ -2646,8 +2646,8 @@
    "name": "那覇空港通り",
    "prefecture": "沖縄県",
    "address": "沖縄県那覇市",
-   "lat": 26.195833,
-   "lng": 127.645833,
+   "lat": 26.20975,
+   "lng": 127.66116,
    "description": "那霸機場前的南國風情行道樹。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%A6%87%E7%A9%BA%E6%B8%AF",
    "coord_precision": "exact",
@@ -2700,12 +2700,12 @@
    "name": "ヤシ並木",
    "prefecture": "沖縄県",
    "address": "沖縄県北谷町、嘉手納町",
-   "lat": 26.32003,
-   "lng": 127.76386,
+   "lat": 26.34448,
+   "lng": 127.74842,
    "description": "嘉手納基地旁國道58號的椰樹行道。",
    "source_url": "https://j100s.com/gairoju.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "嘉手納基地旁國道58號的椰樹行道。"

@@ -55,11 +55,11 @@
    "name": "廻堰大溜池",
    "prefecture": "青森県",
    "address": "青森県鶴田町",
-   "lat": 40.746111,
-   "lng": 140.396111,
+   "lat": 40.7484,
+   "lng": 140.38544,
    "description": "可遠眺岩木山、又名「津輕富士見湖」，湖上有鶴之舞橋。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%BB%BD%E5%AF%8C%E5%A3%AB%E8%A6%8B%E6%B9%96",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1648,12 +1648,12 @@
    "name": "いなみ野ため池ミュージアム",
    "prefecture": "兵庫県",
    "address": "兵庫県明石市、加古川市、高砂市、稲美町、播磨町",
-   "lat": 34.64314,
-   "lng": 134.99722,
+   "lat": 34.76442,
+   "lng": 134.92176,
    "description": "將東播磨眾多蓄水池視為一座博物館的地區構想。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "將東播磨眾多蓄水池視為一座博物館的地區構想。"
@@ -1675,12 +1675,12 @@
    "name": "西光寺野台地のため池群",
    "prefecture": "兵庫県",
    "address": "兵庫県姫路市、福崎町",
-   "lat": 34.81517,
-   "lng": 134.68539,
+   "lat": 34.9363,
+   "lng": 134.76973,
    "description": "市川與平田川之間、馬背形台地上的蓄水池群。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "市川與平田川之間、馬背形台地上的蓄水池群。"
@@ -2350,12 +2350,12 @@
    "name": "堀江山ため池",
    "prefecture": "愛媛県",
    "address": "愛媛県松山市",
-   "lat": 33.844422,
-   "lng": 132.76909,
+   "lat": 33.89931,
+   "lng": 132.75158,
    "description": "堀江新池在內的松山市堀江地區蓄水池，解除了當地缺水之苦。",
    "source_url": "https://j100s.com/tameike.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "堀江新池在內的松山市堀江地區蓄水池，解除了當地缺水之苦。"
@@ -2674,12 +2674,12 @@
    "name": "北大東村ため池群",
    "prefecture": "沖縄県",
    "address": "沖縄県北大東村",
-   "lat": 25.94581,
-   "lng": 131.29903,
+   "lat": 25.94451,
+   "lng": 131.30757,
    "description": "散布於沖繩最東端北大東島的蓄水池群。",
    "source_url": "https://j100s.com/tameike.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "散布於沖繩最東端北大東島的蓄水池群。"

@@ -28,12 +28,12 @@
    "name": "土橋自然観察教育林",
    "prefecture": "北海道",
    "address": "北海道厚沢部町",
-   "lat": 41.92086,
-   "lng": 140.22547,
+   "lat": 41.91463,
+   "lng": 140.21899,
    "description": "厚澤部町的自然林，羅漢柏與闊葉樹混生，可沿步道觀察。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "厚澤部町的自然林，羅漢柏與闊葉樹混生，可沿步道觀察。"
@@ -55,12 +55,12 @@
    "name": "裾合平",
    "prefecture": "北海道",
    "address": "北海道東川町",
-   "lat": 43.6989,
-   "lng": 142.51,
+   "lat": 43.68304,
+   "lng": 142.85099,
    "description": "大雪山旭岳山麓的高山平原，夏季稚兒車花海聞名。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "大雪山旭岳山麓的高山平原，夏季稚兒車花海聞名。"
@@ -82,12 +82,12 @@
    "name": "ポロトの森",
    "prefecture": "北海道",
    "address": "北海道白老町",
-   "lat": 42.55122,
-   "lng": 141.35589,
+   "lat": 42.56462,
+   "lng": 141.36302,
    "description": "環繞白老波羅多湖的森林，湖畔流傳愛努文化。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "環繞白老波羅多湖的森林，湖畔流傳愛努文化。"
@@ -163,12 +163,12 @@
    "name": "遠野エリア",
    "prefecture": "岩手県",
    "address": "岩手県遠野市",
-   "lat": 39.33203,
-   "lng": 141.53289,
+   "lat": 39.35417,
+   "lng": 141.57054,
    "description": "《遠野物語》的故鄉，走訪河童與曲屋的傳說。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "《遠野物語》的故鄉，走訪河童與曲屋的傳說。"
@@ -190,11 +190,11 @@
    "name": "安比高原ブナの二次林",
    "prefecture": "岩手県",
    "address": "岩手県安代町",
-   "lat": 39.994444,
-   "lng": 140.964167,
+   "lat": 39.99598,
+   "lng": 140.93945,
    "description": "安比高原採伐後再生的山毛櫸林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -217,12 +217,12 @@
    "name": "北山崎自然遊歩道",
    "prefecture": "岩手県",
    "address": "岩手県田野畑、普代",
-   "lat": 39.975163,
-   "lng": 141.941055,
+   "lat": 39.97923,
+   "lng": 141.95551,
    "description": "高約200公尺海蝕斷崖上的步道，隧道與階梯相連。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高約200公尺海蝕斷崖上的步道，隧道與階梯相連。"
@@ -244,11 +244,11 @@
    "name": "白石川堤",
    "prefecture": "宮城県",
    "address": "宮城県大河原町",
-   "lat": 38.0675,
-   "lng": 140.813056,
+   "lat": 38.04899,
+   "lng": 140.73873,
    "description": "約一千二百株櫻花沿堤綿延，遠望藏王殘雪。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -271,11 +271,11 @@
    "name": "奥松島嵯峨渓",
    "prefecture": "宮城県",
    "address": "宮城県鳴瀬町",
-   "lat": 38.335306,
-   "lng": 141.153889,
+   "lat": 38.325082,
+   "lng": 141.177535,
    "description": "宮戶島前端，海蝕奇岩並列，為日本三大溪之一。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%88%B8%E5%B3%B6",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -352,11 +352,11 @@
    "name": "蔵王高原坊平",
    "prefecture": "山形県",
    "address": "山形県上山市",
-   "lat": 38.141,
-   "lng": 140.443,
+   "lat": 38.12338,
+   "lng": 140.3956,
    "description": "藏王山腰的高原，山形側的健行與高地訓練地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E9%80%A3%E5%B3%B0",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -406,12 +406,12 @@
    "name": "最上川舟唄のふる里",
    "prefecture": "山形県",
    "address": "山形県大江町",
-   "lat": 38.38075,
-   "lng": 140.20681,
+   "lat": 38.38155,
+   "lng": 140.21307,
    "description": "最上川船歌誕生的河港小鎮，沿河流轉彎處散步。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "最上川船歌誕生的河港小鎮，沿河流轉彎處散步。"
@@ -433,12 +433,12 @@
    "name": "四時川渓谷里山",
    "prefecture": "福島県",
    "address": "福島県いわき市",
-   "lat": 37.0505,
-   "lng": 140.88772,
+   "lat": 36.9402,
+   "lng": 140.66081,
    "description": "磐城市南部的溪谷與里山，秋季紅葉映水。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "磐城市南部的溪谷與里山，秋季紅葉映水。"
@@ -460,12 +460,12 @@
    "name": "下野街道",
    "prefecture": "福島県",
    "address": "福島県下郷、会津本郷町",
-   "lat": 37.45311,
-   "lng": 139.88381,
+   "lat": 37.33363,
+   "lng": 139.86066,
    "description": "會津通往日光的舊街道，茅草屋頂的大內宿仍保存。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "會津通往日光的舊街道，茅草屋頂的大內宿仍保存。"
@@ -487,11 +487,11 @@
    "name": "只見川周辺",
    "prefecture": "福島県",
    "address": "福島県柳津町",
-   "lat": 37.6336,
-   "lng": 139.7548,
+   "lat": 37.53354,
+   "lng": 139.72485,
    "description": "柳津圓藏寺俯瞰的只見川，紅牛「赤べこ」傳說之地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%AA%E8%A6%8B%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -541,12 +541,12 @@
    "name": "歴史の里",
    "prefecture": "茨城県",
    "address": "茨城県常陸太田市",
-   "lat": 36.53828,
-   "lng": 140.53092,
+   "lat": 36.54125,
+   "lng": 140.50631,
    "description": "與水戶光圀相關的歷史小鎮，西山莊為其隱居之所。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "與水戶光圀相關的歷史小鎮，西山莊為其隱居之所。"
@@ -568,12 +568,12 @@
    "name": "自然公園と三名所",
    "prefecture": "栃木県",
    "address": "栃木県足利市",
-   "lat": 36.34017,
-   "lng": 139.44972,
+   "lat": 36.336,
+   "lng": 139.45334,
    "description": "足利學校、鑁阿寺與織姬神社相連的山城漫步。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "足利學校、鑁阿寺與織姬神社相連的山城漫步。"
@@ -595,12 +595,12 @@
    "name": "もうひとつの日光",
    "prefecture": "栃木県",
    "address": "栃木県日光市",
-   "lat": 36.71983,
-   "lng": 139.69817,
+   "lat": 36.76537,
+   "lng": 139.59203,
    "description": "離開東照宮的人潮，走訪日光寧靜的寺社與溪流。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "離開東照宮的人潮，走訪日光寧靜的寺社與溪流。"
@@ -622,12 +622,12 @@
    "name": "塩原渓谷歩道",
    "prefecture": "栃木県",
    "address": "栃木県塩原町",
-   "lat": 36.958063,
-   "lng": 139.825145,
+   "lat": 36.96614,
+   "lng": 139.83703,
    "description": "沿箒川溪谷，連結鹽原溫泉吊橋與瀑布的步道。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沿箒川溪谷，連結鹽原溫泉吊橋與瀑布的步道。"
@@ -676,12 +676,12 @@
    "name": "蔵造りの町並み",
    "prefecture": "埼玉県",
    "address": "埼玉県川越市",
-   "lat": 35.92514,
-   "lng": 139.48578,
+   "lat": 35.92363,
+   "lng": 139.48273,
    "description": "黑漆喰藏造商家與1918年銀行洋館並立。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "黑漆喰藏造商家與1918年銀行洋館並立。"
@@ -730,12 +730,12 @@
    "name": "北総の小江戸",
    "prefecture": "千葉県",
    "address": "千葉県佐原市",
-   "lat": 35.89772,
-   "lng": 140.49925,
+   "lat": 35.88817,
+   "lng": 140.49784,
    "description": "小野川兩岸商家相連的水鄉，伊能忠敬舊宅亦在此。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "小野川兩岸商家相連的水鄉，伊能忠敬舊宅亦在此。"
@@ -757,12 +757,12 @@
    "name": "千倉の花畑",
    "prefecture": "千葉県",
    "address": "千葉県千倉町",
-   "lat": 34.95,
-   "lng": 139.95,
+   "lat": 34.91886,
+   "lng": 139.93618,
    "description": "自冬季起便開滿金盞花與紫羅蘭的房總海邊花田。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自冬季起便開滿金盞花與紫羅蘭的房總海邊花田。"
@@ -784,12 +784,12 @@
    "name": "江戸文化の町",
    "prefecture": "東京都",
    "address": "東京都墨田、江東区",
-   "lat": 35.67281,
-   "lng": 139.81728,
+   "lat": 35.68613,
+   "lng": 139.79409,
    "description": "隅田川東岸，走訪葛飾北齋與相撲、深川下町文化。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "隅田川東岸，走訪葛飾北齋與相撲、深川下町文化。"
@@ -811,12 +811,12 @@
    "name": "開港の道",
    "prefecture": "神奈川県",
    "address": "神奈川県横浜市",
-   "lat": 35.45033,
-   "lng": 139.63422,
+   "lat": 35.44759,
+   "lng": 139.64647,
    "description": "自櫻木町經紅磚倉庫至山下公園的臨港步道。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自櫻木町經紅磚倉庫至山下公園的臨港步道。"
@@ -838,12 +838,12 @@
    "name": "西さがみ連邦共和国",
    "prefecture": "神奈川県",
    "address": "神奈川県小田原市、箱根、真鶴、湯河原町",
-   "lat": 35.26461,
-   "lng": 139.15222,
+   "lat": 35.22896,
+   "lng": 139.09475,
    "description": "小田原、箱根、真鶴、湯河原四市町組成的趣味「共和國」。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "小田原、箱根、真鶴、湯河原四市町組成的趣味「共和國」。"
@@ -946,12 +946,12 @@
    "name": "松田江の長浜",
    "prefecture": "富山県",
    "address": "富山県氷見市",
-   "lat": 36.85592,
-   "lng": 136.973,
+   "lat": 36.8401,
+   "lng": 137.00207,
    "description": "富山灣畔的長沙灘，隔海可望立山連峰。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "富山灣畔的長沙灘，隔海可望立山連峰。"
@@ -973,11 +973,11 @@
    "name": "黒部市生地",
    "prefecture": "富山県",
    "address": "富山県黒部市",
-   "lat": 36.905858,
-   "lng": 137.426417,
+   "lat": 36.89167,
+   "lng": 137.41528,
    "description": "湧泉「清水」與漁港相伴的黑部海邊小鎮。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E5%9C%B0%E9%A7%85",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1000,12 +1000,12 @@
    "name": "石動の寺と石仏",
    "prefecture": "富山県",
    "address": "富山県小矢部市",
-   "lat": 36.67553,
-   "lng": 136.86869,
+   "lat": 36.67693,
+   "lng": 136.86542,
    "description": "小矢部市的寺院與古老石佛群。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "小矢部市的寺院與古老石佛群。"
@@ -1027,12 +1027,12 @@
    "name": "ひがし茶屋街と心の道",
    "prefecture": "石川県",
    "address": "石川県金沢市",
-   "lat": 36.56106,
-   "lng": 136.6565,
+   "lat": 36.57233,
+   "lng": 136.66583,
    "description": "金澤最大茶屋街的格子窗町屋，連接卯辰山麓寺院群。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "金澤最大茶屋街的格子窗町屋，連接卯辰山麓寺院群。"
@@ -1054,12 +1054,12 @@
    "name": "山の寺瞑想の道",
    "prefecture": "石川県",
    "address": "石川県七尾市",
-   "lat": 37.04314,
-   "lng": 136.96744,
+   "lat": 37.04885,
+   "lng": 136.9538,
    "description": "前田利家將寺院集中於此的山麓寺町。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "前田利家將寺院集中於此的山麓寺町。"
@@ -1108,11 +1108,11 @@
    "name": "富士山北口散策",
    "prefecture": "山梨県",
    "address": "山梨県富士吉田市",
-   "lat": 35.360556,
-   "lng": 138.7275,
+   "lat": 35.47128,
+   "lng": 138.79295,
    "description": "自北口本宮浅間神社出發，走訪富士信仰的街道與森林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1135,12 +1135,12 @@
    "name": "オオムラサキ自然観察歩道",
    "prefecture": "山梨県",
    "address": "山梨県長坂町",
-   "lat": 35.82625,
-   "lng": 138.36642,
+   "lat": 35.79511,
+   "lng": 138.38948,
    "description": "日本國蝶大紫蛺蝶棲息地長坂的里山步道。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本國蝶大紫蛺蝶棲息地長坂的里山步道。"
@@ -1162,12 +1162,12 @@
    "name": "信玄棒道コース",
    "prefecture": "山梨県",
    "address": "山梨県小淵沢町",
-   "lat": 35.86244,
-   "lng": 138.31894,
+   "lat": 35.888,
+   "lng": 138.3381,
    "description": "相傳武田信玄為行軍開闢的八岳山麓直道。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "相傳武田信玄為行軍開闢的八岳山麓直道。"
@@ -1216,12 +1216,12 @@
    "name": "日本の原風景の旅",
    "prefecture": "長野県",
    "address": "長野県飯山市",
-   "lat": 36.85164,
-   "lng": 138.36553,
+   "lat": 36.88303,
+   "lng": 138.40743,
    "description": "唱歌《朧月夜》與《故鄉》情景猶存的千曲川與油菜花之里。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "唱歌《朧月夜》與《故鄉》情景猶存的千曲川與油菜花之里。"
@@ -1270,12 +1270,12 @@
    "name": "中山道",
    "prefecture": "長野県",
    "address": "長野県南木曽町",
-   "lat": 35.60367,
-   "lng": 137.60883,
+   "lat": 35.56409,
+   "lng": 137.59109,
    "description": "妻籠宿至馬籠峠的舊中山道，石板路穿過宿場與山林。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "妻籠宿至馬籠峠的舊中山道，石板路穿過宿場與山林。"
@@ -1297,12 +1297,12 @@
    "name": "白馬小径",
    "prefecture": "長野県",
    "address": "長野県白馬村",
-   "lat": 36.69806,
-   "lng": 137.86192,
+   "lat": 36.69547,
+   "lng": 137.87199,
    "description": "仰望北阿爾卑斯的白馬村田園與溪流小徑。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "仰望北阿爾卑斯的白馬村田園與溪流小徑。"
@@ -1324,12 +1324,12 @@
    "name": "町並みと城址",
    "prefecture": "岐阜県",
    "address": "岐阜県岩村町",
-   "lat": 35.374187,
-   "lng": 137.439559,
+   "lat": 35.36623,
+   "lng": 137.44032,
    "description": "日本三大山城之一岩村城遺跡與山下商家街道。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本三大山城之一岩村城遺跡與山下商家街道。"
@@ -1378,12 +1378,12 @@
    "name": "箱根旧街道",
    "prefecture": "静岡県",
    "address": "静岡県三島市",
-   "lat": 35.1185,
-   "lng": 138.91856,
+   "lat": 35.14685,
+   "lng": 138.97836,
    "description": "舊東海道箱根西坡，石板路與松樹仍在。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊東海道箱根西坡，石板路與松樹仍在。"
@@ -1405,12 +1405,12 @@
    "name": "踊子歩道",
    "prefecture": "静岡県",
    "address": "静岡県河津町、天城湯ヶ島町",
-   "lat": 34.757,
-   "lng": 138.98761,
+   "lat": 34.83241,
+   "lng": 138.93268,
    "description": "川端康成《伊豆的舞孃》之路，越舊天城隧道至河津七瀑。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "川端康成《伊豆的舞孃》之路，越舊天城隧道至河津七瀑。"
@@ -1459,12 +1459,12 @@
    "name": "美濃路",
    "prefecture": "愛知県",
    "address": "愛知県名古屋、清洲、西枇杷島、新川",
-   "lat": 35.209955,
-   "lng": 136.84037,
+   "lat": 35.19648,
+   "lng": 136.84798,
    "description": "連結東海道與中山道的舊街道，經清洲與枇杷島。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連結東海道與中山道的舊街道，經清洲與枇杷島。"
@@ -1540,12 +1540,12 @@
    "name": "まちなみ",
    "prefecture": "滋賀県",
    "address": "滋賀県近江八幡市",
-   "lat": 35.1283,
-   "lng": 136.0981,
+   "lat": 35.13735,
+   "lng": 136.08989,
    "description": "八幡堀與近江商人宅邸並存的城下町。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八幡堀與近江商人宅邸並存的城下町。"
@@ -1567,12 +1567,12 @@
    "name": "醒井湧くわく街道",
    "prefecture": "滋賀県",
    "address": "滋賀県米原町",
-   "lat": 35.33098,
-   "lng": 136.348298,
+   "lat": 35.32947,
+   "lng": 136.35184,
    "description": "醒井宿的湧泉，相傳日本武尊於此恢復元氣，水中有梅花藻。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "醒井宿的湧泉，相傳日本武尊於此恢復元氣，水中有梅花藻。"
@@ -1594,12 +1594,12 @@
    "name": "湖の辺の道",
    "prefecture": "滋賀県",
    "address": "滋賀県余呉町",
-   "lat": 35.5,
-   "lng": 136.2,
+   "lat": 35.52222,
+   "lng": 136.19389,
    "description": "環繞余吳湖的步道，亦為羽衣傳說之地。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "環繞余吳湖的步道，亦為羽衣傳說之地。"
@@ -1621,12 +1621,12 @@
    "name": "伏見地区",
    "prefecture": "京都府",
    "address": "京都府京都市",
-   "lat": 35.01161,
-   "lng": 135.76811,
+   "lat": 34.92847,
+   "lng": 135.76152,
    "description": "名水釀酒之鄉，酒藏、十石舟與寺田屋相鄰。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "名水釀酒之鄉，酒藏、十石舟與寺田屋相鄰。"
@@ -1648,12 +1648,12 @@
    "name": "倉庫群と舞鶴湾",
    "prefecture": "京都府",
    "address": "京都府舞鶴市",
-   "lat": 35.47475,
-   "lng": 135.38597,
+   "lat": 35.47556,
+   "lng": 135.38285,
    "description": "舊海軍紅磚倉庫群與曲折的舞鶴灣。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "舊海軍紅磚倉庫群與曲折的舞鶴灣。"
@@ -1675,12 +1675,12 @@
    "name": "竹林かぐや姫の里",
    "prefecture": "京都府",
    "address": "京都府向日市",
-   "lat": 34.94872,
-   "lng": 135.69828,
+   "lat": 34.95864,
+   "lng": 135.68924,
    "description": "向日市竹林間的「竹之徑」，古墳與竹垣相伴。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "向日市竹林間的「竹之徑」，古墳與竹垣相伴。"
@@ -1783,12 +1783,12 @@
    "name": "旧居留地と花の回廊",
    "prefecture": "兵庫県",
    "address": "兵庫県神戸市",
-   "lat": 34.69017,
-   "lng": 135.19544,
+   "lat": 34.68899,
+   "lng": 135.19166,
    "description": "神戶舊外國人居留地的近代建築與花道。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "神戶舊外國人居留地的近代建築與花道。"
@@ -1837,12 +1837,12 @@
    "name": "今井寺内町",
    "prefecture": "奈良県",
    "address": "奈良県橿原市",
-   "lat": 34.5094,
-   "lng": 135.7925,
+   "lat": 34.50711,
+   "lng": 135.78638,
    "description": "淨土真宗的環濠寺內町，保存大量江戶時期民家。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "淨土真宗的環濠寺內町，保存大量江戶時期民家。"
@@ -1864,12 +1864,12 @@
    "name": "大和の古道紀行",
    "prefecture": "奈良県",
    "address": "奈良県桜井市",
-   "lat": 34.51872,
-   "lng": 135.84322,
+   "lat": 34.52875,
+   "lng": 135.85176,
    "description": "大神神社至長谷寺一帶，山邊之道的起點。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大神神社至長谷寺一帶，山邊之道的起點。"
@@ -1891,12 +1891,12 @@
    "name": "曽爾高原",
    "prefecture": "奈良県",
    "address": "奈良県曽爾村",
-   "lat": 34.51069,
-   "lng": 136.12469,
+   "lat": 34.52022,
+   "lng": 136.16206,
    "description": "秋季芒草於夕陽中閃耀金光的高原。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "秋季芒草於夕陽中閃耀金光的高原。"
@@ -1918,12 +1918,12 @@
    "name": "明日香村一帯",
    "prefecture": "奈良県",
    "address": "奈良県明日香村",
-   "lat": 34.471306,
-   "lng": 135.820722,
+   "lat": 34.46651,
+   "lng": 135.82574,
    "description": "石舞臺古墳與高松塚散布田園的飛鳥古都。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "石舞臺古墳與高松塚散布田園的飛鳥古都。"
@@ -1945,12 +1945,12 @@
    "name": "熊野古道",
    "prefecture": "奈良県",
    "address": "奈良県吉野郡野迫川村、十津川村",
-   "lat": 34.16617,
-   "lng": 135.633,
+   "lat": 34.07943,
+   "lng": 135.6562,
    "description": "高野山通往熊野本宮的小邊路，橫越紀伊山地。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高野山通往熊野本宮的小邊路，橫越紀伊山地。"
@@ -2026,12 +2026,12 @@
    "name": "大山山麓淀江",
    "prefecture": "鳥取県",
    "address": "鳥取県淀江町",
-   "lat": 35.45308,
-   "lng": 133.41939,
+   "lat": 35.46369,
+   "lng": 133.4529,
    "description": "大山北麓湧泉與彌生遺跡妻木晚田之里。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "大山北麓湧泉與彌生遺跡妻木晚田之里。"
@@ -2080,12 +2080,12 @@
    "name": "散歩道",
    "prefecture": "島根県",
    "address": "島根県津和野町",
-   "lat": 34.541908,
-   "lng": 131.835397,
+   "lat": 34.46768,
+   "lng": 131.77403,
    "description": "掘割錦鯉與白牆武家宅邸相伴的山陰小京都。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "掘割錦鯉與白牆武家宅邸相伴的山陰小京都。"
@@ -2134,12 +2134,12 @@
    "name": "風の道",
    "prefecture": "岡山県",
    "address": "岡山県倉敷市",
-   "lat": 34.58508,
-   "lng": 133.77211,
+   "lat": 34.44719,
+   "lng": 133.80701,
    "description": "沿舊下津井電鐵廢線鋪設的步道，望瀨戶內海。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沿舊下津井電鐵廢線鋪設的步道，望瀨戶內海。"
@@ -2161,12 +2161,12 @@
    "name": "町並み保存地区",
    "prefecture": "岡山県",
    "address": "岡山県勝山町",
-   "lat": 35.08761,
-   "lng": 133.69133,
+   "lat": 35.08404,
+   "lng": 133.69068,
    "description": "家家懸掛暖簾的出雲街道舊街，旁有舊河港遺跡。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "家家懸掛暖簾的出雲街道舊街，旁有舊河港遺跡。"
@@ -2215,12 +2215,12 @@
    "name": "萩往還",
    "prefecture": "山口県",
    "address": "山口県萩市、旭村",
-   "lat": 34.40811,
-   "lng": 131.39917,
+   "lat": 34.34158,
+   "lng": 131.4157,
    "description": "連結日本海側萩與瀨戶內海側三田尻的藩主參勤之路。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連結日本海側萩與瀨戶內海側三田尻的藩主參勤之路。"
@@ -2350,12 +2350,12 @@
    "name": "肱南の町並み",
    "prefecture": "愛媛県",
    "address": "愛媛県大洲市",
-   "lat": 33.50628,
-   "lng": 132.54453,
+   "lat": 33.50675,
+   "lng": 132.54774,
    "description": "臥龍山莊與明治家並相連的肱川南岸城下町。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "臥龍山莊與明治家並相連的肱川南岸城下町。"
@@ -2404,12 +2404,12 @@
    "name": "門司港レトロ",
    "prefecture": "福岡県",
    "address": "福岡県北九州市",
-   "lat": 33.88342,
-   "lng": 130.87519,
+   "lat": 33.94729,
+   "lng": 130.96464,
    "description": "明治、大正洋館與開閉橋相伴的國際貿易港舊街。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "明治、大正洋館與開閉橋相伴的國際貿易港舊街。"
@@ -2431,12 +2431,12 @@
    "name": "弥生の里から水の郷",
    "prefecture": "佐賀県",
    "address": "佐賀県神埼町",
-   "lat": 33.31072,
-   "lng": 130.37306,
+   "lat": 33.30052,
+   "lng": 130.35912,
    "description": "自吉野里遺跡走至水渠縱橫的神埼水鄉。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "自吉野里遺跡走至水渠縱橫的神埼水鄉。"
@@ -2458,12 +2458,12 @@
    "name": "蕨野地区の棚田",
    "prefecture": "佐賀県",
    "address": "佐賀県相知町",
-   "lat": 33.35092,
-   "lng": 130.01256,
+   "lat": 33.29172,
+   "lng": 130.04159,
    "description": "1,050枚呈扇形展開，石牆最高達8.5公尺。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "1,050枚呈扇形展開，石牆最高達8.5公尺。"
@@ -2485,12 +2485,12 @@
    "name": "国民公園都市",
    "prefecture": "長崎県",
    "address": "長崎県島原市",
-   "lat": 32.78814,
-   "lng": 130.37025,
+   "lat": 32.78928,
+   "lng": 130.36719,
    "description": "雲仙岳與火山災害遺跡、湧泉城下町相伴的島原。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "雲仙岳與火山災害遺跡、湧泉城下町相伴的島原。"
@@ -2512,12 +2512,12 @@
    "name": "尾平自然散策路",
    "prefecture": "大分県",
    "address": "大分県緒方町",
-   "lat": 32.97028,
-   "lng": 131.47369,
+   "lat": 32.8254,
+   "lng": 131.3918,
    "description": "祖母山麓的溪谷，舊尾平礦山附近的步道。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "祖母山麓的溪谷，舊尾平礦山附近的步道。"
@@ -2539,12 +2539,12 @@
    "name": "三之宮峡",
    "prefecture": "宮崎県",
    "address": "宮崎県小林市",
-   "lat": 31.99672,
-   "lng": 130.97258,
+   "lat": 32.02631,
+   "lng": 130.99842,
    "description": "小林市的溪谷，舊軌道隧道與奇岩深潭相連。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "小林市的溪谷，舊軌道隧道與奇岩深潭相連。"
@@ -2566,12 +2566,12 @@
    "name": "歴史的町並みと海岸",
    "prefecture": "宮崎県",
    "address": "宮崎県日向市",
-   "lat": 32.42289,
-   "lng": 131.62392,
+   "lat": 32.33735,
+   "lng": 131.6111,
    "description": "廻船商家並列的美美津街道，與日向岬海岸。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "廻船商家並列的美美津街道，與日向岬海岸。"
@@ -2593,12 +2593,12 @@
    "name": "野仏の里と神話",
    "prefecture": "宮崎県",
    "address": "宮崎県高千穂町",
-   "lat": 32.71167,
-   "lng": 131.30775,
+   "lat": 32.70646,
+   "lng": 131.30219,
    "description": "天孫降臨神話之鄉，沿途野佛與神社相伴。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "天孫降臨神話之鄉，沿途野佛與神社相伴。"
@@ -2620,12 +2620,12 @@
    "name": "渓谷トロッコ道",
    "prefecture": "宮崎県",
    "address": "宮崎県日之影町",
-   "lat": 32.65953,
-   "lng": 131.38092,
+   "lat": 32.68234,
+   "lng": 131.40458,
    "description": "舊森林軌道遺跡改成的步道，被譽為森林療癒之路。",
    "source_url": "https://j100s.com/yuuho.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "舊森林軌道遺跡改成的步道，被譽為森林療癒之路。"
@@ -2647,12 +2647,12 @@
    "name": "鞍岳遊歩",
    "prefecture": "熊本県",
    "address": "熊本県旭志村",
-   "lat": 32.94603,
-   "lng": 130.85542,
+   "lat": 32.9514,
+   "lng": 130.9333,
    "description": "阿蘇外輪山西側的鞍岳，登山路上草原與展望開闊。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "阿蘇外輪山西側的鞍岳，登山路上草原與展望開闊。"
@@ -2674,12 +2674,12 @@
    "name": "溶岩渚遊歩道",
    "prefecture": "鹿児島県",
    "address": "鹿児島県桜島町",
-   "lat": 31.61956,
-   "lng": 130.63442,
+   "lat": 31.5838,
+   "lng": 130.59411,
    "description": "沿櫻島大正噴發熔岩海岸鋪設的步道，松樹再生其間。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沿櫻島大正噴發熔岩海岸鋪設的步道，松樹再生其間。"
@@ -2701,12 +2701,12 @@
    "name": "大川原峡悠久の森",
    "prefecture": "鹿児島県",
    "address": "鹿児島県財部町",
-   "lat": 31.72611,
-   "lng": 130.99336,
+   "lat": 31.77726,
+   "lng": 130.93153,
    "description": "瀑布與溪流相伴的財部町森林。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "瀑布與溪流相伴的財部町森林。"
@@ -2755,12 +2755,12 @@
    "name": "グスクロード",
    "prefecture": "沖縄県",
    "address": "沖縄県玉城村",
-   "lat": 26.14442,
-   "lng": 127.76692,
+   "lat": 26.14486,
+   "lng": 127.77513,
    "description": "連結玉城、糸數等古城遺跡的沖繩南部道路。",
    "source_url": "https://j100s.com/yuuho.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "連結玉城、糸數等古城遺跡的沖繩南部道路。"

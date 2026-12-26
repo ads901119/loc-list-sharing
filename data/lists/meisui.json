@@ -55,12 +55,12 @@
    "name": "甘露泉水",
    "prefecture": "北海道",
    "address": "北海道利尻郡東利尻町",
-   "lat": 45.24756,
-   "lng": 141.21458,
+   "lat": 45.21981,
+   "lng": 141.21767,
    "description": "利尻山三合目的湧泉，經天然過濾的冷水為登山者解渴。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "利尻山三合目的湧泉，經天然過濾的冷水為登山者解渴。"
@@ -244,11 +244,11 @@
    "name": "広瀬川",
    "prefecture": "宮城県",
    "address": "宮城県仙台市",
-   "lat": 38.2083,
-   "lng": 140.9105,
+   "lat": 38.24652,
+   "lng": 140.87147,
    "description": "流經仙台市區的清流，上游有作並溫泉與賞楓地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
@@ -298,12 +298,12 @@
    "name": "力水",
    "prefecture": "秋田県",
    "address": "秋田県湯沢市古館山",
-   "lat": 39.1644,
-   "lng": 140.4958,
+   "lat": 39.16325,
+   "lng": 140.49529,
    "description": "湯澤城遺址山麓的湧泉，曾為佐竹南家御用水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "湯澤城遺址山麓的湧泉，曾為佐竹南家御用水。"
@@ -325,12 +325,12 @@
    "name": "月山山麓湧水群",
    "prefecture": "山形県",
    "address": "山形県西村山郡西川町",
-   "lat": 38.4265,
-   "lng": 140.14761,
+   "lat": 38.49422,
+   "lng": 139.9739,
    "description": "月山積雪滲入山毛櫸林大地後湧出，據說在地下停留約400年。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "月山積雪滲入山毛櫸林大地後湧出，據說在地下停留約400年。"
@@ -352,11 +352,11 @@
    "name": "小見川",
    "prefecture": "山形県",
    "address": "山形県東根市羽入",
-   "lat": 38.424271,
-   "lng": 140.343742,
+   "lat": 38.40812,
+   "lng": 140.35247,
    "description": "由湧泉形成的小河，棲息瀕危的茨鰭刺魚。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%A6%8B%E5%B7%9D_%28%E6%9D%B1%E6%A0%B9%E5%B8%82%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -406,11 +406,11 @@
    "name": "小野川湧水",
    "prefecture": "福島県",
    "address": "福島県耶麻郡北塩原村",
-   "lat": 37.68261,
-   "lng": 140.112854,
+   "lat": 37.71909,
+   "lng": 140.10563,
    "description": "西吾妻山中的湧泉，源頭稱「百貫清水」，意為百貫也不換。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%B7%9D_%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -433,11 +433,11 @@
    "name": "八溝川湧水群",
    "prefecture": "茨城県",
    "address": "茨城県久慈郡大子町",
-   "lat": 36.814314,
-   "lng": 140.370276,
+   "lat": 36.92632,
+   "lng": 140.2692,
    "description": "茨城縣最高峰八溝山南麓的五處湧泉，形成清澈溪谷。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%BA%9D%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -487,12 +487,12 @@
    "name": "尚仁沢湧水",
    "prefecture": "栃木県",
    "address": "栃木県塩谷郡塩谷町上寺島",
-   "lat": 36.85107,
-   "lng": 139.797036,
+   "lat": 36.85865,
+   "lng": 139.82184,
    "description": "高原山麓原生林中的湧泉，日湧6.5萬噸，水溫終年約11度。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高原山麓原生林中的湧泉，日湧6.5萬噸，水溫終年約11度。"
@@ -649,12 +649,12 @@
    "name": "御岳渓谷",
    "prefecture": "東京都",
    "address": "東京都青梅市",
-   "lat": 35.794616,
-   "lng": 139.184934,
+   "lat": 35.80112,
+   "lng": 139.18327,
    "description": "多摩川上游的溪谷，沿岸有步道，也可划獨木舟。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "多摩川上游的溪谷，沿岸有步道，也可划獨木舟。"
@@ -676,12 +676,12 @@
    "name": "秦野盆地湧水群",
    "prefecture": "神奈川県",
    "address": "神奈川県秦野市",
-   "lat": 35.37472,
-   "lng": 139.22011,
+   "lat": 35.36906,
+   "lng": 139.22827,
    "description": "秦野盆地地下水湧出的泉群，代表為相傳與弘法大師有關的「弘法清水」。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "秦野盆地地下水湧出的泉群，代表為相傳與弘法大師有關的「弘法清水」。"
@@ -730,11 +730,11 @@
    "name": "竜ヶ窪の水",
    "prefecture": "新潟県",
    "address": "新潟県中魚沼郡津南町",
-   "lat": 36.980556,
-   "lng": 138.628611,
+   "lat": 36.97486,
+   "lng": 138.62934,
    "description": "津南町的湧泉池，水量豐沛，池水每日更換一次。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E3%83%B6%E7%AA%AA",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -784,12 +784,12 @@
    "name": "黒部川扇状地湧水群",
    "prefecture": "富山県",
    "address": "富山県黒部市、下新川郡入善町",
-   "lat": 36.87144,
-   "lng": 137.44775,
+   "lat": 36.89292,
+   "lng": 137.41518,
    "description": "黑部川沖積扇末端的眾多湧泉，當地居民稱為「清水」。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "黑部川沖積扇末端的眾多湧泉，當地居民稱為「清水」。"
@@ -919,8 +919,8 @@
    "name": "古和秀水",
    "prefecture": "石川県",
    "address": "石川県輪島市門前町鬼屋",
-   "lat": 37.2864,
-   "lng": 136.771,
+   "lat": 37.27437,
+   "lng": 136.77483,
    "description": "與總持寺祖院淵源深厚的湧泉，周圍為寧靜山林。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA%E7%A5%96%E9%99%A2",
    "coord_precision": "approximate",
@@ -1000,12 +1000,12 @@
    "name": "御清水",
    "prefecture": "福井県",
    "address": "福井県大野市泉町",
-   "lat": 35.982217,
-   "lng": 136.484308,
+   "lat": 35.98288,
+   "lng": 136.4865,
    "description": "大野城下的湧泉，曾為城主御用水，又稱「殿樣清水」。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大野城下的湧泉，曾為城主御用水，又稱「殿樣清水」。"
@@ -1027,11 +1027,11 @@
    "name": "鵜の瀬",
    "prefecture": "福井県",
    "address": "福井県小浜市神宮寺",
-   "lat": 35.49053,
-   "lng": 135.787051,
+   "lat": 35.447377,
+   "lng": 135.791284,
    "description": "每年3月2日舉行「送水」神事之地，據說水流通往奈良東大寺二月堂。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E6%95%B7%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1081,12 +1081,12 @@
    "name": "八ヶ岳南麓高原湧水群",
    "prefecture": "山梨県",
    "address": "山梨県北杜市",
-   "lat": 35.77647,
-   "lng": 138.42364,
+   "lat": 35.87592,
+   "lng": 138.35664,
    "description": "八岳南麓高原上的湧泉群，以均分水源的「三分一湧水」聞名。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "八岳南麓高原上的湧泉群，以均分水源的「三分一湧水」聞名。"
@@ -1135,12 +1135,12 @@
    "name": "猿庫の泉",
    "prefecture": "長野県",
    "address": "長野県飯田市羽場",
-   "lat": 35.51481,
-   "lng": 137.82183,
+   "lat": 35.53262,
+   "lng": 137.78898,
    "description": "風越山麓的軟水湧泉，自古為茶人所愛，至今仍舉行野點茶會。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "風越山麓的軟水湧泉，自古為茶人所愛，至今仍舉行野點茶會。"
@@ -1162,12 +1162,12 @@
    "name": "安曇野わさび田湧水群",
    "prefecture": "長野県",
    "address": "長野県安曇野市",
-   "lat": 36.3039,
-   "lng": 137.9056,
+   "lat": 36.32329,
+   "lng": 137.90185,
    "description": "北阿爾卑斯伏流水湧出處，日量70萬噸，滋養廣大山葵田。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "北阿爾卑斯伏流水湧出處，日量70萬噸，滋養廣大山葵田。"
@@ -1189,12 +1189,12 @@
    "name": "姫川源流湧水",
    "prefecture": "長野県",
    "address": "長野県北安曇郡白馬村",
-   "lat": 36.69806,
-   "lng": 137.86192,
+   "lat": 36.62963,
+   "lng": 137.84848,
    "description": "白馬村平坦濕地中的湧泉，為姬川的起點。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "白馬村平坦濕地中的湧泉，為姬川的起點。"
@@ -1243,12 +1243,12 @@
    "name": "長良川（中流域）",
    "prefecture": "岐阜県",
    "address": "岐阜県美濃市、関市、岐阜市",
-   "lat": 35.54475,
-   "lng": 136.90756,
+   "lat": 35.49684,
+   "lng": 136.87659,
    "description": "日本三大清流之一，以鵜飼聞名的中游河段。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本三大清流之一，以鵜飼聞名的中游河段。"
@@ -1297,11 +1297,11 @@
    "name": "柿田川湧水群",
    "prefecture": "静岡県",
    "address": "静岡県駿東郡清水町",
-   "lat": 35.098489,
-   "lng": 138.900526,
+   "lat": 35.10508,
+   "lng": 138.90171,
    "description": "富士山伏流水湧出的清流，全長僅約1.2公里。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E7%94%B0%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1324,12 +1324,12 @@
    "name": "木曽川（中流域）",
    "prefecture": "愛知県",
    "address": "愛知県犬山市～可児川合流点",
-   "lat": 35.37861,
-   "lng": 136.9445,
+   "lat": 35.41414,
+   "lng": 136.9609,
    "description": "木曾川中游，奇岩急流的「日本萊茵」河段。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "木曾川中游，奇岩急流的「日本萊茵」河段。"
@@ -1432,12 +1432,12 @@
    "name": "泉神社湧水",
    "prefecture": "滋賀県",
    "address": "滋賀県米原市大清水",
-   "lat": 35.377291,
-   "lng": 136.404855,
+   "lat": 35.3753,
+   "lng": 136.40093,
    "description": "伊吹山麓神社的湧泉，水溫終年約11度。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "伊吹山麓神社的湧泉，水溫終年約11度。"
@@ -1486,12 +1486,12 @@
    "name": "磯清水",
    "prefecture": "京都府",
    "address": "京都府宮津市文殊",
-   "lat": 35.53556,
-   "lng": 135.1955,
+   "lat": 35.56299,
+   "lng": 135.1879,
    "description": "位於天橋立沙洲上，四面環海卻不含鹽分的奇妙淡水。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "位於天橋立沙洲上，四面環海卻不含鹽分的奇妙淡水。"
@@ -1540,12 +1540,12 @@
    "name": "宮水",
    "prefecture": "兵庫県",
    "address": "兵庫県西宮市",
-   "lat": 34.73764,
-   "lng": 135.34175,
+   "lat": 34.73329,
+   "lng": 135.33968,
    "description": "灘酒釀造不可或缺的硬水，湧於西宮沿海酒藏地區。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "灘酒釀造不可或缺的硬水，湧於西宮沿海酒藏地區。"
@@ -1594,11 +1594,11 @@
    "name": "千種川",
    "prefecture": "兵庫県",
    "address": "兵庫県西南部（宍粟市、佐用町、上郡町、赤穂市坂越）",
-   "lat": 34.73045,
-   "lng": 134.38955,
+   "lat": 34.87097,
+   "lng": 134.35948,
    "description": "水淺流急的清流，為兵庫縣首屈一指的香魚釣場。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E7%A8%AE%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
@@ -1621,12 +1621,12 @@
    "name": "洞川湧水群",
    "prefecture": "奈良県",
    "address": "奈良県吉野郡天川村",
-   "lat": 34.248337,
-   "lng": 135.917709,
+   "lat": 34.26592,
+   "lng": 135.89584,
    "description": "大峯山登山口洞川的石灰岩湧泉，代表為「咕嚕咕嚕水」。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "大峯山登山口洞川的石灰岩湧泉，代表為「咕嚕咕嚕水」。"
@@ -1675,12 +1675,12 @@
    "name": "紀三井寺の三井水",
    "prefecture": "和歌山県",
    "address": "和歌山県和歌山市",
-   "lat": 34.182944,
-   "lng": 135.188492,
+   "lat": 34.18442,
+   "lng": 135.18938,
    "description": "紀三井寺寺名由來的三處湧泉：吉祥水、清淨水、楊柳水。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "紀三井寺寺名由來的三處湧泉：吉祥水、清淨水、楊柳水。"
@@ -1729,12 +1729,12 @@
    "name": "天川の水",
    "prefecture": "島根県",
    "address": "島根県隠岐郡海士町",
-   "lat": 36.09653,
-   "lng": 133.09681,
+   "lat": 36.08409,
+   "lng": 133.11292,
    "description": "隱岐代表性的湧泉，位於清水寺境內，日湧400噸。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "隱岐代表性的湧泉，位於清水寺境內，日湧400噸。"
@@ -1810,12 +1810,12 @@
    "name": "雄町の冷泉",
    "prefecture": "岡山県",
    "address": "岡山県岡山市",
-   "lat": 34.65511,
-   "lng": 133.91958,
+   "lat": 34.68639,
+   "lng": 133.97273,
    "description": "岡山城下的湧泉，附近公園可親近同一水脈。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "岡山城下的湧泉，附近公園可親近同一水脈。"
@@ -1864,11 +1864,11 @@
    "name": "太田川（中流域）",
    "prefecture": "広島県",
    "address": "広島県広島市",
-   "lat": 34.360744,
-   "lng": 132.405556,
+   "lat": 34.51134,
+   "lng": 132.48664,
    "description": "流經廣島市的清流中游，自古滋養安藝平原。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
@@ -1945,12 +1945,12 @@
    "name": "桜井戸",
    "prefecture": "山口県",
    "address": "山口県岩国市",
-   "lat": 34.16658,
-   "lng": 132.21883,
+   "lat": 34.07154,
+   "lng": 132.20748,
    "description": "岩國市通津的古井，昔日供瀨戶內海船隻飲用，亦為茶水。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "岩國市通津的古井，昔日供瀨戶內海船隻飲用，亦為茶水。"
@@ -1999,11 +1999,11 @@
    "name": "江川の湧水",
    "prefecture": "徳島県",
    "address": "徳島県吉野川市",
-   "lat": 34.09365,
-   "lng": 134.41512,
+   "lat": 34.07561,
+   "lng": 134.33831,
    "description": "夏冷冬暖的異常水溫湧泉，為縣天然紀念物。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B7%9D_%28%E5%BE%B3%E5%B3%B6%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2080,12 +2080,12 @@
    "name": "うちぬき",
    "prefecture": "愛媛県",
    "address": "愛媛県西条市",
-   "lat": 33.91956,
-   "lng": 133.18117,
+   "lat": 33.91165,
+   "lng": 133.18163,
    "description": "石鎚山系地下水自噴而出，市內約有3000口自噴井。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石鎚山系地下水自噴而出，市內約有3000口自噴井。"
@@ -2134,12 +2134,12 @@
    "name": "観音水",
    "prefecture": "愛媛県",
    "address": "愛媛県西予市",
-   "lat": 33.36264,
-   "lng": 132.51086,
+   "lat": 33.33751,
+   "lng": 132.58432,
    "description": "石灰岩洞窟湧出的清泉，水溫終年約14度。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石灰岩洞窟湧出的清泉，水溫終年約14度。"
@@ -2161,8 +2161,8 @@
    "name": "四万十川",
    "prefecture": "高知県",
    "address": "高知県西部",
-   "lat": 32.933847,
-   "lng": 132.995722,
+   "lat": 33.17498,
+   "lng": 132.79192,
    "description": "「日本最後的清流」，以沉下橋風景聞名。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D",
    "coord_precision": "approximate",
@@ -2242,12 +2242,12 @@
    "name": "不老水",
    "prefecture": "福岡県",
    "address": "福岡県福岡市",
-   "lat": 33.59014,
-   "lng": 130.40172,
+   "lat": 33.65573,
+   "lng": 130.45544,
    "description": "香椎宮附近的靈泉，相傳武內宿禰以此水長壽。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "香椎宮附近的靈泉，相傳武內宿禰以此水長壽。"
@@ -2269,8 +2269,8 @@
    "name": "竜門の清水",
    "prefecture": "佐賀県",
    "address": "佐賀県西松浦郡西有田町",
-   "lat": 33.2127,
-   "lng": 129.8583,
+   "lat": 33.213998,
+   "lng": 129.888212,
    "description": "黑髮山系的清流，流入龍門水壩湖。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
    "coord_precision": "approximate",
@@ -2296,11 +2296,11 @@
    "name": "清水川",
    "prefecture": "佐賀県",
    "address": "佐賀県小城市",
-   "lat": 33.304333,
-   "lng": 130.203444,
+   "lat": 33.32492,
+   "lng": 130.2148,
    "description": "小城市的清流，以源氏螢火蟲聞名，上游有清水瀑布。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B7%9D_%28%E4%BD%90%E8%B3%80%E7%9C%8C%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
@@ -2323,12 +2323,12 @@
    "name": "島原湧水群",
    "prefecture": "長崎県",
    "address": "長崎県島原市",
-   "lat": 32.78814,
-   "lng": 130.37025,
+   "lat": 32.78427,
+   "lng": 130.37052,
    "description": "1792年眉山崩塌後形成的湧泉，城市素有「水都」之稱。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "1792年眉山崩塌後形成的湧泉，城市素有「水都」之稱。"
@@ -2350,11 +2350,11 @@
    "name": "轟渓流",
    "prefecture": "長崎県",
    "address": "長崎県諫早市",
-   "lat": 32.896947,
-   "lng": 130.143812,
+   "lat": 32.94517,
+   "lng": 130.11054,
    "description": "多良岳的溪流，瀑布與深潭相連，上游有杜鵑花群落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E5%B7%9D_%28%E8%AB%AB%E6%97%A9%E5%B8%82%29",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -2377,12 +2377,12 @@
    "name": "轟水源",
    "prefecture": "熊本県",
    "address": "熊本県宇土市",
-   "lat": 32.688,
-   "lng": 130.65978,
+   "lat": 32.67853,
+   "lng": 130.63873,
    "description": "日本現役最古老的上水道水源，1663年鋪設的水管沿用至今。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日本現役最古老的上水道水源，1663年鋪設的水管沿用至今。"
@@ -2458,12 +2458,12 @@
    "name": "池山水源",
    "prefecture": "熊本県",
    "address": "熊本県阿蘇郡産山村",
-   "lat": 32.9956,
-   "lng": 131.2167,
+   "lat": 33.04602,
+   "lng": 131.18481,
    "description": "產山村的湧泉，每分鐘湧出30噸。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "產山村的湧泉，每分鐘湧出30噸。"
@@ -2512,12 +2512,12 @@
    "name": "竹田湧水群",
    "prefecture": "大分県",
    "address": "大分県竹田市",
-   "lat": 32.9736,
-   "lng": 131.3978,
+   "lat": 32.93914,
+   "lng": 131.39369,
    "description": "阿蘇山系伏流水於竹田市各處湧出的泉群。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "阿蘇山系伏流水於竹田市各處湧出的泉群。"
@@ -2539,11 +2539,11 @@
    "name": "白山川",
    "prefecture": "大分県",
    "address": "大分県豊後大野市（稲積水中鍾乳洞）",
-   "lat": 32.939469,
-   "lng": 131.534787,
+   "lat": 32.9,
+   "lng": 131.54268,
    "description": "祖母傾山系的清流，有日本最大水中鐘乳洞與螢火蟲。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E5%B7%9D",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "en": {
@@ -2593,12 +2593,12 @@
    "name": "綾川湧水群",
    "prefecture": "宮崎県",
    "address": "宮崎県東諸県郡綾町",
-   "lat": 32.004463,
-   "lng": 131.240361,
+   "lat": 32.02542,
+   "lng": 131.19668,
    "description": "綾町照葉樹林孕育的湧泉，匯入本庄川與綾北川。",
    "source_url": "https://j100s.com/meisui.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "綾町照葉樹林孕育的湧泉，匯入本庄川與綾北川。"
@@ -2620,12 +2620,12 @@
    "name": "屋久島宮之浦岳流水",
    "prefecture": "鹿児島県",
    "address": "鹿児島県熊毛郡屋久町",
-   "lat": 30.42549,
-   "lng": 130.565584,
+   "lat": 30.33612,
+   "lng": 130.50421,
    "description": "九州最高峰宮之浦岳流下的清冽軟水。",
    "source_url": "https://j100s.com/meisui.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "九州最高峰宮之浦岳流下的清冽軟水。"
@@ -2674,8 +2674,8 @@
    "name": "清水の湧水",
    "prefecture": "鹿児島県",
    "address": "鹿児島県川辺郡川辺町",
-   "lat": 31.417778,
-   "lng": 130.424722,
+   "lat": 31.41272,
+   "lng": 130.41663,
    "description": "白砂台地斷崖下湧出的水，日量約6000噸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B2%A9%E5%B1%8B%E5%85%AC%E5%9C%92",
    "coord_precision": "approximate",

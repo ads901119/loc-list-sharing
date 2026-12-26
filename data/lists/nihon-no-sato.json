@@ -28,12 +28,12 @@
    "name": "浜中町",
    "prefecture": "北海道",
    "address": "北海道厚岸郡",
-   "lat": 43.157494,
-   "lng": 145.088922,
+   "lat": 43.08006,
+   "lng": 145.12276,
    "description": "以霧多布岬與濕原聞名的海岸之町。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "以霧多布岬與濕原聞名的海岸之町。"
@@ -55,12 +55,12 @@
    "name": "黒松内町",
    "prefecture": "北海道",
    "address": "北海道寿都郡",
-   "lat": 42.68561,
-   "lng": 140.325674,
+   "lat": 42.65498,
+   "lng": 140.32264,
    "description": "山毛櫸自生林的北限之地。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "山毛櫸自生林的北限之地。"
@@ -82,12 +82,12 @@
    "name": "福浦",
    "prefecture": "青森県",
    "address": "青森県下北郡佐井村",
-   "lat": 41.42967,
-   "lng": 140.85911,
+   "lat": 41.32778,
+   "lng": 140.81324,
    "description": "下北半島漁村，傳承明治時代開始的「福浦歌舞伎」。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "下北半島漁村，傳承明治時代開始的「福浦歌舞伎」。"
@@ -109,12 +109,12 @@
    "name": "新田",
    "prefecture": "青森県",
    "address": "青森県三戸郡田子町",
-   "lat": 40.33994,
-   "lng": 141.152,
+   "lat": 40.26346,
+   "lng": 141.07153,
    "description": "每年10月舉行蕎麥祭的山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "每年10月舉行蕎麥祭的山里。"
@@ -136,12 +136,12 @@
    "name": "山根六郷",
    "prefecture": "岩手県",
    "address": "岩手県久慈市",
-   "lat": 40.19047,
-   "lng": 141.77567,
+   "lat": 40.08014,
+   "lng": 141.69463,
    "description": "鹽之道旁的山里，保留水車小屋與茅草民家。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "鹽之道旁的山里，保留水車小屋與茅草民家。"
@@ -163,12 +163,12 @@
    "name": "上附馬牛・大出",
    "prefecture": "岩手県",
    "address": "岩手県遠野市",
-   "lat": 39.476521,
-   "lng": 141.523172,
+   "lat": 39.47557,
+   "lng": 141.50929,
    "description": "遠野早池峰山麓，可見南部曲家。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "遠野早池峰山麓，可見南部曲家。"
@@ -217,12 +217,12 @@
    "name": "蕪栗沼",
    "prefecture": "宮城県",
    "address": "宮城県大崎市",
-   "lat": 38.57711,
-   "lng": 140.95558,
+   "lat": 38.63595,
+   "lng": 141.10231,
    "description": "雁鴨類大量越冬的沼澤，水田成為候鳥覓食地。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "雁鴨類大量越冬的沼澤，水田成為候鳥覓食地。"
@@ -271,8 +271,8 @@
    "name": "八森",
    "prefecture": "秋田県",
    "address": "秋田県山本郡八峰町",
-   "lat": 40.396356,
-   "lng": 140.03869,
+   "lat": 40.37099,
+   "lng": 140.01814,
    "description": "白神山地與日本海之間的漁業與林業之鄉。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -298,12 +298,12 @@
    "name": "阿仁根子",
    "prefecture": "秋田県",
    "address": "秋田県北秋田市",
-   "lat": 40.22603,
-   "lng": 140.37072,
+   "lat": 39.93932,
+   "lng": 140.39648,
    "description": "被稱為「獵人Matagi發祥地」，傳承根子番樂。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "被稱為「獵人Matagi發祥地」，傳承根子番樂。"
@@ -325,12 +325,12 @@
    "name": "曲川木の根坂",
    "prefecture": "山形県",
    "address": "山形県最上郡鮭川村",
-   "lat": 38.841891,
-   "lng": 140.147018,
+   "lat": 38.86161,
+   "lng": 140.18974,
    "description": "冬季積雪達2至3公尺，約十戶人家互助生活。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "冬季積雪達2至3公尺，約十戶人家互助生活。"
@@ -352,12 +352,12 @@
    "name": "小玉川",
    "prefecture": "山形県",
    "address": "山形県西置賜郡小国町",
-   "lat": 37.967944,
-   "lng": 139.677468,
+   "lat": 37.96195,
+   "lng": 139.67875,
    "description": "飯豐連峰山麓、傳承Matagi狩獵文化之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "飯豐連峰山麓、傳承Matagi狩獵文化之里。"
@@ -406,12 +406,12 @@
    "name": "中川",
    "prefecture": "福島県",
    "address": "福島県大沼郡金山町",
-   "lat": 37.488017,
-   "lng": 139.522787,
+   "lat": 37.47243,
+   "lng": 139.53375,
    "description": "四季景色優美的奧會津之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "四季景色優美的奧會津之里。"
@@ -433,12 +433,12 @@
    "name": "持方",
    "prefecture": "茨城県",
    "address": "茨城県常陸太田市",
-   "lat": 36.53828,
-   "lng": 140.53092,
+   "lat": 36.73292,
+   "lng": 140.42671,
    "description": "常陸太田山間歷史悠久的小聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "常陸太田山間歷史悠久的小聚落。"
@@ -460,12 +460,12 @@
    "name": "八郷",
    "prefecture": "茨城県",
    "address": "茨城県石岡市",
-   "lat": 36.1908,
-   "lng": 140.2872,
+   "lat": 36.2423,
+   "lng": 140.19067,
    "description": "筑波山麓盆地，保留許多茅草屋頂民家。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "筑波山麓盆地，保留許多茅草屋頂民家。"
@@ -487,12 +487,12 @@
    "name": "茂木町北部地区",
    "prefecture": "栃木県",
    "address": "栃木県芳賀郡",
-   "lat": 36.548477,
-   "lng": 140.187034,
+   "lat": 36.59367,
+   "lng": 140.20491,
    "description": "雜木林與梯田交織的里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "雜木林與梯田交織的里山。"
@@ -514,12 +514,12 @@
    "name": "西下ケ橋",
    "prefecture": "栃木県",
    "address": "栃木県宇都宮市",
-   "lat": 36.55511,
-   "lng": 139.88256,
+   "lat": 36.65086,
+   "lng": 139.9364,
    "description": "多種生物棲息的稻作地帶。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "多種生物棲息的稻作地帶。"
@@ -541,12 +541,12 @@
    "name": "粕川町室沢",
    "prefecture": "群馬県",
    "address": "群馬県前橋市",
-   "lat": 36.451982,
-   "lng": 139.206536,
+   "lat": 36.4523,
+   "lng": 139.20185,
    "description": "赤城山南麓的梯田地帶。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "赤城山南麓的梯田地帶。"
@@ -568,12 +568,12 @@
    "name": "秋畑那須",
    "prefecture": "群馬県",
    "address": "群馬県甘楽郡甘楽町",
-   "lat": 36.185447,
-   "lng": 138.874489,
+   "lat": 36.18392,
+   "lng": 138.86056,
    "description": "陡坡上石牆與梯田相連的山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "陡坡上石牆與梯田相連的山里。"
@@ -595,12 +595,12 @@
    "name": "風布",
    "prefecture": "埼玉県",
    "address": "埼玉県大里郡寄居町",
-   "lat": 36.101259,
-   "lng": 139.149317,
+   "lat": 36.10487,
+   "lng": 139.15002,
    "description": "山椒魚棲息、宛如桃花源的谷地之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "山椒魚棲息、宛如桃花源的谷地之里。"
@@ -622,12 +622,12 @@
    "name": "三富新田",
    "prefecture": "埼玉県",
    "address": "埼玉県所沢市・入間郡三芳町",
-   "lat": 35.7994,
-   "lng": 139.4689,
+   "lat": 35.8349,
+   "lng": 139.49232,
    "description": "江戶元祿時期開墾，細長地塊上宅地、田地與雜木林並列。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "江戶元祿時期開墾，細長地塊上宅地、田地與雜木林並列。"
@@ -676,12 +676,12 @@
    "name": "平久里下",
    "prefecture": "千葉県",
    "address": "千葉県南房総市",
-   "lat": 35.090132,
-   "lng": 139.911508,
+   "lat": 35.09043,
+   "lng": 139.91083,
    "description": "守護丘陵共有林的房總之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "守護丘陵共有林的房總之里。"
@@ -703,12 +703,12 @@
    "name": "小野路",
    "prefecture": "東京都",
    "address": "東京都町田市",
-   "lat": 35.5467,
-   "lng": 139.4386,
+   "lat": 35.59842,
+   "lng": 139.43869,
    "description": "保留舊宿場風情的多摩丘陵里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "保留舊宿場風情的多摩丘陵里山。"
@@ -784,12 +784,12 @@
    "name": "片野尾・月布施・野浦",
    "prefecture": "新潟県",
    "address": "新潟県佐渡市",
-   "lat": 38.054238,
-   "lng": 138.554478,
+   "lat": 38.03229,
+   "lng": 138.55268,
    "description": "朱鷺飛舞的佐渡沿海村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "朱鷺飛舞的佐渡沿海村落。"
@@ -811,8 +811,8 @@
    "name": "松之山・松代",
    "prefecture": "新潟県",
    "address": "新潟県十日町市",
-   "lat": 37.082774,
-   "lng": 138.601122,
+   "lat": 37.0866,
+   "lng": 138.60784,
    "description": "豪雪地帶，以星峠等梯田景觀聞名。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -838,12 +838,12 @@
    "name": "生地",
    "prefecture": "富山県",
    "address": "富山県黒部市",
-   "lat": 36.886631,
-   "lng": 137.417947,
+   "lat": 36.89178,
+   "lng": 137.41514,
    "description": "黑部川扇狀地上，自噴湧泉「清水」遍布的漁港町。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "黑部川扇狀地上，自噴湧泉「清水」遍布的漁港町。"
@@ -892,12 +892,12 @@
    "name": "町野町金蔵",
    "prefecture": "石川県",
    "address": "石川県輪島市",
-   "lat": 37.406066,
-   "lng": 137.073984,
+   "lat": 37.40607,
+   "lng": 137.07398,
    "description": "能登山間保留寺院與梯田的隱世之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "能登山間保留寺院與梯田的隱世之里。"
@@ -919,12 +919,12 @@
    "name": "白峰",
    "prefecture": "石川県",
    "address": "石川県白山市",
-   "lat": 36.51442,
-   "lng": 136.56558,
+   "lat": 36.17538,
+   "lng": 136.62577,
    "description": "白山山麓，以優美屋舍景觀聞名的村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "白山山麓，以優美屋舍景觀聞名的村落。"
@@ -973,12 +973,12 @@
    "name": "白山・坂口",
    "prefecture": "福井県",
    "address": "福井県越前市",
-   "lat": 35.9035,
-   "lng": 136.16875,
+   "lat": 35.88789,
+   "lng": 136.05598,
    "description": "瀕危的阿部山椒魚棲息之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "瀕危的阿部山椒魚棲息之里。"
@@ -1027,12 +1027,12 @@
    "name": "牧丘・八幡",
    "prefecture": "山梨県",
    "address": "山梨県山梨市",
-   "lat": 35.69344,
-   "lng": 138.68689,
+   "lat": 35.72882,
+   "lng": 138.70531,
    "description": "甲府盆地邊緣廣闊的葡萄園景觀。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "甲府盆地邊緣廣闊的葡萄園景觀。"
@@ -1054,12 +1054,12 @@
    "name": "増富",
    "prefecture": "山梨県",
    "address": "山梨県北杜市",
-   "lat": 35.77647,
-   "lng": 138.42364,
+   "lat": 35.86441,
+   "lng": 138.53122,
    "description": "讓休耕農地重生的瑞牆山麓山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "讓休耕農地重生的瑞牆山麓山里。"
@@ -1081,12 +1081,12 @@
    "name": "栄村",
    "prefecture": "長野県",
    "address": "長野県下水内郡",
-   "lat": 36.643995,
-   "lng": 137.981441,
+   "lat": 36.86579,
+   "lng": 138.63329,
    "description": "包含秘境秋山鄉的豪雪山村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "包含秘境秋山鄉的豪雪山村。"
@@ -1108,12 +1108,12 @@
    "name": "小川村",
    "prefecture": "長野県",
    "address": "長野県上水内郡",
-   "lat": 36.643995,
-   "lng": 137.981441,
+   "lat": 36.61726,
+   "lng": 137.97469,
    "description": "可遠眺北阿爾卑斯山的「日本最美村莊」之一。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "可遠眺北阿爾卑斯山的「日本最美村莊」之一。"
@@ -1135,11 +1135,11 @@
    "name": "遠山郷・上村下栗",
    "prefecture": "長野県",
    "address": "長野県飯田市",
-   "lat": 35.321333,
-   "lng": 137.930972,
+   "lat": 35.37397,
+   "lng": 137.98507,
    "description": "攀附於南阿爾卑斯陡坡上的天空村落。",
    "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E9%81%A0%E5%B1%B1%E9%83%B7",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1162,12 +1162,12 @@
    "name": "根羽村",
    "prefecture": "長野県",
    "address": "長野県下伊那郡",
-   "lat": 35.253355,
-   "lng": 137.587776,
+   "lat": 35.25311,
+   "lng": 137.58132,
    "description": "矢作川源流的林業之村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "矢作川源流的林業之村。"
@@ -1189,12 +1189,12 @@
    "name": "神岡町山之村",
    "prefecture": "岐阜県",
    "address": "岐阜県飛騨市",
-   "lat": 36.23814,
-   "lng": 137.18622,
+   "lat": 36.37787,
+   "lng": 137.37181,
    "description": "保留板倉、稱為「地圖上沒有的村」的高原村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "保留板倉、稱為「地圖上沒有的村」的高原村落。"
@@ -1216,12 +1216,12 @@
    "name": "石部",
    "prefecture": "静岡県",
    "address": "静岡県賀茂郡松崎町",
-   "lat": 34.723796,
-   "lng": 138.763088,
+   "lat": 34.71967,
+   "lng": 138.76378,
    "description": "面海山坡上的石砌梯田之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "面海山坡上的石砌梯田之里。"
@@ -1243,12 +1243,12 @@
    "name": "川根本町",
    "prefecture": "静岡県",
    "address": "静岡県榛原郡",
-   "lat": 35.086945,
-   "lng": 138.120772,
+   "lat": 35.04699,
+   "lng": 138.08087,
    "description": "大井川上游的茶葉與林業之町。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "大井川上游的茶葉與林業之町。"
@@ -1270,12 +1270,12 @@
    "name": "川売",
    "prefecture": "愛知県",
    "address": "愛知県新城市",
-   "lat": 34.89894,
-   "lng": 137.49772,
+   "lat": 35.02342,
+   "lng": 137.57476,
    "description": "三月時約1500株梅花環抱聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "三月時約1500株梅花環抱聚落。"
@@ -1324,12 +1324,12 @@
    "name": "須賀利町",
    "prefecture": "三重県",
    "address": "三重県尾鷲市",
-   "lat": 34.097469,
-   "lng": 136.284181,
+   "lat": 34.10451,
+   "lng": 136.26654,
    "description": "保留昔日街景的尾鷲小漁村。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "保留昔日街景的尾鷲小漁村。"
@@ -1351,12 +1351,12 @@
    "name": "浅里",
    "prefecture": "三重県",
    "address": "三重県南牟婁郡紀宝町",
-   "lat": 33.768214,
-   "lng": 135.931014,
+   "lat": 33.76277,
+   "lng": 135.92729,
    "description": "熊野川畔、石牆與飛雪瀑布之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "熊野川畔、石牆與飛雪瀑布之里。"
@@ -1378,12 +1378,12 @@
    "name": "白王・円山",
    "prefecture": "滋賀県",
    "address": "滋賀県近江八幡市",
-   "lat": 35.1283,
-   "lng": 136.0981,
+   "lat": 35.16536,
+   "lng": 136.10025,
    "description": "近江八幡水鄉，蘆葦原與水路交錯。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "近江八幡水鄉，蘆葦原與水路交錯。"
@@ -1405,7 +1405,7 @@
    "name": "甲南町杉谷新田",
    "prefecture": "滋賀県",
    "address": "滋賀県甲賀市",
-   "lat": 34.908198,
+   "lat": 34.9082,
    "lng": 136.12876,
    "description": "田埂優美的三重縣境小村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
@@ -1432,12 +1432,12 @@
    "name": "伊根湾の舟屋群",
    "prefecture": "京都府",
    "address": "京都府与謝郡伊根町",
-   "lat": 35.67522,
-   "lng": 135.27269,
+   "lat": 35.67444,
+   "lng": 135.29102,
    "description": "約230間舟屋環繞海灣，一樓為船庫。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "約230間舟屋環繞海灣，一樓為船庫。"
@@ -1459,12 +1459,12 @@
    "name": "上世屋",
    "prefecture": "京都府",
    "address": "京都府宮津市",
-   "lat": 35.53556,
-   "lng": 135.1955,
+   "lat": 35.63722,
+   "lng": 135.18901,
    "description": "笹葺屋頂民家與梯田，傳承藤織技術。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "笹葺屋頂民家與梯田，傳承藤織技術。"
@@ -1486,12 +1486,12 @@
    "name": "越畑・樒原",
    "prefecture": "京都府",
    "address": "京都府京都市右京区",
-   "lat": 35.01161,
-   "lng": 135.76811,
+   "lat": 35.08445,
+   "lng": 135.61087,
    "description": "愛宕山後方約800枚梯田的京都山里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "愛宕山後方約800枚梯田的京都山里。"
@@ -1513,12 +1513,12 @@
    "name": "長谷",
    "prefecture": "大阪府",
    "address": "大阪府能勢町",
-   "lat": 34.967024,
-   "lng": 135.361331,
+   "lat": 34.9668,
+   "lng": 135.37239,
    "description": "致力於蝴蝶保育的能勢梯田之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "致力於蝴蝶保育的能勢梯田之里。"
@@ -1540,12 +1540,12 @@
    "name": "穂谷",
    "prefecture": "大阪府",
    "address": "大阪府枚方市",
-   "lat": 34.793933,
-   "lng": 135.729376,
+   "lat": 34.79318,
+   "lng": 135.72997,
    "description": "枚方市東部的梯田與雜木林。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "枚方市東部的梯田與雜木林。"
@@ -1567,8 +1567,8 @@
    "name": "円山川流域",
    "prefecture": "兵庫県",
    "address": "兵庫県豊岡市",
-   "lat": 35.6557,
-   "lng": 134.8435,
+   "lat": 35.51492,
+   "lng": 134.82276,
    "description": "東方白鸛重返天空的豐岡盆地。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%B1%B1%E5%B7%9D",
    "coord_precision": "approximate",
@@ -1594,12 +1594,12 @@
    "name": "黒川",
    "prefecture": "兵庫県",
    "address": "兵庫県川西市",
-   "lat": 34.928663,
-   "lng": 135.44593,
+   "lat": 34.92537,
+   "lng": 135.44611,
    "description": "以茶道用菊炭產地聞名的里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以茶道用菊炭產地聞名的里山。"
@@ -1621,12 +1621,12 @@
    "name": "深野",
    "prefecture": "奈良県",
    "address": "奈良県宇陀市",
-   "lat": 34.52797,
-   "lng": 135.95225,
+   "lat": 34.59753,
+   "lng": 136.04447,
    "description": "山腹上廣闊的宇陀梯田。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "山腹上廣闊的宇陀梯田。"
@@ -1648,12 +1648,12 @@
    "name": "奥明日香",
    "prefecture": "奈良県",
    "address": "奈良県高市郡明日香村",
-   "lat": 34.471306,
-   "lng": 135.820722,
+   "lat": 34.44239,
+   "lng": 135.83321,
    "description": "飛鳥川源流的梯田與聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "飛鳥川源流的梯田與聚落。"
@@ -1675,12 +1675,12 @@
    "name": "桑畑果無",
    "prefecture": "奈良県",
    "address": "奈良県吉野郡十津川村",
-   "lat": 33.920231,
-   "lng": 135.760913,
+   "lat": 33.93054,
+   "lng": 135.75826,
    "description": "世界遺產熊野古道小邊路穿越的山上小聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "世界遺產熊野古道小邊路穿越的山上小聚落。"
@@ -1702,12 +1702,12 @@
    "name": "天野",
    "prefecture": "和歌山県",
    "address": "和歌山県伊都郡かつらぎ町",
-   "lat": 34.29647,
-   "lng": 135.50375,
+   "lat": 34.26308,
+   "lng": 135.52131,
    "description": "高野山麓盆地，世界遺產丹生都比賣神社所在。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高野山麓盆地，世界遺產丹生都比賣神社所在。"
@@ -1729,12 +1729,12 @@
    "name": "口色川",
    "prefecture": "和歌山県",
    "address": "和歌山県東牟婁郡那智勝浦町",
-   "lat": 33.695647,
-   "lng": 135.849445,
+   "lat": 33.67621,
+   "lng": 135.8578,
    "description": "那智山深處的色川茶產地。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "那智山深處的色川茶產地。"
@@ -1756,12 +1756,12 @@
    "name": "別所・国信",
    "prefecture": "鳥取県",
    "address": "鳥取県東伯郡湯梨浜町",
-   "lat": 35.440608,
-   "lng": 133.922538,
+   "lat": 35.45153,
+   "lng": 133.91548,
    "description": "土藏與綠籬相連的家屋景觀。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "土藏與綠籬相連的家屋景觀。"
@@ -1783,12 +1783,12 @@
    "name": "西谷新田",
    "prefecture": "鳥取県",
    "address": "鳥取県八頭郡智頭町",
-   "lat": 35.216812,
-   "lng": 134.271922,
+   "lat": 35.2197,
+   "lng": 134.27568,
    "description": "智頭杉林環繞的林業之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "智頭杉林環繞的林業之里。"
@@ -1837,12 +1837,12 @@
    "name": "斐川町",
    "prefecture": "島根県",
    "address": "島根県簸川郡、現・出雲市",
-   "lat": 35.36703,
-   "lng": 132.75467,
+   "lat": 35.39301,
+   "lng": 132.84297,
    "description": "以黑松高籬「築地松」環繞農家的出雲平原。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "以黑松高籬「築地松」環繞農家的出雲平原。"
@@ -1864,8 +1864,8 @@
    "name": "阿波",
    "prefecture": "岡山県",
    "address": "岡山県津山市",
-   "lat": 35.262959,
-   "lng": 134.119141,
+   "lat": 35.23556,
+   "lng": 134.10466,
    "description": "大山椒魚棲息的岡山北端盆地。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -1918,8 +1918,8 @@
    "name": "因島重井町",
    "prefecture": "広島県",
    "address": "広島県尾道市",
-   "lat": 34.338084,
-   "lng": 133.151291,
+   "lat": 34.33809,
+   "lng": 133.15166,
    "description": "白瀧山上有五百羅漢石佛群。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -1945,12 +1945,12 @@
    "name": "八幡湿原",
    "prefecture": "広島県",
    "address": "広島県山県郡北広島町",
-   "lat": 34.67456,
-   "lng": 132.53844,
+   "lat": 34.71986,
+   "lng": 132.17291,
    "description": "西日本最大級的濕原群。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "西日本最大級的濕原群。"
@@ -1999,12 +1999,12 @@
    "name": "米川東部地区",
    "prefecture": "山口県",
    "address": "山口県下松市",
-   "lat": 34.01497,
-   "lng": 131.87033,
+   "lat": 34.07817,
+   "lng": 131.90329,
    "description": "與生物共生的下松市山間地區。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "與生物共生的下松市山間地區。"
@@ -2026,8 +2026,8 @@
    "name": "徳地串",
    "prefecture": "山口県",
    "address": "山口県山口市",
-   "lat": 34.190658,
-   "lng": 131.718373,
+   "lat": 34.19029,
+   "lng": 131.72762,
    "description": "德地山間的安靜田園。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -2053,12 +2053,12 @@
    "name": "八重地",
    "prefecture": "徳島県",
    "address": "徳島県勝浦郡上勝町",
-   "lat": 33.88914,
-   "lng": 134.40208,
+   "lat": 33.87528,
+   "lng": 134.34842,
    "description": "以「葉片事業」聞名的上勝町深山村落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以「葉片事業」聞名的上勝町深山村落。"
@@ -2080,12 +2080,12 @@
    "name": "大神高開",
    "prefecture": "徳島県",
    "address": "徳島県吉野川市",
-   "lat": 34.06633,
-   "lng": 134.35861,
+   "lat": 34.01472,
+   "lng": 134.25757,
    "description": "以石牆開墾急坡而成的梯田，重要文化景觀。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以石牆開墾急坡而成的梯田，重要文化景觀。"
@@ -2107,12 +2107,12 @@
    "name": "中山",
    "prefecture": "香川県",
    "address": "香川県小豆郡小豆島町",
-   "lat": 34.479812,
-   "lng": 134.30885,
+   "lat": 34.50419,
+   "lng": 134.23943,
    "description": "以湧水灌溉的小豆島梯田，亦有螢火蟲。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以湧水灌溉的小豆島梯田，亦有螢火蟲。"
@@ -2135,7 +2135,7 @@
    "prefecture": "愛媛県",
    "address": "愛媛県上浮穴郡久万高原町",
    "lat": 33.70471,
-   "lng": 132.917589,
+   "lng": 132.91759,
    "description": "細心維護的久萬高原里山。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -2161,8 +2161,8 @@
    "name": "城川町田穂",
    "prefecture": "愛媛県",
    "address": "愛媛県西予市",
-   "lat": 33.367892,
-   "lng": 132.682867,
+   "lat": 33.36789,
+   "lng": 132.68287,
    "description": "梯田間點綴「茶堂」小屋的里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
@@ -2188,12 +2188,12 @@
    "name": "遊子水荷浦",
    "prefecture": "愛媛県",
    "address": "愛媛県宇和島市",
-   "lat": 33.191879,
-   "lng": 132.453354,
+   "lat": 33.203,
+   "lng": 132.45348,
    "description": "自海岸直上的石砌段田，高達60餘層。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "自海岸直上的石砌段田，高達60餘層。"
@@ -2215,12 +2215,12 @@
    "name": "里川",
    "prefecture": "高知県",
    "address": "高知県高岡郡四万十町",
-   "lat": 33.185783,
-   "lng": 132.94258,
+   "lat": 33.18657,
+   "lng": 132.94534,
    "description": "四萬十川流域的石牆聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "四萬十川流域的石牆聚落。"
@@ -2242,12 +2242,12 @@
    "name": "相名",
    "prefecture": "高知県",
    "address": "高知県安芸郡馬路村",
-   "lat": 33.55544,
-   "lng": 134.04828,
+   "lat": 33.56697,
+   "lng": 134.04503,
    "description": "石牆與土堤優美的馬路村聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石牆與土堤優美的馬路村聚落。"
@@ -2296,12 +2296,12 @@
    "name": "星野村",
    "prefecture": "福岡県",
    "address": "福岡県八女市",
-   "lat": 33.249598,
-   "lng": 130.761118,
+   "lat": 33.2496,
+   "lng": 130.76112,
    "description": "石砌梯田與高級玉露產地，星空優美。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石砌梯田與高級玉露產地，星空優美。"
@@ -2350,12 +2350,12 @@
    "name": "湯崎",
    "prefecture": "佐賀県",
    "address": "佐賀県杵島郡白石町",
-   "lat": 33.173409,
-   "lng": 130.103035,
+   "lat": 33.17124,
+   "lng": 130.10085,
    "description": "乾涸40年後湧水復活的「縫之池」。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "乾涸40年後湧水復活的「縫之池」。"
@@ -2404,12 +2404,12 @@
    "name": "豆酘",
    "prefecture": "長崎県",
    "address": "長崎県対馬市",
-   "lat": 34.123214,
-   "lng": 129.18754,
+   "lat": 34.12346,
+   "lng": 129.18592,
    "description": "對馬南端，傳承赤米神事之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "對馬南端，傳承赤米神事之里。"
@@ -2431,12 +2431,12 @@
    "name": "崎山",
    "prefecture": "長崎県",
    "address": "長崎県五島市",
-   "lat": 32.69556,
-   "lng": 128.84081,
+   "lat": 32.65849,
+   "lng": 128.87789,
    "description": "以石牆與樹籬防風的五島聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以石牆與樹籬防風的五島聚落。"
@@ -2458,12 +2458,12 @@
    "name": "阿蘇のカルデラ",
    "prefecture": "熊本県",
    "address": "熊本県阿蘇市",
-   "lat": 32.95206,
-   "lng": 131.12128,
+   "lat": 32.99566,
+   "lng": 131.06709,
    "description": "日本最大級草原廣布的火山口之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "日本最大級草原廣布的火山口之里。"
@@ -2485,12 +2485,12 @@
    "name": "五和町二江",
    "prefecture": "熊本県",
    "address": "熊本県天草市",
-   "lat": 32.539286,
-   "lng": 130.13489,
+   "lat": 32.54562,
+   "lng": 130.13088,
    "description": "全年可觀賞野生海豚的天草漁村。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "全年可觀賞野生海豚的天草漁村。"
@@ -2512,12 +2512,12 @@
    "name": "皿山",
    "prefecture": "大分県",
    "address": "大分県日田市",
-   "lat": 33.32131,
-   "lng": 130.94114,
+   "lat": 33.42759,
+   "lng": 130.9127,
    "description": "不用機械、代代手作的小鹿田燒之里。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "不用機械、代代手作的小鹿田燒之里。"
@@ -2539,12 +2539,12 @@
    "name": "大越",
    "prefecture": "大分県",
    "address": "大分県佐伯市",
-   "lat": 32.9597,
-   "lng": 131.9,
+   "lat": 32.89428,
+   "lng": 131.83884,
    "description": "佐伯市山間的安靜聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "佐伯市山間的安靜聚落。"
@@ -2566,12 +2566,12 @@
    "name": "北浦町",
    "prefecture": "宮崎県",
    "address": "宮崎県延岡市",
-   "lat": 32.58228,
-   "lng": 131.66489,
+   "lat": 32.71109,
+   "lng": 131.81821,
    "description": "谷灣海岸與白沙灘的漁村。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "谷灣海岸與白沙灘的漁村。"
@@ -2620,12 +2620,12 @@
    "name": "笠沙町大当",
    "prefecture": "鹿児島県",
    "address": "鹿児島県南さつま市",
-   "lat": 31.41664,
-   "lng": 130.32339,
+   "lat": 31.41983,
+   "lng": 130.16964,
    "description": "石牆與石板巷道相連的笠沙海邊聚落。",
    "source_url": "https://j100s.com/nihonnosato.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石牆與石板巷道相連的笠沙海邊聚落。"
@@ -2674,12 +2674,12 @@
    "name": "やんばるの森",
    "prefecture": "沖縄県",
    "address": "沖縄県国頭郡国頭村",
-   "lat": 26.74569,
-   "lng": 128.17803,
+   "lat": 26.73037,
+   "lng": 128.21199,
    "description": "山原水雞等稀有生物棲息的亞熱帶森林。",
    "source_url": "https://j100s.com/nihonnosato.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "district",
    "i18n": {
     "zh-Hant": {
      "description": "山原水雞等稀有生物棲息的亞熱帶森林。"

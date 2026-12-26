@@ -153,7 +153,7 @@ const section = (t, ls, extra = '', follow = false) => ls.length || extra ? `<di
 const status = () => Store.mode === 'local' && booted ? `<p class="note">${Store.cloud ? T('紀錄目前只存在這個瀏覽器。登入後可以跨裝置同步，也可以公開分享清單。') : T('紀錄和清單只存在這個瀏覽器，換裝置看不到。請記得匯出備份。')}</p>` : '';
 const seg = () => `<div class="seg" role="group" aria-label="${T('篩選')}">${[['all', T('全部')], ['todo', T('還沒去')], ['done', T('去過')]].map(([k, t]) => `<button data-act="filter" data-id="${k}" aria-pressed="${S.filter === k}">${t}</button>`).join('')}</div>`;
 
-const credits = () => `<p class="pad small mute">${T('內建清單的資料來源：')}<a href="https://ja.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>（CC0）、<span lang="ja">「大字・町丁目位置参照情報 国土交通省」</span>、<a href="https://j100s.com/" target="_blank" rel="noopener">j100s.com</a></p>`;
+const credits = () => `<p class="pad small mute">${T('內建清單的資料來源：')}<a href="https://ja.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>（CC0）、© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors（ODbL）、<a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture Maps Foundation</a>、<span lang="ja">「大字・町丁目位置参照情報 国土交通省」、国土地理院</span>、<a href="https://j100s.com/" target="_blank" rel="noopener">j100s.com</a></p>`;
 
 const V = {
   home() {

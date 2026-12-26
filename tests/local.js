@@ -29,7 +29,7 @@ setTimeout(() => { console.error('timed out'); process.exit(1); }, 90000);
   for (const [l, w] of [['en', 'My lists'], ['ja', 'マイリスト'], ['zh-Hans', '我的清单'], ['zh-Hant', '我的清單']]) { await p.selectOption('#lang', l); await p.click('#home'); assert((await text(p)).includes(w), l); }
   await p.click('#browse'); for (const q of ['Himeji', '兵库 姫路城', 'hyogo himeji', '姬路城']) { await p.fill('#q', q); await nap(p, 350); assert(/姫路城/.test(await text(p)), q); }
   // overlapping approximate places open as a list
-  await p.click('#home'); await p.click('#browse'); await p.evaluate(() => MapView.map.jumpTo({ center: [135.76811, 35.01161], zoom: 14 })); await nap(p, 2500); await p.mouse.click(850, 430); await nap(p, 600); assert(/這個位置有 \d+ 個地點/.test(await text(p)));
+  await p.click('#home'); await p.click('#browse'); await p.evaluate(() => { const n = {}; for (const f of MapView.data.features) (n[f.geometry.coordinates] ||= []).push(f); MapView.map.jumpTo({ center: Object.values(n).sort((a, b) => b.length - a.length)[0][0].geometry.coordinates, zoom: 14 }); }); await nap(p, 2500); await p.mouse.click(850, 430); await nap(p, 600); assert(/這個位置有 \d+ 個地點/.test(await text(p)));
   // both basemaps
   await p.route('https://cyberjapandata.gsi.go.jp/**', r => r.abort()); await p.click('button.base'); await nap(p, 500); assert(await p.evaluate(() => !!MapView.map.getLayer('gsi') && !MapView.map.getLayer('r1') && !!MapView.map.getLayer('pt'))); await p.click('button.base'); await nap(p, 500); assert(await p.evaluate(() => !!MapView.map.getLayer('r1')));
   // street detail: nothing is asked for before zoom 11; without it our own map goes on at every zoom, with it our own roads and names stop at 12

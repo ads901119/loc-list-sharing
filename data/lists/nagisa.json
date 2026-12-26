@@ -28,12 +28,12 @@
    "name": "島武意海岸",
    "prefecture": "北海道",
    "address": "北海道積丹郡積丹町",
-   "lat": 43.29872,
-   "lng": 140.598,
+   "lat": 43.3731,
+   "lng": 140.47745,
    "description": "穿過步行隧道後，斷崖下展開透明的「積丹藍」海水。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "穿過步行隧道後，斷崖下展開透明的「積丹藍」海水。"
@@ -55,12 +55,12 @@
    "name": "江ノ島海岸",
    "prefecture": "北海道",
    "address": "北海道島牧郡島牧村",
-   "lat": 42.7005,
-   "lng": 140.06153,
+   "lat": 42.69126,
+   "lng": 140.0407,
    "description": "島牧村的日本海沙灘，與湘南名勝江之島同名。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "島牧村的日本海沙灘，與湘南名勝江之島同名。"
@@ -136,12 +136,12 @@
    "name": "イタンキ浜",
    "prefecture": "北海道",
    "address": "北海道室蘭市",
-   "lat": 42.31525,
-   "lng": 140.97403,
+   "lat": 42.3353,
+   "lng": 141.02557,
    "description": "室蘭的鳴沙海灘。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "室蘭的鳴沙海灘。"
@@ -163,12 +163,12 @@
    "name": "岡崎海岸",
    "prefecture": "青森県",
    "address": "青森県西津軽郡深浦町",
-   "lat": 40.64786,
-   "lng": 139.92753,
+   "lat": 40.63967,
+   "lng": 139.91644,
    "description": "津輕西海岸深浦町的海灘。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "津輕西海岸深浦町的海灘。"
@@ -190,12 +190,12 @@
    "name": "椿山海岸",
    "prefecture": "青森県",
    "address": "青森県東津軽郡平内町",
-   "lat": 40.92606,
-   "lng": 140.95589,
+   "lat": 41.00677,
+   "lng": 140.9052,
    "description": "夏泊半島前端，為山茶自生北限地帶。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "夏泊半島前端，為山茶自生北限地帶。"
@@ -433,11 +433,11 @@
    "name": "荒崎",
    "prefecture": "山形県",
    "address": "山形県酒田市",
-   "lat": 39.194444,
-   "lng": 139.548889,
+   "lat": 39.19456,
+   "lng": 139.53918,
    "description": "日本海上的離島飛島之海岸。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -460,12 +460,12 @@
    "name": "由良海岸",
    "prefecture": "山形県",
    "address": "山形県鶴岡市",
-   "lat": 38.720642,
-   "lng": 139.699222,
+   "lat": 38.72184,
+   "lng": 139.68548,
    "description": "以白山島與夕陽聞名的溫泉海岸。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "以白山島與夕陽聞名的溫泉海岸。"
@@ -487,8 +487,8 @@
    "name": "大洲海岸",
    "prefecture": "福島県",
    "address": "福島県相馬市",
-   "lat": 37.8,
-   "lng": 140.97778,
+   "lat": 37.822151,
+   "lng": 140.985549,
    "description": "分隔松川浦潟湖與太平洋、長約7公里的海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
@@ -514,12 +514,12 @@
    "name": "薄磯海岸",
    "prefecture": "福島県",
    "address": "福島県いわき市",
-   "lat": 37.003198,
-   "lng": 140.974613,
+   "lat": 37.00301,
+   "lng": 140.97971,
    "description": "鹽屋埼燈塔北側的沙灘，與燈塔相映。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "鹽屋埼燈塔北側的沙灘，與燈塔相映。"
@@ -541,12 +541,12 @@
    "name": "五浦海岸",
    "prefecture": "茨城県",
    "address": "茨城県北茨城市",
-   "lat": 36.80189,
-   "lng": 140.75103,
+   "lat": 36.83514,
+   "lng": 140.80356,
    "description": "斷崖與五處海灣相連，岡倉天心的六角堂矗立於此。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "斷崖與五處海灣相連，岡倉天心的六角堂矗立於此。"
@@ -568,12 +568,12 @@
    "name": "高戸海岸",
    "prefecture": "茨城県",
    "address": "茨城県高萩市",
-   "lat": 36.722997,
-   "lng": 140.720718,
+   "lat": 36.71702,
+   "lng": 140.72614,
    "description": "高萩市的海岸景勝地，斷崖與沙灘相連。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "高萩市的海岸景勝地，斷崖與沙灘相連。"
@@ -622,12 +622,12 @@
    "name": "犬吠埼君ケ浜海岸",
    "prefecture": "千葉県",
    "address": "千葉県銚子市",
-   "lat": 35.706104,
-   "lng": 140.862463,
+   "lat": 35.71375,
+   "lng": 140.86542,
    "description": "犬吠埼燈塔旁的沙灘，太平洋波濤拍岸。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "犬吠埼燈塔旁的沙灘，太平洋波濤拍岸。"
@@ -703,12 +703,12 @@
    "name": "前原・横渚海岸",
    "prefecture": "千葉県",
    "address": "千葉県鴨川市",
-   "lat": 35.101496,
-   "lng": 140.10378,
+   "lat": 35.10492,
+   "lng": 140.10642,
    "description": "面向太平洋的鴨川沙灘，為海水浴與衝浪之地。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "面向太平洋的鴨川沙灘，為海水浴與衝浪之地。"
@@ -811,12 +811,12 @@
    "name": "照ケ崎海岸（こゆるぎの浜）",
    "prefecture": "神奈川県",
    "address": "神奈川県中郡大磯町",
-   "lat": 35.30689,
-   "lng": 139.31131,
+   "lat": 35.30662,
+   "lng": 139.31672,
    "description": "綠鳩飛來飲海水的礁岩海岸。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "綠鳩飛來飲海水的礁岩海岸。"
@@ -838,12 +838,12 @@
    "name": "葉山海岸",
    "prefecture": "神奈川県",
    "address": "神奈川県三浦郡葉山町",
-   "lat": 35.27206,
-   "lng": 139.58625,
+   "lat": 35.2632,
+   "lng": 139.57694,
    "description": "皇室別墅所在的葉山海岸，可望富士山與江之島。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "皇室別墅所在的葉山海岸，可望富士山與江之島。"
@@ -865,11 +865,11 @@
    "name": "尖閣湾",
    "prefecture": "新潟県",
    "address": "新潟県佐渡郡相川町(佐渡市)",
-   "lat": 38.124129,
-   "lng": 138.273919,
+   "lat": 38.0939,
+   "lng": 138.24694,
    "description": "佐渡名勝，斷崖峽灣般深入內陸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -892,12 +892,12 @@
    "name": "鯨波・青海川海岸",
    "prefecture": "新潟県",
    "address": "新潟県柏崎市",
-   "lat": 37.357454,
-   "lng": 138.523483,
+   "lat": 37.35748,
+   "lng": 138.5169,
    "description": "緊鄰日本海的青海川車站與鯨波海灘。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "緊鄰日本海的青海川車站與鯨波海灘。"
@@ -973,12 +973,12 @@
    "name": "鉢ケ崎海岸",
    "prefecture": "石川県",
    "address": "石川県珠洲市",
-   "lat": 37.43633,
-   "lng": 137.26047,
+   "lat": 37.43923,
+   "lng": 137.32916,
    "description": "能登半島前端、珠洲市的白沙海水浴場。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "能登半島前端、珠洲市的白沙海水浴場。"
@@ -1000,11 +1000,11 @@
    "name": "千里浜なぎさドライブウェー",
    "prefecture": "石川県",
    "address": "石川県羽咋市、羽咋郡押水町、志雄町(宝達志水町)",
-   "lat": 36.888972,
-   "lng": 136.764389,
+   "lat": 36.85866,
+   "lng": 136.75605,
    "description": "日本少見可在沙灘上行車的約8公里海岸公路。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%87%8C%E6%B5%9C%E3%81%AA%E3%81%8E%E3%81%95%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A6%E3%82%A7%E3%82%A4",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1027,12 +1027,12 @@
    "name": "小舞子海岸",
    "prefecture": "石川県",
    "address": "石川県石川郡美川町(白山市)",
-   "lat": 36.49083,
-   "lng": 136.49217,
+   "lat": 36.48089,
+   "lng": 136.47267,
    "description": "手取川河口南側的日本海沙灘。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "手取川河口南側的日本海沙灘。"
@@ -1108,12 +1108,12 @@
    "name": "若狭・小浜",
    "prefecture": "福井県",
    "address": "福井県小浜市",
-   "lat": 35.494869,
-   "lng": 135.740015,
+   "lat": 35.49314,
+   "lng": 135.73641,
    "description": "古都小濱所面向的若狹灣海岸。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "古都小濱所面向的若狹灣海岸。"
@@ -1135,11 +1135,11 @@
    "name": "山中湖夕焼けの渚",
    "prefecture": "山梨県",
    "address": "山梨県南都留郡山中湖村",
-   "lat": 35.416667,
-   "lng": 138.875,
+   "lat": 35.40807,
+   "lng": 138.8807,
    "description": "富士五湖中最大的湖，可賞染紅富士的夕照。",
    "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%AD%E6%B9%96",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1162,8 +1162,8 @@
    "name": "河口湖留守が岩浜",
    "prefecture": "山梨県",
    "address": "山梨県南都留郡河口湖町(冨士河口湖町)",
-   "lat": 35.515,
-   "lng": 138.756667,
+   "lat": 35.5143,
+   "lng": 138.73873,
    "description": "富士山倒映的河口湖北岸。",
    "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%B9%96",
    "coord_precision": "approximate",
@@ -1189,8 +1189,8 @@
    "name": "諏訪湖ふれあいの渚",
    "prefecture": "長野県",
    "address": "長野県諏訪市",
-   "lat": 36.049167,
-   "lng": 138.085278,
+   "lat": 36.05312,
+   "lng": 138.11217,
    "description": "日本中部諏訪湖畔的親水岸邊，冬季有「御神渡」。",
    "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B9%96",
    "coord_precision": "approximate",
@@ -1216,12 +1216,12 @@
    "name": "牛臥・島郷・志下海岸",
    "prefecture": "静岡県",
    "address": "静岡県沼津市",
-   "lat": 35.09558,
-   "lng": 138.86344,
+   "lat": 35.06603,
+   "lng": 138.87616,
    "description": "沼津御用邸前的海岸，可望富士山。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "沼津御用邸前的海岸，可望富士山。"
@@ -1378,11 +1378,11 @@
    "name": "琵琶湖湖岸なぎさ公園",
    "prefecture": "滋賀県",
    "address": "滋賀県大津市、守山市、高島郡高島町（高島市)",
-   "lat": 35.255,
-   "lng": 136.08,
+   "lat": 35.00501,
+   "lng": 135.89007,
    "description": "琵琶湖南岸綿延的湖濱公園。",
    "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96",
-   "coord_precision": "approximate",
+   "coord_precision": "exact",
    "coord_level": "site",
    "i18n": {
     "zh-Hant": {
@@ -1567,12 +1567,12 @@
    "name": "白崎海岸",
    "prefecture": "和歌山県",
    "address": "和歌山県日高郡由良町",
-   "lat": 33.95931,
-   "lng": 135.11833,
+   "lat": 33.97658,
+   "lng": 135.07948,
    "description": "石灰岩雪白海岬，黑尾鷗成群飛來。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "石灰岩雪白海岬，黑尾鷗成群飛來。"
@@ -1675,12 +1675,12 @@
    "name": "弓が浜海岸",
    "prefecture": "鳥取県",
    "address": "鳥取県境港市、米子市",
-   "lat": 35.53961,
-   "lng": 133.23161,
+   "lat": 35.47406,
+   "lng": 133.3014,
    "description": "隔開中海與日本海的弓形沙洲，可望大山。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "隔開中海與日本海的弓形沙洲，可望大山。"
@@ -1810,12 +1810,12 @@
    "name": "ロマン・ビーチ県民の浜・恋が浜",
    "prefecture": "広島県",
    "address": "広島県安芸郡蒲刈町(呉市)",
-   "lat": 34.19717,
-   "lng": 132.73292,
+   "lat": 34.16399,
+   "lng": 132.74294,
    "description": "上蒲刈島的白沙灘，附近有古代製鹽遺址。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "上蒲刈島的白沙灘，附近有古代製鹽遺址。"
@@ -1837,12 +1837,12 @@
    "name": "桂浜",
    "prefecture": "広島県",
    "address": "広島県安芸郡倉橋町(呉市)",
-   "lat": 34.10431,
-   "lng": 132.50481,
+   "lat": 34.10215,
+   "lng": 132.51124,
    "description": "倉橋島的松林沙灘，亦見於《萬葉集》。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "倉橋島的松林沙灘，亦見於《萬葉集》。"
@@ -1918,12 +1918,12 @@
    "name": "北の脇海岸",
    "prefecture": "徳島県",
    "address": "徳島県阿南市",
-   "lat": 33.92178,
-   "lng": 134.65953,
+   "lat": 33.90239,
+   "lng": 134.68884,
    "description": "30公頃松林與約2公里沙灘相伴。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "30公頃松林與約2公里沙灘相伴。"
@@ -2053,12 +2053,12 @@
    "name": "桜井海岸",
    "prefecture": "愛媛県",
    "address": "愛媛県今治市",
-   "lat": 34.020627,
-   "lng": 133.031938,
+   "lat": 34.01491,
+   "lng": 133.04675,
    "description": "湯之浦溫泉下方的白沙青松海岸。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "湯之浦溫泉下方的白沙青松海岸。"
@@ -2296,12 +2296,12 @@
    "name": "三宇田浜",
    "prefecture": "長崎県",
    "address": "長崎県上県郡上対馬町(対馬市)",
-   "lat": 34.65367,
-   "lng": 129.46197,
+   "lat": 34.66868,
+   "lng": 129.48423,
    "description": "對馬北端附近、白沙與淺綠海水相映的海灘。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "對馬北端附近、白沙與淺綠海水相映的海灘。"
@@ -2323,12 +2323,12 @@
    "name": "筒城浜",
    "prefecture": "長崎県",
    "address": "長崎県壱岐郡石田町(壱岐市)",
-   "lat": 33.74778,
-   "lng": 129.75394,
+   "lat": 33.75591,
+   "lng": 129.78906,
    "description": "壹岐東南岸、壹岐機場旁的白沙青松海灘。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "壹岐東南岸、壹岐機場旁的白沙青松海灘。"
@@ -2350,12 +2350,12 @@
    "name": "高浜",
    "prefecture": "長崎県",
    "address": "長崎県南松浦郡三井楽町(五島市)",
-   "lat": 32.74289,
-   "lng": 128.69017,
+   "lat": 32.70803,
+   "lng": 128.66161,
    "description": "福江島上白沙淺灘，海色由綠轉藍。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "福江島上白沙淺灘，海色由綠轉藍。"
@@ -2377,12 +2377,12 @@
    "name": "高浜海水浴場",
    "prefecture": "長崎県",
    "address": "長崎県西彼杵郡野母崎町(長崎市)",
-   "lat": 32.5815,
-   "lng": 129.75944,
+   "lat": 32.60445,
+   "lng": 129.78168,
    "description": "位於野母崎半島，可望海上的端島（軍艦島）。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "位於野母崎半島，可望海上的端島（軍艦島）。"
@@ -2431,12 +2431,12 @@
    "name": "白鶴浜・妙見ケ浦",
    "prefecture": "熊本県",
    "address": "熊本県天草郡天草町",
-   "lat": 32.37458,
-   "lng": 129.99667,
+   "lat": 32.37844,
+   "lng": 129.99487,
    "description": "天然白沙灘，與奇岩海蝕洞名勝「妙見浦」相鄰。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "天然白沙灘，與奇岩海蝕洞名勝「妙見浦」相鄰。"
@@ -2485,12 +2485,12 @@
    "name": "黒ケ浜",
    "prefecture": "大分県",
    "address": "大分県北海部郡佐賀関町(大分市)",
-   "lat": 33.253565,
-   "lng": 131.884078,
+   "lat": 33.25871,
+   "lng": 131.89851,
    "description": "佐賀關半島前端的黑色礫石海灘，海上有緲岩。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "district",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "佐賀關半島前端的黑色礫石海灘，海上有緲岩。"
@@ -2512,12 +2512,12 @@
    "name": "元猿海岸",
    "prefecture": "大分県",
    "address": "大分県南海部郡蒲江町(佐伯市)",
-   "lat": 32.79792,
-   "lng": 131.92622,
+   "lat": 32.80799,
+   "lng": 131.9595,
    "description": "日豐海岸國定公園內的沙灘。",
    "source_url": "https://j100s.com/nagisa.html",
    "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日豐海岸國定公園內的沙灘。"
@@ -2539,12 +2539,12 @@
    "name": "日豊海岸・小倉ケ浜",
    "prefecture": "宮崎県",
    "address": "宮崎県日向市",
-   "lat": 32.42289,
-   "lng": 131.62392,
+   "lat": 32.37857,
+   "lng": 131.63136,
    "description": "日向市綿長的沙灘，為衝浪勝地。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "日向市綿長的沙灘，為衝浪勝地。"
@@ -2647,12 +2647,12 @@
    "name": "二見ケ浦海岸",
    "prefecture": "沖縄県",
    "address": "沖縄県島尻郡伊是名村",
-   "lat": 26.92833,
-   "lng": 127.94122,
+   "lat": 26.91358,
+   "lng": 127.94499,
    "description": "伊是名島南岸約1公里海岸，海中立有「海ギタラ」奇岩。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "伊是名島南岸約1公里海岸，海中立有「海ギタラ」奇岩。"
@@ -2674,12 +2674,12 @@
    "name": "イーフ",
    "prefecture": "沖縄県",
    "address": "沖縄県島尻郡仲里村(久米島町)",
-   "lat": 26.34067,
-   "lng": 126.80503,
+   "lat": 26.33224,
+   "lng": 126.81083,
    "description": "久米島東岸約2公里的白沙灘，退潮時可走向遠處。",
    "source_url": "https://j100s.com/nagisa.html",
-   "coord_precision": "approximate",
-   "coord_level": "municipality",
+   "coord_precision": "exact",
+   "coord_level": "site",
    "i18n": {
     "zh-Hant": {
      "description": "久米島東岸約2公里的白沙灘，退潮時可走向遠處。"
