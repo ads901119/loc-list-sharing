@@ -14,7 +14,9 @@ const norm = s => { let o = ''; for (const c of String(s ?? '').normalize('NFKC'
   const n = c.charCodeAt(0); o += VMAP[c] || (n >= 0x30a1 && n <= 0x30f6 ? String.fromCharCode(n - 0x60) : c); } return o; };
 
 // A data file of this site. A passing fault of the network or the server is tried again twice, after 0.5 and 1.5 seconds.
+// The data files carry the version of the page (tools/stamp.py), so that they match its scripts. Map tiles keep their plain address and stay cached.
 async function getFile(u) {
+  const v = document.documentElement.dataset.v; if (v && u.endsWith('.json')) u += '?v=' + v;
   for (let i = 0; ; i++) {
     const r = await fetch(u).catch(e => { if (i === 2) throw e; });
     if (r?.ok) return r; if (r && (i === 2 || r.status < 500 && r.status !== 429)) throw Error(u + ' ' + r.status);

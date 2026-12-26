@@ -34,6 +34,8 @@ node tests/serve.js 8000     # 打開 http://localhost:8000
 1. repo 的 **Settings → Pages → Build and deployment → Source** 選 **GitHub Actions**。
 2. 推到 `main`，或在 **Actions** 頁面手動執行「Deploy to GitHub Pages」。
 
+部署時，`tools/stamp.py` 會在網頁載入的程式、樣式和資料檔網址加上這次提交的版本號，瀏覽器就不會把新網頁和暫存的舊檔案混用。底圖圖磚（`public/map/` 裡的 `.bin` 和 `.webp`）不加版本號，會一直用暫存；如果重新製作底圖，圖磚要換新檔名。
+
 GitHub Free 帳號的 Pages 只支援公開的 repo；私人 repo 需要 GitHub Pro 以上。
 
 ## 開啟登入和分享（Firebase）
