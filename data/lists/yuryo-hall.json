@@ -1,0 +1,2485 @@
+{
+ "id": "yuryo-hall",
+ "name": "音響家が選ぶ優良ホール100選",
+ "description": "日本音響家協會自2000年4月起評選的優良演出場館，標準不是名氣，而是設備維護得當、工作人員專業又好合作。名單持續增補，2026年4月1日時共列出91座。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E5%84%AA%E8%89%AF%E3%83%9B%E3%83%BC%E3%83%AB100%E9%81%B8",
+  "https://www.seas-jp.org/%E5%84%AA%E8%89%AF%E3%83%9B%E3%83%BC%E3%83%AB100%E9%81%B8/",
+  "https://j100s.com/hall.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "日本音響家協會自2000年4月起評選的優良演出場館，標準不是名氣，而是設備維護得當、工作人員專業又好合作。名單持續增補，2026年4月1日時共列出91座。"
+  },
+  "zh-Hans": {
+   "description": "日本音响家协会自2000年4月起评选的优良演出场馆，标准不是名气，而是设备维护得当、工作人员专业又好合作。名单持续增补，2026年4月1日时共列出91座。"
+  },
+  "en": {
+   "name": "100 Fine Halls Chosen by Sound Engineers",
+   "description": "Theatres and halls that the Japan Sound Engineers Association has been selecting since April 2000 for well-kept equipment and skilled, helpful staff. The list is still growing and named 91 halls as of 1 April 2026."
+  },
+  "ja": {
+   "description": "日本音響家協会が2000年4月から選定している、使いやすい劇場・ホールの一覧。設備の維持管理や運用スタッフの技術と対応を基準とする。追加が続いており、2026年4月1日現在の掲載は91館。",
+   "name": "音響家が選ぶ優良ホール100選"
+  }
+ },
+ "places": [
+  {
+   "id": "yuryo-hall-001",
+   "name": "浦河町総合文化会館",
+   "prefecture": "北海道",
+   "address": "北海道浦河町",
+   "lat": 42.16261,
+   "lng": 142.77519,
+   "description": "位於浦河町的綜合文化會館，為當地的公演場地。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Urakawa Cultural Hall",
+     "description": "The cultural centre and performance hall of Urakawa, a town in the Hidaka area of Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於浦河町的綜合文化會館，為當地的公演場地。"
+    },
+    "zh-Hans": {
+     "description": "位于浦河町的综合文化会馆，为当地的公演场地。"
+    },
+    "ja": {
+     "description": "浦河町の大通にある総合文化会館。公演などに使われる町のホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-002",
+   "name": "旭川市大雪クリスタルホール",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.760075,
+   "lng": 142.350951,
+   "description": "由音樂堂、旭川市博物館與國際會議場組成的複合文化設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82%E5%A4%A7%E9%9B%AA%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahikawa Taisetsu Crystal Hall",
+     "description": "A complex bringing together a concert hall, the Asahikawa City Museum and an international conference hall."
+    },
+    "zh-Hant": {
+     "description": "由音樂堂、旭川市博物館與國際會議場組成的複合文化設施。"
+    },
+    "zh-Hans": {
+     "description": "由音乐堂、旭川市博物馆与国际会议场组成的复合文化设施。"
+    },
+    "ja": {
+     "description": "音楽堂、旭川市博物館、国際会議場からなる複合施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-003",
+   "name": "だて歴史の杜カルチャーセンター",
+   "prefecture": "北海道",
+   "address": "北海道伊達市",
+   "lat": 42.47172,
+   "lng": 140.8771,
+   "description": "1994年落成的文化設施，是綜合公園「伊達歷史之杜」的核心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A0%E3%81%A6%E6%AD%B4%E5%8F%B2%E3%81%AE%E6%9D%9C%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Date Rekishi no Mori Cultural Center",
+     "description": "A cultural centre completed in 1994 as the core of the Date Rekishi no Mori park."
+    },
+    "zh-Hant": {
+     "description": "1994年落成的文化設施，是綜合公園「伊達歷史之杜」的核心。"
+    },
+    "zh-Hans": {
+     "description": "1994年落成的文化设施，是综合公园「伊达历史之杜」的核心。"
+    },
+    "ja": {
+     "description": "総合公園「だて歴史の杜」の中核として1994年に落成した文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-004",
+   "name": "札幌市教育文化会館",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.059517,
+   "lng": 141.336936,
+   "description": "札幌市中央區的文化設施，大廳設有花道與樂池，亦可搭設能舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%95%99%E8%82%B2%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Education and Culture Hall",
+     "description": "A city arts centre whose main hall has a kabuki walkway and orchestra pit, and which can set up a Noh stage."
+    },
+    "zh-Hant": {
+     "description": "札幌市中央區的文化設施，大廳設有花道與樂池，亦可搭設能舞台。"
+    },
+    "zh-Hans": {
+     "description": "札幌市中央区的文化设施，大厅设有花道与乐池，亦可搭设能舞台。"
+    },
+    "ja": {
+     "description": "札幌市中央区の文化施設。大ホールは花道やオーケストラピットを備え、仮設の能舞台も組める。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-005",
+   "name": "朝日町サンライズホール",
+   "prefecture": "北海道",
+   "address": "北海道士別市",
+   "lat": 44.117255,
+   "lng": 142.595152,
+   "description": "1994年於舊朝日町開館的表演廳，以自主企劃演出、深耕地方而獲好評。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%95%E3%81%B2%E3%82%B5%E3%83%B3%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahi Sunrise Hall",
+     "description": "A hall opened in 1994 in the former town of Asahi, praised for its own productions and close ties with the community."
+    },
+    "zh-Hant": {
+     "description": "1994年於舊朝日町開館的表演廳，以自主企劃演出、深耕地方而獲好評。"
+    },
+    "zh-Hans": {
+     "description": "1994年于旧朝日町开馆的表演厅，以自主企划演出、深耕地方而获好评。"
+    },
+    "ja": {
+     "description": "1994年に旧朝日町に開館したホール。自主事業に力を入れ、地域に根ざした運営で評価されている。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-006",
+   "name": "札幌サンプラザホール",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.090667,
+   "lng": 141.341481,
+   "description": "札幌市北區的複合設施，設有音樂廳、住宿、泳池與文化教室。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E3%82%B5%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Sunplaza Hall",
+     "description": "A complex in Kita Ward, Sapporo, with a concert hall, lodging, a pool and culture classes."
+    },
+    "zh-Hant": {
+     "description": "札幌市北區的複合設施，設有音樂廳、住宿、泳池與文化教室。"
+    },
+    "zh-Hans": {
+     "description": "札幌市北区的复合设施，设有音乐厅、住宿、泳池与文化教室。"
+    },
+    "ja": {
+     "description": "札幌市北区の複合施設。コンサートホールのほか、宿泊施設やプール、文化教室などを備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-007",
+   "name": "札幌コンサートホールKitara",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.044318,
+   "lng": 141.352284,
+   "description": "1997年於中島公園開館，為北海道首座音樂專用廳，採用道產木材，音響設計重現樂器原音。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%ABKitara",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Concert Hall Kitara",
+     "description": "Hokkaido's first hall built purely for music, opened in Nakajima Park in 1997 and lined with local wood."
+    },
+    "zh-Hant": {
+     "description": "1997年於中島公園開館，為北海道首座音樂專用廳，採用道產木材，音響設計重現樂器原音。"
+    },
+    "zh-Hans": {
+     "description": "1997年于中岛公园开馆，为北海道首座音乐专用厅，采用道产木材，音响设计重现乐器原音。"
+    },
+    "ja": {
+     "description": "1997年に中島公園に開館した道内初の音楽専用ホール。道産木材を使い、生の音を生かす音響設計。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-008",
+   "name": "北広島市芸術文化ホール・花ホール",
+   "prefecture": "北海道",
+   "address": "北海道北広島市",
+   "lat": 42.97927,
+   "lng": 141.56524,
+   "description": "北廣島市中央的市立藝術文化會館，附設名為「花廳」的表演廳。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitahiroshima Arts and Culture Hall (Hana Hall)",
+     "description": "The city arts centre of Kitahiroshima, Hokkaido, with a performance space called Hana Hall."
+    },
+    "zh-Hant": {
+     "description": "北廣島市中央的市立藝術文化會館，附設名為「花廳」的表演廳。"
+    },
+    "zh-Hans": {
+     "description": "北广岛市中央的市立艺术文化会馆，附设名为「花厅」的表演厅。"
+    },
+    "ja": {
+     "description": "北広島市の中央にある市の文化施設。「花ホール」と呼ばれる公演ホールをもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-009",
+   "name": "斜里町公民館・ゆめホール知床",
+   "prefecture": "北海道",
+   "address": "北海道斜里町",
+   "lat": 43.91158,
+   "lng": 144.67233,
+   "description": "斜里町的公民館兼表演廳，名為「夢廳知床」。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yume Hall Shiretoko",
+     "description": "A community centre and hall in the town of Shari, at the foot of the Shiretoko Peninsula."
+    },
+    "zh-Hant": {
+     "description": "斜里町的公民館兼表演廳，名為「夢廳知床」。"
+    },
+    "zh-Hans": {
+     "description": "斜里町的公民馆兼表演厅，名为「梦厅知床」。"
+    },
+    "ja": {
+     "description": "斜里町の公民館で、「ゆめホール知床」の名をもつホール施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-010",
+   "name": "札幌市生涯学習総合センター「ちえりあ」",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.08825,
+   "lng": 141.27458,
+   "description": "2000年開館的終身學習據點，暱稱「Chieria」，開設各類市民講座。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E5%B8%82%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E7%B7%8F%E5%90%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Lifelong Learning Center Chieria",
+     "description": "A lifelong learning centre opened in 2000 in Nishi Ward, Sapporo, offering a wide range of courses."
+    },
+    "zh-Hant": {
+     "description": "2000年開館的終身學習據點，暱稱「Chieria」，開設各類市民講座。"
+    },
+    "zh-Hans": {
+     "description": "2000年开馆的终身学习据点，暱称「Chieria」，开设各类市民讲座。"
+    },
+    "ja": {
+     "description": "2000年に開館した生涯学習の拠点。愛称は「ちえりあ」で、市民向けの多彩な講座を開く。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-011",
+   "name": "音更町文化センター",
+   "prefecture": "北海道",
+   "address": "北海道音更町",
+   "lat": 42.96594,
+   "lng": 143.20064,
+   "description": "位於十勝地區音更町的町立文化會館，1986年開館。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otofuke Cultural Center",
+     "description": "The cultural centre and hall of Otofuke, a town in Hokkaido's Tokachi area, opened in 1986."
+    },
+    "zh-Hant": {
+     "description": "位於十勝地區音更町的町立文化會館，1986年開館。"
+    },
+    "zh-Hans": {
+     "description": "位于十胜地区音更町的町立文化会馆，1986年开馆。"
+    },
+    "ja": {
+     "description": "十勝の音更町にある文化センターのホール。1986年に開館した。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-012",
+   "name": "帯広市民文化ホール",
+   "prefecture": "北海道",
+   "address": "北海道帯広市",
+   "lat": 42.919127,
+   "lng": 143.198385,
+   "description": "帶廣車站周邊再開發時興建的文化會館，設有音樂會表演廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E5%BA%83%E5%B8%82%E6%B0%91%E6%96%87%E5%8C%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obihiro Civic Culture Hall",
+     "description": "A cultural centre with a concert hall, built as part of the renewal of the area around Obihiro Station."
+    },
+    "zh-Hant": {
+     "description": "帶廣車站周邊再開發時興建的文化會館，設有音樂會表演廳。"
+    },
+    "zh-Hans": {
+     "description": "带广车站周边再开发时兴建的文化会馆，设有音乐会表演厅。"
+    },
+    "ja": {
+     "description": "帯広駅周辺の整備にあわせてつくられた、コンサートホールをもつ文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-013",
+   "name": "まなみーる岩見沢市民会館・文化センター",
+   "prefecture": "北海道",
+   "address": "北海道岩見沢市",
+   "lat": 43.19711,
+   "lng": 141.7681,
+   "description": "市民會館與文化中心合一的設施，暱稱「Manamiru」由小學生命名，取自日語的「學」與「看」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E8%A6%8B%E6%B2%A2%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8%E3%83%BB%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Manamiru (Iwamizawa Civic Hall and Cultural Center)",
+     "description": "A civic hall and cultural centre in one. A schoolchild coined its nickname from the words for learn and see."
+    },
+    "zh-Hant": {
+     "description": "市民會館與文化中心合一的設施，暱稱「Manamiru」由小學生命名，取自日語的「學」與「看」。"
+    },
+    "zh-Hans": {
+     "description": "市民会馆与文化中心合一的设施，暱称「Manamiru」由小学生命名，取自日语的「学」与「看」。"
+    },
+    "ja": {
+     "description": "市民会館と文化センターを併せた施設。愛称は「学ぶ」と「見る」を合わせた小学生の案。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-014",
+   "name": "札幌文化芸術劇場「hitaru」",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.06287,
+   "lng": 141.35576,
+   "description": "擁有2302席與北海道首座多面舞台的劇場，上演歌劇、芭蕾與音樂劇。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E6%96%87%E5%8C%96%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Cultural Arts Theater hitaru",
+     "description": "A 2,302-seat theatre with Hokkaido's first multi-stage system, used for opera, ballet and musicals."
+    },
+    "zh-Hant": {
+     "description": "擁有2302席與北海道首座多面舞台的劇場，上演歌劇、芭蕾與音樂劇。"
+    },
+    "zh-Hans": {
+     "description": "拥有2302席与北海道首座多面舞台的剧场，上演歌剧、芭蕾与音乐剧。"
+    },
+    "ja": {
+     "description": "2302席の劇場。北海道初の多面舞台を備え、オペラやバレエ、ミュージカルを上演する。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-015",
+   "name": "名寄市民文化センター「EN-RAY(エンレイ)ホール」",
+   "prefecture": "北海道",
+   "address": "北海道名寄市",
+   "lat": 44.3521,
+   "lng": 142.44414,
+   "description": "名寄市的市民文化中心，設有暱稱「EN-RAY」的表演廳。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nayoro Civic Culture Center EN-RAY Hall",
+     "description": "The civic cultural centre of Nayoro in northern Hokkaido, home to a hall known as EN-RAY."
+    },
+    "zh-Hant": {
+     "description": "名寄市的市民文化中心，設有暱稱「EN-RAY」的表演廳。"
+    },
+    "zh-Hans": {
+     "description": "名寄市的市民文化中心，设有暱称「EN-RAY」的表演厅。"
+    },
+    "ja": {
+     "description": "名寄市の市民文化センター。「EN-RAY（エンレイ）ホール」の愛称で親しまれるホールをもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-016",
+   "name": "遠軽町芸術文化交流プラザ「メトロプラザ」",
+   "prefecture": "北海道",
+   "address": "北海道遠軽町",
+   "lat": 44.05902,
+   "lng": 143.52053,
+   "description": "位於遠輕町的藝術文化交流設施，暱稱「Metro Plaza」。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Engaru Arts and Culture Plaza (Metro Plaza)",
+     "description": "An arts and cultural exchange centre in Engaru, a town in Hokkaido's Okhotsk region."
+    },
+    "zh-Hant": {
+     "description": "位於遠輕町的藝術文化交流設施，暱稱「Metro Plaza」。"
+    },
+    "zh-Hans": {
+     "description": "位于远轻町的艺术文化交流设施，暱称「Metro Plaza」。"
+    },
+    "ja": {
+     "description": "遠軽町の芸術文化交流施設。愛称は「メトロプラザ」。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-017",
+   "name": "たかすメロディーホール",
+   "prefecture": "北海道",
+   "address": "北海道鷹栖町",
+   "lat": 43.83996,
+   "lng": 142.35457,
+   "description": "位於鷹栖町的公演廳，以「旋律」命名。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takasu Melody Hall",
+     "description": "A performance hall in the town of Takasu, Hokkaido, with melody in its name."
+    },
+    "zh-Hant": {
+     "description": "位於鷹栖町的公演廳，以「旋律」命名。"
+    },
+    "zh-Hans": {
+     "description": "位于鹰栖町的公演厅，以「旋律」命名。"
+    },
+    "ja": {
+     "description": "鷹栖町にある公演ホール。名は「メロディー」にちなむ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-018",
+   "name": "中新田バッハホール",
+   "prefecture": "宮城県",
+   "address": "宮城県加美町",
+   "lat": 38.568453,
+   "lng": 140.865981,
+   "description": "1981年開館、人稱「田中央的音樂廳」，設有684席大廳與管風琴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%96%B0%E7%94%B0%E3%83%90%E3%83%83%E3%83%8F%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakaniida Bach Hall",
+     "description": "A 684-seat concert hall with a pipe organ, opened in 1981 and known as the concert hall among the rice fields."
+    },
+    "zh-Hant": {
+     "description": "1981年開館、人稱「田中央的音樂廳」，設有684席大廳與管風琴。"
+    },
+    "zh-Hans": {
+     "description": "1981年开馆、人称「田中央的音乐厅」，设有684席大厅与管风琴。"
+    },
+    "ja": {
+     "description": "1981年に開館した「田んぼの中のコンサートホール」。684席の大ホールにパイプオルガンを備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-019",
+   "name": "那須野が原ハーモニーホール",
+   "prefecture": "栃木県",
+   "address": "栃木県大田原市",
+   "lat": 36.872435,
+   "lng": 140.007649,
+   "description": "1994年由大田原市與西那須野町共同開設的音樂廳，小廳呈球形，大廳於2013年設置法式管風琴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E9%87%8E%E3%81%8C%E5%8E%9F%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nasunogahara Harmony Hall",
+     "description": "A concert hall opened jointly by two municipalities in 1994, with a spherical small hall and, since 2013, a French-style pipe organ."
+    },
+    "zh-Hant": {
+     "description": "1994年由大田原市與西那須野町共同開設的音樂廳，小廳呈球形，大廳於2013年設置法式管風琴。"
+    },
+    "zh-Hans": {
+     "description": "1994年由大田原市与西那须野町共同开设的音乐厅，小厅呈球形，大厅于2013年设置法式管风琴。"
+    },
+    "ja": {
+     "description": "1994年に大田原市と旧西那須野町が共同で開いたホール。球形の小ホールと、2013年にフランス式パイプオルガンが入った大ホールがある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-020",
+   "name": "栃木県総合文化センター",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.56372,
+   "lng": 139.88281,
+   "description": "1991年於宇都宮市役所舊址落成的縣立文化設施，主廳有1604席，另有最多512席的副廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E7%9C%8C%E7%B7%8F%E5%90%88%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tochigi Prefectural Culture Center",
+     "description": "A prefectural arts centre completed in 1991 on the old city hall site, with halls of 1,604 and up to 512 seats."
+    },
+    "zh-Hant": {
+     "description": "1991年於宇都宮市役所舊址落成的縣立文化設施，主廳有1604席，另有最多512席的副廳。"
+    },
+    "zh-Hans": {
+     "description": "1991年于宇都宫市役所旧址落成的县立文化设施，主厅有1604席，另有最多512席的副厅。"
+    },
+    "ja": {
+     "description": "1991年、宇都宮市役所の旧庁舎跡に完成した県立の文化施設。1604席のメインホールと、512席のサブホールがある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-021",
+   "name": "彩の国さいたま芸術劇場",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市",
+   "lat": 35.877049,
+   "lng": 139.621943,
+   "description": "建築師香山壽夫設計的縣立綜合劇場，曾上演許多蜷川幸雄執導的戲劇。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitama Arts Theater",
+     "description": "A prefectural theatre complex designed by Hisao Kohyama, where director Yukio Ninagawa staged many of his plays."
+    },
+    "zh-Hant": {
+     "description": "建築師香山壽夫設計的縣立綜合劇場，曾上演許多蜷川幸雄執導的戲劇。"
+    },
+    "zh-Hans": {
+     "description": "建筑师香山寿夫设计的县立综合剧场，曾上演许多蜷川幸雄执导的戏剧。"
+    },
+    "ja": {
+     "description": "香山壽夫が設計した県立の劇場。芸術監督を務めた蜷川幸雄の演劇が数多く上演された。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-022",
+   "name": "埼玉会館",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市",
+   "lat": 35.857589,
+   "lng": 139.652242,
+   "description": "源自1926年落成的公會堂，現有建築由前川國男設計，1966年落成，以木質內裝與優美音響著稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitama Hall",
+     "description": "A hall dating back to 1926. The present building by Kunio Maekawa opened in 1966 and is prized for its acoustics."
+    },
+    "zh-Hant": {
+     "description": "源自1926年落成的公會堂，現有建築由前川國男設計，1966年落成，以木質內裝與優美音響著稱。"
+    },
+    "zh-Hans": {
+     "description": "源自1926年落成的公会堂，现有建筑由前川国男设计，1966年落成，以木质内装与优美音响著称。"
+    },
+    "ja": {
+     "description": "1926年に始まる歴史あるホール。現在の建物は前川國男の設計で1966年に落成し、木の内装と響きの良さで知られる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-023",
+   "name": "松戸市民劇場",
+   "prefecture": "千葉県",
+   "address": "千葉県松戸市",
+   "lat": 35.785042,
+   "lng": 139.897498,
+   "description": "1981年落成、可容納332人的松戶市立小型劇場兼音樂廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82%E6%B0%91%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsudo Citizens' Theater",
+     "description": "A small theatre and concert hall seating 332, completed in 1981 in central Matsudo."
+    },
+    "zh-Hant": {
+     "description": "1981年落成、可容納332人的松戶市立小型劇場兼音樂廳。"
+    },
+    "zh-Hans": {
+     "description": "1981年落成、可容纳332人的松户市立小型剧场兼音乐厅。"
+    },
+    "ja": {
+     "description": "1981年に完成した、332人収容の松戸市の音楽ホール兼小劇場。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-024",
+   "name": "千葉県文化会館",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.60325,
+   "lng": 140.127028,
+   "description": "大高正人設計，1967年落成的文化會館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba Prefectural Cultural Hall",
+     "description": "A 1967 cultural hall by the architect Otaka Masato."
+    },
+    "zh-Hant": {
+     "description": "大高正人設計，1967年落成的文化會館。"
+    },
+    "zh-Hans": {
+     "description": "大高正人设计，1967年落成的文化会馆。"
+    },
+    "ja": {
+     "description": "大高正人の設計で1967年にできた文化会館。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-025",
+   "name": "千葉県東総文化会館",
+   "prefecture": "千葉県",
+   "address": "千葉県旭市",
+   "lat": 35.71325,
+   "lng": 140.64903,
+   "description": "位於旭市的千葉縣立文化會館，設有演出廳堂。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba Prefectural Toso Cultural Hall",
+     "description": "A cultural hall run by Chiba Prefecture in the city of Asahi."
+    },
+    "zh-Hant": {
+     "description": "位於旭市的千葉縣立文化會館，設有演出廳堂。"
+    },
+    "zh-Hans": {
+     "description": "位于旭市的千叶县立文化会馆，设有演出厅堂。"
+    },
+    "ja": {
+     "description": "旭市にある千葉県の文化会館。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-026",
+   "name": "青葉の森公園芸術文化ホール",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.597923,
+   "lng": 140.138827,
+   "description": "位於青葉之森公園內的多功能廳，備有可組裝的能劇舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E8%91%89%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92%E8%8A%B8%E8%A1%93%E6%96%87%E5%8C%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aobanomori Park Art and Culture Hall",
+     "description": "A multi-purpose hall in Aobanomori Park, equipped with a Noh stage that can be assembled for performances."
+    },
+    "zh-Hant": {
+     "description": "位於青葉之森公園內的多功能廳，備有可組裝的能劇舞台。"
+    },
+    "zh-Hans": {
+     "description": "位于青叶之森公园内的多功能厅，备有可组装的能剧舞台。"
+    },
+    "ja": {
+     "description": "青葉の森公園にある多目的ホール。組み立て式の能舞台を備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-027",
+   "name": "千葉県南総文化ホール",
+   "prefecture": "千葉県",
+   "address": "千葉県館山市",
+   "lat": 34.99007,
+   "lng": 139.87412,
+   "description": "位於館山市北條的千葉縣立文化廳堂。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba Prefectural Nanso Cultural Hall",
+     "description": "A cultural hall run by Chiba Prefecture in Hojo, Tateyama."
+    },
+    "zh-Hant": {
+     "description": "位於館山市北條的千葉縣立文化廳堂。"
+    },
+    "zh-Hans": {
+     "description": "位于馆山市北条的千叶县立文化厅堂。"
+    },
+    "ja": {
+     "description": "館山市北条にある千葉県の文化ホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-028",
+   "name": "府中の森芸術劇場",
+   "prefecture": "東京都",
+   "address": "東京都府中市",
+   "lat": 35.6733,
+   "lng": 139.492664,
+   "description": "設有「夢」、「維也納」、「故鄉」三座廳堂的文化設施，音響設備備受音樂人好評。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E3%81%AE%E6%A3%AE%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fuchu-no-Mori Art Theatre",
+     "description": "An arts centre with three halls, well regarded by musicians for its sound equipment."
+    },
+    "zh-Hant": {
+     "description": "設有「夢」、「維也納」、「故鄉」三座廳堂的文化設施，音響設備備受音樂人好評。"
+    },
+    "zh-Hans": {
+     "description": "设有「梦」、「维也纳」、「故乡」三座厅堂的文化设施，音响设备备受音乐人好评。"
+    },
+    "ja": {
+     "description": "どりーむホール、ウィーンホール、ふるさとホールの3つを備え、音響設備の評価が高い文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-029",
+   "name": "東京芸術劇場",
+   "prefecture": "東京都",
+   "address": "東京都豊島区",
+   "lat": 35.729674,
+   "lng": 139.708001,
+   "description": "1990年落成的都立劇場，音樂廳有1999席，並設有126音栓、世界最大級的管風琴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Metropolitan Theatre",
+     "description": "A city-run arts centre finished in 1990, with a 1,999-seat concert hall and one of the world's largest pipe organs."
+    },
+    "zh-Hant": {
+     "description": "1990年落成的都立劇場，音樂廳有1999席，並設有126音栓、世界最大級的管風琴。"
+    },
+    "zh-Hans": {
+     "description": "1990年落成的都立剧场，音乐厅有1999席，并设有126音栓、世界最大级的管风琴。"
+    },
+    "ja": {
+     "description": "1990年に完成した都立の劇場。1999席のコンサートホールに、126ストップの世界最大級のパイプオルガンがある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-030",
+   "name": "世田谷パブリックシアター",
+   "prefecture": "東京都",
+   "address": "東京都世田谷区",
+   "lat": 35.643887,
+   "lng": 139.669647,
+   "description": "位於太子堂Carrot Tower內的公共劇場，1997年開幕，有約600席的主劇場與小劇場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Setagaya Public Theatre",
+     "description": "A public theatre in the Carrot Tower, opened in 1997, with a main stage of about 600 seats and a smaller one."
+    },
+    "zh-Hant": {
+     "description": "位於太子堂Carrot Tower內的公共劇場，1997年開幕，有約600席的主劇場與小劇場。"
+    },
+    "zh-Hans": {
+     "description": "位于太子堂Carrot Tower内的公共剧场，1997年开幕，有约600席的主剧场与小剧场。"
+    },
+    "ja": {
+     "description": "太子堂のキャロットタワー内にある公共劇場。1997年に開場し、約600席の主劇場と小劇場をもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-031",
+   "name": "日本製鉄紀尾井ホール",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.6818,
+   "lng": 139.73249,
+   "description": "1995年開館的音樂廳，設有800席的古典音樂專用廳與250席的日本傳統音樂小廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%89%84%E7%B4%80%E5%B0%BE%E4%BA%95%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nippon Steel Kioi Hall",
+     "description": "A concert venue opened in 1995, with an 800-seat hall for classical music and a 250-seat hall for Japanese music."
+    },
+    "zh-Hant": {
+     "description": "1995年開館的音樂廳，設有800席的古典音樂專用廳與250席的日本傳統音樂小廳。"
+    },
+    "zh-Hans": {
+     "description": "1995年开馆的音乐厅，设有800席的古典音乐专用厅与250席的日本传统音乐小厅。"
+    },
+    "ja": {
+     "description": "1995年に開館。800席のクラシック専用ホールと250席の邦楽専用小ホールからなる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-032",
+   "name": "かめありリリオホール",
+   "prefecture": "東京都",
+   "address": "東京都葛飾区",
+   "lat": 35.76651,
+   "lng": 139.84859,
+   "description": "位於東京都葛飾區龜有的文化展演廳。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kameari Lirio Hall",
+     "description": "A performing arts hall in Kameari, Katsushika Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都葛飾區龜有的文化展演廳。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都葛饰区龟有的文化展演厅。"
+    },
+    "ja": {
+     "description": "東京都葛飾区亀有にある文化ホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-033",
+   "name": "横浜アリーナ",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.512272,
+   "lng": 139.620192,
+   "description": "1989年為紀念橫濱市制百年而開館，最多可容納1萬7000人的多功能場館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Arena",
+     "description": "A venue for up to 17,000 people, opened in 1989 for the centenary of the city of Yokohama."
+    },
+    "zh-Hant": {
+     "description": "1989年為紀念橫濱市制百年而開館，最多可容納1萬7000人的多功能場館。"
+    },
+    "zh-Hans": {
+     "description": "1989年为纪念横滨市制百年而开馆，最多可容纳1万7000人的多功能场馆。"
+    },
+    "ja": {
+     "description": "横浜市制100周年の1989年に開館した、最大1万7000人収容の多目的ホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-034",
+   "name": "富士市文化会館ロゼシアター",
+   "prefecture": "静岡県",
+   "address": "静岡県富士市",
+   "lat": 35.158701,
+   "lng": 138.66819,
+   "description": "設有大、中、小三座廳堂的富士市文化會館，大廳1,632席以音樂為主，中廳700席以戲劇為主。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8%E3%83%AD%E3%82%BC%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fuji City Cultural Center Rose Theatre",
+     "description": "A cultural centre in Fuji with three halls: 1,632 seats mainly for music, 700 for drama, and a small hall."
+    },
+    "zh-Hant": {
+     "description": "設有大、中、小三座廳堂的富士市文化會館，大廳1,632席以音樂為主，中廳700席以戲劇為主。"
+    },
+    "zh-Hans": {
+     "description": "设有大、中、小三座厅堂的富士市文化会馆，大厅1,632席以音乐为主，中厅700席以戏剧为主。"
+    },
+    "ja": {
+     "description": "大・中・小の3つのホールをもつ文化会館。大ホールは1,632席で音楽、中ホールは700席で演劇を主とする。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-035",
+   "name": "焼津市文化会館",
+   "prefecture": "静岡県",
+   "address": "静岡県焼津市",
+   "lat": 34.86453,
+   "lng": 138.30536,
+   "description": "設有1,310席大廳的文化會館，與圖書館、歷史民俗資料館及小泉八雲紀念館相鄰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%84%BC%E6%B4%A5%E5%B8%82%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yaizu Cultural Hall",
+     "description": "A hall with 1,310 seats in a cultural centre that also houses a library, a history museum and the Lafcadio Hearn museum."
+    },
+    "zh-Hant": {
+     "description": "設有1,310席大廳的文化會館，與圖書館、歷史民俗資料館及小泉八雲紀念館相鄰。"
+    },
+    "zh-Hans": {
+     "description": "设有1,310席大厅的文化会馆，与图书馆、历史民俗资料馆及小泉八云纪念馆相邻。"
+    },
+    "ja": {
+     "description": "1,310席の大ホールをもつ会館。図書館や歴史民俗資料館、小泉八雲記念館と一体の文化センターにある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-036",
+   "name": "まつもと市民芸術館",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.230206,
+   "lng": 137.97465,
+   "description": "伊東豐雄設計、2004年開館的劇場，主廳為馬蹄形，也是小澤征爾松本音樂節的主要會場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A4%E3%82%82%E3%81%A8%E5%B8%82%E6%B0%91%E8%8A%B8%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Performing Arts Centre",
+     "description": "A theatre designed by Toyo Ito, opened in 2004, and a main venue of the Seiji Ozawa Matsumoto Festival."
+    },
+    "zh-Hant": {
+     "description": "伊東豐雄設計、2004年開館的劇場，主廳為馬蹄形，也是小澤征爾松本音樂節的主要會場。"
+    },
+    "zh-Hans": {
+     "description": "伊东丰雄设计、2004年开馆的剧场，主厅为马蹄形，也是小泽征尔松本音乐节的主要会场。"
+    },
+    "ja": {
+     "description": "伊東豊雄が設計し、2004年に開館した劇場。馬蹄形の主ホールをもち、セイジ・オザワ松本フェスティバルの会場となる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-037",
+   "name": "新潟市民芸術文化会館・りゅーとぴあ",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.913452,
+   "lng": 139.040472,
+   "description": "位於白山公園的表演藝術中心，1998年開館，設有音樂廳、劇場與能樂堂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82%E6%B0%91%E8%8A%B8%E8%A1%93%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryutopia Niigata City Performing Arts Center",
+     "description": "A performing arts centre in Hakusan Park, opened in 1998, with a concert hall, a theatre and a Noh stage."
+    },
+    "zh-Hant": {
+     "description": "位於白山公園的表演藝術中心，1998年開館，設有音樂廳、劇場與能樂堂。"
+    },
+    "zh-Hans": {
+     "description": "位于白山公园的表演艺术中心，1998年开馆，设有音乐厅、剧场与能乐堂。"
+    },
+    "ja": {
+     "description": "白山公園にある1998年開館の文化施設。コンサートホール、劇場、能楽堂を備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-038",
+   "name": "新潟県民会館",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.913299,
+   "lng": 139.039112,
+   "description": "以新潟地震的捐款等興建、1967年開館的會館，大廳最多可容納1730人。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niigata Prefectural Civic Center",
+     "description": "A hall built with donations sent after the 1964 Niigata earthquake, opened in 1967 with up to 1,730 seats."
+    },
+    "zh-Hant": {
+     "description": "以新潟地震的捐款等興建、1967年開館的會館，大廳最多可容納1730人。"
+    },
+    "zh-Hans": {
+     "description": "以新潟地震的捐款等兴建、1967年开馆的会馆，大厅最多可容纳1730人。"
+    },
+    "ja": {
+     "description": "新潟地震に寄せられた義援金などをもとに建てられ、1967年に開館。大ホールは最大1730席。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-039",
+   "name": "黒部市国際文化センター・コラーレ",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.87939,
+   "lng": 137.45263,
+   "description": "1995年開館的文化會館，由建築師新居千秋設計，設有圓形的886席主廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E5%B8%82%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%A9%E3%83%BC%E3%83%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Colare, Kurobe City International Culture Center",
+     "description": "A cultural centre opened in 1995, designed by Chiaki Arai, with a round hall of 886 seats."
+    },
+    "zh-Hant": {
+     "description": "1995年開館的文化會館，由建築師新居千秋設計，設有圓形的886席主廳。"
+    },
+    "zh-Hans": {
+     "description": "1995年开馆的文化会馆，由建筑师新居千秋设计，设有圆形的886席主厅。"
+    },
+    "ja": {
+     "description": "1995年に開館した文化施設。設計は新居千秋で、円形の886席のホールを備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-040",
+   "name": "富山県民会館",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.69536,
+   "lng": 137.21239,
+   "description": "1964年以「產業與文化的殿堂」為號召開館的縣立會館，設有表演廳與展覽室。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama Kenminkaikan Hall",
+     "description": "A prefectural hall opened in 1964 as a home for industry and culture, with a theatre and galleries."
+    },
+    "zh-Hant": {
+     "description": "1964年以「產業與文化的殿堂」為號召開館的縣立會館，設有表演廳與展覽室。"
+    },
+    "zh-Hans": {
+     "description": "1964年以「产业与文化的殿堂」为号召开馆的县立会馆，设有表演厅与展览室。"
+    },
+    "ja": {
+     "description": "1964年に「産業と文化の殿堂」として開館した県立の会館。ホールや展示室を備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-041",
+   "name": "入善コスモホール",
+   "prefecture": "富山県",
+   "address": "富山県入善町",
+   "lat": 36.93417,
+   "lng": 137.50178,
+   "description": "位於入善町民會館內的600席表演廳，殘響時間為1.9秒。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E5%96%84%E7%94%BA%E6%B0%91%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nyuzen Cosmo Hall",
+     "description": "A 600-seat hall with a reverberation time of 1.9 seconds, inside the Nyuzen community centre."
+    },
+    "zh-Hant": {
+     "description": "位於入善町民會館內的600席表演廳，殘響時間為1.9秒。"
+    },
+    "zh-Hans": {
+     "description": "位于入善町民会馆内的600席表演厅，残响时间为1.9秒。"
+    },
+    "ja": {
+     "description": "入善町民会館にある600席のホール。残響時間は1.9秒。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-042",
+   "name": "新川文化ホール・ミラージュホール",
+   "prefecture": "富山県",
+   "address": "富山県魚津市",
+   "lat": 36.80432,
+   "lng": 137.408053,
+   "description": "位於魚津市、1994年開館的縣立文化會館，暱稱「Mirage Hall」，大廳以優良音響設備著稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E6%96%87%E5%8C%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mirage Hall, Niikawa Cultural Hall",
+     "description": "A prefectural cultural hall in Uozu opened in 1994, known as Mirage Hall and noted for its acoustics."
+    },
+    "zh-Hant": {
+     "description": "位於魚津市、1994年開館的縣立文化會館，暱稱「Mirage Hall」，大廳以優良音響設備著稱。"
+    },
+    "zh-Hans": {
+     "description": "位于鱼津市、1994年开馆的县立文化会馆，暱称「Mirage Hall」，大厅以优良音响设备著称。"
+    },
+    "ja": {
+     "description": "魚津市にある1994年開館の県立文化ホール。愛称は「ミラージュホール」で、大ホールは音響設備に優れる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-043",
+   "name": "富山市芸術文化ホール・オーバードホール",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.703464,
+   "lng": 137.213226,
+   "description": "擁有2196席的劇場，左右與後方皆設舞台，可迅速轉換大型布景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E8%8A%B8%E8%A1%93%E6%96%87%E5%8C%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aubade Hall, Toyama City Theater for Performing Arts",
+     "description": "A 2,196-seat theatre with side and rear stages that allow large sets to be changed quickly."
+    },
+    "zh-Hant": {
+     "description": "擁有2196席的劇場，左右與後方皆設舞台，可迅速轉換大型布景。"
+    },
+    "zh-Hans": {
+     "description": "拥有2196席的剧场，左右与后方皆设舞台，可迅速转换大型布景。"
+    },
+    "ja": {
+     "description": "2196席の劇場。主舞台の左右と奥にも舞台があり、大がかりな場面転換ができる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-044",
+   "name": "富山県教育文化会館",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.69607,
+   "lng": 137.20612,
+   "description": "1974年開館、設有約620席表演廳的多用途文化設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E6%95%99%E8%82%B2%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama Prefectural Education and Culture Hall",
+     "description": "A cultural centre opened in 1974 with a hall of about 620 seats."
+    },
+    "zh-Hant": {
+     "description": "1974年開館、設有約620席表演廳的多用途文化設施。"
+    },
+    "zh-Hans": {
+     "description": "1974年开馆、设有约620席表演厅的多用途文化设施。"
+    },
+    "ja": {
+     "description": "1974年に開館した、約620席のホールをもつ多目的の文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-045",
+   "name": "富山県高岡文化ホール",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.7501,
+   "lng": 137.02875,
+   "description": "1986年開館的縣立文化設施，設有約700席的大廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E9%AB%98%E5%B2%A1%E6%96%87%E5%8C%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama Prefectural Takaoka Cultural Hall",
+     "description": "A prefectural cultural centre in Takaoka, opened in 1986 with a main hall of about 700 seats."
+    },
+    "zh-Hant": {
+     "description": "1986年開館的縣立文化設施，設有約700席的大廳。"
+    },
+    "zh-Hans": {
+     "description": "1986年开馆的县立文化设施，设有约700席的大厅。"
+    },
+    "ja": {
+     "description": "1986年に開館した、約700席の大ホールをもつ県の多目的文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-046",
+   "name": "高岡市生涯学習センターホール",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.74289,
+   "lng": 137.0144,
+   "description": "高岡市終身學習中心的表演廳，位於複合設施「Wing Wing高岡」內。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takaoka Lifelong Learning Center Hall",
+     "description": "A hall in Takaoka's lifelong learning centre, inside the Wing Wing Takaoka complex."
+    },
+    "zh-Hant": {
+     "description": "高岡市終身學習中心的表演廳，位於複合設施「Wing Wing高岡」內。"
+    },
+    "zh-Hans": {
+     "description": "高冈市终身学习中心的表演厅，位于复合设施「Wing Wing高冈」内。"
+    },
+    "ja": {
+     "description": "複合施設「ウイング・ウイング高岡」にある、高岡市生涯学習センターのホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-047",
+   "name": "津幡町文化会館「シグナス」",
+   "prefecture": "石川県",
+   "address": "石川県津幡町",
+   "lat": 36.6636,
+   "lng": 136.7272,
+   "description": "設有802席大廳的津幡町文化會館，暱稱「Cygnus」取自町鳥天鵝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B9%A1%E7%94%BA%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsubata Town Cultural Hall Cygnus",
+     "description": "Tsubata's cultural hall with 802 seats, nicknamed Cygnus after the town's bird, the swan."
+    },
+    "zh-Hant": {
+     "description": "設有802席大廳的津幡町文化會館，暱稱「Cygnus」取自町鳥天鵝。"
+    },
+    "zh-Hans": {
+     "description": "设有802席大厅的津幡町文化会馆，暱称「Cygnus」取自町鸟天鹅。"
+    },
+    "ja": {
+     "description": "802席のホールをもつ津幡町の文化会館。愛称「シグナス」は町の鳥のハクチョウにちなむ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-048",
+   "name": "コスモアイル羽咋",
+   "prefecture": "石川県",
+   "address": "石川県羽咋市",
+   "lat": 36.89822,
+   "lng": 136.78837,
+   "description": "源自「以幽浮振興地方」構想的宇宙科學博物館，展示曾返回地球的太空艙，並設有900席大廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%A2%E3%82%A4%E3%83%AB%E7%BE%BD%E5%92%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cosmo Isle Hakui",
+     "description": "A space museum born of a town's UFO campaign, with a real Soviet capsule on show and a hall for 900."
+    },
+    "zh-Hant": {
+     "description": "源自「以幽浮振興地方」構想的宇宙科學博物館，展示曾返回地球的太空艙，並設有900席大廳。"
+    },
+    "zh-Hans": {
+     "description": "源自「以幽浮振兴地方」构想的宇宙科学博物馆，展示曾返回地球的太空舱，并设有900席大厅。"
+    },
+    "ja": {
+     "description": "「UFOで町おこし」から生まれた宇宙科学博物館。本物の宇宙カプセルを展示し、約900人収容のホールも併設する。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-049",
+   "name": "金沢21世紀美術館「シアター21」",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56148,
+   "lng": 136.657402,
+   "description": "位於金澤21世紀美術館地下的小劇場，圓形的美術館建築由SANAA設計，2004年開館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A221%E4%B8%96%E7%B4%80%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Theater 21, 21st Century Museum of Contemporary Art",
+     "description": "A small theatre beneath Kanazawa's circular contemporary art museum, designed by SANAA and opened in 2004."
+    },
+    "zh-Hant": {
+     "description": "位於金澤21世紀美術館地下的小劇場，圓形的美術館建築由SANAA設計，2004年開館。"
+    },
+    "zh-Hans": {
+     "description": "位于金泽21世纪美术馆地下的小剧场，圆形的美术馆建筑由SANAA设计，2004年开馆。"
+    },
+    "ja": {
+     "description": "2004年に開館した円形の美術館、金沢21世紀美術館の地下にある小劇場。建物は妹島和世と西沢立衛の設計。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-050",
+   "name": "金沢歌劇座",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.558872,
+   "lng": 136.658503,
+   "description": "設有1919席大廳的多用途劇場，2007年由金澤市觀光會館改為現名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E6%AD%8C%E5%8A%87%E5%BA%A7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa Theatre",
+     "description": "A multi-purpose theatre with 1,919 seats, known until 2007 as the Kanazawa City Tourist Hall."
+    },
+    "zh-Hant": {
+     "description": "設有1919席大廳的多用途劇場，2007年由金澤市觀光會館改為現名。"
+    },
+    "zh-Hans": {
+     "description": "设有1919席大厅的多用途剧场，2007年由金泽市观光会馆改为现名。"
+    },
+    "ja": {
+     "description": "1919席のホールをもつ多目的施設。2007年に金沢市観光会館から改称した。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-051",
+   "name": "金沢市アートホール",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.57631,
+   "lng": 136.64932,
+   "description": "位於金澤車站前大樓「Porte金澤」內的市立表演廳。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa City Art Hall",
+     "description": "A city-run hall inside the Porte Kanazawa building in front of Kanazawa Station."
+    },
+    "zh-Hant": {
+     "description": "位於金澤車站前大樓「Porte金澤」內的市立表演廳。"
+    },
+    "zh-Hans": {
+     "description": "位于金泽车站前大楼「Porte金泽」内的市立表演厅。"
+    },
+    "ja": {
+     "description": "金沢駅前のビル「ポルテ金沢」の中にある市のホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-052",
+   "name": "YURI文化情報交流館・ハートピア春江",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.1327,
+   "lng": 136.21266,
+   "description": "由764席大廳、小廳與圖書館組成的坂井市綜合文化設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2%E6%98%A5%E6%B1%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heartopia Harue",
+     "description": "A cultural centre in Sakai with a 764-seat hall, a smaller hall and a library."
+    },
+    "zh-Hant": {
+     "description": "由764席大廳、小廳與圖書館組成的坂井市綜合文化設施。"
+    },
+    "zh-Hans": {
+     "description": "由764席大厅、小厅与图书馆组成的坂井市综合文化设施。"
+    },
+    "ja": {
+     "description": "764席のホールと小ホール、図書館などからなる坂井市の複合文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-053",
+   "name": "みくに未来ホール",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.21705,
+   "lng": 136.15774,
+   "description": "位於三國町市民中心內的音樂廳，為舊三國文化未來館的後繼場館。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikuni Mirai Hall",
+     "description": "A hall inside the Mikuni Citizens' Center in Sakai, successor to the former Mikuni cultural hall."
+    },
+    "zh-Hant": {
+     "description": "位於三國町市民中心內的音樂廳，為舊三國文化未來館的後繼場館。"
+    },
+    "zh-Hans": {
+     "description": "位于三国町市民中心内的音乐厅，为旧三国文化未来馆的后继场馆。"
+    },
+    "ja": {
+     "description": "三国町のみくに市民センター内にあるホール。旧みくに文化未来館の後継施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-054",
+   "name": "稲沢市民会館",
+   "prefecture": "愛知県",
+   "address": "愛知県稲沢市",
+   "lat": 35.24533,
+   "lng": 136.80715,
+   "description": "1995年啟用、設有1,304席大廳的複合文化設施，現以命名權稱「名古屋文理大學文化論壇」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E6%B2%A2%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inazawa Civic Hall",
+     "description": "A cultural complex opened in 1995 with a 1,304-seat main hall, now named after Nagoya Bunri University under a naming deal."
+    },
+    "zh-Hant": {
+     "description": "1995年啟用、設有1,304席大廳的複合文化設施，現以命名權稱「名古屋文理大學文化論壇」。"
+    },
+    "zh-Hans": {
+     "description": "1995年启用、设有1,304席大厅的复合文化设施，现以命名权称「名古屋文理大学文化论坛」。"
+    },
+    "ja": {
+     "description": "1995年に開館した、1,304席の大ホールをもつ複合施設。命名権による名は「名古屋文理大学文化フォーラム」。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-055",
+   "name": "春日井市民会館",
+   "prefecture": "愛知県",
+   "address": "愛知県春日井市",
+   "lat": 35.24679,
+   "lng": 136.97252,
+   "description": "位於春日井市的市民會館，設有舉辦音樂會與戲劇等活動的廳堂。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasugai Civic Hall",
+     "description": "The civic hall of Kasugai, with an auditorium for concerts and stage events."
+    },
+    "zh-Hant": {
+     "description": "位於春日井市的市民會館，設有舉辦音樂會與戲劇等活動的廳堂。"
+    },
+    "zh-Hans": {
+     "description": "位于春日井市的市民会馆，设有举办音乐会与戏剧等活动的厅堂。"
+    },
+    "ja": {
+     "description": "春日井市にある市民会館。コンサートや演劇などに使われるホールをもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-056",
+   "name": "長久手市文化の家",
+   "prefecture": "愛知県",
+   "address": "愛知県長久手市",
+   "lat": 35.18314,
+   "lng": 137.03797,
+   "description": "由建築師香山壽夫設計的文化設施，設有馬蹄形的森之廳等三座廳堂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B9%85%E6%89%8B%E5%B8%82%E6%96%87%E5%8C%96%E3%81%AE%E5%AE%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagakute Cultural Center",
+     "description": "A cultural centre designed by architect Hisao Kohyama, with three halls including the horseshoe-shaped Forest Hall."
+    },
+    "zh-Hant": {
+     "description": "由建築師香山壽夫設計的文化設施，設有馬蹄形的森之廳等三座廳堂。"
+    },
+    "zh-Hans": {
+     "description": "由建筑师香山寿夫设计的文化设施，设有马蹄形的森之厅等三座厅堂。"
+    },
+    "ja": {
+     "description": "香山壽夫が設計した文化施設。馬蹄形の「森のホール」など3つのホールをもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-057",
+   "name": "愛知県芸術劇場",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.17075,
+   "lng": 136.9108,
+   "description": "愛知藝術文化中心內的劇場，設有2,480席大廳與1,800席音樂廳，後者的管風琴規模居日本前列。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aichi Prefectural Art Theater",
+     "description": "A theatre in the Aichi Arts Center with a 2,480-seat main hall and a concert hall housing one of Japan's largest pipe organs."
+    },
+    "zh-Hant": {
+     "description": "愛知藝術文化中心內的劇場，設有2,480席大廳與1,800席音樂廳，後者的管風琴規模居日本前列。"
+    },
+    "zh-Hans": {
+     "description": "爱知艺术文化中心内的剧场，设有2,480席大厅与1,800席音乐厅，后者的管风琴规模居日本前列。"
+    },
+    "ja": {
+     "description": "愛知芸術文化センターにある劇場。2,480席の大ホールと、国内最大級のパイプオルガンを備えたコンサートホールがある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-058",
+   "name": "名古屋市芸術創造センター",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.172829,
+   "lng": 136.91995,
+   "description": "1983年啟用的名古屋市立劇場，外觀以六角形為基調，廳堂設640席。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E8%8A%B8%E8%A1%93%E5%89%B5%E9%80%A0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagoya City Performing Arts Center",
+     "description": "A city theatre in Nagoya opened in 1983, with a hexagonal design and a 640-seat hall."
+    },
+    "zh-Hant": {
+     "description": "1983年啟用的名古屋市立劇場，外觀以六角形為基調，廳堂設640席。"
+    },
+    "zh-Hans": {
+     "description": "1983年启用的名古屋市立剧场，外观以六角形为基调，厅堂设640席。"
+    },
+    "ja": {
+     "description": "1983年に開館した名古屋市の劇場。六角形を基調とした外観で、640席のホールをもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-059",
+   "name": "幸田町民会館",
+   "prefecture": "愛知県",
+   "address": "愛知県幸田町",
+   "lat": 34.87266,
+   "lng": 137.17977,
+   "description": "1996年啟用的多功能會館，與町立圖書館、游泳池同位於文化園區「Happiness Hill幸田」。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kota Civic Hall",
+     "description": "A multipurpose hall opened in 1996 on Happiness Hill Kota, a site shared with the town library and a pool."
+    },
+    "zh-Hant": {
+     "description": "1996年啟用的多功能會館，與町立圖書館、游泳池同位於文化園區「Happiness Hill幸田」。"
+    },
+    "zh-Hans": {
+     "description": "1996年启用的多功能会馆，与町立图书馆、游泳池同位于文化园区「Happiness Hill幸田」。"
+    },
+    "ja": {
+     "description": "1996年に開館した多目的ホール。図書館やプールとともに「ハッピネス・ヒル・幸田」の一角にある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-060",
+   "name": "岐阜市民会館",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.425453,
+   "lng": 136.758059,
+   "description": "由坂倉準三建築研究所設計、1967年啟用的市民會館，圓筒狀部分為大廳，內有螺旋樓梯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gifu Civic Auditorium",
+     "description": "A civic hall opened in 1967, designed by Junzo Sakakura's office, with its main auditorium in a cylindrical block."
+    },
+    "zh-Hant": {
+     "description": "由坂倉準三建築研究所設計、1967年啟用的市民會館，圓筒狀部分為大廳，內有螺旋樓梯。"
+    },
+    "zh-Hans": {
+     "description": "由坂仓准三建筑研究所设计、1967年启用的市民会馆，圆筒状部分为大厅，内有螺旋楼梯。"
+    },
+    "ja": {
+     "description": "坂倉準三建築研究所が設計し、1967年に開館した市民会館。円筒形の部分が大ホールになっている。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-061",
+   "name": "大垣市スイトピアセンター",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市",
+   "lat": 35.364279,
+   "lng": 136.607902,
+   "description": "由市立圖書館、文化會館、天文館等組成的大垣市文教設施，館內設有Suitopia廳與音樂堂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%A4%E3%83%88%E3%83%94%E3%82%A2%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogaki Suitopia Center",
+     "description": "A civic complex in Ogaki with the city library, a planetarium, a hall for stage events and a concert room."
+    },
+    "zh-Hant": {
+     "description": "由市立圖書館、文化會館、天文館等組成的大垣市文教設施，館內設有Suitopia廳與音樂堂。"
+    },
+    "zh-Hans": {
+     "description": "由市立图书馆、文化会馆、天文馆等组成的大垣市文教设施，馆内设有Suitopia厅与音乐堂。"
+    },
+    "ja": {
+     "description": "図書館、文化会館、プラネタリウムなどが集まる大垣市の複合施設。スイトピアホールと音楽堂がある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-062",
+   "name": "長良川国際会議場",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.441199,
+   "lng": 136.768593,
+   "description": "由安藤忠雄設計的會議中心，外觀有醒目的蛋形會議室，主廳設1,689席，為縣內最大。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E5%B7%9D%E5%9B%BD%E9%9A%9B%E4%BC%9A%E8%AD%B0%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagaragawa Convention Center",
+     "description": "A convention centre by Tadao Ando with a striking egg-shaped conference room and the largest hall in Gifu Prefecture."
+    },
+    "zh-Hant": {
+     "description": "由安藤忠雄設計的會議中心，外觀有醒目的蛋形會議室，主廳設1,689席，為縣內最大。"
+    },
+    "zh-Hans": {
+     "description": "由安藤忠雄设计的会议中心，外观有醒目的蛋形会议室，主厅设1,689席，为县内最大。"
+    },
+    "ja": {
+     "description": "安藤忠雄が設計した会議場。卵形の外観が目を引き、1,689席のメインホールは県内最大。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-063",
+   "name": "びわ湖ホール",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.006977,
+   "lng": 135.876887,
+   "description": "1998年於琵琶湖畔開館的歌劇院，為西日本首座正式的歌劇劇場，並擁有專屬聲樂團。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BB%8B%E8%B3%80%E7%9C%8C%E7%AB%8B%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4_%E3%81%B3%E3%82%8F%E6%B9%96%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Biwako Hall",
+     "description": "An opera house on Lake Biwa opened in 1998, the first full-scale one in western Japan, with its own vocal ensemble."
+    },
+    "zh-Hant": {
+     "description": "1998年於琵琶湖畔開館的歌劇院，為西日本首座正式的歌劇劇場，並擁有專屬聲樂團。"
+    },
+    "zh-Hans": {
+     "description": "1998年于琵琶湖畔开馆的歌剧院，为西日本首座正式的歌剧剧场，并拥有专属声乐团。"
+    },
+    "ja": {
+     "description": "1998年に琵琶湖畔に開館した、西日本初の本格的なオペラ劇場。専属の声楽アンサンブルを持つ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-064",
+   "name": "国立京都国際会館",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.0611,
+   "lng": 135.7833,
+   "description": "大谷幸夫設計，《京都議定書》在此通過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyoto International Conference Center",
+     "description": "Otani Sachio's masterpiece, where the Kyoto Protocol was adopted."
+    },
+    "zh-Hant": {
+     "description": "大谷幸夫設計，《京都議定書》在此通過。"
+    },
+    "zh-Hans": {
+     "description": "大谷幸夫设计，《京都议定书》在此通过。"
+    },
+    "ja": {
+     "description": "大谷幸夫の代表作。京都議定書が採択された会議場。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-065",
+   "name": "なんばHatch",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.66847,
+   "lng": 135.49581,
+   "description": "2002年開幕、位於湊町River Place內的展演空間，名稱源自八角形的建築外觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%8A%E7%94%BA%E3%83%AA%E3%83%90%E3%83%BC%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Namba Hatch",
+     "description": "A live music venue opened in 2002 in Minatomachi River Place; its name plays on the building's eight-sided shape."
+    },
+    "zh-Hant": {
+     "description": "2002年開幕、位於湊町River Place內的展演空間，名稱源自八角形的建築外觀。"
+    },
+    "zh-Hans": {
+     "description": "2002年开幕、位于凑町River Place内的展演空间，名称源自八角形的建筑外观。"
+    },
+    "ja": {
+     "description": "湊町リバープレイスの中核をなすライブハウス。2002年に開業し、名は八角形の外観に由来する。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-066",
+   "name": "サンケイホールブリーゼ",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.69864,
+   "lng": 135.493866,
+   "description": "位於梅田Breeze Tower內的劇場，承繼原址上已閉館的產經會堂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BC%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sankei Hall Breeze",
+     "description": "A theatre in Umeda's Breeze Tower, on the site of the former Sankei Hall."
+    },
+    "zh-Hant": {
+     "description": "位於梅田Breeze Tower內的劇場，承繼原址上已閉館的產經會堂。"
+    },
+    "zh-Hans": {
+     "description": "位于梅田Breeze Tower内的剧场，承继原址上已闭馆的产经会堂。"
+    },
+    "ja": {
+     "description": "梅田のブリーゼタワー内にある劇場。跡地に建つ前身のサンケイホールの流れをくむ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-067",
+   "name": "吹田市文化会館・メイシアター",
+   "prefecture": "大阪府",
+   "address": "大阪府吹田市",
+   "lat": 34.75981,
+   "lng": 135.515371,
+   "description": "設有1382席大演藝廳與中、小廳的文化會館，可上演音樂會、歌劇至歌舞伎。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E7%94%B0%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suita City Cultural Hall (May Theater)",
+     "description": "A cultural hall whose 1,382-seat main auditorium can host concerts, opera and kabuki, with two smaller halls beside it."
+    },
+    "zh-Hant": {
+     "description": "設有1382席大演藝廳與中、小廳的文化會館，可上演音樂會、歌劇至歌舞伎。"
+    },
+    "zh-Hans": {
+     "description": "设有1382席大演艺厅与中、小厅的文化会馆，可上演音乐会、歌剧至歌舞伎。"
+    },
+    "ja": {
+     "description": "1382席の大ホールと中・小ホールを備える文化会館。コンサートやオペラから歌舞伎まで対応する。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-068",
+   "name": "フェスティバルホール",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.693344,
+   "lng": 135.496548,
+   "description": "中之島具代表性的2700席音樂廳，昔日為舉辦國際音樂節而生，現為第二代，新廳設於高層大樓之中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Festival Hall",
+     "description": "A 2,700-seat hall in Nakanoshima, first built to host an international music festival and since rebuilt inside a high-rise."
+    },
+    "zh-Hant": {
+     "description": "中之島具代表性的2700席音樂廳，昔日為舉辦國際音樂節而生，現為第二代，新廳設於高層大樓之中。"
+    },
+    "zh-Hans": {
+     "description": "中之岛具代表性的2700席音乐厅，昔日为举办国际音乐节而生，现为第二代，新厅设于高层大楼之中。"
+    },
+    "ja": {
+     "description": "国際的な音楽祭を開くために生まれた中之島の大ホール。現在は2代目で、2700席の規模を受け継ぐ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-069",
+   "name": "八尾市文化会館・プリズムホール",
+   "prefecture": "大阪府",
+   "address": "大阪府八尾市",
+   "lat": 34.62936,
+   "lng": 135.606763,
+   "description": "外觀以稜鏡為意象、暱稱「稜鏡廳」的多功能設施，設有大小演藝廳，是八尾愛樂交響樂團的據點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B0%BE%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yao City Cultural Hall (Prism Hall)",
+     "description": "A multi-purpose venue with a prism-like exterior and two halls, home base of the amateur Yao Philharmonic."
+    },
+    "zh-Hant": {
+     "description": "外觀以稜鏡為意象、暱稱「稜鏡廳」的多功能設施，設有大小演藝廳，是八尾愛樂交響樂團的據點。"
+    },
+    "zh-Hans": {
+     "description": "外观以棱镜为意象、暱称「棱镜厅」的多功能设施，设有大小演艺厅，是八尾爱乐交响乐团的据点。"
+    },
+    "ja": {
+     "description": "プリズムのような外観の多目的ホール。大ホールと小ホールを備え、八尾フィルハーモニー交響楽団の拠点でもある。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-070",
+   "name": "貝塚市民文化会館・コスモスシアター",
+   "prefecture": "大阪府",
+   "address": "大阪府貝塚市",
+   "lat": 34.43651,
+   "lng": 135.35851,
+   "description": "暱稱Cosmos Theater的貝塚市民文化會館，設有演藝廳。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaizuka Civic Cultural Hall (Cosmos Theater)",
+     "description": "The civic cultural hall of Kaizuka, known as the Cosmos Theater."
+    },
+    "zh-Hant": {
+     "description": "暱稱Cosmos Theater的貝塚市民文化會館，設有演藝廳。"
+    },
+    "zh-Hans": {
+     "description": "暱称Cosmos Theater的贝冢市民文化会馆，设有演艺厅。"
+    },
+    "ja": {
+     "description": "貝塚市の文化会館。コスモスシアターの愛称をもつ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-071",
+   "name": "大阪市立阿倍野区民センター",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.64082,
+   "lng": 135.51046,
+   "description": "位於阿倍野區、設有演藝廳的大阪市立社區會館。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Abeno Ward Center",
+     "description": "A municipal community centre with a performance hall in Osaka's Abeno Ward."
+    },
+    "zh-Hant": {
+     "description": "位於阿倍野區、設有演藝廳的大阪市立社區會館。"
+    },
+    "zh-Hans": {
+     "description": "位于阿倍野区、设有演艺厅的大阪市立社区会馆。"
+    },
+    "ja": {
+     "description": "大阪市阿倍野区にある、ホールを備えた市立の区民センター。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-072",
+   "name": "NHK大阪ホール",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.68253,
+   "lng": 135.51994,
+   "description": "2001年隨NHK大阪放送局新大樓啟用的音樂廳，除節目公開錄影外，也舉辦音樂與傳統藝能演出。",
+   "source_url": "https://ja.wikipedia.org/wiki/NHK%E5%A4%A7%E9%98%AA%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "NHK Osaka Hall",
+     "description": "A concert hall opened in 2001 in the NHK Osaka building, used for recording programmes and for music and folk performances."
+    },
+    "zh-Hant": {
+     "description": "2001年隨NHK大阪放送局新大樓啟用的音樂廳，除節目公開錄影外，也舉辦音樂與傳統藝能演出。"
+    },
+    "zh-Hans": {
+     "description": "2001年随NHK大阪放送局新大楼启用的音乐厅，除节目公开录影外，也举办音乐与传统艺能演出。"
+    },
+    "ja": {
+     "description": "2001年、NHK大阪放送局の新局舎とともに開館したホール。番組の公開収録のほか、音楽や民俗芸能の公演にも使われる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-073",
+   "name": "いずみホール",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.69081,
+   "lng": 135.53423,
+   "description": "位於大阪商務園區、821席的鞋盒式音樂廳，現名「住友生命Izumi Hall」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%8F%8B%E7%94%9F%E5%91%BD%E3%81%84%E3%81%9A%E3%81%BF%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumi Hall",
+     "description": "An 821-seat shoebox-style concert hall in Osaka Business Park, now called Sumitomo Life Izumi Hall."
+    },
+    "zh-Hant": {
+     "description": "位於大阪商務園區、821席的鞋盒式音樂廳，現名「住友生命Izumi Hall」。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪商务园区、821席的鞋盒式音乐厅，现名「住友生命Izumi Hall」。"
+    },
+    "ja": {
+     "description": "大阪ビジネスパークにある821席のシューボックス型コンサートホール。現在の名称は住友生命いずみホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-074",
+   "name": "枚方市総合文化芸術センター",
+   "prefecture": "大阪府",
+   "address": "大阪府枚方市",
+   "lat": 34.81856,
+   "lng": 135.64694,
+   "description": "2021年完工的文化設施，設有大、小演藝廳與活動廳，接替舊市民會館的角色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9E%9A%E6%96%B9%E5%B8%82%E7%B7%8F%E5%90%88%E6%96%87%E5%8C%96%E8%8A%B8%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirakata City Arts Center",
+     "description": "Hirakata's arts centre, completed in 2021, with a large hall, a small hall and an event hall."
+    },
+    "zh-Hant": {
+     "description": "2021年完工的文化設施，設有大、小演藝廳與活動廳，接替舊市民會館的角色。"
+    },
+    "zh-Hans": {
+     "description": "2021年完工的文化设施，设有大、小演艺厅与活动厅，接替旧市民会馆的角色。"
+    },
+    "ja": {
+     "description": "2021年に完成した枚方市の文化施設。大ホール、小ホール、イベントホールを備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-075",
+   "name": "やまと郡山城ホール",
+   "prefecture": "奈良県",
+   "address": "奈良県大和郡山市",
+   "lat": 34.65182,
+   "lng": 135.78207,
+   "description": "2001年完工的大和郡山市文化綜合設施，設有供市民文化活動使用的廳堂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%BE%E3%81%A8%E9%83%A1%E5%B1%B1%E5%9F%8E%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamato Koriyama Castle Hall",
+     "description": "A cultural centre completed in 2001 as a base for the arts in Yamatokoriyama."
+    },
+    "zh-Hant": {
+     "description": "2001年完工的大和郡山市文化綜合設施，設有供市民文化活動使用的廳堂。"
+    },
+    "zh-Hans": {
+     "description": "2001年完工的大和郡山市文化综合设施，设有供市民文化活动使用的厅堂。"
+    },
+    "ja": {
+     "description": "2001年に竣工した大和郡山市の文化総合施設。市民の文化活動の拠点となっている。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-076",
+   "name": "たんば田園交響ホール",
+   "prefecture": "兵庫県",
+   "address": "兵庫県丹波篠山市",
+   "lat": 35.07547,
+   "lng": 135.21777,
+   "description": "1988年開館的多功能音樂廳，曾是同年「北攝・丹波祭典」活動的核心設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82%E7%AB%8B%E7%94%B0%E5%9C%92%E4%BA%A4%E9%9F%BF%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tamba Den-en Symphony Hall",
+     "description": "A multi-purpose concert hall opened in 1988 as a main venue of a regional festival held that year."
+    },
+    "zh-Hant": {
+     "description": "1988年開館的多功能音樂廳，曾是同年「北攝・丹波祭典」活動的核心設施。"
+    },
+    "zh-Hans": {
+     "description": "1988年开馆的多功能音乐厅，曾是同年「北摄・丹波祭典」活动的核心设施。"
+    },
+    "ja": {
+     "description": "1988年に開館した多目的コンサートホール。「北摂・丹波の祭典 ホロンピア'88」の中核施設だった。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-077",
+   "name": "兵庫県立尼崎青少年創造劇場・ピッコロシアター",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.7502,
+   "lng": 135.42193,
+   "description": "暱稱「Piccolo劇場」的縣立劇場，設有大中小三個廳與戲劇資料室，並開辦培育地方戲劇人才的學校。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E5%B0%BC%E5%B4%8E%E9%9D%92%E5%B0%91%E5%B9%B4%E5%89%B5%E9%80%A0%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Piccolo Theater (Amagasaki Youth Creative Theater)",
+     "description": "A prefectural theatre known as the Piccolo Theater, with three halls, a drama library and its own theatre school."
+    },
+    "zh-Hant": {
+     "description": "暱稱「Piccolo劇場」的縣立劇場，設有大中小三個廳與戲劇資料室，並開辦培育地方戲劇人才的學校。"
+    },
+    "zh-Hans": {
+     "description": "暱称「Piccolo剧场」的县立剧场，设有大中小三个厅与戏剧资料室，并开办培育地方戏剧人才的学校。"
+    },
+    "ja": {
+     "description": "愛称「ピッコロシアター」の県立劇場。大中小のホールと演劇の資料室を備え、演劇学校も開いて地域の人材を育てる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-078",
+   "name": "尼崎市総合文化センター・アルカイックホール",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.720728,
+   "lng": 135.420096,
+   "description": "尼崎市綜合文化中心的主廳，可容納1820人，以音樂會為主要用途。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BC%E5%B4%8E%E5%B8%82%E7%B7%8F%E5%90%88%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Archaic Hall (Amagasaki Cultural Center)",
+     "description": "The main hall of Amagasaki's cultural centre, seating 1,820 and used mostly for concerts."
+    },
+    "zh-Hant": {
+     "description": "尼崎市綜合文化中心的主廳，可容納1820人，以音樂會為主要用途。"
+    },
+    "zh-Hans": {
+     "description": "尼崎市综合文化中心的主厅，可容纳1820人，以音乐会为主要用途。"
+    },
+    "ja": {
+     "description": "尼崎市総合文化センターのメインホール。1820名を収容し、音楽コンサートを主な用途とする。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-079",
+   "name": "神戸国際会館こくさいホール",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.692232,
+   "lng": 135.195917,
+   "description": "三宮大型複合大樓內的音樂廳。前代會館在1995年阪神大地震中全毀，現為重建後的第二代建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%9B%BD%E9%9A%9B%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobe International House Kokusai Hall",
+     "description": "A concert hall in a Sannomiya high-rise. The first building was destroyed in the 1995 earthquake and this is its successor."
+    },
+    "zh-Hant": {
+     "description": "三宮大型複合大樓內的音樂廳。前代會館在1995年阪神大地震中全毀，現為重建後的第二代建築。"
+    },
+    "zh-Hans": {
+     "description": "三宫大型复合大楼内的音乐厅。前代会馆在1995年阪神大地震中全毁，现为重建后的第二代建筑。"
+    },
+    "ja": {
+     "description": "三宮の複合ビル、神戸国際会館にあるホール。先代の建物は阪神・淡路大震災で全壊し、現在は再建された2代目。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-080",
+   "name": "加古川ウェルネスパーク アラベスクホール",
+   "prefecture": "兵庫県",
+   "address": "兵庫県加古川市",
+   "lat": 34.79677,
+   "lng": 134.83854,
+   "description": "位於加古川Wellness Park內的演藝廳。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakogawa Wellness Park Arabesque Hall",
+     "description": "A performance hall inside Kakogawa Wellness Park."
+    },
+    "zh-Hant": {
+     "description": "位於加古川Wellness Park內的演藝廳。"
+    },
+    "zh-Hans": {
+     "description": "位于加古川Wellness Park内的演艺厅。"
+    },
+    "ja": {
+     "description": "加古川ウェルネスパークの中にあるホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-081",
+   "name": "兵庫県立芸術文化センター",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.743485,
+   "lng": 135.35593,
+   "description": "2005年開館，由指揮家佐渡裕擔任藝術總監的縣立劇場，2000席大廳設有四面舞台，可上演歌劇。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%B5%E5%BA%AB%E7%9C%8C%E7%AB%8B%E8%8A%B8%E8%A1%93%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hyogo Performing Arts Center",
+     "description": "A prefectural arts centre opened in 2005 under conductor Yutaka Sado, with a 2,000-seat hall equipped for opera."
+    },
+    "zh-Hant": {
+     "description": "2005年開館，由指揮家佐渡裕擔任藝術總監的縣立劇場，2000席大廳設有四面舞台，可上演歌劇。"
+    },
+    "zh-Hans": {
+     "description": "2005年开馆，由指挥家佐渡裕担任艺术总监的县立剧场，2000席大厅设有四面舞台，可上演歌剧。"
+    },
+    "ja": {
+     "description": "2005年に開館した県立の劇場。指揮者の佐渡裕が芸術監督を務め、2000席の大ホールはオペラも上演できる四面舞台を持つ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-082",
+   "name": "山口情報芸術センター",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.16956,
+   "lng": 131.46726,
+   "description": "磯崎新設計、2003年開館的複合文化設施，通稱YCAM，集劇場、藝廊與圖書館於一身。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E6%83%85%E5%A0%B1%E8%8A%B8%E8%A1%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamaguchi Center for Arts and Media (YCAM)",
+     "description": "A cultural complex by architect Isozaki Arata, opened in 2003 and known as YCAM, with theatres, galleries and a library."
+    },
+    "zh-Hant": {
+     "description": "磯崎新設計、2003年開館的複合文化設施，通稱YCAM，集劇場、藝廊與圖書館於一身。"
+    },
+    "zh-Hans": {
+     "description": "矶崎新设计、2003年开馆的复合文化设施，通称YCAM，集剧场、艺廊与图书馆于一身。"
+    },
+    "ja": {
+     "description": "磯崎新の設計で2003年に開館した複合文化施設。通称YCAM。劇場、ギャラリー、図書館を備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-083",
+   "name": "福岡市民会館",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.596463,
+   "lng": 130.398649,
+   "description": "位於天神的市立會堂，曾是福岡市最大的演藝廳，已於2025年3月閉館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82%E6%B0%91%E4%BC%9A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuoka Civic Hall",
+     "description": "A city hall for concerts and plays in Tenjin, once the largest in Fukuoka. It closed in March 2025."
+    },
+    "zh-Hant": {
+     "description": "位於天神的市立會堂，曾是福岡市最大的演藝廳，已於2025年3月閉館。"
+    },
+    "zh-Hans": {
+     "description": "位于天神的市立会堂，曾是福冈市最大的演艺厅，已于2025年3月闭馆。"
+    },
+    "ja": {
+     "description": "天神にあった市立のホール。かつては市内最大のホールとして使われたが、2025年3月に閉館した。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-084",
+   "name": "北九州芸術劇場",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.8857,
+   "lng": 130.87538,
+   "description": "位於小倉「River Walk 北九州」內的劇場，毗鄰小倉城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitakyushu Performing Arts Center",
+     "description": "A performing arts centre inside the Riverwalk Kitakyushu complex, next to Kokura Castle."
+    },
+    "zh-Hant": {
+     "description": "位於小倉「River Walk 北九州」內的劇場，毗鄰小倉城。"
+    },
+    "zh-Hans": {
+     "description": "位于小仓「River Walk 北九州」内的剧场，毗邻小仓城。"
+    },
+    "ja": {
+     "description": "小倉城の隣、リバーウォーク北九州の中にある劇場。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-085",
+   "name": "武雄市文化会館",
+   "prefecture": "佐賀県",
+   "address": "佐賀県武雄市",
+   "lat": 33.1908,
+   "lng": 130.02171,
+   "description": "武雄市舉辦音樂會與戲劇演出的文化會館。",
+   "source_url": "https://j100s.com/hall.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takeo City Cultural Hall",
+     "description": "A civic hall in Takeo used for concerts and stage performances."
+    },
+    "zh-Hant": {
+     "description": "武雄市舉辦音樂會與戲劇演出的文化會館。"
+    },
+    "zh-Hans": {
+     "description": "武雄市举办音乐会与戏剧演出的文化会馆。"
+    },
+    "ja": {
+     "description": "武雄市にある文化会館。音楽や演劇の公演に使われる。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-086",
+   "name": "九重文化センター",
+   "prefecture": "大分県",
+   "address": "大分県九重町",
+   "lat": 33.22775,
+   "lng": 131.18878,
+   "description": "集表演廳、歷史資料館、圖書館與體育設施於一處的九重町公立文化中心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kokonoe Culture Center",
+     "description": "The public culture centre of Kokonoe, combining a concert hall, a history museum, a library and sports facilities."
+    },
+    "zh-Hant": {
+     "description": "集表演廳、歷史資料館、圖書館與體育設施於一處的九重町公立文化中心。"
+    },
+    "zh-Hans": {
+     "description": "集表演厅、历史资料馆、图书馆与体育设施于一处的九重町公立文化中心。"
+    },
+    "ja": {
+     "description": "ホールや歴史資料館、図書館に体育館や武道場もそろう、九重町の公立文化施設。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-087",
+   "name": "熊本県立劇場",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.802412,
+   "lng": 130.728721,
+   "description": "前川國男設計的縣立劇場，1983年開館，擁有兩座千人以上規模的表演廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E7%9C%8C%E7%AB%8B%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Prefectural Theater",
+     "description": "A prefectural theatre designed by Maekawa Kunio and opened in 1983, with two halls seating over a thousand each."
+    },
+    "zh-Hant": {
+     "description": "前川國男設計的縣立劇場，1983年開館，擁有兩座千人以上規模的表演廳。"
+    },
+    "zh-Hans": {
+     "description": "前川国男设计的县立剧场，1983年开馆，拥有两座千人以上规模的表演厅。"
+    },
+    "ja": {
+     "description": "前川國男の設計による県立劇場。1983年に開館し、千人を超える規模のホールを二つ備える。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-088",
+   "name": "鹿児島県霧島国際音楽ホール",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.88,
+   "lng": 130.805556,
+   "description": "槙文彦設計，霧島高原的音樂廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E5%9B%BD%E9%9A%9B%E9%9F%B3%E6%A5%BD%E3%83%9B%E3%83%BC%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kirishima International Concert Hall",
+     "description": "Maki Fumihiko's concert hall in the Kirishima highlands."
+    },
+    "zh-Hant": {
+     "description": "槙文彦設計，霧島高原的音樂廳。"
+    },
+    "zh-Hans": {
+     "description": "槙文彦设计，雾岛高原的音乐厅。"
+    },
+    "ja": {
+     "description": "槇文彦の設計。霧島の高原にあるコンサートホール。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-089",
+   "name": "宮崎県立芸術劇場",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.933098,
+   "lng": 131.420045,
+   "description": "設有1818席管弦樂專用廳的縣立劇場，廳內的管風琴有66個音栓，為日本國產最大。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%9C%8C%E7%AB%8B%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyazaki Prefectural Arts Center",
+     "description": "A prefectural arts centre with an 1,818-seat concert hall and the largest pipe organ ever built in Japan."
+    },
+    "zh-Hant": {
+     "description": "設有1818席管弦樂專用廳的縣立劇場，廳內的管風琴有66個音栓，為日本國產最大。"
+    },
+    "zh-Hans": {
+     "description": "设有1818席管弦乐专用厅的县立剧场，厅内的管风琴有66个音栓，为日本国产最大。"
+    },
+    "ja": {
+     "description": "客席数1818のオーケストラ専用ホールを備える。舞台の上には、国産で最大という66ストップのパイプオルガンが据えられている。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-090",
+   "name": "都城市ウエルネス交流プラザ",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都城市",
+   "lat": 31.724445,
+   "lng": 131.066005,
+   "description": "外觀屋頂以豎琴與當地特產大弓為意象的多功能廳堂。暱稱取自當地的茶與盆地的霧。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82%E3%82%A6%E3%82%A8%E3%83%AB%E3%83%8D%E3%82%B9%E4%BA%A4%E6%B5%81%E3%83%97%E3%83%A9%E3%82%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyakonojo Wellness Exchange Plaza",
+     "description": "A hall whose roof recalls a harp and the longbows made in Miyakonojo. Its nickname comes from the local tea and fog."
+    },
+    "zh-Hant": {
+     "description": "外觀屋頂以豎琴與當地特產大弓為意象的多功能廳堂。暱稱取自當地的茶與盆地的霧。"
+    },
+    "zh-Hans": {
+     "description": "外观屋顶以竖琴与当地特产大弓为意象的多功能厅堂。暱称取自当地的茶与盆地的雾。"
+    },
+    "ja": {
+     "description": "屋根は楽器のハープと地場産品の大弓をかたどる。愛称「茶霧茶霧」は、特産のお茶と盆地の深い霧にちなむ。"
+    }
+   }
+  },
+  {
+   "id": "yuryo-hall-091",
+   "name": "沖縄市民小劇場あしびなー",
+   "prefecture": "沖縄県",
+   "address": "沖縄県沖縄市",
+   "lat": 26.34103,
+   "lng": 127.7985,
+   "description": "1998年開館的公立小劇場，約300席，位於沖繩市中心複合設施「BC Koza」（舊稱Corinza）3樓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AA%E3%83%B3%E3%82%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okinawa Citizens' Small Theater Ashibina",
+     "description": "An intimate public theatre of about 300 seats, opened in 1998 on the third floor of the BC Koza building (formerly Corinza) in Okinawa City."
+    },
+    "zh-Hant": {
+     "description": "1998年開館的公立小劇場，約300席，位於沖繩市中心複合設施「BC Koza」（舊稱Corinza）3樓。"
+    },
+    "zh-Hans": {
+     "description": "1998年开馆的公立小剧场，约300席，位于冲绳市中心复合设施「BC Koza」（旧称Corinza）3楼。"
+    },
+    "ja": {
+     "description": "1998年に開館した約300席の公立小劇場。沖縄市中心部の複合施設「BCコザ」（旧コリンザ）の3階にある。"
+    }
+   }
+  }
+ ]
+}

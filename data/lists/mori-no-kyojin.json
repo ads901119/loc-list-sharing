@@ -1,0 +1,2729 @@
+{
+ "id": "mori-no-kyojin",
+ "name": "森の巨人たち百選",
+ "description": "日本林野廳於2000年從全國國有林中選出的100棵代表性樹木，對象為直徑1公尺以上的巨木或地方象徵樹。其中有12棵後來已倒下或枯死。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%A3%AE%E3%81%AE%E5%B7%A8%E4%BA%BA%E3%81%9F%E3%81%A1%E7%99%BE%E9%81%B8",
+  "https://j100s.com/morinokyojintachi.html",
+  "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/mori_kyojin/morinokyojin.html",
+  "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/mori_kyojin/attach/pdf/morinokyojin-7.pdf"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "日本林野廳於2000年從全國國有林中選出的100棵代表性樹木，對象為直徑1公尺以上的巨木或地方象徵樹。其中有12棵後來已倒下或枯死。"
+  },
+  "zh-Hans": {
+   "description": "日本林野厅于2000年从全国国有林中选出的100棵代表性树木，对象为直径1公尺以上的巨木或地方象征树。其中有12棵后来已倒下或枯死。"
+  },
+  "en": {
+   "name": "100 Giants of the Forest",
+   "description": "One hundred trees in Japan's national forests chosen by the Forestry Agency in 2000: trunks at least one metre across or local landmark trees. Twelve of them have since fallen or died."
+  },
+  "ja": {
+   "description": "林野庁が2000年に全国の国有林から選んだ、直径1メートル以上の巨木や地域のシンボルとなっている樹木100本。うち12本はその後倒伏または枯死した。",
+   "name": "森の巨人たち百選"
+  }
+ },
+ "places": [
+  {
+   "id": "mori-no-kyojin-001",
+   "name": "千本ナラ",
+   "prefecture": "北海道",
+   "address": "北海道石狩市",
+   "lat": 43.52889,
+   "lng": 141.37333,
+   "description": "推定樹齡逾800年的水楢巨木，原有三株並立，一株已消失，另一株腐朽而以支柱支撐。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%9C%AC%E3%83%8A%E3%83%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senbon Nara Oaks",
+     "description": "Giant Mizunara oaks thought to be over 800 years old. Of the original three, one is gone and one is propped up."
+    },
+    "zh-Hant": {
+     "description": "推定樹齡逾800年的水楢巨木，原有三株並立，一株已消失，另一株腐朽而以支柱支撐。"
+    },
+    "zh-Hans": {
+     "description": "推定树龄逾800年的水楢巨木，原有三株并立，一株已消失，另一株腐朽而以支柱支撑。"
+    },
+    "ja": {
+     "description": "推定樹齢800年以上のミズナラの大木。並んでいた3本のうち1本は失われ、1本は腐食が進み支柱で支えられている。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-002",
+   "name": "昭和の森のクリ",
+   "prefecture": "北海道",
+   "address": "北海道江別市",
+   "lat": 43.0415,
+   "lng": 141.52896,
+   "description": "野幌森林公園內的栗樹巨木，樹幹周長約4.6公尺，高約18公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chestnut Tree of Showa no Mori",
+     "description": "A giant chestnut in Nopporo Forest Park, about 4.6 m around the trunk and 18 m tall."
+    },
+    "zh-Hant": {
+     "description": "野幌森林公園內的栗樹巨木，樹幹周長約4.6公尺，高約18公尺。"
+    },
+    "zh-Hans": {
+     "description": "野幌森林公园内的栗树巨木，树干周长约4.6公尺，高约18公尺。"
+    },
+    "ja": {
+     "description": "野幌森林公園の森に立つクリの巨木。幹回り約4.6m、高さ約18m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-003",
+   "name": "七尺ニレ",
+   "prefecture": "北海道",
+   "address": "北海道下川町",
+   "lat": 44.31634,
+   "lng": 142.74553,
+   "description": "下川町森林中的榆樹巨木，曾高約27公尺，已於2006年倒伏。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shichishaku Elm of Shimokawa",
+     "description": "A giant elm in the forest of Shimokawa, once about 27 m tall. It fell in 2006."
+    },
+    "zh-Hant": {
+     "description": "下川町森林中的榆樹巨木，曾高約27公尺，已於2006年倒伏。"
+    },
+    "zh-Hans": {
+     "description": "下川町森林中的榆树巨木，曾高约27公尺，已于2006年倒伏。"
+    },
+    "ja": {
+     "description": "下川町の森にあったニレの巨木。高さ約27mを誇ったが、2006年に倒れた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-004",
+   "name": "千本しな",
+   "prefecture": "北海道",
+   "address": "北海道中頓別町",
+   "lat": 44.88905,
+   "lng": 142.23006,
+   "description": "中頓別町森林中的華東椴巨木，樹幹周長約6.6公尺，高約19公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Senbon-shina Linden",
+     "description": "A giant Japanese linden in the forest of Nakatonbetsu, about 6.6 m around the trunk and 19 m tall."
+    },
+    "zh-Hant": {
+     "description": "中頓別町森林中的華東椴巨木，樹幹周長約6.6公尺，高約19公尺。"
+    },
+    "zh-Hans": {
+     "description": "中顿别町森林中的华东椴巨木，树干周长约6.6公尺，高约19公尺。"
+    },
+    "ja": {
+     "description": "中頓別町の森に立つシナノキの巨木。幹回り約6.6m、高さ約19m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-005",
+   "name": "森の神様",
+   "prefecture": "北海道",
+   "address": "北海道美瑛町",
+   "lat": 43.62418,
+   "lng": 142.66926,
+   "description": "美瑛町森林中的連香樹巨木，幹周約11.5公尺，高約31公尺，被尊稱為「森林之神」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Mori no Kamisama (Forest God Katsura)",
+     "description": "A huge katsura in the forest of Biei, about 11.5 m around and 31 m tall, known as the god of the forest."
+    },
+    "zh-Hant": {
+     "description": "美瑛町森林中的連香樹巨木，幹周約11.5公尺，高約31公尺，被尊稱為「森林之神」。"
+    },
+    "zh-Hans": {
+     "description": "美瑛町森林中的连香树巨木，干周约11.5公尺，高约31公尺，被尊称为「森林之神」。"
+    },
+    "ja": {
+     "description": "美瑛町の森に立つカツラの巨木。幹回り約11.5m、高さ約31mで、「森の神様」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-006",
+   "name": "3本桂",
+   "prefecture": "北海道",
+   "address": "北海道置戸町",
+   "lat": 43.60745,
+   "lng": 143.38801,
+   "description": "置戶町森林中的連香樹巨木，人稱「三本桂」，意即三株連香樹。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sanbon Katsura",
+     "description": "Giant katsura in the forest of Oketo, Hokkaido, known by a name that means three katsura."
+    },
+    "zh-Hant": {
+     "description": "置戶町森林中的連香樹巨木，人稱「三本桂」，意即三株連香樹。"
+    },
+    "zh-Hans": {
+     "description": "置户町森林中的连香树巨木，人称「三本桂」，意即三株连香树。"
+    },
+    "ja": {
+     "description": "置戸町の森に立つカツラの巨木。「3本桂」の名で呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-007",
+   "name": "美岬のヤチダモ",
+   "prefecture": "北海道",
+   "address": "北海道網走市",
+   "lat": 44.10233,
+   "lng": 144.19989,
+   "description": "網走市美岬森林中的水曲柳巨木，高約37公尺，樹幹周長約4.6公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Manchurian Ash of Misaki",
+     "description": "A giant Manchurian ash in the Misaki forest of Abashiri, about 37 m tall and 4.6 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "網走市美岬森林中的水曲柳巨木，高約37公尺，樹幹周長約4.6公尺。"
+    },
+    "zh-Hans": {
+     "description": "网走市美岬森林中的水曲柳巨木，高约37公尺，树干周长约4.6公尺。"
+    },
+    "ja": {
+     "description": "網走市美岬の森に立つヤチダモの巨木。高さ約37m、幹回り約4.6m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-008",
+   "name": "標茶のミズナラ",
+   "prefecture": "北海道",
+   "address": "北海道標茶町",
+   "lat": 43.10006,
+   "lng": 144.61202,
+   "description": "標茶町森林中的水楢巨木，幹周約5.9公尺；近年嚴重衰弱，禁止進入。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shibecha Mizunara Oak",
+     "description": "A Mizunara oak about 5.9 m around the trunk. It is now badly weakened and the site is closed."
+    },
+    "zh-Hant": {
+     "description": "標茶町森林中的水楢巨木，幹周約5.9公尺；近年嚴重衰弱，禁止進入。"
+    },
+    "zh-Hans": {
+     "description": "标茶町森林中的水楢巨木，干周约5.9公尺；近年严重衰弱，禁止进入。"
+    },
+    "ja": {
+     "description": "標茶町の森に立つ幹回り約5.9mのミズナラ。著しく衰え、現在は立ち入りできない。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-009",
+   "name": "十勝三股のハルニレ",
+   "prefecture": "北海道",
+   "address": "北海道上士幌町",
+   "lat": 43.51007,
+   "lng": 143.14883,
+   "description": "十勝三股森林中的春榆巨木，高約28公尺，樹幹周長約3.5公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Japanese Elm of Tokachi-Mitsumata",
+     "description": "A large Japanese elm in the Tokachi-Mitsumata forest, about 28 m tall and 3.5 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "十勝三股森林中的春榆巨木，高約28公尺，樹幹周長約3.5公尺。"
+    },
+    "zh-Hans": {
+     "description": "十胜三股森林中的春榆巨木，高约28公尺，树干周长约3.5公尺。"
+    },
+    "ja": {
+     "description": "十勝三股の森に立つハルニレの大木。高さ約28m、幹回り約3.5m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-010",
+   "name": "洞爺湖中島のアカエゾマツ",
+   "prefecture": "北海道",
+   "address": "北海道壮瞥町",
+   "lat": 42.60525,
+   "lng": 140.85373,
+   "description": "洞爺湖中島上的紅蝦夷松巨木，高約31公尺，已於2004年倒伏。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakhalin Spruce of Nakajima, Lake Toya",
+     "description": "A Sakhalin spruce about 31 m tall on Nakajima island in Lake Toya. It fell in 2004."
+    },
+    "zh-Hant": {
+     "description": "洞爺湖中島上的紅蝦夷松巨木，高約31公尺，已於2004年倒伏。"
+    },
+    "zh-Hans": {
+     "description": "洞爷湖中岛上的红虾夷松巨木，高约31公尺，已于2004年倒伏。"
+    },
+    "ja": {
+     "description": "洞爺湖の中島にあったアカエゾマツの大木。高さ約31mだったが、2004年に倒れた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-011",
+   "name": "縁桂",
+   "prefecture": "北海道",
+   "address": "北海道乙部町",
+   "lat": 42.01872,
+   "lng": 140.21606,
+   "description": "兩株連香樹在離地約7公尺處枝幹相連，樹高約40公尺，相傳有結緣之神。步道受災損壞，目前無法通行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%81%E6%A1%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Enkatsura (Matchmaking Katsura)",
+     "description": "Two katsura trees, about 40 m tall, joined by a branch and said to house a god of matchmaking. The damaged trail is closed."
+    },
+    "zh-Hant": {
+     "description": "兩株連香樹在離地約7公尺處枝幹相連，樹高約40公尺，相傳有結緣之神。步道受災損壞，目前無法通行。"
+    },
+    "zh-Hans": {
+     "description": "两株连香树在离地约7公尺处枝干相连，树高约40公尺，相传有结缘之神。步道受灾损坏，目前无法通行。"
+    },
+    "ja": {
+     "description": "高さ約7mのところで枝がつながった2本のカツラ。樹高は約40m、縁結びの神が宿るといわれる。遊歩道は被災し通行できない。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-012",
+   "name": "コブ杉",
+   "prefecture": "秋田県",
+   "address": "秋田県上小阿仁村",
+   "lat": 40.04272,
+   "lng": 140.24964,
+   "description": "上小阿仁村的天然秋田杉，樹高40公尺，以樹幹上的瘤狀突起得名。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kobu Sugi (Burl Cedar)",
+     "description": "A natural Akita cedar 40 m tall in Kamikoani, named for the burl on its trunk."
+    },
+    "zh-Hant": {
+     "description": "上小阿仁村的天然秋田杉，樹高40公尺，以樹幹上的瘤狀突起得名。"
+    },
+    "zh-Hans": {
+     "description": "上小阿仁村的天然秋田杉，树高40公尺，以树干上的瘤状突起得名。"
+    },
+    "ja": {
+     "description": "上小阿仁村に立つ高さ40mの天然秋田杉。幹のこぶが名の由来。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-013",
+   "name": "きみまち杉",
+   "prefecture": "秋田県",
+   "address": "秋田県能代市",
+   "lat": 40.08373,
+   "lng": 140.24934,
+   "description": "能代市二井町的天然秋田杉，樹高達58公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kimimachi Sugi (Kimimachi Cedar)",
+     "description": "A natural Akita cedar in Futatsui, Noshiro, that rises 58 m."
+    },
+    "zh-Hant": {
+     "description": "能代市二井町的天然秋田杉，樹高達58公尺。"
+    },
+    "zh-Hans": {
+     "description": "能代市二井町的天然秋田杉，树高达58公尺。"
+    },
+    "ja": {
+     "description": "能代市二ツ井町に立つ天然秋田杉。高さは58mに達する。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-014",
+   "name": "白神のシンボル",
+   "prefecture": "秋田県",
+   "address": "秋田県藤里町",
+   "lat": 40.42284,
+   "lng": 140.27056,
+   "description": "位於岳岱自然觀察教育林的山毛櫸，又稱「400年山毛櫸」，如今樹已倒伏。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Symbol of Shirakami (400-Year Beech)",
+     "description": "A beech in the Dakedai forest, also called the 400-year beech. The tree has since fallen."
+    },
+    "zh-Hant": {
+     "description": "位於岳岱自然觀察教育林的山毛櫸，又稱「400年山毛櫸」，如今樹已倒伏。"
+    },
+    "zh-Hans": {
+     "description": "位于岳岱自然观察教育林的山毛榉，又称「400年山毛榉」，如今树已倒伏。"
+    },
+    "ja": {
+     "description": "岳岱自然観察教育林に立っていたブナ。「400年ブナ」とも呼ばれたが、すでに倒れている。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-015",
+   "name": "めおと杉",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.80327,
+   "lng": 140.26281,
+   "description": "秋田市仁別國有林中的天然秋田杉，樹高36公尺，樹幹周長12公尺，名為「夫婦杉」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meoto Sugi (Married Couple Cedar)",
+     "description": "A natural Akita cedar known as the Married Couple in the Nibetsu forest of Akita, 36 m tall with a trunk 12 m around."
+    },
+    "zh-Hant": {
+     "description": "秋田市仁別國有林中的天然秋田杉，樹高36公尺，樹幹周長12公尺，名為「夫婦杉」。"
+    },
+    "zh-Hans": {
+     "description": "秋田市仁别国有林中的天然秋田杉，树高36公尺，树干周长12公尺，名为「夫妇杉」。"
+    },
+    "ja": {
+     "description": "秋田市仁別の国有林に立つ天然秋田杉。樹高36m、幹周12m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-016",
+   "name": "日本一のブナ",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.61421,
+   "lng": 140.68776,
+   "description": "角館地區國有林中的山毛櫸巨木，樹高24公尺，樹幹周長8.6公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "\"Japan's No. 1\" Beech Tree, Kakunodate",
+     "description": "A giant beech in the state forest of Kakunodate, 24 m tall with a trunk 8.6 m around."
+    },
+    "zh-Hant": {
+     "description": "角館地區國有林中的山毛櫸巨木，樹高24公尺，樹幹周長8.6公尺。"
+    },
+    "zh-Hans": {
+     "description": "角馆地区国有林中的山毛榉巨木，树高24公尺，树干周长8.6公尺。"
+    },
+    "ja": {
+     "description": "角館の国有林に立つブナの巨木。樹高24m、幹周8.6m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-017",
+   "name": "日本一のクリ",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.61421,
+   "lng": 140.68776,
+   "description": "角館地區國有林中的栗樹巨木，樹高22公尺，樹幹周長8.1公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "\"Japan's No. 1\" Chestnut Tree, Kakunodate",
+     "description": "A giant chestnut tree in the state forest of Kakunodate, 22 m tall with a trunk 8.1 m around."
+    },
+    "zh-Hant": {
+     "description": "角館地區國有林中的栗樹巨木，樹高22公尺，樹幹周長8.1公尺。"
+    },
+    "zh-Hans": {
+     "description": "角馆地区国有林中的栗树巨木，树高22公尺，树干周长8.1公尺。"
+    },
+    "ja": {
+     "description": "角館の国有林に立つクリの巨木。樹高22m、幹周8.1m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-018",
+   "name": "オブ山の大杉",
+   "prefecture": "秋田県",
+   "address": "秋田県大仙市",
+   "lat": 39.49614,
+   "lng": 140.67902,
+   "description": "大仙市太田町國有林中的巨杉，樹高34公尺，樹幹周長12.4公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Great Cedar of Mount Obu",
+     "description": "A giant cedar in the state forest of Daisen, 34 m tall with a trunk 12.4 m around."
+    },
+    "zh-Hant": {
+     "description": "大仙市太田町國有林中的巨杉，樹高34公尺，樹幹周長12.4公尺。"
+    },
+    "zh-Hans": {
+     "description": "大仙市太田町国有林中的巨杉，树高34公尺，树干周长12.4公尺。"
+    },
+    "ja": {
+     "description": "大仙市太田町の国有林に立つスギの巨木。樹高34m、幹周12.4m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-019",
+   "name": "法内の八本杉",
+   "prefecture": "秋田県",
+   "address": "秋田県由利本荘市",
+   "lat": 39.33231,
+   "lng": 140.27731,
+   "description": "由利本莊市東由利的巨杉，樹高40公尺，樹幹周長11.5公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Eight-Trunk Cedar of Honai",
+     "description": "A giant cedar in the state forest at Higashiyuri, Yurihonjo, 40 m tall with a trunk 11.5 m around."
+    },
+    "zh-Hant": {
+     "description": "由利本莊市東由利的巨杉，樹高40公尺，樹幹周長11.5公尺。"
+    },
+    "zh-Hans": {
+     "description": "由利本庄市东由利的巨杉，树高40公尺，树干周长11.5公尺。"
+    },
+    "ja": {
+     "description": "由利本荘市東由利の国有林に立つスギの巨木。樹高40m、幹周11.5m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-020",
+   "name": "あがりこ大王",
+   "prefecture": "秋田県",
+   "address": "秋田県にかほ市",
+   "lat": 39.159392,
+   "lng": 140.024439,
+   "description": "鳥海山北麓中島台的山毛櫸巨木，樹幹自中段分成多枝，樹形奇特，在當地同類奇形山毛櫸中屬最大者之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%8C%E3%82%8A%E3%81%93%E5%A4%A7%E7%8E%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Agariko Daio",
+     "description": "A giant beech at the northern foot of Mount Chokai, whose trunk splits into many stems, among the largest of its kind."
+    },
+    "zh-Hant": {
+     "description": "鳥海山北麓中島台的山毛櫸巨木，樹幹自中段分成多枝，樹形奇特，在當地同類奇形山毛櫸中屬最大者之一。"
+    },
+    "zh-Hans": {
+     "description": "鸟海山北麓中岛台的山毛榉巨木，树干自中段分成多枝，树形奇特，在当地同类奇形山毛榉中属最大者之一。"
+    },
+    "ja": {
+     "description": "鳥海山北麓の中島台に立つブナの巨木。幹の途中から枝が分かれた奇形ブナで、一帯では最大級。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-021",
+   "name": "上倉山のクロベ",
+   "prefecture": "山形県",
+   "address": "山形県朝日町",
+   "lat": 38.2309,
+   "lng": 139.97299,
+   "description": "朝日町國有林中的日本香柏（黑檜）巨木，樹高20公尺，樹幹周長9.27公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kurobe of Mount Kamikura",
+     "description": "A giant kurobe, a Japanese conifer, in the state forest of Asahi Town, 20 m tall with a trunk 9.27 m around."
+    },
+    "zh-Hant": {
+     "description": "朝日町國有林中的日本香柏（黑檜）巨木，樹高20公尺，樹幹周長9.27公尺。"
+    },
+    "zh-Hans": {
+     "description": "朝日町国有林中的日本香柏（黑桧）巨木，树高20公尺，树干周长9.27公尺。"
+    },
+    "ja": {
+     "description": "朝日町の国有林に立つクロベ（ネズコ）の巨木。樹高20m、幹周9.27m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-022",
+   "name": "女甑の大カツラ",
+   "prefecture": "山形県",
+   "address": "山形県真室川町",
+   "lat": 39.02002,
+   "lng": 140.31498,
+   "description": "真室川町女甑山上的連香樹巨木，樹高25公尺，樹幹周長13.4公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Great Katsura of Mount Mekoshiki",
+     "description": "A giant katsura on Mount Mekoshiki in Mamurogawa, 25 m tall with a trunk 13.4 m around."
+    },
+    "zh-Hant": {
+     "description": "真室川町女甑山上的連香樹巨木，樹高25公尺，樹幹周長13.4公尺。"
+    },
+    "zh-Hans": {
+     "description": "真室川町女甑山上的连香树巨木，树高25公尺，树干周长13.4公尺。"
+    },
+    "ja": {
+     "description": "真室川町の女甑山に立つカツラの巨木。樹高25m、幹周13.4m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-023",
+   "name": "滝の沢の一本杉",
+   "prefecture": "山形県",
+   "address": "山形県真室川町",
+   "lat": 38.94011,
+   "lng": 140.29461,
+   "description": "真室川町國有林中的巨杉，樹高49公尺，樹幹周長11.5公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Lone Cedar of Takinosawa",
+     "description": "A giant cedar in the state forest of Mamurogawa, 49 m tall with a trunk 11.5 m around."
+    },
+    "zh-Hant": {
+     "description": "真室川町國有林中的巨杉，樹高49公尺，樹幹周長11.5公尺。"
+    },
+    "zh-Hans": {
+     "description": "真室川町国有林中的巨杉，树高49公尺，树干周长11.5公尺。"
+    },
+    "ja": {
+     "description": "真室川町の国有林に立つスギの巨木。樹高49m、幹周11.5m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-024",
+   "name": "岩神権現クロベ",
+   "prefecture": "山形県",
+   "address": "山形県大蔵村",
+   "lat": 38.67881,
+   "lng": 140.2422,
+   "description": "大藏村國有林中的日本香柏（黑檜）巨木，樹高25公尺，樹幹周長12.2公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Iwagami Gongen Kurobe",
+     "description": "A giant kurobe, a Japanese conifer, in the state forest of Okura Village, 25 m tall with a trunk 12.2 m around."
+    },
+    "zh-Hant": {
+     "description": "大藏村國有林中的日本香柏（黑檜）巨木，樹高25公尺，樹幹周長12.2公尺。"
+    },
+    "zh-Hans": {
+     "description": "大藏村国有林中的日本香柏（黑桧）巨木，树高25公尺，树干周长12.2公尺。"
+    },
+    "ja": {
+     "description": "大蔵村の国有林に立つクロベ（ネズコ）の巨木。樹高25m、幹周12.2m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-025",
+   "name": "吾妻のミズナラ",
+   "prefecture": "山形県",
+   "address": "山形県米沢市",
+   "lat": 37.77935,
+   "lng": 140.15088,
+   "description": "米澤市吾妻山區的水楢巨木，樹高30公尺，樹幹周長7.19公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Mizunara Oak of Azuma",
+     "description": "A giant Mizunara oak in the Azuma forest of Yonezawa, 30 m tall with a trunk 7.19 m around."
+    },
+    "zh-Hant": {
+     "description": "米澤市吾妻山區的水楢巨木，樹高30公尺，樹幹周長7.19公尺。"
+    },
+    "zh-Hans": {
+     "description": "米泽市吾妻山区的水楢巨木，树高30公尺，树干周长7.19公尺。"
+    },
+    "ja": {
+     "description": "米沢市の吾妻の国有林に立つミズナラの巨木。樹高30m、幹周7.19m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-026",
+   "name": "飯豊山のヤチダモ",
+   "prefecture": "山形県",
+   "address": "山形県小国町",
+   "lat": 37.92555,
+   "lng": 139.6698,
+   "description": "小國町飯豐山國有林中的水曲柳巨木，樹高34公尺，樹幹周長4.65公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Manchurian Ash of Mount Iide",
+     "description": "A giant Manchurian ash in the Iide forests of Oguni, 34 m tall with a trunk 4.65 m around."
+    },
+    "zh-Hant": {
+     "description": "小國町飯豐山國有林中的水曲柳巨木，樹高34公尺，樹幹周長4.65公尺。"
+    },
+    "zh-Hans": {
+     "description": "小国町饭丰山国有林中的水曲柳巨木，树高34公尺，树干周长4.65公尺。"
+    },
+    "ja": {
+     "description": "小国町の飯豊山の国有林に立つヤチダモの巨木。樹高34m、幹周4.65m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-027",
+   "name": "大鰐の神木",
+   "prefecture": "青森県",
+   "address": "青森県大鰐町",
+   "lat": 40.50778,
+   "lng": 140.52894,
+   "description": "大鰐町森林中的遼楊巨木，被尊為神木，高約34公尺，幹周約4.4公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sacred Tree of Owani",
+     "description": "A giant Japanese poplar in the forest of Owani, honoured as a sacred tree, about 34 m tall and 4.4 m around."
+    },
+    "zh-Hant": {
+     "description": "大鰐町森林中的遼楊巨木，被尊為神木，高約34公尺，幹周約4.4公尺。"
+    },
+    "zh-Hans": {
+     "description": "大鳄町森林中的辽杨巨木，被尊为神木，高约34公尺，干周约4.4公尺。"
+    },
+    "ja": {
+     "description": "大鰐町の森に立つドロノキの巨木。「神木」と呼ばれ、高さ約34m、幹回り約4.4m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-028",
+   "name": "馬場山アカマツ巨樹",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.89047,
+   "lng": 140.87688,
+   "description": "青森市馬場山的赤松巨木，樹幹周長約6.6公尺，高約28公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Babayama Giant Red Pine",
+     "description": "A giant red pine at Babayama in Aomori City, about 6.6 m around the trunk and 28 m tall."
+    },
+    "zh-Hant": {
+     "description": "青森市馬場山的赤松巨木，樹幹周長約6.6公尺，高約28公尺。"
+    },
+    "zh-Hans": {
+     "description": "青森市马场山的赤松巨木，树干周长约6.6公尺，高约28公尺。"
+    },
+    "ja": {
+     "description": "青森市の馬場山に立つアカマツの巨樹。幹回り約6.6m、高さ約28m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-029",
+   "name": "脇野沢千年ヒバ",
+   "prefecture": "青森県",
+   "address": "青森県むつ市",
+   "lat": 41.14429,
+   "lng": 140.7659,
+   "description": "舊脇野澤村森林中的羅漢柏巨木，幹周約6.2公尺，高約20公尺，名為「千年」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakinosawa Sennen Hiba",
+     "description": "A giant hiba cypress in the former village of Wakinosawa, about 6.2 m around and 20 m tall. Sennen means a thousand years."
+    },
+    "zh-Hant": {
+     "description": "舊脇野澤村森林中的羅漢柏巨木，幹周約6.2公尺，高約20公尺，名為「千年」。"
+    },
+    "zh-Hans": {
+     "description": "旧脇野泽村森林中的罗汉柏巨木，干周约6.2公尺，高约20公尺，名为「千年」。"
+    },
+    "ja": {
+     "description": "旧脇野沢村の森に立つヒバの巨木。幹回り約6.2m、高さ約20mで、「千年」の名をもつ。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-030",
+   "name": "おぐり",
+   "prefecture": "青森県",
+   "address": "青森県むつ市",
+   "lat": 41.38318,
+   "lng": 141.07274,
+   "description": "陸奧市大畑町森林中的栗樹巨木，高約27公尺，又稱「藥研的栗樹大木」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Oguri Chestnut Tree",
+     "description": "A giant chestnut about 27 m tall in the Ohata forests of Mutsu, also called the great chestnut of Yagen."
+    },
+    "zh-Hant": {
+     "description": "陸奧市大畑町森林中的栗樹巨木，高約27公尺，又稱「藥研的栗樹大木」。"
+    },
+    "zh-Hans": {
+     "description": "陆奥市大畑町森林中的栗树巨木，高约27公尺，又称「药研的栗树大木」。"
+    },
+    "ja": {
+     "description": "むつ市大畑町の森に立つクリの巨木。高さ約27mで、「薬研のクリ大木」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-031",
+   "name": "「森林浴の森」の木（重茂の大ケヤキ）",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市",
+   "lat": 39.54513,
+   "lng": 142.01426,
+   "description": "宮古市重茂的櫸樹巨木，曾高約28公尺，已於2016年倒伏。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Great Zelkova of Omoe",
+     "description": "A large zelkova about 28 m tall in Omoe, Miyako. It fell in 2016."
+    },
+    "zh-Hant": {
+     "description": "宮古市重茂的櫸樹巨木，曾高約28公尺，已於2016年倒伏。"
+    },
+    "zh-Hans": {
+     "description": "宫古市重茂的榉树巨木，曾高约28公尺，已于2016年倒伏。"
+    },
+    "ja": {
+     "description": "宮古市重茂にあったケヤキの大木。高さ約28mだったが、2016年に倒れた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-032",
+   "name": "ウバスギ（仙人スギ）、和賀仙人（姥スギ）",
+   "prefecture": "岩手県",
+   "address": "岩手県北上市",
+   "lat": 39.2965,
+   "lng": 140.89197,
+   "description": "北上市和賀仙人的杉樹巨木，推定樹齡逾900年，高約30公尺，人稱「姥杉」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Waga-Sennin Ubasugi Cedar",
+     "description": "A giant cedar at Waga-Sennin in Kitakami, thought to be over 900 years old and about 30 m tall, known as Ubasugi."
+    },
+    "zh-Hant": {
+     "description": "北上市和賀仙人的杉樹巨木，推定樹齡逾900年，高約30公尺，人稱「姥杉」。"
+    },
+    "zh-Hans": {
+     "description": "北上市和贺仙人的杉树巨木，推定树龄逾900年，高约30公尺，人称「姥杉」。"
+    },
+    "ja": {
+     "description": "北上市和賀町仙人に立つ「姥スギ」。推定樹齢900年以上、高さ約30mの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-033",
+   "name": "えぼし千年杉",
+   "prefecture": "宮城県",
+   "address": "宮城県蔵王町",
+   "lat": 38.12441,
+   "lng": 140.51934,
+   "description": "藏王町國有林中的古杉，樹高26公尺，樹幹周長5.9公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eboshi Thousand-Year Cedar",
+     "description": "An old cedar in the state forest of Zao Town, 26 m tall with a trunk 5.9 m around."
+    },
+    "zh-Hant": {
+     "description": "藏王町國有林中的古杉，樹高26公尺，樹幹周長5.9公尺。"
+    },
+    "zh-Hans": {
+     "description": "藏王町国有林中的古杉，树高26公尺，树干周长5.9公尺。"
+    },
+    "ja": {
+     "description": "蔵王町の国有林に立つスギの古木。樹高26m、幹周5.9m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-034",
+   "name": "剣桂",
+   "prefecture": "福島県",
+   "address": "福島県西郷村",
+   "lat": 37.17465,
+   "lng": 140.01653,
+   "description": "生長於甲子高原的連香樹巨木，樹高45公尺，樹幹周長9.7公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ken-katsura Tree",
+     "description": "A giant katsura tree on the Kashi highland, 45 m tall and 9.7 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "生長於甲子高原的連香樹巨木，樹高45公尺，樹幹周長9.7公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于甲子高原的连香树巨木，树高45公尺，树干周长9.7公尺。"
+    },
+    "ja": {
+     "description": "甲子高原に立つカツラの巨木。樹高45m、幹周り9.7m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-035",
+   "name": "御鍋神社境内のサワラ",
+   "prefecture": "福島県",
+   "address": "福島県天栄村",
+   "lat": 37.23357,
+   "lng": 139.96965,
+   "description": "天榮村御鍋神社境內的日本花柏巨木，樹高42公尺，樹幹周長3.8公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sawara Cypress of Onabe Shrine",
+     "description": "A giant sawara cypress in the grounds of Onabe Shrine in Tenei Village, 42 m tall with a trunk 3.8 m around."
+    },
+    "zh-Hant": {
+     "description": "天榮村御鍋神社境內的日本花柏巨木，樹高42公尺，樹幹周長3.8公尺。"
+    },
+    "zh-Hans": {
+     "description": "天荣村御锅神社境内的日本花柏巨木，树高42公尺，树干周长3.8公尺。"
+    },
+    "ja": {
+     "description": "天栄村の御鍋神社の境内に立つサワラの巨木。樹高42m、幹周3.8m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-036",
+   "name": "峠路のケヤキ",
+   "prefecture": "福島県",
+   "address": "福島県昭和村",
+   "lat": 37.30909,
+   "lng": 139.6366,
+   "description": "昭和村國有林中的櫸樹巨木，樹高25公尺，樹幹周長4.2公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "en": {
+     "name": "Togeji Zelkova",
+     "description": "A giant zelkova in the state forest of Showa Village, 25 m tall with a trunk 4.2 m around."
+    },
+    "zh-Hant": {
+     "description": "昭和村國有林中的櫸樹巨木，樹高25公尺，樹幹周長4.2公尺。"
+    },
+    "zh-Hans": {
+     "description": "昭和村国有林中的榉树巨木，树高25公尺，树干周长4.2公尺。"
+    },
+    "ja": {
+     "description": "昭和村の国有林に立つケヤキの巨木。樹高25m、幹周4.2m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-037",
+   "name": "杓子ヶ入メグスリノキ",
+   "prefecture": "福島県",
+   "address": "福島県喜多方市",
+   "lat": 37.62146,
+   "lng": 139.96432,
+   "description": "喜多方市鹽川町的目藥木巨木，樹高20公尺，樹幹周長4.1公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Nikko Maple of Shakushigairi",
+     "description": "A giant Nikko maple in the Shiokawa area of Kitakata, 20 m tall with a trunk 4.1 m around."
+    },
+    "zh-Hant": {
+     "description": "喜多方市鹽川町的目藥木巨木，樹高20公尺，樹幹周長4.1公尺。"
+    },
+    "zh-Hans": {
+     "description": "喜多方市盐川町的目药木巨木，树高20公尺，树干周长4.1公尺。"
+    },
+    "ja": {
+     "description": "喜多方市塩川町の国有林に立つメグスリノキの巨木。樹高20m、幹周4.1m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-038",
+   "name": "越代の桜",
+   "prefecture": "福島県",
+   "address": "福島県古殿町",
+   "lat": 37.10048,
+   "lng": 140.61275,
+   "description": "樹齡逾400年的山櫻巨木，樹高約20公尺，花期為4月下旬至5月上旬，為福島縣內最晚開的櫻花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E4%BB%A3%E3%81%AE%E3%82%B5%E3%82%AF%E3%83%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koshidai Cherry Tree",
+     "description": "A mountain cherry over 400 years old and about 20 m tall, the last in Fukushima to bloom, from late April to early May."
+    },
+    "zh-Hant": {
+     "description": "樹齡逾400年的山櫻巨木，樹高約20公尺，花期為4月下旬至5月上旬，為福島縣內最晚開的櫻花。"
+    },
+    "zh-Hans": {
+     "description": "树龄逾400年的山樱巨木，树高约20公尺，花期为4月下旬至5月上旬，为福岛县内最晚开的樱花。"
+    },
+    "ja": {
+     "description": "樹齢400年以上、高さ約20mのヤマザクラ。福島県内で最も遅咲きの桜で、4月下旬から5月上旬に見ごろを迎える。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-039",
+   "name": "瀬川モミジ",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.99085,
+   "lng": 139.91052,
+   "description": "鹽原一株高18公尺的雞爪槭巨木，枯死後成為危險木，已於2014年伐除。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "en": {
+     "name": "Segawa Maple",
+     "description": "An 18 m Japanese maple that once stood in Shiobara. It died and was felled as a hazard in 2014."
+    },
+    "zh-Hant": {
+     "description": "鹽原一株高18公尺的雞爪槭巨木，枯死後成為危險木，已於2014年伐除。"
+    },
+    "zh-Hans": {
+     "description": "盐原一株高18公尺的鸡爪槭巨木，枯死后成为危险木，已于2014年伐除。"
+    },
+    "ja": {
+     "description": "塩原にあった樹高18mのイロハモミジの巨木。立ち枯れて危険になり、2014年に伐採された。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-040",
+   "name": "太郎モミ",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.762,
+   "lng": 139.60916,
+   "description": "生長於日光市國有林的日本冷杉巨木，樹高30公尺，樹幹周長約5.3公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taro Momi (Giant Fir)",
+     "description": "A giant momi fir in a national forest in Nikko, 30 m tall and about 5.3 m around."
+    },
+    "zh-Hant": {
+     "description": "生長於日光市國有林的日本冷杉巨木，樹高30公尺，樹幹周長約5.3公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于日光市国有林的日本冷杉巨木，树高30公尺，树干周长约5.3公尺。"
+    },
+    "ja": {
+     "description": "日光市の国有林に立つモミの巨木。樹高30m、幹周り約5.3m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-041",
+   "name": "奥利根のブナ太郎（照葉峡のブナの大木）",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.85033,
+   "lng": 139.11571,
+   "description": "照葉峽的山毛櫸巨木，樹高27公尺，樹幹周長4.7公尺，已於2015年枯死。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Buna Taro of Okutone (Great Beech)",
+     "description": "A great beech at Shoyo Gorge, 27 m tall and 4.7 m around, which died in 2015."
+    },
+    "zh-Hant": {
+     "description": "照葉峽的山毛櫸巨木，樹高27公尺，樹幹周長4.7公尺，已於2015年枯死。"
+    },
+    "zh-Hans": {
+     "description": "照叶峡的山毛榉巨木，树高27公尺，树干周长4.7公尺，已于2015年枯死。"
+    },
+    "ja": {
+     "description": "照葉峡に立っていた樹高27m、幹周り4.7mのブナの巨木。2015年に枯死した。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-042",
+   "name": "嫗仙の滝のカツラ",
+   "prefecture": "群馬県",
+   "address": "群馬県草津町",
+   "lat": 36.60752,
+   "lng": 138.61756,
+   "description": "矗立於嫗仙瀑布旁的連香樹巨木，樹高35公尺，樹幹周長6.7公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsura Tree of Osen Falls",
+     "description": "A giant katsura tree beside Osen Falls near Kusatsu, 35 m tall and 6.7 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "矗立於嫗仙瀑布旁的連香樹巨木，樹高35公尺，樹幹周長6.7公尺。"
+    },
+    "zh-Hans": {
+     "description": "矗立于妪仙瀑布旁的连香树巨木，树高35公尺，树干周长6.7公尺。"
+    },
+    "ja": {
+     "description": "嫗仙の滝のそばに立つカツラの巨木。樹高35m、幹周り6.7m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-043",
+   "name": "菅名岳大トチ",
+   "prefecture": "新潟県",
+   "address": "新潟県五泉市",
+   "lat": 37.70175,
+   "lng": 139.28014,
+   "description": "生長於菅名岳森林中的日本七葉樹巨木，樹高約25公尺，樹幹周長約7.4公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Great Horse Chestnut of Mount Sugana",
+     "description": "A giant Japanese horse chestnut on Mount Sugana, about 25 m tall and 7.4 m around."
+    },
+    "zh-Hant": {
+     "description": "生長於菅名岳森林中的日本七葉樹巨木，樹高約25公尺，樹幹周長約7.4公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于菅名岳森林中的日本七叶树巨木，树高约25公尺，树干周长约7.4公尺。"
+    },
+    "ja": {
+     "description": "菅名岳の森に育つトチノキの巨木。樹高約25m、幹周り約7.4m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-044",
+   "name": "見倉のトチノキ",
+   "prefecture": "新潟県",
+   "address": "新潟県津南町",
+   "lat": 36.91388,
+   "lng": 138.64424,
+   "description": "生長於津南町結東見倉的日本七葉樹巨木，樹高約25公尺，樹幹周長約8.5公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Horse Chestnut of Mikura",
+     "description": "A giant Japanese horse chestnut in the mountains of Tsunan, about 25 m tall and 8.5 m around."
+    },
+    "zh-Hant": {
+     "description": "生長於津南町結東見倉的日本七葉樹巨木，樹高約25公尺，樹幹周長約8.5公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于津南町结东见仓的日本七叶树巨木，树高约25公尺，树干周长约8.5公尺。"
+    },
+    "ja": {
+     "description": "津南町結東の見倉に育つトチノキの巨木。樹高約25m、幹周り約8.5m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-045",
+   "name": "御岩山の三本杉",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.63674,
+   "lng": 140.58318,
+   "description": "御岩神社的神木，樹高約50公尺，樹幹在離地約3公尺處分為三股，為縣指定天然紀念物。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Three-Trunked Cedar of Mount Oiwa",
+     "description": "The sacred cedar of Oiwa Shrine, about 50 m tall, its trunk dividing into three some 3 m up; a natural monument of Ibaraki."
+    },
+    "zh-Hant": {
+     "description": "御岩神社的神木，樹高約50公尺，樹幹在離地約3公尺處分為三股，為縣指定天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "御岩神社的神木，树高约50公尺，树干在离地约3公尺处分为三股，为县指定天然纪念物。"
+    },
+    "ja": {
+     "description": "御岩神社の御神木。樹高約50m、地上3mほどで幹が3本に分かれる。茨城県の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-046",
+   "name": "天城山太郎杉",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆市",
+   "lat": 34.84431,
+   "lng": 138.91112,
+   "description": "天城山中最大的巨木，推定樹齡逾450年，高53公尺、樹幹周長約13.6公尺，為縣指定天然紀念物。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taro Cedar of Mount Amagi",
+     "description": "The biggest tree on Mount Amagi, a cedar thought to be over 450 years old, 53 m tall and about 13.6 m around."
+    },
+    "zh-Hant": {
+     "description": "天城山中最大的巨木，推定樹齡逾450年，高53公尺、樹幹周長約13.6公尺，為縣指定天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "天城山中最大的巨木，推定树龄逾450年，高53公尺、树干周长约13.6公尺，为县指定天然纪念物。"
+    },
+    "ja": {
+     "description": "天城山中で最大の巨木。推定樹齢450年以上のスギで、高さ53m、幹周り約13.6m。静岡県の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-047",
+   "name": "シラヌタの大杉",
+   "prefecture": "静岡県",
+   "address": "静岡県東伊豆町",
+   "lat": 34.85016,
+   "lng": 139.01219,
+   "description": "天城山南麓的杉木巨木，樹幹周長約8.6公尺，規模僅次於太郎杉，又稱「次郎杉」，為東伊豆町天然紀念物。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Great Cedar of Shiranuta",
+     "description": "A giant cedar on the south side of Mount Amagi, 8.6 m around, also called Jiro Cedar as second in size to the Taro Cedar."
+    },
+    "zh-Hant": {
+     "description": "天城山南麓的杉木巨木，樹幹周長約8.6公尺，規模僅次於太郎杉，又稱「次郎杉」，為東伊豆町天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "天城山南麓的杉木巨木，树干周长约8.6公尺，规模仅次于太郎杉，又称「次郎杉」，为东伊豆町天然纪念物。"
+    },
+    "ja": {
+     "description": "天城山南麓に立つスギの巨木。幹周約8.6mで、太郎杉に次ぐ大きさから「次郎杉」とも呼ばれる。町の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-048",
+   "name": "森太郎",
+   "prefecture": "長野県",
+   "address": "長野県飯山市",
+   "lat": 36.97693,
+   "lng": 138.39231,
+   "description": "鍋倉山的山毛櫸巨木，樹幹周長曾達5.3公尺，2022年5月確認已倒伏。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Moritaro Beech",
+     "description": "A giant beech on Mount Nabekura, 5.3 m around the trunk. It was found fallen in May 2022."
+    },
+    "zh-Hant": {
+     "description": "鍋倉山的山毛櫸巨木，樹幹周長曾達5.3公尺，2022年5月確認已倒伏。"
+    },
+    "zh-Hans": {
+     "description": "锅仓山的山毛榉巨木，树干周长曾达5.3公尺，2022年5月确认已倒伏。"
+    },
+    "ja": {
+     "description": "鍋倉山にあった幹周約5.3mのブナの巨木。2022年5月に倒れているのが確認された。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-049",
+   "name": "茂来山トチノキ",
+   "prefecture": "長野県",
+   "address": "長野県佐久穂町",
+   "lat": 36.11907,
+   "lng": 138.54651,
+   "description": "樹高22公尺的日本七葉樹，樹幹長有數個大瘤，暱稱「瘤太郎」。昔日燒炭伐林時唯獨留下此樹。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Morai Horse Chestnut (Kobutaro)",
+     "description": "A 22 m horse chestnut nicknamed Kobutaro for the lumps on its trunk, the only tree spared when charcoal makers cut the rest."
+    },
+    "zh-Hant": {
+     "description": "樹高22公尺的日本七葉樹，樹幹長有數個大瘤，暱稱「瘤太郎」。昔日燒炭伐林時唯獨留下此樹。"
+    },
+    "zh-Hans": {
+     "description": "树高22公尺的日本七叶树，树干长有数个大瘤，暱称「瘤太郎」。昔日烧炭伐林时唯独留下此树。"
+    },
+    "ja": {
+     "description": "高さ22mのトチノキ。幹に大きなこぶがいくつもあり「こぶ太郎」と呼ばれる。炭焼きの伐採で一本だけ残された。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-050",
+   "name": "弘法大師のさかさ杖",
+   "prefecture": "長野県",
+   "address": "長野県東御市",
+   "lat": 36.4137,
+   "lng": 138.41155,
+   "description": "地藏峠途中的椴樹巨木，高17公尺，相傳是弘法大師遺忘在茶屋的手杖生根長成。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobo Daishi's Upside-down Staff",
+     "description": "A 17 m linden on the way to Jizo Pass, said to have grown from a staff the monk Kobo Daishi left at a teahouse."
+    },
+    "zh-Hant": {
+     "description": "地藏峠途中的椴樹巨木，高17公尺，相傳是弘法大師遺忘在茶屋的手杖生根長成。"
+    },
+    "zh-Hans": {
+     "description": "地藏峠途中的椴树巨木，高17公尺，相传是弘法大师遗忘在茶屋的手杖生根长成。"
+    },
+    "ja": {
+     "description": "地蔵峠の途中にある高さ17mのシナノキ。弘法大師が茶屋に置き忘れた杖が根付いたと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-051",
+   "name": "ジャンボカラマツ",
+   "prefecture": "長野県",
+   "address": "長野県塩尻市",
+   "lat": 35.86671,
+   "lng": 137.8552,
+   "description": "高34公尺的落葉松巨木，樹幹周長約4公尺，在權兵衛峠守望往來旅人。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jumbo Larch",
+     "description": "A huge larch, 34 m tall and about 4 m around, that has long watched over travellers at Gonbei Pass."
+    },
+    "zh-Hant": {
+     "description": "高34公尺的落葉松巨木，樹幹周長約4公尺，在權兵衛峠守望往來旅人。"
+    },
+    "zh-Hans": {
+     "description": "高34公尺的落叶松巨木，树干周长约4公尺，在权兵卫峠守望往来旅人。"
+    },
+    "ja": {
+     "description": "高さ34m、幹周約4mのカラマツの巨木。権兵衛峠で旅人を見守ってきた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-052",
+   "name": "ブナ平立山のスギ",
+   "prefecture": "富山県",
+   "address": "富山県立山町",
+   "lat": 36.58117,
+   "lng": 137.47761,
+   "description": "生長於立山黑部阿爾卑斯路線附近山毛櫸平的立山杉巨木。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Giant Cedar of Bunadaira, Tateyama",
+     "description": "A giant Tateyama cedar at Bunadaira, close to the Tateyama Kurobe Alpine Route."
+    },
+    "zh-Hant": {
+     "description": "生長於立山黑部阿爾卑斯路線附近山毛櫸平的立山杉巨木。"
+    },
+    "zh-Hans": {
+     "description": "生长于立山黑部阿尔卑斯路线附近山毛榉平的立山杉巨木。"
+    },
+    "ja": {
+     "description": "立山黒部アルペンルートの近く、ブナ平に育つ立山杉の巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-053",
+   "name": "神坂大檜",
+   "prefecture": "岐阜県",
+   "address": "岐阜県中津川市",
+   "lat": 35.47141,
+   "lng": 137.60461,
+   "description": "位於神坂天然林中的檜木巨木，高25公尺，樹幹周長達7.2公尺，根部為竹叢覆蓋。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Misaka Giant Cypress",
+     "description": "A massive cypress in the natural forest of Misaka, 25 m tall and 7.2 m around the trunk, rising out of bamboo grass."
+    },
+    "zh-Hant": {
+     "description": "位於神坂天然林中的檜木巨木，高25公尺，樹幹周長達7.2公尺，根部為竹叢覆蓋。"
+    },
+    "zh-Hans": {
+     "description": "位于神坂天然林中的桧木巨木，高25公尺，树干周长达7.2公尺，根部为竹丛覆盖。"
+    },
+    "ja": {
+     "description": "神坂の天然林に立つヒノキの巨木。高さ25m、幹周は約7.2mあり、根元は笹に覆われている。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-054",
+   "name": "宮の大イチイ",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.02101,
+   "lng": 137.14959,
+   "description": "宮國有林中的東北紅豆杉巨木，樹幹周長6.9公尺、高25公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Great Yew of Miya",
+     "description": "A giant Japanese yew in the Miya National Forest, 25 m tall and 6.9 m around."
+    },
+    "zh-Hant": {
+     "description": "宮國有林中的東北紅豆杉巨木，樹幹周長6.9公尺、高25公尺。"
+    },
+    "zh-Hans": {
+     "description": "宫国有林中的东北红豆杉巨木，树干周长6.9公尺、高25公尺。"
+    },
+    "ja": {
+     "description": "宮国有林に立つイチイの巨木。幹周6.9m、高さ25m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-055",
+   "name": "平湯大ネズコ",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.1814,
+   "lng": 137.55092,
+   "description": "平湯國有林中的日本香柏巨木，樹幹周長7.6公尺、高23公尺，自平湯露營場步行約30分鐘。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Giant Nezuko of Hirayu",
+     "description": "A giant nezuko arborvitae, 23 m tall and 7.6 m around, about 30 minutes on foot from Hirayu campground."
+    },
+    "zh-Hant": {
+     "description": "平湯國有林中的日本香柏巨木，樹幹周長7.6公尺、高23公尺，自平湯露營場步行約30分鐘。"
+    },
+    "zh-Hans": {
+     "description": "平汤国有林中的日本香柏巨木，树干周长7.6公尺、高23公尺，自平汤露营场步行约30分钟。"
+    },
+    "ja": {
+     "description": "平湯国有林に立つネズコの巨木。幹周7.6m、高さ23mで、平湯キャンプ場から歩いて約30分。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-056",
+   "name": "天保林の大ヒノキ",
+   "prefecture": "岐阜県",
+   "address": "岐阜県下呂市",
+   "lat": 35.91291,
+   "lng": 137.28167,
+   "description": "江戶時代天保年間種植的檜木人工林中最大的一棵，高36公尺，樹齡逾160年。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenporin Great Cypress",
+     "description": "The largest cypress in a forest planted by hand in the 1830s or 40s, 36 m tall and more than 160 years old."
+    },
+    "zh-Hant": {
+     "description": "江戶時代天保年間種植的檜木人工林中最大的一棵，高36公尺，樹齡逾160年。"
+    },
+    "zh-Hans": {
+     "description": "江户时代天保年间种植的桧木人工林中最大的一棵，高36公尺，树龄逾160年。"
+    },
+    "ja": {
+     "description": "江戸時代の天保年間に植えられた人工林で最も大きいヒノキ。高さ36m、樹齢は160年を超える。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-057",
+   "name": "荘川のヒメコマツ",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.05925,
+   "lng": 137.01242,
+   "description": "莊川山中的姬小松巨木，樹幹周長6.25公尺、高20公尺，約40公尺外即是「莊川扁柏」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shokawa Himekomatsu",
+     "description": "A giant Japanese white pine in Shokawa, 20 m tall and 6.25 m around, some 40 m from the Shokawa Hinoki."
+    },
+    "zh-Hant": {
+     "description": "莊川山中的姬小松巨木，樹幹周長6.25公尺、高20公尺，約40公尺外即是「莊川扁柏」。"
+    },
+    "zh-Hans": {
+     "description": "庄川山中的姬小松巨木，树干周长6.25公尺、高20公尺，约40公尺外即是「庄川扁柏」。"
+    },
+    "ja": {
+     "description": "荘川の山中に立つヒメコマツの巨木。幹周6.25m、高さ20mで、約40m先に「荘川のヒノキ」がある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-058",
+   "name": "荘川のヒノキ",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.05925,
+   "lng": 137.01242,
+   "description": "莊川山中的扁柏巨木，樹幹周長7.67公尺、高24公尺，根部裸露於地表。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shokawa Hinoki",
+     "description": "A giant hinoki cypress in the hills of Shokawa, 24 m tall and 7.67 m around, with its roots exposed."
+    },
+    "zh-Hant": {
+     "description": "莊川山中的扁柏巨木，樹幹周長7.67公尺、高24公尺，根部裸露於地表。"
+    },
+    "zh-Hans": {
+     "description": "庄川山中的扁柏巨木，树干周长7.67公尺、高24公尺，根部裸露于地表。"
+    },
+    "ja": {
+     "description": "荘川の山中に立つヒノキの巨木。幹周7.67m、高さ24mで、根が地上に現れている。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-059",
+   "name": "笠木",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.36594,
+   "lng": 137.52861,
+   "description": "矗立於上矢作山稜上的扁柏巨木，樹幹周長7.54公尺、高26公尺，樹冠如傘般展開。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasagi Hinoki",
+     "description": "A giant hinoki cypress on a ridge in Kamiyahagi, 26 m tall and 7.54 m around, with an umbrella-like crown."
+    },
+    "zh-Hant": {
+     "description": "矗立於上矢作山稜上的扁柏巨木，樹幹周長7.54公尺、高26公尺，樹冠如傘般展開。"
+    },
+    "zh-Hans": {
+     "description": "矗立于上矢作山棱上的扁柏巨木，树干周长7.54公尺、高26公尺，树冠如伞般展开。"
+    },
+    "ja": {
+     "description": "上矢作の尾根に立つヒノキの巨木。幹周7.54m、高さ26mで、枝が傘のように広がる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-060",
+   "name": "大悲山の三本杉",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.223819,
+   "lng": 135.799564,
+   "description": "大悲山國有林中的三棵大杉，為峰定寺的神木，推定樹齡1200年，其中東幹經實測高達62.3公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%84%8A%E3%81%AE%E4%B8%89%E6%9C%AC%E6%9D%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Three Cedars of Hanase",
+     "description": "Three cedars revered by nearby Bujoji Temple and thought to be 1,200 years old. The eastern one has been measured at 62.3 m."
+    },
+    "zh-Hant": {
+     "description": "大悲山國有林中的三棵大杉，為峰定寺的神木，推定樹齡1200年，其中東幹經實測高達62.3公尺。"
+    },
+    "zh-Hans": {
+     "description": "大悲山国有林中的三棵大杉，为峰定寺的神木，推定树龄1200年，其中东干经实测高达62.3公尺。"
+    },
+    "ja": {
+     "description": "大悲山国有林に立つ3本の杉で、峰定寺の神木。推定樹齢1200年。東の幹は高さ62.3mと測られた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-061",
+   "name": "上津灰のミズメ",
+   "prefecture": "京都府",
+   "address": "京都府綾部市",
+   "lat": 35.34996,
+   "lng": 135.45836,
+   "description": "位於綾部市的日本櫻樺巨木，高約20公尺，樹幹周長4.16公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kamitsubai Cherry Birch",
+     "description": "A giant Japanese cherry birch in Ayabe, about 20 m tall and 4.16 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "位於綾部市的日本櫻樺巨木，高約20公尺，樹幹周長4.16公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于绫部市的日本樱桦巨木，高约20公尺，树干周长4.16公尺。"
+    },
+    "ja": {
+     "description": "綾部市にあるミズメの巨木。高さ約20m、幹周4.16m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-062",
+   "name": "持経千年桧",
+   "prefecture": "奈良県",
+   "address": "奈良県十津川村",
+   "lat": 34.04083,
+   "lng": 135.89794,
+   "description": "十津川村山中的日本扁柏巨木，以「持經千年檜」之名為人所知，高25公尺，樹幹周長5.3公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jikyo Thousand-Year Cypress",
+     "description": "A giant hinoki cypress in the mountains of Totsukawa, 25 m tall and 5.3 m around, its name meaning thousand-year cypress."
+    },
+    "zh-Hant": {
+     "description": "十津川村山中的日本扁柏巨木，以「持經千年檜」之名為人所知，高25公尺，樹幹周長5.3公尺。"
+    },
+    "zh-Hans": {
+     "description": "十津川村山中的日本扁柏巨木，以「持经千年桧」之名为人所知，高25公尺，树干周长5.3公尺。"
+    },
+    "ja": {
+     "description": "十津川村の山中に立つヒノキの巨木。高さ25m、幹周5.3mで、「千年桧」の名で呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-063",
+   "name": "コモチカツラ",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.10363,
+   "lng": 136.72189,
+   "description": "生長於舊白峰村山林中的連香樹巨木。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Komochi Katsura",
+     "description": "A giant katsura tree in the mountain forest of the former village of Shiramine."
+    },
+    "zh-Hant": {
+     "description": "生長於舊白峰村山林中的連香樹巨木。"
+    },
+    "zh-Hans": {
+     "description": "生长于旧白峰村山林中的连香树巨木。"
+    },
+    "ja": {
+     "description": "旧白峰村の山の森に育つ、カツラの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-064",
+   "name": "岩谷のトチノキ",
+   "prefecture": "福井県",
+   "address": "福井県南越前町",
+   "lat": 35.67599,
+   "lng": 136.28481,
+   "description": "位於夜叉池登山道途中，樹幹周長10公尺的日本七葉樹，推定樹齡約300年。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwaya Horse Chestnut",
+     "description": "A horse chestnut 10 m around and about 300 years old, on the trail up to Yashagaike pond."
+    },
+    "zh-Hant": {
+     "description": "位於夜叉池登山道途中，樹幹周長10公尺的日本七葉樹，推定樹齡約300年。"
+    },
+    "zh-Hans": {
+     "description": "位于夜叉池登山道途中，树干周长10公尺的日本七叶树，推定树龄约300年。"
+    },
+    "ja": {
+     "description": "夜叉ヶ池への登山道の途中に立つトチノキ。幹周り10m、推定樹齢は約300年。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-065",
+   "name": "桃木峠の大杉",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 36.00156,
+   "lng": 136.62115,
+   "description": "高約40公尺的杉樹巨木，相傳由開創白山的泰澄大師插在山口的筷子長成。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Great Cedar of Momonoki Pass",
+     "description": "A cedar about 40 m tall, said to have grown from chopsticks that the monk Taicho stuck in the ground at the pass."
+    },
+    "zh-Hant": {
+     "description": "高約40公尺的杉樹巨木，相傳由開創白山的泰澄大師插在山口的筷子長成。"
+    },
+    "zh-Hans": {
+     "description": "高约40公尺的杉树巨木，相传由开创白山的泰澄大师插在山口的筷子长成。"
+    },
+    "ja": {
+     "description": "高さ約40mの杉の巨木。白山を開いた泰澄大師が峠で地面に挿した箸が根付いたと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-066",
+   "name": "一本杉",
+   "prefecture": "三重県",
+   "address": "三重県大台町",
+   "lat": 34.19757,
+   "lng": 136.18189,
+   "description": "生長於舊宮川村山中的杉樹巨木，高45公尺，樹幹周長8.13公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ippon-sugi Cedar",
+     "description": "A giant cedar in the mountains of the former village of Miyagawa, 45 m tall and 8.13 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "生長於舊宮川村山中的杉樹巨木，高45公尺，樹幹周長8.13公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于旧宫川村山中的杉树巨木，高45公尺，树干周长8.13公尺。"
+    },
+    "ja": {
+     "description": "旧宮川村の山中に立つスギの巨木。高さ45m、幹周8.13m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-067",
+   "name": "大又のカツラ",
+   "prefecture": "三重県",
+   "address": "三重県熊野市",
+   "lat": 33.98182,
+   "lng": 136.11387,
+   "description": "位於熊野市大又的連香樹巨木，高32公尺，樹幹周長達10.6公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omata Katsura Tree",
+     "description": "A giant katsura tree in the Omata area of Kumano, 32 m tall and 10.6 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "位於熊野市大又的連香樹巨木，高32公尺，樹幹周長達10.6公尺。"
+    },
+    "zh-Hans": {
+     "description": "位于熊野市大又的连香树巨木，高32公尺，树干周长达10.6公尺。"
+    },
+    "ja": {
+     "description": "熊野市大又の山中に立つカツラの巨木。高さ32m、幹周は10.6mに及ぶ。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-068",
+   "name": "弘法杉",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.7448,
+   "lng": 135.70891,
+   "description": "田邊市舊本宮町山林中的杉樹巨木，高43公尺，樹幹周長6.3公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobo Cedar",
+     "description": "A giant cedar in the former town of Hongu, now part of Tanabe, 43 m tall and 6.3 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "田邊市舊本宮町山林中的杉樹巨木，高43公尺，樹幹周長6.3公尺。"
+    },
+    "zh-Hans": {
+     "description": "田边市旧本宫町山林中的杉树巨木，高43公尺，树干周长6.3公尺。"
+    },
+    "ja": {
+     "description": "田辺市の旧本宮町域に立つスギの巨木。高さ43m、幹周6.3m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-069",
+   "name": "安蔵寺山の大ミズナラ",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.47718,
+   "lng": 131.96722,
+   "description": "安藏寺山上暱稱「楢太郎」的水楢巨木，樹齡約600年，2019年被發現已倒伏。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Great Mizunara Oak of Mount Azoji",
+     "description": "A mizunara oak some 600 years old on Mt. Azoji, nicknamed Nara Taro. It was found fallen in 2019."
+    },
+    "zh-Hant": {
+     "description": "安藏寺山上暱稱「楢太郎」的水楢巨木，樹齡約600年，2019年被發現已倒伏。"
+    },
+    "zh-Hans": {
+     "description": "安藏寺山上暱称「楢太郎」的水楢巨木，树龄约600年，2019年被发现已倒伏。"
+    },
+    "ja": {
+     "description": "安蔵寺山で「ナラ太郎」の愛称で親しまれた樹齢約600年のミズナラ。2019年に倒れているのが見つかった。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-070",
+   "name": "大山のミズナラ",
+   "prefecture": "鳥取県",
+   "address": "鳥取県大山町",
+   "lat": 35.39118,
+   "lng": 133.53438,
+   "description": "大山的水楢巨樹，曾高30公尺、樹幹周長7公尺，已於2017年枯死。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Mizunara Oak of Daisen",
+     "description": "A giant Japanese oak on Mount Daisen, once 30 m tall and 7 m around the trunk. The tree died in 2017."
+    },
+    "zh-Hant": {
+     "description": "大山的水楢巨樹，曾高30公尺、樹幹周長7公尺，已於2017年枯死。"
+    },
+    "zh-Hans": {
+     "description": "大山的水楢巨树，曾高30公尺、树干周长7公尺，已于2017年枯死。"
+    },
+    "ja": {
+     "description": "大山にあったミズナラの巨樹。高さ30m、幹周7mを誇ったが、2017年に枯死した。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-071",
+   "name": "臥牛山のアベマキ",
+   "prefecture": "岡山県",
+   "address": "岡山県高梁市",
+   "lat": 34.81254,
+   "lng": 133.62359,
+   "description": "臥牛山上的栓皮櫟巨木，已於2019年枯死。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Chinese Cork Oak of Mount Gagyu",
+     "description": "A giant Chinese cork oak on Mt. Gagyu, the castle hill of Takahashi. It died in 2019."
+    },
+    "zh-Hant": {
+     "description": "臥牛山上的栓皮櫟巨木，已於2019年枯死。"
+    },
+    "zh-Hans": {
+     "description": "卧牛山上的栓皮栎巨木，已于2019年枯死。"
+    },
+    "ja": {
+     "description": "臥牛山にあったアベマキの巨木。2019年に枯死した。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-072",
+   "name": "四本杉",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.48051,
+   "lng": 132.30875,
+   "description": "位於廣島市佐伯區湯來町的杉樹巨木，名為「四本杉」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yonhonsugi Cedar",
+     "description": "A giant Japanese cedar in Yuki, Saeki Ward, Hiroshima, whose name means \"four cedars\"."
+    },
+    "zh-Hant": {
+     "description": "位於廣島市佐伯區湯來町的杉樹巨木，名為「四本杉」。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛市佐伯区汤来町的杉树巨木，名为「四本杉」。"
+    },
+    "ja": {
+     "description": "広島市佐伯区湯来町にある、「四本杉」の名をもつスギの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-073",
+   "name": "三本杉",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.31858,
+   "lng": 131.7283,
+   "description": "位於山口市德地滑山國有林的杉樹巨木，名為「三本杉」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sanbonsugi Cedar",
+     "description": "A giant cedar known as Sanbonsugi, \"three cedars\", in the Namerayama national forest in Tokuji, Yamaguchi."
+    },
+    "zh-Hant": {
+     "description": "位於山口市德地滑山國有林的杉樹巨木，名為「三本杉」。"
+    },
+    "zh-Hans": {
+     "description": "位于山口市德地滑山国有林的杉树巨木，名为「三本杉」。"
+    },
+    "ja": {
+     "description": "山口市徳地の滑山国有林にある、「三本杉」と呼ばれるスギの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-074",
+   "name": "大屋敷のケヤキ",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.12585,
+   "lng": 134.11263,
+   "description": "位於高松市鹽江町的櫸樹巨木。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Oyashiki Zelkova",
+     "description": "A giant zelkova tree in the hills of Shionoe, Takamatsu."
+    },
+    "zh-Hant": {
+     "description": "位於高松市鹽江町的櫸樹巨木。"
+    },
+    "zh-Hans": {
+     "description": "位于高松市盐江町的榉树巨木。"
+    },
+    "ja": {
+     "description": "高松市塩江町にあるケヤキの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-075",
+   "name": "猪伏の大トチ",
+   "prefecture": "愛媛県",
+   "address": "愛媛県久万高原町",
+   "lat": 33.47656,
+   "lng": 132.98218,
+   "description": "久萬高原町舊柳谷村的日本七葉樹巨木，高約30公尺，樹幹周長超過6公尺，立於四國喀斯特一帶的國有林中。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Ibushi Giant Horse Chestnut",
+     "description": "A Japanese horse chestnut about 30 m tall and over 6 m around, in national forest near the Shikoku Karst."
+    },
+    "zh-Hant": {
+     "description": "久萬高原町舊柳谷村的日本七葉樹巨木，高約30公尺，樹幹周長超過6公尺，立於四國喀斯特一帶的國有林中。"
+    },
+    "zh-Hans": {
+     "description": "久万高原町旧柳谷村的日本七叶树巨木，高约30公尺，树干周长超过6公尺，立于四国喀斯特一带的国有林中。"
+    },
+    "ja": {
+     "description": "久万高原町の旧柳谷村に立つトチノキの巨木。高さ約30m、幹周り約6.3mで、四国カルスト周辺の国有林にある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-076",
+   "name": "四万十の檜仙人",
+   "prefecture": "高知県",
+   "address": "高知県四万十市",
+   "lat": 33.16987,
+   "lng": 132.79027,
+   "description": "四萬十市舊西土佐村的日本扁柏巨木，暱稱「檜仙人」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shimanto Cypress Hermit",
+     "description": "A giant hinoki cypress in the former village of Nishitosa, nicknamed the Cypress Hermit."
+    },
+    "zh-Hant": {
+     "description": "四萬十市舊西土佐村的日本扁柏巨木，暱稱「檜仙人」。"
+    },
+    "zh-Hans": {
+     "description": "四万十市旧西土佐村的日本扁柏巨木，暱称「桧仙人」。"
+    },
+    "ja": {
+     "description": "四万十市の旧西土佐村にあるヒノキの巨木。「檜仙人」の名で呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-077",
+   "name": "四万十川源流のモミ",
+   "prefecture": "高知県",
+   "address": "高知県津野町",
+   "lat": 33.44143,
+   "lng": 133.0723,
+   "description": "生長於四萬十川源流一帶、津野町舊東津野村的日本冷杉巨木。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Giant Fir at the Source of the Shimanto",
+     "description": "A giant momi fir near the source of the Shimanto River, in the former village of Higashitsuno."
+    },
+    "zh-Hant": {
+     "description": "生長於四萬十川源流一帶、津野町舊東津野村的日本冷杉巨木。"
+    },
+    "zh-Hans": {
+     "description": "生长于四万十川源流一带、津野町旧东津野村的日本冷杉巨木。"
+    },
+    "ja": {
+     "description": "四万十川の源流域、津野町の旧東津野村にあるモミの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-078",
+   "name": "さおりヶ原の巨人たち（イヌザクラ）",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.82789,
+   "lng": 133.9751,
+   "description": "三嶺山麓「さおりが原」的巨木群，有高約30公尺的犬櫻與高約25公尺的日本七葉樹。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Giants of Saorigahara (Dog Cherry)",
+     "description": "Giant trees at Saorigahara below Mount Sanrei: a dog cherry about 30 m tall and a horse chestnut of about 25 m."
+    },
+    "zh-Hant": {
+     "description": "三嶺山麓「さおりが原」的巨木群，有高約30公尺的犬櫻與高約25公尺的日本七葉樹。"
+    },
+    "zh-Hans": {
+     "description": "三岭山麓「さおりが原」的巨木群，有高约30公尺的犬樱与高约25公尺的日本七叶树。"
+    },
+    "ja": {
+     "description": "三嶺のふもと、さおりが原に立つ巨木。高さ約30mのイヌザクラと約25mのトチノキがある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-079",
+   "name": "さおりヶ原の巨人たち（トチノキ）",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.82789,
+   "lng": 133.9751,
+   "description": "三嶺山麓「さおりが原」的巨木群，有高約30公尺的犬櫻與高約25公尺的日本七葉樹。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Giants of Saorigahara (Horse Chestnut)",
+     "description": "Giant trees at Saorigahara below Mount Sanrei: a dog cherry about 30 m tall and a horse chestnut of about 25 m."
+    },
+    "zh-Hant": {
+     "description": "三嶺山麓「さおりが原」的巨木群，有高約30公尺的犬櫻與高約25公尺的日本七葉樹。"
+    },
+    "zh-Hans": {
+     "description": "三岭山麓「さおりが原」的巨木群，有高约30公尺的犬樱与高约25公尺的日本七叶树。"
+    },
+    "ja": {
+     "description": "三嶺のふもと、さおりが原に立つ巨木。高さ約30mのイヌザクラと約25mのトチノキがある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-080",
+   "name": "千本山橋の大杉",
+   "prefecture": "高知県",
+   "address": "高知県馬路村",
+   "lat": 33.66403,
+   "lng": 134.08624,
+   "description": "馬路村魚梁瀨、千本山橋旁的巨杉，附近是以天然杉林聞名的千本山。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Great Cedar of Senbonyama Bridge",
+     "description": "A great cedar at Senbonyama Bridge in Yanase, by the mountain known for its wild cedar forest."
+    },
+    "zh-Hant": {
+     "description": "馬路村魚梁瀨、千本山橋旁的巨杉，附近是以天然杉林聞名的千本山。"
+    },
+    "zh-Hans": {
+     "description": "马路村鱼梁濑、千本山桥旁的巨杉，附近是以天然杉林闻名的千本山。"
+    },
+    "ja": {
+     "description": "馬路村魚梁瀬の千本山橋に立つ大杉。天然スギで知られる千本山のそばにある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-081",
+   "name": "立花山大クス",
+   "prefecture": "福岡県",
+   "address": "福岡県新宮町",
+   "lat": 33.68,
+   "lng": 130.47146,
+   "description": "標高367公尺的立花山上的樟樹巨木。此山的樟樹原始林為國家特別天然紀念物，有樹齡300年以上的大樟樹。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Great Camphor of Mount Tachibana",
+     "description": "A giant camphor on 367 m Mount Tachibana, whose primeval camphor forest is a Special Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "標高367公尺的立花山上的樟樹巨木。此山的樟樹原始林為國家特別天然紀念物，有樹齡300年以上的大樟樹。"
+    },
+    "zh-Hans": {
+     "description": "标高367公尺的立花山上的樟树巨木。此山的樟树原始林为国家特别天然纪念物，有树龄300年以上的大樟树。"
+    },
+    "ja": {
+     "description": "標高367mの立花山に立つクスノキの巨木。山のクスノキ原始林は国の特別天然記念物で、樹齢300年以上の大木もある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-082",
+   "name": "若スギトウダの二又",
+   "prefecture": "福岡県",
+   "address": "福岡県篠栗町",
+   "lat": 33.59779,
+   "lng": 130.54476,
+   "description": "篠栗町若杉山上的巨杉，樹幹分岔為二。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Wakasugi Toda Forked Cedar",
+     "description": "A giant cedar with a forked trunk on Mount Wakasugi in Sasaguri."
+    },
+    "zh-Hant": {
+     "description": "篠栗町若杉山上的巨杉，樹幹分岔為二。"
+    },
+    "zh-Hans": {
+     "description": "筿栗町若杉山上的巨杉，树干分岔为二。"
+    },
+    "ja": {
+     "description": "篠栗町の若杉山に立つ、幹が二またに分かれた杉の巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-083",
+   "name": "鬼杉",
+   "prefecture": "福岡県",
+   "address": "福岡県添田町",
+   "lat": 33.47067,
+   "lng": 130.92067,
+   "description": "修驗道靈山英彥山上的巨杉。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onisugi Cedar",
+     "description": "A giant cedar on Mount Hiko, a sacred mountain of ascetic monks."
+    },
+    "zh-Hant": {
+     "description": "修驗道靈山英彥山上的巨杉。"
+    },
+    "zh-Hans": {
+     "description": "修验道灵山英彦山上的巨杉。"
+    },
+    "ja": {
+     "description": "修験の霊山、英彦山に立つ杉の巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-084",
+   "name": "大王杉（行者杉の父）",
+   "prefecture": "福岡県",
+   "address": "福岡県東峰村",
+   "lat": 33.46625,
+   "lng": 130.83679,
+   "description": "東峰村小石原「行者杉」中的巨杉，有「行者杉之父」之稱。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daio Cedar",
+     "description": "A great cedar at Koishiwara in Toho, called the father of the Gyoja cedars."
+    },
+    "zh-Hant": {
+     "description": "東峰村小石原「行者杉」中的巨杉，有「行者杉之父」之稱。"
+    },
+    "zh-Hans": {
+     "description": "东峰村小石原「行者杉」中的巨杉，有「行者杉之父」之称。"
+    },
+    "ja": {
+     "description": "東峰村小石原の「行者杉」の一本で、その父とも呼ばれる大杉。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-085",
+   "name": "萱瀬スギ",
+   "prefecture": "長崎県",
+   "address": "長崎県大村市",
+   "lat": 32.96882,
+   "lng": 130.02719,
+   "description": "大村市萱瀨地區的杉樹巨木。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kayaze Cedar",
+     "description": "A giant cedar in the Kayaze district of Omura."
+    },
+    "zh-Hant": {
+     "description": "大村市萱瀨地區的杉樹巨木。"
+    },
+    "zh-Hans": {
+     "description": "大村市萱濑地区的杉树巨木。"
+    },
+    "ja": {
+     "description": "大村市の萱瀬地区に立つスギの巨木。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-086",
+   "name": "小松神社御神木（内大臣の大杉）",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町",
+   "lat": 32.60254,
+   "lng": 131.01106,
+   "description": "內大臣國有林中的小松神社神木，樹齡逾500年、高36公尺的杉樹。神社自江戶時代起便是人們祈求良緣之地。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naidaijin Giant Cedar (Komatsu Shrine Sacred Tree)",
+     "description": "A 36 m cedar over 500 years old, the sacred tree of a forest shrine long visited by people praying for a good match."
+    },
+    "zh-Hant": {
+     "description": "內大臣國有林中的小松神社神木，樹齡逾500年、高36公尺的杉樹。神社自江戶時代起便是人們祈求良緣之地。"
+    },
+    "zh-Hans": {
+     "description": "内大臣国有林中的小松神社神木，树龄逾500年、高36公尺的杉树。神社自江户时代起便是人们祈求良缘之地。"
+    },
+    "ja": {
+     "description": "内大臣国有林にある小松神社の御神木。高さ36m、樹齢500年以上のスギで、神社は江戸時代から縁結びの神として信仰されてきた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-087",
+   "name": "尾鈴大山神",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都農町",
+   "lat": 32.28733,
+   "lng": 131.46463,
+   "description": "尾鈴山中的冷杉巨木，高27公尺，樹幹周長約4.7公尺，被尊稱為「大山神」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osuzu Oyamagami Fir",
+     "description": "A giant fir on Mount Osuzu, 27 m tall and 4.7 m around, given the name of a mountain god."
+    },
+    "zh-Hant": {
+     "description": "尾鈴山中的冷杉巨木，高27公尺，樹幹周長約4.7公尺，被尊稱為「大山神」。"
+    },
+    "zh-Hans": {
+     "description": "尾铃山中的冷杉巨木，高27公尺，树干周长约4.7公尺，被尊称为「大山神」。"
+    },
+    "ja": {
+     "description": "尾鈴山に立つモミの巨木。高さ27m、幹回り約4.7mで、「大山神」の名で呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-088",
+   "name": "鬼の目杉",
+   "prefecture": "宮崎県",
+   "address": "宮崎県延岡市",
+   "lat": 32.69327,
+   "lng": 131.51364,
+   "description": "生長於延岡市舊北方町山林中的杉樹巨木，高20公尺，樹幹周長約5公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oninome Cedar",
+     "description": "A giant cedar in the hills of Nobeoka, 20 m tall with a trunk about 5 m around."
+    },
+    "zh-Hant": {
+     "description": "生長於延岡市舊北方町山林中的杉樹巨木，高20公尺，樹幹周長約5公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于延冈市旧北方町山林中的杉树巨木，高20公尺，树干周长约5公尺。"
+    },
+    "ja": {
+     "description": "延岡市の旧北方町の山中に立つスギの巨木。高さ20m、幹回りは約5m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-089",
+   "name": "吹山のコウヤマキ",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.18275,
+   "lng": 131.28625,
+   "description": "生長於西都市三納吹山的金松巨木，高19公尺，樹幹周長約4公尺，暱稱「真木君」。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukiyama Umbrella Pine",
+     "description": "A giant umbrella pine at Fukiyama in Saito, 19 m tall and about 4 m around, nicknamed \"Maki-chan\"."
+    },
+    "zh-Hant": {
+     "description": "生長於西都市三納吹山的金松巨木，高19公尺，樹幹周長約4公尺，暱稱「真木君」。"
+    },
+    "zh-Hans": {
+     "description": "生长于西都市三纳吹山的金松巨木，高19公尺，树干周长约4公尺，暱称「真木君」。"
+    },
+    "ja": {
+     "description": "西都市三納の吹山に立つコウヤマキの巨木。高さ19m、幹回り約4mで、「マキちゃん」の愛称がある。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-090",
+   "name": "青井岳のカヤ",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都城市",
+   "lat": 31.82325,
+   "lng": 131.22221,
+   "description": "都城市山之口町青井岳山中的榧樹巨木，高26公尺，樹幹周長約4.4公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aoidake Kaya Tree",
+     "description": "A giant kaya tree in the hills of Aoidake, Miyakonojo, 26 m tall with a trunk 4.4 m around."
+    },
+    "zh-Hant": {
+     "description": "都城市山之口町青井岳山中的榧樹巨木，高26公尺，樹幹周長約4.4公尺。"
+    },
+    "zh-Hans": {
+     "description": "都城市山之口町青井岳山中的榧树巨木，高26公尺，树干周长约4.4公尺。"
+    },
+    "ja": {
+     "description": "都城市山之口町の青井岳の山中に立つカヤの巨木。高さ26m、幹回り約4.4m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-091",
+   "name": "御池野鳥の森の巨木「イチイガシ」",
+   "prefecture": "宮崎県",
+   "address": "宮崎県都城市",
+   "lat": 31.88377,
+   "lng": 130.97028,
+   "description": "霧島山麓御池湖畔的野鳥之森中，高38公尺的赤皮櫟巨木。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Giant Ichiigashi Oak of Miike",
+     "description": "An ichiigashi oak 38 m tall in the bird-watching forest beside Lake Miike, below the Kirishima mountains."
+    },
+    "zh-Hant": {
+     "description": "霧島山麓御池湖畔的野鳥之森中，高38公尺的赤皮櫟巨木。"
+    },
+    "zh-Hans": {
+     "description": "雾岛山麓御池湖畔的野鸟之森中，高38公尺的赤皮栎巨木。"
+    },
+    "ja": {
+     "description": "霧島のふもと、御池のほとりに広がる野鳥の森に立つイチイガシ。高さ38mにもなる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-092",
+   "name": "エドヒガン",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県伊佐市",
+   "lat": 32.11946,
+   "lng": 130.63701,
+   "description": "樹齡推估約600年的江戶彼岸櫻，高28公尺、幹周約11公尺，據稱是日本最大的野生個體，1977年被發現。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okujisso Edohigan Cherry",
+     "description": "A wild cherry about 600 years old, 28 m tall and 11 m around, called the largest of its kind growing naturally in Japan."
+    },
+    "zh-Hant": {
+     "description": "樹齡推估約600年的江戶彼岸櫻，高28公尺、幹周約11公尺，據稱是日本最大的野生個體，1977年被發現。"
+    },
+    "zh-Hans": {
+     "description": "树龄推估约600年的江户彼岸樱，高28公尺、干周约11公尺，据称是日本最大的野生个体，1977年被发现。"
+    },
+    "ja": {
+     "description": "推定樹齢600年のエドヒガン。高さ28m、幹回り約11mで、自生のものでは国内最大とされる。1977年に見つかった。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-093",
+   "name": "三州谷の大ケヤキ",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県伊佐市",
+   "lat": 32.07351,
+   "lng": 130.68265,
+   "description": "曾高達41公尺的櫸樹巨木，枯死後於2011年倒伏，現已不存。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sanshudani Giant Zelkova",
+     "description": "A zelkova that once stood 41 m tall. It died and fell in 2011 and no longer stands."
+    },
+    "zh-Hant": {
+     "description": "曾高達41公尺的櫸樹巨木，枯死後於2011年倒伏，現已不存。"
+    },
+    "zh-Hans": {
+     "description": "曾高达41公尺的榉树巨木，枯死后于2011年倒伏，现已不存。"
+    },
+    "ja": {
+     "description": "高さ41mに達したケヤキの巨木。枯死して2011年に倒れ、今は見られない。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-094",
+   "name": "紫尾山のアカガシ",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県出水市",
+   "lat": 31.98082,
+   "lng": 130.36764,
+   "description": "紫尾山中高約20公尺的赤樫巨木，2004年因颱風倒伏，現已不存。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Mount Shibi Akagashi Oak",
+     "description": "A Japanese evergreen oak on Mount Shibi, about 20 m tall, that was blown down by a typhoon in 2004."
+    },
+    "zh-Hant": {
+     "description": "紫尾山中高約20公尺的赤樫巨木，2004年因颱風倒伏，現已不存。"
+    },
+    "zh-Hans": {
+     "description": "紫尾山中高约20公尺的赤㭴巨木，2004年因台风倒伏，现已不存。"
+    },
+    "ja": {
+     "description": "紫尾山にあった高さ約20mのアカガシの巨木。2004年の台風で倒れ、今は見られない。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-095",
+   "name": "スダジイの巨木",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿屋市",
+   "lat": 31.47579,
+   "lng": 130.90153,
+   "description": "鹿屋市山林中的長椎栲巨木，高22公尺，樹幹周長約6公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Giant Sudajii of Kanoya",
+     "description": "A giant sudajii chinquapin in the forests of Kanoya, 22 m tall and about 6 m around the trunk."
+    },
+    "zh-Hant": {
+     "description": "鹿屋市山林中的長椎栲巨木，高22公尺，樹幹周長約6公尺。"
+    },
+    "zh-Hans": {
+     "description": "鹿屋市山林中的长椎栲巨木，高22公尺，树干周长约6公尺。"
+    },
+    "ja": {
+     "description": "鹿屋市の森に立つスダジイの巨木。高さ22m、幹回りは約6m。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-096",
+   "name": "縄文杉",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.360801,
+   "lng": 130.531903,
+   "description": "已知最大的屋久杉，樹幹周長16.4公尺，1966年起廣為人知。扭曲的樹幹令人聯想到繩文陶器。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E6%9D%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jomon Sugi Cedar",
+     "description": "The largest known cedar on Yakushima, 16.4 m around the trunk, brought to public notice in 1966."
+    },
+    "zh-Hant": {
+     "description": "已知最大的屋久杉，樹幹周長16.4公尺，1966年起廣為人知。扭曲的樹幹令人聯想到繩文陶器。"
+    },
+    "zh-Hans": {
+     "description": "已知最大的屋久杉，树干周长16.4公尺，1966年起广为人知。扭曲的树干令人联想到绳文陶器。"
+    },
+    "ja": {
+     "description": "確認されているなかで最大の屋久杉で、幹回りは16.4m。1966年に見いだされて広く知られた。うねる幹は縄文土器にもたとえられる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-097",
+   "name": "弥生杉",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.38074,
+   "lng": 130.57208,
+   "description": "白谷雲水峽的象徵，樹齡約3000年的屋久杉。2024年因颱風攔腰折斷倒下。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yayoi Sugi Cedar",
+     "description": "A cedar about 3,000 years old, long the symbol of Shiratani Unsuikyo ravine. A typhoon snapped its trunk in 2024."
+    },
+    "zh-Hant": {
+     "description": "白谷雲水峽的象徵，樹齡約3000年的屋久杉。2024年因颱風攔腰折斷倒下。"
+    },
+    "zh-Hans": {
+     "description": "白谷云水峡的象征，树龄约3000年的屋久杉。2024年因台风拦腰折断倒下。"
+    },
+    "ja": {
+     "description": "白谷雲水峡のシンボルだった樹齢約3000年の屋久杉。2024年の台風で幹が折れて倒れた。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-098",
+   "name": "紀元杉",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.30272,
+   "lng": 130.54552,
+   "description": "屋久杉巨木之一，高約20公尺，就在安房林道旁，不必登山即可見到。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kigen Sugi Cedar",
+     "description": "One of Yakushima's giant cedars, about 20 m tall, standing right beside the Anbo forest road."
+    },
+    "zh-Hant": {
+     "description": "屋久杉巨木之一，高約20公尺，就在安房林道旁，不必登山即可見到。"
+    },
+    "zh-Hans": {
+     "description": "屋久杉巨木之一，高约20公尺，就在安房林道旁，不必登山即可见到。"
+    },
+    "ja": {
+     "description": "屋久島を代表する屋久杉の巨木の一つで、高さ約20m。安房林道沿いにあり、道のそばで見られる。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-099",
+   "name": "サキシマスオウ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.29887,
+   "lng": 123.84632,
+   "description": "西表島仲間川上游的銀葉樹巨木，樹齡推估400年，如屏風般展開的板狀根十分壯觀。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakama River Sakishimasuo Tree",
+     "description": "A looking-glass mangrove up the Nakama River on Iriomote, about 400 years old, with roots that stand up like wooden walls."
+    },
+    "zh-Hant": {
+     "description": "西表島仲間川上游的銀葉樹巨木，樹齡推估400年，如屏風般展開的板狀根十分壯觀。"
+    },
+    "zh-Hans": {
+     "description": "西表岛仲间川上游的银叶树巨木，树龄推估400年，如屏风般展开的板状根十分壮观。"
+    },
+    "ja": {
+     "description": "西表島の仲間川上流にある、樹齢400年と推定されるサキシマスオウノキの巨木。板のように張り出す板根が見事。"
+    }
+   }
+  },
+  {
+   "id": "mori-no-kyojin-100",
+   "name": "ウダラ川上流ヒルギ",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.3047,
+   "lng": 123.71023,
+   "description": "生長於西表島西部烏達拉川上游的紅茄苳巨木，是紅樹林植物，高約8公尺，樹幹周長約3公尺。",
+   "source_url": "https://j100s.com/morinokyojintachi.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Udara River Ohirugi Mangrove",
+     "description": "A giant mangrove on the upper Udara River in western Iriomote, 8 m tall with a trunk about 3 m around."
+    },
+    "zh-Hant": {
+     "description": "生長於西表島西部烏達拉川上游的紅茄苳巨木，是紅樹林植物，高約8公尺，樹幹周長約3公尺。"
+    },
+    "zh-Hans": {
+     "description": "生长于西表岛西部乌达拉川上游的红茄苳巨木，是红树林植物，高约8公尺，树干周长约3公尺。"
+    },
+    "ja": {
+     "description": "西表島西部、ウダラ川の上流に立つオヒルギの巨木。マングローブをつくる木で、高さ8m、幹回りは約3m。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2727 @@
+{
+ "id": "nihon-meijo",
+ "name": "日本名城百選",
+ "description": "小學館於2008年出版的書籍《日本名城百選》所選出的100座城，由城郭研究者村田修三監修，各都道府縣收錄1至5座，選城重視城郭的平面配置。這份名單與日本城郭協會的「日本100名城」不同。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%90%8D%E5%9F%8E%E7%99%BE%E9%81%B8",
+  "https://j100s.com/nihonmeijo.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "小學館於2008年出版的書籍《日本名城百選》所選出的100座城，由城郭研究者村田修三監修，各都道府縣收錄1至5座，選城重視城郭的平面配置。這份名單與日本城郭協會的「日本100名城」不同。"
+  },
+  "zh-Hans": {
+   "description": "小学馆于2008年出版的书籍《日本名城百选》所选出的100座城，由城郭研究者村田修三监修，各都道府县收录1至5座，选城重视城郭的平面配置。这份名单与日本城郭协会的「日本100名城」不同。"
+  },
+  "en": {
+   "name": "100 Fine Castles of Japan (Shogakukan)",
+   "description": "One hundred castles chosen for a 2008 Shogakukan book supervised by castle scholar Murata Shuzo, with one to five from each prefecture and an emphasis on layout. It is separate from the Japan Castle Foundation's 100 Fine Castles."
+  },
+  "ja": {
+   "description": "小学館が2008年に出版した書籍『日本名城百選』（村田修三監修）が選んだ100の城。各都道府県から1〜5城を取り上げ、縄張りを重視する。日本城郭協会の「日本100名城」とは別の選定。",
+   "name": "日本名城百選"
+  }
+ },
+ "places": [
+  {
+   "id": "nihon-meijo-001",
+   "name": "五稜郭",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.7969,
+   "lng": 140.756961,
+   "description": "江戶幕府於幕末在箱館郊外修築的星形要塞，為箱館戰爭的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A8%9C%E9%83%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goryokaku",
+     "description": "A star-shaped fort built by the shogunate near Hakodate, and the scene of the Battle of Hakodate."
+    },
+    "zh-Hant": {
+     "description": "江戶幕府於幕末在箱館郊外修築的星形要塞，為箱館戰爭的舞台。"
+    },
+    "zh-Hans": {
+     "description": "江户幕府于幕末在箱馆郊外修筑的星形要塞，为箱馆战争的舞台。"
+    },
+    "ja": {
+     "description": "江戸時代末期に幕府が箱館郊外に築いた星形の城郭。箱館戦争の舞台となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-002",
+   "name": "松前城",
+   "prefecture": "北海道",
+   "address": "北海道松前町",
+   "lat": 41.430325,
+   "lng": 140.1086,
+   "description": "1854年為加強海防而落成的城，是北海道唯一的日式城郭，本丸御門為當年遺構。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%89%8D%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumae Castle",
+     "description": "Hokkaido's only Japanese-style castle, completed in 1854 for coastal defence. Its main gate is original."
+    },
+    "zh-Hant": {
+     "description": "1854年為加強海防而落成的城，是北海道唯一的日式城郭，本丸御門為當年遺構。"
+    },
+    "zh-Hans": {
+     "description": "1854年为加强海防而落成的城，是北海道唯一的日式城郭，本丸御门为当年遗构。"
+    },
+    "ja": {
+     "description": "海防強化のため1854年に落成した、北海道唯一の日本式城郭。本丸御門が当時のまま残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-003",
+   "name": "勝山館",
+   "prefecture": "北海道",
+   "address": "北海道上ノ国町",
+   "lat": 41.800833,
+   "lng": 140.099444,
+   "description": "蠣崎氏的中世紀山城遺址，出土約7萬件陶瓷器與金屬器等文物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E5%B1%B1%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsuyama-date Castle Site",
+     "description": "The site of a medieval hill castle held by the Kakizaki clan, where some 70,000 artefacts have been unearthed."
+    },
+    "zh-Hant": {
+     "description": "蠣崎氏的中世紀山城遺址，出土約7萬件陶瓷器與金屬器等文物。"
+    },
+    "zh-Hans": {
+     "description": "蛎崎氏的中世纪山城遗址，出土约7万件陶瓷器与金属器等文物。"
+    },
+    "ja": {
+     "description": "蠣崎氏の本拠だった中世の山城の跡。陶磁器や金属器など約7万点の遺物が出土した。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-004",
+   "name": "弘前城",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.608036,
+   "lng": 140.463806,
+   "description": "弘前藩津輕氏的居城，保留江戶時代的天守與城門，也是日本代表性的賞櫻地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Castle",
+     "description": "Castle of the Tsugaru lords with an Edo-period keep and gates, and one of Japan's best cherry blossom spots."
+    },
+    "zh-Hant": {
+     "description": "弘前藩津輕氏的居城，保留江戶時代的天守與城門，也是日本代表性的賞櫻地。"
+    },
+    "zh-Hans": {
+     "description": "弘前藩津轻氏的居城，保留江户时代的天守与城门，也是日本代表性的赏樱地。"
+    },
+    "ja": {
+     "description": "弘前藩津軽氏の居城。江戸時代の天守や城門が残り、日本を代表する桜の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-005",
+   "name": "七戸城",
+   "prefecture": "青森県",
+   "address": "青森県七戸町",
+   "lat": 40.69834,
+   "lng": 141.15027,
+   "description": "據信14世紀後半由南部氏築於台地前端的城，又稱「柏葉城」，廢城後曾設代官所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E6%88%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shichinohe Castle",
+     "description": "A castle thought to have been built by the Nanbu clan in the late 14th century at the edge of a plateau."
+    },
+    "zh-Hant": {
+     "description": "據信14世紀後半由南部氏築於台地前端的城，又稱「柏葉城」，廢城後曾設代官所。"
+    },
+    "zh-Hans": {
+     "description": "据信14世纪后半由南部氏筑于台地前端的城，又称「柏叶城」，废城后曾设代官所。"
+    },
+    "ja": {
+     "description": "14世紀後半に南部氏が台地の先端に築いたとされる城。柏葉城とも呼ばれ、のちに代官所が置かれた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-006",
+   "name": "盛岡城",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.69995,
+   "lng": 141.15011,
+   "description": "盛岡藩南部氏的居城，以花崗岩砌成的高石牆為看點，城跡為公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Morioka Castle",
+     "description": "Castle of the Nanbu lords of Morioka, noted for its fine granite walls, now a city park."
+    },
+    "zh-Hant": {
+     "description": "盛岡藩南部氏的居城，以花崗岩砌成的高石牆為看點，城跡為公園。"
+    },
+    "zh-Hans": {
+     "description": "盛冈藩南部氏的居城，以花岗岩砌成的高石墙为看点，城迹为公园。"
+    },
+    "ja": {
+     "description": "盛岡藩南部氏の居城。花崗岩を積んだ見事な石垣が残り、城跡は公園になっている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-007",
+   "name": "九戸城",
+   "prefecture": "岩手県",
+   "address": "岩手県二戸市",
+   "lat": 40.267398,
+   "lng": 141.303465,
+   "description": "九戶政實對抗豐臣政權的舞台，三面環河的天然要塞，留有東北最古老的石牆。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E6%88%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kunohe Castle",
+     "description": "The stronghold where Kunohe Masazane defied Toyotomi Hideyoshi, ringed by rivers on three sides, with Tohoku's oldest stone walls."
+    },
+    "zh-Hant": {
+     "description": "九戶政實對抗豐臣政權的舞台，三面環河的天然要塞，留有東北最古老的石牆。"
+    },
+    "zh-Hans": {
+     "description": "九户政实对抗丰臣政权的舞台，三面环河的天然要塞，留有东北最古老的石墙。"
+    },
+    "ja": {
+     "description": "九戸政実が豊臣政権に抗した戦いの舞台。三方を川に囲まれた天然の要害で、東北最古の石垣が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-008",
+   "name": "久保田城",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.723481,
+   "lng": 140.123242,
+   "description": "久保田藩主佐竹氏的居城，幾乎不用石牆而以土壘築成，也沒有天守，城跡今為千秋公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E4%BF%9D%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kubota Castle",
+     "description": "Castle of the Satake lords, built with earthworks instead of high stone walls and without a keep. The site is now Senshu Park."
+    },
+    "zh-Hant": {
+     "description": "久保田藩主佐竹氏的居城，幾乎不用石牆而以土壘築成，也沒有天守，城跡今為千秋公園。"
+    },
+    "zh-Hans": {
+     "description": "久保田藩主佐竹氏的居城，几乎不用石墙而以土垒筑成，也没有天守，城迹今为千秋公园。"
+    },
+    "ja": {
+     "description": "久保田藩主・佐竹氏の居城。石垣をほとんど用いず土塁で築かれ、天守もなかった。跡地は千秋公園。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-009",
+   "name": "檜山城",
+   "prefecture": "秋田県",
+   "address": "秋田県能代市",
+   "lat": 40.16343,
+   "lng": 140.12113,
+   "description": "安東氏的大型山城遺址，東西達1500公尺，與周邊的館跡、寺跡一同列為國家史蹟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AA%9C%E5%B1%B1%E5%AE%89%E6%9D%B1%E6%B0%8F%E5%9F%8E%E9%A4%A8%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiyama Castle",
+     "description": "The ruins of the Ando clan's large hilltop castle, 1.5 km from east to west, a national Historic Site."
+    },
+    "zh-Hant": {
+     "description": "安東氏的大型山城遺址，東西達1500公尺，與周邊的館跡、寺跡一同列為國家史蹟。"
+    },
+    "zh-Hans": {
+     "description": "安东氏的大型山城遗址，东西达1500公尺，与周边的馆迹、寺迹一同列为国家史迹。"
+    },
+    "ja": {
+     "description": "安東氏の大規模な山城の跡。東西1500mに及び、周辺の館跡や寺跡とともに国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-010",
+   "name": "仙台城",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市青葉区",
+   "lat": 38.252478,
+   "lng": 140.856156,
+   "description": "伊達政宗在青葉山上修築的居城，又稱青葉城，可俯瞰仙台市區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai Castle",
+     "description": "Built by Date Masamune on Mount Aoba, with a view over the city of Sendai."
+    },
+    "zh-Hant": {
+     "description": "伊達政宗在青葉山上修築的居城，又稱青葉城，可俯瞰仙台市區。"
+    },
+    "zh-Hans": {
+     "description": "伊达政宗在青叶山上修筑的居城，又称青叶城，可俯瞰仙台市区。"
+    },
+    "ja": {
+     "description": "伊達政宗が青葉山に築いた居城。青葉城とも呼ばれ、仙台市街を見渡せる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-011",
+   "name": "山形城",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.2556,
+   "lng": 140.3281,
+   "description": "最上義光擴建的平城，又稱霞城，今日霞城公園內復原了二之丸東大手門。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamagata Castle",
+     "description": "A large flatland castle developed by Mogami Yoshiaki, now Kajo Park with a rebuilt east gate."
+    },
+    "zh-Hant": {
+     "description": "最上義光擴建的平城，又稱霞城，今日霞城公園內復原了二之丸東大手門。"
+    },
+    "zh-Hans": {
+     "description": "最上义光扩建的平城，又称霞城，今日霞城公园内复原了二之丸东大手门。"
+    },
+    "ja": {
+     "description": "最上義光が整えた平城。霞城とも呼ばれ、霞城公園に二ノ丸東大手門が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-012",
+   "name": "会津若松城",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.487778,
+   "lng": 139.929722,
+   "description": "又稱鶴城，會津藩的居城，戊辰戰爭中承受約一個月圍攻，天守以紅瓦復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aizuwakamatsu Castle",
+     "description": "Known as Tsuruga Castle, it withstood a month-long siege in 1868. The rebuilt keep has red roof tiles."
+    },
+    "zh-Hant": {
+     "description": "又稱鶴城，會津藩的居城，戊辰戰爭中承受約一個月圍攻，天守以紅瓦復原。"
+    },
+    "zh-Hans": {
+     "description": "又称鹤城，会津藩的居城，戊辰战争中承受约一个月围攻，天守以红瓦复原。"
+    },
+    "ja": {
+     "description": "鶴ヶ城の名で親しまれる会津藩の居城。戊辰戦争で約1か月の籠城に耐えた。天守は赤瓦で再建。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-013",
+   "name": "向羽黒山城",
+   "prefecture": "福島県",
+   "address": "福島県会津美里町",
+   "lat": 37.444576,
+   "lng": 139.900508,
+   "description": "1568年蘆名盛氏築起的山城，壕溝、石壘與曲輪遺跡留存至今，為國家史蹟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%91%E7%BE%BD%E9%BB%92%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mukaihaguroyama Castle",
+     "description": "A mountain castle built in 1568 by Ashina Moriuji, with moats, stone walls and baileys still traceable, a Historic Site."
+    },
+    "zh-Hant": {
+     "description": "1568年蘆名盛氏築起的山城，壕溝、石壘與曲輪遺跡留存至今，為國家史蹟。"
+    },
+    "zh-Hans": {
+     "description": "1568年芦名盛氏筑起的山城，壕沟、石垒与曲轮遗迹留存至今，为国家史迹。"
+    },
+    "ja": {
+     "description": "蘆名盛氏が永禄11年に築いた山城。曲輪や竪堀、石塁の跡がよく残り、国の史跡に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-014",
+   "name": "白河城",
+   "prefecture": "福島県",
+   "address": "福島県白河市",
+   "lat": 37.1326,
+   "lng": 140.2136,
+   "description": "白河藩的居城，扼守奧州入口，以石牆與木造復原的三重櫓著稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E5%B0%8F%E5%B3%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komine Castle",
+     "description": "A castle guarding the gateway to the northeast, with stone walls and a three-storey turret rebuilt in wood."
+    },
+    "zh-Hant": {
+     "description": "白河藩的居城，扼守奧州入口，以石牆與木造復原的三重櫓著稱。"
+    },
+    "zh-Hans": {
+     "description": "白河藩的居城，扼守奥州入口，以石墙与木造复原的三重橹著称。"
+    },
+    "ja": {
+     "description": "奥州の入口を守った白河藩の城。石垣と木造で復元された三重櫓が見どころ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-015",
+   "name": "小幡城",
+   "prefecture": "茨城県",
+   "address": "茨城県茨城町",
+   "lat": 36.26538,
+   "lng": 140.405,
+   "description": "位於茨城町小幡的中世城郭遺址，曾為發祥於此地的常陸小幡氏的居城。",
+   "source_url": "https://j100s.com/nihonmeijo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obata Castle (Ibaraki)",
+     "description": "The site of a medieval castle at Obata in Ibaraki Town, seat of the Obata clan of Hitachi, who took their name from the place."
+    },
+    "zh-Hant": {
+     "description": "位於茨城町小幡的中世城郭遺址，曾為發祥於此地的常陸小幡氏的居城。"
+    },
+    "zh-Hans": {
+     "description": "位于茨城町小幡的中世城郭遗址，曾为发祥于此地的常陆小幡氏的居城。"
+    },
+    "ja": {
+     "description": "茨城町小幡に残る中世の城の跡。この地に起こった常陸小幡氏の居城。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-016",
+   "name": "笠間城",
+   "prefecture": "茨城県",
+   "address": "茨城県笠間市",
+   "lat": 36.382611,
+   "lng": 140.267449,
+   "description": "1219年笠間氏始築於佐白山的山城，天守曲輪與大手道使用石牆，在關東城郭中少見。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E9%96%93%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasama Castle",
+     "description": "A mountain castle begun in 1219 by the Kasama clan on Mount Sashiro, with stone walls that are rare for the Kanto region."
+    },
+    "zh-Hant": {
+     "description": "1219年笠間氏始築於佐白山的山城，天守曲輪與大手道使用石牆，在關東城郭中少見。"
+    },
+    "zh-Hans": {
+     "description": "1219年笠间氏始筑于佐白山的山城，天守曲轮与大手道使用石墙，在关东城郭中少见。"
+    },
+    "ja": {
+     "description": "笠間氏が1219年に佐白山に築き始めた山城。関東の城には珍しく石垣が多く使われている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-017",
+   "name": "唐沢山城",
+   "prefecture": "栃木県",
+   "address": "栃木県佐野市",
+   "lat": 36.353891,
+   "lng": 139.600834,
+   "description": "建於唐澤山頂的山城，戰國時代佐野昌綱在此屢退上杉謙信，本丸現為唐澤山神社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B2%A2%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karasawa Castle",
+     "description": "A hilltop castle where Sano Masatsuna repeatedly held off Uesugi Kenshin. A shrine now stands on the main bailey."
+    },
+    "zh-Hant": {
+     "description": "建於唐澤山頂的山城，戰國時代佐野昌綱在此屢退上杉謙信，本丸現為唐澤山神社。"
+    },
+    "zh-Hans": {
+     "description": "建于唐泽山顶的山城，战国时代佐野昌纲在此屡退上杉谦信，本丸现为唐泽山神社。"
+    },
+    "ja": {
+     "description": "唐沢山の山頂に築かれた山城。佐野昌綱が上杉謙信の攻撃をたびたび退けた。本丸跡には唐沢山神社が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-018",
+   "name": "多気城",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.60453,
+   "lng": 139.80456,
+   "description": "宇都宮氏築於多氣山的山城，關東七名城之一。戰國末期宇都宮氏受南方北條氏進逼。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%B0%97%E5%9F%8E_%28%E4%B8%8B%E9%87%8E%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tage Castle",
+     "description": "A hilltop castle of the Utsunomiya clan, who were under pressure from the Hojo in the late Sengoku era; one of Kanto's seven famed castles."
+    },
+    "zh-Hant": {
+     "description": "宇都宮氏築於多氣山的山城，關東七名城之一。戰國末期宇都宮氏受南方北條氏進逼。"
+    },
+    "zh-Hans": {
+     "description": "宇都宫氏筑于多气山的山城，关东七名城之一。战国末期宇都宫氏受南方北条氏进逼。"
+    },
+    "ja": {
+     "description": "多気山を利用した宇都宮氏の山城。関東七名城の一つ。戦国末期、宇都宮氏は北条氏の侵攻にさらされていた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-019",
+   "name": "箕輪城",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.40495,
+   "lng": 138.950958,
+   "description": "戰國時代長野氏的據點，後由井伊直政整建，留有規模龐大的空壕。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%95%E8%BC%AA%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minowa Castle",
+     "description": "A stronghold of the Nagano clan, later rebuilt by Ii Naomasa, with impressive dry moats."
+    },
+    "zh-Hant": {
+     "description": "戰國時代長野氏的據點，後由井伊直政整建，留有規模龐大的空壕。"
+    },
+    "zh-Hans": {
+     "description": "战国时代长野氏的据点，后由井伊直政整建，留有规模庞大的空壕。"
+    },
+    "ja": {
+     "description": "戦国時代の長野氏の拠点で、のちに井伊直政が改修した。大規模な空堀が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-020",
+   "name": "本佐倉城",
+   "prefecture": "千葉県",
+   "address": "千葉県酒々井町、千葉県佐倉市",
+   "lat": 35.728185,
+   "lng": 140.260423,
+   "description": "戰國時代千葉氏的本據，土壘與空堀等遺構近乎完整保存，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E4%BD%90%E5%80%89%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Moto-Sakura Castle",
+     "description": "The seat of the Chiba clan in the Warring States period, its earthworks and dry moats almost intact."
+    },
+    "zh-Hant": {
+     "description": "戰國時代千葉氏的本據，土壘與空堀等遺構近乎完整保存，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "战国时代千叶氏的本据，土垒与空堀等遗构近乎完整保存，为国家史迹。"
+    },
+    "ja": {
+     "description": "戦国時代の千葉氏の本拠。土塁や空堀がほぼ完全な姿で残る国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-021",
+   "name": "佐倉城",
+   "prefecture": "千葉県",
+   "address": "千葉県佐倉市",
+   "lat": 35.721989,
+   "lng": 140.216717,
+   "description": "佐倉藩的居城，不用石牆而以土壘築成，城內有國立歷史民俗博物館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakura Castle",
+     "description": "Seat of the Sakura domain, built entirely of earth. The National Museum of Japanese History stands on the site."
+    },
+    "zh-Hant": {
+     "description": "佐倉藩的居城，不用石牆而以土壘築成，城內有國立歷史民俗博物館。"
+    },
+    "zh-Hans": {
+     "description": "佐仓藩的居城，不用石墙而以土垒筑成，城内有国立历史民俗博物馆。"
+    },
+    "ja": {
+     "description": "佐倉藩の居城。石垣を用いない土づくりの城で、城跡に国立歴史民俗博物館がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-022",
+   "name": "鉢形城",
+   "prefecture": "埼玉県",
+   "address": "埼玉県寄居町",
+   "lat": 36.1092,
+   "lng": 139.196,
+   "description": "戰國時代築於荒川沿岸的平山城遺址，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%A2%E5%BD%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachigata Castle",
+     "description": "The site of a Sengoku-period castle above the Arakawa River."
+    },
+    "zh-Hant": {
+     "description": "戰國時代築於荒川沿岸的平山城遺址，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "战国时代筑于荒川沿岸的平山城遗址，为国家史迹。"
+    },
+    "ja": {
+     "description": "荒川沿いに築かれた戦国時代の平山城の跡。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-023",
+   "name": "杉山城",
+   "prefecture": "埼玉県",
+   "address": "埼玉県嵐山町",
+   "lat": 36.06264,
+   "lng": 139.311994,
+   "description": "築城者與年代不明的山城遺址，曲輪與空壕、土壘配置極為精巧，為國家史蹟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sugiyama Castle",
+     "description": "A hilltop castle whose builder is unknown, admired for its intricate layout of baileys, ditches and earthworks."
+    },
+    "zh-Hant": {
+     "description": "築城者與年代不明的山城遺址，曲輪與空壕、土壘配置極為精巧，為國家史蹟。"
+    },
+    "zh-Hans": {
+     "description": "筑城者与年代不明的山城遗址，曲轮与空壕、土垒配置极为精巧，为国家史迹。"
+    },
+    "ja": {
+     "description": "築城者も年代もはっきりしない山城の跡。曲輪や堀、土塁の配置がきわめて緻密で巧妙。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-024",
+   "name": "江戸城",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.6883,
+   "lng": 139.7544,
+   "description": "德川將軍家的居城，今為皇居及其周邊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Edo Castle",
+     "description": "The castle of the Tokugawa shoguns, now the Imperial Palace and its surroundings."
+    },
+    "zh-Hant": {
+     "description": "德川將軍家的居城，今為皇居及其周邊。"
+    },
+    "zh-Hans": {
+     "description": "德川将军家的居城，今为皇居及其周边。"
+    },
+    "ja": {
+     "description": "徳川将軍家の居城の跡。現在は皇居とその周辺になっている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-025",
+   "name": "滝山城",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.697381,
+   "lng": 139.325264,
+   "description": "北條氏照的居城，空堀等遺構保存良好，被譽為中世城郭傑作，今為賞櫻的自然公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takiyama Castle",
+     "description": "Seat of Hojo Ujiteru, admired as a masterpiece of medieval castle design and now a park with cherry trees."
+    },
+    "zh-Hant": {
+     "description": "北條氏照的居城，空堀等遺構保存良好，被譽為中世城郭傑作，今為賞櫻的自然公園。"
+    },
+    "zh-Hans": {
+     "description": "北条氏照的居城，空堀等遗构保存良好，被誉为中世城郭杰作，今为赏樱的自然公园。"
+    },
+    "ja": {
+     "description": "北条氏照の居城。遺構の保存がよく中世城郭の最高傑作とも言われ、城跡の公園は桜の名所。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-026",
+   "name": "八王子城",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.65297,
+   "lng": 139.252153,
+   "description": "北條氏照所築的大型山城，1590年遭豐臣軍攻陷，留有石牆與御主殿遺跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%8E%8B%E5%AD%90%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachioji Castle",
+     "description": "A huge mountain castle of Hojo Ujiteru that fell to Toyotomi forces in 1590."
+    },
+    "zh-Hant": {
+     "description": "北條氏照所築的大型山城，1590年遭豐臣軍攻陷，留有石牆與御主殿遺跡。"
+    },
+    "zh-Hans": {
+     "description": "北条氏照所筑的大型山城，1590年遭丰臣军攻陷，留有石墙与御主殿遗迹。"
+    },
+    "ja": {
+     "description": "北条氏照が築いた大規模な山城。1590年に豊臣方の攻撃で落城し、石垣や御主殿跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-027",
+   "name": "小田原城",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.250833,
+   "lng": 139.153611,
+   "description": "戰國大名北條氏的本城，曾以圍繞城鎮的總構著稱，今日有復興天守。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odawara Castle",
+     "description": "Headquarters of the Hojo clan, once enclosed by defences around the whole town. The keep is a reconstruction."
+    },
+    "zh-Hant": {
+     "description": "戰國大名北條氏的本城，曾以圍繞城鎮的總構著稱，今日有復興天守。"
+    },
+    "zh-Hans": {
+     "description": "战国大名北条氏的本城，曾以围绕城镇的总构著称，今日有复兴天守。"
+    },
+    "ja": {
+     "description": "戦国大名北条氏の本拠。町全体を囲む総構で知られ、現在は復興天守が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-028",
+   "name": "石垣山一夜城",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.235311,
+   "lng": 139.126994,
+   "description": "豐臣秀吉攻打小田原時所築，相傳一夜之間出現的城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishigakiyama Ichiya Castle",
+     "description": "The castle Toyotomi Hideyoshi built to besiege Odawara, said to have seemed to appear overnight."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉攻打小田原時所築，相傳一夜之間出現的城。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉攻打小田原时所筑，相传一夜之间出现的城。"
+    },
+    "ja": {
+     "description": "豊臣秀吉が小田原攻めの際に築いた城の跡。一夜で現れたように見せたと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-029",
+   "name": "春日山城",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.147108,
+   "lng": 138.205597,
+   "description": "上杉謙信的居城，將整座春日山要塞化的山城，可遠眺日本海。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasugayama Castle",
+     "description": "The mountain stronghold of Uesugi Kenshin, with views toward the Sea of Japan."
+    },
+    "zh-Hant": {
+     "description": "上杉謙信的居城，將整座春日山要塞化的山城，可遠眺日本海。"
+    },
+    "zh-Hans": {
+     "description": "上杉谦信的居城，将整座春日山要塞化的山城，可远眺日本海。"
+    },
+    "ja": {
+     "description": "上杉謙信の居城として知られる山城。春日山全体を要塞化し、日本海を望む。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-030",
+   "name": "村上城",
+   "prefecture": "新潟県",
+   "address": "新潟県村上市",
+   "lat": 38.222209,
+   "lng": 139.48468,
+   "description": "築於臥牛山上的城堡，戰國時代由本庄氏興建，江戶初期改建為近世城郭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Murakami Castle",
+     "description": "A hilltop castle built by the Honjo clan in the Warring States period and later remodelled by Hori Naoyori."
+    },
+    "zh-Hant": {
+     "description": "築於臥牛山上的城堡，戰國時代由本庄氏興建，江戶初期改建為近世城郭。"
+    },
+    "zh-Hans": {
+     "description": "筑于卧牛山上的城堡，战国时代由本庄氏兴建，江户初期改建为近世城郭。"
+    },
+    "ja": {
+     "description": "臥牛山に築かれた城。戦国時代に本庄氏が築き、のちに堀直寄の時代に近世城郭として整えられた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-031",
+   "name": "高岡城",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.749167,
+   "lng": 137.020556,
+   "description": "前田利長所築的城，1615年依一國一城令廢城，護城河與土壘幾乎保留原貌，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takaoka Castle",
+     "description": "A castle built by Maeda Toshinaga and abandoned in 1615, with its moats and earthworks almost intact."
+    },
+    "zh-Hant": {
+     "description": "前田利長所築的城，1615年依一國一城令廢城，護城河與土壘幾乎保留原貌，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "前田利长所筑的城，1615年依一国一城令废城，护城河与土垒几乎保留原貌，为国家史迹。"
+    },
+    "ja": {
+     "description": "前田利長が築き、1615年の一国一城令で廃城となった城。濠と土塁がほぼ当時のまま残る国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-032",
+   "name": "七尾城",
+   "prefecture": "石川県",
+   "address": "石川県七尾市",
+   "lat": 37.009036,
+   "lng": 136.983917,
+   "description": "能登畠山氏的巨大山城，層層石牆至今仍在，山頂可望七尾灣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%B0%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanao Castle",
+     "description": "A vast mountain castle of the Hatakeyama clan, with tiers of stone walls and a view of Nanao Bay."
+    },
+    "zh-Hant": {
+     "description": "能登畠山氏的巨大山城，層層石牆至今仍在，山頂可望七尾灣。"
+    },
+    "zh-Hans": {
+     "description": "能登畠山氏的巨大山城，层层石墙至今仍在，山顶可望七尾湾。"
+    },
+    "ja": {
+     "description": "能登畠山氏の巨大な山城。何段もの石垣が残り、本丸から七尾湾を望む。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-033",
+   "name": "金沢城",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.5643,
+   "lng": 136.6592,
+   "description": "加賀藩前田氏的居城，石川門與三十間長屋等建築保存至今，與兼六園相鄰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa Castle",
+     "description": "Seat of the powerful Maeda lords, with the Ishikawa Gate and other originals, next to Kenrokuen garden."
+    },
+    "zh-Hant": {
+     "description": "加賀藩前田氏的居城，石川門與三十間長屋等建築保存至今，與兼六園相鄰。"
+    },
+    "zh-Hans": {
+     "description": "加贺藩前田氏的居城，石川门与三十间长屋等建筑保存至今，与兼六园相邻。"
+    },
+    "ja": {
+     "description": "加賀藩前田氏の居城。石川門や三十間長屋が残り、兼六園に隣り合う。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-034",
+   "name": "一乗谷朝倉氏館と山城",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36,
+   "lng": 136.3,
+   "description": "戰國大名朝倉氏的據點，山城與山麓的城下町遺跡一同保存，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E6%9C%9D%E5%80%89%E6%B0%8F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichijodani Castle",
+     "description": "The Asakura clan's base, where a mountain castle and the town below survive as ruins."
+    },
+    "zh-Hant": {
+     "description": "戰國大名朝倉氏的據點，山城與山麓的城下町遺跡一同保存，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "战国大名朝仓氏的据点，山城与山麓的城下町遗迹一同保存，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "戦国大名朝倉氏の本拠。山城と麓の城下町の遺跡がまとまって残る国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-035",
+   "name": "丸岡城",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.1523,
+   "lng": 136.2721,
+   "description": "現存十二天守之一，規模小而古樸，屋頂使用當地的笏谷石瓦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maruoka Castle",
+     "description": "One of the twelve surviving keeps, small and rustic, roofed with tiles of local stone."
+    },
+    "zh-Hant": {
+     "description": "現存十二天守之一，規模小而古樸，屋頂使用當地的笏谷石瓦。"
+    },
+    "zh-Hans": {
+     "description": "现存十二天守之一，规模小而古朴，屋顶使用当地的笏谷石瓦。"
+    },
+    "ja": {
+     "description": "現存12天守の一つ。小ぶりで古風な天守は、地元の笏谷石で葺かれている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-036",
+   "name": "要害山城と躑躅ヶ崎館",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.6867,
+   "lng": 138.57739,
+   "description": "武田信虎於1520年為躑躅崎館修築的山城。山下的武田氏居館遺址現為武田神社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A6%81%E5%AE%B3%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yogaisan Castle and Tsutsujigasaki Residence",
+     "description": "A hill fort built in 1520 to back up the Takeda lords' residence below, whose site is now Takeda Shrine."
+    },
+    "zh-Hant": {
+     "description": "武田信虎於1520年為躑躅崎館修築的山城。山下的武田氏居館遺址現為武田神社。"
+    },
+    "zh-Hans": {
+     "description": "武田信虎于1520年为踯躅崎馆修筑的山城。山下的武田氏居馆遗址现为武田神社。"
+    },
+    "ja": {
+     "description": "武田信虎が躑躅ヶ崎館の詰城として1520年に築いた山城。三代の居館だった館跡には武田神社が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-037",
+   "name": "甲府城",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.665289,
+   "lng": 138.571339,
+   "description": "豐臣時代開始修築的石牆城郭，又稱舞鶴城，位於甲府站旁，可眺望富士山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%BA%9C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kofu Castle",
+     "description": "A stone-walled castle beside Kofu Station, begun in the Toyotomi era, with a view of Mount Fuji."
+    },
+    "zh-Hant": {
+     "description": "豐臣時代開始修築的石牆城郭，又稱舞鶴城，位於甲府站旁，可眺望富士山。"
+    },
+    "zh-Hans": {
+     "description": "丰臣时代开始修筑的石墙城郭，又称舞鹤城，位于甲府站旁，可眺望富士山。"
+    },
+    "ja": {
+     "description": "豊臣時代に築かれた石垣の城。舞鶴城とも呼ばれ、甲府駅のそばにあり富士山も見える。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-038",
+   "name": "新府城",
+   "prefecture": "山梨県",
+   "address": "山梨県韮崎市",
+   "lat": 35.735687,
+   "lng": 138.425208,
+   "description": "武田勝賴建於七里岩台地上的城，尚未完工便在短期內棄守，現為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BA%9C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinpu Castle",
+     "description": "A castle built by Takeda Katsuyori on the Shichiriiwa plateau and still unfinished when it was abandoned. A national Historic Site."
+    },
+    "zh-Hant": {
+     "description": "武田勝賴建於七里岩台地上的城，尚未完工便在短期內棄守，現為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "武田胜赖建于七里岩台地上的城，尚未完工便在短期内弃守，现为国家史迹。"
+    },
+    "ja": {
+     "description": "武田勝頼が七里岩の台地に築いた城。未完成のまま短期間で役目を終えた。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-039",
+   "name": "松本城",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238889,
+   "lng": 137.969167,
+   "description": "天守為國寶，建於安土桃山末期至江戶初期，是現存十二天守中唯一的平城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Castle",
+     "description": "A National Treasure keep from around 1600, the only one of Japan's twelve surviving keeps that stands on a plain."
+    },
+    "zh-Hant": {
+     "description": "天守為國寶，建於安土桃山末期至江戶初期，是現存十二天守中唯一的平城。"
+    },
+    "zh-Hans": {
+     "description": "天守为国宝，建于安土桃山末期至江户初期，是现存十二天守中唯一的平城。"
+    },
+    "ja": {
+     "description": "安土桃山時代末から江戸時代初めに建てられた国宝の天守が残る。現存12天守で唯一の平城。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-040",
+   "name": "上田城",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.4041,
+   "lng": 138.244,
+   "description": "真田昌幸所築，曾兩度擊退德川大軍，今日城跡留有三座櫓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueda Castle",
+     "description": "Built by Sanada Masayuki, it twice drove back Tokugawa armies. Three turrets remain."
+    },
+    "zh-Hant": {
+     "description": "真田昌幸所築，曾兩度擊退德川大軍，今日城跡留有三座櫓。"
+    },
+    "zh-Hans": {
+     "description": "真田昌幸所筑，曾两度击退德川大军，今日城迹留有三座橹。"
+    },
+    "ja": {
+     "description": "真田昌幸が築き、徳川の大軍を二度退けた城。現在の城跡には3棟の櫓が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-041",
+   "name": "小諸城",
+   "prefecture": "長野県",
+   "address": "長野県小諸市",
+   "lat": 36.327336,
+   "lng": 138.417247,
+   "description": "建於小諸城遺址的公園，城郭地勢低於城下町，故有「穴城」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%AB%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komoro Castle Ruins Kaikoen",
+     "description": "A park on the site of Komoro Castle, unusual for standing lower than its castle town."
+    },
+    "zh-Hant": {
+     "description": "建於小諸城遺址的公園，城郭地勢低於城下町，故有「穴城」之稱。"
+    },
+    "zh-Hans": {
+     "description": "建于小诸城遗址的公园，城郭地势低于城下町，故有「穴城」之称。"
+    },
+    "ja": {
+     "description": "城下町より低い場所に築かれ「穴城」と呼ばれた小諸城の跡にある公園。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-042",
+   "name": "岩村城",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.360333,
+   "lng": 137.451306,
+   "description": "日本三大山城之一，六段石牆氣勢雄偉，曾有女城主治理的故事。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9D%91%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwamura Castle",
+     "description": "One of Japan's three great mountain castles, with six-tiered walls and the story of a woman lord."
+    },
+    "zh-Hant": {
+     "description": "日本三大山城之一，六段石牆氣勢雄偉，曾有女城主治理的故事。"
+    },
+    "zh-Hans": {
+     "description": "日本三大山城之一，六段石墙气势雄伟，曾有女城主治理的故事。"
+    },
+    "ja": {
+     "description": "日本三大山城の一つ。6段に重なる石垣が見事で、女城主の話でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-043",
+   "name": "苗木城",
+   "prefecture": "岐阜県",
+   "address": "岐阜県中津川市",
+   "lat": 35.513155,
+   "lng": 137.485264,
+   "description": "利用天然岩山與巨石築成的山城，天守遺址比木曾川高約170公尺，為遠山氏的城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%97%E6%9C%A8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naegi Castle",
+     "description": "A castle ruin built onto giant boulders, its keep site about 170 m above the Kiso River."
+    },
+    "zh-Hant": {
+     "description": "利用天然岩山與巨石築成的山城，天守遺址比木曾川高約170公尺，為遠山氏的城。"
+    },
+    "zh-Hans": {
+     "description": "利用天然岩山与巨石筑成的山城，天守遗址比木曾川高约170公尺，为远山氏的城。"
+    },
+    "ja": {
+     "description": "天然の岩山と巨岩を生かして築かれた山城。天守跡は木曽川から約170mの高さにある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-044",
+   "name": "駿府城",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 34.979167,
+   "lng": 138.383333,
+   "description": "德川家康晚年居住並主持政務的城，今為駿府城公園，有復原的櫓與城門。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A7%BF%E5%BA%9C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sunpu Castle",
+     "description": "Where Tokugawa Ieyasu lived in retirement while still directing the government. Now a park."
+    },
+    "zh-Hant": {
+     "description": "德川家康晚年居住並主持政務的城，今為駿府城公園，有復原的櫓與城門。"
+    },
+    "zh-Hans": {
+     "description": "德川家康晚年居住并主持政务的城，今为骏府城公园，有复原的橹与城门。"
+    },
+    "ja": {
+     "description": "徳川家康が晩年を過ごし、大御所政治の中心とした城。公園に櫓や門が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-045",
+   "name": "諏訪原城",
+   "prefecture": "静岡県",
+   "address": "静岡県島田市",
+   "lat": 34.816627,
+   "lng": 138.118627,
+   "description": "武田氏為進攻遠江所築的城，後歸德川氏所有，三日月形壕溝與丸馬出等遺構保存清晰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suwahara Castle",
+     "description": "A castle built by the Takeda to invade Totomi and later held by the Tokugawa, with its crescent-shaped moats well preserved."
+    },
+    "zh-Hant": {
+     "description": "武田氏為進攻遠江所築的城，後歸德川氏所有，三日月形壕溝與丸馬出等遺構保存清晰。"
+    },
+    "zh-Hans": {
+     "description": "武田氏为进攻远江所筑的城，后归德川氏所有，三日月形壕沟与丸马出等遗构保存清晰。"
+    },
+    "ja": {
+     "description": "武田氏が遠江攻めのために築き、のちに徳川氏の城となった。三日月堀や丸馬出などの遺構がよく残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-046",
+   "name": "名古屋城",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市中区",
+   "lat": 35.185556,
+   "lng": 136.898611,
+   "description": "德川家康為尾張德川家所築，以金鯱聞名，本丸御殿已華麗復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Castle",
+     "description": "Built by order of Tokugawa Ieyasu, famous for its golden shachi and lavishly rebuilt palace."
+    },
+    "zh-Hant": {
+     "description": "德川家康為尾張德川家所築，以金鯱聞名，本丸御殿已華麗復原。"
+    },
+    "zh-Hans": {
+     "description": "德川家康为尾张德川家所筑，以金𩾇闻名，本丸御殿已华丽复原。"
+    },
+    "ja": {
+     "description": "徳川家康が築かせた尾張徳川家の居城。金のシャチホコで名高く、本丸御殿が復元された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-047",
+   "name": "犬山城",
+   "prefecture": "愛知県",
+   "address": "愛知県犬山市",
+   "lat": 35.388322,
+   "lng": 136.939261,
+   "description": "木曾川畔的國寶天守，在現存十二天守中被認為形式最古老。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inuyama Castle",
+     "description": "A National Treasure keep above the Kiso River, thought to be the oldest style among surviving keeps."
+    },
+    "zh-Hant": {
+     "description": "木曾川畔的國寶天守，在現存十二天守中被認為形式最古老。"
+    },
+    "zh-Hans": {
+     "description": "木曾川畔的国宝天守，在现存十二天守中被认为形式最古老。"
+    },
+    "ja": {
+     "description": "木曽川のほとりに立つ国宝天守。現存12天守の中で最も古い様式とされる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-048",
+   "name": "松坂城",
+   "prefecture": "三重県",
+   "address": "三重県松阪市",
+   "lat": 34.57625,
+   "lng": 136.525206,
+   "description": "蒲生氏鄉所築，豪壯的石牆保存良好，城下有御城番屋敷的街景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%9D%82%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsusaka Castle",
+     "description": "Built by Gamo Ujisato, with bold stone walls and a street of samurai row houses below."
+    },
+    "zh-Hant": {
+     "description": "蒲生氏鄉所築，豪壯的石牆保存良好，城下有御城番屋敷的街景。"
+    },
+    "zh-Hans": {
+     "description": "蒲生氏乡所筑，豪壮的石墙保存良好，城下有御城番屋敷的街景。"
+    },
+    "ja": {
+     "description": "蒲生氏郷が築いた城。豪壮な石垣がよく残り、近くに御城番屋敷の町並みがある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-049",
+   "name": "上野城",
+   "prefecture": "三重県",
+   "address": "三重県伊賀市",
+   "lat": 34.770091,
+   "lng": 136.127194,
+   "description": "藤堂高虎大幅改建，約30公尺高的石牆為日本屈指可數，又稱白鳳城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iga Ueno Castle",
+     "description": "Remodelled by Todo Takatora, with stone walls about 30 m high, among the tallest in Japan."
+    },
+    "zh-Hant": {
+     "description": "藤堂高虎大幅改建，約30公尺高的石牆為日本屈指可數，又稱白鳳城。"
+    },
+    "zh-Hans": {
+     "description": "藤堂高虎大幅改建，约30公尺高的石墙为日本屈指可数，又称白凤城。"
+    },
+    "ja": {
+     "description": "藤堂高虎が大改修した城。高さ約30mの高石垣は国内有数で、白鳳城とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-050",
+   "name": "彦根城",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.276422,
+   "lng": 136.251889,
+   "description": "彥根藩井伊家的居城，國寶天守保存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikone Castle",
+     "description": "The seat of the Hikone domain, with an original keep that is a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "彥根藩井伊家的居城，國寶天守保存至今。"
+    },
+    "zh-Hans": {
+     "description": "彦根藩井伊家的居城，国宝天守保存至今。"
+    },
+    "ja": {
+     "description": "彦根藩の政庁が置かれた城。国宝の天守が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-051",
+   "name": "安土城",
+   "prefecture": "滋賀県",
+   "address": "滋賀県近江八幡市、滋賀県東近江市",
+   "lat": 35.155914,
+   "lng": 136.139408,
+   "description": "織田信長在琵琶湖東岸所築，曾有豪華的天主，信長死後不久燒毀，今存石牆與石階。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9C%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Azuchi Castle",
+     "description": "Oda Nobunaga's grand castle by Lake Biwa. The keep burned soon after his death; walls and steps remain."
+    },
+    "zh-Hant": {
+     "description": "織田信長在琵琶湖東岸所築，曾有豪華的天主，信長死後不久燒毀，今存石牆與石階。"
+    },
+    "zh-Hans": {
+     "description": "织田信长在琵琶湖东岸所筑，曾有豪华的天主，信长死后不久烧毁，今存石墙与石阶。"
+    },
+    "ja": {
+     "description": "織田信長が琵琶湖東岸に築いた城。豪華な天主は信長の死後まもなく焼失し、石垣と石段が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-052",
+   "name": "小谷城",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.45917,
+   "lng": 136.27694,
+   "description": "淺井氏的山城，淺井長政與阿市的悲劇舞台，遭織田信長攻打後陷落。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odani Castle",
+     "description": "The Azai clan's mountain castle, fallen to Oda Nobunaga and linked to the tragedy of Nagamasa and Oichi."
+    },
+    "zh-Hant": {
+     "description": "淺井氏的山城，淺井長政與阿市的悲劇舞台，遭織田信長攻打後陷落。"
+    },
+    "zh-Hans": {
+     "description": "浅井氏的山城，浅井长政与阿市的悲剧舞台，遭织田信长攻打后陷落。"
+    },
+    "ja": {
+     "description": "浅井氏の山城。浅井長政とお市の方の悲劇の舞台で、織田信長に攻められ落城した。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-053",
+   "name": "玄蕃尾城と賤ヶ岳城塞群",
+   "prefecture": "福井県・滋賀県",
+   "address": "福井県敦賀市、滋賀県長浜市",
+   "lat": 35.594645,
+   "lng": 136.17562,
+   "description": "1583年賤岳之戰的相關城砦群，玄蕃尾城為柴田勝家的本陣，遺構保存良好。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%84%E8%95%83%E5%B0%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Genbao Castle and the Shizugatake Forts",
+     "description": "Forts from the 1583 Battle of Shizugatake. Genbao, the camp of Shibata Katsuie, is very well preserved."
+    },
+    "zh-Hant": {
+     "description": "1583年賤岳之戰的相關城砦群，玄蕃尾城為柴田勝家的本陣，遺構保存良好。"
+    },
+    "zh-Hans": {
+     "description": "1583年贱岳之战的相关城砦群，玄蕃尾城为柴田胜家的本阵，遗构保存良好。"
+    },
+    "ja": {
+     "description": "1583年の賤ヶ岳の戦いの城砦群。玄蕃尾城は柴田勝家の本陣で、遺構がよく残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-054",
+   "name": "二条城",
+   "prefecture": "京都府",
+   "address": "京都府京都市中京区",
+   "lat": 35.014167,
+   "lng": 135.7475,
+   "description": "德川家康所築的京都據點，大政奉還的舞台，二之丸御殿為國寶，屬世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%9D%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijo Castle",
+     "description": "The Tokugawa base in Kyoto, where the last shogun gave up power. A World Heritage Site."
+    },
+    "zh-Hant": {
+     "description": "德川家康所築的京都據點，大政奉還的舞台，二之丸御殿為國寶，屬世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "德川家康所筑的京都据点，大政奉还的舞台，二之丸御殿为国宝，属世界遗产。"
+    },
+    "ja": {
+     "description": "徳川家康が築いた京の拠点。大政奉還の舞台で、二の丸御殿は国宝。世界遺産に登録。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-055",
+   "name": "大坂城",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.687222,
+   "lng": 135.525833,
+   "description": "豐臣秀吉所築，現存石牆與壕溝為德川時代重建，天守於1931年復興。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Castle",
+     "description": "Founded by Toyotomi Hideyoshi. Today's walls date from the Tokugawa rebuild and the keep from 1931."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉所築，現存石牆與壕溝為德川時代重建，天守於1931年復興。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉所筑，现存石墙与壕沟为德川时代重建，天守于1931年复兴。"
+    },
+    "ja": {
+     "description": "豊臣秀吉が築いた城。現在の石垣や堀は徳川期の再築で、天守は1931年に復興された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-056",
+   "name": "芥川山城",
+   "prefecture": "大阪府",
+   "address": "大阪府高槻市",
+   "lat": 34.88119,
+   "lng": 135.58834,
+   "description": "建於標高約183公尺三好山上的戰國山城，為細川、三好政權的據點，遺構保存良好，是大阪府內規模最大的城跡之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A5%E5%B7%9D%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akutagawayama Castle",
+     "description": "A 16th-century hilltop castle, base of the Hosokawa and Miyoshi regimes and one of the largest and best-preserved castle sites in Osaka."
+    },
+    "zh-Hant": {
+     "description": "建於標高約183公尺三好山上的戰國山城，為細川、三好政權的據點，遺構保存良好，是大阪府內規模最大的城跡之一。"
+    },
+    "zh-Hans": {
+     "description": "建于标高约183公尺三好山上的战国山城，为细川、三好政权的据点，遗构保存良好，是大阪府内规模最大的城迹之一。"
+    },
+    "ja": {
+     "description": "標高約183mの三好山に築かれた戦国時代の山城。細川・三好政権の本拠で、遺構がよく残る大阪府内最大級の城跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-057",
+   "name": "姫路城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.839444,
+   "lng": 134.693611,
+   "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeji Castle",
+     "description": "A World Heritage castle whose early 17th-century keep and turrets survive, its white walls set off by the blossoms."
+    },
+    "zh-Hant": {
+     "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。"
+    },
+    "zh-Hans": {
+     "description": "江户初期的天守与橹保存至今，国宝兼世界遗产，白色城郭与樱花相映。"
+    },
+    "ja": {
+     "description": "江戸時代初期の天守や櫓が残る国宝で世界遺産。白い城と桜の対比が美しい。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-058",
+   "name": "篠山城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県丹波篠山市",
+   "lat": 35.073247,
+   "lng": 135.217722,
+   "description": "德川家康為牽制西國大名而命諸侯共建，大書院已復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasayama Castle",
+     "description": "Built by many lords on Tokugawa Ieyasu's orders to watch western Japan. The great hall has been rebuilt."
+    },
+    "zh-Hant": {
+     "description": "德川家康為牽制西國大名而命諸侯共建，大書院已復原。"
+    },
+    "zh-Hans": {
+     "description": "德川家康为牵制西国大名而命诸侯共建，大书院已复原。"
+    },
+    "ja": {
+     "description": "徳川家康が西国大名への備えとして諸大名に築かせた城。大書院が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-059",
+   "name": "洲本城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県洲本市",
+   "lat": 34.337711,
+   "lng": 134.90288,
+   "description": "1526年由三好氏重臣安宅治興所築，後經脇坂安治大幅改建，留有沿山坡攀升的石牆，山上的模擬天守為日本最古老。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%B2%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumoto Castle",
+     "description": "A castle on Awaji Island begun in 1526, with walls climbing the slope and what is said to be Japan's oldest imitation keep."
+    },
+    "zh-Hant": {
+     "description": "1526年由三好氏重臣安宅治興所築，後經脇坂安治大幅改建，留有沿山坡攀升的石牆，山上的模擬天守為日本最古老。"
+    },
+    "zh-Hans": {
+     "description": "1526年由三好氏重臣安宅治兴所筑，后经脇坂安治大幅改建，留有沿山坡攀升的石墙，山上的模拟天守为日本最古老。"
+    },
+    "ja": {
+     "description": "三好氏の重臣・安宅治興が1526年に築き、脇坂安治が大改修した城。登り石垣が残り、模擬天守は日本最古とされる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-060",
+   "name": "竹田城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県朝来市",
+   "lat": 35.3005,
+   "lng": 134.829,
+   "description": "標高約350公尺山頂的石牆遺跡，秋冬清晨浮現於雲海之上，被稱為天空之城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takeda Castle",
+     "description": "Stone ruins on a 350 m mountaintop, called the castle in the sky when they float above morning fog."
+    },
+    "zh-Hant": {
+     "description": "標高約350公尺山頂的石牆遺跡，秋冬清晨浮現於雲海之上，被稱為天空之城。"
+    },
+    "zh-Hans": {
+     "description": "标高约350公尺山顶的石墙遗迹，秋冬清晨浮现于云海之上，被称为天空之城。"
+    },
+    "ja": {
+     "description": "標高約350mの山上に残る石垣の城。雲海に浮かぶ姿から「天空の城」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-061",
+   "name": "置塩城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.91805,
+   "lng": 134.67725,
+   "description": "1469年赤松政則築於標高370公尺山上的山城，歷經五代約百年，後依秀吉命令廢城，建材移往姬路城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BD%AE%E5%A1%A9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okishio Castle",
+     "description": "A mountain castle built by Akamatsu Masanori in 1469. After about a century Hideyoshi had it dismantled and its stone moved to Himeji."
+    },
+    "zh-Hant": {
+     "description": "1469年赤松政則築於標高370公尺山上的山城，歷經五代約百年，後依秀吉命令廢城，建材移往姬路城。"
+    },
+    "zh-Hans": {
+     "description": "1469年赤松政则筑于标高370公尺山上的山城，历经五代约百年，后依秀吉命令废城，建材移往姬路城。"
+    },
+    "ja": {
+     "description": "1469年に赤松政則が標高370mの山に築いた山城。五代約100年続き、秀吉の城割りで廃城となって石垣などが姫路城へ移された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-062",
+   "name": "高取城",
+   "prefecture": "奈良県",
+   "address": "奈良県高取町",
+   "lat": 34.429442,
+   "lng": 135.826825,
+   "description": "日本三大山城之一，深山中綿延著壯觀的石牆，為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8F%96%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takatori Castle",
+     "description": "One of Japan's three great mountain castles, with long stone walls deep in the forest."
+    },
+    "zh-Hant": {
+     "description": "日本三大山城之一，深山中綿延著壯觀的石牆，為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "日本三大山城之一，深山中绵延著壮观的石墙，为国家史迹。"
+    },
+    "ja": {
+     "description": "日本三大山城の一つ。山中に累々と続く石垣が圧巻で、国の史跡に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-063",
+   "name": "和歌山城",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.23,
+   "lng": 135.17,
+   "description": "御三家之一紀州德川家的居城，天守於1958年重建，留有多種砌法的石牆。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakayama Castle",
+     "description": "Seat of the Kishu Tokugawa, with varied styles of stone wall and a keep rebuilt in 1958."
+    },
+    "zh-Hant": {
+     "description": "御三家之一紀州德川家的居城，天守於1958年重建，留有多種砌法的石牆。"
+    },
+    "zh-Hans": {
+     "description": "御三家之一纪州德川家的居城，天守于1958年重建，留有多种砌法的石墙。"
+    },
+    "ja": {
+     "description": "徳川御三家の一つ、紀州徳川家の居城。天守は1958年の再建で、多様な石垣が見られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-064",
+   "name": "鳥取城",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.5074,
+   "lng": 134.24,
+   "description": "因羽柴秀吉的斷糧圍攻而聞名，山上與山麓皆有遺構，展現不同時代的築城技術。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tottori Castle",
+     "description": "Known for Hideyoshi's starvation siege, with remains of several periods on the hill and at its foot."
+    },
+    "zh-Hant": {
+     "description": "因羽柴秀吉的斷糧圍攻而聞名，山上與山麓皆有遺構，展現不同時代的築城技術。"
+    },
+    "zh-Hans": {
+     "description": "因羽柴秀吉的断粮围攻而闻名，山上与山麓皆有遗构，展现不同时代的筑城技术。"
+    },
+    "ja": {
+     "description": "羽柴秀吉の兵糧攻めで知られる城。山上と山麓に各時代の遺構が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-065",
+   "name": "松江城",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.474978,
+   "lng": 133.050556,
+   "description": "堀尾氏於江戶時代初期在宍道湖畔龜田山興建的城，又稱千鳥城，國寶天守為山陰地區唯一現存的原始天守。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsue Castle",
+     "description": "A castle by Lake Shinji, built by the Horio clan. Its keep, a National Treasure, is the only original one in the San'in region."
+    },
+    "zh-Hant": {
+     "description": "堀尾氏於江戶時代初期在宍道湖畔龜田山興建的城，又稱千鳥城，國寶天守為山陰地區唯一現存的原始天守。"
+    },
+    "zh-Hans": {
+     "description": "堀尾氏于江户时代初期在宍道湖畔龟田山兴建的城，又称千鸟城，国宝天守为山阴地区唯一现存的原始天守。"
+    },
+    "ja": {
+     "description": "江戸時代に堀尾氏が宍道湖に近い亀田山に築いた城。別名千鳥城。天守は山陰で唯一の現存天守で、国宝に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-066",
+   "name": "津和野城",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.461108,
+   "lng": 131.763814,
+   "description": "築於靈龜山上的山城，留有高大石牆，可俯瞰津和野的城下町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuwano Castle",
+     "description": "A mountain castle with high stone walls overlooking the old town of Tsuwano."
+    },
+    "zh-Hant": {
+     "description": "築於靈龜山上的山城，留有高大石牆，可俯瞰津和野的城下町。"
+    },
+    "zh-Hans": {
+     "description": "筑于灵龟山上的山城，留有高大石墙，可俯瞰津和野的城下町。"
+    },
+    "ja": {
+     "description": "霊亀山に築かれた山城。立派な石垣が残り、津和野の城下町を見下ろす。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-067",
+   "name": "月山富田城",
+   "prefecture": "島根県",
+   "address": "島根県安来市",
+   "lat": 35.360967,
+   "lng": 133.184875,
+   "description": "戰國大名尼子氏的本城，堅固的山城，經長期圍攻後落入毛利氏之手。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%B1%B1%E5%AF%8C%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gassantoda Castle",
+     "description": "The mountain stronghold of the Amago clan, lost to the Mori after long sieges."
+    },
+    "zh-Hant": {
+     "description": "戰國大名尼子氏的本城，堅固的山城，經長期圍攻後落入毛利氏之手。"
+    },
+    "zh-Hans": {
+     "description": "战国大名尼子氏的本城，坚固的山城，经长期围攻后落入毛利氏之手。"
+    },
+    "ja": {
+     "description": "戦国大名尼子氏の本拠だった堅固な山城。長い攻防の末、毛利氏の手に落ちた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-068",
+   "name": "岡山城",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市北区",
+   "lat": 34.665278,
+   "lng": 133.936111,
+   "description": "宇喜多秀家所築，因黑色天守又稱烏城，與後樂園隔旭川相望。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okayama Castle",
+     "description": "Built by Ukita Hideie and called the Crow Castle for its black keep, across the river from Korakuen garden."
+    },
+    "zh-Hant": {
+     "description": "宇喜多秀家所築，因黑色天守又稱烏城，與後樂園隔旭川相望。"
+    },
+    "zh-Hans": {
+     "description": "宇喜多秀家所筑，因黑色天守又称乌城，与后乐园隔旭川相望。"
+    },
+    "ja": {
+     "description": "宇喜多秀家が築いた城。黒い天守から烏城と呼ばれ、旭川を挟んで後楽園と向き合う。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-069",
+   "name": "鬼ノ城",
+   "prefecture": "岡山県",
+   "address": "岡山県総社市",
+   "lat": 34.7277,
+   "lng": 133.7678,
+   "description": "築於鬼城山上的古代山城，史書未載而成謎，西門與城牆已復原，為溫羅傳說之地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E3%83%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kinojo Castle",
+     "description": "An ancient mountain fort missing from the chronicles and tied to the legend of the ogre Ura."
+    },
+    "zh-Hant": {
+     "description": "築於鬼城山上的古代山城，史書未載而成謎，西門與城牆已復原，為溫羅傳說之地。"
+    },
+    "zh-Hans": {
+     "description": "筑于鬼城山上的古代山城，史书未载而成谜，西门与城墙已复原，为温罗传说之地。"
+    },
+    "ja": {
+     "description": "鬼城山に築かれた古代山城。史書に記録がなく謎が多い。西門などが復元され、温羅伝説の地でもある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-070",
+   "name": "備中松山城",
+   "prefecture": "岡山県",
+   "address": "岡山県高梁市",
+   "lat": 34.809089,
+   "lng": 133.622325,
+   "description": "唯一保有現存天守的山城，位於臥牛山上，雲海中的景色聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E4%B8%AD%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bitchu Matsuyama Castle",
+     "description": "The only mountain castle with an original keep, known for views of it above a sea of clouds."
+    },
+    "zh-Hant": {
+     "description": "唯一保有現存天守的山城，位於臥牛山上，雲海中的景色聞名。"
+    },
+    "zh-Hans": {
+     "description": "唯一保有现存天守的山城，位于卧牛山上，云海中的景色闻名。"
+    },
+    "ja": {
+     "description": "現存天守をもつ唯一の山城。臥牛山にあり、雲海に浮かぶ姿でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-071",
+   "name": "津山城",
+   "prefecture": "岡山県",
+   "address": "岡山県津山市",
+   "lat": 35.0628,
+   "lng": 134.005,
+   "description": "森忠政所築，層層石牆氣勢磅礡，約千株櫻花盛開，備中櫓已復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuyama Castle",
+     "description": "Built by Mori Tadamasa, with tier upon tier of stone walls and about 1,000 cherry trees."
+    },
+    "zh-Hant": {
+     "description": "森忠政所築，層層石牆氣勢磅礡，約千株櫻花盛開，備中櫓已復原。"
+    },
+    "zh-Hans": {
+     "description": "森忠政所筑，层层石墙气势磅礡，约千株樱花盛开，备中橹已复原。"
+    },
+    "ja": {
+     "description": "森忠政が築いた城。幾重にも重なる石垣と約1000本の桜が見事で、備中櫓が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-072",
+   "name": "福山城",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.491039,
+   "lng": 133.361122,
+   "description": "水野勝成所築的近世城郭，位於福山站旁，留有伏見櫓，天守於2022年完成大整修。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%9F%8E_%28%E5%82%99%E5%BE%8C%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuyama Castle",
+     "description": "Built by Mizuno Katsunari beside today's Fukuyama Station, with the original Fushimi Turret."
+    },
+    "zh-Hant": {
+     "description": "水野勝成所築的近世城郭，位於福山站旁，留有伏見櫓，天守於2022年完成大整修。"
+    },
+    "zh-Hans": {
+     "description": "水野胜成所筑的近世城郭，位于福山站旁，留有伏见橹，天守于2022年完成大整修。"
+    },
+    "ja": {
+     "description": "水野勝成が築いた近世城郭。福山駅のすぐそばにあり、伏見櫓が残る。天守は2022年に改修された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-073",
+   "name": "広島城",
+   "prefecture": "広島県",
+   "address": "広島県広島市中区",
+   "lat": 34.40275,
+   "lng": 132.459028,
+   "description": "毛利輝元在太田川三角洲所築，1945年因原子彈爆炸倒塌，天守於1958年重建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Castle",
+     "description": "Built by Mori Terumoto on the river delta. Destroyed by the atomic bomb in 1945 and rebuilt in 1958."
+    },
+    "zh-Hant": {
+     "description": "毛利輝元在太田川三角洲所築，1945年因原子彈爆炸倒塌，天守於1958年重建。"
+    },
+    "zh-Hans": {
+     "description": "毛利辉元在太田川三角洲所筑，1945年因原子弹爆炸倒塌，天守于1958年重建。"
+    },
+    "ja": {
+     "description": "毛利輝元が太田川の三角州に築いた平城。1945年に原爆で倒壊し、天守は1958年に再建された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-074",
+   "name": "新高山城",
+   "prefecture": "広島県",
+   "address": "広島県三原市",
+   "lat": 34.42017,
+   "lng": 132.97556,
+   "description": "小早川隆景於16世紀擴建為居城的山城，後來為修築三原城而廢城，石材也被運走。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%AB%98%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niitakayama Castle",
+     "description": "A mountain castle that Kobayakawa Takakage made his seat in the 1500s, later stripped of its stones to build Mihara Castle."
+    },
+    "zh-Hant": {
+     "description": "小早川隆景於16世紀擴建為居城的山城，後來為修築三原城而廢城，石材也被運走。"
+    },
+    "zh-Hans": {
+     "description": "小早川隆景于16世纪扩建为居城的山城，后来为修筑三原城而废城，石材也被运走。"
+    },
+    "ja": {
+     "description": "小早川隆景が16世紀に本拠とした山城。三原城を築く際に廃城となり、石垣も持ち去られた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-075",
+   "name": "萩城",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.417592,
+   "lng": 131.382478,
+   "description": "毛利輝元所築的長州藩居城，城跡與城下町為世界文化遺產的一部分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hagi Castle",
+     "description": "Seat of the Choshu domain built by Mori Terumoto. The ruins and town are part of a World Heritage Site."
+    },
+    "zh-Hant": {
+     "description": "毛利輝元所築的長州藩居城，城跡與城下町為世界文化遺產的一部分。"
+    },
+    "zh-Hans": {
+     "description": "毛利辉元所筑的长州藩居城，城迹与城下町为世界文化遗产的一部分。"
+    },
+    "ja": {
+     "description": "毛利輝元が築いた長州藩の居城。城跡と城下町は世界文化遺産の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-076",
+   "name": "丸亀城",
+   "prefecture": "香川県",
+   "address": "香川県丸亀市",
+   "lat": 34.2862,
+   "lng": 133.8002,
+   "description": "以從山腳到山頂合計約60公尺高的石牆著稱，山上有小巧的現存木造天守。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Marugame Castle",
+     "description": "Famous for tiered stone walls rising about 60 m in all, topped by a small original keep."
+    },
+    "zh-Hant": {
+     "description": "以從山腳到山頂合計約60公尺高的石牆著稱，山上有小巧的現存木造天守。"
+    },
+    "zh-Hans": {
+     "description": "以从山脚到山顶合计约60公尺高的石墙著称，山上有小巧的现存木造天守。"
+    },
+    "ja": {
+     "description": "麓から頂まで合わせて約60mになる石垣が名高い。山上に小さな現存木造天守が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-077",
+   "name": "高松城",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.35,
+   "lng": 134.05,
+   "description": "引瀨戶內海海水入護城河的水城，又稱玉藻城，今為玉藻公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E5%9F%8E_%28%E8%AE%83%E5%B2%90%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takamatsu Castle",
+     "description": "A sea castle whose moats are filled from the Inland Sea, now Tamamo Park."
+    },
+    "zh-Hant": {
+     "description": "引瀨戶內海海水入護城河的水城，又稱玉藻城，今為玉藻公園。"
+    },
+    "zh-Hans": {
+     "description": "引濑户内海海水入护城河的水城，又称玉藻城，今为玉藻公园。"
+    },
+    "ja": {
+     "description": "瀬戸内海の海水を堀に引き入れた水城。玉藻城とも呼ばれ、今は玉藻公園。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-078",
+   "name": "徳島城",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.075192,
+   "lng": 134.555275,
+   "description": "德島藩蜂須賀氏的居城，留有青石砌成的石牆與表御殿庭園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Castle",
+     "description": "Seat of the Hachisuka lords, with walls of local green stone and a palace garden."
+    },
+    "zh-Hant": {
+     "description": "德島藩蜂須賀氏的居城，留有青石砌成的石牆與表御殿庭園。"
+    },
+    "zh-Hans": {
+     "description": "德岛藩蜂须贺氏的居城，留有青石砌成的石墙与表御殿庭园。"
+    },
+    "ja": {
+     "description": "徳島藩蜂須賀氏の居城。緑色片岩の石垣と表御殿庭園が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-079",
+   "name": "一宮城",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.037477,
+   "lng": 134.463217,
+   "description": "小笠原長宗於1338年所築，德島縣內最大規模的山城，山頂本丸留有石牆。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%AE%AE%E5%9F%8E_%28%E9%98%BF%E6%B3%A2%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinomiya Castle (Awa)",
+     "description": "One of Tokushima's largest mountain castles, built in 1338, with stone walls at the summit bailey."
+    },
+    "zh-Hant": {
+     "description": "小笠原長宗於1338年所築，德島縣內最大規模的山城，山頂本丸留有石牆。"
+    },
+    "zh-Hans": {
+     "description": "小笠原长宗于1338年所筑，德岛县内最大规模的山城，山顶本丸留有石墙。"
+    },
+    "ja": {
+     "description": "1338年に小笠原長宗が築いた、徳島県内最大級の山城。標高約144mの本丸に石垣が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-080",
+   "name": "松山城",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.8455,
+   "lng": 132.7657,
+   "description": "現存十二天守之一，位於松山市中心的勝山上，可搭纜車或吊椅登城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsuyama Castle",
+     "description": "One of the twelve surviving keeps, on a hill in central Matsuyama reached by ropeway or chairlift."
+    },
+    "zh-Hant": {
+     "description": "現存十二天守之一，位於松山市中心的勝山上，可搭纜車或吊椅登城。"
+    },
+    "zh-Hans": {
+     "description": "现存十二天守之一，位于松山市中心的胜山上，可搭缆车或吊椅登城。"
+    },
+    "ja": {
+     "description": "現存12天守の一つ。松山市中心部の勝山にあり、ロープウェイやリフトで登れる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-081",
+   "name": "宇和島城",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市",
+   "lat": 33.2195,
+   "lng": 132.565,
+   "description": "藤堂高虎創建、伊達氏改建的城，三重三階的現存天守小巧優美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uwajima Castle",
+     "description": "Founded by Todo Takatora and rebuilt by the Date clan, with a small and elegant original keep."
+    },
+    "zh-Hant": {
+     "description": "藤堂高虎創建、伊達氏改建的城，三重三階的現存天守小巧優美。"
+    },
+    "zh-Hans": {
+     "description": "藤堂高虎创建、伊达氏改建的城，三重三阶的现存天守小巧优美。"
+    },
+    "ja": {
+     "description": "藤堂高虎が築き、伊達氏が改修した城。3重3階の現存天守が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-082",
+   "name": "大洲城",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市",
+   "lat": 33.5094,
+   "lng": 132.541,
+   "description": "肱川畔的城，天守於2004年依史料以木造復原，另有四座現存的櫓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ozu Castle",
+     "description": "A riverside castle whose keep was rebuilt in wood in 2004, beside four original turrets."
+    },
+    "zh-Hant": {
+     "description": "肱川畔的城，天守於2004年依史料以木造復原，另有四座現存的櫓。"
+    },
+    "zh-Hans": {
+     "description": "肱川畔的城，天守于2004年依史料以木造复原，另有四座现存的橹。"
+    },
+    "ja": {
+     "description": "肱川のほとりに立つ城。天守は2004年に史料をもとに木造で復元され、4棟の櫓が現存する。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-083",
+   "name": "高知城",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.561111,
+   "lng": 133.531389,
+   "description": "土佐藩山內氏的居城，天守與本丸御殿同時現存，極為罕見。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kochi Castle",
+     "description": "Seat of the Yamauchi lords, rare in keeping both its original keep and its main palace."
+    },
+    "zh-Hant": {
+     "description": "土佐藩山內氏的居城，天守與本丸御殿同時現存，極為罕見。"
+    },
+    "zh-Hans": {
+     "description": "土佐藩山内氏的居城，天守与本丸御殿同时现存，极为罕见。"
+    },
+    "ja": {
+     "description": "土佐藩山内氏の居城。天守と本丸御殿がそろって現存する貴重な城。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-084",
+   "name": "岡豊城",
+   "prefecture": "高知県",
+   "address": "高知県南国市",
+   "lat": 33.59495,
+   "lng": 133.62256,
+   "description": "戰國時代稱霸四國的長宗我部氏的居城，建於山上，1591年遷居浦戶城後廢棄。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E8%B1%8A%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oko Castle",
+     "description": "The hilltop seat of the Chosokabe clan, who rose to rule Shikoku before moving to Urado Castle in 1591."
+    },
+    "zh-Hant": {
+     "description": "戰國時代稱霸四國的長宗我部氏的居城，建於山上，1591年遷居浦戶城後廢棄。"
+    },
+    "zh-Hans": {
+     "description": "战国时代称霸四国的长宗我部氏的居城，建于山上，1591年迁居浦户城后废弃。"
+    },
+    "ja": {
+     "description": "戦国時代に四国の覇者となった長宗我部氏の山城。天正19年に浦戸城へ移り、廃城となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-085",
+   "name": "福岡城",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市中央区",
+   "lat": 33.584381,
+   "lng": 130.383103,
+   "description": "黑田長政所築，福岡地名的由來，今為舞鶴公園，留有石牆與多聞櫓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuoka Castle",
+     "description": "Built by Kuroda Nagamasa, who gave the city its name. Walls and a turret remain in Maizuru Park."
+    },
+    "zh-Hant": {
+     "description": "黑田長政所築，福岡地名的由來，今為舞鶴公園，留有石牆與多聞櫓。"
+    },
+    "zh-Hans": {
+     "description": "黑田长政所筑，福冈地名的由来，今为舞鹤公园，留有石墙与多闻橹。"
+    },
+    "ja": {
+     "description": "黒田長政が築いた城で、福岡の地名の由来となった。舞鶴公園に石垣や多聞櫓が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-086",
+   "name": "大野城と水城、大宰府政庁",
+   "prefecture": "福岡県",
+   "address": "福岡県太宰府市、福岡県大野城市、福岡県宇美町",
+   "lat": 33.5386,
+   "lng": 130.507,
+   "description": "為防備唐軍來襲，在大宰府周圍興建的古代防線：山上的大野城，以及平地上蓄水的長堤水城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E_%28%E7%AD%91%E5%89%8D%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onojo, Mizuki and the Dazaifu Government Office",
+     "description": "Defences built around Dazaifu against a feared Tang invasion: a mountain fort and a long moated embankment."
+    },
+    "zh-Hant": {
+     "description": "為防備唐軍來襲，在大宰府周圍興建的古代防線：山上的大野城，以及平地上蓄水的長堤水城。"
+    },
+    "zh-Hans": {
+     "description": "为防备唐军来袭，在大宰府周围兴建的古代防线：山上的大野城，以及平地上蓄水的长堤水城。"
+    },
+    "ja": {
+     "description": "唐の侵攻に備えて大宰府のまわりに築かれた守り。山上の大野城と、平地をふさぐ水城の堤が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-087",
+   "name": "肥前名護屋城と陣城群",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市、佐賀県玄海町",
+   "lat": 33.530033,
+   "lng": 129.869375,
+   "description": "豐臣秀吉出兵朝鮮時的大本營，城周圍約3公里內設有約120處大名陣營，今為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E8%AD%B7%E5%B1%8B%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hizen Nagoya Castle and Camp Sites",
+     "description": "Toyotomi Hideyoshi's base for the invasion of Korea, once ringed by some 120 lords' camps. A Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉出兵朝鮮時的大本營，城周圍約3公里內設有約120處大名陣營，今為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉出兵朝鲜时的大本营，城周围约3公里内设有约120处大名阵营，今为国家特别史迹。"
+    },
+    "ja": {
+     "description": "豊臣秀吉が朝鮮出兵の本陣として築いた城。周囲約3km内に大名の陣屋が約120か所置かれた。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-088",
+   "name": "勝尾城",
+   "prefecture": "佐賀県",
+   "address": "佐賀県鳥栖市",
+   "lat": 33.401549,
+   "lng": 130.465449,
+   "description": "戰國武將筑紫氏的山城，位於標高501公尺的山頂。支城、居館與城下遺址一併列為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E5%B0%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsunoo Castle",
+     "description": "The hilltop castle of the Chikushi clan at 501 m. With its branch forts and town remains it forms a National Historic Site."
+    },
+    "zh-Hant": {
+     "description": "戰國武將筑紫氏的山城，位於標高501公尺的山頂。支城、居館與城下遺址一併列為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "战国武将筑紫氏的山城，位于标高501公尺的山顶。支城、居馆与城下遗址一并列为国家史迹。"
+    },
+    "ja": {
+     "description": "標高501mの山頂にあった筑紫氏の山城。支城や館、町屋の跡とあわせて国の史跡となっている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-089",
+   "name": "原城",
+   "prefecture": "長崎県",
+   "address": "長崎県南島原市",
+   "lat": 32.6333,
+   "lng": 130.256,
+   "description": "島原之亂中起義軍據守的城，為世界遺產的一部分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hara Castle Ruins",
+     "description": "The castle held by the rebels of the Shimabara uprising, part of a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "島原之亂中起義軍據守的城，為世界遺產的一部分。"
+    },
+    "zh-Hans": {
+     "description": "岛原之乱中起义军据守的城，为世界遗产的一部分。"
+    },
+    "ja": {
+     "description": "島原・天草一揆で一揆勢が立てこもった城の跡。世界遺産の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-090",
+   "name": "清水山城と金石城",
+   "prefecture": "長崎県",
+   "address": "長崎県対馬市",
+   "lat": 34.207597,
+   "lng": 129.286281,
+   "description": "位於嚴原的兩座城。清水山城為豐臣秀吉出兵朝鮮時的補給據點，山上仍留石牆；金石城則在山下市街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%B1%B1%E5%9F%8E_%28%E5%AF%BE%E9%A6%AC%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimizuyama and Kaneishi Castles",
+     "description": "Two castles at Izuhara: a hilltop supply fort built for Hideyoshi's invasion of Korea and Kaneishi Castle in the town below."
+    },
+    "zh-Hant": {
+     "description": "位於嚴原的兩座城。清水山城為豐臣秀吉出兵朝鮮時的補給據點，山上仍留石牆；金石城則在山下市街。"
+    },
+    "zh-Hans": {
+     "description": "位于严原的两座城。清水山城为丰臣秀吉出兵朝鲜时的补给据点，山上仍留石墙；金石城则在山下市街。"
+    },
+    "ja": {
+     "description": "厳原の二つの城。清水山城は秀吉の朝鮮出兵の中継地として山上に築かれ、石垣が残る。金石城はふもとの市街にある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-091",
+   "name": "熊本城",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市中央区",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "description": "加藤清正所築名城，以石牆聞名。2016年地震重創後持續修復，2026年地震又有石牆崩落。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle",
+     "description": "Kato Kiyomasa's great castle, famed for its stone walls. Badly damaged in the 2016 earthquake and hit again in 2026, it is under long-term repair."
+    },
+    "zh-Hant": {
+     "description": "加藤清正所築名城，以石牆聞名。2016年地震重創後持續修復，2026年地震又有石牆崩落。"
+    },
+    "zh-Hans": {
+     "description": "加藤清正所筑名城，以石墙闻名。2016年地震重创后持续修复，2026年地震又有石墙崩落。"
+    },
+    "ja": {
+     "description": "加藤清正が築いた名城で、石垣が見事。2016年の地震で大きな被害を受けて復旧が続くなか、2026年の地震でも石垣が崩れた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-092",
+   "name": "人吉城",
+   "prefecture": "熊本県",
+   "address": "熊本県人吉市",
+   "lat": 32.211083,
+   "lng": 130.766492,
+   "description": "相良氏統治約670年的居城，位於球磨川畔，留有罕見的出簷石牆。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%90%89%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hitoyoshi Castle",
+     "description": "Held by the Sagara clan for about 670 years beside the Kuma River, with rare overhanging walls."
+    },
+    "zh-Hant": {
+     "description": "相良氏統治約670年的居城，位於球磨川畔，留有罕見的出簷石牆。"
+    },
+    "zh-Hans": {
+     "description": "相良氏统治约670年的居城，位于球磨川畔，留有罕见的出簷石墙。"
+    },
+    "ja": {
+     "description": "相良氏が約670年にわたり治めた城。球磨川に面し、珍しい「はね出し」の石垣が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-093",
+   "name": "岡城",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 32.969217,
+   "lng": 131.408069,
+   "description": "矗立於斷崖上的石牆城跡，相傳瀧廉太郎由此構想名曲《荒城之月》。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%9F%8E_%28%E8%B1%8A%E5%BE%8C%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oka Castle",
+     "description": "Grand stone ruins on a cliff, linked with Rentaro Taki's song \"Moon over the Ruined Castle\"."
+    },
+    "zh-Hant": {
+     "description": "矗立於斷崖上的石牆城跡，相傳瀧廉太郎由此構想名曲《荒城之月》。"
+    },
+    "zh-Hans": {
+     "description": "矗立于断崖上的石墙城迹，相传泷廉太郎由此构想名曲《荒城之月》。"
+    },
+    "ja": {
+     "description": "断崖の上に壮大な石垣が残る城跡。滝廉太郎の「荒城の月」ゆかりの地として知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-094",
+   "name": "佐伯城",
+   "prefecture": "大分県",
+   "address": "大分県佐伯市",
+   "lat": 32.960133,
+   "lng": 131.889689,
+   "description": "1606年毛利高政所築的山城，山頂留有石牆，山麓的三之丸櫓門為現存建築，2023年列為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saiki Castle",
+     "description": "A hilltop castle built by Mori Takamasa in 1606. Its summit walls and lower gate survive, and it became a national Historic Site in 2023."
+    },
+    "zh-Hant": {
+     "description": "1606年毛利高政所築的山城，山頂留有石牆，山麓的三之丸櫓門為現存建築，2023年列為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "1606年毛利高政所筑的山城，山顶留有石墙，山麓的三之丸橹门为现存建筑，2023年列为国家史迹。"
+    },
+    "ja": {
+     "description": "毛利高政が築き、1606年に完成した山城。山頂に石垣が、ふもとに三の丸櫓門が残る。2023年に国の史跡となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-095",
+   "name": "飫肥城",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.629106,
+   "lng": 131.350303,
+   "description": "飫肥藩伊東氏的居城，復原的大手門與城下町武家宅邸景觀優美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AB%E8%82%A5%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obi Castle",
+     "description": "Seat of the Ito lords, with a rebuilt main gate and a well kept samurai town."
+    },
+    "zh-Hant": {
+     "description": "飫肥藩伊東氏的居城，復原的大手門與城下町武家宅邸景觀優美。"
+    },
+    "zh-Hans": {
+     "description": "饫肥藩伊东氏的居城，复原的大手门与城下町武家宅邸景观优美。"
+    },
+    "ja": {
+     "description": "飫肥藩伊東氏の居城。復元された大手門と、武家屋敷の残る城下町が美しい。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-096",
+   "name": "佐土原城",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 32.0477,
+   "lng": 131.42637,
+   "description": "起源於14世紀的山城，江戶時代為佐土原藩的藩廳，二之丸御殿於1993年以木造復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%9C%9F%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sadowara Castle",
+     "description": "A castle dating from the 14th century, later the seat of the Sadowara domain. A palace was rebuilt in wood in 1993."
+    },
+    "zh-Hant": {
+     "description": "起源於14世紀的山城，江戶時代為佐土原藩的藩廳，二之丸御殿於1993年以木造復原。"
+    },
+    "zh-Hans": {
+     "description": "起源于14世纪的山城，江户时代为佐土原藩的藩厅，二之丸御殿于1993年以木造复原。"
+    },
+    "ja": {
+     "description": "14世紀に伊東氏の一族が築いた城に始まり、江戸時代は佐土原藩の藩庁となった。1993年に二の丸御殿が木造で復元された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-097",
+   "name": "知覧城",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県南九州市",
+   "lat": 31.366476,
+   "lng": 130.442954,
+   "description": "起源於平安時代末期的山城，後為島津一族佐多氏的居城，1615年焚毀後廢城，遺跡為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E8%A6%A7%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiran Castle",
+     "description": "The site of a hill castle first held in the 12th century and later by the Sata branch of the Shimazu, abandoned after a fire in 1615."
+    },
+    "zh-Hant": {
+     "description": "起源於平安時代末期的山城，後為島津一族佐多氏的居城，1615年焚毀後廢城，遺跡為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "起源于平安时代末期的山城，后为岛津一族佐多氏的居城，1615年焚毁后废城，遗迹为国家史迹。"
+    },
+    "ja": {
+     "description": "平安時代末に始まり、島津一族の佐多氏が居城とした山城。1615年に焼けて廃城となった。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-098",
+   "name": "首里城",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.217031,
+   "lng": 127.719475,
+   "description": "琉球王國的王宮，城跡為世界遺產，2019年火災燒毀正殿後進行重建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shuri Castle",
+     "description": "Palace of the Ryukyu Kingdom and a World Heritage Site. Its main hall burned in 2019 and has been under reconstruction."
+    },
+    "zh-Hant": {
+     "description": "琉球王國的王宮，城跡為世界遺產，2019年火災燒毀正殿後進行重建。"
+    },
+    "zh-Hans": {
+     "description": "琉球王国的王宫，城迹为世界遗产，2019年火灾烧毁正殿后进行重建。"
+    },
+    "ja": {
+     "description": "琉球王国の王城。城跡は世界遺産で、2019年の火災で正殿などを失い、再建が進められてきた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-099",
+   "name": "中城城",
+   "prefecture": "沖縄県",
+   "address": "沖縄県中城村、沖縄県北中城村",
+   "lat": 26.283889,
+   "lng": 127.801389,
+   "description": "15世紀名將護佐丸的城，石牆保存良好並可遠眺海洋，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9F%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakagusuku Castle",
+     "description": "Known as the castle of the 15th-century lord Gosamaru, with fine walls and sea views. A World Heritage Site."
+    },
+    "zh-Hant": {
+     "description": "15世紀名將護佐丸的城，石牆保存良好並可遠眺海洋，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "15世纪名将护佐丸的城，石墙保存良好并可远眺海洋，为世界遗产。"
+    },
+    "ja": {
+     "description": "15世紀の按司、護佐丸の城として知られる。石垣がよく残り、海を望む世界遺産。"
+    }
+   }
+  },
+  {
+   "id": "nihon-meijo-100",
+   "name": "勝連城",
+   "prefecture": "沖縄県",
+   "address": "沖縄県うるま市",
+   "lat": 26.330879,
+   "lng": 127.881008,
+   "description": "15世紀按司阿麻和利的居城，城郭如階梯般層層升高，至最高處的第一城郭。屬琉球王國世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E9%80%A3%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsuren Castle",
+     "description": "The castle of the 15th-century lord Amawari, its enclosures rising like steps to the top. Part of a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "15世紀按司阿麻和利的居城，城郭如階梯般層層升高，至最高處的第一城郭。屬琉球王國世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "15世纪按司阿麻和利的居城，城郭如阶梯般层层升高，至最高处的第一城郭。属琉球王国世界遗产。"
+    },
+    "ja": {
+     "description": "15世紀の按司・阿麻和利の城。曲輪が階段状に連なり、一の曲輪が最も高い。琉球王国のグスク群として世界遺産に登録。"
+    }
+   }
+  }
+ ]
+}

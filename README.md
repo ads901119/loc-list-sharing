@@ -1,6 +1,6 @@
 # 足跡
 
-用地圖和列表看「地點清單」，記錄去過的地方，也能建立、分享自己的清單。內建 41 份日本百選。
+用地圖和列表看「地點清單」，記錄去過的地方，也能建立、分享自己的清單。內建 78 份日本百選。
 介面有繁體中文、簡體中文、英文、日文。
 
 網站是純靜態檔案，全部在 `public/`，不需要編譯。
@@ -69,7 +69,8 @@ npx firebase deploy --only hosting,firestore:rules --project 你的專案ID
 
 ## 修改內容
 
-- **清單資料：** 改 `data/lists/*.json`，再執行 `python3 tools/build_lists.py`。已上線的清單 `id` 和地點 `id` 不能改，去過紀錄是用它們對應的。
+- **清單資料：** 改 `data/lists/*.json`，再執行 `python3 tools/build_lists.py`。已上線的清單 `id` 和地點 `id` 不能改，去過紀錄是用它們對應的。新增清單時，也要在 `data/groups.json` 放進一個類別，這個檔案同時決定顯示順序。
+  產生的 `public/lists/all.json` 只有名稱和位置，網站一開始就載入；地點介紹在 `text-語言.json`，之後才載入正在用的語言。
 - **介面文字：** 改 `tools/texts.txt`（每行是 `繁中|英文|日文`），再執行 `python3 tools/build_i18n.py`。簡中由 OpenCC 轉換，需要 `pip install opencc-python-reimplemented`。
 - **底圖：** 見 `tools/map/README.md`。
 - **放大後的街道細節：** 縮放到約 11 級以上時，由 [OpenFreeMap](https://openfreemap.org/) 即時提供。這是免費、不用金鑰的服務，但不保證一直可用；連不上時會繼續顯示網站自己的底圖。要換來源，改 `public/map.js` 開頭的 `STREETS`，任何 OpenMapTiles 格式的 TileJSON 網址都可以。
@@ -96,8 +97,8 @@ npm run test:cloud    # 登入、同步、分享、存取規則（Firebase 模�
 ## 資料來源與授權
 
 - 地點資料：[Wikipedia](https://ja.wikipedia.org/)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed)）、[Wikidata](https://www.wikidata.org/)（CC0）、[j100s.com](https://j100s.com/)
-- 地點座標：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（[ODbL](https://opendatacommons.org/licenses/odbl/1-0/)）、[Overture Maps Foundation](https://docs.overturemaps.org/attribution/)（地點資料來自 Meta 和 Microsoft（CDLA-Permissive 2.0）、Foursquare（Apache 2.0））、「大字・町丁目位置参照情報 国土交通省」、国土地理院、Wikidata
-- `data/lists/` 和 `public/lists/all.json` 裡的地點座標依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供；重新發布或改作座標資料時，請沿用同樣的授權並標示來源。
+- 地點座標：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（[ODbL](https://opendatacommons.org/licenses/odbl/1-0/)）、[Overture Maps Foundation](https://docs.overturemaps.org/attribution/)（地點資料來自 Meta 和 Microsoft（CDLA-Permissive 2.0）、Foursquare（Apache 2.0））、「大字・町丁目位置参照情報 国土交通省」、「国土数値情報（国有林野データ）国土交通省」（CC BY 4.0）、国土地理院、Wikidata
+- `data/lists/` 和 `public/lists/` 裡的地點座標依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供；重新發布或改作座標資料時，請沿用同樣的授權並標示來源。
 - 底圖：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors（ODbL）、[Overture Maps Foundation](https://overturemaps.org/)；地形 [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
 - 街道細節：[OpenFreeMap](https://openfreemap.org/)、© [OpenMapTiles](https://www.openmaptiles.org/)、© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - 地理院地圖：[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)

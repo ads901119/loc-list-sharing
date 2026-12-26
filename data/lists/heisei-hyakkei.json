@@ -1,0 +1,2729 @@
+{
+ "id": "heisei-hyakkei",
+ "name": "平成百景",
+ "description": "2009年讀賣新聞為紀念創刊135週年，從300處候選地中，依讀者投票與評選委員會審議選出的100處平成時代代表景觀。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%88%90%E7%99%BE%E6%99%AF",
+  "https://www.jila-zouen.org/wpdata/wp-content/uploads/2014/04/501.pdf",
+  "https://nippon100.com/ja/100-landscapes-of-heisei-era",
+  "https://j100s.com/heiseihyakkei.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "2009年讀賣新聞為紀念創刊135週年，從300處候選地中，依讀者投票與評選委員會審議選出的100處平成時代代表景觀。"
+  },
+  "zh-Hans": {
+   "description": "2009年读卖新闻为纪念创刊135周年，从300处候选地中，依读者投票与评选委员会审议选出的100处平成时代代表景观。"
+  },
+  "en": {
+   "name": "100 Landscapes of the Heisei Era",
+   "description": "100 landscapes of the Heisei era chosen in 2009 for the 135th anniversary of the Yomiuri Shimbun, from 300 candidates by a public vote and a selection committee."
+  },
+  "ja": {
+   "description": "読売新聞が創刊135周年を記念し、300か所の候補から読者投票と選考委員会により2009年に選んだ平成の景観100か所。",
+   "name": "平成百景"
+  }
+ },
+ "places": [
+  {
+   "id": "heisei-hyakkei-001",
+   "name": "知床",
+   "prefecture": "北海道",
+   "address": "北海道斜里町、北海道羅臼町",
+   "lat": 44.03333,
+   "lng": 145.08333,
+   "description": "2005年列入世界自然遺產。流冰帶來的養分孕育浮游生物，造就豐富的海洋與陸地生態。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A_%28%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%29",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shiretoko",
+     "description": "A World Heritage site since 2005, where drift ice feeds the plankton that sustains rich life at sea and on land."
+    },
+    "zh-Hant": {
+     "description": "2005年列入世界自然遺產。流冰帶來的養分孕育浮游生物，造就豐富的海洋與陸地生態。"
+    },
+    "zh-Hans": {
+     "description": "2005年列入世界自然遗产。流冰带来的养分孕育浮游生物，造就丰富的海洋与陆地生态。"
+    },
+    "ja": {
+     "description": "2005年登録の世界自然遺産。流氷が運ぶ栄養がプランクトンを育て、海と陸の豊かな生態系を支える。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-002",
+   "name": "函館の夜景",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.759167,
+   "lng": 140.704444,
+   "description": "日本三大夜景之一，兩側被海灣收束的市街燈火最具特色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Night View of Hakodate",
+     "description": "One of Japan's three great night views: city lights pinched between two curves of sea."
+    },
+    "zh-Hant": {
+     "description": "日本三大夜景之一，兩側被海灣收束的市街燈火最具特色。"
+    },
+    "zh-Hans": {
+     "description": "日本三大夜景之一，两侧被海湾收束的市街灯火最具特色。"
+    },
+    "ja": {
+     "description": "日本三大夜景のひとつ。両側を海にくびれた街の灯が広がる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-003",
+   "name": "美瑛の丘",
+   "prefecture": "北海道",
+   "address": "北海道美瑛町",
+   "lat": 43.52809,
+   "lng": 142.46605,
+   "description": "層層起伏的丘陵上農田色彩各異，宛如拼布，因而有「拼布之丘」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E7%91%9B%E7%94%BA",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hills of Biei",
+     "description": "Rolling hills covered in fields of different colours, known as the Patchwork Hills."
+    },
+    "zh-Hant": {
+     "description": "層層起伏的丘陵上農田色彩各異，宛如拼布，因而有「拼布之丘」之稱。"
+    },
+    "zh-Hans": {
+     "description": "层层起伏的丘陵上农田色彩各异，宛如拼布，因而有「拼布之丘」之称。"
+    },
+    "ja": {
+     "description": "大きくうねる丘に畑が広がる。色違いの布を縫い合わせたような眺めから「パッチワークの丘」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-004",
+   "name": "釧路湿原",
+   "prefecture": "北海道",
+   "address": "北海道釧路市、北海道釧路町、北海道標茶町、北海道鶴居村",
+   "lat": 43.09801,
+   "lng": 144.4495,
+   "description": "日本最大的濕原，面積約2萬6000公頃，釧路川蜿蜒其間，是丹頂鶴的棲息地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E6%B9%BF%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kushiro Wetland",
+     "description": "Japan's largest wetland, about 26,000 ha, where the Kushiro River winds through the home of red-crowned cranes."
+    },
+    "zh-Hant": {
+     "description": "日本最大的濕原，面積約2萬6000公頃，釧路川蜿蜒其間，是丹頂鶴的棲息地。"
+    },
+    "zh-Hans": {
+     "description": "日本最大的湿原，面积约2万6000公顷，钏路川蜿蜒其间，是丹顶鹤的栖息地。"
+    },
+    "ja": {
+     "description": "面積約2万6000haの日本最大の湿原。釧路川が大きく蛇行し、タンチョウがすむ。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-005",
+   "name": "流氷",
+   "prefecture": "北海道",
+   "address": "北海道網走市、北海道紋別市",
+   "lat": 44.0222,
+   "lng": 144.27392,
+   "description": "每年1月下旬至2月上旬漂抵鄂霍次克海沿岸的海冰，可從網走與紋別搭破冰船觀賞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Drift Ice of the Sea of Okhotsk",
+     "description": "Sea ice that reaches the Okhotsk coast around late January, seen from icebreaker boats out of Abashiri and Monbetsu."
+    },
+    "zh-Hant": {
+     "description": "每年1月下旬至2月上旬漂抵鄂霍次克海沿岸的海冰，可從網走與紋別搭破冰船觀賞。"
+    },
+    "zh-Hans": {
+     "description": "每年1月下旬至2月上旬漂抵鄂霍次克海沿岸的海冰，可从网走与纹别搭破冰船观赏。"
+    },
+    "ja": {
+     "description": "1月下旬から2月上旬ごろオホーツク海沿岸に接岸する海氷。網走や紋別から砕氷船で見に行ける。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-006",
+   "name": "旭山動物園",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.768992,
+   "lng": 142.476075,
+   "description": "日本最北的動物園，以展現動物自然行為的「行動展示」聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahiyama Zoo",
+     "description": "Japan's northernmost zoo, famous for enclosures designed to show how animals naturally behave."
+    },
+    "zh-Hant": {
+     "description": "日本最北的動物園，以展現動物自然行為的「行動展示」聞名。"
+    },
+    "zh-Hans": {
+     "description": "日本最北的动物园，以展现动物自然行为的「行动展示」闻名。"
+    },
+    "ja": {
+     "description": "日本最北の動物園。動物の自然な動きを見せる「行動展示」で一躍有名になった。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-007",
+   "name": "十和田湖・奥入瀬川",
+   "prefecture": "青森県・秋田県",
+   "address": "青森県十和田市、秋田県小坂町",
+   "lat": 40.46472,
+   "lng": 140.87722,
+   "description": "二重破火山口湖與其流出的溪流，為特別名勝暨天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Lake Towada and Oirase River",
+     "description": "A double-caldera lake and the stream that flows from it, protected as a Special Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "二重破火山口湖與其流出的溪流，為特別名勝暨天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "二重破火山口湖与其流出的溪流，为特别名胜暨天然纪念物。"
+    },
+    "ja": {
+     "description": "二重カルデラ湖と、そこから流れ出る渓流。特別名勝・天然記念物に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-008",
+   "name": "ねぶた",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.82957,
+   "lng": 140.73595,
+   "description": "源自七夕習俗的夏季祭典，大型燈籠山車遊行，青森睡魔祭與弘前睡魔祭尤為知名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AD%E3%81%B6%E3%81%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nebuta",
+     "description": "A summer festival of giant lantern floats, rooted in old seventh-month rites. Aomori's and Hirosaki's are the best known."
+    },
+    "zh-Hant": {
+     "description": "源自七夕習俗的夏季祭典，大型燈籠山車遊行，青森睡魔祭與弘前睡魔祭尤為知名。"
+    },
+    "zh-Hans": {
+     "description": "源自七夕习俗的夏季祭典，大型灯笼山车游行，青森睡魔祭与弘前睡魔祭尤为知名。"
+    },
+    "ja": {
+     "description": "旧暦7月7日の行事に由来する夏祭り。大きな灯籠の山車が街を練り、青森ねぶたと弘前ねぷたが名高い。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-009",
+   "name": "弘前城",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.608036,
+   "lng": 140.463806,
+   "description": "弘前藩津輕氏的居城，保留江戶時代的天守與城門，也是日本代表性的賞櫻地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Castle",
+     "description": "Castle of the Tsugaru lords with an Edo-period keep and gates, and one of Japan's best cherry blossom spots."
+    },
+    "zh-Hant": {
+     "description": "弘前藩津輕氏的居城，保留江戶時代的天守與城門，也是日本代表性的賞櫻地。"
+    },
+    "zh-Hans": {
+     "description": "弘前藩津轻氏的居城，保留江户时代的天守与城门，也是日本代表性的赏樱地。"
+    },
+    "ja": {
+     "description": "弘前藩津軽氏の居城。江戸時代の天守や城門が残り、日本を代表する桜の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-010",
+   "name": "白神山地",
+   "prefecture": "青森県・秋田県",
+   "address": "青森県鰺ヶ沢町、青森県深浦町、青森県西目屋村、秋田県藤里町",
+   "lat": 40.45519,
+   "lng": 140.14737,
+   "description": "橫跨青森與秋田的山地，保有世界最大級的原生山毛櫸林，1993年成為日本首批世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%A5%9E%E5%B1%B1%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shirakami-Sanchi",
+     "description": "Mountains on the Aomori and Akita border with vast pristine beech forest, among Japan's first World Heritage sites in 1993."
+    },
+    "zh-Hant": {
+     "description": "橫跨青森與秋田的山地，保有世界最大級的原生山毛櫸林，1993年成為日本首批世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "横跨青森与秋田的山地，保有世界最大级的原生山毛榉林，1993年成为日本首批世界遗产。"
+    },
+    "ja": {
+     "description": "青森・秋田にまたがる山地。世界最大級の原生的なブナ林が残り、1993年に日本初の世界遺産の一つとなった。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-011",
+   "name": "平泉",
+   "prefecture": "岩手県",
+   "address": "岩手県平泉町",
+   "lat": 39.00153,
+   "lng": 141.10272,
+   "description": "奧州藤原氏的根據地，中尊寺、毛越寺等寺院與遺跡已列入世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B3%89%E7%94%BA",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hiraizumi",
+     "description": "The town of the Northern Fujiwara, whose temples and sites, such as Chusonji and Motsuji, are World Heritage."
+    },
+    "zh-Hant": {
+     "description": "奧州藤原氏的根據地，中尊寺、毛越寺等寺院與遺跡已列入世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "奥州藤原氏的根据地，中尊寺、毛越寺等寺院与遗迹已列入世界遗产。"
+    },
+    "ja": {
+     "description": "奥州藤原氏が拠点とした町。中尊寺や毛越寺などの寺院と遺跡が世界遺産に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-012",
+   "name": "角館",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.600508,
+   "lng": 140.561425,
+   "description": "佐竹北家治理的城下町，至今沿用藩政時代的街區劃分，保存許多武家宅邸，人稱「陸奧小京都」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A7%92%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakunodate Castle Town",
+     "description": "A castle town of the Satake family that keeps its old street plan and samurai houses, called the Little Kyoto of the north."
+    },
+    "zh-Hant": {
+     "description": "佐竹北家治理的城下町，至今沿用藩政時代的街區劃分，保存許多武家宅邸，人稱「陸奧小京都」。"
+    },
+    "zh-Hans": {
+     "description": "佐竹北家治理的城下町，至今沿用藩政时代的街区划分，保存许多武家宅邸，人称「陆奥小京都」。"
+    },
+    "ja": {
+     "description": "佐竹北家が治めた城下町。藩政時代の町割りと武家屋敷が残り、「みちのくの小京都」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-013",
+   "name": "蔵王",
+   "prefecture": "山形県・宮城県",
+   "address": "山形県山形市、山形県上山市、宮城県蔵王町、宮城県川崎町",
+   "lat": 38.141,
+   "lng": 140.443,
+   "description": "宮城與山形縣境的火山群，最高點熊野岳標高1841公尺，以火口湖御釜與樹冰聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E9%80%A3%E5%B3%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Zao",
+     "description": "A volcanic range topped by 1,841 m Kumanodake, famous for the Okama crater lake and winter ice trees."
+    },
+    "zh-Hant": {
+     "description": "宮城與山形縣境的火山群，最高點熊野岳標高1841公尺，以火口湖御釜與樹冰聞名。"
+    },
+    "zh-Hans": {
+     "description": "宫城与山形县境的火山群，最高点熊野岳标高1841公尺，以火口湖御釜与树冰闻名。"
+    },
+    "ja": {
+     "description": "宮城・山形県境に連なる火山群。最高点は標高1841mの熊野岳で、火口湖の御釜や樹氷で有名。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-014",
+   "name": "山寺",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.312556,
+   "lng": 140.437389,
+   "description": "芭蕉吟詠蟬聲的岩山古剎。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E7%9F%B3%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamadera (Risshakuji Temple)",
+     "description": "The cliffside temple where Basho wrote of cicadas and rock."
+    },
+    "zh-Hant": {
+     "description": "芭蕉吟詠蟬聲的岩山古剎。"
+    },
+    "zh-Hans": {
+     "description": "芭蕉吟咏蝉声的岩山古刹。"
+    },
+    "ja": {
+     "description": "芭蕉が蝉の句を詠んだ岩山の寺。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-015",
+   "name": "松島",
+   "prefecture": "宮城県",
+   "address": "宮城県松島町",
+   "lat": 38.3556,
+   "lng": 141.0764,
+   "description": "日本三景之一，松島灣內外約有260座島嶼。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsushima",
+     "description": "One of Japan's three most scenic views, with about 260 islands in and around the bay."
+    },
+    "zh-Hant": {
+     "description": "日本三景之一，松島灣內外約有260座島嶼。"
+    },
+    "zh-Hans": {
+     "description": "日本三景之一，松岛湾内外约有260座岛屿。"
+    },
+    "ja": {
+     "description": "日本三景の一つ。松島湾の内外に約260の島々が浮かぶ。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-016",
+   "name": "尾瀬",
+   "prefecture": "福島県・群馬県・新潟県",
+   "address": "福島県檜枝岐村、新潟県魚沼市、群馬県片品村",
+   "lat": 36.93984,
+   "lng": 139.2416,
+   "description": "橫跨四縣的高原，有日本最大的山地濕原尾瀨之原與尾瀨沼，以水芭蕉聞名，為拉姆薩公約濕地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E7%80%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oze",
+     "description": "A highland basin across four prefectures with Japan's largest mountain marsh, the lake Ozenuma and skunk cabbage in bloom."
+    },
+    "zh-Hant": {
+     "description": "橫跨四縣的高原，有日本最大的山地濕原尾瀨之原與尾瀨沼，以水芭蕉聞名，為拉姆薩公約濕地。"
+    },
+    "zh-Hans": {
+     "description": "横跨四县的高原，有日本最大的山地湿原尾濑之原与尾濑沼，以水芭蕉闻名，为拉姆萨公约湿地。"
+    },
+    "ja": {
+     "description": "4県にまたがる盆地状の高原。日本最大の山地湿原の尾瀬ヶ原と尾瀬沼があり、ミズバショウなど湿原の植物が豊か。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-017",
+   "name": "会津若松",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.48778,
+   "lng": 139.92972,
+   "description": "會津藩23萬石的城下町，戊辰戰爭的主戰場，留有白虎隊的史蹟，也以漆器聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aizuwakamatsu",
+     "description": "The castle town of the Aizu domain, a main battlefield of the Boshin War with sites linked to the Byakkotai, and a lacquerware town."
+    },
+    "zh-Hant": {
+     "description": "會津藩23萬石的城下町，戊辰戰爭的主戰場，留有白虎隊的史蹟，也以漆器聞名。"
+    },
+    "zh-Hans": {
+     "description": "会津藩23万石的城下町，戊辰战争的主战场，留有白虎队的史迹，也以漆器闻名。"
+    },
+    "ja": {
+     "description": "会津藩23万石の城下町。戊辰戦争の主戦場となり、白虎隊ゆかりの地が残る。漆器の産地でもある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-018",
+   "name": "大内宿",
+   "prefecture": "福島県",
+   "address": "福島県下郷町",
+   "lat": 37.333629,
+   "lng": 139.860662,
+   "description": "茅葺民家林立的昔日宿場，為重要傳統建造物群保存地區，以大蔥代替筷子的蕎麥麵聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ouchi-juku",
+     "description": "A former post town of thatched houses, a preservation district also known for soba eaten with a leek instead of chopsticks."
+    },
+    "zh-Hant": {
+     "description": "茅葺民家林立的昔日宿場，為重要傳統建造物群保存地區，以大蔥代替筷子的蕎麥麵聞名。"
+    },
+    "zh-Hans": {
+     "description": "茅葺民家林立的昔日宿场，为重要传统建造物群保存地区，以大葱代替筷子的荞麦面闻名。"
+    },
+    "ja": {
+     "description": "茅葺き屋根の民家が並ぶかつての宿場で、重要伝統的建造物群保存地区。箸の代わりにネギで食べる蕎麦でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-019",
+   "name": "富士山",
+   "prefecture": "山梨県・静岡県",
+   "address": "山梨県富士吉田市、山梨県鳴沢村、静岡県富士宮市、静岡県御殿場市",
+   "lat": 35.36056,
+   "lng": 138.7275,
+   "description": "日本最高峰，標高3776公尺的活火山，以優美的圓錐山形著稱，2013年登錄世界文化遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Fuji",
+     "description": "Japan's highest peak, a 3,776 m active volcano famed for its shape and a World Heritage Site since 2013."
+    },
+    "zh-Hant": {
+     "description": "日本最高峰，標高3776公尺的活火山，以優美的圓錐山形著稱，2013年登錄世界文化遺產。"
+    },
+    "zh-Hans": {
+     "description": "日本最高峰，标高3776公尺的活火山，以优美的圆锥山形著称，2013年登录世界文化遗产。"
+    },
+    "ja": {
+     "description": "標高3776m、日本最高峰の活火山。美しい円錐形で知られ、2013年に世界文化遺産に登録された。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-020",
+   "name": "昇仙峡",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市、山梨県甲斐市",
+   "lat": 35.745,
+   "lng": 138.566389,
+   "description": "荒川侵蝕花崗岩形成的約5公里溪谷，仙娥瀑布一帶最為精彩，上方有金櫻神社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%87%E4%BB%99%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitake Shosenkyo Gorge",
+     "description": "A 5 km gorge cut through granite by the Arakawa River, at its best near Senga Falls, with Kanazakura Shrine above."
+    },
+    "zh-Hant": {
+     "description": "荒川侵蝕花崗岩形成的約5公里溪谷，仙娥瀑布一帶最為精彩，上方有金櫻神社。"
+    },
+    "zh-Hans": {
+     "description": "荒川侵蚀花岗岩形成的约5公里溪谷，仙娥瀑布一带最为精彩，上方有金樱神社。"
+    },
+    "ja": {
+     "description": "荒川が花崗岩を深く刻んだ約5kmの渓谷。仙娥滝付近が見どころで、上流の御岳には金櫻神社がある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-021",
+   "name": "甲府盆地の夜景",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市、山梨県山梨市",
+   "lat": 35.70267,
+   "lng": 138.66414,
+   "description": "自山梨市笛吹川水果公園等高處，可俯瞰整片甲府盆地的燈火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%BA%9C%E7%9B%86%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kofu Basin Night View",
+     "description": "City lights filling a basin ringed by mountains, seen from places such as Fuefukigawa Fruit Park in Yamanashi City."
+    },
+    "zh-Hant": {
+     "description": "自山梨市笛吹川水果公園等高處，可俯瞰整片甲府盆地的燈火。"
+    },
+    "zh-Hans": {
+     "description": "自山梨市笛吹川水果公园等高处，可俯瞰整片甲府盆地的灯火。"
+    },
+    "ja": {
+     "description": "山に囲まれた盆地に広がる街の灯り。山梨市の笛吹川フルーツ公園などから見渡せる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-022",
+   "name": "合掌造り",
+   "prefecture": "岐阜県・富山県",
+   "address": "岐阜県白川村、富山県南砺市",
+   "lat": 36.25735,
+   "lng": 136.90683,
+   "description": "白川鄉與五箇山的茅草民家，屋頂如雙手合掌般陡峭，閣樓過去用來養蠶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%88%E6%8E%8C%E9%80%A0%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gassho-zukuri Farmhouses",
+     "description": "Thatched farmhouses of Shirakawa-go and Gokayama with roofs like hands in prayer, whose attics were once used to raise silkworms."
+    },
+    "zh-Hant": {
+     "description": "白川鄉與五箇山的茅草民家，屋頂如雙手合掌般陡峭，閣樓過去用來養蠶。"
+    },
+    "zh-Hans": {
+     "description": "白川乡与五个山的茅草民家，屋顶如双手合掌般陡峭，阁楼过去用来养蚕。"
+    },
+    "ja": {
+     "description": "白川郷と五箇山に残る茅葺きの民家。手を合わせたような急な屋根の裏では、かつて蚕を飼った。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-023",
+   "name": "北アルプス",
+   "prefecture": "岐阜県・長野県・富山県・新潟県",
+   "address": "岐阜県高山市、長野県松本市、長野県大町市、長野県白馬村、富山県富山市、富山県立山町、富山県黒部市、新潟県糸魚川市",
+   "lat": 36.28921,
+   "lng": 137.64798,
+   "description": "飛驒山脈的通稱，跨富山、新潟、岐阜、長野四縣，三千公尺級群峰相連，最高峰為3190公尺的奧穗高岳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%A8%A8%E5%B1%B1%E8%84%88",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Northern Alps",
+     "description": "The Hida Mountains, a chain of 3,000 m peaks across four prefectures, topped by 3,190 m Mount Okuhotaka."
+    },
+    "zh-Hant": {
+     "description": "飛驒山脈的通稱，跨富山、新潟、岐阜、長野四縣，三千公尺級群峰相連，最高峰為3190公尺的奧穗高岳。"
+    },
+    "zh-Hans": {
+     "description": "飞驒山脉的通称，跨富山、新潟、岐阜、长野四县，三千公尺级群峰相连，最高峰为3190公尺的奥穗高岳。"
+    },
+    "ja": {
+     "description": "飛騨山脈の通称。富山・新潟・岐阜・長野の4県にまたがり、最高峰の奥穂高岳(3190m)をはじめ3000m級の峰が連なる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-024",
+   "name": "高山",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.14149,
+   "lng": 137.25959,
+   "description": "有「飛驒小京都」之稱的山城，保存江戶時代以來的城下町與商家街區，並有宮川朝市與高山陣屋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takayama",
+     "description": "A mountain city called the \"Little Kyoto of Hida\", with old merchant streets, morning markets and the Takayama Jinya government house."
+    },
+    "zh-Hant": {
+     "description": "有「飛驒小京都」之稱的山城，保存江戶時代以來的城下町與商家街區，並有宮川朝市與高山陣屋。"
+    },
+    "zh-Hans": {
+     "description": "有「飞驒小京都」之称的山城，保存江户时代以来的城下町与商家街区，并有宫川朝市与高山阵屋。"
+    },
+    "ja": {
+     "description": "「飛騨の小京都」と呼ばれる町。城下町や商家町の姿が残り、宮川朝市や高山陣屋も見どころ。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-025",
+   "name": "妻籠・馬籠",
+   "prefecture": "岐阜県・長野県",
+   "address": "長野県南木曽町、岐阜県中津川市",
+   "lat": 35.57699,
+   "lng": 137.59542,
+   "description": "中山道上隔著馬籠峠相鄰的兩座宿場町，妻籠率先推動全區保存，古老街道風貌猶存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%BB%E7%B1%A0%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsumago and Magome",
+     "description": "Two post towns on the old Nakasendo road joined by the Magome Pass; Tsumago was an early leader in preserving its streets."
+    },
+    "zh-Hant": {
+     "description": "中山道上隔著馬籠峠相鄰的兩座宿場町，妻籠率先推動全區保存，古老街道風貌猶存。"
+    },
+    "zh-Hans": {
+     "description": "中山道上隔著马笼峠相邻的两座宿场町，妻笼率先推动全区保存，古老街道风貌犹存。"
+    },
+    "ja": {
+     "description": "馬籠峠をはさんで隣り合う中山道の宿場町。妻籠は早くから町並み保存に取り組み、昔の面影を残す。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-026",
+   "name": "犬山城と日本ライン",
+   "prefecture": "岐阜県・愛知県",
+   "address": "愛知県犬山市、岐阜県可児市、岐阜県坂祝町、岐阜県美濃加茂市",
+   "lat": 35.388322,
+   "lng": 136.939261,
+   "description": "國寶犬山城矗立於木曾川南岸山丘，腳下是因景似萊茵河而得名「日本萊茵」的峽谷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inuyama Castle and the Japan Rhine",
+     "description": "National Treasure Inuyama Castle on its hill above the Kiso River, and the gorge upstream known as the Japan Rhine."
+    },
+    "zh-Hant": {
+     "description": "國寶犬山城矗立於木曾川南岸山丘，腳下是因景似萊茵河而得名「日本萊茵」的峽谷。"
+    },
+    "zh-Hans": {
+     "description": "国宝犬山城矗立于木曾川南岸山丘，脚下是因景似莱茵河而得名「日本莱茵」的峡谷。"
+    },
+    "ja": {
+     "description": "木曽川南岸の丘に立つ国宝犬山城と、ライン川に似ることから名付けられた峡谷「日本ライン」の眺め。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-027",
+   "name": "姫路城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.839444,
+   "lng": 134.693611,
+   "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeji Castle",
+     "description": "A World Heritage castle whose early 17th-century keep and turrets survive, its white walls set off by the blossoms."
+    },
+    "zh-Hant": {
+     "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。"
+    },
+    "zh-Hans": {
+     "description": "江户初期的天守与橹保存至今，国宝兼世界遗产，白色城郭与樱花相映。"
+    },
+    "ja": {
+     "description": "江戸時代初期の天守や櫓が残る国宝で世界遺産。白い城と桜の対比が美しい。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-028",
+   "name": "神戸ルミナリエ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.68778,
+   "lng": 135.19646,
+   "description": "1995年起為悼念阪神大地震罹難者舉辦的光之祭典，燈飾拱門連成光的迴廊；2024年起改於1月舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E3%83%AB%E3%83%9F%E3%83%8A%E3%83%AA%E3%82%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobe Luminarie",
+     "description": "A festival of light begun in 1995 in memory of the victims of the Kobe earthquake, with arches forming tunnels of light. Held in January since 2024."
+    },
+    "zh-Hant": {
+     "description": "1995年起為悼念阪神大地震罹難者舉辦的光之祭典，燈飾拱門連成光的迴廊；2024年起改於1月舉行。"
+    },
+    "zh-Hans": {
+     "description": "1995年起为悼念阪神大地震罹难者举办的光之祭典，灯饰拱门连成光的回廊；2024年起改于1月举行。"
+    },
+    "ja": {
+     "description": "阪神・淡路大震災の犠牲者を悼み1995年に始まった光の祭典。電飾のアーチが光の回廊をつくる。2024年からは1月に開催。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-029",
+   "name": "上高地",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.246969,
+   "lng": 137.633333,
+   "description": "梓川清流沿岸的山谷，自河童橋可仰望穗高連峰，為國家特別名勝與特別天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamikochi",
+     "description": "A valley on the clear Azusa River below the Hotaka peaks, protected as a Special Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "梓川清流沿岸的山谷，自河童橋可仰望穗高連峰，為國家特別名勝與特別天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "梓川清流沿岸的山谷，自河童桥可仰望穗高连峰，为国家特别名胜与特别天然纪念物。"
+    },
+    "ja": {
+     "description": "梓川の清流に沿う山岳景勝地。河童橋から穂高の峰々を望む。国の特別名勝・特別天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-030",
+   "name": "松本城",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238889,
+   "lng": 137.969167,
+   "description": "天守為國寶，建於安土桃山末期至江戶初期，是現存十二天守中唯一的平城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Castle",
+     "description": "A National Treasure keep from around 1600, the only one of Japan's twelve surviving keeps that stands on a plain."
+    },
+    "zh-Hant": {
+     "description": "天守為國寶，建於安土桃山末期至江戶初期，是現存十二天守中唯一的平城。"
+    },
+    "zh-Hans": {
+     "description": "天守为国宝，建于安土桃山末期至江户初期，是现存十二天守中唯一的平城。"
+    },
+    "ja": {
+     "description": "安土桃山時代末から江戸時代初めに建てられた国宝の天守が残る。現存12天守で唯一の平城。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-031",
+   "name": "草津温泉",
+   "prefecture": "群馬県",
+   "address": "群馬県草津町",
+   "lat": 36.622806,
+   "lng": 138.596639,
+   "description": "天下三名泉之一，自然湧出量每分鐘超過3萬2,300公升，居日本之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kusatsu Onsen",
+     "description": "One of Japan's three most famous springs, with the country's largest natural flow, over 32,300 litres a minute."
+    },
+    "zh-Hant": {
+     "description": "天下三名泉之一，自然湧出量每分鐘超過3萬2,300公升，居日本之冠。"
+    },
+    "zh-Hans": {
+     "description": "天下三名泉之一，自然涌出量每分钟超过3万2,300公升，居日本之冠。"
+    },
+    "ja": {
+     "description": "天下の三名泉の一つ。自然湧出量は毎分3万2,300リットル以上で日本一。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-032",
+   "name": "宮島",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.29528,
+   "lng": 132.31935,
+   "description": "日本三景之一的島嶼，有海上的嚴島神社與彌山原始林，同為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyajima (Itsukushima)",
+     "description": "One of Japan's three classic views, an island whose shrine in the sea and virgin forest on Mt. Misen are World Heritage."
+    },
+    "zh-Hant": {
+     "description": "日本三景之一的島嶼，有海上的嚴島神社與彌山原始林，同為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "日本三景之一的岛屿，有海上的严岛神社与弥山原始林，同为世界遗产。"
+    },
+    "ja": {
+     "description": "日本三景の一つに数えられる島。海に立つ厳島神社と弥山の原始林が世界遺産に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-033",
+   "name": "原爆ドーム",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.395556,
+   "lng": 132.453611,
+   "description": "1945年原子彈爆炸後留存的建築遺跡，世界遺產，作為祈願和平的紀念碑向後世傳達慘禍。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atomic Bomb Dome (Hiroshima Peace Memorial)",
+     "description": "The ruin of a building struck by the 1945 atomic bomb, kept as a memorial for peace and listed as World Heritage."
+    },
+    "zh-Hant": {
+     "description": "1945年原子彈爆炸後留存的建築遺跡，世界遺產，作為祈願和平的紀念碑向後世傳達慘禍。"
+    },
+    "zh-Hans": {
+     "description": "1945年原子弹爆炸后留存的建筑遗迹，世界遗产，作为祈愿和平的纪念碑向后世传达惨祸。"
+    },
+    "ja": {
+     "description": "1945年の原爆で被爆した建物の遺構。惨禍を今に伝える平和の記念碑として、世界遺産に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-034",
+   "name": "秩父夜祭",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市",
+   "lat": 35.99758,
+   "lng": 139.08425,
+   "description": "秩父神社12月的例祭，最重達20噸的笠鉾與屋台會被一口氣拉上陡坡團子坂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%A9%E7%88%B6%E5%A4%9C%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chichibu Night Festival",
+     "description": "The December festival of Chichibu Shrine, when floats of up to 20 tonnes are hauled up the steep Dangozaka slope."
+    },
+    "zh-Hant": {
+     "description": "秩父神社12月的例祭，最重達20噸的笠鉾與屋台會被一口氣拉上陡坡團子坂。"
+    },
+    "zh-Hans": {
+     "description": "秩父神社12月的例祭，最重达20吨的笠𫓴与屋台会被一口气拉上陡坡团子坂。"
+    },
+    "ja": {
+     "description": "秩父神社の12月の例祭。最大20トンの笠鉾や屋台が急な団子坂を一気に曳き上げられる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-035",
+   "name": "鉄道博物館",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市",
+   "lat": 35.9206,
+   "lng": 139.6183,
+   "description": "日本規模最大級的鐵道博物館，為舊交通博物館的後繼設施，展示42輛實物車輛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%89%84%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8_%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "The Railway Museum",
+     "description": "One of Japan's largest railway museums, successor to the old Transportation Museum, with 42 full-size vehicles on display."
+    },
+    "zh-Hant": {
+     "description": "日本規模最大級的鐵道博物館，為舊交通博物館的後繼設施，展示42輛實物車輛。"
+    },
+    "zh-Hans": {
+     "description": "日本规模最大级的铁道博物馆，为旧交通博物馆的后继设施，展示42辆实物车辆。"
+    },
+    "ja": {
+     "description": "日本最大級の鉄道博物館。旧交通博物館の後継施設で、42両の実物の車両を展示する。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-036",
+   "name": "川越",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.923484,
+   "lng": 139.483339,
+   "description": "川越藩的城下町，有「小江戶」之稱，倖免於戰火與震災，保留藏造老街風貌。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%B6%8A%E5%B8%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawagoe",
+     "description": "A former castle town nicknamed \"Little Edo\", whose old streets escaped both war and earthquake."
+    },
+    "zh-Hant": {
+     "description": "川越藩的城下町，有「小江戶」之稱，倖免於戰火與震災，保留藏造老街風貌。"
+    },
+    "zh-Hans": {
+     "description": "川越藩的城下町，有「小江户」之称，幸免于战火与震灾，保留藏造老街风貌。"
+    },
+    "ja": {
+     "description": "川越藩の城下町として栄え、「小江戸」と呼ばれる。戦災や震災を免れ、歴史的な町並みが残る。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-037",
+   "name": "長瀞",
+   "prefecture": "埼玉県",
+   "address": "埼玉県長瀞町",
+   "lat": 36.091783,
+   "lng": 139.116997,
+   "description": "荒川切穿山地形成的溪谷，以岩疊與順流而下的遊船聞名，為國家名勝及天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%80%9E%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagatoro Valley",
+     "description": "A gorge cut by the Arakawa River, known for its rock terraces and boat rides."
+    },
+    "zh-Hant": {
+     "description": "荒川切穿山地形成的溪谷，以岩疊與順流而下的遊船聞名，為國家名勝及天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "荒川切穿山地形成的溪谷，以岩叠与顺流而下的游船闻名，为国家名胜及天然纪念物。"
+    },
+    "ja": {
+     "description": "荒川が山地を刻んだ渓谷。岩畳と川下りで知られ、国の名勝・天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-038",
+   "name": "白崎海岸",
+   "prefecture": "和歌山県",
+   "address": "和歌山県由良町",
+   "lat": 33.97658,
+   "lng": 135.07948,
+   "description": "石灰岩雪白海岬，黑尾鷗成群飛來。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B4%8E%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirasaki Coast",
+     "description": "A shore of white limestone where black-tailed gulls gather."
+    },
+    "zh-Hant": {
+     "description": "石灰岩雪白海岬，黑尾鷗成群飛來。"
+    },
+    "zh-Hans": {
+     "description": "石灰岩雪白海岬，黑尾鸥成群飞来。"
+    },
+    "ja": {
+     "description": "石灰岩の白い岬。春から夏にウミネコの群れが訪れる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-039",
+   "name": "高野山",
+   "prefecture": "和歌山県",
+   "address": "和歌山県高野町",
+   "lat": 34.2125,
+   "lng": 135.586389,
+   "description": "標高約800公尺的山上盆地，816年空海獲賜此地後開創為修行道場，現有百餘座寺院，約半數可住宿。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koyasan",
+     "description": "A temple town in a mountain basin at 800 m, granted to Kukai in 816. About half of its 117 sub-temples take overnight guests."
+    },
+    "zh-Hant": {
+     "description": "標高約800公尺的山上盆地，816年空海獲賜此地後開創為修行道場，現有百餘座寺院，約半數可住宿。"
+    },
+    "zh-Hans": {
+     "description": "标高约800公尺的山上盆地，816年空海获赐此地后开创为修行道场，现有百余座寺院，约半数可住宿。"
+    },
+    "ja": {
+     "description": "標高約800mの山上盆地に広がる寺の町。816年に空海が賜った聖地で、子院117か寺の約半数が宿坊を兼ねる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-040",
+   "name": "熊野古道",
+   "prefecture": "和歌山県・三重県・奈良県",
+   "address": "和歌山県田辺市、和歌山県新宮市、和歌山県那智勝浦町、三重県尾鷲市、三重県熊野市、奈良県十津川村",
+   "lat": 33.8404,
+   "lng": 135.7736,
+   "description": "通往熊野三山的參拜古道總稱，由中邊路、小邊路、伊勢路等路線組成，2004年部分列入世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumano Kodo",
+     "description": "The network of pilgrim roads leading to the three Kumano shrines, much of it World Heritage since 2004."
+    },
+    "zh-Hant": {
+     "description": "通往熊野三山的參拜古道總稱，由中邊路、小邊路、伊勢路等路線組成，2004年部分列入世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "通往熊野三山的参拜古道总称，由中边路、小边路、伊势路等路线组成，2004年部分列入世界遗产。"
+    },
+    "ja": {
+     "description": "熊野三山へ通じる参詣道の総称。中辺路、小辺路、伊勢路などがあり、2004年に一部が世界遺産に登録された。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-041",
+   "name": "伊勢神宮",
+   "prefecture": "三重県",
+   "address": "三重県伊勢市",
+   "lat": 34.455,
+   "lng": 136.725175,
+   "description": "由供奉天照大御神的內宮與供奉豐受大御神的外宮組成，每20年重建社殿一次，稱「式年遷宮」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ise Jingu",
+     "description": "Japan's highest-ranking shrine, made up of the Inner Shrine of the sun goddess and the Outer Shrine, rebuilt every 20 years."
+    },
+    "zh-Hant": {
+     "description": "由供奉天照大御神的內宮與供奉豐受大御神的外宮組成，每20年重建社殿一次，稱「式年遷宮」。"
+    },
+    "zh-Hans": {
+     "description": "由供奉天照大御神的内宫与供奉丰受大御神的外宫组成，每20年重建社殿一次，称「式年迁宫」。"
+    },
+    "ja": {
+     "description": "天照大御神をまつる内宮と、豊受大御神をまつる外宮を中心とする神社。20年に一度、社殿を建て替える式年遷宮が行われる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-042",
+   "name": "阿蘇山",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇市、熊本県高森町、熊本県南阿蘇村",
+   "lat": 32.88417,
+   "lng": 131.10389,
+   "description": "擁有世界級破火山口的活火山，最高峰高岳標高1592公尺，中岳仍持續噴煙。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Aso",
+     "description": "An active volcano inside one of the world's great calderas. Its highest peak, Takadake, is 1,592 m."
+    },
+    "zh-Hant": {
+     "description": "擁有世界級破火山口的活火山，最高峰高岳標高1592公尺，中岳仍持續噴煙。"
+    },
+    "zh-Hans": {
+     "description": "拥有世界级破火山口的活火山，最高峰高岳标高1592公尺，中岳仍持续喷烟。"
+    },
+    "ja": {
+     "description": "世界有数のカルデラをもつ活火山。最高峰の高岳は標高1592mで、中岳は噴煙を上げる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-043",
+   "name": "熊本城",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "description": "加藤清正所築名城，以石牆聞名。2016年地震重創後持續修復，2026年地震又有石牆崩落。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle",
+     "description": "Kato Kiyomasa's great castle, famed for its stone walls. Badly damaged in the 2016 earthquake and hit again in 2026, it is under long-term repair."
+    },
+    "zh-Hant": {
+     "description": "加藤清正所築名城，以石牆聞名。2016年地震重創後持續修復，2026年地震又有石牆崩落。"
+    },
+    "zh-Hans": {
+     "description": "加藤清正所筑名城，以石墙闻名。2016年地震重创后持续修复，2026年地震又有石墙崩落。"
+    },
+    "ja": {
+     "description": "加藤清正が築いた名城で、石垣が見事。2016年の地震で大きな被害を受けて復旧が続くなか、2026年の地震でも石垣が崩れた。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-044",
+   "name": "黒部ダム",
+   "prefecture": "富山県",
+   "address": "富山県立山町",
+   "lat": 36.56642,
+   "lng": 137.66212,
+   "description": "日本最高的水壩，為發電而建於黑部川，四周群山環繞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurobe Dam",
+     "description": "A hydroelectric dam on the Kurobe River, the tallest in Japan, surrounded by the Northern Alps."
+    },
+    "zh-Hant": {
+     "description": "日本最高的水壩，為發電而建於黑部川，四周群山環繞。"
+    },
+    "zh-Hans": {
+     "description": "日本最高的水坝，为发电而建于黑部川，四周群山环绕。"
+    },
+    "ja": {
+     "description": "黒部川に築かれた発電用のダムで、堤の高さは日本一。北アルプスの山々に囲まれる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-045",
+   "name": "霞ヶ浦の帆引き船",
+   "prefecture": "茨城県",
+   "address": "茨城県土浦市、茨城県かすみがうら市、茨城県行方市",
+   "lat": 36.07101,
+   "lng": 140.37492,
+   "description": "明治時代於霞浦發明的漁船，藉風力張帆拖網。1960年代一度絕跡，1971年起以觀光船復活。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%86%E6%9B%B3%E8%88%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hobikibune of Lake Kasumigaura",
+     "description": "Sailing boats that drag nets by wind power, devised on this lake in the Meiji era; they died out in the 1960s and returned for sightseeing in 1971."
+    },
+    "zh-Hant": {
+     "description": "明治時代於霞浦發明的漁船，藉風力張帆拖網。1960年代一度絕跡，1971年起以觀光船復活。"
+    },
+    "zh-Hans": {
+     "description": "明治时代于霞浦发明的渔船，藉风力张帆拖网。1960年代一度绝迹，1971年起以观光船复活。"
+    },
+    "ja": {
+     "description": "明治時代に霞ヶ浦で考案された、風を帆に受けて網を引く漁船。1960年代に途絶え、1971年に観光船として復活した。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-046",
+   "name": "日光の社寺・杉並木",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.75764,
+   "lng": 139.59911,
+   "description": "世界遺產的神社與寺院，加上通往日光三條舊街道旁綿延的江戶時代杉樹行道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E3%81%AE%E7%A4%BE%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shrines, Temples and Cedar Avenue of Nikko",
+     "description": "The World Heritage shrines and temples, together with the Edo-period cedar avenues on three old roads leading to them."
+    },
+    "zh-Hant": {
+     "description": "世界遺產的神社與寺院，加上通往日光三條舊街道旁綿延的江戶時代杉樹行道。"
+    },
+    "zh-Hans": {
+     "description": "世界遗产的神社与寺院，加上通往日光三条旧街道旁绵延的江户时代杉树行道。"
+    },
+    "ja": {
+     "description": "世界遺産の社寺と、日光へ向かう三つの街道に江戸時代から続く杉並木。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-047",
+   "name": "錦帯橋",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.167603,
+   "lng": 132.178367,
+   "description": "1673年岩國藩主吉川廣嘉興建的五連木拱橋，橫跨錦川，日本三名橋之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kintaikyo Bridge",
+     "description": "Five wooden arches over the Nishiki River, first built in 1673 by the lord of Iwakuni and among Japan's most famous bridges."
+    },
+    "zh-Hant": {
+     "description": "1673年岩國藩主吉川廣嘉興建的五連木拱橋，橫跨錦川，日本三名橋之一。"
+    },
+    "zh-Hans": {
+     "description": "1673年岩国藩主吉川广嘉兴建的五连木拱桥，横跨锦川，日本三名桥之一。"
+    },
+    "ja": {
+     "description": "1673年に岩国藩主・吉川広嘉が架けた五連の木造アーチ橋。日本三名橋に数えられる国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-048",
+   "name": "秋吉台",
+   "prefecture": "山口県",
+   "address": "山口県美祢市",
+   "lat": 34.242222,
+   "lng": 131.298333,
+   "description": "日本最大的喀斯特台地，草原上遍布石灰岩柱與溶蝕窪地，地下有秋芳洞等鐘乳洞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%90%89%E5%8F%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akiyoshidai Plateau",
+     "description": "Japan's largest karst plateau, dotted with limestone pillars and sinkholes, with Akiyoshido and other caves below."
+    },
+    "zh-Hant": {
+     "description": "日本最大的喀斯特台地，草原上遍布石灰岩柱與溶蝕窪地，地下有秋芳洞等鐘乳洞。"
+    },
+    "zh-Hans": {
+     "description": "日本最大的喀斯特台地，草原上遍布石灰岩柱与溶蚀洼地，地下有秋芳洞等钟乳洞。"
+    },
+    "ja": {
+     "description": "日本最大のカルスト台地。無数の石灰岩柱とドリーネが広がり、地下には秋芳洞などの鍾乳洞がある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-049",
+   "name": "東京ディズニーリゾート",
+   "prefecture": "千葉県",
+   "address": "千葉県浦安市",
+   "lat": 35.630812,
+   "lng": 139.881242,
+   "description": "1983年東京迪士尼樂園開園後發展而成的主題樂園度假區，為美國境外首座迪士尼樂園所在。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Disney Resort",
+     "description": "A theme park resort that grew from Tokyo Disneyland, opened in 1983 as the first Disney park outside the United States."
+    },
+    "zh-Hant": {
+     "description": "1983年東京迪士尼樂園開園後發展而成的主題樂園度假區，為美國境外首座迪士尼樂園所在。"
+    },
+    "zh-Hans": {
+     "description": "1983年东京迪士尼乐园开园后发展而成的主题乐园度假区，为美国境外首座迪士尼乐园所在。"
+    },
+    "ja": {
+     "description": "1983年開園の東京ディズニーランドから発展した複合リゾート。アメリカ国外で初のディズニーパーク。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-050",
+   "name": "佐原",
+   "prefecture": "千葉県",
+   "address": "千葉県香取市",
+   "lat": 35.88804,
+   "lng": 140.49825,
+   "description": "因利根川水運而興盛的水鄉老街，江戶末期至昭和初期的木造町家、藏造商家與洋樓並存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sawara",
+     "description": "A town that prospered on Tone River shipping, with timber townhouses, storehouse-style shops and Western-style buildings."
+    },
+    "zh-Hant": {
+     "description": "因利根川水運而興盛的水鄉老街，江戶末期至昭和初期的木造町家、藏造商家與洋樓並存。"
+    },
+    "zh-Hans": {
+     "description": "因利根川水运而兴盛的水乡老街，江户末期至昭和初期的木造町家、藏造商家与洋楼并存。"
+    },
+    "ja": {
+     "description": "江戸末期から昭和初期の町家や蔵造りの商家、洋風建築が並ぶ、利根川の舟運で栄えた水郷の町並み。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-051",
+   "name": "柴又帝釈天・矢切の渡し",
+   "prefecture": "千葉県・東京都",
+   "address": "東京都葛飾区、千葉県松戸市",
+   "lat": 35.7584,
+   "lng": 139.8782,
+   "description": "因電影《男人真命苦》聞名的日蓮宗寺院，以及橫渡江戶川、連結柴又與松戶矢切的渡船。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shibamata Taishakuten and Yagiri Ferry",
+     "description": "A Nichiren temple known from the Tora-san films, and the old ferry across the Edogawa River between Shibamata and Yagiri."
+    },
+    "zh-Hant": {
+     "description": "因電影《男人真命苦》聞名的日蓮宗寺院，以及橫渡江戶川、連結柴又與松戶矢切的渡船。"
+    },
+    "zh-Hans": {
+     "description": "因电影《男人真命苦》闻名的日莲宗寺院，以及横渡江户川、连结柴又与松户矢切的渡船。"
+    },
+    "ja": {
+     "description": "映画『男はつらいよ』ゆかりの日蓮宗の寺と、柴又と松戸の矢切を結んで江戸川を渡る舟。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-052",
+   "name": "東京タワー",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.658611,
+   "lng": 139.745556,
+   "description": "1958年落成的紅白電波塔，東京的象徵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Tower",
+     "description": "The red-and-white broadcasting tower of 1958, a symbol of Tokyo."
+    },
+    "zh-Hant": {
+     "description": "1958年落成的紅白電波塔，東京的象徵。"
+    },
+    "zh-Hans": {
+     "description": "1958年落成的红白电波塔，东京的象征。"
+    },
+    "ja": {
+     "description": "1958年完成の紅白の電波塔。東京のシンボル。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-053",
+   "name": "京浜工業地帯",
+   "prefecture": "東京都・神奈川県",
+   "address": "神奈川県川崎市、神奈川県横浜市、東京都大田区",
+   "lat": 35.51594,
+   "lng": 139.75705,
+   "description": "以東京、川崎、橫濱為中心的填海工業地帶，曾是日本產值最高的工業區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E6%B5%9C%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%B8%AF",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Keihin Industrial Zone",
+     "description": "An industrial belt along Tokyo Bay centred on Tokyo, Kawasaki and Yokohama, once Japan's most productive."
+    },
+    "zh-Hant": {
+     "description": "以東京、川崎、橫濱為中心的填海工業地帶，曾是日本產值最高的工業區。"
+    },
+    "zh-Hans": {
+     "description": "以东京、川崎、横滨为中心的填海工业地带，曾是日本产值最高的工业区。"
+    },
+    "ja": {
+     "description": "東京、川崎、横浜の臨海部を中心に広がる工業地帯。かつて生産額は日本一だった。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-054",
+   "name": "丸の内",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.68115,
+   "lng": 139.76598,
+   "description": "位於東京車站前的商業區，三菱自明治時代開始開發，超高層大樓與1914年落成的紅磚車站相映。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%81%AE%E5%86%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Marunouchi",
+     "description": "The business district by Tokyo Station, developed by Mitsubishi from the Meiji era, with towers beside the 1914 brick station."
+    },
+    "zh-Hant": {
+     "description": "位於東京車站前的商業區，三菱自明治時代開始開發，超高層大樓與1914年落成的紅磚車站相映。"
+    },
+    "zh-Hans": {
+     "description": "位于东京车站前的商业区，三菱自明治时代开始开发，超高层大楼与1914年落成的红砖车站相映。"
+    },
+    "ja": {
+     "description": "東京駅前に広がるビジネス街。明治期に三菱が開発を始め、1914年竣工の赤れんが駅舎と超高層ビルが並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-055",
+   "name": "秋葉原",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.701893,
+   "lng": 139.774368,
+   "description": "由戰後的家電街發展為電腦與御宅文化的街區，如今是世界知名的觀光地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akihabara",
+     "description": "A postwar electronics district that became a centre of computers and otaku culture, known around the world."
+    },
+    "zh-Hant": {
+     "description": "由戰後的家電街發展為電腦與御宅文化的街區，如今是世界知名的觀光地。"
+    },
+    "zh-Hans": {
+     "description": "由战后的家电街发展为电脑与御宅文化的街区，如今是世界知名的观光地。"
+    },
+    "ja": {
+     "description": "戦後の電気街からパソコンの街、さらにオタク文化の街へと姿を変え、世界に知られる観光地となった。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-056",
+   "name": "日本橋",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.681669,
+   "lng": 139.772831,
+   "description": "江戶時代五街道的起點，今為石造拱橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%8B_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nihonbashi",
+     "description": "The bridge from which Japan's five great highways began."
+    },
+    "zh-Hant": {
+     "description": "江戶時代五街道的起點，今為石造拱橋。"
+    },
+    "zh-Hans": {
+     "description": "江户时代五街道的起点，今为石造拱桥。"
+    },
+    "ja": {
+     "description": "五街道の起点となった橋。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-057",
+   "name": "浅草寺雷門",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.710215,
+   "lng": 139.794724,
+   "description": "淺草寺的朱紅山門，左右安置風神與雷神，懸掛高3.9公尺的大燈籠，1960年重建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E9%96%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaminarimon Gate",
+     "description": "The red outer gate of Sensoji, with gods of wind and thunder and a 3.9 m lantern. Rebuilt in 1960."
+    },
+    "zh-Hant": {
+     "description": "淺草寺的朱紅山門，左右安置風神與雷神，懸掛高3.9公尺的大燈籠，1960年重建。"
+    },
+    "zh-Hans": {
+     "description": "浅草寺的朱红山门，左右安置风神与雷神，悬挂高3.9公尺的大灯笼，1960年重建。"
+    },
+    "ja": {
+     "description": "浅草寺の朱塗りの山門。風神と雷神を配し、高さ3.9mの大提灯が下がる。現在の門は1960年の再建。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-058",
+   "name": "横浜みなとみらい21",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.45721,
+   "lng": 139.63282,
+   "description": "橫濱港畔的再開發區，摩天樓、紅磚倉庫與保存下來的石造船塢構成海港風景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%8421",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Minato Mirai 21",
+     "description": "A redeveloped harbourfront where towers stand alongside red-brick warehouses and an old stone dry dock."
+    },
+    "zh-Hant": {
+     "description": "橫濱港畔的再開發區，摩天樓、紅磚倉庫與保存下來的石造船塢構成海港風景。"
+    },
+    "zh-Hans": {
+     "description": "横滨港畔的再开发区，摩天楼、红砖仓库与保存下来的石造船坞构成海港风景。"
+    },
+    "ja": {
+     "description": "横浜港に面した再開発地区。超高層ビルと赤レンガ倉庫、石造りのドック跡が港の風景をつくる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-059",
+   "name": "鎌倉",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.318806,
+   "lng": 139.551917,
+   "description": "三面環山、一面臨海的武家古都。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamakura",
+     "description": "The warriors' capital, enclosed by hills on three sides and the sea."
+    },
+    "zh-Hant": {
+     "description": "三面環山、一面臨海的武家古都。"
+    },
+    "zh-Hans": {
+     "description": "三面环山、一面临海的武家古都。"
+    },
+    "ja": {
+     "description": "三方を山、一方を海に囲まれた武家の都。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-060",
+   "name": "箱根・芦ノ湖",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.21448,
+   "lng": 139.002,
+   "description": "箱根山的火山口湖，為神奈川縣最大湖泊，天氣好時可望見富士山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%8E%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakone and Lake Ashi",
+     "description": "A caldera lake on Mount Hakone, the largest in Kanagawa, with views of Mount Fuji."
+    },
+    "zh-Hant": {
+     "description": "箱根山的火山口湖，為神奈川縣最大湖泊，天氣好時可望見富士山。"
+    },
+    "zh-Hans": {
+     "description": "箱根山的火山口湖，为神奈川县最大湖泊，天气好时可望见富士山。"
+    },
+    "ja": {
+     "description": "箱根山のカルデラ湖で、神奈川県最大の湖。湖畔から富士山も望める。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-061",
+   "name": "山古志の棚田",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.32624,
+   "lng": 138.88995,
+   "description": "舊山古志村的梯田與養殖錦鯉的池塘布滿山坡，宛如日本原鄉風景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A4%E5%BF%97%E6%9D%91",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Yamakoshi Rice Terraces",
+     "description": "Hillsides covered with terraced paddies and koi ponds in the former village of Yamakoshi."
+    },
+    "zh-Hant": {
+     "description": "舊山古志村的梯田與養殖錦鯉的池塘布滿山坡，宛如日本原鄉風景。"
+    },
+    "zh-Hans": {
+     "description": "旧山古志村的梯田与养殖锦鲤的池塘布满山坡，宛如日本原乡风景。"
+    },
+    "ja": {
+     "description": "旧山古志村の山の斜面に、棚田と錦鯉を育てる池が連なる。「日本の原風景」とうたわれた里。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-062",
+   "name": "金沢",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.562427,
+   "lng": 136.662355,
+   "description": "加賀百萬石前田家的城下町，擁有兼六園與眾多傳統工藝，江戶時代為僅次三都的大城市。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E5%B8%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa",
+     "description": "The castle town of the wealthy Maeda domain, known for Kenrokuen Garden and its many traditional crafts."
+    },
+    "zh-Hant": {
+     "description": "加賀百萬石前田家的城下町，擁有兼六園與眾多傳統工藝，江戶時代為僅次三都的大城市。"
+    },
+    "zh-Hans": {
+     "description": "加贺百万石前田家的城下町，拥有兼六园与众多传统工艺，江户时代为仅次三都的大城市。"
+    },
+    "ja": {
+     "description": "加賀百万石の前田家の城下町。兼六園や数々の伝統工芸で知られ、江戸時代には三都に次ぐ大都市だった。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-063",
+   "name": "永平寺",
+   "prefecture": "福井県",
+   "address": "福井県永平寺町",
+   "lat": 36.05571,
+   "lng": 136.35602,
+   "description": "曹洞宗大本山，1244年由道元開創，至今仍有眾多雲水僧在此修行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%B9%B3%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eiheiji Temple",
+     "description": "A head temple of the Soto Zen school, founded by Dogen in 1244, where many monks still train."
+    },
+    "zh-Hant": {
+     "description": "曹洞宗大本山，1244年由道元開創，至今仍有眾多雲水僧在此修行。"
+    },
+    "zh-Hans": {
+     "description": "曹洞宗大本山，1244年由道元开创，至今仍有众多云水僧在此修行。"
+    },
+    "ja": {
+     "description": "道元が1244年に開いた曹洞宗の大本山。今も多くの雲水が修行を続ける。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-064",
+   "name": "東尋坊",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.237778,
+   "lng": 136.125278,
+   "description": "輝石安山岩柱狀節理構成的海崖，規模世界罕見，為國家名勝暨天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B0%8B%E5%9D%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tojinbo",
+     "description": "Sea cliffs of columnar andesite on a scale seen in few places in the world."
+    },
+    "zh-Hant": {
+     "description": "輝石安山岩柱狀節理構成的海崖，規模世界罕見，為國家名勝暨天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "辉石安山岩柱状节理构成的海崖，规模世界罕见，为国家名胜暨天然纪念物。"
+    },
+    "ja": {
+     "description": "輝石安山岩の柱状節理が続く海の崖。世界的にも貴重で、国の名勝・天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-065",
+   "name": "名古屋城",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.185556,
+   "lng": 136.898611,
+   "description": "德川家康為尾張德川家所築，以金鯱聞名，本丸御殿已華麗復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Castle",
+     "description": "Built by order of Tokugawa Ieyasu, famous for its golden shachi and lavishly rebuilt palace."
+    },
+    "zh-Hant": {
+     "description": "德川家康為尾張德川家所築，以金鯱聞名，本丸御殿已華麗復原。"
+    },
+    "zh-Hans": {
+     "description": "德川家康为尾张德川家所筑，以金𩾇闻名，本丸御殿已华丽复原。"
+    },
+    "ja": {
+     "description": "徳川家康が築かせた尾張徳川家の居城。金のシャチホコで名高く、本丸御殿が復元された。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-066",
+   "name": "大井川鉄道",
+   "prefecture": "静岡県",
+   "address": "静岡県島田市、静岡県川根本町、静岡県静岡市",
+   "lat": 35.02198,
+   "lng": 138.09005,
+   "description": "以蒸汽火車與齒軌鐵路聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E5%B7%9D%E9%90%B5%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Oigawa Railway",
+     "description": "A railway known for steam trains and a rack line."
+    },
+    "zh-Hant": {
+     "description": "以蒸汽火車與齒軌鐵路聞名。"
+    },
+    "zh-Hans": {
+     "description": "以蒸汽火车与齿轨铁路闻名。"
+    },
+    "ja": {
+     "description": "SLと、日本でただ一つのアプト式の路線で知られる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-067",
+   "name": "琵琶湖",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市、滋賀県草津市、滋賀県守山市、滋賀県近江八幡市、滋賀県彦根市、滋賀県長浜市、滋賀県高島市",
+   "lat": 35.24865,
+   "lng": 136.08256,
+   "description": "日本面積與蓄水量最大的湖，約占滋賀縣六分之一，湖中沖島是日本唯一有人居住的淡水湖島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Biwa",
+     "description": "Japan's largest lake, covering about a sixth of Shiga. Okishima is the country's only inhabited island in a freshwater lake."
+    },
+    "zh-Hant": {
+     "description": "日本面積與蓄水量最大的湖，約占滋賀縣六分之一，湖中沖島是日本唯一有人居住的淡水湖島。"
+    },
+    "zh-Hans": {
+     "description": "日本面积与蓄水量最大的湖，约占滋贺县六分之一，湖中冲岛是日本唯一有人居住的淡水湖岛。"
+    },
+    "ja": {
+     "description": "面積・貯水量ともに日本最大の湖。滋賀県の約6分の1を占め、国内の淡水湖で唯一の有人島、沖島がある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-068",
+   "name": "延暦寺",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.07045,
+   "lng": 135.840925,
+   "description": "天台宗總本山，由最澄開創於比叡山，為世界遺產「古都京都的文化財」之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E6%9A%A6%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Enryakuji Temple",
+     "description": "Head temple of Tendai Buddhism, founded by Saicho on Mount Hiei and part of the Ancient Kyoto World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "天台宗總本山，由最澄開創於比叡山，為世界遺產「古都京都的文化財」之一。"
+    },
+    "zh-Hans": {
+     "description": "天台宗总本山，由最澄开创于比叡山，为世界遗产「古都京都的文化财」之一。"
+    },
+    "ja": {
+     "description": "最澄が比叡山に開いた天台宗の総本山。世界遺産「古都京都の文化財」の一つ。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-069",
+   "name": "祇園",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.002524,
+   "lng": 135.774786,
+   "description": "京都代表性的花街，格子門窗的茶屋連綿，白川沿岸的新橋通一帶為國家選定的保存街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%87%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gion",
+     "description": "Kyoto's famous geiko and maiko quarter of lattice-fronted teahouses, with a protected old district along the Shirakawa stream."
+    },
+    "zh-Hant": {
+     "description": "京都代表性的花街，格子門窗的茶屋連綿，白川沿岸的新橋通一帶為國家選定的保存街區。"
+    },
+    "zh-Hans": {
+     "description": "京都代表性的花街，格子门窗的茶屋连绵，白川沿岸的新桥通一带为国家选定的保存街区。"
+    },
+    "ja": {
+     "description": "京都を代表する花街。格子戸の続く家並みが残り、白川沿いの新橋通の一帯は国の重伝建地区。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-070",
+   "name": "天橋立",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.569361,
+   "lng": 135.191528,
+   "description": "日本三景之一，隔開宮津灣與阿蘇海的砂洲，長3.6公里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%A9%8B%E7%AB%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amanohashidate",
+     "description": "One of Japan's three great views, a 3.6 km pine-covered sandbar."
+    },
+    "zh-Hant": {
+     "description": "日本三景之一，隔開宮津灣與阿蘇海的砂洲，長3.6公里。"
+    },
+    "zh-Hans": {
+     "description": "日本三景之一，隔开宫津湾与阿苏海的砂洲，长3.6公里。"
+    },
+    "ja": {
+     "description": "日本三景の一つ。宮津湾と阿蘇海を隔てる全長3.6kmの砂州。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-071",
+   "name": "京都の寺社",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 34.99483,
+   "lng": 135.785,
+   "description": "千年古都京都的寺院與神社，清水寺等多處列入世界遺產「古都京都的文化財」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Temples and Shrines of Kyoto",
+     "description": "The temples and shrines of the old capital, many of them, such as Kiyomizu-dera, on the World Heritage list."
+    },
+    "zh-Hant": {
+     "description": "千年古都京都的寺院與神社，清水寺等多處列入世界遺產「古都京都的文化財」。"
+    },
+    "zh-Hans": {
+     "description": "千年古都京都的寺院与神社，清水寺等多处列入世界遗产「古都京都的文化财」。"
+    },
+    "ja": {
+     "description": "千年の都・京都の寺院と神社。清水寺をはじめ、世界遺産「古都京都の文化財」に登録された社寺も多い。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-072",
+   "name": "伊根の舟屋",
+   "prefecture": "京都府",
+   "address": "京都府伊根町",
+   "lat": 35.67572,
+   "lng": 135.28744,
+   "description": "伊根灣畔約230棟舟屋緊貼海面連綿而立，一樓停船、二樓居住，是當地獨特的漁村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ine Funaya Boathouses",
+     "description": "Some 230 boathouses stand right at the water's edge around Ine Bay, with boats kept below and living space above."
+    },
+    "zh-Hant": {
+     "description": "伊根灣畔約230棟舟屋緊貼海面連綿而立，一樓停船、二樓居住，是當地獨特的漁村景觀。"
+    },
+    "zh-Hans": {
+     "description": "伊根湾畔约230栋舟屋紧贴海面连绵而立，一楼停船、二楼居住，是当地独特的渔村景观。"
+    },
+    "ja": {
+     "description": "伊根湾に沿って約230棟の舟屋が海面すれすれに並ぶ。1階に船を納め、上階に住む独特の造り。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-073",
+   "name": "奈良の寺社",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.68849,
+   "lng": 135.84043,
+   "description": "奈良市內的古老寺社，如供奉大佛的東大寺、藤原氏的興福寺與春日大社，多已列入世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Temples and Shrines of Nara",
+     "description": "The old temples and shrines of Nara, among them Todaiji with its Great Buddha, Kofukuji and Kasuga Taisha."
+    },
+    "zh-Hant": {
+     "description": "奈良市內的古老寺社，如供奉大佛的東大寺、藤原氏的興福寺與春日大社，多已列入世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "奈良市内的古老寺社，如供奉大佛的东大寺、藤原氏的兴福寺与春日大社，多已列入世界遗产。"
+    },
+    "ja": {
+     "description": "大仏のある東大寺、藤原氏ゆかりの興福寺や春日大社など、奈良市に集まる古社寺。多くが世界遺産に含まれる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-074",
+   "name": "法隆寺",
+   "prefecture": "奈良県",
+   "address": "奈良県斑鳩町",
+   "lat": 34.614739,
+   "lng": 135.734172,
+   "description": "聖德宗總本山，相傳建於607年，西院伽藍為現存世界最古老的木造建築群，1993年列為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E9%9A%86%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Horyuji Temple",
+     "description": "A temple said to date from 607 whose western precinct holds the world's oldest surviving wooden buildings. World Heritage since 1993."
+    },
+    "zh-Hant": {
+     "description": "聖德宗總本山，相傳建於607年，西院伽藍為現存世界最古老的木造建築群，1993年列為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "圣德宗总本山，相传建于607年，西院伽蓝为现存世界最古老的木造建筑群，1993年列为世界遗产。"
+    },
+    "ja": {
+     "description": "聖徳宗の総本山で、607年の創建とされる。西院伽藍は現存する世界最古の木造建築群。1993年に世界遺産に登録された。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-075",
+   "name": "吉野山",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野町",
+   "lat": 34.356433,
+   "lng": 135.870617,
+   "description": "自吉野川南岸綿延約8公里的山脊，金峯山寺等寺社散布其間，自古為櫻花聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yoshino",
+     "description": "An 8 km ridge dotted with temples and shrines such as Kinpusen-ji, famous for cherry blossom since ancient times."
+    },
+    "zh-Hant": {
+     "description": "自吉野川南岸綿延約8公里的山脊，金峯山寺等寺社散布其間，自古為櫻花聖地。"
+    },
+    "zh-Hans": {
+     "description": "自吉野川南岸绵延约8公里的山脊，金峰山寺等寺社散布其间，自古为樱花圣地。"
+    },
+    "ja": {
+     "description": "吉野川の南から約8km続く尾根。金峯山寺などの社寺が点在し、古くから桜の名所。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-076",
+   "name": "大阪城",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.687222,
+   "lng": 135.525833,
+   "description": "豐臣秀吉所築，現存石牆與壕溝為德川時代重建，天守於1931年復興。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Castle",
+     "description": "Founded by Toyotomi Hideyoshi. Today's walls date from the Tokugawa rebuild and the keep from 1931."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉所築，現存石牆與壕溝為德川時代重建，天守於1931年復興。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉所筑，现存石墙与壕沟为德川时代重建，天守于1931年复兴。"
+    },
+    "ja": {
+     "description": "豊臣秀吉が築いた城。現在の石垣や堀は徳川期の再築で、天守は1931年に復興された。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-077",
+   "name": "中之島",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.69326,
+   "lng": 135.50371,
+   "description": "夾在堂島川與土佐堀川之間、長約3公里的沙洲，中央公會堂、府立圖書館與日本銀行分行等近代建築林立。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E5%B3%B6_%28%E5%A4%A7%E9%98%AA%E5%BA%9C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakanoshima",
+     "description": "A 3 km island between two rivers in central Osaka, lined with landmark buildings such as the Central Public Hall and the library."
+    },
+    "zh-Hant": {
+     "description": "夾在堂島川與土佐堀川之間、長約3公里的沙洲，中央公會堂、府立圖書館與日本銀行分行等近代建築林立。"
+    },
+    "zh-Hans": {
+     "description": "夹在堂岛川与土佐堀川之间、长约3公里的沙洲，中央公会堂、府立图书馆与日本银行分行等近代建筑林立。"
+    },
+    "ja": {
+     "description": "堂島川と土佐堀川に挟まれた長さ3kmの中洲。中央公会堂や府立図書館、日本銀行大阪支店などの近代建築が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-078",
+   "name": "通天閣",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.65254,
+   "lng": 135.50631,
+   "description": "聳立於新世界的展望塔，高108公尺，初代建於1912年，現在的第二代由內藤多仲設計，1956年落成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E5%A4%A9%E9%96%A3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsutenkaku",
+     "description": "The 108 m observation tower of Osaka's Shinsekai district. The first dated from 1912; Naito Tachu designed the present one of 1956."
+    },
+    "zh-Hant": {
+     "description": "聳立於新世界的展望塔，高108公尺，初代建於1912年，現在的第二代由內藤多仲設計，1956年落成。"
+    },
+    "zh-Hans": {
+     "description": "耸立于新世界的展望塔，高108公尺，初代建于1912年，现在的第二代由内藤多仲设计，1956年落成。"
+    },
+    "ja": {
+     "description": "新世界にそびえる高さ108mの展望塔。初代は1912年に誕生し、現在の2代目は内藤多仲の設計で1956年に建てられた。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-079",
+   "name": "四国霊場八十八か所",
+   "prefecture": "香川県・徳島県・高知県・愛媛県",
+   "address": "徳島県鳴門市、高知県室戸市、愛媛県愛南町、香川県さぬき市",
+   "lat": 34.15944,
+   "lng": 134.5028,
+   "description": "串連四國88座弘法大師空海相關寺院的巡禮路，徒步全程約1100至1400公里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD%E5%85%AB%E5%8D%81%E5%85%AB%E7%AE%87%E6%89%80",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shikoku's 88 Temples",
+     "description": "The pilgrim route around Shikoku's 88 temples linked to the monk Kukai, some 1,100 to 1,400 km on foot."
+    },
+    "zh-Hant": {
+     "description": "串連四國88座弘法大師空海相關寺院的巡禮路，徒步全程約1100至1400公里。"
+    },
+    "zh-Hans": {
+     "description": "串连四国88座弘法大师空海相关寺院的巡礼路，徒步全程约1100至1400公里。"
+    },
+    "ja": {
+     "description": "空海ゆかりの88の寺をめぐる巡礼の道。歩いて回ると全長1100〜1400kmほどになる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-080",
+   "name": "金刀比羅宮",
+   "prefecture": "香川県",
+   "address": "香川県琴平町",
+   "lat": 34.183988,
+   "lng": 133.80939,
+   "description": "暱稱「金毘羅神」、受航海者信仰的神社，位於象頭山山腰，至奧社的石階共1368級。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%88%80%E6%AF%94%E7%BE%85%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kotohiragu Shrine",
+     "description": "A mountainside shrine to the guardian of seafarers, fondly called Konpira-san, with 1,368 stone steps up to its inner shrine."
+    },
+    "zh-Hant": {
+     "description": "暱稱「金毘羅神」、受航海者信仰的神社，位於象頭山山腰，至奧社的石階共1368級。"
+    },
+    "zh-Hans": {
+     "description": "暱称「金毘罗神」、受航海者信仰的神社，位于象头山山腰，至奥社的石阶共1368级。"
+    },
+    "ja": {
+     "description": "「こんぴらさん」と呼ばれる海の守り神。象頭山の中腹に立ち、奥社まで1368段の石段が続く。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-081",
+   "name": "直島",
+   "prefecture": "香川県",
+   "address": "香川県直島町",
+   "lat": 34.46,
+   "lng": 133.98278,
+   "description": "瀨戶內海的藝術之島，有地中美術館、草間彌生「紅南瓜」與老屋改造的「家計畫」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Naoshima",
+     "description": "An art island in the Inland Sea, with the Chichu Art Museum, Kusama Yayoi's Red Pumpkin and the Art House Project."
+    },
+    "zh-Hant": {
+     "description": "瀨戶內海的藝術之島，有地中美術館、草間彌生「紅南瓜」與老屋改造的「家計畫」。"
+    },
+    "zh-Hans": {
+     "description": "濑户内海的艺术之岛，有地中美术馆、草间弥生「红南瓜」与老屋改造的「家计划」。"
+    },
+    "ja": {
+     "description": "瀬戸内海のアートの島。地中美術館や草間彌生の「赤かぼちゃ」、古い集落の家プロジェクトがある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-082",
+   "name": "鳴門の渦潮",
+   "prefecture": "徳島県",
+   "address": "徳島県鳴門市",
+   "lat": 34.238333,
+   "lng": 134.651389,
+   "description": "鳴門海峽高速潮流產生的漩渦，據說大潮時直徑可達30公尺，規模居世界前列。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E3%81%AE%E6%B8%A6%E6%BD%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naruto Whirlpools",
+     "description": "Whirlpools made by the fast tides of the Naruto Strait, among the world's largest and said to reach 30 m across."
+    },
+    "zh-Hant": {
+     "description": "鳴門海峽高速潮流產生的漩渦，據說大潮時直徑可達30公尺，規模居世界前列。"
+    },
+    "zh-Hans": {
+     "description": "鸣门海峡高速潮流产生的漩涡，据说大潮时直径可达30公尺，规模居世界前列。"
+    },
+    "ja": {
+     "description": "鳴門海峡の速い潮がつくる渦潮。大潮の時には直径30mに達するともいわれ、世界最大級とされる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-083",
+   "name": "四万十川",
+   "prefecture": "高知県",
+   "address": "高知県四万十市、高知県四万十町",
+   "lat": 33.01518,
+   "lng": 132.88395,
+   "description": "「日本最後的清流」，以沉下橋風景聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimanto River",
+     "description": "Called Japan's last clear river, with no major dam on its main stream."
+    },
+    "zh-Hant": {
+     "description": "「日本最後的清流」，以沉下橋風景聞名。"
+    },
+    "zh-Hans": {
+     "description": "「日本最后的清流」，以沉下桥风景闻名。"
+    },
+    "ja": {
+     "description": "「日本最後の清流」と呼ばれる川。本流に大規模なダムがない。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-084",
+   "name": "道後温泉",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.851944,
+   "lng": 132.786389,
+   "description": "日本三古湯之一，《萬葉集》已有記載，也是夏目漱石《少爺》的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dogo Onsen",
+     "description": "One of Japan's three oldest spas, mentioned in the Man'yoshu and in Natsume Soseki's novel Botchan."
+    },
+    "zh-Hant": {
+     "description": "日本三古湯之一，《萬葉集》已有記載，也是夏目漱石《少爺》的舞台。"
+    },
+    "zh-Hans": {
+     "description": "日本三古汤之一，《万叶集》已有记载，也是夏目漱石《少爷》的舞台。"
+    },
+    "ja": {
+     "description": "日本三古湯の一つ。「万葉集」にも見え、夏目漱石の「坊っちゃん」の舞台でもある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-085",
+   "name": "鳥取砂丘",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.5425,
+   "lng": 134.230278,
+   "description": "日本代表性的海岸沙丘，風紋優美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tottori Sand Dunes",
+     "description": "Japan's most famous coastal sand dunes, on the Sea of Japan."
+    },
+    "zh-Hant": {
+     "description": "日本代表性的海岸沙丘，風紋優美。"
+    },
+    "zh-Hans": {
+     "description": "日本代表性的海岸沙丘，风纹优美。"
+    },
+    "ja": {
+     "description": "日本海に面した日本を代表する海岸砂丘。砂丘特有の動植物も見られる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-086",
+   "name": "宍道湖",
+   "prefecture": "島根県",
+   "address": "島根県松江市、島根県出雲市",
+   "lat": 35.44364,
+   "lng": 132.96033,
+   "description": "橫跨松江市與出雲市的汽水湖，盛產大和蜆，湖中美味合稱「宍道湖七珍」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%8D%E9%81%93%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Shinji",
+     "description": "A brackish lake between Matsue and Izumo, a major source of shijimi clams and home of the local \"seven delicacies\"."
+    },
+    "zh-Hant": {
+     "description": "橫跨松江市與出雲市的汽水湖，盛產大和蜆，湖中美味合稱「宍道湖七珍」。"
+    },
+    "zh-Hans": {
+     "description": "横跨松江市与出云市的汽水湖，盛产大和蚬，湖中美味合称「宍道湖七珍」。"
+    },
+    "ja": {
+     "description": "松江市と出雲市にまたがる汽水湖。ヤマトシジミの一大産地で、湖の幸は「宍道湖七珍」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-087",
+   "name": "出雲大社",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.401944,
+   "lng": 132.685444,
+   "description": "供奉大國主神、眾神十月齊聚的古社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumo Taisha",
+     "description": "The ancient shrine where all the gods are said to gather each autumn."
+    },
+    "zh-Hant": {
+     "description": "供奉大國主神、眾神十月齊聚的古社。"
+    },
+    "zh-Hans": {
+     "description": "供奉大国主神、众神十月齐聚的古社。"
+    },
+    "ja": {
+     "description": "大国主神をまつり、旧暦10月に神々が集うと伝わる社。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-088",
+   "name": "吉野ヶ里遺跡",
+   "prefecture": "佐賀県",
+   "address": "佐賀県吉野ヶ里町、佐賀県神埼市",
+   "lat": 33.323611,
+   "lng": 130.390694,
+   "description": "彌生時代的大型環濠聚落，復原了望樓與祭殿，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E3%83%B6%E9%87%8C%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoshinogari site",
+     "description": "A huge moated Yayoi settlement with rebuilt watchtowers, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "彌生時代的大型環濠聚落，復原了望樓與祭殿，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "弥生时代的大型环濠聚落，复原了望楼与祭殿，为特别史迹。"
+    },
+    "ja": {
+     "description": "弥生時代の大規模な環濠集落の跡。物見櫓などが復元された国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-089",
+   "name": "倉敷",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.596525,
+   "lng": 133.772586,
+   "description": "江戶時代為幕府直轄地而繁榮，倉敷川畔白牆倉庫與柳樹相映，並有大原美術館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurashiki",
+     "description": "Once a town under direct shogunate rule, with white-walled storehouses and willows along its canal and the Ohara Museum of Art."
+    },
+    "zh-Hant": {
+     "description": "江戶時代為幕府直轄地而繁榮，倉敷川畔白牆倉庫與柳樹相映，並有大原美術館。"
+    },
+    "zh-Hans": {
+     "description": "江户时代为幕府直辖地而繁荣，仓敷川畔白墙仓库与柳树相映，并有大原美术馆。"
+    },
+    "ja": {
+     "description": "江戸時代に天領として栄えた町。倉敷川沿いに白壁の蔵と柳並木が続き、大原美術館がある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-090",
+   "name": "太宰府天満宮",
+   "prefecture": "福岡県",
+   "address": "福岡県太宰府市",
+   "lat": 33.521528,
+   "lng": 130.534861,
+   "description": "祀奉學問之神菅原道真的神社，全國信眾前來祈求學業。境內有傳說中從京都飛來的飛梅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dazaifu Tenmangu",
+     "description": "A shrine to Sugawara no Michizane, god of learning, with the plum tree said to have flown from Kyoto to follow him."
+    },
+    "zh-Hant": {
+     "description": "祀奉學問之神菅原道真的神社，全國信眾前來祈求學業。境內有傳說中從京都飛來的飛梅。"
+    },
+    "zh-Hans": {
+     "description": "祀奉学问之神菅原道真的神社，全国信众前来祈求学业。境内有传说中从京都飞来的飞梅。"
+    },
+    "ja": {
+     "description": "学問の神・菅原道真をまつる神社。道真を慕って都から飛んできたと伝わる「飛梅」がある。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-091",
+   "name": "平和公園",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.77592,
+   "lng": 129.86343,
+   "description": "祈求和平的公園，長崎和平祈念像矗立於此，每年8月9日舉行原爆犧牲者追悼儀式。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagasaki Peace Park",
+     "description": "A park with the great Peace Statue, where victims of the atomic bomb are remembered every 9 August."
+    },
+    "zh-Hant": {
+     "description": "祈求和平的公園，長崎和平祈念像矗立於此，每年8月9日舉行原爆犧牲者追悼儀式。"
+    },
+    "zh-Hans": {
+     "description": "祈求和平的公园，长崎和平祈念像矗立于此，每年8月9日举行原爆牺牲者追悼仪式。"
+    },
+    "ja": {
+     "description": "平和祈念像が立つ、平和を願う公園。毎年8月9日に原爆犠牲者を悼む式典が開かれる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-092",
+   "name": "雲仙岳",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市、長崎県島原市、長崎県南島原市",
+   "lat": 32.761342,
+   "lng": 130.298694,
+   "description": "島原半島中央的火山群，主峰平成新山標高1483公尺，形成於1990年代的噴發。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E4%BB%99%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Unzen",
+     "description": "A volcanic group on the Shimabara Peninsula, topped by 1,483 m Heisei Shinzan, born of the 1990s eruption."
+    },
+    "zh-Hant": {
+     "description": "島原半島中央的火山群，主峰平成新山標高1483公尺，形成於1990年代的噴發。"
+    },
+    "zh-Hans": {
+     "description": "岛原半岛中央的火山群，主峰平成新山标高1483公尺，形成于1990年代的喷发。"
+    },
+    "ja": {
+     "description": "島原半島中央部の火山群。最高峰は標高1483mの平成新山。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-093",
+   "name": "高千穂峡",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.70261,
+   "lng": 131.30083,
+   "description": "五瀨川侵蝕阿蘇熔岩而成的峽谷，柱狀節理的峭壁相對，瀑布自崖上飛瀉而下，為國家名勝暨天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takachiho Gorge",
+     "description": "A gorge cut by the Gokase River through lava from Aso, with columned cliffs and Manai Falls dropping into the water."
+    },
+    "zh-Hant": {
+     "description": "五瀨川侵蝕阿蘇熔岩而成的峽谷，柱狀節理的峭壁相對，瀑布自崖上飛瀉而下，為國家名勝暨天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "五濑川侵蚀阿苏熔岩而成的峡谷，柱状节理的峭壁相对，瀑布自崖上飞泻而下，为国家名胜暨天然纪念物。"
+    },
+    "ja": {
+     "description": "五ヶ瀬川が阿蘇の溶岩を刻んだ峡谷。柱状節理の崖がそそり立ち、真名井の滝が流れ落ちる。国の名勝・天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-094",
+   "name": "別府八湯",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.27745,
+   "lng": 131.50598,
+   "description": "別府市內由來各異的八處溫泉地總稱，泉源數與湧出量皆居日本第一，到處可見裊裊蒸氣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Beppu Hatto (Eight Hot Springs of Beppu)",
+     "description": "The eight spa districts of Beppu, each with its own history, together with more springs and more water than anywhere in Japan."
+    },
+    "zh-Hant": {
+     "description": "別府市內由來各異的八處溫泉地總稱，泉源數與湧出量皆居日本第一，到處可見裊裊蒸氣。"
+    },
+    "zh-Hans": {
+     "description": "别府市内由来各异的八处温泉地总称，泉源数与涌出量皆居日本第一，到处可见袅袅蒸气。"
+    },
+    "ja": {
+     "description": "別府市内にある、由来の異なる八つの温泉地の総称。源泉数も湧出量も日本一で、町のあちこちに湯けむりが上がる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-095",
+   "name": "由布院",
+   "prefecture": "大分県",
+   "address": "大分県由布市",
+   "lat": 33.26603,
+   "lng": 131.36861,
+   "description": "由布岳山麓的溫泉地，源泉數與湧出量皆居全國第二。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E9%99%A2%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yufuin Onsen",
+     "description": "A spa town below Mt. Yufu, second in Japan in both number of springs and volume of water."
+    },
+    "zh-Hant": {
+     "description": "由布岳山麓的溫泉地，源泉數與湧出量皆居全國第二。"
+    },
+    "zh-Hans": {
+     "description": "由布岳山麓的温泉地，源泉数与涌出量皆居全国第二。"
+    },
+    "ja": {
+     "description": "由布岳のふもとに広がる温泉地。源泉数、湧出量ともに全国2位を誇る。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-096",
+   "name": "縄文杉",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.360801,
+   "lng": 130.531903,
+   "description": "已知最大的屋久杉，樹幹周長16.4公尺，1966年起廣為人知。扭曲的樹幹令人聯想到繩文陶器。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E6%9D%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jomon Sugi Cedar",
+     "description": "The largest known cedar on Yakushima, 16.4 m around the trunk, brought to public notice in 1966."
+    },
+    "zh-Hant": {
+     "description": "已知最大的屋久杉，樹幹周長16.4公尺，1966年起廣為人知。扭曲的樹幹令人聯想到繩文陶器。"
+    },
+    "zh-Hans": {
+     "description": "已知最大的屋久杉，树干周长16.4公尺，1966年起广为人知。扭曲的树干令人联想到绳文陶器。"
+    },
+    "ja": {
+     "description": "確認されているなかで最大の屋久杉で、幹回りは16.4m。1966年に見いだされて広く知られた。うねる幹は縄文土器にもたとえられる。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-097",
+   "name": "桜島",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.5806,
+   "lng": 130.6581,
+   "description": "鹿兒島的象徵，標高1117公尺，至今仍頻繁噴發的活火山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakurajima",
+     "description": "The symbol of Kagoshima, a 1,117 m volcano that still erupts often."
+    },
+    "zh-Hant": {
+     "description": "鹿兒島的象徵，標高1117公尺，至今仍頻繁噴發的活火山。"
+    },
+    "zh-Hans": {
+     "description": "鹿儿岛的象征，标高1117公尺，至今仍频繁喷发的活火山。"
+    },
+    "ja": {
+     "description": "鹿児島の象徴となっている標高1117mの活火山。現在も噴火を続ける。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-098",
+   "name": "曽木の滝",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県伊佐市",
+   "lat": 32.011492,
+   "lng": 130.577223,
+   "description": "川內川上游的瀑布，寬達210公尺、落差12公尺，有「東洋尼加拉」之稱，春櫻秋楓環繞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%9C%A8%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sogi Falls",
+     "description": "A waterfall 210 m wide and 12 m high on the Sendai River, nicknamed the Niagara of the East, with cherry blossom and autumn maples."
+    },
+    "zh-Hant": {
+     "description": "川內川上游的瀑布，寬達210公尺、落差12公尺，有「東洋尼加拉」之稱，春櫻秋楓環繞。"
+    },
+    "zh-Hans": {
+     "description": "川内川上游的瀑布，宽达210公尺、落差12公尺，有「东洋尼加拉」之称，春樱秋枫环绕。"
+    },
+    "ja": {
+     "description": "川内川の上流にかかる幅210m、高さ12mの滝。「東洋のナイアガラ」と呼ばれ、春は桜、秋はもみじが彩る。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-099",
+   "name": "サンゴ礁",
+   "prefecture": "沖縄県",
+   "address": "沖縄県石垣市、沖縄県座間味村、沖縄県恩納村",
+   "lat": 24.4528,
+   "lng": 124.14384,
+   "description": "環繞沖繩諸島的珊瑚礁，由造礁珊瑚堆積而成，淺海礁池、沙灘與海草床孕育著多樣生物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%B4%E7%A4%81",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Coral Reefs of Okinawa",
+     "description": "The coral reefs that fringe the islands of Okinawa, sheltering lagoons, beaches and seagrass beds full of life."
+    },
+    "zh-Hant": {
+     "description": "環繞沖繩諸島的珊瑚礁，由造礁珊瑚堆積而成，淺海礁池、沙灘與海草床孕育著多樣生物。"
+    },
+    "zh-Hans": {
+     "description": "环绕冲绳诸岛的珊瑚礁，由造礁珊瑚堆积而成，浅海礁池、沙滩与海草床孕育著多样生物。"
+    },
+    "ja": {
+     "description": "沖縄の島々を縁どるサンゴ礁。礁池や砂浜、アマモ場など多様な環境が生まれ、多くの生き物が暮らす。"
+    }
+   }
+  },
+  {
+   "id": "heisei-hyakkei-100",
+   "name": "竹富島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.329722,
+   "lng": 124.086667,
+   "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%AF%8C%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taketomi",
+     "description": "An island of red-tiled roofs, coral walls and white-sand lanes."
+    },
+    "zh-Hant": {
+     "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。"
+    },
+    "zh-Hans": {
+     "description": "红瓦屋顶、珊瑚石墙与白沙小路的岛。"
+    },
+    "ja": {
+     "description": "赤瓦の家とサンゴの石垣、白砂の道が残る島。"
+    }
+   }
+  }
+ ]
+}

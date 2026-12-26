@@ -1,0 +1,2730 @@
+{
+ "id": "kindai-suido",
+ "name": "近代水道百選",
+ "description": "1985年由日本厚生省策劃、日本水道新聞社主辦評選的百處水道設施，包括水庫、水源地、淨水場、配水塔，也有海底送水管等特殊設施。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E6%B0%B4%E9%81%93%E7%99%BE%E9%81%B8",
+  "https://j100s.com/kindaisuidou.html",
+  "https://committees.jsce.or.jp/heritage/node/760",
+  "https://www.pref.aichi.jp/soshiki/aichi-suido/0000022806.html",
+  "https://tabi-mag.jp/tk0935/"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "1985年由日本厚生省策劃、日本水道新聞社主辦評選的百處水道設施，包括水庫、水源地、淨水場、配水塔，也有海底送水管等特殊設施。"
+  },
+  "zh-Hans": {
+   "description": "1985年由日本厚生省策划、日本水道新闻社主办评选的百处水道设施，包括水库、水源地、净水场、配水塔，也有海底送水管等特殊设施。"
+  },
+  "en": {
+   "name": "100 Modern Waterworks of Japan",
+   "description": "One hundred waterworks chosen in 1985 in a selection planned by the Ministry of Health and Welfare and run by the newspaper Nihon Suido Shimbun. They include dams, springs, purification plants, water towers and even undersea pipes."
+  },
+  "ja": {
+   "description": "1985年に厚生省が企画し、日本水道新聞社の主催で選ばれた水道施設100か所。ダム、水源地、浄水場、配水塔のほか、海底送水管なども含む。",
+   "name": "近代水道百選"
+  }
+ },
+ "places": [
+  {
+   "id": "kindai-suido-001",
+   "name": "覆蓋付緩速ろ過池",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.80662,
+   "lng": 142.35008,
+   "description": "1913年建成時為日本最北的淨水設施，慢濾池上覆有紅磚拱頂，1968年改作配水池使用，為選獎土木遺產。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shunkodai Covered Slow Sand Filter",
+     "description": "A slow sand filter under brick arches, Japan's northernmost water plant when built in 1913 and turned into a reservoir in 1968."
+    },
+    "zh-Hant": {
+     "description": "1913年建成時為日本最北的淨水設施，慢濾池上覆有紅磚拱頂，1968年改作配水池使用，為選獎土木遺產。"
+    },
+    "zh-Hans": {
+     "description": "1913年建成时为日本最北的净水设施，慢滤池上覆有红砖拱顶，1968年改作配水池使用，为选奖土木遗产。"
+    },
+    "ja": {
+     "description": "1913年の建設当時、日本最北の浄水施設だった煉瓦アーチの覆い付きろ過池。1968年に配水池へ改修された。選奨土木遺産。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-002",
+   "name": "一の沢水源",
+   "prefecture": "北海道",
+   "address": "北海道岩見沢市",
+   "lat": 43.12729,
+   "lng": 141.83104,
+   "description": "位於岩見澤市茂世丑的自來水水源設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinosawa Water Source",
+     "description": "A waterworks source facility in the Moseushi area of Iwamizawa, Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於岩見澤市茂世丑的自來水水源設施。"
+    },
+    "zh-Hans": {
+     "description": "位于岩见泽市茂世丑的自来水水源设施。"
+    },
+    "ja": {
+     "description": "岩見沢市茂世丑にある水道の水源施設。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-003",
+   "name": "藻岩第一浄水場",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.033067,
+   "lng": 141.32864,
+   "description": "1937年建成的淨水場，舊建築現為札幌市水道紀念館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%B0%B4%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Moiwa Purification Plant No. 1",
+     "description": "A water treatment plant from 1937, whose old building is now the Sapporo Waterworks Museum."
+    },
+    "zh-Hant": {
+     "description": "1937年建成的淨水場，舊建築現為札幌市水道紀念館。"
+    },
+    "zh-Hans": {
+     "description": "1937年建成的净水场，旧建筑现为札幌市水道纪念馆。"
+    },
+    "ja": {
+     "description": "1937年に建てられた浄水場。旧建物は現在、札幌市水道記念館として公開されている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-004",
+   "name": "白川浄水場",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 42.96734,
+   "lng": 141.27967,
+   "description": "位於札幌市南區白川的自來水淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiraikawa Purification Plant",
+     "description": "A drinking water treatment plant in the Shiraikawa area of Minami Ward, Sapporo."
+    },
+    "zh-Hant": {
+     "description": "位於札幌市南區白川的自來水淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于札幌市南区白川的自来水净水场。"
+    },
+    "ja": {
+     "description": "札幌市南区白川にある水道の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-005",
+   "name": "奥沢水源",
+   "prefecture": "北海道",
+   "address": "北海道小樽市",
+   "lat": 43.15668,
+   "lng": 140.97992,
+   "description": "1914年完工的水道專用水壩，2011年停用；階梯式溢洪道有「水簾」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E6%B2%A2%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okusawa Dam and Waterworks",
+     "description": "A water supply dam completed in 1914 and retired in 2011, known for its graceful stepped spillway."
+    },
+    "zh-Hant": {
+     "description": "1914年完工的水道專用水壩，2011年停用；階梯式溢洪道有「水簾」之稱。"
+    },
+    "zh-Hans": {
+     "description": "1914年完工的水道专用水坝，2011年停用；阶梯式溢洪道有「水帘」之称。"
+    },
+    "ja": {
+     "description": "1914年完成の水道用ダムで、2011年に廃止された。階段式の溢流路は「水すだれ」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-006",
+   "name": "元町中区配水池",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.761555,
+   "lng": 140.712945,
+   "description": "函館山麓的配水設施，由日本人設計的日本最古老配水池，也是賞櫻名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%83%E7%94%BA%E9%85%8D%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Motomachi Water Distribution Reservoir",
+     "description": "Japan's oldest distribution reservoir of Japanese design, at the foot of Mount Hakodate and also a cherry blossom spot."
+    },
+    "zh-Hant": {
+     "description": "函館山麓的配水設施，由日本人設計的日本最古老配水池，也是賞櫻名所。"
+    },
+    "zh-Hans": {
+     "description": "函馆山麓的配水设施，由日本人设计的日本最古老配水池，也是赏樱名所。"
+    },
+    "ja": {
+     "description": "函館山のふもとにある、日本人が設計した日本最古の配水池。桜の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-007",
+   "name": "笹流ダム",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.835,
+   "lng": 140.773333,
+   "description": "函館的水道專用水庫，笹流水壩為日本最早的扶壁式水壩。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E6%B5%81%E3%83%80%E3%83%A0",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasanagare Dam",
+     "description": "A water supply reservoir in Hakodate, held by Japan's first buttress dam."
+    },
+    "zh-Hant": {
+     "description": "函館的水道專用水庫，笹流水壩為日本最早的扶壁式水壩。"
+    },
+    "zh-Hans": {
+     "description": "函馆的水道专用水库，笹流水坝为日本最早的扶壁式水坝。"
+    },
+    "ja": {
+     "description": "函館市の水道専用貯水池。笹流ダムは日本初のバットレスダム。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-008",
+   "name": "ゴム引布製起伏堰",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.59966,
+   "lng": 140.44152,
+   "description": "弘前市自來水設施使用的橡膠布製起伏堰，也就是可升降的橡膠壩。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Inflatable Rubber Weir",
+     "description": "A rubber dam used by the waterworks of Hirosaki: a weir of rubber-coated fabric that can be raised and lowered."
+    },
+    "zh-Hant": {
+     "description": "弘前市自來水設施使用的橡膠布製起伏堰，也就是可升降的橡膠壩。"
+    },
+    "zh-Hans": {
+     "description": "弘前市自来水设施使用的橡胶布制起伏堰，也就是可升降的橡胶坝。"
+    },
+    "ja": {
+     "description": "弘前市の水道で使われる、ゴム引布でできた起伏式の堰。ラバーダムとも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-009",
+   "name": "耐震配水管路",
+   "prefecture": "青森県",
+   "address": "青森県八戸市",
+   "lat": 40.47995,
+   "lng": 141.46481,
+   "description": "1968年十勝近海地震受災後，八戶領先全國採用的耐震水管，埋設於地下，無法參觀。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hachinohe Earthquake-resistant Water Mains",
+     "description": "Quake-resistant water pipes, adopted here early after the 1968 Tokachi-oki earthquake. They are buried and cannot be seen."
+    },
+    "zh-Hant": {
+     "description": "1968年十勝近海地震受災後，八戶領先全國採用的耐震水管，埋設於地下，無法參觀。"
+    },
+    "zh-Hans": {
+     "description": "1968年十胜近海地震受灾后，八户领先全国采用的耐震水管，埋设于地下，无法参观。"
+    },
+    "ja": {
+     "description": "1968年の十勝沖地震の被害を機に、全国に先がけて導入された耐震管。地中にあるため見学はできない。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-010",
+   "name": "大湊第一水源地",
+   "prefecture": "青森県",
+   "address": "青森県むつ市",
+   "lat": 41.257521,
+   "lng": 141.140111,
+   "description": "1909年舊海軍建造的石砌拱形堰堤，為日本最早期的同類建築，屬重要文化財，也是賞櫻地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%B5%B7%E8%BB%8D%E5%A4%A7%E6%B9%8A%E8%A6%81%E6%B8%AF%E9%83%A8%E6%B0%B4%E6%BA%90%E5%9C%B0%E5%A0%B0%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ominato Waterworks Dam",
+     "description": "A curved stone dam built by the navy in 1909, among Japan's earliest of its kind and an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "1909年舊海軍建造的石砌拱形堰堤，為日本最早期的同類建築，屬重要文化財，也是賞櫻地。"
+    },
+    "zh-Hans": {
+     "description": "1909年旧海军建造的石砌拱形堰堤，为日本最早期的同类建筑，属重要文化财，也是赏樱地。"
+    },
+    "ja": {
+     "description": "旧海軍が1909年に築いた石造のアーチ式堰堤。国内最初期のもので、重要文化財。桜でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-011",
+   "name": "米内浄水場",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.745024,
+   "lng": 141.202368,
+   "description": "盛岡市最古老的淨水場，緩速過濾設施為登錄有形文化財，場內枝垂櫻於5月連假盛開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%86%85%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yonai Water Purification Plant",
+     "description": "The oldest waterworks in Morioka, with listed slow-filter buildings and weeping cherries that bloom in early May."
+    },
+    "zh-Hant": {
+     "description": "盛岡市最古老的淨水場，緩速過濾設施為登錄有形文化財，場內枝垂櫻於5月連假盛開。"
+    },
+    "zh-Hans": {
+     "description": "盛冈市最古老的净水场，缓速过滤设施为登录有形文化财，场内枝垂樱于5月连假盛开。"
+    },
+    "ja": {
+     "description": "盛岡市で最も古い浄水場。緩速ろ過の施設は登録有形文化財で、5月の連休にはしだれ桜が満開になる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-012",
+   "name": "青下水源地",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.30045,
+   "lng": 140.69555,
+   "description": "仙台的水道水源地，1930年代於青下川建造的三座重力式水壩為登錄有形文化財，並設有散步道。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aoshita Water Source",
+     "description": "A Sendai water source with walking paths and three concrete dams of 1931 to 1934 on the Aoshita River, listed as cultural properties."
+    },
+    "zh-Hant": {
+     "description": "仙台的水道水源地，1930年代於青下川建造的三座重力式水壩為登錄有形文化財，並設有散步道。"
+    },
+    "zh-Hans": {
+     "description": "仙台的水道水源地，1930年代于青下川建造的三座重力式水坝为登录有形文化财，并设有散步道。"
+    },
+    "ja": {
+     "description": "仙台の水道の水源地。青下川に1931年から1934年に造られた三つのダムは登録有形文化財で、散策路もある。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-013",
+   "name": "茂庭浄水場",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.22135,
+   "lng": 140.79994,
+   "description": "位於仙台市太白區茂庭的淨水場，將釜房水壩的水淨化後供應市內。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Moniwa Water Purification Plant",
+     "description": "A water purification plant in the Moniwa area of Sendai that treats water from the Kamafusa Dam for the city."
+    },
+    "zh-Hant": {
+     "description": "位於仙台市太白區茂庭的淨水場，將釜房水壩的水淨化後供應市內。"
+    },
+    "zh-Hans": {
+     "description": "位于仙台市太白区茂庭的净水场，将釜房水坝的水净化后供应市内。"
+    },
+    "ja": {
+     "description": "仙台市太白区茂庭にある浄水場。釜房ダムの水を浄化して市内に送る。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-014",
+   "name": "藤倉ダム",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.789444,
+   "lng": 140.198889,
+   "description": "1911年完成的水道水源地，水壩落水優美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%80%89%E6%B0%B4%E6%BA%90%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fujikura Water Source (Fujikura Dam)",
+     "description": "An elegant waterworks of 1911, an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "1911年完成的水道水源地，水壩落水優美。"
+    },
+    "zh-Hans": {
+     "description": "1911年完成的水道水源地，水坝落水优美。"
+    },
+    "ja": {
+     "description": "1911年に完成した水道の水源地。国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-015",
+   "name": "曝気槽",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.885824,
+   "lng": 139.884497,
+   "description": "1930年建造的圓筒形除鐵設備，用以去除最上川伏流水的鐵質，功成身退後保存於淨水場內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%9D%E6%B0%97%E6%A7%BD_%28%E9%85%92%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komaki Waterworks Aeration Tank",
+     "description": "A round tank of 1930 that took iron out of water from the Mogami River, retired and now preserved at a waterworks."
+    },
+    "zh-Hant": {
+     "description": "1930年建造的圓筒形除鐵設備，用以去除最上川伏流水的鐵質，功成身退後保存於淨水場內。"
+    },
+    "zh-Hans": {
+     "description": "1930年建造的圆筒形除铁设备，用以去除最上川伏流水的铁质，功成身退后保存于净水场内。"
+    },
+    "ja": {
+     "description": "1930年に造られた、最上川の伏流水から鉄分を除く円筒形の設備。役目を終え、小牧浄水場内に保存されている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-016",
+   "name": "豊田浄水場・貯水池",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.39757,
+   "lng": 140.36619,
+   "description": "郡山市舊淨水場，2013年併入堀口淨水場後停用。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%8F%A3%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyoda Water Purification Plant and Reservoir",
+     "description": "A former waterworks of Koriyama, closed in 2013 when it was merged into the Horiguchi plant."
+    },
+    "zh-Hant": {
+     "description": "郡山市舊淨水場，2013年併入堀口淨水場後停用。"
+    },
+    "zh-Hans": {
+     "description": "郡山市旧净水场，2013年并入堀口净水场后停用。"
+    },
+    "ja": {
+     "description": "郡山市の水道を支えた浄水場。2013年に堀口浄水場へ統合されて廃止された。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-017",
+   "name": "霞ヶ浦浄水場",
+   "prefecture": "茨城県",
+   "address": "茨城県土浦市",
+   "lat": 36.05778,
+   "lng": 140.2209,
+   "description": "位於土浦市大岩田的自來水淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasumigaura Water Purification Plant",
+     "description": "A drinking water treatment plant at Oiwata in Tsuchiura."
+    },
+    "zh-Hant": {
+     "description": "位於土浦市大岩田的自來水淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于土浦市大岩田的自来水净水场。"
+    },
+    "ja": {
+     "description": "土浦市大岩田にある水道の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-018",
+   "name": "芦山浄水場と配水塔",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.378,
+   "lng": 140.475556,
+   "description": "1932年啟用的水戶市近代水道設施，低區配水塔裝飾華美，現已停用，為登錄有形文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E5%B8%82%E6%B0%B4%E9%81%93%E4%BD%8E%E5%8C%BA%E9%85%8D%E6%B0%B4%E5%A1%94",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashiyama Water Purification Plant and Water Tower",
+     "description": "Mito's first modern waterworks, in service from 1932. Its ornate low-zone water tower is retired but kept as a registered cultural property."
+    },
+    "zh-Hant": {
+     "description": "1932年啟用的水戶市近代水道設施，低區配水塔裝飾華美，現已停用，為登錄有形文化財。"
+    },
+    "zh-Hans": {
+     "description": "1932年启用的水户市近代水道设施，低区配水塔装饰华美，现已停用，为登录有形文化财。"
+    },
+    "ja": {
+     "description": "1932年に動き始めた水戸市の近代水道の施設。装飾の美しい低区配水塔は役目を終え、登録有形文化財として残る。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-019",
+   "name": "今市浄水場",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.72708,
+   "lng": 139.67855,
+   "description": "宇都宮市的自來水淨水場，但位於鄰近的日光市瀨川，即舊今市市。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Imaichi Water Purification Plant",
+     "description": "A water treatment plant that belongs to the city of Utsunomiya but stands in the former city of Imaichi, now Nikko."
+    },
+    "zh-Hant": {
+     "description": "宇都宮市的自來水淨水場，但位於鄰近的日光市瀨川，即舊今市市。"
+    },
+    "zh-Hans": {
+     "description": "宇都宫市的自来水净水场，但位于邻近的日光市濑川，即旧今市市。"
+    },
+    "ja": {
+     "description": "宇都宮市の水道の浄水場。日光市瀬川、旧今市市にある。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-020",
+   "name": "二社一寺水道",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.757638,
+   "lng": 139.59911,
+   "description": "供應日光東照宮、二荒山神社與輪王寺用水的水道設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nikko Shrines and Temple Waterworks",
+     "description": "The waterworks that serves Toshogu, Futarasan Shrine and Rinnoji Temple in Nikko."
+    },
+    "zh-Hant": {
+     "description": "供應日光東照宮、二荒山神社與輪王寺用水的水道設施。"
+    },
+    "zh-Hans": {
+     "description": "供应日光东照宫、二荒山神社与轮王寺用水的水道设施。"
+    },
+    "ja": {
+     "description": "日光の東照宮、二荒山神社、輪王寺に水を送る水道。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-021",
+   "name": "緑町配水場",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.33744,
+   "lng": 139.43691,
+   "description": "1930年完工、至今仍在運作的足利市配水設施，舊事務所與配水池等為登錄有形文化財。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Midoricho Water Distribution Station",
+     "description": "A water distribution station of 1930, still in use in Ashikaga; its old office, reservoir and other parts are registered cultural properties."
+    },
+    "zh-Hant": {
+     "description": "1930年完工、至今仍在運作的足利市配水設施，舊事務所與配水池等為登錄有形文化財。"
+    },
+    "zh-Hans": {
+     "description": "1930年完工、至今仍在运作的足利市配水设施，旧事务所与配水池等为登录有形文化财。"
+    },
+    "ja": {
+     "description": "1930年に完成し、今も使われる足利市の配水施設。旧事務所や配水池などが国の登録有形文化財。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-022",
+   "name": "剣崎浄水場計量設備",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.34718,
+   "lng": 138.94825,
+   "description": "高崎市劍崎町淨水場內計量水量的設備，該淨水場為選獎土木遺產。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kenzaki Water Purification Plant Metering Facility",
+     "description": "The water-measuring equipment of the Kenzaki plant in Takasaki, a site honoured as civil engineering heritage."
+    },
+    "zh-Hant": {
+     "description": "高崎市劍崎町淨水場內計量水量的設備，該淨水場為選獎土木遺產。"
+    },
+    "zh-Hans": {
+     "description": "高崎市剑崎町净水场内计量水量的设备，该净水场为选奖土木遗产。"
+    },
+    "ja": {
+     "description": "高崎市の剣崎浄水場にある計量設備。浄水場は土木学会の選奨土木遺産。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-023",
+   "name": "敷島浄水場と配水塔",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.41479,
+   "lng": 139.05451,
+   "description": "1929年開始供水的前橋市淨水場，高37.4公尺的鋼製配水塔至今仍在使用，為登錄有形文化財。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shikishima Water Purification Plant and Water Tower",
+     "description": "A Maebashi water plant in service since 1929. Its 37.4 m steel water tower is still in use and is a registered cultural property."
+    },
+    "zh-Hant": {
+     "description": "1929年開始供水的前橋市淨水場，高37.4公尺的鋼製配水塔至今仍在使用，為登錄有形文化財。"
+    },
+    "zh-Hans": {
+     "description": "1929年开始供水的前桥市净水场，高37.4公尺的钢制配水塔至今仍在使用，为登录有形文化财。"
+    },
+    "ja": {
+     "description": "1929年に給水を始めた前橋市の浄水場。高さ37.4mの鋼製の配水塔は今も現役で、国の登録有形文化財。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-024",
+   "name": "荒川水管橋",
+   "prefecture": "埼玉県",
+   "address": "埼玉県熊谷市、埼玉県鴻巣市",
+   "lat": 36.0845,
+   "lng": 139.44146,
+   "description": "1984年完工、橫跨荒川的輸水專用橋，全長逾1100公尺，為日本最長的水管橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E6%B0%B4%E7%AE%A1%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Arakawa Aqueduct Bridge",
+     "description": "Japan's longest water-pipe bridge, over 1,100 m, completed in 1984 to carry drinking water across the Arakawa River."
+    },
+    "zh-Hant": {
+     "description": "1984年完工、橫跨荒川的輸水專用橋，全長逾1100公尺，為日本最長的水管橋。"
+    },
+    "zh-Hans": {
+     "description": "1984年完工、横跨荒川的输水专用桥，全长逾1100公尺，为日本最长的水管桥。"
+    },
+    "ja": {
+     "description": "1984年に完成した、荒川をまたぐ水道専用の橋。全長1100mあまりで日本最長の水管橋。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-025",
+   "name": "朝霞浄水場",
+   "prefecture": "埼玉県",
+   "address": "埼玉県朝霞市",
+   "lat": 35.822077,
+   "lng": 139.590956,
+   "description": "1966年完工、供應東京用水的淨水場，處理能力居日本第二，引用利根川與荒川的水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E9%9C%9E%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asaka Water Purification Plant",
+     "description": "A 1966 treatment plant for Tokyo's water in Saitama, the second largest in Japan, fed by the Tone and Arakawa rivers."
+    },
+    "zh-Hant": {
+     "description": "1966年完工、供應東京用水的淨水場，處理能力居日本第二，引用利根川與荒川的水。"
+    },
+    "zh-Hans": {
+     "description": "1966年完工、供应东京用水的净水场，处理能力居日本第二，引用利根川与荒川的水。"
+    },
+    "ja": {
+     "description": "1966年に完成した東京都水道局の浄水場。利根川と荒川の水を使い、施設能力は日本で2番目。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-026",
+   "name": "本城浄水場",
+   "prefecture": "千葉県",
+   "address": "千葉県銚子市",
+   "lat": 35.73554,
+   "lng": 140.80969,
+   "description": "位於銚子市本城町的淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Honjo Purification Plant",
+     "description": "A water purification plant in Honjo-cho, Choshi."
+    },
+    "zh-Hant": {
+     "description": "位於銚子市本城町的淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于铫子市本城町的净水场。"
+    },
+    "ja": {
+     "description": "千葉県銚子市本城町にある浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-027",
+   "name": "柏井浄水場",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.69047,
+   "lng": 140.1159,
+   "description": "位於千葉市花見川區柏井町的淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashiwai Purification Plant",
+     "description": "A water purification plant in Kashiwai-cho, Hanamigawa Ward, Chiba."
+    },
+    "zh-Hant": {
+     "description": "位於千葉市花見川區柏井町的淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶市花见川区柏井町的净水场。"
+    },
+    "ja": {
+     "description": "千葉市花見川区柏井町にある浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-028",
+   "name": "羽村取入口と玉川上水",
+   "prefecture": "東京都",
+   "address": "東京都羽村市",
+   "lat": 35.75536,
+   "lng": 139.30747,
+   "description": "1653年為供應江戶用水而開鑿的玉川上水取水口，保留以圓木柵攔水的投渡堰，亦為賞櫻名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E6%9D%91%E5%8F%96%E6%B0%B4%E5%A0%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamura Intake and Tamagawa Canal",
+     "description": "The intake of the Tamagawa Canal, which carried water to Edo, with an old-style weir of removable logs."
+    },
+    "zh-Hant": {
+     "description": "1653年為供應江戶用水而開鑿的玉川上水取水口，保留以圓木柵攔水的投渡堰，亦為賞櫻名所。"
+    },
+    "zh-Hans": {
+     "description": "1653年为供应江户用水而开凿的玉川上水取水口，保留以圆木栅拦水的投渡堰，亦为赏樱名所。"
+    },
+    "ja": {
+     "description": "江戸へ水を送った玉川上水の取り入れ口。丸太を組んだ投渡堰が残り、周辺は桜の名所。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-029",
+   "name": "馬水槽",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.69203,
+   "lng": 139.70123,
+   "description": "新宿車站東口的石造飲水槽，由倫敦贈予東京，昔日可供馬匹、人與貓狗飲水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E6%B0%B4%E6%A7%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinjuku Horse Trough",
+     "description": "A stone drinking trough by Shinjuku Station, a gift from London once used by horses, people, dogs and cats."
+    },
+    "zh-Hant": {
+     "description": "新宿車站東口的石造飲水槽，由倫敦贈予東京，昔日可供馬匹、人與貓狗飲水。"
+    },
+    "zh-Hans": {
+     "description": "新宿车站东口的石造饮水槽，由伦敦赠予东京，昔日可供马匹、人与猫狗饮水。"
+    },
+    "ja": {
+     "description": "新宿駅東口に残る石造りの水飲み場。ロンドンの協会から東京市に贈られ、馬も人も犬猫も水を飲めた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-030",
+   "name": "駒沢給水所配水塔",
+   "prefecture": "東京都",
+   "address": "東京都世田谷区",
+   "lat": 35.633639,
+   "lng": 139.650753,
+   "description": "1924年完工、為澀谷町供水的配水塔，兩座造型獨特的塔為當地象徵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E6%B2%A2%E7%B5%A6%E6%B0%B4%E6%89%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komazawa Water Towers",
+     "description": "A pair of distinctive water towers finished in 1924 to supply the town of Shibuya, now a local landmark."
+    },
+    "zh-Hant": {
+     "description": "1924年完工、為澀谷町供水的配水塔，兩座造型獨特的塔為當地象徵。"
+    },
+    "zh-Hans": {
+     "description": "1924年完工、为涩谷町供水的配水塔，两座造型独特的塔为当地象征。"
+    },
+    "ja": {
+     "description": "1924年に渋谷町への水道のために完成した2基の配水塔。独特の意匠で地域のシンボルとなっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-031",
+   "name": "村山・山口貯水池",
+   "prefecture": "東京都・埼玉県",
+   "address": "東京都東大和市、埼玉県所沢市",
+   "lat": 35.76417,
+   "lng": 139.44042,
+   "description": "位於狹山丘陵的東京水源水庫，通稱多摩湖與狹山湖，分別於1927年與1934年完工。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B1%B1%E8%B2%AF%E6%B0%B4%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Murayama and Yamaguchi Reservoirs",
+     "description": "Twin reservoirs for Tokyo's water in the Sayama Hills, finished in 1927 and 1934 and known as Lake Tama and Lake Sayama."
+    },
+    "zh-Hant": {
+     "description": "位於狹山丘陵的東京水源水庫，通稱多摩湖與狹山湖，分別於1927年與1934年完工。"
+    },
+    "zh-Hans": {
+     "description": "位于狭山丘陵的东京水源水库，通称多摩湖与狭山湖，分别于1927年与1934年完工。"
+    },
+    "ja": {
+     "description": "狭山丘陵にある東京の水がめ。多摩湖、狭山湖の名で親しまれ、1927年と1934年に完成した。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-032",
+   "name": "金町浄水場",
+   "prefecture": "東京都",
+   "address": "東京都葛飾区",
+   "lat": 35.762161,
+   "lng": 139.876827,
+   "description": "1926年竣工的淨水場，江戶川畔的兩座取水塔分別有尖帽與圓頂造型。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%94%BA%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanamachi Purification Plant",
+     "description": "A waterworks completed in 1926, known for two intake towers in the Edogawa River, one with a pointed roof and one domed."
+    },
+    "zh-Hant": {
+     "description": "1926年竣工的淨水場，江戶川畔的兩座取水塔分別有尖帽與圓頂造型。"
+    },
+    "zh-Hans": {
+     "description": "1926年竣工的净水场，江户川畔的两座取水塔分别有尖帽与圆顶造型。"
+    },
+    "ja": {
+     "description": "1926年に竣工した浄水場。江戸川に立つ2基の取水塔は、とんがり帽子とドーム形の屋根で知られる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-033",
+   "name": "境浄水場",
+   "prefecture": "東京都",
+   "address": "東京都武蔵野市",
+   "lat": 35.70934,
+   "lng": 139.548092,
+   "description": "1924年開始送水的淨水場，引村山、山口貯水池之水，為日本最大規模的慢濾式淨水場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakai Purification Plant",
+     "description": "A waterworks in use since 1924, the largest in Japan to clean water by slow sand filtration."
+    },
+    "zh-Hant": {
+     "description": "1924年開始送水的淨水場，引村山、山口貯水池之水，為日本最大規模的慢濾式淨水場。"
+    },
+    "zh-Hans": {
+     "description": "1924年开始送水的净水场，引村山、山口贮水池之水，为日本最大规模的慢滤式净水场。"
+    },
+    "ja": {
+     "description": "1924年に通水した浄水場。村山・山口貯水池の水を引き、緩速濾過方式では日本最大規模。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-034",
+   "name": "小河内ダム",
+   "prefecture": "東京都",
+   "address": "東京都奥多摩町",
+   "lat": 35.78995,
+   "lng": 139.0513,
+   "description": "1957年完工、攔截多摩川形成奧多摩湖的水壩，當時為世界最大級的自來水專用水庫。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogochi Dam",
+     "description": "The dam that forms Lake Okutama, among the world's largest reservoirs built solely for tap water when finished in 1957."
+    },
+    "zh-Hant": {
+     "description": "1957年完工、攔截多摩川形成奧多摩湖的水壩，當時為世界最大級的自來水專用水庫。"
+    },
+    "zh-Hans": {
+     "description": "1957年完工、拦截多摩川形成奥多摩湖的水坝，当时为世界最大级的自来水专用水库。"
+    },
+    "ja": {
+     "description": "多摩川をせき止めて奥多摩湖をつくるダム。1957年の完成時、水道専用の貯水池として世界最大規模だった。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-035",
+   "name": "元町浄水場",
+   "prefecture": "東京都",
+   "address": "東京都板橋区",
+   "lat": 35.77257,
+   "lng": 139.67645,
+   "description": "位於東京都板橋區的淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "en": {
+     "name": "Motomachi Purification Plant",
+     "description": "A water purification plant in Itabashi Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都板橋區的淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都板桥区的净水场。"
+    },
+    "ja": {
+     "description": "東京都板橋区にある近代水道の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-036",
+   "name": "旧三井用水取入口",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市",
+   "lat": 35.60235,
+   "lng": 139.23232,
+   "description": "橫濱近代水道最初的取水地，位於相模川與道志川匯流處，1885年動工。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Former Mitsui Water Intake",
+     "description": "The intake of Yokohama's modern waterworks, begun in 1885 where the Sagami and Doshi rivers meet."
+    },
+    "zh-Hant": {
+     "description": "橫濱近代水道最初的取水地，位於相模川與道志川匯流處，1885年動工。"
+    },
+    "zh-Hans": {
+     "description": "横滨近代水道最初的取水地，位于相模川与道志川汇流处，1885年动工。"
+    },
+    "ja": {
+     "description": "1885年に建設が始まった横浜水道の水源地。相模川と道志川の合流点に設けられた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-037",
+   "name": "水道創設記念噴水塔",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.465926,
+   "lng": 139.571761,
+   "description": "1887年為紀念近代自來水誕生而建的噴水塔，原立於當時的橫濱車站前，後移至2021年閉館的橫濱水道記念館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E6%B0%B4%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Waterworks Memorial Fountain",
+     "description": "A fountain put up at Yokohama's first station in 1887 to mark its waterworks, later moved to a museum that closed in 2021."
+    },
+    "zh-Hant": {
+     "description": "1887年為紀念近代自來水誕生而建的噴水塔，原立於當時的橫濱車站前，後移至2021年閉館的橫濱水道記念館。"
+    },
+    "zh-Hans": {
+     "description": "1887年为纪念近代自来水诞生而建的喷水塔，原立于当时的横滨车站前，后移至2021年闭馆的横滨水道记念馆。"
+    },
+    "ja": {
+     "description": "1887年に近代水道の誕生を記念し、当時の横浜駅前に建てられた噴水塔。後に移された横浜水道記念館は2021年に閉館した。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-038",
+   "name": "旧青山取入口と沈殿池",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市",
+   "lat": 35.58101,
+   "lng": 139.22445,
+   "description": "橫濱市水道於相模原青山所設的取水口與沉澱池，為國家登錄有形文化財。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Former Aoyama Water Intake and Settling Basin",
+     "description": "A former intake and settling basin of Yokohama's waterworks, now Registered Tangible Cultural Properties."
+    },
+    "zh-Hant": {
+     "description": "橫濱市水道於相模原青山所設的取水口與沉澱池，為國家登錄有形文化財。"
+    },
+    "zh-Hans": {
+     "description": "横滨市水道于相模原青山所设的取水口与沉淀池，为国家登录有形文化财。"
+    },
+    "ja": {
+     "description": "横浜市水道が青山に設けた取入口と沈殿池。国の登録有形文化財となっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-039",
+   "name": "城山隧道",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市",
+   "lat": 35.58802,
+   "lng": 139.28912,
+   "description": "位於舊城山町的導水隧道，將水源的水送往橫濱市。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shiroyama Water Tunnel",
+     "description": "A tunnel in the former town of Shiroyama that carried source water toward Yokohama's waterworks."
+    },
+    "zh-Hant": {
+     "description": "位於舊城山町的導水隧道，將水源的水送往橫濱市。"
+    },
+    "zh-Hans": {
+     "description": "位于旧城山町的导水隧道，将水源的水送往横滨市。"
+    },
+    "ja": {
+     "description": "旧城山町にある、横浜市水道の導水路トンネル。水源の水を横浜へ送るために造られた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-040",
+   "name": "走水水源",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.26236,
+   "lng": 139.72269,
+   "description": "橫須賀市走水的水源地。1876年橫須賀製鐵所負責人Verny由此引水，後來供應軍港用水。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hashirimizu Water Source",
+     "description": "A water source in Yokosuka first tapped in 1876 by Verny, head of the Yokosuka ironworks, and later used for the naval port."
+    },
+    "zh-Hant": {
+     "description": "橫須賀市走水的水源地。1876年橫須賀製鐵所負責人Verny由此引水，後來供應軍港用水。"
+    },
+    "zh-Hans": {
+     "description": "横须贺市走水的水源地。1876年横须贺制铁所负责人Verny由此引水，后来供应军港用水。"
+    },
+    "ja": {
+     "description": "横須賀市走水にある水源地。1876年に横須賀製鉄所のヴェルニーが水を引き、のちに軍港の水道を支えた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-041",
+   "name": "下町配水幹線",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.27851,
+   "lng": 139.67038,
+   "description": "埋設於橫須賀市街地下的配水幹管，屬於近代水道設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shitamachi Water Main",
+     "description": "A water main buried beneath central Yokosuka, part of the city's early modern waterworks."
+    },
+    "zh-Hant": {
+     "description": "埋設於橫須賀市街地下的配水幹管，屬於近代水道設施。"
+    },
+    "zh-Hans": {
+     "description": "埋设于横须贺市街地下的配水干管，属于近代水道设施。"
+    },
+    "ja": {
+     "description": "横須賀の市街地に埋設された、近代水道の配水幹線。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-042",
+   "name": "送水ポンプ所",
+   "prefecture": "神奈川県",
+   "address": "神奈川県寒川町",
+   "lat": 35.37155,
+   "lng": 139.37963,
+   "description": "位於寒川町宮山的神奈川縣營自來水設施，用以加壓輸送淨水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E5%B7%9D%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Samukawa Water Pumping Station",
+     "description": "A pumping station of Kanagawa's prefectural water supply in Miyayama, Samukawa."
+    },
+    "zh-Hant": {
+     "description": "位於寒川町宮山的神奈川縣營自來水設施，用以加壓輸送淨水。"
+    },
+    "zh-Hans": {
+     "description": "位于寒川町宫山的神奈川县营自来水设施，用以加压输送净水。"
+    },
+    "ja": {
+     "description": "寒川町宮山にある神奈川県営水道の施設。水をポンプで送り出す。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-043",
+   "name": "長沢浄水場",
+   "prefecture": "神奈川県",
+   "address": "神奈川県川崎市",
+   "lat": 35.606995,
+   "lng": 139.545793,
+   "description": "1954年開始送水的淨水場，以相模川為水源，供應川崎市自來水與工業用水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82%E4%B8%8A%E4%B8%8B%E6%B0%B4%E9%81%93%E5%B1%80%E9%95%B7%E6%B2%A2%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagasawa Purification Plant",
+     "description": "A waterworks opened in 1954, supplying Kawasaki's homes and factories with water from the Sagami River."
+    },
+    "zh-Hant": {
+     "description": "1954年開始送水的淨水場，以相模川為水源，供應川崎市自來水與工業用水。"
+    },
+    "zh-Hans": {
+     "description": "1954年开始送水的净水场，以相模川为水源，供应川崎市自来水与工业用水。"
+    },
+    "ja": {
+     "description": "相模川を水源とし、1954年に通水した浄水場。川崎市の水道水と工業用水をつくる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-044",
+   "name": "飯泉取水堰",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.27146,
+   "lng": 139.16467,
+   "description": "橫跨酒匂川的攔河堰，在小田原市飯泉取水，供應神奈川的自來水。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iizumi Intake Weir",
+     "description": "A weir at Iizumi in Odawara that draws water from the Sakawa River for Kanagawa's water supply."
+    },
+    "zh-Hant": {
+     "description": "橫跨酒匂川的攔河堰，在小田原市飯泉取水，供應神奈川的自來水。"
+    },
+    "zh-Hans": {
+     "description": "横跨酒匂川的拦河堰，在小田原市饭泉取水，供应神奈川的自来水。"
+    },
+    "ja": {
+     "description": "小田原市飯泉で酒匂川の水を取り入れる堰。神奈川県の水道水の水源となる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-045",
+   "name": "導水トンネル",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.27461,
+   "lng": 139.16711,
+   "description": "將飯泉取水的酒匂川河水送往淨水設施的地下隧道。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sakawa River Headrace Tunnel",
+     "description": "An underground tunnel that carries water taken from the Sakawa River at Iizumi in Odawara."
+    },
+    "zh-Hant": {
+     "description": "將飯泉取水的酒匂川河水送往淨水設施的地下隧道。"
+    },
+    "zh-Hans": {
+     "description": "将饭泉取水的酒匂川河水送往净水设施的地下隧道。"
+    },
+    "ja": {
+     "description": "飯泉で取った酒匂川の水を送る、神奈川県内広域水道企業団の地下トンネル。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-046",
+   "name": "中島浄水場",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.4567,
+   "lng": 138.84323,
+   "description": "1927年至1993年運作的淨水場，現為公園，配水塔是長岡市的象徵之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E5%B8%82%E6%B0%B4%E9%81%93%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Former Nakajima Water Purification Plant",
+     "description": "A waterworks used from 1927 to 1993, now a park whose water tower is a Nagaoka landmark."
+    },
+    "zh-Hant": {
+     "description": "1927年至1993年運作的淨水場，現為公園，配水塔是長岡市的象徵之一。"
+    },
+    "zh-Hans": {
+     "description": "1927年至1993年运作的净水场，现为公园，配水塔是长冈市的象征之一。"
+    },
+    "ja": {
+     "description": "1927年から1993年まで使われた浄水場。現在は公園となり、配水塔は長岡のシンボルの一つ。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-047",
+   "name": "南山配水場",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市",
+   "lat": 37.92281,
+   "lng": 139.0343,
+   "description": "1910年啟用的新潟市最初公共配水設施，後建的日本海塔展望台已於2014年停止營業。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minamiyama Distribution Reservoir",
+     "description": "Niigata's first public water supply facility, opened in 1910; its later observation tower closed to visitors in 2014."
+    },
+    "zh-Hant": {
+     "description": "1910年啟用的新潟市最初公共配水設施，後建的日本海塔展望台已於2014年停止營業。"
+    },
+    "zh-Hans": {
+     "description": "1910年启用的新潟市最初公共配水设施，后建的日本海塔展望台已于2014年停止营业。"
+    },
+    "ja": {
+     "description": "1910年に開設された新潟市初の公共配水施設。のちに建った日本海タワーの展望台は2014年に営業を終えた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-048",
+   "name": "水道公園配水塔",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.74106,
+   "lng": 137.00318,
+   "description": "1931年完工、高29.7公尺的配水塔，頂著銅板水槽，1樓現為自來水資料館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E7%94%BA%E9%85%8D%E6%B0%B4%E5%A1%94%E8%B3%87%E6%96%99%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimizumachi Water Tower",
+     "description": "A 29.7 m water tower of 1931 with a copper-clad tank, now housing a small waterworks museum."
+    },
+    "zh-Hant": {
+     "description": "1931年完工、高29.7公尺的配水塔，頂著銅板水槽，1樓現為自來水資料館。"
+    },
+    "zh-Hans": {
+     "description": "1931年完工、高29.7公尺的配水塔，顶著铜板水槽，1楼现为自来水资料馆。"
+    },
+    "ja": {
+     "description": "1931年に完成した高さ29.7mの配水塔。銅板張りの水槽をいただき、1階は水道の資料館になっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-049",
+   "name": "末浄水場",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.513284,
+   "lng": 136.699099,
+   "description": "1930年啟用、至今沿用當年設備的淨水場，是日本首個列為國家名勝的自來水設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%AB%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sue Water Purification Plant",
+     "description": "A waterworks opened in 1930 and still using its original facilities, the first in Japan named a Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "1930年啟用、至今沿用當年設備的淨水場，是日本首個列為國家名勝的自來水設施。"
+    },
+    "zh-Hans": {
+     "description": "1930年启用、至今沿用当年设备的净水场，是日本首个列为国家名胜的自来水设施。"
+    },
+    "ja": {
+     "description": "1930年に開設され、当時の設備が今も使われる浄水場。水道施設として初めて国の名勝に指定された。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-050",
+   "name": "平瀬浄水場",
+   "prefecture": "山梨県",
+   "address": "山梨県甲府市",
+   "lat": 35.711963,
+   "lng": 138.534976,
+   "description": "位於甲府市平瀨町的自來水淨水場，為甲府的近代水道設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirase Water Treatment Plant",
+     "description": "A water treatment plant in Hirase, Kofu, part of the city's modern waterworks heritage."
+    },
+    "zh-Hant": {
+     "description": "位於甲府市平瀨町的自來水淨水場，為甲府的近代水道設施。"
+    },
+    "zh-Hans": {
+     "description": "位于甲府市平濑町的自来水净水场，为甲府的近代水道设施。"
+    },
+    "ja": {
+     "description": "甲府市平瀬町にある浄水場。甲府の近代水道の施設。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-051",
+   "name": "丹那水源",
+   "prefecture": "静岡県",
+   "address": "静岡県熱海市",
+   "lat": 35.09894,
+   "lng": 139.06228,
+   "description": "利用東海道本線丹那隧道湧水的熱海市自來水水源。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Tanna Water Source",
+     "description": "A water source for Atami that uses the spring water flowing out of the Tanna railway tunnel."
+    },
+    "zh-Hant": {
+     "description": "利用東海道本線丹那隧道湧水的熱海市自來水水源。"
+    },
+    "zh-Hans": {
+     "description": "利用东海道本线丹那隧道涌水的热海市自来水水源。"
+    },
+    "ja": {
+     "description": "東海道本線の丹那トンネルから湧き出す水を使う、熱海市の水道水源。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-052",
+   "name": "柿田川湧水水源",
+   "prefecture": "静岡県",
+   "address": "静岡県清水町",
+   "lat": 35.10508,
+   "lng": 138.90171,
+   "description": "富士山雪雨歷經熔岩過濾後湧出的柿田川泉水，作為沼津市等地的自來水水源。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E7%94%B0%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakita River Water Source",
+     "description": "Spring water filtered through Mount Fuji's lava at the Kakita River, supplying tap water to Numazu and nearby towns."
+    },
+    "zh-Hant": {
+     "description": "富士山雪雨歷經熔岩過濾後湧出的柿田川泉水，作為沼津市等地的自來水水源。"
+    },
+    "zh-Hans": {
+     "description": "富士山雪雨历经熔岩过滤后涌出的柿田川泉水，作为沼津市等地的自来水水源。"
+    },
+    "ja": {
+     "description": "富士山に降った雨や雪が溶岩を通って湧き出す柿田川の水。沼津市などの水道水源となっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-053",
+   "name": "高山浄水場",
+   "prefecture": "愛知県",
+   "address": "愛知県豊橋市",
+   "lat": 34.73999,
+   "lng": 137.44006,
+   "description": "位於豐橋市高山町的自來水淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takayama Purification Plant, Toyohashi",
+     "description": "A water purification plant in the Takayama area of Toyohashi."
+    },
+    "zh-Hant": {
+     "description": "位於豐橋市高山町的自來水淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于丰桥市高山町的自来水净水场。"
+    },
+    "ja": {
+     "description": "豊橋市高山町にある水道の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-054",
+   "name": "鍋屋上野浄水場第一ポンプ所",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.18475,
+   "lng": 136.957072,
+   "description": "1914年供水啟用時的送水泵房，以英國製紅磚砌成歐洲古典風格。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8D%8B%E5%B1%8B%E4%B8%8A%E9%87%8E%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nabeya-Ueno Purification Plant Pump House No. 1",
+     "description": "The pump house that started Nagoya's water supply in 1914, a European classical building of British brick."
+    },
+    "zh-Hant": {
+     "description": "1914年供水啟用時的送水泵房，以英國製紅磚砌成歐洲古典風格。"
+    },
+    "zh-Hans": {
+     "description": "1914年供水启用时的送水泵房，以英国制红砖砌成欧洲古典风格。"
+    },
+    "ja": {
+     "description": "1914年の給水開始から使われた送水ポンプ所。イギリス製のれんがを用いたヨーロッパ古典期風の建物。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-055",
+   "name": "東山給水塔",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.173298,
+   "lng": 136.954791,
+   "description": "1930年完工的名古屋最古老給水塔，高37.85公尺，尖頂為1983年整修時加建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E7%B5%A6%E6%B0%B4%E5%A1%94",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashiyama Water Tower",
+     "description": "Nagoya's oldest water tower, built in 1930 and 37.85 m high; its pointed roof was added in 1983."
+    },
+    "zh-Hant": {
+     "description": "1930年完工的名古屋最古老給水塔，高37.85公尺，尖頂為1983年整修時加建。"
+    },
+    "zh-Hans": {
+     "description": "1930年完工的名古屋最古老给水塔，高37.85公尺，尖顶为1983年整修时加建。"
+    },
+    "ja": {
+     "description": "1930年に完成した、名古屋で最も古い給水塔。高さ37.85mで、とがった屋根は1983年に付けられた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-056",
+   "name": "名港導水路海底トンネル",
+   "prefecture": "愛知県",
+   "address": "愛知県弥富市、愛知県知多市",
+   "lat": 34.96658,
+   "lng": 136.8823,
+   "description": "穿越名古屋港海底的導水隧道，將筏川取水場的水送往知多淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Port Undersea Water Tunnel",
+     "description": "A tunnel under the Port of Nagoya that carries raw water from the Ikada River intake to the Chita purification plant."
+    },
+    "zh-Hant": {
+     "description": "穿越名古屋港海底的導水隧道，將筏川取水場的水送往知多淨水場。"
+    },
+    "zh-Hans": {
+     "description": "穿越名古屋港海底的导水隧道，将筏川取水场的水送往知多净水场。"
+    },
+    "ja": {
+     "description": "名古屋港の海底を通る愛知県の導水路。筏川の取水場から知多浄水場へ水を送る。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-057",
+   "name": "片田貯水池",
+   "prefecture": "三重県",
+   "address": "三重県津市",
+   "lat": 34.71325,
+   "lng": 136.41681,
+   "description": "位於津市片田的自來水用蓄水池。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katada Reservoir",
+     "description": "A waterworks reservoir in the Katada area of Tsu."
+    },
+    "zh-Hant": {
+     "description": "位於津市片田的自來水用蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于津市片田的自来水用蓄水池。"
+    },
+    "ja": {
+     "description": "津市片田にある水道の貯水池。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-058",
+   "name": "柳が崎浄水場",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.02754,
+   "lng": 135.86839,
+   "description": "位於大津市柳崎、琵琶湖畔的淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yanagasaki Water Purification Plant",
+     "description": "A water purification plant at Yanagasaki on the shore of Lake Biwa in Otsu."
+    },
+    "zh-Hant": {
+     "description": "位於大津市柳崎、琵琶湖畔的淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于大津市柳崎、琵琶湖畔的净水场。"
+    },
+    "ja": {
+     "description": "大津市柳が崎、琵琶湖のほとりにある浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-059",
+   "name": "琵琶湖疏水",
+   "prefecture": "京都府・滋賀県",
+   "address": "京都府京都市、滋賀県大津市",
+   "lat": 35.01058,
+   "lng": 135.79354,
+   "description": "明治時代將琵琶湖水引至京都的水路，設施為國寶與重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96%E7%96%8F%E6%B0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Biwa Canal",
+     "description": "The Meiji-era canal that brought Lake Biwa's water to Kyoto; its structures are National Treasures."
+    },
+    "zh-Hant": {
+     "description": "明治時代將琵琶湖水引至京都的水路，設施為國寶與重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "明治时代将琵琶湖水引至京都的水路，设施为国宝与重要文化财。"
+    },
+    "ja": {
+     "description": "明治時代に琵琶湖の水を京都へ引いた水路。施設は国宝・国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-060",
+   "name": "蹴上浄水場",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.00662,
+   "lng": 135.78922,
+   "description": "與琵琶湖第二疏水同期興建的淨水場，為日本第一座快濾式淨水場，水源來自琵琶湖。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Keage Water Purification Plant",
+     "description": "Built with the second Lake Biwa Canal as Japan's first rapid-filtration plant, it supplies Kyoto with water from the lake."
+    },
+    "zh-Hant": {
+     "description": "與琵琶湖第二疏水同期興建的淨水場，為日本第一座快濾式淨水場，水源來自琵琶湖。"
+    },
+    "zh-Hans": {
+     "description": "与琵琶湖第二疏水同期兴建的净水场，为日本第一座快滤式净水场，水源来自琵琶湖。"
+    },
+    "ja": {
+     "description": "琵琶湖の第2疏水とともに整備された日本初の急速濾過式浄水場。琵琶湖の水を京都の町へ送る。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-061",
+   "name": "桂貯水池",
+   "prefecture": "京都府",
+   "address": "京都府舞鶴市",
+   "lat": 35.44393,
+   "lng": 135.43582,
+   "description": "1900年建於與保呂川上游的蓄水池，原為舊日本海軍的水道設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsura Reservoir",
+     "description": "A reservoir on the upper Yohoro River in Maizuru, completed in 1900 as part of the old navy's waterworks."
+    },
+    "zh-Hant": {
+     "description": "1900年建於與保呂川上游的蓄水池，原為舊日本海軍的水道設施。"
+    },
+    "zh-Hans": {
+     "description": "1900年建于与保吕川上游的蓄水池，原为旧日本海军的水道设施。"
+    },
+    "ja": {
+     "description": "与保呂川の上流に1900年に完成した貯水池。旧海軍が設けた水道施設。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-062",
+   "name": "大手前配水池",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.68722,
+   "lng": 135.52583,
+   "description": "1895年建於大阪城天守台東側的配水設施，水池埋設於本丸地下。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otemae Distribution Reservoir",
+     "description": "A water distribution reservoir built underground in 1895 beside the keep of Osaka Castle."
+    },
+    "zh-Hant": {
+     "description": "1895年建於大阪城天守台東側的配水設施，水池埋設於本丸地下。"
+    },
+    "zh-Hans": {
+     "description": "1895年建于大阪城天守台东侧的配水设施，水池埋设于本丸地下。"
+    },
+    "ja": {
+     "description": "1895年、大阪城天守台の東側に設けられた配水施設。池は本丸の地中にある。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-063",
+   "name": "柴島浄水場",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.72621,
+   "lng": 135.50726,
+   "description": "1914年以柴島水源地之名落成的大阪市淨水場，位於東淀川區，為市內供應自來水。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kunijima Water Purification Plant",
+     "description": "A city water purification plant in Higashiyodogawa Ward, completed in 1914 as the Kunijima water source."
+    },
+    "zh-Hant": {
+     "description": "1914年以柴島水源地之名落成的大阪市淨水場，位於東淀川區，為市內供應自來水。"
+    },
+    "zh-Hans": {
+     "description": "1914年以柴岛水源地之名落成的大阪市净水场，位于东淀川区，为市内供应自来水。"
+    },
+    "ja": {
+     "description": "1914年に柴島水源地として完成した、東淀川区にある大阪市の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-064",
+   "name": "水質試験所",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.72621,
+   "lng": 135.50726,
+   "description": "1949年設立、位於東淀川區的大阪市水道局水質檢驗設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Waterworks Water Quality Laboratory",
+     "description": "A water quality laboratory set up by Osaka's waterworks in 1949, in Higashiyodogawa Ward."
+    },
+    "zh-Hant": {
+     "description": "1949年設立、位於東淀川區的大阪市水道局水質檢驗設施。"
+    },
+    "zh-Hans": {
+     "description": "1949年设立、位于东淀川区的大阪市水道局水质检验设施。"
+    },
+    "ja": {
+     "description": "1949年に設立された大阪市水道局の水質試験施設。東淀川区にある。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-065",
+   "name": "浅香山浄水場",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市",
+   "lat": 34.58843,
+   "lng": 135.49711,
+   "description": "1910年開始供水的淨水場，每年4月下旬至5月上旬開放約2300株杜鵑供人穿行觀賞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%A6%99%E5%B1%B1%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asakayama Water Purification Plant",
+     "description": "A water plant in service since 1910, known for opening its walk of some 2,300 azaleas in late April and early May."
+    },
+    "zh-Hant": {
+     "description": "1910年開始供水的淨水場，每年4月下旬至5月上旬開放約2300株杜鵑供人穿行觀賞。"
+    },
+    "zh-Hans": {
+     "description": "1910年开始供水的净水场，每年4月下旬至5月上旬开放约2300株杜鹃供人穿行观赏。"
+    },
+    "ja": {
+     "description": "1910年に通水した浄水場。4月下旬から5月上旬に約2300本のツツジを公開する「ツツジの通り抜け」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-066",
+   "name": "村野階層浄水場",
+   "prefecture": "大阪府",
+   "address": "大阪府枚方市",
+   "lat": 34.804995,
+   "lng": 135.675358,
+   "description": "60多座水槽疊置於地上7層、地下2層建築內的罕見立體淨水設施，所屬的村野淨水場供水能力居日本之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E9%87%8E%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Murano Multi-Storey Water Purification Plant",
+     "description": "A rare multi-storey water plant with over sixty tanks stacked in one building, part of Japan's largest-capacity purification works."
+    },
+    "zh-Hant": {
+     "description": "60多座水槽疊置於地上7層、地下2層建築內的罕見立體淨水設施，所屬的村野淨水場供水能力居日本之冠。"
+    },
+    "zh-Hans": {
+     "description": "60多座水槽叠置于地上7层、地下2层建筑内的罕见立体净水设施，所属的村野净水场供水能力居日本之冠。"
+    },
+    "ja": {
+     "description": "60以上の水槽を地上7階・地下2階の建物に重ねた、世界的にも珍しい立体式の浄水施設。村野浄水場の能力は日本一。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-067",
+   "name": "奥平野浄水場",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.694033,
+   "lng": 135.175809,
+   "description": "神戶水道創設時的淨水場，1900年開始供水；1917年建成的白色館舍現為水的科學博物館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82%E6%B0%B4%E3%81%AE%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okuhirano Purification Plant",
+     "description": "Kobe's first purification plant, in service since 1900. Its white 1917 German Renaissance style building is now a water science museum."
+    },
+    "zh-Hant": {
+     "description": "神戶水道創設時的淨水場，1900年開始供水；1917年建成的白色館舍現為水的科學博物館。"
+    },
+    "zh-Hans": {
+     "description": "神户水道创设时的净水场，1900年开始供水；1917年建成的白色馆舍现为水的科学博物馆。"
+    },
+    "ja": {
+     "description": "1900年に給水を始めた神戸水道創設時の浄水場。1917年築の白いドイツルネサンス様式の館は水の科学博物館になっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-068",
+   "name": "布引五本松ダム",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.7115,
+   "lng": 135.1875,
+   "description": "日本第一座重力式混凝土水壩，位於神戶生田川上，屬國家重要文化財「布引水源地水道設施」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E5%BC%95%E4%BA%94%E6%9C%AC%E6%9D%BE%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nunobiki Gohonmatsu Dam",
+     "description": "Japan's first concrete gravity dam, on the Ikuta River in Kobe and part of a waterworks that is an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "日本第一座重力式混凝土水壩，位於神戶生田川上，屬國家重要文化財「布引水源地水道設施」。"
+    },
+    "zh-Hans": {
+     "description": "日本第一座重力式混凝土水坝，位于神户生田川上，属国家重要文化财「布引水源地水道设施」。"
+    },
+    "ja": {
+     "description": "生田川にある日本初の重力式コンクリートダム。「布引水源地水道施設」の一部として国の重要文化財に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-069",
+   "name": "千苅ダム",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.87644,
+   "lng": 135.27011,
+   "description": "1919年完工、高42.4公尺的砌石水壩，由佐野藤次郎設計，並排的17道閘門為日本現存最古老。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%8B%85%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sengari Dam",
+     "description": "A 42.4 m stone masonry dam finished in 1919 for Kobe's water supply. Its row of 17 sliding gates is the oldest in Japan."
+    },
+    "zh-Hant": {
+     "description": "1919年完工、高42.4公尺的砌石水壩，由佐野藤次郎設計，並排的17道閘門為日本現存最古老。"
+    },
+    "zh-Hans": {
+     "description": "1919年完工、高42.4公尺的砌石水坝，由佐野藤次郎设计，并排的17道闸门为日本现存最古老。"
+    },
+    "ja": {
+     "description": "1919年竣工、高さ42.4mの石積みのダム。佐野藤次郎の設計で、17門並ぶスライドゲートは日本最古。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-070",
+   "name": "町裏水源池",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.8446,
+   "lng": 134.69759,
+   "description": "位於姬路市的自來水水源設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Machiura Water Source",
+     "description": "A waterworks source facility in the city of Himeji."
+    },
+    "zh-Hant": {
+     "description": "位於姬路市的自來水水源設施。"
+    },
+    "zh-Hans": {
+     "description": "位于姬路市的自来水水源设施。"
+    },
+    "ja": {
+     "description": "姫路市にある水道の水源施設。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-071",
+   "name": "赤穂・家島海底送水管",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市、兵庫県赤穂市",
+   "lat": 34.67235,
+   "lng": 134.52938,
+   "description": "從本土鋪設海底管線，將自來水送往播磨灘上家島的輸水設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Ako-Ieshima Undersea Water Pipeline",
+     "description": "A water main laid on the seabed to carry tap water from the mainland to the island of Ieshima."
+    },
+    "zh-Hant": {
+     "description": "從本土鋪設海底管線，將自來水送往播磨灘上家島的輸水設施。"
+    },
+    "zh-Hans": {
+     "description": "从本土铺设海底管线，将自来水送往播磨滩上家岛的输水设施。"
+    },
+    "ja": {
+     "description": "本土から海底に管を通し、播磨灘に浮かぶ家島へ水道水を届ける送水施設。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-072",
+   "name": "尼崎浄水場",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.74463,
+   "lng": 135.4208,
+   "description": "位於尼崎市的淨水場，由供水給阪神地區的阪神水道企業團營運。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amagasaki Purification Plant",
+     "description": "A water purification plant in Amagasaki run by the Hanshin Water Supply Authority."
+    },
+    "zh-Hant": {
+     "description": "位於尼崎市的淨水場，由供水給阪神地區的阪神水道企業團營運。"
+    },
+    "zh-Hans": {
+     "description": "位于尼崎市的净水场，由供水给阪神地区的阪神水道企业团营运。"
+    },
+    "ja": {
+     "description": "尼崎市にある、阪神水道企業団の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-073",
+   "name": "越木岩送水トンネル",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.75846,
+   "lng": 135.32213,
+   "description": "阪神水道企業團在西宮市建造的自來水輸水隧道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E6%9C%A8%E5%B2%A9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Koshikiiwa Water Tunnel",
+     "description": "A tunnel in Nishinomiya that carries tap water for the Hanshin Water Supply Authority."
+    },
+    "zh-Hant": {
+     "description": "阪神水道企業團在西宮市建造的自來水輸水隧道。"
+    },
+    "zh-Hans": {
+     "description": "阪神水道企业团在西宫市建造的自来水输水隧道。"
+    },
+    "ja": {
+     "description": "西宮市にある、阪神水道企業団が水道水を送るためのトンネル。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-074",
+   "name": "神崎浄水場オゾン処理設備",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市",
+   "lat": 34.73868,
+   "lng": 135.44302,
+   "description": "尼崎市次屋的神崎淨水場內，以臭氧淨化自來水的處理設備。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanzaki Purification Plant Ozone Treatment Facility",
+     "description": "Equipment that uses ozone to purify tap water at the Kanzaki water plant in Amagasaki."
+    },
+    "zh-Hant": {
+     "description": "尼崎市次屋的神崎淨水場內，以臭氧淨化自來水的處理設備。"
+    },
+    "zh-Hans": {
+     "description": "尼崎市次屋的神崎净水场内，以臭氧净化自来水的处理设备。"
+    },
+    "ja": {
+     "description": "尼崎市次屋の神崎浄水場にある、オゾンを使って水道水を浄化する設備。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-075",
+   "name": "高松浄水場フッ素電解除去設備",
+   "prefecture": "兵庫県",
+   "address": "兵庫県宝塚市",
+   "lat": 34.79093,
+   "lng": 135.36447,
+   "description": "寶塚市高松淨水場內的設備，以電解方式去除原水中的氟。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takamatsu Purification Plant Fluoride Removal Facility",
+     "description": "Equipment at the Takamatsu water plant in Takarazuka that removes fluoride from the water by electrolysis."
+    },
+    "zh-Hant": {
+     "description": "寶塚市高松淨水場內的設備，以電解方式去除原水中的氟。"
+    },
+    "zh-Hans": {
+     "description": "宝冢市高松净水场内的设备，以电解方式去除原水中的氟。"
+    },
+    "ja": {
+     "description": "宝塚市の高松浄水場にある、水に含まれるフッ素を電解によって取り除く設備。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-076",
+   "name": "御所浄水場",
+   "prefecture": "奈良県",
+   "address": "奈良県御所市",
+   "lat": 34.43815,
+   "lng": 135.75581,
+   "description": "位於御所市，屬奈良縣營水道的淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gose Purification Plant",
+     "description": "A purification plant in Gose belonging to Nara's prefectural water supply."
+    },
+    "zh-Hant": {
+     "description": "位於御所市，屬奈良縣營水道的淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于御所市，属奈良县营水道的净水场。"
+    },
+    "ja": {
+     "description": "御所市にある、奈良県営水道の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-077",
+   "name": "美歎水源地",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.48386,
+   "lng": 134.28816,
+   "description": "山陰地區最早的近代水道水源地，1915年開始供水給鳥取市區，1922年的蓄水池堰堤為國家重要文化財。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitani Water Source",
+     "description": "The source of the San'in region's first modern waterworks, which served Tottori from 1915. Its 1922 dam is an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "山陰地區最早的近代水道水源地，1915年開始供水給鳥取市區，1922年的蓄水池堰堤為國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "山阴地区最早的近代水道水源地，1915年开始供水给鸟取市区，1922年的蓄水池堰堤为国家重要文化财。"
+    },
+    "ja": {
+     "description": "山陰で最初の近代水道の水源地。1915年に鳥取の町へ給水を始めた。1922年の貯水池堰堤は国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-078",
+   "name": "三野浄水場",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.68877,
+   "lng": 133.93573,
+   "description": "岡山市的淨水場，1905年自來水創設時的動力室與泵浦室為登錄有形文化財，現為水道紀念館。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mino Water Treatment Plant",
+     "description": "A water plant in Okayama whose old power and pump house, from the city's first waterworks of 1905, is now a museum."
+    },
+    "zh-Hant": {
+     "description": "岡山市的淨水場，1905年自來水創設時的動力室與泵浦室為登錄有形文化財，現為水道紀念館。"
+    },
+    "zh-Hans": {
+     "description": "冈山市的净水场，1905年自来水创设时的动力室与泵浦室为登录有形文化财，现为水道纪念馆。"
+    },
+    "ja": {
+     "description": "岡山市の浄水場。1905年の水道創設時の動力室・送水ポンプ室は登録有形文化財で、今は水道記念館となっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-079",
+   "name": "半田山配水池・植物園",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.693227,
+   "lng": 133.930478,
+   "description": "半田山山腰的明治時代配水池，四周於1964年闢為可俯瞰市區的植物園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8D%8A%E7%94%B0%E5%B1%B1%E6%A4%8D%E7%89%A9%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Handayama Reservoir and Botanical Garden",
+     "description": "A Meiji-era service reservoir on Handayama hill. Its grounds became a botanical garden with city views in 1964."
+    },
+    "zh-Hant": {
+     "description": "半田山山腰的明治時代配水池，四周於1964年闢為可俯瞰市區的植物園。"
+    },
+    "zh-Hans": {
+     "description": "半田山山腰的明治时代配水池，四周于1964年辟为可俯瞰市区的植物园。"
+    },
+    "ja": {
+     "description": "半田山の中腹に残る明治時代の配水池。その用地に1964年、市街を見渡す植物園が開園した。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-080",
+   "name": "二河水源地",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.26715,
+   "lng": 132.55844,
+   "description": "吳市水道在二河川設置的取水設施。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Niko Water Intake",
+     "description": "An intake of the Kure waterworks on the Niko River."
+    },
+    "zh-Hant": {
+     "description": "吳市水道在二河川設置的取水設施。"
+    },
+    "zh-Hans": {
+     "description": "吴市水道在二河川设置的取水设施。"
+    },
+    "ja": {
+     "description": "二河川から水を取り入れる呉の水道施設。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-081",
+   "name": "宮原浄水場",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.237609,
+   "lng": 132.566099,
+   "description": "1889年竣工，為供水給吳的海軍基地而建，是西日本最早完成的淨水場，至今仍在使用。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8E%9F%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyahara Water Treatment Plant",
+     "description": "Completed in 1889 for the naval base at Kure, the first water treatment plant in western Japan, and still in use."
+    },
+    "zh-Hant": {
+     "description": "1889年竣工，為供水給吳的海軍基地而建，是西日本最早完成的淨水場，至今仍在使用。"
+    },
+    "zh-Hans": {
+     "description": "1889年竣工，为供水给吴的海军基地而建，是西日本最早完成的净水场，至今仍在使用。"
+    },
+    "ja": {
+     "description": "呉鎮守府の軍用水道として1889年に竣工した、西日本で最初の浄水場。今も呉市の水道を支える。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-082",
+   "name": "三永貯水池",
+   "prefecture": "広島県",
+   "address": "広島県東広島市",
+   "lat": 34.39348,
+   "lng": 132.75231,
+   "description": "為供水給吳市而建的水庫，1943年竣工，堰堤為登錄有形文化財，長逾300公尺的紫藤棚也很有名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B0%B8%E6%B0%B4%E6%BA%90%E5%9C%B0%E5%A0%B0%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minaga Reservoir",
+     "description": "A reservoir finished in 1943 to supply Kure, with a registered heritage dam and a wisteria trellis over 300 m long."
+    },
+    "zh-Hant": {
+     "description": "為供水給吳市而建的水庫，1943年竣工，堰堤為登錄有形文化財，長逾300公尺的紫藤棚也很有名。"
+    },
+    "zh-Hans": {
+     "description": "为供水给吴市而建的水库，1943年竣工，堰堤为登录有形文化财，长逾300公尺的紫藤棚也很有名。"
+    },
+    "ja": {
+     "description": "呉市の水道のため1943年に完成した貯水池。堰堤は登録有形文化財で、長さ300m以上の藤棚でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-083",
+   "name": "牛田浄水場",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.4175,
+   "lng": 132.46722,
+   "description": "1898年隨軍用水道建成，為廣島市最早的淨水場，舊泵浦室改為水道資料館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E7%94%B0%E6%B5%84%E6%B0%B4%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ushita Water Treatment Plant",
+     "description": "Hiroshima's oldest water treatment plant, built in 1898 for the army. Its old pump house is now a waterworks museum."
+    },
+    "zh-Hant": {
+     "description": "1898年隨軍用水道建成，為廣島市最早的淨水場，舊泵浦室改為水道資料館。"
+    },
+    "zh-Hans": {
+     "description": "1898年随军用水道建成，为广岛市最早的净水场，旧泵浦室改为水道资料馆。"
+    },
+    "ja": {
+     "description": "1898年に軍用水道とともに造られた市内最古の浄水場。旧送水ポンプ室は水道資料館となっている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-084",
+   "name": "安芸灘海底送水管",
+   "prefecture": "広島県",
+   "address": "広島県竹原市、広島県大崎上島町",
+   "lat": 34.2799,
+   "lng": 132.92423,
+   "description": "從本州側經海底向大崎上島等島嶼供水的送水管。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E4%B8%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Akinada Undersea Water Pipeline",
+     "description": "A pipeline under the Inland Sea that carries tap water from the mainland to Osakikamijima and other islands."
+    },
+    "zh-Hant": {
+     "description": "從本州側經海底向大崎上島等島嶼供水的送水管。"
+    },
+    "zh-Hans": {
+     "description": "从本州侧经海底向大崎上岛等岛屿供水的送水管。"
+    },
+    "ja": {
+     "description": "本州側から瀬戸内海の海底を通り、大崎上島などの島へ水道水を送る管。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-085",
+   "name": "内日第一貯水池",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 34.0637,
+   "lng": 130.95407,
+   "description": "位於下關市內日的自來水水庫。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsui No. 1 Reservoir",
+     "description": "A reservoir for the city waterworks in the Utsui area of Shimonoseki."
+    },
+    "zh-Hant": {
+     "description": "位於下關市內日的自來水水庫。"
+    },
+    "zh-Hans": {
+     "description": "位于下关市内日的自来水水库。"
+    },
+    "ja": {
+     "description": "下関市内日にある水道用の貯水池。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-086",
+   "name": "佐古配水場",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.074081,
+   "lng": 134.528028,
+   "description": "中島銳治設計的水道設施，今仍為歷史建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8F%A4%E9%85%8D%E6%B0%B4%E5%A0%B4%E3%83%9D%E3%83%B3%E3%83%97%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sako Pumping Station",
+     "description": "A pump house by waterworks pioneer Nakajima Eiji."
+    },
+    "zh-Hant": {
+     "description": "中島銳治設計的水道設施，今仍為歷史建築。"
+    },
+    "zh-Hans": {
+     "description": "中岛锐治设计的水道设施，今仍为历史建筑。"
+    },
+    "ja": {
+     "description": "水道の功労者・中島鋭治が設計したポンプ場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-087",
+   "name": "御殿浄水場",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.3333,
+   "lng": 134.01517,
+   "description": "位於高松市鶴市町的淨水場，設有水道資料館。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goten Water Treatment Plant",
+     "description": "A water treatment plant in Tsuruichi, Takamatsu, with a waterworks museum on the site."
+    },
+    "zh-Hant": {
+     "description": "位於高松市鶴市町的淨水場，設有水道資料館。"
+    },
+    "zh-Hans": {
+     "description": "位于高松市鹤市町的净水场，设有水道资料馆。"
+    },
+    "ja": {
+     "description": "高松市鶴市町にある、水道資料館を併設した浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-088",
+   "name": "旭浄水場",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.5597,
+   "lng": 133.50537,
+   "description": "為高知市供水的淨水場，見證日本近代自來水的發展。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahi Water Purification Plant",
+     "description": "A purification plant that supplies water to Kochi, part of the history of modern waterworks in Japan."
+    },
+    "zh-Hant": {
+     "description": "為高知市供水的淨水場，見證日本近代自來水的發展。"
+    },
+    "zh-Hans": {
+     "description": "为高知市供水的净水场，见证日本近代自来水的发展。"
+    },
+    "ja": {
+     "description": "高知市に水を送る浄水場。近代水道の歩みを伝える施設の一つ。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-089",
+   "name": "鏡川水道橋",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.55195,
+   "lng": 133.50875,
+   "description": "橫跨高知市鏡川、專供輸水的水道橋。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kagami River Aqueduct",
+     "description": "A bridge that carries only water mains across the Kagami River in Kochi."
+    },
+    "zh-Hant": {
+     "description": "橫跨高知市鏡川、專供輸水的水道橋。"
+    },
+    "zh-Hans": {
+     "description": "横跨高知市镜川、专供输水的水道桥。"
+    },
+    "ja": {
+     "description": "高知市の鏡川を渡る、水道専用の橋。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-090",
+   "name": "頓田貯水池",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.90752,
+   "lng": 130.73309,
+   "description": "位於北九州市若松區的自來水用蓄水池。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tonda Reservoir",
+     "description": "A waterworks reservoir in Wakamatsu Ward, Kitakyushu."
+    },
+    "zh-Hant": {
+     "description": "位於北九州市若松區的自來水用蓄水池。"
+    },
+    "zh-Hans": {
+     "description": "位于北九州市若松区的自来水用蓄水池。"
+    },
+    "ja": {
+     "description": "北九州市若松区にある水道用の貯水池。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-091",
+   "name": "穴生浄水場",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.85298,
+   "lng": 130.74493,
+   "description": "位於八幡西區的北九州市淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ano Water Purification Plant",
+     "description": "A water purification plant in Yahatanishi Ward, Kitakyushu."
+    },
+    "zh-Hant": {
+     "description": "位於八幡西區的北九州市淨水場。"
+    },
+    "zh-Hans": {
+     "description": "位于八幡西区的北九州市净水场。"
+    },
+    "ja": {
+     "description": "八幡西区にある北九州市の浄水場。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-092",
+   "name": "曲淵水源地",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.49917,
+   "lng": 130.3074,
+   "description": "1923年竣工的曲淵水壩，為福岡市最初的自來水水源。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%B2%E6%B8%95%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Magarifuchi Dam",
+     "description": "Magarifuchi Dam, completed in 1923 as the first source of Fukuoka's city water supply."
+    },
+    "zh-Hant": {
+     "description": "1923年竣工的曲淵水壩，為福岡市最初的自來水水源。"
+    },
+    "zh-Hans": {
+     "description": "1923年竣工的曲渊水坝，为福冈市最初的自来水水源。"
+    },
+    "ja": {
+     "description": "1923年に竣工した曲渕ダム。福岡市で最初の水道の水源となった。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-093",
+   "name": "福岡導水路",
+   "prefecture": "福岡県",
+   "address": "福岡県久留米市、福岡県大野城市",
+   "lat": 33.34408,
+   "lng": 130.53631,
+   "description": "將筑後川的水輸送至福岡都市圈的導水路，終點為牛頸淨水場。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Fukuoka Aqueduct",
+     "description": "A conduit that carries water from the Chikugo River to the Ushikubi purification plant for greater Fukuoka."
+    },
+    "zh-Hant": {
+     "description": "將筑後川的水輸送至福岡都市圈的導水路，終點為牛頸淨水場。"
+    },
+    "zh-Hans": {
+     "description": "将筑后川的水输送至福冈都市圈的导水路，终点为牛颈净水场。"
+    },
+    "ja": {
+     "description": "筑後川の水を福岡都市圏の牛頸浄水場へ送る導水路。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-094",
+   "name": "本河内高部貯水池",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.7553,
+   "lng": 129.91066,
+   "description": "1891年完成的自來水用蓄水池，位於長崎市本河內，為長崎近代水道的水源。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hongochi Kobu Reservoir",
+     "description": "A waterworks reservoir at Hongochi, completed in 1891 to supply Nagasaki's modern water system."
+    },
+    "zh-Hant": {
+     "description": "1891年完成的自來水用蓄水池，位於長崎市本河內，為長崎近代水道的水源。"
+    },
+    "zh-Hans": {
+     "description": "1891年完成的自来水用蓄水池，位于长崎市本河内，为长崎近代水道的水源。"
+    },
+    "ja": {
+     "description": "長崎市本河内にある水道用の貯水池。1891年に完成し、長崎の近代水道を支えた。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-095",
+   "name": "地下ダム",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.55449,
+   "lng": 129.77571,
+   "description": "為樺島的簡易自來水而建的地下水壩，攔蓄地下水作為水源。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%BA%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kabashima Underground Dam",
+     "description": "An underground dam that holds back groundwater to supply the small island of Kabashima."
+    },
+    "zh-Hant": {
+     "description": "為樺島的簡易自來水而建的地下水壩，攔蓄地下水作為水源。"
+    },
+    "zh-Hans": {
+     "description": "为桦岛的简易自来水而建的地下水坝，拦蓄地下水作为水源。"
+    },
+    "ja": {
+     "description": "樺島の簡易水道のために造られた、地下水をせき止めてためるダム。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-096",
+   "name": "八景水谷水源",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.84504,
+   "lng": 130.72247,
+   "description": "湧泉形成的熊本市自來水水源地，四周為公園，園內設有介紹自來水的「水之科學館」。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakenomiya Water Source",
+     "description": "A spring-fed source of Kumamoto's tap water, set in a park that also has the city's water science museum."
+    },
+    "zh-Hant": {
+     "description": "湧泉形成的熊本市自來水水源地，四周為公園，園內設有介紹自來水的「水之科學館」。"
+    },
+    "zh-Hans": {
+     "description": "涌泉形成的熊本市自来水水源地，四周为公园，园内设有介绍自来水的「水之科学馆」。"
+    },
+    "ja": {
+     "description": "湧き水に恵まれた熊本市の水道水源地。一帯は公園で、水道の広報施設「熊本市水の科学館」がある。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-097",
+   "name": "乙原貯水池",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.2724,
+   "lng": 131.48369,
+   "description": "1917年完工、大分縣最古老的蓄水池，引乙原川之水供應別府市的自來水。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otobaru Reservoir",
+     "description": "The oldest reservoir in Oita Prefecture, completed in 1917 to supply Beppu with tap water from the Otobaru River."
+    },
+    "zh-Hant": {
+     "description": "1917年完工、大分縣最古老的蓄水池，引乙原川之水供應別府市的自來水。"
+    },
+    "zh-Hans": {
+     "description": "1917年完工、大分县最古老的蓄水池，引乙原川之水供应别府市的自来水。"
+    },
+    "ja": {
+     "description": "1917年に完成した、大分県で最も古い貯水池。乙原川の水をためて別府市の水道に使う。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-098",
+   "name": "七窪水源地",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.63476,
+   "lng": 130.55215,
+   "description": "鹿兒島市下田町的自來水水源地，因歷史價值入選土木學會「選獎土木遺產」。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Nanakubo Water Source",
+     "description": "A source of tap water in Shimoda-cho, Kagoshima, also recognised as a civil engineering heritage site."
+    },
+    "zh-Hant": {
+     "description": "鹿兒島市下田町的自來水水源地，因歷史價值入選土木學會「選獎土木遺產」。"
+    },
+    "zh-Hans": {
+     "description": "鹿儿岛市下田町的自来水水源地，因历史价值入选土木学会「选奖土木遗产」。"
+    },
+    "ja": {
+     "description": "鹿児島市下田町にある水道の水源地。土木学会の選奨土木遺産にも選ばれている。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-099",
+   "name": "泊浄水場",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.22832,
+   "lng": 127.68771,
+   "description": "那霸市的舊淨水場，戰後由美軍修復使用，1954年歸還後讓那霸的自來水事業重新起步，1988年廢止。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tomari Purification Plant",
+     "description": "A former water purification plant in Naha, repaired and used by US forces after the war, returned in 1954 and closed in 1988."
+    },
+    "zh-Hant": {
+     "description": "那霸市的舊淨水場，戰後由美軍修復使用，1954年歸還後讓那霸的自來水事業重新起步，1988年廢止。"
+    },
+    "zh-Hans": {
+     "description": "那霸市的旧净水场，战后由美军修复使用，1954年归还后让那霸的自来水事业重新起步，1988年废止。"
+    },
+    "ja": {
+     "description": "那覇市の浄水場の跡。戦後は米軍が改修して使い、1954年に返還されて那覇の水道が本格的に再開した。1988年に廃止。"
+    }
+   }
+  },
+  {
+   "id": "kindai-suido-100",
+   "name": "北部ダム群",
+   "prefecture": "沖縄県",
+   "address": "沖縄県国頭村、沖縄県東村",
+   "lat": 26.64677,
+   "lng": 128.17444,
+   "description": "福地、新川、安波、普久川等沖繩本島北部的水庫群，向人口集中的中南部供水，是全島重要的水源。",
+   "source_url": "https://j100s.com/kindaisuidou.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Northern Okinawa Dams",
+     "description": "A group of dams in the forests of northern Okinawa, including Fukuji and Aha, that supply water to the crowded south."
+    },
+    "zh-Hant": {
+     "description": "福地、新川、安波、普久川等沖繩本島北部的水庫群，向人口集中的中南部供水，是全島重要的水源。"
+    },
+    "zh-Hans": {
+     "description": "福地、新川、安波、普久川等冲绳本岛北部的水库群，向人口集中的中南部供水，是全岛重要的水源。"
+    },
+    "ja": {
+     "description": "福地・新川・安波・普久川など、沖縄本島北部のダム群。人口の多い中南部へ水を送る、島の大切な水がめ。"
+    }
+   }
+  }
+ ]
+}

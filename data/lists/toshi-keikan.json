@@ -1,0 +1,2729 @@
+{
+ "id": "toshi-keikan",
+ "name": "都市景観100選",
+ "description": "自1991至2000年度，日本「都市景觀之日」執行委員會每年選出10個整體都市設計優異的地區，十年累積為100處，既有歷史街區，也有新市鎮、水岸與再開發區。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%B8%82%E6%99%AF%E8%A6%B3100%E9%81%B8",
+  "https://www.toshiseibi.metro.tokyo.lg.jp/kenchiku/keikan/keikan09.htm",
+  "https://www.mlit.go.jp/toshi/townscape/toshi_townscape_tk_000022.html",
+  "https://j100s.com/toshikeikan.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "自1991至2000年度，日本「都市景觀之日」執行委員會每年選出10個整體都市設計優異的地區，十年累積為100處，既有歷史街區，也有新市鎮、水岸與再開發區。"
+  },
+  "zh-Hans": {
+   "description": "自1991至2000年度，日本「都市景观之日」执行委员会每年选出10个整体都市设计优异的地区，十年累积为100处，既有历史街区，也有新市镇、水岸与再开发区。"
+  },
+  "en": {
+   "name": "100 Best Urban Landscapes",
+   "description": "One hundred districts with outstanding urban design, chosen ten a year from fiscal 1991 to 2000 by the executive committee of Japan's Townscape Day. They range from historic quarters to new towns and waterfront redevelopments."
+  },
+  "ja": {
+   "description": "「都市景観の日」実行委員会が1991年度から2000年度まで毎年10地区ずつ選んだ、都市空間のデザインに優れた100の地区。歴史的町並みからニュータウンや再開発地区まで幅広い。",
+   "name": "都市景観100選"
+  }
+ },
+ "places": [
+  {
+   "id": "toshi-keikan-001",
+   "name": "大通地区",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.059722,
+   "lng": 141.346389,
+   "description": "以大通公園為軸的市中心街區，綠帶原是防止火災延燒的防火線，東西長約1.5公里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odori District",
+     "description": "Central Sapporo around Odori Park, a 1.5 km green strip that began as a firebreak between two parts of the city."
+    },
+    "zh-Hant": {
+     "description": "以大通公園為軸的市中心街區，綠帶原是防止火災延燒的防火線，東西長約1.5公里。"
+    },
+    "zh-Hans": {
+     "description": "以大通公园为轴的市中心街区，绿带原是防止火灾延烧的防火线，东西长约1.5公里。"
+    },
+    "ja": {
+     "description": "大通公園を軸とする都心。東西約1.5kmの緑地は、もともと火災の延焼を防ぐ火防線だった。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-002",
+   "name": "函館市西部地区",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.7654,
+   "lng": 140.71349,
+   "description": "元町與末廣町一帶的街區，保留教堂、舊領事館與和洋折衷建築，充滿異國情調。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E8%A5%BF%E9%83%A8%E5%9C%B0%E5%8C%BA%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakodate Western District",
+     "description": "A district of churches, a former consulate and part-Japanese, part-Western houses around Motomachi and Suehirocho."
+    },
+    "zh-Hant": {
+     "description": "元町與末廣町一帶的街區，保留教堂、舊領事館與和洋折衷建築，充滿異國情調。"
+    },
+    "zh-Hans": {
+     "description": "元町与末广町一带的街区，保留教堂、旧领事馆与和洋折衷建筑，充满异国情调。"
+    },
+    "ja": {
+     "description": "元町や末広町に教会や旧領事館、和洋折衷の建物が残る、異国情緒豊かな町並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-003",
+   "name": "仙台駅周辺地区",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.26028,
+   "lng": 140.88222,
+   "description": "東北最大的轉運車站仙台車站周邊，西口的空中步道四通八達，連接市中心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai Station Area",
+     "description": "The area around Sendai Station, Tohoku's largest hub, where raised walkways spread from the west exit toward downtown."
+    },
+    "zh-Hant": {
+     "description": "東北最大的轉運車站仙台車站周邊，西口的空中步道四通八達，連接市中心。"
+    },
+    "zh-Hans": {
+     "description": "东北最大的转运车站仙台车站周边，西口的空中步道四通八达，连接市中心。"
+    },
+    "ja": {
+     "description": "東北最大のターミナル、仙台駅の周辺。西口にはペデストリアンデッキが広がり、中心街へ続く。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-004",
+   "name": "葛西沖地区",
+   "prefecture": "東京都",
+   "address": "東京都江戸川区",
+   "lat": 35.65013,
+   "lng": 139.85664,
+   "description": "將地層下陷而沒入海中的土地填築重劃而成的街區，包括清新町、臨海町與葛西臨海公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E6%B2%96%E9%96%8B%E7%99%BA%E4%BA%8B%E6%A5%AD",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasai-oki District",
+     "description": "A district rebuilt on land lost to the sea through subsidence, with new housing and Kasai Rinkai Park."
+    },
+    "zh-Hant": {
+     "description": "將地層下陷而沒入海中的土地填築重劃而成的街區，包括清新町、臨海町與葛西臨海公園。"
+    },
+    "zh-Hans": {
+     "description": "将地层下陷而没入海中的土地填筑重划而成的街区，包括清新町、临海町与葛西临海公园。"
+    },
+    "ja": {
+     "description": "地盤沈下で水没した土地を埋め立てて区画整理した街。清新町と臨海町、葛西臨海公園からなる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-005",
+   "name": "田園調布地区",
+   "prefecture": "東京都",
+   "address": "東京都大田区",
+   "lat": 35.59689,
+   "lng": 139.66747,
+   "description": "澀澤榮一等人創立的田園都市公司所開發的住宅區，街道自車站前呈半圓放射狀展開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%9C%92%E8%AA%BF%E5%B8%83",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Denenchofu",
+     "description": "A garden suburb developed by a company Shibusawa Eiichi helped found, with streets fanning out from the station."
+    },
+    "zh-Hant": {
+     "description": "澀澤榮一等人創立的田園都市公司所開發的住宅區，街道自車站前呈半圓放射狀展開。"
+    },
+    "zh-Hans": {
+     "description": "涩泽荣一等人创立的田园都市公司所开发的住宅区，街道自车站前呈半圆放射状展开。"
+    },
+    "ja": {
+     "description": "渋沢栄一らの田園都市株式会社が開発した住宅地。駅前から半円の放射状に街路が延びる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-006",
+   "name": "関内周辺地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.44407,
+   "lng": 139.63602,
+   "description": "1859年開港場所在的舊市街，有馬車道、中華街與山下公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%86%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kannai",
+     "description": "The old centre of Yokohama, site of the 1859 treaty port, with Bashamichi, Chinatown and Yamashita Park."
+    },
+    "zh-Hant": {
+     "description": "1859年開港場所在的舊市街，有馬車道、中華街與山下公園。"
+    },
+    "zh-Hans": {
+     "description": "1859年开港场所在的旧市街，有马车道、中华街与山下公园。"
+    },
+    "ja": {
+     "description": "1859年に開かれた開港場にあたる旧市街。馬車道や中華街、山下公園がある。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-007",
+   "name": "岡崎公園周辺地区",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.014222,
+   "lng": 135.782861,
+   "description": "平安神宮、美術館與動物園聚集的文化區，前身為1895年內國勸業博覽會會場，琵琶湖疏水流經其間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%85%AC%E5%9C%92_%28%E4%BA%AC%E9%83%BD%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okazaki Park Area",
+     "description": "A cultural quarter on a former exposition ground, with Heian Jingu, museums and a zoo beside the Lake Biwa Canal."
+    },
+    "zh-Hant": {
+     "description": "平安神宮、美術館與動物園聚集的文化區，前身為1895年內國勸業博覽會會場，琵琶湖疏水流經其間。"
+    },
+    "zh-Hans": {
+     "description": "平安神宫、美术馆与动物园聚集的文化区，前身为1895年内国劝业博览会会场，琵琶湖疏水流经其间。"
+    },
+    "ja": {
+     "description": "平安神宮や美術館、動物園が集まる文化ゾーン。内国勧業博覧会の会場跡で、琵琶湖疏水が流れる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-008",
+   "name": "姫路城周辺地区",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.839444,
+   "lng": 134.693611,
+   "description": "姬路城周邊地區，由車站延伸的大手前通正對世界遺產的白色天守。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeji Castle Area",
+     "description": "The district around Himeji Castle, where the boulevard from the station leads straight towards the white World Heritage keep."
+    },
+    "zh-Hant": {
+     "description": "姬路城周邊地區，由車站延伸的大手前通正對世界遺產的白色天守。"
+    },
+    "zh-Hans": {
+     "description": "姬路城周边地区，由车站延伸的大手前通正对世界遗产的白色天守。"
+    },
+    "ja": {
+     "description": "姫路城の周辺地区。駅から延びる大手前通りの正面に、世界遺産の白い天守を望む。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-009",
+   "name": "呉市都心周辺地区",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.24832,
+   "lng": 132.57042,
+   "description": "吳市的市中心地區。這座港都昔日是海軍的重要據點。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Central Kure",
+     "description": "The centre of Kure, a port city that was once a headquarters of the Imperial Navy."
+    },
+    "zh-Hant": {
+     "description": "吳市的市中心地區。這座港都昔日是海軍的重要據點。"
+    },
+    "zh-Hans": {
+     "description": "吴市的市中心地区。这座港都昔日是海军的重要据点。"
+    },
+    "ja": {
+     "description": "かつて海軍の鎮守府が置かれた港町、呉の中心市街。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-010",
+   "name": "真締川周辺地区",
+   "prefecture": "山口県",
+   "address": "山口県宇部市",
+   "lat": 33.95226,
+   "lng": 131.24629,
+   "description": "流經宇部市中心的真締川，兩岸闢為親水公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%B7%A0%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Majime River Area",
+     "description": "The Majime River through central Ube, with parks laid out along both banks."
+    },
+    "zh-Hant": {
+     "description": "流經宇部市中心的真締川，兩岸闢為親水公園。"
+    },
+    "zh-Hans": {
+     "description": "流经宇部市中心的真缔川，两岸辟为亲水公园。"
+    },
+    "ja": {
+     "description": "宇部の市街を流れる真締川の一帯。両岸に真締川公園が整備されている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-011",
+   "name": "盛岡城址・中津川周辺地区",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.69995,
+   "lng": 141.15011,
+   "description": "盛岡城遺址的公園與流經一旁的中津川，共同構成盛岡市中心的景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Morioka Castle Site and Nakatsu River Area",
+     "description": "The cityscape of central Morioka around the castle ruins park and the Nakatsu River."
+    },
+    "zh-Hant": {
+     "description": "盛岡城遺址的公園與流經一旁的中津川，共同構成盛岡市中心的景觀。"
+    },
+    "zh-Hans": {
+     "description": "盛冈城遗址的公园与流经一旁的中津川，共同构成盛冈市中心的景观。"
+    },
+    "ja": {
+     "description": "盛岡城跡の公園と中津川がつくる、盛岡の中心部の景観。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-012",
+   "name": "千葉市土気南地区",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市",
+   "lat": 35.52349,
+   "lng": 140.26324,
+   "description": "1982年起開發的住宅區「明日見之丘」，人車分離，12座街區公園散布其間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%99%E3%81%BF%E3%81%8C%E4%B8%98",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asumigaoka, Toke Minami District",
+     "description": "Asumigaoka, a planned suburb begun in 1982, with paths kept apart from traffic and 12 neighbourhood parks."
+    },
+    "zh-Hant": {
+     "description": "1982年起開發的住宅區「明日見之丘」，人車分離，12座街區公園散布其間。"
+    },
+    "zh-Hans": {
+     "description": "1982年起开发的住宅区「明日见之丘」，人车分离，12座街区公园散布其间。"
+    },
+    "ja": {
+     "description": "1982年からの区画整理で生まれた住宅地「あすみが丘」。歩車分離の街路と12の街区公園をもつ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-013",
+   "name": "金沢シーサイドタウン住宅地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.36515,
+   "lng": 139.63814,
+   "description": "金澤外海填海興建的住宅區，為安置遷出市中心的工廠員工並紓解住宅不足而規劃。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E5%9C%B0%E5%85%88%E5%9F%8B%E7%AB%8B%E4%BA%8B%E6%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanazawa Seaside Town",
+     "description": "A housing district on reclaimed land, planned alongside factories moved out of central Yokohama."
+    },
+    "zh-Hant": {
+     "description": "金澤外海填海興建的住宅區，為安置遷出市中心的工廠員工並紓解住宅不足而規劃。"
+    },
+    "zh-Hans": {
+     "description": "金泽外海填海兴建的住宅区，为安置迁出市中心的工厂员工并纾解住宅不足而规划。"
+    },
+    "ja": {
+     "description": "金沢の沖を埋め立ててつくられた住宅地。都心部から移った工場の従業員や住宅難に応えて計画された。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-014",
+   "name": "大垣駅周辺地区",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市",
+   "lat": 35.36696,
+   "lng": 136.61798,
+   "description": "有「水都」之稱的大垣市門戶，車站北口設有以自噴泉水打造的親水廣場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9E%A3%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogaki Station Area",
+     "description": "The area around Ogaki Station, gateway to the \"city of water\", with a plaza fed by artesian water."
+    },
+    "zh-Hant": {
+     "description": "有「水都」之稱的大垣市門戶，車站北口設有以自噴泉水打造的親水廣場。"
+    },
+    "zh-Hans": {
+     "description": "有「水都」之称的大垣市门户，车站北口设有以自喷泉水打造的亲水广场。"
+    },
+    "ja": {
+     "description": "「水都」と呼ばれる大垣の玄関口。北口には自噴水を生かした親水広場がある。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-015",
+   "name": "岐阜公園周辺地区",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.433361,
+   "lng": 136.775222,
+   "description": "金華山西麓的公園一帶，有織田信長居館遺址、歷史博物館與登山纜車，山頂可見岐阜城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gifu Park Area",
+     "description": "The foot of Mount Kinka, with the site of Oda Nobunaga's residence, a history museum and the ropeway to Gifu Castle."
+    },
+    "zh-Hant": {
+     "description": "金華山西麓的公園一帶，有織田信長居館遺址、歷史博物館與登山纜車，山頂可見岐阜城。"
+    },
+    "zh-Hans": {
+     "description": "金华山西麓的公园一带，有织田信长居馆遗址、历史博物馆与登山缆车，山顶可见岐阜城。"
+    },
+    "ja": {
+     "description": "金華山のふもと、信長の居館跡や歴史博物館が集まる一帯。ロープウェーで岐阜城へ登れる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-016",
+   "name": "静清地区",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市",
+   "lat": 34.98394,
+   "lng": 138.41262,
+   "description": "以靜岡車站所在的舊靜岡市與舊清水市為中心的市區，兩市如今已合併為靜岡市。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E9%A7%85",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Seisei District, Shizuoka",
+     "description": "The urban area spanning the former cities of Shizuoka and Shimizu, now merged as Shizuoka City."
+    },
+    "zh-Hant": {
+     "description": "以靜岡車站所在的舊靜岡市與舊清水市為中心的市區，兩市如今已合併為靜岡市。"
+    },
+    "zh-Hans": {
+     "description": "以静冈车站所在的旧静冈市与旧清水市为中心的市区，两市如今已合并为静冈市。"
+    },
+    "ja": {
+     "description": "旧静岡市と旧清水市にまたがる市街地。両市は合併し、今は一つの静岡市となっている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-017",
+   "name": "旧居留地地区",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.68833,
+   "lng": 135.19084,
+   "description": "1868年神戶開港後為外國人劃設的街區，至今仍留有近代西洋建築，精品店與百貨林立。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%B1%85%E7%95%99%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Former Foreign Settlement of Kobe",
+     "description": "The district laid out for foreign residents after Kobe's port opened in 1868, where Western-style buildings now house smart shops."
+    },
+    "zh-Hant": {
+     "description": "1868年神戶開港後為外國人劃設的街區，至今仍留有近代西洋建築，精品店與百貨林立。"
+    },
+    "zh-Hans": {
+     "description": "1868年神户开港后为外国人划设的街区，至今仍留有近代西洋建筑，精品店与百货林立。"
+    },
+    "ja": {
+     "description": "1868年の神戸開港にともない外国人のために造成された街区。近代洋風建築が残り、ブランド店や百貨店が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-018",
+   "name": "福山市鞆地区",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.380877,
+   "lng": 133.380327,
+   "description": "自古為等候潮汐的港町，常夜燈、雁木等江戶時代港灣設施完整保存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9E%86%E3%81%AE%E6%B5%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tomo District (Tomonoura)",
+     "description": "An old port where ships waited for the tide, with its Edo-period lighthouse lantern, stone steps and breakwaters all intact."
+    },
+    "zh-Hant": {
+     "description": "自古為等候潮汐的港町，常夜燈、雁木等江戶時代港灣設施完整保存至今。"
+    },
+    "zh-Hans": {
+     "description": "自古为等候潮汐的港町，常夜灯、雁木等江户时代港湾设施完整保存至今。"
+    },
+    "ja": {
+     "description": "古くから「潮待ちの港」として知られた町。常夜燈や雁木など江戸時代の港湾施設がそろって残る。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-019",
+   "name": "松江城周辺地区",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.474978,
+   "lng": 133.050556,
+   "description": "堀尾氏於江戶時代初期在宍道湖畔龜田山興建的城，又稱千鳥城，國寶天守為山陰地區唯一現存的原始天守。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsue Castle",
+     "description": "A castle by Lake Shinji, built by the Horio clan. Its keep, a National Treasure, is the only original one in the San'in region."
+    },
+    "zh-Hant": {
+     "description": "堀尾氏於江戶時代初期在宍道湖畔龜田山興建的城，又稱千鳥城，國寶天守為山陰地區唯一現存的原始天守。"
+    },
+    "zh-Hans": {
+     "description": "堀尾氏于江户时代初期在宍道湖畔龟田山兴建的城，又称千鸟城，国宝天守为山阴地区唯一现存的原始天守。"
+    },
+    "ja": {
+     "description": "江戸時代に堀尾氏が宍道湖に近い亀田山に築いた城。別名千鳥城。天守は山陰で唯一の現存天守で、国宝に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-020",
+   "name": "東山手地区・南山手地区景観形成地区",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.733367,
+   "lng": 129.869055,
+   "description": "長崎開港後的外國人居留地，山丘上保存洋館與石板坡道，哥拉巴園即位於南山手。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%90%E3%83%BC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashiyamate and Minamiyamate",
+     "description": "Hills of the old foreign settlement, with Western-style houses, stone-paved slopes and Glover Garden."
+    },
+    "zh-Hant": {
+     "description": "長崎開港後的外國人居留地，山丘上保存洋館與石板坡道，哥拉巴園即位於南山手。"
+    },
+    "zh-Hans": {
+     "description": "长崎开港后的外国人居留地，山丘上保存洋馆与石板坡道，哥拉巴园即位于南山手。"
+    },
+    "ja": {
+     "description": "開港後の外国人居留地。丘に洋館や石畳の坂が残り、南山手にはグラバー園がある。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-021",
+   "name": "帯広の森地区",
+   "prefecture": "北海道",
+   "address": "北海道帯広市",
+   "lat": 42.89083,
+   "lng": 143.150373,
+   "description": "1975年起由市民親手植樹、環繞市區的森林帶，重現開拓前的十勝林相。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E5%BA%83%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obihiro no Mori (Forest of Obihiro)",
+     "description": "A belt of forest around the city, planted by citizens under a 1975 plan to bring back the woods lost to settlement."
+    },
+    "zh-Hant": {
+     "description": "1975年起由市民親手植樹、環繞市區的森林帶，重現開拓前的十勝林相。"
+    },
+    "zh-Hans": {
+     "description": "1975年起由市民亲手植树、环绕市区的森林带，重现开拓前的十胜林相。"
+    },
+    "ja": {
+     "description": "開拓前の森を市民の手でよみがえらせようと、1975年の計画をもとに植樹を続けてきた市街を囲む森。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-022",
+   "name": "筑波研究学園都市都心地区",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.08258,
+   "lng": 140.11199,
+   "description": "以研究機構與大學為核心規劃的都市中心，行人專用步道與天橋把人車分離，周邊綠意盎然。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E7%A0%94%E7%A9%B6%E5%AD%A6%E5%9C%92%E9%83%BD%E5%B8%82",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsukuba Science City Center",
+     "description": "The centre of a planned science city, where a network of pedestrian decks keeps walkers apart from traffic."
+    },
+    "zh-Hant": {
+     "description": "以研究機構與大學為核心規劃的都市中心，行人專用步道與天橋把人車分離，周邊綠意盎然。"
+    },
+    "zh-Hans": {
+     "description": "以研究机构与大学为核心规划的都市中心，行人专用步道与天桥把人车分离，周边绿意盎然。"
+    },
+    "ja": {
+     "description": "研究機関と大学を核に計画された都市の中心部。歩行者専用のペデストリアンデッキで歩車を分けている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-023",
+   "name": "山手地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.43768,
+   "lng": 139.64966,
+   "description": "1867年設置外國人居留地的山丘，有外國人墓地、港見丘公園與多座洋樓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%89%8B_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamate",
+     "description": "A hillside set aside for foreign residents in 1867, with their cemetery, Western-style houses and a harbour-view park."
+    },
+    "zh-Hant": {
+     "description": "1867年設置外國人居留地的山丘，有外國人墓地、港見丘公園與多座洋樓。"
+    },
+    "zh-Hans": {
+     "description": "1867年设置外国人居留地的山丘，有外国人墓地、港见丘公园与多座洋楼。"
+    },
+    "ja": {
+     "description": "1867年に外国人居留地が置かれた丘。外国人墓地や港の見える丘公園、西洋館が点在する。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-024",
+   "name": "若宮大路周辺地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.31566,
+   "lng": 139.54984,
+   "description": "鎌倉的主要街道與周邊街區，古老參道兩旁商店林立，春天櫻花盛開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E5%AE%AE%E5%A4%A7%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakamiya Oji District",
+     "description": "Kamakura's main street and its surroundings, where shops line an old shrine approach planted with cherry trees."
+    },
+    "zh-Hant": {
+     "description": "鎌倉的主要街道與周邊街區，古老參道兩旁商店林立，春天櫻花盛開。"
+    },
+    "zh-Hans": {
+     "description": "镰仓的主要街道与周边街区，古老参道两旁商店林立，春天樱花盛开。"
+    },
+    "ja": {
+     "description": "鎌倉の目抜き通りとその周辺。古い参道に沿って店が並び、春には桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-025",
+   "name": "久屋大通地区",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.173791,
+   "lng": 136.908165,
+   "description": "名古屋中心的百米道路，以樟樹等綠意聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%B1%8B%E5%A4%A7%E9%80%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hisaya-odori Avenue",
+     "description": "Nagoya's 100-metre-wide boulevard, green with camphor trees."
+    },
+    "zh-Hant": {
+     "description": "名古屋中心的百米道路，以樟樹等綠意聞名。"
+    },
+    "zh-Hans": {
+     "description": "名古屋中心的百米道路，以樟树等绿意闻名。"
+    },
+    "ja": {
+     "description": "名古屋の中心を貫く100m道路。クスノキなどの緑が豊か。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-026",
+   "name": "御堂筋沿道地区",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.68401,
+   "lng": 135.50065,
+   "description": "貫穿大阪市中心的大道，昔日沿街建築限高31公尺，形成整齊的天際線，約970棵銀杏成行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%A0%82%E7%AD%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Midosuji Boulevard Area",
+     "description": "Osaka's central boulevard, where a former 31 m height limit gave an even skyline above rows of some 970 ginkgo trees."
+    },
+    "zh-Hant": {
+     "description": "貫穿大阪市中心的大道，昔日沿街建築限高31公尺，形成整齊的天際線，約970棵銀杏成行。"
+    },
+    "zh-Hans": {
+     "description": "贯穿大阪市中心的大道，昔日沿街建筑限高31公尺，形成整齐的天际线，约970棵银杏成行。"
+    },
+    "ja": {
+     "description": "大阪の都心を南北に貫く大通り。かつて沿道の建物は高さ31mにそろえられ、約970本のイチョウ並木とともに景観をつくった。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-027",
+   "name": "神戸ハーバーランド地区",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.678512,
+   "lng": 135.180311,
+   "description": "將舊國鐵湊川貨運站與沿岸工廠約23公頃的舊址再開發而成的海濱街區，1992年開幕。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobe Harborland",
+     "description": "A waterfront district opened in 1992 on about 23 ha of former freight yards and factories."
+    },
+    "zh-Hant": {
+     "description": "將舊國鐵湊川貨運站與沿岸工廠約23公頃的舊址再開發而成的海濱街區，1992年開幕。"
+    },
+    "zh-Hans": {
+     "description": "将旧国铁凑川货运站与沿岸工厂约23公顷的旧址再开发而成的海滨街区，1992年开幕。"
+    },
+    "ja": {
+     "description": "旧国鉄湊川貨物駅や沿岸の工場の跡地約23haを再開発した臨海の街。1992年に街開きした。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-028",
+   "name": "奈良公園地区",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685556,
+   "lng": 135.843333,
+   "description": "面積約502公頃，鄰接東大寺、興福寺與春日大社，為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nara Park",
+     "description": "A 502 ha park beside Todai-ji, Kofuku-ji and Kasuga Taisha, a national Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "面積約502公頃，鄰接東大寺、興福寺與春日大社，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "面积约502公顷，邻接东大寺、兴福寺与春日大社，为国家名胜。"
+    },
+    "ja": {
+     "description": "総面積約502ha。東大寺、興福寺、春日大社に接する、国の名勝の公園。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-029",
+   "name": "柳川城堀地区",
+   "prefecture": "福岡県",
+   "address": "福岡県柳川市",
+   "lat": 33.16098,
+   "lng": 130.40118,
+   "description": "以水鄉聞名的城下町。昔日守護柳川城的護城河，至今仍縱橫市街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E5%B7%9D%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yanagawa Castle Moat District",
+     "description": "A castle town still threaded by the web of moats that once protected Yanagawa Castle."
+    },
+    "zh-Hant": {
+     "description": "以水鄉聞名的城下町。昔日守護柳川城的護城河，至今仍縱橫市街。"
+    },
+    "zh-Hans": {
+     "description": "以水乡闻名的城下町。昔日守护柳川城的护城河，至今仍纵横市街。"
+    },
+    "ja": {
+     "description": "城の堀が今も縦横に巡る水郷の町。掘割に守られた柳川城の城下町として栄えた。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-030",
+   "name": "臼杵地区",
+   "prefecture": "大分県",
+   "address": "大分県臼杵市",
+   "lat": 33.11836,
+   "lng": 131.79806,
+   "description": "以「二王座歷史之道」為代表、保留城下町風貌的街區，「臼杵竹宵」活動時以竹燈點亮街道。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usuki Townscape",
+     "description": "Old castle-town streets around the Nioza Historic Road, lit with bamboo lanterns during the Usuki Takeyoi festival."
+    },
+    "zh-Hant": {
+     "description": "以「二王座歷史之道」為代表、保留城下町風貌的街區，「臼杵竹宵」活動時以竹燈點亮街道。"
+    },
+    "zh-Hans": {
+     "description": "以「二王座历史之道」为代表、保留城下町风貌的街区，「臼杵竹宵」活动时以竹灯点亮街道。"
+    },
+    "ja": {
+     "description": "「二王座歴史の道」をはじめ城下町の面影を残す町並み。「うすき竹宵」では竹ぼんぼりの明かりがともる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-031",
+   "name": "花巻駅周辺地区",
+   "prefecture": "岩手県",
+   "address": "岩手県花巻市",
+   "lat": 39.39373,
+   "lng": 141.11028,
+   "description": "東北本線與釜石線交會的花卷車站周邊街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B7%BB%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hanamaki Station Area",
+     "description": "The district around Hanamaki Station, where the Tohoku Main Line meets the Kamaishi Line."
+    },
+    "zh-Hant": {
+     "description": "東北本線與釜石線交會的花卷車站周邊街區。"
+    },
+    "zh-Hans": {
+     "description": "东北本线与釜石线交会的花卷车站周边街区。"
+    },
+    "ja": {
+     "description": "東北本線と釜石線が乗り入れる花巻駅の周辺の街並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-032",
+   "name": "内町地区",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.600508,
+   "lng": 140.561425,
+   "description": "角館的武家屋敷町，為重要傳統建造物群保存地區，黑牆與垂枝櫻相映。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A7%92%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakunodate Uchimachi Samurai District",
+     "description": "The samurai quarter of Kakunodate, a preservation district of black fences and weeping cherries."
+    },
+    "zh-Hant": {
+     "description": "角館的武家屋敷町，為重要傳統建造物群保存地區，黑牆與垂枝櫻相映。"
+    },
+    "zh-Hans": {
+     "description": "角馆的武家屋敷町，为重要传统建造物群保存地区，黑墙与垂枝樱相映。"
+    },
+    "ja": {
+     "description": "角館の武家屋敷町。重要伝統的建造物群保存地区で、黒塀とシダレザクラの通りが続く。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-033",
+   "name": "足利学校・鑁阿寺周辺地区",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.336,
+   "lng": 139.45334,
+   "description": "中世學府足利學校與足利氏館舊址鑁阿寺相鄰的歷史街區，鑁阿寺本堂為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E5%AD%A6%E6%A0%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashikaga School and Bannaji Temple Area",
+     "description": "The streets around the medieval Ashikaga School and Bannaji, a temple on the moated site of the Ashikaga residence with a National Treasure hall."
+    },
+    "zh-Hant": {
+     "description": "中世學府足利學校與足利氏館舊址鑁阿寺相鄰的歷史街區，鑁阿寺本堂為國寶。"
+    },
+    "zh-Hans": {
+     "description": "中世学府足利学校与足利氏馆旧址鑁阿寺相邻的历史街区，鑁阿寺本堂为国宝。"
+    },
+    "ja": {
+     "description": "中世の学府の足利学校と、足利氏の館跡に立つ鑁阿寺を中心とした町並み。鑁阿寺の本堂は国宝。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-034",
+   "name": "駅前・歴史文化ゾーン地区",
+   "prefecture": "長野県",
+   "address": "長野県小布施町",
+   "lat": 36.694151,
+   "lng": 138.317015,
+   "description": "小布施町的車站前與歷史文化區，街區中有收藏葛飾北齋肉筆畫的北齋館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%8E%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obuse Station and Historic Quarter",
+     "description": "The station front and historic quarter of Obuse, a town that has built its streetscape around its ties to Hokusai."
+    },
+    "zh-Hant": {
+     "description": "小布施町的車站前與歷史文化區，街區中有收藏葛飾北齋肉筆畫的北齋館。"
+    },
+    "zh-Hans": {
+     "description": "小布施町的车站前与历史文化区，街区中有收藏葛饰北斋肉笔画的北斋馆。"
+    },
+    "ja": {
+     "description": "小布施町の駅前から北斎館の一帯。北斎ゆかりの歴史を生かした町づくりが進められている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-035",
+   "name": "創造の丘ナシオン地区",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.83034,
+   "lng": 135.31434,
+   "description": "西宮名鹽的山坡新住宅區，從車站出發的斜行電梯高低差達60公尺，由建築師遠藤剛生參與規劃。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%AE%AE%E5%90%8D%E5%A1%A9%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sozo no Oka Nasion, Nishinomiya Najio New Town",
+     "description": "A hillside new town at Nishinomiya-Najio, planned with architect Takao Endo and served by an inclined lift climbing 60 m from the station."
+    },
+    "zh-Hant": {
+     "description": "西宮名鹽的山坡新住宅區，從車站出發的斜行電梯高低差達60公尺，由建築師遠藤剛生參與規劃。"
+    },
+    "zh-Hans": {
+     "description": "西宫名盐的山坡新住宅区，从车站出发的斜行电梯高低差达60公尺，由建筑师远藤刚生参与规划。"
+    },
+    "ja": {
+     "description": "西宮名塩の南斜面に広がるニュータウン。駅から続く高低差60mの斜行エレベーターが特徴で、建築家の遠藤剛生が計画に加わった。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-036",
+   "name": "今井地区",
+   "prefecture": "奈良県",
+   "address": "奈良県橿原市",
+   "lat": 34.505293,
+   "lng": 135.789468,
+   "description": "中世時以壕溝與土壘環繞防禦的聚落，後來發展為自治都市，至今仍保存大片江戶時代的町家。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E4%BA%95%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Imaicho",
+     "description": "A town that began as a moated settlement defending itself in the Middle Ages and later governed its own affairs. Many old merchant houses survive."
+    },
+    "zh-Hant": {
+     "description": "中世時以壕溝與土壘環繞防禦的聚落，後來發展為自治都市，至今仍保存大片江戶時代的町家。"
+    },
+    "zh-Hans": {
+     "description": "中世时以壕沟与土垒环绕防御的聚落，后来发展为自治都市，至今仍保存大片江户时代的町家。"
+    },
+    "ja": {
+     "description": "濠と土塁をめぐらせた中世の環濠集落に始まり、自治都市として栄えた町。江戸時代からの町家が数多く残る。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-037",
+   "name": "津和野町後田地区",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.46768,
+   "lng": 131.77403,
+   "description": "津和野城跡山腳下的後田地區，為舊城下町所在的市街。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ushiroda District, Tsuwano",
+     "description": "The Ushiroda district at the foot of Tsuwano's castle hill, part of the old castle town."
+    },
+    "zh-Hant": {
+     "description": "津和野城跡山腳下的後田地區，為舊城下町所在的市街。"
+    },
+    "zh-Hans": {
+     "description": "津和野城迹山脚下的后田地区，为旧城下町所在的市街。"
+    },
+    "ja": {
+     "description": "津和野城跡のふもとに広がる、旧城下町・後田の町並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-038",
+   "name": "萩市堀内地区",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.41454,
+   "lng": 131.38496,
+   "description": "萩城三之丸舊址的武家町，土牆內探出夏蜜柑樹，1976年選定為重要傳統建築群保存地區。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Horiuchi District, Hagi",
+     "description": "The former samurai quarter of Hagi Castle, where summer orange trees show above earthen walls. A protected historic district since 1976."
+    },
+    "zh-Hant": {
+     "description": "萩城三之丸舊址的武家町，土牆內探出夏蜜柑樹，1976年選定為重要傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "萩城三之丸旧址的武家町，土墙内探出夏蜜柑树，1976年选定为重要传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "萩城の三の丸にあたる旧武家町。土塀越しに夏みかんの木がのぞく。1976年に重要伝統的建造物群保存地区に選定された。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-039",
+   "name": "脇町市街地景観形成地区",
+   "prefecture": "徳島県",
+   "address": "徳島県美馬市",
+   "lat": 34.06801,
+   "lng": 134.14648,
+   "description": "約430公尺長的老街，屋簷兩端設有稱為「卯建」的白灰泥防火牆，江戶至昭和初期民家並列。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%84%87%E7%94%BA%E5%8D%97%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakimachi Townscape Area",
+     "description": "A 430 m street of old merchant houses with udatsu, plastered firewalls that jut out from the upper floors."
+    },
+    "zh-Hant": {
+     "description": "約430公尺長的老街，屋簷兩端設有稱為「卯建」的白灰泥防火牆，江戶至昭和初期民家並列。"
+    },
+    "zh-Hans": {
+     "description": "约430公尺长的老街，屋簷两端设有称为「卯建」的白灰泥防火墙，江户至昭和初期民家并列。"
+    },
+    "ja": {
+     "description": "約430mの通りに江戸中期から昭和初期の民家が並ぶ。2階の両端に張り出す漆喰の防火壁「うだつ」が特徴。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-040",
+   "name": "上郡地区",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県南九州市",
+   "lat": 31.37878,
+   "lng": 130.44502,
+   "description": "知覽武家宅邸街周邊的街區，石牆與羅漢松樹籬沿路延伸，保留舊時武士聚落風貌。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamigori District, Chiran",
+     "description": "The streets around Chiran's samurai lane, lined with stone walls and clipped hedges of yew pine."
+    },
+    "zh-Hant": {
+     "description": "知覽武家宅邸街周邊的街區，石牆與羅漢松樹籬沿路延伸，保留舊時武士聚落風貌。"
+    },
+    "zh-Hans": {
+     "description": "知览武家宅邸街周边的街区，石墙与罗汉松树篱沿路延伸，保留旧时武士聚落风貌。"
+    },
+    "ja": {
+     "description": "知覧の武家屋敷通りとその周辺。石垣とイヌマキの生け垣が続き、武士の集落の面影を残す。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-041",
+   "name": "金山地区",
+   "prefecture": "山形県",
+   "address": "山形県金山町",
+   "lat": 38.88372,
+   "lng": 140.34037,
+   "description": "以金山杉與白牆建造的「金山型住宅」街景，錦鯉悠游於石砌水路「大堰」。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaneyama Townscape",
+     "description": "A townscape of white-walled houses built with local cedar, with carp swimming in the stone-lined Ozeki channel."
+    },
+    "zh-Hant": {
+     "description": "以金山杉與白牆建造的「金山型住宅」街景，錦鯉悠游於石砌水路「大堰」。"
+    },
+    "zh-Hans": {
+     "description": "以金山杉与白墙建造的「金山型住宅」街景，锦鲤悠游于石砌水路「大堰」。"
+    },
+    "ja": {
+     "description": "金山杉と白壁の「金山型住宅」が並ぶ町並み。石造りの水路「大堰」には錦鯉が泳ぐ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-042",
+   "name": "栃木市歴史的町並み景観形成地区",
+   "prefecture": "栃木県",
+   "address": "栃木県栃木市",
+   "lat": 36.38042,
+   "lng": 139.73358,
+   "description": "因巴波川河運而興盛的商都，市區保留許多倉庫式建築，人稱「藏之街」。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tochigi City Historic District",
+     "description": "A merchant town built on river trade, known as the \"town of storehouses\" for its many surviving kura buildings."
+    },
+    "zh-Hant": {
+     "description": "因巴波川河運而興盛的商都，市區保留許多倉庫式建築，人稱「藏之街」。"
+    },
+    "zh-Hans": {
+     "description": "因巴波川河运而兴盛的商都，市区保留许多仓库式建筑，人称「藏之街」。"
+    },
+    "ja": {
+     "description": "巴波川の舟運で栄えた商都。蔵造りの建物が多く残り、「蔵の街」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-043",
+   "name": "新浦安駅周辺地区",
+   "prefecture": "千葉県",
+   "address": "千葉県浦安市",
+   "lat": 35.64943,
+   "lng": 139.91262,
+   "description": "1988年車站開業後形成的灣岸街區，商場、旅館與高層住宅林立。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%B5%A6%E5%AE%89%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shin-Urayasu Station Area",
+     "description": "A bayside district of shops, hotels and apartment blocks around a station opened in 1988."
+    },
+    "zh-Hant": {
+     "description": "1988年車站開業後形成的灣岸街區，商場、旅館與高層住宅林立。"
+    },
+    "zh-Hans": {
+     "description": "1988年车站开业后形成的湾岸街区，商场、旅馆与高层住宅林立。"
+    },
+    "ja": {
+     "description": "1988年の駅開業とともに開けた湾岸の街。商業施設やホテル、集合住宅が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-044",
+   "name": "ファインヒルいなぎ向陽台地区",
+   "prefecture": "東京都",
+   "address": "東京都稲城市",
+   "lat": 35.63836,
+   "lng": 139.48902,
+   "description": "多摩新城後期開發的住宅區，高、中、低層住宅順應丘陵地形配置，電線地下化。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%91%E9%99%BD%E5%8F%B0_%28%E7%A8%B2%E5%9F%8E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fine Hill Inagi Koyodai",
+     "description": "A late-built part of Tama New Town, with homes of different heights stepped along the hills and no overhead wires."
+    },
+    "zh-Hant": {
+     "description": "多摩新城後期開發的住宅區，高、中、低層住宅順應丘陵地形配置，電線地下化。"
+    },
+    "zh-Hans": {
+     "description": "多摩新城后期开发的住宅区，高、中、低层住宅顺应丘陵地形配置，电线地下化。"
+    },
+    "ja": {
+     "description": "多摩ニュータウン後期の住宅地。丘の地形に沿って高・中・低層の住宅を配し、電柱をなくした。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-045",
+   "name": "恵比寿ガーデンプレイス地区",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区、東京都目黒区",
+   "lat": 35.642042,
+   "lng": 139.71356,
+   "description": "札幌啤酒惠比壽工廠舊址再開發的街區，1994年開幕，六成用地為綠意盎然的空地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E6%AF%94%E5%AF%BF%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yebisu Garden Place",
+     "description": "A complex opened in 1994 on the site of a Sapporo brewery, with 60 percent of the land left open and planted with greenery."
+    },
+    "zh-Hant": {
+     "description": "札幌啤酒惠比壽工廠舊址再開發的街區，1994年開幕，六成用地為綠意盎然的空地。"
+    },
+    "zh-Hans": {
+     "description": "札幌啤酒惠比寿工厂旧址再开发的街区，1994年开幕，六成用地为绿意盎然的空地。"
+    },
+    "ja": {
+     "description": "サッポロビールの工場跡地を再開発し、1994年に開業した街。敷地の6割を空地とし、緑を多く配した。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-046",
+   "name": "掛川城天守閣・城下町風街づくり地区",
+   "prefecture": "静岡県",
+   "address": "静岡県掛川市",
+   "lat": 34.775417,
+   "lng": 138.014733,
+   "description": "以1994年木造復原的掛川城天守為中心的市區，建築採斜屋頂與黑白等沉穩色調，營造城下町風貌。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%8E%9B%E5%B7%9D%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakegawa Castle Town District",
+     "description": "The town centre around Kakegawa Castle, whose keep was rebuilt in wood in 1994, with sloping roofs and mainly black and white facades in castle-town style."
+    },
+    "zh-Hant": {
+     "description": "以1994年木造復原的掛川城天守為中心的市區，建築採斜屋頂與黑白等沉穩色調，營造城下町風貌。"
+    },
+    "zh-Hans": {
+     "description": "以1994年木造复原的挂川城天守为中心的市区，建筑采斜屋顶与黑白等沉稳色调，营造城下町风貌。"
+    },
+    "ja": {
+     "description": "1994年に木造で復元された掛川城天守を中心とする市街地。傾斜屋根や白・黒を基調とする外観で、城下町らしい町並みをつくっている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-047",
+   "name": "大津湖岸なぎさ公園地区",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.007118,
+   "lng": 135.877578,
+   "description": "大津港以東沿琵琶湖延伸4.8公里的細長公園，有草坪廣場、觀景平台與沙灘，適合湖畔散步。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E6%B9%96%E5%B2%B8%E3%81%AA%E3%81%8E%E3%81%95%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otsu Kogan Nagisa Park",
+     "description": "A slender park running 4.8 km along Lake Biwa from Otsu Port, with lawns, a lookout plaza and a sandy beach."
+    },
+    "zh-Hant": {
+     "description": "大津港以東沿琵琶湖延伸4.8公里的細長公園，有草坪廣場、觀景平台與沙灘，適合湖畔散步。"
+    },
+    "zh-Hans": {
+     "description": "大津港以东沿琵琶湖延伸4.8公里的细长公园，有草坪广场、观景平台与沙滩，适合湖畔散步。"
+    },
+    "ja": {
+     "description": "大津港の東から琵琶湖畔に4.8km続く細長い公園。芝生の広場や展望のよいプラザ、砂浜が連なる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-048",
+   "name": "広島市中央公園地区",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.401389,
+   "lng": 132.454667,
+   "description": "廣島城所在的市中心綠地，城堡一帶為歷史區，並設有文化藝術設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Central Park",
+     "description": "A green area in the city centre that takes in Hiroshima Castle as well as cultural facilities."
+    },
+    "zh-Hant": {
+     "description": "廣島城所在的市中心綠地，城堡一帶為歷史區，並設有文化藝術設施。"
+    },
+    "zh-Hans": {
+     "description": "广岛城所在的市中心绿地，城堡一带为历史区，并设有文化艺术设施。"
+    },
+    "ja": {
+     "description": "広島城を含む都心の緑地。城の一帯は歴史ゾーンとされ、文化・芸術の施設も集まる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-049",
+   "name": "下松タウンセンター周辺地区",
+   "prefecture": "山口県",
+   "address": "山口県下松市",
+   "lat": 34.01849,
+   "lng": 131.86308,
+   "description": "1993年開幕的購物中心（今YOU ME Town下松）與市立文化設施一帶的市街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%82%81%E3%82%BF%E3%82%A6%E3%83%B3%E4%B8%8B%E6%9D%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kudamatsu Town Center Area",
+     "description": "A town centre built around a shopping mall opened in 1993, now YOU ME Town Kudamatsu, and city cultural facilities."
+    },
+    "zh-Hant": {
+     "description": "1993年開幕的購物中心（今YOU ME Town下松）與市立文化設施一帶的市街。"
+    },
+    "zh-Hans": {
+     "description": "1993年开幕的购物中心（今YOU ME Town下松）与市立文化设施一带的市街。"
+    },
+    "ja": {
+     "description": "1993年開業の商業施設（現・ゆめタウン下松）と市の文化施設を中心に整備された街区。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-050",
+   "name": "高松中央通りプロムナード周辺地区",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.34139,
+   "lng": 134.04778,
+   "description": "高松市中心的主幹道，全長約2.4公里，中央分隔帶種植成排大樟樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A_%28%E9%AB%98%E6%9D%BE%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takamatsu Chuo-dori Promenade",
+     "description": "Takamatsu's 2.4 km main street from the port to Ritsurin Garden, with a line of great camphor trees down the middle."
+    },
+    "zh-Hant": {
+     "description": "高松市中心的主幹道，全長約2.4公里，中央分隔帶種植成排大樟樹。"
+    },
+    "zh-Hans": {
+     "description": "高松市中心的主干道，全长约2.4公里，中央分隔带种植成排大樟树。"
+    },
+    "ja": {
+     "description": "高松の中心を南北に貫く約2.4kmのメインストリート。中央分離帯にクスノキの大木が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-051",
+   "name": "小樽運河とその周辺地区",
+   "prefecture": "北海道",
+   "address": "北海道小樽市",
+   "lat": 43.204727,
+   "lng": 140.999426,
+   "description": "1986年整修完成的運河散步道，沿途有63盞煤氣燈與木骨石造倉庫群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otaru Canal and Surroundings",
+     "description": "A canalside promenade finished in 1986, lined with 63 gas lamps and old stone warehouses."
+    },
+    "zh-Hant": {
+     "description": "1986年整修完成的運河散步道，沿途有63盞煤氣燈與木骨石造倉庫群。"
+    },
+    "zh-Hans": {
+     "description": "1986年整修完成的运河散步道，沿途有63盏煤气灯与木骨石造仓库群。"
+    },
+    "ja": {
+     "description": "1986年に整備された運河沿いの散策路。63基のガス灯と木骨石造の倉庫群が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-052",
+   "name": "千葉ニュータウン都心ビジネスモール地区",
+   "prefecture": "千葉県",
+   "address": "千葉県印西市",
+   "lat": 35.80723,
+   "lng": 140.11986,
+   "description": "千葉新城的中心商務區，眾多企業進駐車站周邊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba New Town Business Mall",
+     "description": "The central business district of Chiba New Town, where many companies have set up around the station."
+    },
+    "zh-Hant": {
+     "description": "千葉新城的中心商務區，眾多企業進駐車站周邊。"
+    },
+    "zh-Hans": {
+     "description": "千叶新城的中心商务区，众多企业进驻车站周边。"
+    },
+    "ja": {
+     "description": "千葉ニュータウンの中心にあるビジネス街。駅の周辺に多くの企業が進出している。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-053",
+   "name": "リバーピア吾妻橋周辺地区",
+   "prefecture": "東京都",
+   "address": "東京都墨田区",
+   "lat": 35.71037,
+   "lng": 139.80122,
+   "description": "朝日啤酒吾妻橋工廠舊址再開發的高樓群，有墨田區公所與朝日集團總部，為隅田川畔代表景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%90%E3%83%BC%E3%83%94%E3%82%A2%E5%90%BE%E5%A6%BB%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "River Pier Azumabashi",
+     "description": "Towers on the site of an Asahi brewery beside the Sumida River, housing the ward office and Asahi's headquarters."
+    },
+    "zh-Hant": {
+     "description": "朝日啤酒吾妻橋工廠舊址再開發的高樓群，有墨田區公所與朝日集團總部，為隅田川畔代表景觀。"
+    },
+    "zh-Hans": {
+     "description": "朝日啤酒吾妻桥工厂旧址再开发的高楼群，有墨田区公所与朝日集团总部，为隅田川畔代表景观。"
+    },
+    "ja": {
+     "description": "アサヒビール吾妻橋工場の跡地に建つ高層ビル群。墨田区役所やアサヒグループ本社が並ぶ隅田川の景観。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-054",
+   "name": "県庁・市役所周辺地区",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.695294,
+   "lng": 137.211656,
+   "description": "以1935年完工的富山縣廳舍為中心的官廳街，縣政府與市政府比鄰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%9C%8C%E5%BA%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama Prefectural Office and City Hall District",
+     "description": "Toyama's civic district around the prefectural office building of 1935 and the city hall."
+    },
+    "zh-Hant": {
+     "description": "以1935年完工的富山縣廳舍為中心的官廳街，縣政府與市政府比鄰。"
+    },
+    "zh-Hans": {
+     "description": "以1935年完工的富山县厅舍为中心的官厅街，县政府与市政府比邻。"
+    },
+    "ja": {
+     "description": "1935年完成の富山県庁舎と市役所を中心とする官庁街。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-055",
+   "name": "兼六園周辺文化ゾーン地区",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.561944,
+   "lng": 136.6625,
+   "description": "以兼六園為中心，金澤城遺址與文化設施匯集的地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%BC%E5%85%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kenrokuen Cultural Zone",
+     "description": "The district around Kenrokuen Garden, where Kanazawa's castle grounds and cultural institutions stand together."
+    },
+    "zh-Hant": {
+     "description": "以兼六園為中心，金澤城遺址與文化設施匯集的地區。"
+    },
+    "zh-Hans": {
+     "description": "以兼六园为中心，金泽城遗址与文化设施汇集的地区。"
+    },
+    "ja": {
+     "description": "兼六園を中心に、金沢城跡や文化施設が集まる地区。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-056",
+   "name": "沼津御用邸記念公園周辺地区",
+   "prefecture": "静岡県",
+   "address": "静岡県沼津市",
+   "lat": 35.073229,
+   "lng": 138.871816,
+   "description": "1893年為大正天皇靜養而建的御用邸舊址，1970年改為公園，松林與駿河灣沙灘相連。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E5%BE%A1%E7%94%A8%E9%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Numazu Imperial Villa Memorial Park Area",
+     "description": "The site of an imperial villa built in 1893 for the future Emperor Taisho, now a park among pines beside Suruga Bay."
+    },
+    "zh-Hant": {
+     "description": "1893年為大正天皇靜養而建的御用邸舊址，1970年改為公園，松林與駿河灣沙灘相連。"
+    },
+    "zh-Hans": {
+     "description": "1893年为大正天皇静养而建的御用邸旧址，1970年改为公园，松林与骏河湾沙滩相连。"
+    },
+    "ja": {
+     "description": "1893年に大正天皇の静養のため造られた御用邸の跡。1970年に公園となり、松林が駿河湾の浜へ続く。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-057",
+   "name": "奈良町地区",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.67727,
+   "lng": 135.83026,
+   "description": "以元興寺舊境內為中心的老街區，中世以後各種產業興起，江戶時代因工商業繁榮，至今保有歷史街景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%82%89%E3%81%BE%E3%81%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naramachi",
+     "description": "An old quarter that grew up on the former grounds of Gangoji Temple and became a busy merchant and craft town in the Edo period."
+    },
+    "zh-Hant": {
+     "description": "以元興寺舊境內為中心的老街區，中世以後各種產業興起，江戶時代因工商業繁榮，至今保有歷史街景。"
+    },
+    "zh-Hans": {
+     "description": "以元兴寺旧境内为中心的老街区，中世以后各种产业兴起，江户时代因工商业繁荣，至今保有历史街景。"
+    },
+    "ja": {
+     "description": "元興寺の旧境内を中心に広がる古い町。中世以降さまざまな産業が興り、江戸時代には商工業の町として栄えた。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-058",
+   "name": "福山城周辺地区",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.491039,
+   "lng": 133.361122,
+   "description": "福山站旁的福山城一帶，從新幹線月台可近望天守與伏見櫓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%9F%8E_%28%E5%82%99%E5%BE%8C%E5%9B%BD%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuyama Castle Area",
+     "description": "The area around Fukuyama Castle, whose keep and Fushimi Turret can be seen up close from the Shinkansen platforms."
+    },
+    "zh-Hant": {
+     "description": "福山站旁的福山城一帶，從新幹線月台可近望天守與伏見櫓。"
+    },
+    "zh-Hans": {
+     "description": "福山站旁的福山城一带，从新干线月台可近望天守与伏见橹。"
+    },
+    "ja": {
+     "description": "福山駅のすぐそばにある福山城の周辺。新幹線のホームから天守や伏見櫓を間近に望める。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-059",
+   "name": "高知市中心市街地区",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.55994,
+   "lng": 133.54264,
+   "description": "以播磨屋橋一帶為中心的高知市街。填平的堀川上建成公園，並重現了朱紅色的橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A3%A8%E5%B1%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Central Kochi and Harimaya Bridge",
+     "description": "Downtown Kochi around Harimaya Bridge, where a park with a rebuilt vermilion bridge follows the old canal."
+    },
+    "zh-Hant": {
+     "description": "以播磨屋橋一帶為中心的高知市街。填平的堀川上建成公園，並重現了朱紅色的橋。"
+    },
+    "zh-Hans": {
+     "description": "以播磨屋桥一带为中心的高知市街。填平的堀川上建成公园，并重现了朱红色的桥。"
+    },
+    "ja": {
+     "description": "播磨屋橋を中心とする高知の市街。埋め立てた堀川の跡が公園となり、朱塗りの橋が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-060",
+   "name": "シーサイドももち地区",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.59327,
+   "lng": 130.35149,
+   "description": "1980年代填海造成的海濱新區，1989年亞太博覽會的會場，福岡塔與博物館林立。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E3%82%82%E3%82%82%E3%81%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seaside Momochi",
+     "description": "A seafront district built on land reclaimed in the 1980s, home to Fukuoka Tower and the city museum."
+    },
+    "zh-Hant": {
+     "description": "1980年代填海造成的海濱新區，1989年亞太博覽會的會場，福岡塔與博物館林立。"
+    },
+    "zh-Hans": {
+     "description": "1980年代填海造成的海滨新区，1989年亚太博览会的会场，福冈塔与博物馆林立。"
+    },
+    "ja": {
+     "description": "1980年代に海を埋め立てて生まれた街。1989年のアジア太平洋博覧会の会場で、福岡タワーや博物館が立つ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-061",
+   "name": "中歌・姥神周辺地区",
+   "prefecture": "北海道",
+   "address": "北海道江差町",
+   "lat": 41.86714,
+   "lng": 140.12584,
+   "description": "江差舊市街中歌町與姥神町一帶，「江差古道」兩旁歷史建築林立。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakauta and Ubagami District (Inishie Kaido)",
+     "description": "A historic quarter of Esashi, where old buildings line the street known as Inishie Kaido."
+    },
+    "zh-Hant": {
+     "description": "江差舊市街中歌町與姥神町一帶，「江差古道」兩旁歷史建築林立。"
+    },
+    "zh-Hans": {
+     "description": "江差旧市街中歌町与姥神町一带，「江差古道」两旁历史建筑林立。"
+    },
+    "ja": {
+     "description": "江差の中歌町と姥神町の一帯。「いにしえ街道」に沿って歴史的な建物が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-062",
+   "name": "いわきニュータウン中央台鹿島地区",
+   "prefecture": "福島県",
+   "address": "福島県いわき市",
+   "lat": 37.00554,
+   "lng": 140.92189,
+   "description": "磐城市中央丘陵地規劃興建的大型新社區，建築間距寬敞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%82%8F%E3%81%8D%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwaki New Town, Chuodai Kashima",
+     "description": "Part of a large planned town in the hills of central Iwaki, with generous space between its buildings."
+    },
+    "zh-Hant": {
+     "description": "磐城市中央丘陵地規劃興建的大型新社區，建築間距寬敞。"
+    },
+    "zh-Hans": {
+     "description": "磐城市中央丘陵地规划兴建的大型新社区，建筑间距宽敞。"
+    },
+    "ja": {
+     "description": "いわき市中央部の丘陵に造成されたニュータウンの一角。建物がゆったりと配された広々とした街並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-063",
+   "name": "盆栽町地区",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市",
+   "lat": 35.92615,
+   "lng": 139.63148,
+   "description": "1923年關東大地震後，受災的東京盆栽業者遷居形成的街區，今仍有數家盆栽園，吸引國內外愛好者。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%86%E6%A0%BD%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omiya Bonsai Village (Bonsaicho)",
+     "description": "A neighbourhood founded by bonsai growers who left Tokyo after the 1923 earthquake; several nurseries still welcome visitors."
+    },
+    "zh-Hant": {
+     "description": "1923年關東大地震後，受災的東京盆栽業者遷居形成的街區，今仍有數家盆栽園，吸引國內外愛好者。"
+    },
+    "zh-Hans": {
+     "description": "1923年关东大地震后，受灾的东京盆栽业者迁居形成的街区，今仍有数家盆栽园，吸引国内外爱好者。"
+    },
+    "ja": {
+     "description": "関東大震災で被災した東京の盆栽業者が移り住んで生まれた町。今も数軒の盆栽園があり、海外からも愛好家が訪れる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-064",
+   "name": "高坂丘陵ニュータウン(高坂ニュータウン)地区",
+   "prefecture": "埼玉県",
+   "address": "埼玉県東松山市",
+   "lat": 35.99443,
+   "lng": 139.38264,
+   "description": "善用原有地形開發的新興住宅區，綠地與公園占四分之一，並以行人專用綠道連結各公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%9D%82%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takasaka New Town",
+     "description": "A housing development shaped to the original land, a quarter of it green space, linked by a web of pedestrian paths."
+    },
+    "zh-Hant": {
+     "description": "善用原有地形開發的新興住宅區，綠地與公園占四分之一，並以行人專用綠道連結各公園。"
+    },
+    "zh-Hans": {
+     "description": "善用原有地形开发的新兴住宅区，绿地与公园占四分之一，并以行人专用绿道连结各公园。"
+    },
+    "ja": {
+     "description": "もとの地形を生かして造られた住宅地。面積の25%を緑地や公園が占め、歩行者専用の緑道が公園を結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-065",
+   "name": "みなとみらい21地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.45721,
+   "lng": 139.63282,
+   "description": "將舊橫濱造船所與碼頭、鐵道用地再開發的臨港新都心，有296公尺高的地標塔。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%BF%E3%82%89%E3%81%8421",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minato Mirai 21",
+     "description": "A harbourfront district built on former shipyards, wharves and rail yards, crowned by the 296 m Landmark Tower."
+    },
+    "zh-Hant": {
+     "description": "將舊橫濱造船所與碼頭、鐵道用地再開發的臨港新都心，有296公尺高的地標塔。"
+    },
+    "zh-Hans": {
+     "description": "将旧横滨造船所与码头、铁道用地再开发的临港新都心，有296公尺高的地标塔。"
+    },
+    "ja": {
+     "description": "横浜造船所や埠頭、貨物ヤードの跡を再開発した港の街。高さ296mの横浜ランドマークタワーが立つ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-066",
+   "name": "千秋が原地区",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.46357,
+   "lng": 138.83136,
+   "description": "位於長岡市千秋之原、經規劃整備的街區。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senshugahara District",
+     "description": "A planned district at Senshu in the city of Nagaoka."
+    },
+    "zh-Hant": {
+     "description": "位於長岡市千秋之原、經規劃整備的街區。"
+    },
+    "zh-Hans": {
+     "description": "位于长冈市千秋之原、经规划整备的街区。"
+    },
+    "ja": {
+     "description": "長岡市の千秋が原に整備された街区。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-067",
+   "name": "伊賀上野城周辺地区",
+   "prefecture": "三重県",
+   "address": "三重県伊賀市",
+   "lat": 34.770091,
+   "lng": 136.127194,
+   "description": "伊賀上野城一帶的街區，城堡位於上野台地北部的小丘上，以藤堂高虎所築約30公尺高的石牆聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iga Ueno Castle Area",
+     "description": "The district around Iga Ueno Castle, a hilltop fortress known for its stone walls about 30 m high."
+    },
+    "zh-Hant": {
+     "description": "伊賀上野城一帶的街區，城堡位於上野台地北部的小丘上，以藤堂高虎所築約30公尺高的石牆聞名。"
+    },
+    "zh-Hans": {
+     "description": "伊贺上野城一带的街区，城堡位于上野台地北部的小丘上，以藤堂高虎所筑约30公尺高的石墙闻名。"
+    },
+    "ja": {
+     "description": "上野台地の丘に建つ伊賀上野城の周辺地区。藤堂高虎が築いた高さ約30mの石垣が象徴的。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-068",
+   "name": "大野城下町地区",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 35.986588,
+   "lng": 136.483042,
+   "description": "金森長近於亀山築城並開闢的城下町，至今仍有寺町與朝市，有「越前小京都」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E_%28%E8%B6%8A%E5%89%8D%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Echizen Ono Castle Town",
+     "description": "A castle town laid out by Kanamori Nagachika below Kameyama hill, called the Little Kyoto of Echizen, with a temple quarter and morning market."
+    },
+    "zh-Hant": {
+     "description": "金森長近於亀山築城並開闢的城下町，至今仍有寺町與朝市，有「越前小京都」之稱。"
+    },
+    "zh-Hans": {
+     "description": "金森长近于亀山筑城并开辟的城下町，至今仍有寺町与朝市，有「越前小京都」之称。"
+    },
+    "ja": {
+     "description": "金森長近が亀山に城を築き、その麓に開いた城下町。寺町や朝市が残り、越前の小京都と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-069",
+   "name": "坂越地区",
+   "prefecture": "兵庫県",
+   "address": "兵庫県赤穂市",
+   "lat": 34.76649,
+   "lng": 134.43053,
+   "description": "面向坂越灣的港町，曾是北前船的停靠港。名為「大道」的主街上，商家、酒藏與船主宅邸相連。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E8%B6%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakoshi",
+     "description": "A port town on Sakoshi Bay that prospered from coastal trading ships. Merchant houses, a sake brewery and shipowners' homes line its main street."
+    },
+    "zh-Hant": {
+     "description": "面向坂越灣的港町，曾是北前船的停靠港。名為「大道」的主街上，商家、酒藏與船主宅邸相連。"
+    },
+    "zh-Hans": {
+     "description": "面向坂越湾的港町，曾是北前船的停靠港。名为「大道」的主街上，商家、酒藏与船主宅邸相连。"
+    },
+    "ja": {
+     "description": "坂越湾に面し、北前船の寄港地として栄えた港町。「大道」には商家や酒蔵、船主の屋敷が軒を連ねる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-070",
+   "name": "山手地区",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.41036,
+   "lng": 133.19869,
+   "description": "千光寺山斜面上的山手地區，狹窄坡道交錯，是「坡道之城」尾道的代表景觀。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamate District, Onomichi",
+     "description": "The hillside quarter on the slopes of Mt. Senkoji, where narrow lanes give Onomichi its name as a town of slopes."
+    },
+    "zh-Hant": {
+     "description": "千光寺山斜面上的山手地區，狹窄坡道交錯，是「坡道之城」尾道的代表景觀。"
+    },
+    "zh-Hans": {
+     "description": "千光寺山斜面上的山手地区，狭窄坡道交错，是「坡道之城」尾道的代表景观。"
+    },
+    "ja": {
+     "description": "千光寺山の斜面に広がる山手地区。細い坂道が入り組む「坂の街」尾道らしい一帯。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-071",
+   "name": "泉パークタウン地区",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.34337,
+   "lng": 140.83937,
+   "description": "1969年起在仙台丘陵地開發的新社區，規模居日本民間開發之冠，主要道路兩側設有寬闊林帶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E3%83%91%E3%83%BC%E3%82%AF%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumi Park Town",
+     "description": "A hillside new town in Sendai developed since 1969, Japan's largest private one, with wide belts of trees along its main roads."
+    },
+    "zh-Hant": {
+     "description": "1969年起在仙台丘陵地開發的新社區，規模居日本民間開發之冠，主要道路兩側設有寬闊林帶。"
+    },
+    "zh-Hans": {
+     "description": "1969年起在仙台丘陵地开发的新社区，规模居日本民间开发之冠，主要道路两侧设有宽阔林带。"
+    },
+    "ja": {
+     "description": "1969年から仙台の丘陵に開発されたニュータウン。民間では日本最大の規模で、大通り沿いに幅の広い樹林帯が続く。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-072",
+   "name": "飯森山地区",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.891955,
+   "lng": 139.822937,
+   "description": "以土門拳攝影展示館與池塘為中心的公園地區，設有文化與運動設施，並種植多種繡球花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E6%A3%AE%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iimoriyama Area, Sakata",
+     "description": "A park district in Sakata around a pond and the Ken Domon photography museum, with sports facilities and a hydrangea garden."
+    },
+    "zh-Hant": {
+     "description": "以土門拳攝影展示館與池塘為中心的公園地區，設有文化與運動設施，並種植多種繡球花。"
+    },
+    "zh-Hans": {
+     "description": "以土门拳摄影展示馆与池塘为中心的公园地区，设有文化与运动设施，并种植多种绣球花。"
+    },
+    "ja": {
+     "description": "土門拳の写真を展示する記念館と池を囲む公園の一帯。文化施設や運動施設、あじさい園がある。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-073",
+   "name": "高崎城址地区",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.32164,
+   "lng": 139.00438,
+   "description": "城牆土壘與護城河融入市街的城址，市役所與音樂中心等公共建築林立，春季約300棵櫻花盛開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takasaki Castle Site Area",
+     "description": "A castle site whose earthworks and moat still frame the city hall and concert hall, with 300 cherry trees in spring."
+    },
+    "zh-Hant": {
+     "description": "城牆土壘與護城河融入市街的城址，市役所與音樂中心等公共建築林立，春季約300棵櫻花盛開。"
+    },
+    "zh-Hans": {
+     "description": "城墙土垒与护城河融入市街的城址，市役所与音乐中心等公共建筑林立，春季约300棵樱花盛开。"
+    },
+    "ja": {
+     "description": "三の丸の土塁と水堀が町並みに生きる城跡。市役所や音楽センターが並び、春は約300本の桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-074",
+   "name": "港北ニュータウン・タウンセンター地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.54529,
+   "lng": 139.57464,
+   "description": "港北新城的中心區，以中心北與中心南兩座車站為核心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%97%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kohoku New Town Center",
+     "description": "The heart of Kohoku New Town, built around Center-Kita and Center-Minami stations."
+    },
+    "zh-Hant": {
+     "description": "港北新城的中心區，以中心北與中心南兩座車站為核心。"
+    },
+    "zh-Hans": {
+     "description": "港北新城的中心区，以中心北与中心南两座车站为核心。"
+    },
+    "ja": {
+     "description": "港北ニュータウンの中心街。センター北駅とセンター南駅を核とする。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-075",
+   "name": "新百合ヶ丘駅周辺地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県川崎市",
+   "lat": 35.60372,
+   "lng": 139.50785,
+   "description": "1974年車站啟用後，經土地重劃將雜木林開發而成的新都心街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%99%BE%E5%90%88%E3%83%B6%E4%B8%98%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shin-Yurigaoka Station Area",
+     "description": "A district planned around a station opened in 1974, on land that had been woodland."
+    },
+    "zh-Hant": {
+     "description": "1974年車站啟用後，經土地重劃將雜木林開發而成的新都心街區。"
+    },
+    "zh-Hans": {
+     "description": "1974年车站启用后，经土地重划将杂木林开发而成的新都心街区。"
+    },
+    "ja": {
+     "description": "1974年に開業した駅の周辺。雑木林だった土地を区画整理して生まれた街。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-076",
+   "name": "高山市景観町並保存地区",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.14149,
+   "lng": 137.25959,
+   "description": "高山市中心的老街，三町與下二之町大新町兩區為傳統建築群保存地區，有日下部家、吉島家等宅邸。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takayama Old Town Preservation Areas",
+     "description": "The preserved old streets of central Takayama, including the Kusakabe and Yoshijima merchant houses."
+    },
+    "zh-Hant": {
+     "description": "高山市中心的老街，三町與下二之町大新町兩區為傳統建築群保存地區，有日下部家、吉島家等宅邸。"
+    },
+    "zh-Hans": {
+     "description": "高山市中心的老街，三町与下二之町大新町两区为传统建筑群保存地区，有日下部家、吉岛家等宅邸。"
+    },
+    "ja": {
+     "description": "高山市中心部の古い町並み。三町と下二之町大新町が保存地区で、日下部家住宅や吉島家住宅がある。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-077",
+   "name": "名古屋港ガーデンふ頭周辺地区",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.09013,
+   "lng": 136.8827,
+   "description": "名古屋港的觀光區，匯集1992年開館的名古屋港水族館等休閒與商業設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Garden Pier Area, Port of Nagoya",
+     "description": "The leisure area of Nagoya's port, home to the Port of Nagoya Public Aquarium, opened in 1992."
+    },
+    "zh-Hant": {
+     "description": "名古屋港的觀光區，匯集1992年開館的名古屋港水族館等休閒與商業設施。"
+    },
+    "zh-Hans": {
+     "description": "名古屋港的观光区，汇集1992年开馆的名古屋港水族馆等休闲与商业设施。"
+    },
+    "ja": {
+     "description": "1992年開館の名古屋港水族館などの娯楽・商業施設が集まる、名古屋港の観光エリア。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-078",
+   "name": "大阪城周辺地区",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.687222,
+   "lng": 135.525833,
+   "description": "大阪城周邊地區，以德川時代的石牆、壕溝與1931年復興的天守為中心。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Castle Area",
+     "description": "The district around Osaka Castle, centred on its Tokugawa-era walls and moats and the keep rebuilt in 1931."
+    },
+    "zh-Hant": {
+     "description": "大阪城周邊地區，以德川時代的石牆、壕溝與1931年復興的天守為中心。"
+    },
+    "zh-Hans": {
+     "description": "大阪城周边地区，以德川时代的石墙、壕沟与1931年复兴的天守为中心。"
+    },
+    "ja": {
+     "description": "徳川期の石垣と堀、1931年に復興された天守を中心とする、大阪城の周辺地区。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-079",
+   "name": "パークロード周辺地区",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.18147,
+   "lng": 131.47633,
+   "description": "山口縣廳前的林蔭大道一帶，美術館與圖書館等文化設施林立。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Park Road Area",
+     "description": "The district along the tree-lined avenue by the prefectural office, with the art museum and library."
+    },
+    "zh-Hant": {
+     "description": "山口縣廳前的林蔭大道一帶，美術館與圖書館等文化設施林立。"
+    },
+    "zh-Hans": {
+     "description": "山口县厅前的林荫大道一带，美术馆与图书馆等文化设施林立。"
+    },
+    "ja": {
+     "description": "山口県庁前から延びる緑の大通り沿いの地区。美術館や図書館などが並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-080",
+   "name": "門司港レトロ地区",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.94511,
+   "lng": 130.96148,
+   "description": "明治、大正洋館與開閉橋相伴的國際貿易港舊街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mojiko Retro",
+     "description": "A former trading port of Meiji and Taisho buildings and a drawbridge."
+    },
+    "zh-Hant": {
+     "description": "明治、大正洋館與開閉橋相伴的國際貿易港舊街。"
+    },
+    "zh-Hans": {
+     "description": "明治、大正洋馆与开闭桥相伴的国际贸易港旧街。"
+    },
+    "ja": {
+     "description": "明治・大正の洋館と跳ね橋の残る、かつての国際貿易港。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-081",
+   "name": "鶴ヶ城周辺地区",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.487778,
+   "lng": 139.929722,
+   "description": "會津若松的象徵鶴城與護城河、石牆周邊的街區景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsurugajo Castle Area",
+     "description": "The cityscape around the moats and stone walls of Tsuruga Castle, the landmark of Aizuwakamatsu."
+    },
+    "zh-Hant": {
+     "description": "會津若松的象徵鶴城與護城河、石牆周邊的街區景觀。"
+    },
+    "zh-Hans": {
+     "description": "会津若松的象征鹤城与护城河、石墙周边的街区景观。"
+    },
+    "ja": {
+     "description": "会津若松の象徴、鶴ヶ城の堀や石垣とその周辺の景観。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-082",
+   "name": "偕楽園公園地区",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.37306,
+   "lng": 140.456214,
+   "description": "以日本三名園之一的偕樂園為中心，結合千波湖一帶綠地的都市公園景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kairakuen Park Area",
+     "description": "The landscape around Kairakuen garden, where parkland spreads out to Lake Senba in the middle of Mito."
+    },
+    "zh-Hant": {
+     "description": "以日本三名園之一的偕樂園為中心，結合千波湖一帶綠地的都市公園景觀。"
+    },
+    "zh-Hans": {
+     "description": "以日本三名园之一的偕乐园为中心，结合千波湖一带绿地的都市公园景观。"
+    },
+    "ja": {
+     "description": "日本三名園の一つ偕楽園を中心に、千波湖周辺の緑地が広がる都市公園の景観。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-083",
+   "name": "臨海副都心(レインボータウン)地区",
+   "prefecture": "東京都",
+   "address": "東京都港区、東京都品川区、東京都江東区",
+   "lat": 35.62736,
+   "lng": 139.78194,
+   "description": "442公頃的填海新都心，官方暱稱「彩虹城」，以大型步道公園串連台場、青海與有明。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E8%87%A8%E6%B5%B7%E5%89%AF%E9%83%BD%E5%BF%83",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Waterfront City (Rainbow Town)",
+     "description": "A 442 ha district on reclaimed land, officially nicknamed Rainbow Town and laced with parks and promenades."
+    },
+    "zh-Hant": {
+     "description": "442公頃的填海新都心，官方暱稱「彩虹城」，以大型步道公園串連台場、青海與有明。"
+    },
+    "zh-Hans": {
+     "description": "442公顷的填海新都心，官方暱称「彩虹城」，以大型步道公园串连台场、青海与有明。"
+    },
+    "ja": {
+     "description": "「レインボータウン」の愛称をもつ442haの埋立地の副都心。台場、青海、有明をプロムナード公園が結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-084",
+   "name": "郡上八幡地区",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.753083,
+   "lng": 136.961445,
+   "description": "郡上八幡城山腳下的城下町，1933年重建的木造天守俯瞰街區，夏夜街頭舉行郡上舞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gujo Hachiman Castle Town",
+     "description": "The town below Gujo Hachiman Castle, whose wooden keep of 1933 looks down on streets that fill with dancers in summer."
+    },
+    "zh-Hant": {
+     "description": "郡上八幡城山腳下的城下町，1933年重建的木造天守俯瞰街區，夏夜街頭舉行郡上舞。"
+    },
+    "zh-Hans": {
+     "description": "郡上八幡城山脚下的城下町，1933年重建的木造天守俯瞰街区，夏夜街头举行郡上舞。"
+    },
+    "ja": {
+     "description": "郡上八幡城のふもとに広がる城下町。1933年に建てられた木造天守が町を見下ろし、夏は郡上おどりでにぎわう。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-085",
+   "name": "鳥取新都市若葉台地区",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.44445,
+   "lng": 134.26079,
+   "description": "鳥取市若葉台的規劃新市區。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tottori New Town Wakabadai",
+     "description": "A planned new residential district at Wakabadai in Tottori City."
+    },
+    "zh-Hant": {
+     "description": "鳥取市若葉台的規劃新市區。"
+    },
+    "zh-Hans": {
+     "description": "鸟取市若叶台的规划新市区。"
+    },
+    "ja": {
+     "description": "鳥取市若葉台に計画的につくられた新しい市街地。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-086",
+   "name": "皆生温泉周辺地区",
+   "prefecture": "鳥取県",
+   "address": "鳥取県米子市",
+   "lat": 35.45629,
+   "lng": 133.36157,
+   "description": "面向弓濱美麗沙灘的海濱溫泉，1900年發現，規模在山陰地區名列前茅，夏季可在溫泉街前享受海水浴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9A%86%E7%94%9F%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaike Onsen",
+     "description": "A seaside spa on the white sands of Yumigahama, found in 1900 and among the largest in the San'in region, with sea bathing in summer."
+    },
+    "zh-Hant": {
+     "description": "面向弓濱美麗沙灘的海濱溫泉，1900年發現，規模在山陰地區名列前茅，夏季可在溫泉街前享受海水浴。"
+    },
+    "zh-Hans": {
+     "description": "面向弓滨美丽沙滩的海滨温泉，1900年发现，规模在山阴地区名列前茅，夏季可在温泉街前享受海水浴。"
+    },
+    "ja": {
+     "description": "弓ヶ浜の白砂の海岸に面した温泉。1900年に発見され、山陰最大級の規模をもつ。夏には海水浴場も開かれる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-087",
+   "name": "倉敷駅周辺地区",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.60187,
+   "lng": 133.766,
+   "description": "倉敷站一帶的市街，南北站前廣場立有時鐘塔，並以空中步道與街區相連。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurashiki Station Area",
+     "description": "The area around Kurashiki Station, where raised walkways link the station squares, with their clock towers, to the town."
+    },
+    "zh-Hant": {
+     "description": "倉敷站一帶的市街，南北站前廣場立有時鐘塔，並以空中步道與街區相連。"
+    },
+    "zh-Hans": {
+     "description": "仓敷站一带的市街，南北站前广场立有时钟塔，并以空中步道与街区相连。"
+    },
+    "ja": {
+     "description": "倉敷駅を中心とする地区。南北の駅前広場は歩行者デッキで街と結ばれ、時計台が立つ。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-088",
+   "name": "平和記念公園及び平和大通り周辺地区",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.393184,
+   "lng": 132.452303,
+   "description": "丹下健三等人設計的和平紀念公園，以一直線串連紀念館、慰靈碑與原爆圓頂館，與百米大道相交。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Peace Memorial Park and Peace Boulevard",
+     "description": "A park by Tange Kenzo and others, with the museum, cenotaph and Atomic Bomb Dome in one line at right angles to the broad Peace Boulevard."
+    },
+    "zh-Hant": {
+     "description": "丹下健三等人設計的和平紀念公園，以一直線串連紀念館、慰靈碑與原爆圓頂館，與百米大道相交。"
+    },
+    "zh-Hans": {
+     "description": "丹下健三等人设计的和平纪念公园，以一直线串连纪念馆、慰灵碑与原爆圆顶馆，与百米大道相交。"
+    },
+    "ja": {
+     "description": "丹下健三らが設計した公園。資料館、慰霊碑、原爆ドームが一直線に並び、平和大通りと直角に交わる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-089",
+   "name": "熊本城周辺地区",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "description": "環繞熊本城的市中心地區，街景以加藤清正所築名城的石牆與天守為背景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle Area",
+     "description": "The city centre around Kumamoto Castle, with the walls and keep of Kato Kiyomasa's castle as its backdrop."
+    },
+    "zh-Hant": {
+     "description": "環繞熊本城的市中心地區，街景以加藤清正所築名城的石牆與天守為背景。"
+    },
+    "zh-Hans": {
+     "description": "环绕熊本城的市中心地区，街景以加藤清正所筑名城的石墙与天守为背景。"
+    },
+    "ja": {
+     "description": "加藤清正が築いた名城・熊本城を囲む市の中心部。石垣と天守を望む町並みが広がる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-090",
+   "name": "首里城周辺地区",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市",
+   "lat": 26.217031,
+   "lng": 127.719475,
+   "description": "琉球王國都城首里的街區，圍繞首里城，玉陵、園比屋武御嶽石門與石板古道等史蹟林立。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shuri Castle Area",
+     "description": "The old royal capital around Shuri Castle, with the Tamaudun tombs, a sacred stone gate and stone-paved lanes."
+    },
+    "zh-Hant": {
+     "description": "琉球王國都城首里的街區，圍繞首里城，玉陵、園比屋武御嶽石門與石板古道等史蹟林立。"
+    },
+    "zh-Hans": {
+     "description": "琉球王国都城首里的街区，围绕首里城，玉陵、园比屋武御岳石门与石板古道等史迹林立。"
+    },
+    "ja": {
+     "description": "琉球王国の都、首里城を囲む地区。玉陵や園比屋武御嶽石門、石畳道などの史跡が集まる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-091",
+   "name": "駅前地区",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.59895,
+   "lng": 140.48503,
+   "description": "弘前市的玄關，弘前車站前的市街景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Station Front District",
+     "description": "The streets in front of Hirosaki Station, the gateway to the city."
+    },
+    "zh-Hant": {
+     "description": "弘前市的玄關，弘前車站前的市街景觀。"
+    },
+    "zh-Hans": {
+     "description": "弘前市的玄关，弘前车站前的市街景观。"
+    },
+    "ja": {
+     "description": "弘前市の玄関口、弘前駅前に広がる街並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-092",
+   "name": "二社一寺・田母沢御用邸周辺地区",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.757638,
+   "lng": 139.59911,
+   "description": "東照宮、二荒山神社、輪王寺的門前，延伸至舊皇室別墅田母澤御用邸的日光歷史街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nikko Shrines, Temple and Tamozawa Villa Area",
+     "description": "The historic area of Nikko from Toshogu, Futarasan Shrine and Rinnoji to the former imperial villa at Tamozawa."
+    },
+    "zh-Hant": {
+     "description": "東照宮、二荒山神社、輪王寺的門前，延伸至舊皇室別墅田母澤御用邸的日光歷史街區。"
+    },
+    "zh-Hans": {
+     "description": "东照宫、二荒山神社、轮王寺的门前，延伸至旧皇室别墅田母泽御用邸的日光历史街区。"
+    },
+    "ja": {
+     "description": "東照宮、二荒山神社、輪王寺から、旧御用邸の田母沢御用邸にかけての歴史ある一帯。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-093",
+   "name": "川越歴史的町並み地区",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.92192,
+   "lng": 139.48277,
+   "description": "黑牆的藏造商家與1918年落成的銀行洋館並立的老街。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawagoe Historic Townscape",
+     "description": "A historic street of black-walled merchant storehouses beside a Western-style bank of 1918."
+    },
+    "zh-Hant": {
+     "description": "黑牆的藏造商家與1918年落成的銀行洋館並立的老街。"
+    },
+    "zh-Hans": {
+     "description": "黑墙的藏造商家与1918年落成的银行洋馆并立的老街。"
+    },
+    "ja": {
+     "description": "黒い蔵造りの店と、1918年の銀行の洋館が並ぶ町並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-094",
+   "name": "横須賀港周辺地区",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.28343,
+   "lng": 139.65898,
+   "description": "以1865年動工的橫須賀製鐵所為開端，後來發展為海軍軍港的港口周邊地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%A0%88%E8%B3%80%E6%B8%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokosuka Port Area",
+     "description": "The waterfront of a port that began with an ironworks in 1865 and grew into a major naval base."
+    },
+    "zh-Hant": {
+     "description": "以1865年動工的橫須賀製鐵所為開端，後來發展為海軍軍港的港口周邊地區。"
+    },
+    "zh-Hans": {
+     "description": "以1865年动工的横须贺制铁所为开端，后来发展为海军军港的港口周边地区。"
+    },
+    "ja": {
+     "description": "1865年着工の横須賀製鉄所に始まり、海軍の軍港として発展した港の周辺地区。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-095",
+   "name": "松本城周辺市街地地区",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.238889,
+   "lng": 137.969167,
+   "description": "國寶松本城周邊的市區，保有城下町歷史風貌的街道景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Castle District",
+     "description": "The town centre around Matsumoto Castle, where the streets still reflect its past as a castle town."
+    },
+    "zh-Hant": {
+     "description": "國寶松本城周邊的市區，保有城下町歷史風貌的街道景觀。"
+    },
+    "zh-Hans": {
+     "description": "国宝松本城周边的市区，保有城下町历史风貌的街道景观。"
+    },
+    "ja": {
+     "description": "国宝松本城のまわりに広がる市街地。城下町の歴史を伝える町並みがある。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-096",
+   "name": "犬山城下町木曽川河畔地区",
+   "prefecture": "愛知県",
+   "address": "愛知県犬山市",
+   "lat": 35.386697,
+   "lng": 136.938758,
+   "description": "國寶犬山城腳下的城下町與木曾川河岸，城堡矗立於約88公尺高的山丘上，自江戶時代起又稱白帝城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inuyama Castle Town and Kiso Riverside",
+     "description": "The town and riverside below Inuyama Castle, which stands on an 88 m hill by the Kiso River and is also called Hakutei Castle."
+    },
+    "zh-Hant": {
+     "description": "國寶犬山城腳下的城下町與木曾川河岸，城堡矗立於約88公尺高的山丘上，自江戶時代起又稱白帝城。"
+    },
+    "zh-Hans": {
+     "description": "国宝犬山城脚下的城下町与木曾川河岸，城堡矗立于约88公尺高的山丘上，自江户时代起又称白帝城。"
+    },
+    "ja": {
+     "description": "国宝犬山城のふもとに広がる城下町と木曽川の河畔。高さ約88mの丘に立つ城は「白帝城」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-097",
+   "name": "関西文化学術研究都市「精華・西木津」地区",
+   "prefecture": "京都府",
+   "address": "京都府木津川市、京都府精華町",
+   "lat": 34.74553,
+   "lng": 135.76462,
+   "description": "關西文化學術研究都市的核心地區，國立國會圖書館關西館、研究設施與規劃整齊的住宅區並存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E8%A5%BF%E6%96%87%E5%8C%96%E5%AD%A6%E8%A1%93%E7%A0%94%E7%A9%B6%E9%83%BD%E5%B8%82%E7%B2%BE%E8%8F%AF%E3%83%BB%E8%A5%BF%E6%9C%A8%E6%B4%A5%E5%9C%B0%E5%8C%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seika-Nishikizu District, Kansai Science City",
+     "description": "The core of Kansai Science City, where research institutes and the National Diet Library's Kansai branch stand among planned housing."
+    },
+    "zh-Hant": {
+     "description": "關西文化學術研究都市的核心地區，國立國會圖書館關西館、研究設施與規劃整齊的住宅區並存。"
+    },
+    "zh-Hans": {
+     "description": "关西文化学术研究都市的核心地区，国立国会图书馆关西馆、研究设施与规划整齐的住宅区并存。"
+    },
+    "ja": {
+     "description": "関西文化学術研究都市の中心地区。国立国会図書館関西館などの文化・研究施設と計画的な住宅地が広がる。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-098",
+   "name": "竹原の町並地区",
+   "prefecture": "広島県",
+   "address": "広島県竹原市",
+   "lat": 34.34719,
+   "lng": 132.90982,
+   "description": "竹原市本町的老街，昔日以製鹽致富，1982年選定為重要傳統建築群保存地區。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takehara Townscape Conservation Area",
+     "description": "The preserved old streets of Takehara, a former salt-making town protected as a historic district since 1982."
+    },
+    "zh-Hant": {
+     "description": "竹原市本町的老街，昔日以製鹽致富，1982年選定為重要傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "竹原市本町的老街，昔日以制盐致富，1982年选定为重要传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "竹原市本町の町並み保存地区。製塩で栄えた町で、1982年に重要伝統的建造物群保存地区に選ばれた。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-099",
+   "name": "中島川・寺町地区",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.74729,
+   "lng": 129.87999,
+   "description": "中島川沿岸架有眼鏡橋等石橋，鄰近寺町寺院林立的歷史街區。",
+   "source_url": "https://j100s.com/toshikeikan.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakashima River and Teramachi",
+     "description": "A historic quarter where Megane Bridge crosses the Nakashima River below the temples of Teramachi."
+    },
+    "zh-Hant": {
+     "description": "中島川沿岸架有眼鏡橋等石橋，鄰近寺町寺院林立的歷史街區。"
+    },
+    "zh-Hans": {
+     "description": "中岛川沿岸架有眼镜桥等石桥，邻近寺町寺院林立的历史街区。"
+    },
+    "ja": {
+     "description": "眼鏡橋の架かる中島川と、寺の並ぶ寺町の歴史ある街並み。"
+    }
+   }
+  },
+  {
+   "id": "toshi-keikan-100",
+   "name": "一ツ葉リゾート地区",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.96031,
+   "lng": 131.47028,
+   "description": "宮崎市海岸松林中的度假區，飯店與高爾夫球場等「喜凱亞」設施聚集。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%AC%E3%82%A4%E3%82%A2",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hitotsuba Resort Area",
+     "description": "A resort district opened in the coastal pinewoods of Miyazaki, home to the hotels and golf courses of Seagaia."
+    },
+    "zh-Hant": {
+     "description": "宮崎市海岸松林中的度假區，飯店與高爾夫球場等「喜凱亞」設施聚集。"
+    },
+    "zh-Hans": {
+     "description": "宫崎市海岸松林中的度假区，饭店与高尔夫球场等「喜凯亚」设施聚集。"
+    },
+    "ja": {
+     "description": "宮崎市の海岸の松林に開かれたリゾート地区。シーガイアのホテルやゴルフ場が集まる。"
+    }
+   }
+  }
+ ]
+}

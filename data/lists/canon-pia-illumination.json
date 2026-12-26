@@ -1,0 +1,2732 @@
+{
+ "id": "canon-pia-illumination",
+ "name": "イルミネーション100選",
+ "description": "由「Pia」編輯團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的100項全國燈飾活動。名稱與會場以選定當時為準，部分活動現已停辦或改名。",
+ "source_urls": [
+  "https://j100s.com/illumination.html",
+  "https://www.walkerplus.com/article/1013886/",
+  "https://bg-mania.jp/2012/12/09084366.html",
+  "https://tenshoko.com/topics_121128.html",
+  "https://www.kankoufan.com/contents/iteminfo.php?iid=1629",
+  "https://sp.jorudan.co.jp/illumi/spot_0011.html",
+  "https://ja.wikipedia.org/wiki/OSAKA光のルネサンス"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由「Pia」編輯團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的100項全國燈飾活動。名稱與會場以選定當時為準，部分活動現已停辦或改名。"
+  },
+  "zh-Hans": {
+   "description": "由「Pia」编辑团队挑选，刊登于佳能会员网站「CANON iMAGE GATEWAY」的100项全国灯饰活动。名称与会场以选定当时为准，部分活动现已停办或改名。"
+  },
+  "en": {
+   "name": "Winter Illuminations 100 (Canon and Pia)",
+   "description": "One hundred illumination events across Japan picked by the Pia editorial team for the Canon iMAGE GATEWAY website. Names and venues date from the time of selection, and some events have since ended."
+  },
+  "ja": {
+   "description": "ぴあ編集チームが選び、「CANON iMAGE GATEWAY」に掲載した全国のイルミネーション100件。名称や会場は選定当時のもので、すでに終了や改称した催しも含む。",
+   "name": "イルミネーション100選"
+  }
+ },
+ "places": [
+  {
+   "id": "canon-pia-illumination-001",
+   "name": "サッポロファクトリークリスマス",
+   "prefecture": "北海道",
+   "address": "北海道札幌市中央区",
+   "lat": 43.06556,
+   "lng": 141.36333,
+   "description": "札幌啤酒工廠舊址改建的商場，年末在中庭擺放自廣尾町運來的巨大聖誕樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo Factory Christmas",
+     "description": "A mall on an old brewery site, where a giant Christmas tree from Hiroo stands in the atrium each winter."
+    },
+    "zh-Hant": {
+     "description": "札幌啤酒工廠舊址改建的商場，年末在中庭擺放自廣尾町運來的巨大聖誕樹。"
+    },
+    "zh-Hans": {
+     "description": "札幌啤酒工厂旧址改建的商场，年末在中庭摆放自广尾町运来的巨大圣诞树。"
+    },
+    "ja": {
+     "description": "札幌のビール工場跡に建つ商業施設。年末はアトリウムに広尾町から運ばれた巨大なクリスマスツリーが立つ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-002",
+   "name": "さっぽろホワイトイルミネーション",
+   "prefecture": "北海道",
+   "address": "北海道札幌市中央区",
+   "lat": 43.05972,
+   "lng": 141.34639,
+   "description": "1981年開始的冬季燈飾活動，點亮大通公園與站前通等札幌市中心街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo White Illumination",
+     "description": "A winter event begun in 1981 that lights up Odori Park and the main streets of central Sapporo."
+    },
+    "zh-Hant": {
+     "description": "1981年開始的冬季燈飾活動，點亮大通公園與站前通等札幌市中心街道。"
+    },
+    "zh-Hans": {
+     "description": "1981年开始的冬季灯饰活动，点亮大通公园与站前通等札幌市中心街道。"
+    },
+    "ja": {
+     "description": "1981年に始まった冬のイベント。大通公園や駅前通など札幌の中心部を光で彩る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-003",
+   "name": "はこだてクリスマスファンタジー",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.76711,
+   "lng": 140.71678,
+   "description": "函館紅磚倉庫群前舉行的聖誕活動，以巨大聖誕樹的燈飾著稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AF%E3%81%93%E3%81%A0%E3%81%A6%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakodate Christmas Fantasy",
+     "description": "A Christmas event by Hakodate's red-brick warehouses, best known for its giant illuminated tree."
+    },
+    "zh-Hant": {
+     "description": "函館紅磚倉庫群前舉行的聖誕活動，以巨大聖誕樹的燈飾著稱。"
+    },
+    "zh-Hans": {
+     "description": "函馆红砖仓库群前举行的圣诞活动，以巨大圣诞树的灯饰著称。"
+    },
+    "ja": {
+     "description": "函館の赤レンガ倉庫群の前で開かれるクリスマスイベント。巨大なツリーのイルミネーションで知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-004",
+   "name": "Bay Forest Xmas",
+   "prefecture": "北海道",
+   "address": "北海道小樽市",
+   "lat": 43.183915,
+   "lng": 141.022733,
+   "description": "小樽築港地區的聖誕燈飾活動，會場一帶有大型商場Wing Bay小樽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%99%E3%82%A4%E5%B0%8F%E6%A8%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bay Forest Xmas, Otaru",
+     "description": "A Christmas illumination in the Otaru Chikko harbour area, home of the Wing Bay Otaru mall."
+    },
+    "zh-Hant": {
+     "description": "小樽築港地區的聖誕燈飾活動，會場一帶有大型商場Wing Bay小樽。"
+    },
+    "zh-Hans": {
+     "description": "小樽筑港地区的圣诞灯饰活动，会场一带有大型商场Wing Bay小樽。"
+    },
+    "ja": {
+     "description": "大型商業施設ウイングベイ小樽のある、小樽築港地区のクリスマスイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-005",
+   "name": "あさひかわ街あかりイルミネーション",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.76888,
+   "lng": 142.36103,
+   "description": "冬季點亮旭川站前的燈飾，會場平和通買物公園是日本首條常設行人徒步街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%92%8C%E9%80%9A%E8%B2%B7%E7%89%A9%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahikawa Machi Akari Illumination",
+     "description": "Lights in front of Asahikawa Station, along Heiwa-dori, Japan's first permanent pedestrian street."
+    },
+    "zh-Hant": {
+     "description": "冬季點亮旭川站前的燈飾，會場平和通買物公園是日本首條常設行人徒步街。"
+    },
+    "zh-Hans": {
+     "description": "冬季点亮旭川站前的灯饰，会场平和通买物公园是日本首条常设行人徒步街。"
+    },
+    "ja": {
+     "description": "旭川駅前を彩るイルミネーション。会場の平和通買物公園は日本初の恒久的な歩行者天国。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-006",
+   "name": "弘前エレクトリカルファンタジー",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.607952,
+   "lng": 140.463717,
+   "description": "弘前公園追手門周邊等市內各處舉行的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Electrical Fantasy",
+     "description": "An illumination event held around the Otemon Gate of Hirosaki Park and elsewhere in the city."
+    },
+    "zh-Hant": {
+     "description": "弘前公園追手門周邊等市內各處舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "弘前公园追手门周边等市内各处举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "弘前公園の追手門周辺をはじめ、市内各所で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-007",
+   "name": "SENDAI光のページェント",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市青葉区",
+   "lat": 38.26597,
+   "lng": 140.86987,
+   "description": "1986年由市民發起的冬季燈飾活動，數十萬顆LED點亮仙台定禪寺通等處的櫸木大道。",
+   "source_url": "https://ja.wikipedia.org/wiki/SENDAI%E5%85%89%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai Pageant of Starlight",
+     "description": "An illumination begun by citizens in 1986, with hundreds of thousands of LEDs on Sendai's zelkova avenues."
+    },
+    "zh-Hant": {
+     "description": "1986年由市民發起的冬季燈飾活動，數十萬顆LED點亮仙台定禪寺通等處的櫸木大道。"
+    },
+    "zh-Hans": {
+     "description": "1986年由市民发起的冬季灯饰活动，数十万颗LED点亮仙台定禅寺通等处的榉木大道。"
+    },
+    "ja": {
+     "description": "市民の手で1986年に始まった催し。定禅寺通などのケヤキ並木を数十万のLEDが照らす。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-008",
+   "name": "槻の木 光のファンタジー",
+   "prefecture": "秋田県",
+   "address": "秋田県横手市",
+   "lat": 39.26291,
+   "lng": 140.4877,
+   "description": "每年12月在橫手市平鹿町淺舞舉行，以燈飾點亮大櫸樹的活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsukinoki Light Fantasy",
+     "description": "A December event in the Asamai area of Yokote in which a big zelkova tree is decorated with lights."
+    },
+    "zh-Hant": {
+     "description": "每年12月在橫手市平鹿町淺舞舉行，以燈飾點亮大櫸樹的活動。"
+    },
+    "zh-Hans": {
+     "description": "每年12月在横手市平鹿町浅舞举行，以灯饰点亮大榉树的活动。"
+    },
+    "ja": {
+     "description": "横手市平鹿町浅舞で、毎年12月に槻（ケヤキ）の大木を光で飾る催し。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-009",
+   "name": "光のプロムナード",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.25241,
+   "lng": 140.33857,
+   "description": "在山形市中心七日町街頭舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Light Promenade, Nanokamachi",
+     "description": "Lights that decorate the streets of Nanokamachi in downtown Yamagata."
+    },
+    "zh-Hant": {
+     "description": "在山形市中心七日町街頭舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在山形市中心七日町街头举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "山形市の中心街、七日町の通りを飾るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-010",
+   "name": "光のしずくプロジェクト",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.75508,
+   "lng": 140.45869,
+   "description": "在福島車站前一帶舉行的冬季燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikari no Shizuku Project",
+     "description": "A light display held in the streets in front of Fukushima Station."
+    },
+    "zh-Hant": {
+     "description": "在福島車站前一帶舉行的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在福岛车站前一带举行的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "福島駅前の一帯で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-011",
+   "name": "ビッグツリーページェント・フェスタ",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.39853,
+   "lng": 140.38785,
+   "description": "在郡山車站西口的站前廣場舉行的冬季燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Big Tree Pageant Festa in Koriyama",
+     "description": "A light display in the plaza at the west exit of Koriyama Station."
+    },
+    "zh-Hant": {
+     "description": "在郡山車站西口的站前廣場舉行的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在郡山车站西口的站前广场举行的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "郡山駅西口の駅前広場で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-012",
+   "name": "Hitachi Starlight Illumination",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.59051,
+   "lng": 140.65973,
+   "description": "在日立車站前的日立新都市廣場舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hitachi Starlight Illumination",
+     "description": "A light display in the Hitachi Shintoshi Plaza in central Hitachi."
+    },
+    "zh-Hant": {
+     "description": "在日立車站前的日立新都市廣場舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在日立车站前的日立新都市广场举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "日立市幸町の日立新都市広場で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-013",
+   "name": "つくば光の森",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.08182,
+   "lng": 140.11372,
+   "description": "在筑波車站周邊的吾妻地區舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsukuba Hikari no Mori",
+     "description": "A light display in the Azuma district around Tsukuba Station."
+    },
+    "zh-Hant": {
+     "description": "在筑波車站周邊的吾妻地區舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在筑波车站周边的吾妻地区举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "つくば駅周辺の吾妻地区で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-014",
+   "name": "100本のクリスマスツリー",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.08678,
+   "lng": 140.08392,
+   "description": "在筑波市大型購物中心「iias筑波」以多棵聖誕樹妝點的燈飾活動，過去曾在筑波中心周邊舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/Iias%E3%81%A4%E3%81%8F%E3%81%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "100 Christmas Trees in Tsukuba",
+     "description": "A Christmas tree display at the Iias Tsukuba shopping mall, formerly held around Tsukuba Center."
+    },
+    "zh-Hant": {
+     "description": "在筑波市大型購物中心「iias筑波」以多棵聖誕樹妝點的燈飾活動，過去曾在筑波中心周邊舉行。"
+    },
+    "zh-Hans": {
+     "description": "在筑波市大型购物中心「iias筑波」以多棵圣诞树妆点的灯饰活动，过去曾在筑波中心周边举行。"
+    },
+    "ja": {
+     "description": "つくば市の大型商業施設イーアスつくばを会場に、クリスマスツリーが並ぶ催し。以前はつくばセンター周辺で開かれた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-015",
+   "name": "あしかがフラワーパーク「光の花の庭」",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.31381,
+   "lng": 139.51984,
+   "description": "花卉主題樂園的冬季燈飾，以大量淡紫色LED燈重現園內著名的大紫藤盛開之姿。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashikaga Flower Park \"Garden of Illuminated Flowers\"",
+     "description": "Winter lights at a flower park, where pale purple LEDs recreate its famous great wisteria in full bloom."
+    },
+    "zh-Hant": {
+     "description": "花卉主題樂園的冬季燈飾，以大量淡紫色LED燈重現園內著名的大紫藤盛開之姿。"
+    },
+    "zh-Hans": {
+     "description": "花卉主题乐园的冬季灯饰，以大量淡紫色LED灯重现园内著名的大紫藤盛开之姿。"
+    },
+    "ja": {
+     "description": "花のテーマパークの冬のイルミネーション。藤の花びらの形をした薄紫のLEDで満開の大藤を再現する。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-016",
+   "name": "Winter Illumination Nasu Garden",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.965791,
+   "lng": 139.991287,
+   "description": "在那須鹽原市那須花園購物中心舉行的冬季燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nasu Garden Outlet Winter Illumination",
+     "description": "Winter lights at the Nasu Garden Outlet shopping mall in Nasushiobara."
+    },
+    "zh-Hant": {
+     "description": "在那須鹽原市那須花園購物中心舉行的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在那须盐原市那须花园购物中心举行的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "那須塩原市のアウトレットモール、那須ガーデンアウトレットの冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-017",
+   "name": "イルミネーション in 那須烏山",
+   "prefecture": "栃木県",
+   "address": "栃木県那須烏山市",
+   "lat": 36.65654,
+   "lng": 140.09561,
+   "description": "那須烏山市的冬季燈飾活動，原在大金地區舉行，2014年起移至金井的公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%91%E9%A7%85",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Illumination in Nasukarasuyama",
+     "description": "A winter light display in Nasukarasuyama, moved from the Ogane area to a park in Kanai in 2014."
+    },
+    "zh-Hant": {
+     "description": "那須烏山市的冬季燈飾活動，原在大金地區舉行，2014年起移至金井的公園。"
+    },
+    "zh-Hans": {
+     "description": "那须乌山市的冬季灯饰活动，原在大金地区举行，2014年起移至金井的公园。"
+    },
+    "ja": {
+     "description": "那須烏山市の冬のイルミネーション。もとは大金で行われ、2014年から金井の公園に会場を移した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-018",
+   "name": "榛名湖イルミネーションフェスタ",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.47528,
+   "lng": 138.865906,
+   "description": "每年12月在榛名湖畔舉行，以約55萬顆燈泡點亮湖岸的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A6%9B%E5%90%8D%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Haruna Illumination Festa",
+     "description": "About 550,000 lights on the shore of Lake Haruna, a crater lake, each December."
+    },
+    "zh-Hant": {
+     "description": "每年12月在榛名湖畔舉行，以約55萬顆燈泡點亮湖岸的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "每年12月在榛名湖畔举行，以约55万颗灯泡点亮湖岸的灯饰活动。"
+    },
+    "ja": {
+     "description": "12月に榛名湖畔で開かれるイルミネーション。約55万球の光が灯る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-019",
+   "name": "おおたイルミネーション",
+   "prefecture": "群馬県",
+   "address": "群馬県太田市",
+   "lat": 36.340095,
+   "lng": 139.360337,
+   "description": "在太田市北部運動公園舉行的燈飾活動，約自10月至隔年1月，春天則有芝櫻與粉蝶花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%B8%82%E5%8C%97%E9%83%A8%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ota Illumination",
+     "description": "Lights from October to January in a park in Ota that is covered with moss phlox and nemophila in spring."
+    },
+    "zh-Hant": {
+     "description": "在太田市北部運動公園舉行的燈飾活動，約自10月至隔年1月，春天則有芝櫻與粉蝶花。"
+    },
+    "zh-Hans": {
+     "description": "在太田市北部运动公园举行的灯饰活动，约自10月至隔年1月，春天则有芝樱与粉蝶花。"
+    },
+    "ja": {
+     "description": "太田市北部運動公園のイルミネーション。10月から翌年1月まで。春は芝桜やネモフィラの名所となる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-020",
+   "name": "さいたま新都心けやきひろば",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市中央区",
+   "lat": 35.893225,
+   "lng": 139.631176,
+   "description": "種有220棵櫸樹的空中廣場，鄰近埼玉超級競技場，冬季以燈飾妝點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%82%84%E3%81%8D%E3%81%B2%E3%82%8D%E3%81%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Keyaki Hiroba, Saitama Shintoshin",
+     "description": "A raised plaza planted with 220 zelkova trees next to Saitama Super Arena, lit up in winter."
+    },
+    "zh-Hant": {
+     "description": "種有220棵櫸樹的空中廣場，鄰近埼玉超級競技場，冬季以燈飾妝點。"
+    },
+    "zh-Hans": {
+     "description": "种有220棵榉树的空中广场，邻近埼玉超级竞技场，冬季以灯饰妆点。"
+    },
+    "ja": {
+     "description": "220本のケヤキが植えられた、さいたまスーパーアリーナ隣の広場。冬はイルミネーションで彩られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-021",
+   "name": "西武園ゆうえんち イルミネーション",
+   "prefecture": "埼玉県",
+   "address": "埼玉県所沢市",
+   "lat": 35.769024,
+   "lng": 139.442654,
+   "description": "1950年開園的遊樂園，2021年以昭和懷舊為主題重新開幕，自2010年起於冬季舉辦燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%9C%92%E3%82%86%E3%81%86%E3%81%88%E3%82%93%E3%81%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seibuen Amusement Park Illumination",
+     "description": "A 1950 amusement park that began winter light shows in 2010 and was relaunched with a retro theme in 2021."
+    },
+    "zh-Hant": {
+     "description": "1950年開園的遊樂園，2021年以昭和懷舊為主題重新開幕，自2010年起於冬季舉辦燈飾。"
+    },
+    "zh-Hans": {
+     "description": "1950年开园的游乐园，2021年以昭和怀旧为主题重新开幕，自2010年起于冬季举办灯饰。"
+    },
+    "ja": {
+     "description": "1950年開園の遊園地。2010年から冬のイルミネーションを行い、2021年にレトロなテーマパークへ改装された。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-022",
+   "name": "東武動物公園ウィンターイルミネーション",
+   "prefecture": "埼玉県",
+   "address": "埼玉県宮代町、埼玉県白岡市",
+   "lat": 36.022193,
+   "lng": 139.710697,
+   "description": "結合動物園與遊樂園的休閒設施所舉辦的冬季燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%AD%A6%E5%8B%95%E7%89%A9%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tobu Zoo Winter Illumination",
+     "description": "Winter lights at a leisure park that combines a zoo with amusement rides."
+    },
+    "zh-Hant": {
+     "description": "結合動物園與遊樂園的休閒設施所舉辦的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "结合动物园与游乐园的休闲设施所举办的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "動物園と遊園地を併設したレジャー施設の、冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-023",
+   "name": "千葉都心イルミネーション",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市中央区",
+   "lat": 35.61023,
+   "lng": 140.12078,
+   "description": "點綴千葉市中央公園及其林蔭步道的冬季燈飾。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiba City Centre Illumination",
+     "description": "Winter lights along the promenade and in Chuo Park in the centre of Chiba."
+    },
+    "zh-Hant": {
+     "description": "點綴千葉市中央公園及其林蔭步道的冬季燈飾。"
+    },
+    "zh-Hans": {
+     "description": "点缀千叶市中央公园及其林荫步道的冬季灯饰。"
+    },
+    "ja": {
+     "description": "千葉市の中央公園とそのプロムナードを飾る冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-024",
+   "name": "東京ドイツ村ウィンターイルミネーション",
+   "prefecture": "千葉県",
+   "address": "千葉県袖ケ浦市",
+   "lat": 35.40673,
+   "lng": 140.062523,
+   "description": "主題樂園「東京德國村」的大規模冬季燈飾，曾獲選關東三大燈飾之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%82%A4%E3%83%84%E6%9D%91",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo German Village Winter Illumination",
+     "description": "Large-scale winter lights at a theme park in Sodegaura, formerly ranked among the Kanto region's top three."
+    },
+    "zh-Hant": {
+     "description": "主題樂園「東京德國村」的大規模冬季燈飾，曾獲選關東三大燈飾之一。"
+    },
+    "zh-Hans": {
+     "description": "主题乐园「东京德国村」的大规模冬季灯饰，曾获选关东三大灯饰之一。"
+    },
+    "ja": {
+     "description": "テーマパーク東京ドイツ村の大規模な冬のイルミネーション。かつて関東三大イルミネーションに数えられた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-025",
+   "name": "丸の内イルミネーション",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.68119,
+   "lng": 139.76323,
+   "description": "冬季點亮丸之內仲通兩側行道樹的燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E3%81%AE%E5%86%85%E4%BB%B2%E9%80%9A%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Marunouchi Illumination",
+     "description": "Winter lights on the trees along Marunouchi Nakadori, a street in the business district by Tokyo Station."
+    },
+    "zh-Hant": {
+     "description": "冬季點亮丸之內仲通兩側行道樹的燈飾。"
+    },
+    "zh-Hans": {
+     "description": "冬季点亮丸之内仲通两侧行道树的灯饰。"
+    },
+    "ja": {
+     "description": "丸の内仲通りの街路樹を彩る冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-026",
+   "name": "Artelligent Christmas",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.6602,
+   "lng": 139.72983,
+   "description": "於2003年開業的六本木新城舉行的聖誕燈飾企劃。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Roppongi Hills Artelligent Christmas",
+     "description": "A Christmas programme of lights at Roppongi Hills, the complex opened in 2003."
+    },
+    "zh-Hant": {
+     "description": "於2003年開業的六本木新城舉行的聖誕燈飾企劃。"
+    },
+    "zh-Hans": {
+     "description": "于2003年开业的六本木新城举行的圣诞灯饰企划。"
+    },
+    "ja": {
+     "description": "2003年に開業した六本木ヒルズで行われたクリスマスの企画。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-027",
+   "name": "台場メモリアルツリー",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.628919,
+   "lng": 139.774744,
+   "description": "豎立於台場購物中心DECKS東京海灘前的聖誕樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%BC%E3%83%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odaiba Memorial Tree",
+     "description": "An illuminated tree in front of the Decks Tokyo Beach shopping centre in Odaiba."
+    },
+    "zh-Hant": {
+     "description": "豎立於台場購物中心DECKS東京海灘前的聖誕樹。"
+    },
+    "zh-Hans": {
+     "description": "竖立于台场购物中心DECKS东京海滩前的圣诞树。"
+    },
+    "ja": {
+     "description": "台場の商業施設、デックス東京ビーチの前に立つツリーのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-028",
+   "name": "ミッドタウン・クリスマス",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.665841,
+   "lng": 139.730923,
+   "description": "東京中城的聖誕活動，約2000平方公尺的草坪廣場曾布置「星光花園」燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%83%E3%83%89%E3%82%BF%E3%82%A6%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Midtown Christmas",
+     "description": "Christmas at Tokyo Midtown, known for the Starlight Garden display spread over a 2,000-square-metre lawn."
+    },
+    "zh-Hant": {
+     "description": "東京中城的聖誕活動，約2000平方公尺的草坪廣場曾布置「星光花園」燈飾。"
+    },
+    "zh-Hans": {
+     "description": "东京中城的圣诞活动，约2000平方公尺的草坪广场曾布置「星光花园」灯饰。"
+    },
+    "ja": {
+     "description": "東京ミッドタウンのクリスマス。約2000平方メートルの芝生広場を彩る「スターライトガーデン」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-029",
+   "name": "新宿テラスシティ イルミネーション",
+   "prefecture": "東京都",
+   "address": "東京都新宿区、東京都渋谷区",
+   "lat": 35.68742,
+   "lng": 139.70039,
+   "description": "小田急集團商業設施群於新宿車站西口至南口一帶舉行的燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E3%83%86%E3%83%A9%E3%82%B9%E3%82%B7%E3%83%86%E3%82%A3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinjuku Terrace City Illumination",
+     "description": "Lights around the west and south sides of Shinjuku Station, put on by the Odakyu group's shops."
+    },
+    "zh-Hant": {
+     "description": "小田急集團商業設施群於新宿車站西口至南口一帶舉行的燈飾。"
+    },
+    "zh-Hans": {
+     "description": "小田急集团商业设施群于新宿车站西口至南口一带举行的灯饰。"
+    },
+    "ja": {
+     "description": "小田急グループの商業施設が集まる、新宿駅西口から南口の一帯で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-030",
+   "name": "東京ドームシティLOVEイルミネーション",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.706517,
+   "lng": 139.754276,
+   "description": "在東京巨蛋城舉行的冬季燈飾活動，會場內有都市型遊樂園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Dome City LOVE Illumination",
+     "description": "An illumination event at Tokyo Dome City, the entertainment complex with an amusement park in central Tokyo."
+    },
+    "zh-Hant": {
+     "description": "在東京巨蛋城舉行的冬季燈飾活動，會場內有都市型遊樂園。"
+    },
+    "zh-Hans": {
+     "description": "在东京巨蛋城举行的冬季灯饰活动，会场内有都市型游乐园。"
+    },
+    "ja": {
+     "description": "都市型遊園地などが集まる東京ドームシティで開かれるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-031",
+   "name": "表参道原宿 Dream Together Project",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.66837,
+   "lng": 139.70579,
+   "description": "以表參道櫸木行道樹為舞台的燈飾，大道原為明治神宮參道，1919年完成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A1%A8%E5%8F%82%E9%81%93_%28%E5%8E%9F%E5%AE%BF%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omotesando Harajuku Illumination",
+     "description": "Lights on the zelkova trees of Omotesando, the avenue finished in 1919 as the approach to Meiji Shrine."
+    },
+    "zh-Hant": {
+     "description": "以表參道櫸木行道樹為舞台的燈飾，大道原為明治神宮參道，1919年完成。"
+    },
+    "zh-Hans": {
+     "description": "以表参道榉木行道树为舞台的灯饰，大道原为明治神宫参道，1919年完成。"
+    },
+    "ja": {
+     "description": "表参道のケヤキ並木を彩るイルミネーション。通りは明治神宮の参道として1919年に完成した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-032",
+   "name": "ウィンター ビスタ イルミネーション",
+   "prefecture": "東京都",
+   "address": "東京都立川市",
+   "lat": 35.707417,
+   "lng": 139.394306,
+   "description": "國營昭和紀念公園冬季舉行的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%98%AD%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Showa Kinen Park Winter Vista Illumination",
+     "description": "A winter light event in Showa Memorial Park in western Tokyo."
+    },
+    "zh-Hant": {
+     "description": "國營昭和紀念公園冬季舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "国营昭和纪念公园冬季举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "国営昭和記念公園で開かれる冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-033",
+   "name": "アートリンク in 横浜赤レンガ倉庫",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市中区",
+   "lat": 35.45262,
+   "lng": 139.64293,
+   "description": "橫濱紅磚倉庫冬季登場的溜冰場，可在明治、大正時代興建的倉庫旁享受燈光與滑冰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Art Rink at Yokohama Red Brick Warehouse",
+     "description": "A winter skating rink with lights beside Yokohama's red brick warehouses, completed in 1911 and 1913."
+    },
+    "zh-Hant": {
+     "description": "橫濱紅磚倉庫冬季登場的溜冰場，可在明治、大正時代興建的倉庫旁享受燈光與滑冰。"
+    },
+    "zh-Hans": {
+     "description": "横滨红砖仓库冬季登场的溜冰场，可在明治、大正时代兴建的仓库旁享受灯光与滑冰。"
+    },
+    "ja": {
+     "description": "横浜赤レンガ倉庫に冬の間設けられるスケートリンク。明治・大正に建てられた倉庫のそばで光と滑走を楽しむ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-034",
+   "name": "よこはまコスモワールドWinterFantasy",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市中区",
+   "lat": 35.455665,
+   "lng": 139.635529,
+   "description": "港未來區遊樂園的冬季燈飾，以時鐘造型大摩天輪「Cosmo Clock 21」為地標。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%88%E3%81%93%E3%81%AF%E3%81%BE%E3%82%B3%E3%82%B9%E3%83%A2%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Cosmo World Winter Fantasy",
+     "description": "Winter lights at an amusement park in Minato Mirai, known for its giant Ferris wheel with a clock."
+    },
+    "zh-Hant": {
+     "description": "港未來區遊樂園的冬季燈飾，以時鐘造型大摩天輪「Cosmo Clock 21」為地標。"
+    },
+    "zh-Hans": {
+     "description": "港未来区游乐园的冬季灯饰，以时钟造型大摩天轮「Cosmo Clock 21」为地标。"
+    },
+    "ja": {
+     "description": "みなとみらいの遊園地の冬のイルミネーション。時計型の大観覧車「コスモクロック21」が目印。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-035",
+   "name": "江の島シーキャンドルライトアップ",
+   "prefecture": "神奈川県",
+   "address": "神奈川県藤沢市",
+   "lat": 35.299756,
+   "lng": 139.478479,
+   "description": "江之島山上的展望燈塔在冬季點燈，現為「湘南的寶石」燈飾的一部分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%81%AE%E5%B3%B6%E7%81%AF%E5%8F%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Enoshima Sea Candle Illumination",
+     "description": "Winter lights on the island's observation lighthouse, now part of the Jewel of Shonan illumination."
+    },
+    "zh-Hant": {
+     "description": "江之島山上的展望燈塔在冬季點燈，現為「湘南的寶石」燈飾的一部分。"
+    },
+    "zh-Hans": {
+     "description": "江之岛山上的展望灯塔在冬季点灯，现为「湘南的宝石」灯饰的一部分。"
+    },
+    "ja": {
+     "description": "江の島の展望灯台を彩る冬のライトアップ。現在は「湘南の宝石」の一部となっている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-036",
+   "name": "さがみ湖イルミオン",
+   "prefecture": "神奈川県",
+   "address": "神奈川県相模原市緑区",
+   "lat": 35.605397,
+   "lng": 139.207563,
+   "description": "相模湖畔複合休閒園區舉辦的冬季燈飾，會場現名「相模湖MORI MORI」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8C%E3%81%BF%E6%B9%96MORI_MORI",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sagamiko Illumillion",
+     "description": "A winter illumination at the leisure park near Lake Sagami, now called Sagamiko MORI MORI."
+    },
+    "zh-Hant": {
+     "description": "相模湖畔複合休閒園區舉辦的冬季燈飾，會場現名「相模湖MORI MORI」。"
+    },
+    "zh-Hans": {
+     "description": "相模湖畔复合休闲园区举办的冬季灯饰，会场现名「相模湖MORI MORI」。"
+    },
+    "ja": {
+     "description": "相模湖近くのレジャー施設で冬に開かれるイルミネーション。会場は現在のさがみ湖MORI MORI。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-037",
+   "name": "宮ヶ瀬クリスマスみんなのつどい",
+   "prefecture": "神奈川県",
+   "address": "神奈川県清川村",
+   "lat": 35.52238,
+   "lng": 139.22695,
+   "description": "在宮瀨湖畔舉行的冬季燈飾活動，主角是以天然冷杉裝飾而成的巨大聖誕樹。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyagase Christmas Gathering",
+     "description": "A winter event on the shore of Lake Miyagase, centred on a giant living fir lit as a Christmas tree."
+    },
+    "zh-Hant": {
+     "description": "在宮瀨湖畔舉行的冬季燈飾活動，主角是以天然冷杉裝飾而成的巨大聖誕樹。"
+    },
+    "zh-Hans": {
+     "description": "在宫濑湖畔举行的冬季灯饰活动，主角是以天然冷杉装饰而成的巨大圣诞树。"
+    },
+    "ja": {
+     "description": "宮ヶ瀬湖畔で開かれる冬の催し。自生のモミの木を飾った大きなクリスマスツリーが主役となる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-038",
+   "name": "NIIGATA 光のページェント",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市中央区",
+   "lat": 37.9097,
+   "lng": 139.06117,
+   "description": "新潟車站南口一帶的冬季燈飾，1987年由志工裝飾櫸木行道樹而開始。",
+   "source_url": "https://ja.wikipedia.org/wiki/NIIGATA%E5%85%89%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niigata Pageant of Lights",
+     "description": "Winter lights on the zelkova trees by Niigata Station's south exit, begun by volunteers in 1987."
+    },
+    "zh-Hant": {
+     "description": "新潟車站南口一帶的冬季燈飾，1987年由志工裝飾櫸木行道樹而開始。"
+    },
+    "zh-Hans": {
+     "description": "新潟车站南口一带的冬季灯饰，1987年由志工装饰榉木行道树而开始。"
+    },
+    "ja": {
+     "description": "新潟駅南口のけやき通りなどを飾る冬のイルミネーション。1987年にボランティアが始めた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-039",
+   "name": "山中湖アートイルミネーション",
+   "prefecture": "山梨県",
+   "address": "山梨県山中湖村",
+   "lat": 35.43955,
+   "lng": 138.85286,
+   "description": "於山中湖村花之都公園舉行的冬季燈飾活動，又名「FANTASEUM」。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Yamanaka Art Illumination",
+     "description": "A light display at Hananomiyako Park in Yamanakako, also called Fantaseum."
+    },
+    "zh-Hant": {
+     "description": "於山中湖村花之都公園舉行的冬季燈飾活動，又名「FANTASEUM」。"
+    },
+    "zh-Hans": {
+     "description": "于山中湖村花之都公园举行的冬季灯饰活动，又名「FANTASEUM」。"
+    },
+    "ja": {
+     "description": "山中湖村の花の都公園で開かれるイルミネーション。別名「FANTASEUM」。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-040",
+   "name": "ホワイトクリスマス in 軽井沢",
+   "prefecture": "長野県",
+   "address": "長野県軽井沢町",
+   "lat": 36.34498,
+   "lng": 138.63756,
+   "description": "冬季於輕井澤車站前與矢崎公園等處舉行的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BB%BD%E4%BA%95%E6%B2%A2%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "White Christmas in Karuizawa",
+     "description": "Winter lights at Karuizawa, in front of the station and in places such as Yagasaki Park."
+    },
+    "zh-Hant": {
+     "description": "冬季於輕井澤車站前與矢崎公園等處舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "冬季于轻井泽车站前与矢崎公园等处举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "冬の軽井沢で、駅前や矢ヶ崎公園などを会場に行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-041",
+   "name": "アルプスあづみのTWINイルミネーション",
+   "prefecture": "長野県",
+   "address": "長野県大町市、長野県安曇野市",
+   "lat": 36.31422,
+   "lng": 137.842266,
+   "description": "國營阿爾卑斯安曇野公園的冬季燈飾，於大町松川與堀金穗高兩個園區舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E3%81%82%E3%81%A5%E3%81%BF%E3%81%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Alps Azumino Twin Illumination",
+     "description": "A light display held in both areas of Alps Azumino National Government Park, Omachi-Matsukawa and Horigane-Hotaka."
+    },
+    "zh-Hant": {
+     "description": "國營阿爾卑斯安曇野公園的冬季燈飾，於大町松川與堀金穗高兩個園區舉行。"
+    },
+    "zh-Hans": {
+     "description": "国营阿尔卑斯安昙野公园的冬季灯饰，于大町松川与堀金穗高两个园区举行。"
+    },
+    "ja": {
+     "description": "国営アルプスあづみの公園のイルミネーション。大町・松川と堀金・穂高の2地区で行われる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-042",
+   "name": "環水公園スイートイルミネーション",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.709444,
+   "lng": 137.213333,
+   "description": "在富岩運河環水公園舉行的冬季燈飾，燈光映照水面與天門橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kansui Park Sweet Illumination",
+     "description": "An illumination at a canal-side park, with lights reflected in the water around Tenmon Bridge."
+    },
+    "zh-Hant": {
+     "description": "在富岩運河環水公園舉行的冬季燈飾，燈光映照水面與天門橋。"
+    },
+    "zh-Hans": {
+     "description": "在富岩运河环水公园举行的冬季灯饰，灯光映照水面与天门桥。"
+    },
+    "ja": {
+     "description": "富岩運河環水公園で開かれるイルミネーション。水辺と天門橋の景色を光が彩る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-043",
+   "name": "とやまスノーピアード",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.692992,
+   "lng": 137.212035,
+   "description": "在富山城址公園舉行的冬季燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama Snow Piard",
+     "description": "A winter illumination held in the park on the site of Toyama Castle."
+    },
+    "zh-Hant": {
+     "description": "在富山城址公園舉行的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在富山城址公园举行的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "富山城址公園を会場に開かれる冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-044",
+   "name": "香林坊地区 ツリー・ファンタジー",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56238,
+   "lng": 136.65368,
+   "description": "在金澤繁華街香林坊一帶點亮樹木的冬季燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%9E%97%E5%9D%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Korinbo Tree Fantasy",
+     "description": "Winter lights on the trees of Korinbo, the busy shopping district at the heart of Kanazawa."
+    },
+    "zh-Hant": {
+     "description": "在金澤繁華街香林坊一帶點亮樹木的冬季燈飾。"
+    },
+    "zh-Hans": {
+     "description": "在金泽繁华街香林坊一带点亮树木的冬季灯饰。"
+    },
+    "ja": {
+     "description": "金沢を代表する繁華街、香林坊の木々を飾る冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-045",
+   "name": "輪島・白米千枚田 あぜのきらめき",
+   "prefecture": "石川県",
+   "address": "石川県輪島市",
+   "lat": 37.425444,
+   "lng": 136.999778,
+   "description": "以太陽能LED燈點綴面海梯田田埂的活動，曾獲金氏世界紀錄認證。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%B1%B3%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aze no Kirameki, Shiroyone Senmaida",
+     "description": "Thousands of solar-powered LEDs outline seaside rice terraces after dark, in a display once recognised by Guinness."
+    },
+    "zh-Hant": {
+     "description": "以太陽能LED燈點綴面海梯田田埂的活動，曾獲金氏世界紀錄認證。"
+    },
+    "zh-Hans": {
+     "description": "以太阳能LED灯点缀面海梯田田埂的活动，曾获金氏世界纪录认证。"
+    },
+    "ja": {
+     "description": "海に面した棚田のあぜを、太陽光発電のLEDが色を変えながら彩る催し。ギネス世界記録にも認定された。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-046",
+   "name": "ふくい冬のイルミネーション",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.0613,
+   "lng": 136.22198,
+   "description": "冬季在福井市舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Fukui Winter Illumination",
+     "description": "A winter light display held in Fukui City."
+    },
+    "zh-Hant": {
+     "description": "冬季在福井市舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "冬季在福井市举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "福井市で冬に行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-047",
+   "name": "ぎふイルミネーションフェア",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.41017,
+   "lng": 136.75691,
+   "description": "以燈飾點亮JR岐阜車站周邊的活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gifu Illumination Fair",
+     "description": "An illumination event that lights up the area around JR Gifu Station."
+    },
+    "zh-Hant": {
+     "description": "以燈飾點亮JR岐阜車站周邊的活動。"
+    },
+    "zh-Hans": {
+     "description": "以灯饰点亮JR岐阜车站周边的活动。"
+    },
+    "ja": {
+     "description": "JR岐阜駅の周辺を明かりで飾るイルミネーションの催し。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-048",
+   "name": "冬の光物語",
+   "prefecture": "岐阜県",
+   "address": "岐阜県海津市",
+   "lat": 35.146747,
+   "lng": 136.667972,
+   "description": "木曾三川公園中心的冬季燈飾活動，會場位於木曾川、長良川、揖斐川沿岸的國營公園內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%9C%A8%E6%9B%BD%E4%B8%89%E5%B7%9D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Winter Light Story, Kiso Sansen Park",
+     "description": "A winter illumination at the Kiso Sansen Park Center, in a national government park laid out along the Kiso, Nagara and Ibi rivers."
+    },
+    "zh-Hant": {
+     "description": "木曾三川公園中心的冬季燈飾活動，會場位於木曾川、長良川、揖斐川沿岸的國營公園內。"
+    },
+    "zh-Hans": {
+     "description": "木曾三川公园中心的冬季灯饰活动，会场位于木曾川、长良川、揖斐川沿岸的国营公园内。"
+    },
+    "ja": {
+     "description": "木曽川・長良川・揖斐川に沿う国営公園、木曽三川公園センターで開かれる冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-049",
+   "name": "青葉シンボルロードイルミネーション",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 34.97306,
+   "lng": 138.38189,
+   "description": "靜岡市中心青葉象徵大道的冬季燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aoba Symbol Road Illumination",
+     "description": "Winter lights along Aoba Symbol Road, a central boulevard in Shizuoka City."
+    },
+    "zh-Hant": {
+     "description": "靜岡市中心青葉象徵大道的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "静冈市中心青叶象征大道的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "静岡市の中心部、青葉シンボルロードを彩る冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-050",
+   "name": "はままつ冬フェスin machi",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市中央区",
+   "lat": 34.70482,
+   "lng": 137.73368,
+   "description": "在濱松車站周邊市中心舉行的冬季燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamamatsu Winter Fes in Machi",
+     "description": "A winter event that lit up the streets around Hamamatsu Station."
+    },
+    "zh-Hant": {
+     "description": "在濱松車站周邊市中心舉行的冬季燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在滨松车站周边市中心举行的冬季灯饰活动。"
+    },
+    "ja": {
+     "description": "浜松駅周辺の街なかで開かれた冬のイルミネーションの催し。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-051",
+   "name": "時之栖 冬のイルミネーション",
+   "prefecture": "静岡県",
+   "address": "静岡県御殿場市",
+   "lat": 35.23609,
+   "lng": 138.92578,
+   "description": "御殿場高原度假園區「時之栖」的冬季燈飾，以LED燈光點綴園內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E9%AB%98%E5%8E%9F%E6%99%82%E4%B9%8B%E6%A0%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokinosumika Winter Illumination",
+     "description": "A winter display of LED lights at Tokinosumika, a resort in the Gotemba highlands."
+    },
+    "zh-Hant": {
+     "description": "御殿場高原度假園區「時之栖」的冬季燈飾，以LED燈光點綴園內。"
+    },
+    "zh-Hans": {
+     "description": "御殿场高原度假园区「时之栖」的冬季灯饰，以LED灯光点缀园内。"
+    },
+    "ja": {
+     "description": "御殿場高原のリゾート施設「時之栖」で冬に行われるLEDのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-052",
+   "name": "クリスマスイルミネーション",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市中村区",
+   "lat": 35.17069,
+   "lng": 136.88164,
+   "description": "名古屋車站一帶的聖誕燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Christmas Illumination",
+     "description": "Christmas lights in the area around Nagoya Station."
+    },
+    "zh-Hant": {
+     "description": "名古屋車站一帶的聖誕燈飾。"
+    },
+    "zh-Hans": {
+     "description": "名古屋车站一带的圣诞灯饰。"
+    },
+    "ja": {
+     "description": "名古屋駅周辺を彩るクリスマスのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-053",
+   "name": "スター☆ライトレビュー",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市港区",
+   "lat": 35.09013,
+   "lng": 136.8827,
+   "description": "昔日在名古屋港花園碼頭舉行的燈光秀，舉辦至2014年為止。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "STAR LIGHT REVUE",
+     "description": "A light show once held at Garden Pier in the Port of Nagoya; it ended in 2014."
+    },
+    "zh-Hant": {
+     "description": "昔日在名古屋港花園碼頭舉行的燈光秀，舉辦至2014年為止。"
+    },
+    "zh-Hans": {
+     "description": "昔日在名古屋港花园码头举行的灯光秀，举办至2014年为止。"
+    },
+    "ja": {
+     "description": "名古屋港ガーデンふ頭で開かれていた光のショー。2014年までで終了した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-054",
+   "name": "LAGUNA WINTER FESTIVAL",
+   "prefecture": "愛知県",
+   "address": "愛知県蒲郡市",
+   "lat": 34.808857,
+   "lng": 137.270412,
+   "description": "蒲郡海濱主題樂園Lagunasia的冬季活動，有燈飾、光雕投影與煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%83%8A%E3%82%B7%E3%82%A2",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Laguna Winter Festival",
+     "description": "The winter event of Lagunasia, a seaside theme park in Gamagori, with illuminations, projections and fireworks."
+    },
+    "zh-Hant": {
+     "description": "蒲郡海濱主題樂園Lagunasia的冬季活動，有燈飾、光雕投影與煙火。"
+    },
+    "zh-Hans": {
+     "description": "蒲郡海滨主题乐园Lagunasia的冬季活动，有灯饰、光雕投影与烟火。"
+    },
+    "ja": {
+     "description": "蒲郡の海辺のテーマパーク、ラグナシアで開かれる冬のイベント。イルミネーションや花火が楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-055",
+   "name": "なばなの里ウインターイルミネーション",
+   "prefecture": "三重県",
+   "address": "三重県桑名市",
+   "lat": 35.079906,
+   "lng": 136.704865,
+   "description": "花卉主題園區「名花之里」的冬季燈飾，曾以木曾三川為意象打造長110公尺的水上燈海。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%B0%E3%81%AA%E3%81%AE%E9%87%8C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nabana no Sato Winter Illumination",
+     "description": "Winter lights at a flower park in Kuwana, known for lights on water inspired by the Kiso, Nagara and Ibi rivers."
+    },
+    "zh-Hant": {
+     "description": "花卉主題園區「名花之里」的冬季燈飾，曾以木曾三川為意象打造長110公尺的水上燈海。"
+    },
+    "zh-Hans": {
+     "description": "花卉主题园区「名花之里」的冬季灯饰，曾以木曾三川为意象打造长110公尺的水上灯海。"
+    },
+    "ja": {
+     "description": "花のテーマパーク・なばなの里の冬の催し。木曽三川をイメージした水上イルミネーションなどで知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-056",
+   "name": "スパークリング・クリスマス",
+   "prefecture": "三重県",
+   "address": "三重県志摩市",
+   "lat": 34.360543,
+   "lng": 136.845093,
+   "description": "主題樂園所在的度假區志摩西班牙村舉辦的聖誕節活動，以燈飾妝點園區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sparkling Christmas at Shima Spain Village",
+     "description": "The Christmas event with illuminations at Shima Spain Village, a theme park resort on the Shima Peninsula."
+    },
+    "zh-Hant": {
+     "description": "主題樂園所在的度假區志摩西班牙村舉辦的聖誕節活動，以燈飾妝點園區。"
+    },
+    "zh-Hans": {
+     "description": "主题乐园所在的度假区志摩西班牙村举办的圣诞节活动，以灯饰妆点园区。"
+    },
+    "ja": {
+     "description": "テーマパークを中心とする複合リゾート、志摩スペイン村のクリスマスの催し。園内をイルミネーションが彩る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-057",
+   "name": "想い出の灯りと光のロンド",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.026389,
+   "lng": 135.868583,
+   "description": "於柳崎湖畔公園的琵琶湖大津館舉辦的燈飾活動，此館前身為舊琵琶湖飯店，旁有英式庭園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E3%81%8C%E5%B4%8E%E6%B9%96%E7%95%94%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Biwako Otsukan Illumination",
+     "description": "An illumination event at Biwako Otsukan, the former Lake Biwa Hotel, and its English garden by the lake."
+    },
+    "zh-Hant": {
+     "description": "於柳崎湖畔公園的琵琶湖大津館舉辦的燈飾活動，此館前身為舊琵琶湖飯店，旁有英式庭園。"
+    },
+    "zh-Hans": {
+     "description": "于柳崎湖畔公园的琵琶湖大津馆举办的灯饰活动，此馆前身为旧琵琶湖饭店，旁有英式庭园。"
+    },
+    "ja": {
+     "description": "旧琵琶湖ホテルの建物を生かしたびわ湖大津館と、隣のイングリッシュガーデンを舞台とする光の催し。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-058",
+   "name": "STAR LIGHT CHRISTMAS",
+   "prefecture": "京都府",
+   "address": "京都府京都市中京区",
+   "lat": 35.10611,
+   "lng": 135.72736,
+   "description": "於京都市中京區舉辦的聖誕燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "approximate",
+   "coord_level": "municipality",
+   "i18n": {
+    "en": {
+     "name": "Star Light Christmas, Kyoto",
+     "description": "A Christmas illumination event held in Nakagyo Ward, central Kyoto."
+    },
+    "zh-Hant": {
+     "description": "於京都市中京區舉辦的聖誕燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "于京都市中京区举办的圣诞灯饰活动。"
+    },
+    "ja": {
+     "description": "京都市中京区で行われたクリスマスのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-059",
+   "name": "京都・嵐山花灯路",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区、京都府京都市西京区",
+   "lat": 35.01281,
+   "lng": 135.67772,
+   "description": "2005年起每年12月於嵐山、嵯峨一帶點亮約2500盞燈籠的夜間散步活動，已於2021年結束。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E3%83%BB%E5%B5%90%E5%B1%B1%E8%8A%B1%E7%81%AF%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Arashiyama Hanatoro",
+     "description": "From 2005 some 2,500 lanterns lit the lanes of Saga and Arashiyama each December. The event ended in 2021."
+    },
+    "zh-Hant": {
+     "description": "2005年起每年12月於嵐山、嵯峨一帶點亮約2500盞燈籠的夜間散步活動，已於2021年結束。"
+    },
+    "zh-Hans": {
+     "description": "2005年起每年12月于岚山、嵯峨一带点亮约2500盏灯笼的夜间散步活动，已于2021年结束。"
+    },
+    "ja": {
+     "description": "2005年から12月に嵯峨・嵐山一帯で約2500基の行灯をともした催し。2021年の開催で終了した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-060",
+   "name": "京都丹波 琴滝イルミネーション",
+   "prefecture": "京都府",
+   "address": "京都府京丹波町",
+   "lat": 35.13871,
+   "lng": 135.43939,
+   "description": "以琴瀑布為舞台的燈飾活動，瀑布落差約43公尺，細細水流有如日本箏的13根弦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kotodaki Illumination",
+     "description": "Lights set around Kotodaki, a waterfall of about 43 m whose thin streams look like the strings of a koto."
+    },
+    "zh-Hant": {
+     "description": "以琴瀑布為舞台的燈飾活動，瀑布落差約43公尺，細細水流有如日本箏的13根弦。"
+    },
+    "zh-Hans": {
+     "description": "以琴瀑布为舞台的灯饰活动，瀑布落差约43公尺，细细水流有如日本筝的13根弦。"
+    },
+    "ja": {
+     "description": "落差約43m、流れが13弦の琴の糸のように見える琴滝を舞台にしたイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-061",
+   "name": "海遊館ウィンターパラダイス",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市港区",
+   "lat": 34.65676,
+   "lng": 135.432969,
+   "description": "於大阪天保山的水族館海遊館舉辦的冬季燈飾活動，館內以鯨鯊悠游的巨大「太平洋」水槽聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%81%8A%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaiyukan Winter Paradise",
+     "description": "Winter lights at Kaiyukan, the harbourside aquarium in Osaka known for the whale sharks of its giant Pacific tank."
+    },
+    "zh-Hant": {
+     "description": "於大阪天保山的水族館海遊館舉辦的冬季燈飾活動，館內以鯨鯊悠游的巨大「太平洋」水槽聞名。"
+    },
+    "zh-Hans": {
+     "description": "于大阪天保山的水族馆海游馆举办的冬季灯饰活动，馆内以鲸鲨悠游的巨大「太平洋」水槽闻名。"
+    },
+    "ja": {
+     "description": "ジンベエザメの泳ぐ大水槽で知られる水族館・海遊館の冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-062",
+   "name": "イルミネーションゲート in Hoop",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市阿倍野区",
+   "lat": 34.64512,
+   "lng": 135.5137,
+   "description": "於大阪阿部野橋站南側、近鐵經營的時尚大樓Abeno Hoop舉辦的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Illumination Gate in Hoop",
+     "description": "An illumination event at Abeno Hoop, a fashion building on the south side of Osaka-Abenobashi Station."
+    },
+    "zh-Hant": {
+     "description": "於大阪阿部野橋站南側、近鐵經營的時尚大樓Abeno Hoop舉辦的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "于大阪阿部野桥站南侧、近铁经营的时尚大楼Abeno Hoop举办的灯饰活动。"
+    },
+    "ja": {
+     "description": "大阪阿部野橋駅の南側にあるファッションビル「あべのHoop」で行われたイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-063",
+   "name": "OSAKA 光のルネサンス",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.69326,
+   "lng": 135.50371,
+   "description": "2003年起每年12月於中之島舉辦的燈光活動，點亮大阪市中央公會堂與市政府一帶，是大阪冬季代表盛事。",
+   "source_url": "https://ja.wikipedia.org/wiki/OSAKA%E5%85%89%E3%81%AE%E3%83%AB%E3%83%8D%E3%82%B5%E3%83%B3%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "OSAKA Hikari-Renaissance",
+     "description": "A festival of light held each December since 2003 on Nakanoshima, with the Central Public Hall and City Hall area illuminated."
+    },
+    "zh-Hant": {
+     "description": "2003年起每年12月於中之島舉辦的燈光活動，點亮大阪市中央公會堂與市政府一帶，是大阪冬季代表盛事。"
+    },
+    "zh-Hans": {
+     "description": "2003年起每年12月于中之岛举办的灯光活动，点亮大阪市中央公会堂与市政府一带，是大阪冬季代表盛事。"
+    },
+    "ja": {
+     "description": "2003年に始まり、毎年12月に中之島で開かれる光の催し。中央公会堂や市役所の周辺を彩る大阪の冬の風物詩。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-064",
+   "name": "ドイツ・クリスマスマーケット大阪",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.70529,
+   "lng": 135.49053,
+   "description": "梅田藍天大廈廣場的聖誕市集，有大型聖誕樹與德式攤位；2020年起停辦，2022年宣布終止。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A4%E3%83%84%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "German Christmas Market Osaka",
+     "description": "A market with German stalls and a huge tree below the Umeda Sky Building. Suspended in 2020, it was declared over in 2022."
+    },
+    "zh-Hant": {
+     "description": "梅田藍天大廈廣場的聖誕市集，有大型聖誕樹與德式攤位；2020年起停辦，2022年宣布終止。"
+    },
+    "zh-Hans": {
+     "description": "梅田蓝天大厦广场的圣诞市集，有大型圣诞树与德式摊位；2020年起停办，2022年宣布终止。"
+    },
+    "ja": {
+     "description": "梅田スカイビルの広場に大きなツリーとドイツの屋台が並んだ催し。2020年から中止となり、2022年に廃止が発表された。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-065",
+   "name": "OSAKA光のルネサンス",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.68401,
+   "lng": 135.50065,
+   "description": "2003年起每年12月於中之島舉辦的燈光活動，點亮大阪市中央公會堂與市政府一帶，是大阪冬季代表盛事。",
+   "source_url": "https://ja.wikipedia.org/wiki/OSAKA%E5%85%89%E3%81%AE%E3%83%AB%E3%83%8D%E3%82%B5%E3%83%B3%E3%82%B9",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "OSAKA Hikari-Renaissance (Chuo Ward)",
+     "description": "A festival of light held each December since 2003 on Nakanoshima, with the Central Public Hall and City Hall area illuminated."
+    },
+    "zh-Hant": {
+     "description": "2003年起每年12月於中之島舉辦的燈光活動，點亮大阪市中央公會堂與市政府一帶，是大阪冬季代表盛事。"
+    },
+    "zh-Hans": {
+     "description": "2003年起每年12月于中之岛举办的灯光活动，点亮大阪市中央公会堂与市政府一带，是大阪冬季代表盛事。"
+    },
+    "ja": {
+     "description": "2003年に始まり、毎年12月に中之島で開かれる光の催し。中央公会堂や市役所の周辺を彩る大阪の冬の風物詩。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-066",
+   "name": "神戸イルミナージュ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市北区",
+   "lat": 34.84856,
+   "lng": 135.19117,
+   "description": "在神戶市北區大澤町的水果花卉公園舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobe Illuminage",
+     "description": "A light display held at the Fruit and Flower Park in Kobe's Kita Ward."
+    },
+    "zh-Hant": {
+     "description": "在神戶市北區大澤町的水果花卉公園舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在神户市北区大泽町的水果花卉公园举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "神戸市北区大沢町のフルーツ・フラワーパークを会場とするイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-067",
+   "name": "神戸ルミナリエ",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市中央区",
+   "lat": 34.68778,
+   "lng": 135.19646,
+   "description": "1995年起為悼念阪神大地震罹難者舉辦的光之祭典，燈飾拱門連成光的迴廊；2024年起改於1月舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E3%83%AB%E3%83%9F%E3%83%8A%E3%83%AA%E3%82%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kobe Luminarie",
+     "description": "A festival of light begun in 1995 in memory of the victims of the Kobe earthquake, with arches forming tunnels of light. Held in January since 2024."
+    },
+    "zh-Hant": {
+     "description": "1995年起為悼念阪神大地震罹難者舉辦的光之祭典，燈飾拱門連成光的迴廊；2024年起改於1月舉行。"
+    },
+    "zh-Hans": {
+     "description": "1995年起为悼念阪神大地震罹难者举办的光之祭典，灯饰拱门连成光的回廊；2024年起改于1月举行。"
+    },
+    "ja": {
+     "description": "阪神・淡路大震災の犠牲者を悼み1995年に始まった光の祭典。電飾のアーチが光の回廊をつくる。2024年からは1月に開催。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-068",
+   "name": "モザイクのクリスマス",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市中央区",
+   "lat": 34.679614,
+   "lng": 135.184569,
+   "description": "神戶臨海商業設施MOSAIC的聖誕燈飾，該處現名umie MOSAIC。",
+   "source_url": "https://ja.wikipedia.org/wiki/Umie",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Christmas at Mosaic, Kobe Harborland",
+     "description": "Christmas lights at the waterside Mosaic mall in Kobe Harborland, now called umie MOSAIC."
+    },
+    "zh-Hant": {
+     "description": "神戶臨海商業設施MOSAIC的聖誕燈飾，該處現名umie MOSAIC。"
+    },
+    "zh-Hans": {
+     "description": "神户临海商业设施MOSAIC的圣诞灯饰，该处现名umie MOSAIC。"
+    },
+    "ja": {
+     "description": "神戸ハーバーランドの商業施設モザイクで行われるクリスマスの電飾。施設は現在 umie MOSAIC と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-069",
+   "name": "光の祭典",
+   "prefecture": "奈良県",
+   "address": "奈良県天理市",
+   "lat": 34.60027,
+   "lng": 135.83066,
+   "description": "天理市舉辦的燈飾活動，曾在天理車站前廣場舉行，近年移至田井庄池公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%90%86%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenri Festival of Light",
+     "description": "A light festival in Tenri, once held on the square by the station and in recent years at Tainosho-ike Park."
+    },
+    "zh-Hant": {
+     "description": "天理市舉辦的燈飾活動，曾在天理車站前廣場舉行，近年移至田井庄池公園。"
+    },
+    "zh-Hans": {
+     "description": "天理市举办的灯饰活动，曾在天理车站前广场举行，近年移至田井庄池公园。"
+    },
+    "ja": {
+     "description": "天理市で開かれる光のイベント。天理駅前広場を会場とした年もあり、近年は田井庄池公園で行われる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-070",
+   "name": "クリスマスイルミネーション",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.155163,
+   "lng": 135.181621,
+   "description": "和歌山灣人工島「和歌山Marina City」的聖誕燈飾，島上設有主題樂園Porto Europa。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%86%E3%82%A3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakayama Marina City Christmas Lights",
+     "description": "Christmas lights on Wakayama Marina City, a man-made island in Wakayama Bay that is home to the Porto Europa theme park."
+    },
+    "zh-Hant": {
+     "description": "和歌山灣人工島「和歌山Marina City」的聖誕燈飾，島上設有主題樂園Porto Europa。"
+    },
+    "zh-Hans": {
+     "description": "和歌山湾人工岛「和歌山Marina City」的圣诞灯饰，岛上设有主题乐园Porto Europa。"
+    },
+    "ja": {
+     "description": "和歌山湾の人工島、和歌山マリーナシティで行われるクリスマスの電飾。島にはテーマパークのポルトヨーロッパがある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-071",
+   "name": "白良浜イルミネーションイベント",
+   "prefecture": "和歌山県",
+   "address": "和歌山県白浜町",
+   "lat": 33.682917,
+   "lng": 135.343753,
+   "description": "在白濱溫泉的白沙灘白良濱舉行的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%AF%E6%B5%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirarahama Beach Illumination",
+     "description": "A light display on Shirarahama, the white-sand beach of Shirahama Onsen."
+    },
+    "zh-Hant": {
+     "description": "在白濱溫泉的白沙灘白良濱舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在白滨温泉的白沙滩白良滨举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "白浜温泉の白い砂浜、白良浜を会場とするイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-072",
+   "name": "鳥取砂丘イリュージョン",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.5413,
+   "lng": 134.227726,
+   "description": "在日本代表性的海岸沙丘鳥取沙丘舉行的燈光活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tottori Sand Dunes Illusion",
+     "description": "A light show held at the Tottori Sand Dunes, Japan's best-known coastal dunes."
+    },
+    "zh-Hant": {
+     "description": "在日本代表性的海岸沙丘鳥取沙丘舉行的燈光活動。"
+    },
+    "zh-Hans": {
+     "description": "在日本代表性的海岸沙丘鸟取沙丘举行的灯光活动。"
+    },
+    "ja": {
+     "description": "日本を代表する海岸砂丘、鳥取砂丘で行われる光のイベント。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-073",
+   "name": "プラバ・イルミネーション",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.45832,
+   "lng": 133.06889,
+   "description": "在松江市綜合文化中心「Plaba Hall」舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Plaba Illumination",
+     "description": "A light display at the Matsue cultural centre, known as Plaba Hall."
+    },
+    "zh-Hant": {
+     "description": "在松江市綜合文化中心「Plaba Hall」舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在松江市综合文化中心「Plaba Hall」举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "松江市総合文化センター（プラバホール）で行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-074",
+   "name": "おかやま桃太郎まつり",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市北区",
+   "lat": 34.66078,
+   "lng": 133.9221,
+   "description": "岡山站東口廣場與桃太郎大通的冬季燈飾活動，又稱「MOMOTAROH FANTASY」。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Momotaroh Fantasy",
+     "description": "Winter lights in the square east of Okayama Station and along Momotaro-odori, known as Momotaroh Fantasy."
+    },
+    "zh-Hant": {
+     "description": "岡山站東口廣場與桃太郎大通的冬季燈飾活動，又稱「MOMOTAROH FANTASY」。"
+    },
+    "zh-Hans": {
+     "description": "冈山站东口广场与桃太郎大通的冬季灯饰活动，又称「MOMOTAROH FANTASY」。"
+    },
+    "ja": {
+     "description": "冬の岡山駅東口広場と桃太郎大通りを光で飾る催し。「MOMOTAROH FANTASY」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-075",
+   "name": "ひろしまドリミネーション",
+   "prefecture": "広島県",
+   "address": "広島県広島市中区",
+   "lat": 34.38904,
+   "lng": 132.4621,
+   "description": "以「童話國度」為主題的冬季燈飾，點綴廣島市平和大通一帶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E3%83%89%E3%83%AA%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Dreamination",
+     "description": "Winter lights with a fairy-tale theme along Peace Boulevard and through central Hiroshima."
+    },
+    "zh-Hant": {
+     "description": "以「童話國度」為主題的冬季燈飾，點綴廣島市平和大通一帶。"
+    },
+    "zh-Hans": {
+     "description": "以「童话国度」为主题的冬季灯饰，点缀广岛市平和大通一带。"
+    },
+    "ja": {
+     "description": "「おとぎの国」をコンセプトに、平和大通りなど広島の中心街を彩る冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-076",
+   "name": "ウインターイルミネーション",
+   "prefecture": "広島県",
+   "address": "広島県庄原市",
+   "lat": 34.83932,
+   "lng": 132.99519,
+   "description": "中國地方唯一的國營公園「備北丘陵公園」冬季舉行的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E5%82%99%E5%8C%97%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bihoku Hillside Park Winter Illumination",
+     "description": "Winter lights at Bihoku Hillside Park, the only national government park in the Chugoku region."
+    },
+    "zh-Hant": {
+     "description": "中國地方唯一的國營公園「備北丘陵公園」冬季舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "中国地方唯一的国营公园「备北丘陵公园」冬季举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "中国地方唯一の国営公園、備北丘陵公園で開かれる冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-077",
+   "name": "周南冬のツリーまつり",
+   "prefecture": "山口県",
+   "address": "山口県周南市",
+   "lat": 34.05294,
+   "lng": 131.80534,
+   "description": "始於1985年的冬季活動，德山站前御幸通的雪松與銀杏行道樹化身繽紛聖誕樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%86%AC%E3%81%AE%E3%83%84%E3%83%AA%E3%83%BC%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shunan Winter Tree Festival",
+     "description": "A winter event begun in 1985, when the Himalayan cedars and ginkgos of Miyuki-dori by Tokuyama Station are lit as Christmas trees."
+    },
+    "zh-Hant": {
+     "description": "始於1985年的冬季活動，德山站前御幸通的雪松與銀杏行道樹化身繽紛聖誕樹。"
+    },
+    "zh-Hans": {
+     "description": "始于1985年的冬季活动，德山站前御幸通的雪松与银杏行道树化身缤纷圣诞树。"
+    },
+    "ja": {
+     "description": "1985年に始まった冬の祭り。徳山駅前の御幸通のヒマラヤスギやイチョウをツリーに見立てて灯す。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-078",
+   "name": "夢来人イルミネーション",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 34.02642,
+   "lng": 133.80575,
+   "description": "三好市池田町「へそっ子公園」曾舉行的冬季燈飾，現由後繼活動「へそっこルミエール」接續。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E6%B1%A0%E7%94%B0%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikeda Winter Illumination, Hesokko Park (Miyoshi)",
+     "description": "Winter lights once held at Hesokko Park in Ikeda, Miyoshi, since succeeded by an event called Hesokko Lumiere."
+    },
+    "zh-Hant": {
+     "description": "三好市池田町「へそっ子公園」曾舉行的冬季燈飾，現由後繼活動「へそっこルミエール」接續。"
+    },
+    "zh-Hans": {
+     "description": "三好市池田町「へそっ子公园」曾举行的冬季灯饰，现由后继活动「へそっこルミエール」接续。"
+    },
+    "ja": {
+     "description": "三好市池田町のへそっ子公園で開かれた冬のイルミネーション。後継の催しは「へそっこルミエール」。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-079",
+   "name": "高松冬のまつり",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.34134,
+   "lng": 134.0466,
+   "description": "1987年起於高松市中央公園舉行的市民參與型燈飾活動，2016年第30屆後已停辦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E5%86%AC%E3%81%AE%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takamatsu Winter Festival",
+     "description": "A citizens' winter lights event held in Takamatsu from 1987. It ended with the 30th edition in 2016."
+    },
+    "zh-Hant": {
+     "description": "1987年起於高松市中央公園舉行的市民參與型燈飾活動，2016年第30屆後已停辦。"
+    },
+    "zh-Hans": {
+     "description": "1987年起于高松市中央公园举行的市民参与型灯饰活动，2016年第30届后已停办。"
+    },
+    "ja": {
+     "description": "1987年に市民参加型で始まった高松のイルミネーション。2016年の第30回をもって終了した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-080",
+   "name": "まんのう公園ウィンターファンタジー",
+   "prefecture": "香川県",
+   "address": "香川県まんのう町",
+   "lat": 34.166082,
+   "lng": 133.884666,
+   "description": "四國唯一的國營公園自11月下旬至1月點亮數十萬顆燈飾，規模為四國數一數二。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E8%AE%83%E5%B2%90%E3%81%BE%E3%82%93%E3%81%AE%E3%81%86%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sanuki Manno Park Winter Fantasy",
+     "description": "Hundreds of thousands of lights from late November into January in Shikoku's only national government park, one of the region's largest displays."
+    },
+    "zh-Hant": {
+     "description": "四國唯一的國營公園自11月下旬至1月點亮數十萬顆燈飾，規模為四國數一數二。"
+    },
+    "zh-Hans": {
+     "description": "四国唯一的国营公园自11月下旬至1月点亮数十万颗灯饰，规模为四国数一数二。"
+    },
+    "ja": {
+     "description": "四国で唯一の国営公園で、11月下旬から1月にかけて数十万球のイルミネーションが灯る。四国でも最大級の規模。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-081",
+   "name": "シーサイド ロマンチック クリスマス",
+   "prefecture": "愛媛県",
+   "address": "愛媛県伊予市",
+   "lat": 33.685823,
+   "lng": 132.635017,
+   "description": "在以夕陽聞名的雙海海濱公園舉行的聖誕燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%9F%E3%81%BF%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seaside Romantic Christmas at Futami",
+     "description": "Christmas illuminations at Futami Seaside Park, a beach known for its sunsets over the Iyo Sea."
+    },
+    "zh-Hant": {
+     "description": "在以夕陽聞名的雙海海濱公園舉行的聖誕燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在以夕阳闻名的双海海滨公园举行的圣诞灯饰活动。"
+    },
+    "ja": {
+     "description": "夕日の名所として知られる双海の海浜公園で開かれる、クリスマスのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-082",
+   "name": "イルミネーションフェスタ",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.56035,
+   "lng": 133.54036,
+   "description": "在高知市中心帶屋町與中央公園一帶舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kochi Illumination Festa",
+     "description": "Illuminations around Obiyamachi and Chuo Park in the centre of Kochi."
+    },
+    "zh-Hant": {
+     "description": "在高知市中心帶屋町與中央公園一帶舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在高知市中心带屋町与中央公园一带举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "高知市の中心街、帯屋町と中央公園のあたりを彩るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-083",
+   "name": "門司港レトロ イルミネーション",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市門司区",
+   "lat": 33.94729,
+   "lng": 130.96464,
+   "description": "冬季點亮港町洋館與開閉橋的燈飾活動，為期自12月至3月。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%80%E5%8F%B8%E6%B8%AF%E3%83%AC%E3%83%88%E3%83%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mojiko Retro Illumination",
+     "description": "Lights from December to March in an old port quarter of Western-style buildings and a drawbridge."
+    },
+    "zh-Hant": {
+     "description": "冬季點亮港町洋館與開閉橋的燈飾活動，為期自12月至3月。"
+    },
+    "zh-Hans": {
+     "description": "冬季点亮港町洋馆与开闭桥的灯饰活动，为期自12月至3月。"
+    },
+    "ja": {
+     "description": "洋館や跳ね橋の残る港町を、12月から3月にかけて彩るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-084",
+   "name": "小倉イルミネーション",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市小倉北区",
+   "lat": 33.88676,
+   "lng": 130.88218,
+   "description": "點亮小倉車站與紫川沿岸的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kokura Illumination",
+     "description": "Lights around Kokura Station and along the banks of the Murasaki River."
+    },
+    "zh-Hant": {
+     "description": "點亮小倉車站與紫川沿岸的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "点亮小仓车站与紫川沿岸的灯饰活动。"
+    },
+    "ja": {
+     "description": "小倉駅の周辺と紫川の岸辺を彩るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-085",
+   "name": "光の街・博多",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市博多区",
+   "lat": 33.59004,
+   "lng": 130.4199,
+   "description": "九州最大車站博多站前廣場的冬季燈飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakata City of Light",
+     "description": "Lights in front of Hakata Station, the busiest railway station in Kyushu."
+    },
+    "zh-Hant": {
+     "description": "九州最大車站博多站前廣場的冬季燈飾。"
+    },
+    "zh-Hans": {
+     "description": "九州最大车站博多站前广场的冬季灯饰。"
+    },
+    "ja": {
+     "description": "九州最大の駅、博多駅の駅前を彩るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-086",
+   "name": "天神のクリスマスへ行こう",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市中央区",
+   "lat": 33.588184,
+   "lng": 130.399443,
+   "description": "福岡市鬧區天神的聖誕燈飾活動。警固公園在聖誕季節以約30萬顆燈泡點綴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AD%A6%E5%9B%BA%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenjin Christmas Illumination",
+     "description": "Christmas lights in Tenjin, the centre of Fukuoka, with some 300,000 bulbs in Kego Park."
+    },
+    "zh-Hant": {
+     "description": "福岡市鬧區天神的聖誕燈飾活動。警固公園在聖誕季節以約30萬顆燈泡點綴。"
+    },
+    "zh-Hans": {
+     "description": "福冈市闹区天神的圣诞灯饰活动。警固公园在圣诞季节以约30万颗灯泡点缀。"
+    },
+    "ja": {
+     "description": "福岡の中心街・天神のクリスマス行事。警固公園が約30万球の光で彩られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-087",
+   "name": "ももち☆ブルーライトクリスマス",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市早良区",
+   "lat": 33.593274,
+   "lng": 130.351486,
+   "description": "福岡塔所在的百道濱海濱區的聖誕燈飾。高234公尺的福岡塔也會點亮應景燈光。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momochi Blue Light Christmas",
+     "description": "Christmas lights on the Momochi waterfront, where the 234 m Fukuoka Tower is lit up for the season."
+    },
+    "zh-Hant": {
+     "description": "福岡塔所在的百道濱海濱區的聖誕燈飾。高234公尺的福岡塔也會點亮應景燈光。"
+    },
+    "zh-Hans": {
+     "description": "福冈塔所在的百道滨海滨区的圣诞灯饰。高234公尺的福冈塔也会点亮应景灯光。"
+    },
+    "ja": {
+     "description": "福岡タワーの立つ百道浜のクリスマスイルミネーション。高さ234mのタワーも光で彩られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-088",
+   "name": "サガ・ライトファンタジー",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.25547,
+   "lng": 130.29967,
+   "description": "點亮佐賀市中央大通的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saga Light Fantasy",
+     "description": "Illuminations along Chuo-odori, the main street of Saga."
+    },
+    "zh-Hant": {
+     "description": "點亮佐賀市中央大通的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "点亮佐贺市中央大通的灯饰活动。"
+    },
+    "ja": {
+     "description": "佐賀市の中央大通りを彩るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-089",
+   "name": "ながさきクリスマス",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.740194,
+   "lng": 129.869304,
+   "description": "以港邊的長崎水邊之森公園等地為舞台的聖誕燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E6%B0%B4%E8%BE%BA%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagasaki Christmas",
+     "description": "Christmas lights around Nagasaki's waterfront, including the Seaside Park."
+    },
+    "zh-Hant": {
+     "description": "以港邊的長崎水邊之森公園等地為舞台的聖誕燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "以港边的长崎水边之森公园等地为舞台的圣诞灯饰活动。"
+    },
+    "ja": {
+     "description": "港に面した長崎水辺の森公園などを彩るクリスマスのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-090",
+   "name": "きらきらフェスティバル",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.1719,
+   "lng": 129.72015,
+   "description": "自11月第三個星期四至12月底，商店街與島瀨公園燈火通明。1996年由商店街年輕店主發起。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%82%89%E3%81%8D%E3%82%89%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasebo Kirakira Festival",
+     "description": "Lights in Sasebo's arcades and Shimanose Park from mid-November to late December, begun by local shopkeepers in 1996."
+    },
+    "zh-Hant": {
+     "description": "自11月第三個星期四至12月底，商店街與島瀨公園燈火通明。1996年由商店街年輕店主發起。"
+    },
+    "zh-Hans": {
+     "description": "自11月第三个星期四至12月底，商店街与岛濑公园灯火通明。1996年由商店街年轻店主发起。"
+    },
+    "ja": {
+     "description": "11月の第3木曜から12月末まで、アーケード街と島瀬公園を光で彩る。1996年に商店街の若手が始めた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-091",
+   "name": "光の王国",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.090159,
+   "lng": 129.790839,
+   "description": "豪斯登堡的冬季燈飾活動。這座主題樂園重現荷蘭街景，面積為日本單一主題樂園之最。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A6%E3%82%B9%E3%83%86%E3%83%B3%E3%83%9C%E3%82%B9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kingdom of Light at Huis Ten Bosch",
+     "description": "Winter illuminations at Huis Ten Bosch, the vast theme park that recreates a Dutch town."
+    },
+    "zh-Hant": {
+     "description": "豪斯登堡的冬季燈飾活動。這座主題樂園重現荷蘭街景，面積為日本單一主題樂園之最。"
+    },
+    "zh-Hans": {
+     "description": "豪斯登堡的冬季灯饰活动。这座主题乐园重现荷兰街景，面积为日本单一主题乐园之最。"
+    },
+    "ja": {
+     "description": "オランダの街並みを再現したテーマパーク、ハウステンボスの冬のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-092",
+   "name": "星のイルミネーション",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村",
+   "lat": 32.897309,
+   "lng": 131.003741,
+   "description": "以健康為主題的樂園「阿蘇農場樂園」所舉行的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%B3%E3%83%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Star Illumination at Aso Farm Land",
+     "description": "Illuminations at Aso Farm Land, a health-themed park in Minamiaso."
+    },
+    "zh-Hant": {
+     "description": "以健康為主題的樂園「阿蘇農場樂園」所舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "以健康为主题的乐园「阿苏农场乐园」所举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "健康をテーマにした施設、阿蘇ファームランドで開かれるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-093",
+   "name": "サンクスイルミネーション",
+   "prefecture": "熊本県",
+   "address": "熊本県益城町",
+   "lat": 32.81486,
+   "lng": 130.83204,
+   "description": "化妝品公司再春館製藥所在益城町總公司舉辦的冬季燈飾活動，已於2015年停辦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%8D%E6%98%A5%E9%A4%A8%E8%A3%BD%E8%96%AC%E6%89%80",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saishunkan Thanks Illumination",
+     "description": "Winter lights that the skin-care company Saishunkan put on at its headquarters in Mashiki. The event ended in 2015."
+    },
+    "zh-Hant": {
+     "description": "化妝品公司再春館製藥所在益城町總公司舉辦的冬季燈飾活動，已於2015年停辦。"
+    },
+    "zh-Hans": {
+     "description": "化妆品公司再春馆制药所在益城町总公司举办的冬季灯饰活动，已于2015年停办。"
+    },
+    "ja": {
+     "description": "化粧品などの通信販売で知られる再春館製薬所が、益城町の本社で催していたイルミネーション。2015年の開催を最後に終了した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-094",
+   "name": "別府冬粋彩",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.281694,
+   "lng": 131.491194,
+   "description": "曾於冬季在別府公園點亮的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Beppu Winter Illumination",
+     "description": "A winter illumination that was held in Beppu Park."
+    },
+    "zh-Hant": {
+     "description": "曾於冬季在別府公園點亮的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "曾于冬季在别府公园点亮的灯饰活动。"
+    },
+    "ja": {
+     "description": "冬の別府公園で催されたイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-095",
+   "name": "ハーモニーランドイルミネーション",
+   "prefecture": "大分県",
+   "address": "大分県日出町",
+   "lat": 33.400592,
+   "lng": 131.546105,
+   "description": "三麗鷗主題樂園「Harmonyland」的燈飾活動，在Hello Kitty等角色的世界裡點亮夜晚。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harmonyland Illumination",
+     "description": "Night illuminations at Harmonyland, an outdoor theme park of Sanrio characters such as Hello Kitty."
+    },
+    "zh-Hant": {
+     "description": "三麗鷗主題樂園「Harmonyland」的燈飾活動，在Hello Kitty等角色的世界裡點亮夜晚。"
+    },
+    "zh-Hans": {
+     "description": "三丽鸥主题乐园「Harmonyland」的灯饰活动，在Hello Kitty等角色的世界里点亮夜晚。"
+    },
+    "ja": {
+     "description": "サンリオのキャラクターのテーマパーク、ハーモニーランドのイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-096",
+   "name": "イルミネーション・フラワー・ガーデン",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.95388,
+   "lng": 131.46584,
+   "description": "宮崎市山崎町的庭園設施「Florante宮崎」所舉辦的燈飾活動，以燈光與花卉妝點冬夜。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Florante Miyazaki Illumination Flower Garden",
+     "description": "Winter lights among the flower beds of Florante Miyazaki, a garden park in the Yamasaki-cho district of Miyazaki City."
+    },
+    "zh-Hant": {
+     "description": "宮崎市山崎町的庭園設施「Florante宮崎」所舉辦的燈飾活動，以燈光與花卉妝點冬夜。"
+    },
+    "zh-Hans": {
+     "description": "宫崎市山崎町的庭园设施「Florante宫崎」所举办的灯饰活动，以灯光与花卉妆点冬夜。"
+    },
+    "ja": {
+     "description": "宮崎市山崎町の庭園施設「フローランテ宮崎」で催される、花と光のイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-097",
+   "name": "みなと大通り公園イルミネーション",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.59573,
+   "lng": 130.55968,
+   "description": "鹿兒島市公所前，寬50公尺大道中央的櫸樹綠帶公園，冬季會點亮燈飾。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minato Odori Park Illumination",
+     "description": "Winter lights in the tree-lined park that runs down the middle of a 50 m wide avenue by Kagoshima City Hall."
+    },
+    "zh-Hant": {
+     "description": "鹿兒島市公所前，寬50公尺大道中央的櫸樹綠帶公園，冬季會點亮燈飾。"
+    },
+    "zh-Hans": {
+     "description": "鹿儿岛市公所前，宽50公尺大道中央的榉树绿带公园，冬季会点亮灯饰。"
+    },
+    "ja": {
+     "description": "鹿児島市役所前、幅50mの大通りの中央に延びるケヤキ並木の公園を飾るイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-098",
+   "name": "フラワーパーク イルミネーション",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県指宿市",
+   "lat": 31.170048,
+   "lng": 130.585072,
+   "description": "花卉主題植物園「鹿兒島花卉公園」每年12月點亮的燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Flower Park Kagoshima Illumination",
+     "description": "December lights at Flower Park Kagoshima, a botanical garden of flowers near the tip of the Satsuma Peninsula."
+    },
+    "zh-Hant": {
+     "description": "花卉主題植物園「鹿兒島花卉公園」每年12月點亮的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "花卉主题植物园「鹿儿岛花卉公园」每年12月点亮的灯饰活动。"
+    },
+    "ja": {
+     "description": "花の植物園「フラワーパークかごしま」で12月に行われるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-099",
+   "name": "いとまんピースフルイルミネーション",
+   "prefecture": "沖縄県",
+   "address": "沖縄県糸満市",
+   "lat": 26.0956,
+   "lng": 127.72373,
+   "description": "在絲滿市摩文仁的和平祈念公園舉行的燈飾活動。",
+   "source_url": "https://j100s.com/illumination.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itoman Peaceful Illumination",
+     "description": "An illumination event held at the Peace Memorial Park in Mabuni, Itoman."
+    },
+    "zh-Hant": {
+     "description": "在絲滿市摩文仁的和平祈念公園舉行的燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "在丝满市摩文仁的和平祈念公园举行的灯饰活动。"
+    },
+    "ja": {
+     "description": "糸満市摩文仁の平和祈念公園を会場に催されるイルミネーション。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-illumination-100",
+   "name": "クリスマスファンタジー",
+   "prefecture": "沖縄県",
+   "address": "沖縄県沖縄市",
+   "lat": 26.327696,
+   "lng": 127.803502,
+   "description": "設有動物園的公園「沖繩兒童王國」所舉辦的聖誕燈飾活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E5%9B%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Christmas Fantasy (Okinawa Zoo & Museum)",
+     "description": "Christmas lights at Okinawa Zoo & Museum, a family park in the city of Okinawa."
+    },
+    "zh-Hant": {
+     "description": "設有動物園的公園「沖繩兒童王國」所舉辦的聖誕燈飾活動。"
+    },
+    "zh-Hans": {
+     "description": "设有动物园的公园「冲绳儿童王国」所举办的圣诞灯饰活动。"
+    },
+    "ja": {
+     "description": "動物園のある総合公園「沖縄こどもの国」で催されるクリスマスのイルミネーション。"
+    }
+   }
+  }
+ ]
+}

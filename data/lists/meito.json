@@ -1,0 +1,2512 @@
+{
+ "id": "meito",
+ "name": "名湯百選",
+ "description": "由日本非營利組織「健康與溫泉論壇」（健康と温泉フォーラム）選出、溫泉療法醫師推薦的溫泉名單，看重泉質與療效。名稱雖為百選，實際收錄92處。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E5%90%8D%E6%B9%AF%E7%99%BE%E9%81%B8",
+  "https://j100s.com/meitohyakusen.html",
+  "https://www.onsen-forum.jp/co/file/meito/index.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由日本非營利組織「健康與溫泉論壇」（健康と温泉フォーラム）選出、溫泉療法醫師推薦的溫泉名單，看重泉質與療效。名稱雖為百選，實際收錄92處。"
+  },
+  "zh-Hans": {
+   "description": "由日本非营利组织「健康与温泉论坛」（健康と温泉フォーラム）选出、温泉疗法医师推荐的温泉名单，看重泉质与疗效。名称虽为百选，实际收录92处。"
+  },
+  "en": {
+   "name": "Healing Hot Springs Recommended by Balneology Doctors",
+   "description": "Hot springs recommended by doctors of balneology and chosen by the Japanese non-profit Health and Hot Springs Forum for their water and healing effects. Despite the name, the list has 92 entries."
+  },
+  "ja": {
+   "description": "NPO法人「健康と温泉フォーラム」が、温泉療法医がすすめる温泉として選んだ全国の温泉。泉質や効能を重視する。名称は百選だが、収録は92件（2か所を並べたものは1件と数える）。",
+   "name": "名湯百選"
+  }
+ },
+ "places": [
+  {
+   "id": "meito-001",
+   "name": "カルルス温泉",
+   "prefecture": "北海道",
+   "address": "北海道登別市",
+   "lat": 42.51848,
+   "lng": 141.1063,
+   "description": "登別溫泉西北約8公里的河畔溫泉，因泉質近似卡爾斯巴德溫泉而得名，1899年開湯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%AB%E3%82%B9%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karurusu Onsen",
+     "description": "A small riverside spa about 8 km from Noboribetsu, opened in 1899 and named after Karlsbad for its similar water."
+    },
+    "zh-Hant": {
+     "description": "登別溫泉西北約8公里的河畔溫泉，因泉質近似卡爾斯巴德溫泉而得名，1899年開湯。"
+    },
+    "zh-Hans": {
+     "description": "登别温泉西北约8公里的河畔温泉，因泉质近似卡尔斯巴德温泉而得名，1899年开汤。"
+    },
+    "ja": {
+     "description": "登別温泉の北西約8kmにある川沿いの温泉。泉質がカルルスバードに似ることから名づけられ、1899年に開湯した。"
+    }
+   }
+  },
+  {
+   "id": "meito-002",
+   "name": "ニセコ温泉郷",
+   "prefecture": "北海道",
+   "address": "北海道ニセコ町、北海道倶知安町、北海道蘭越町",
+   "lat": 42.8,
+   "lng": 140.68,
+   "description": "新雪谷安努普利山周邊的溫泉總稱，有硫磺泉、鐵泉等多種泉質。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E6%B8%A9%E6%B3%89%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niseko Onsen",
+     "description": "A group of hot springs around Mt. Niseko-Annupuri with sulphur, iron and other waters."
+    },
+    "zh-Hant": {
+     "description": "新雪谷安努普利山周邊的溫泉總稱，有硫磺泉、鐵泉等多種泉質。"
+    },
+    "zh-Hans": {
+     "description": "新雪谷安努普利山周边的温泉总称，有硫磺泉、铁泉等多种泉质。"
+    },
+    "ja": {
+     "description": "ニセコアンヌプリ周辺の温泉の総称。硫黄泉や鉄鉱泉など多様な泉質がそろう。"
+    }
+   }
+  },
+  {
+   "id": "meito-003",
+   "name": "湯の川温泉",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.77972,
+   "lng": 140.78556,
+   "description": "函館市內的溫泉街，相傳松前藩的千勝丸在此泡湯治癒重病，地名據說源自愛努語。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E3%81%AE%E5%B7%9D%E6%B8%A9%E6%B3%89_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yunokawa Onsen",
+     "description": "A hot spring resort within Hakodate, said to have healed a young heir of the Matsumae clan. Its name is thought to be Ainu."
+    },
+    "zh-Hant": {
+     "description": "函館市內的溫泉街，相傳松前藩的千勝丸在此泡湯治癒重病，地名據說源自愛努語。"
+    },
+    "zh-Hans": {
+     "description": "函馆市内的温泉街，相传松前藩的千胜丸在此泡汤治愈重病，地名据说源自爱努语。"
+    },
+    "ja": {
+     "description": "函館市内にある温泉街。松前家の千勝丸が湯で病を癒やしたと伝わり、名はアイヌ語に由来するとされる。"
+    }
+   }
+  },
+  {
+   "id": "meito-004",
+   "name": "然別湖温泉",
+   "prefecture": "北海道",
+   "address": "北海道鹿追町",
+   "lat": 43.27306,
+   "lng": 143.10472,
+   "description": "然別湖西岸的溫泉，僅有兩間旅館，以此湖特有的宮部岩魚料理為名物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%84%B6%E5%88%A5%E6%B9%96%E7%95%94%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Shikaribetsu Onsen",
+     "description": "A spa with two hotels on the west shore of Lake Shikaribetsu, known for dishes of a char found only in this lake."
+    },
+    "zh-Hant": {
+     "description": "然別湖西岸的溫泉，僅有兩間旅館，以此湖特有的宮部岩魚料理為名物。"
+    },
+    "zh-Hans": {
+     "description": "然别湖西岸的温泉，仅有两间旅馆，以此湖特有的宫部岩鱼料理为名物。"
+    },
+    "ja": {
+     "description": "然別湖の西岸に2軒の宿が立つ温泉。湖にのみすむミヤベイワナの料理が名物。"
+    }
+   }
+  },
+  {
+   "id": "meito-005",
+   "name": "二股ラジウム温泉",
+   "prefecture": "北海道",
+   "address": "北海道長万部町",
+   "lat": 42.57675,
+   "lng": 140.23933,
+   "description": "山間獨棟溫泉旅館，溫泉沉積形成的巨大石灰華穹丘為北海道天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%82%A1%E3%83%A9%E3%83%82%E3%82%A6%E3%83%A0%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Futamata Radium Onsen",
+     "description": "A remote mountain spa beside a huge travertine dome built up by its own spring water, a Hokkaido Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "山間獨棟溫泉旅館，溫泉沉積形成的巨大石灰華穹丘為北海道天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "山间独栋温泉旅馆，温泉沉积形成的巨大石灰华穹丘为北海道天然纪念物。"
+    },
+    "ja": {
+     "description": "山あいの一軒宿。湯の成分が積もってできた巨大な石灰華ドームは北海道の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "meito-006",
+   "name": "恵山温泉郷",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.79489,
+   "lng": 141.15303,
+   "description": "函館市東部活火山惠山周邊的溫泉，包括從海邊湧出的水無海濱溫泉。",
+   "source_url": "https://j100s.com/meitohyakusen.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Esan Onsen",
+     "description": "Hot springs scattered around the volcano Mount Esan in eastern Hakodate, including Mizunashi, which rises on the seashore."
+    },
+    "zh-Hant": {
+     "description": "函館市東部活火山惠山周邊的溫泉，包括從海邊湧出的水無海濱溫泉。"
+    },
+    "zh-Hans": {
+     "description": "函馆市东部活火山惠山周边的温泉，包括从海边涌出的水无海滨温泉。"
+    },
+    "ja": {
+     "description": "函館市東部、活火山の恵山周辺に点在する温泉。海辺に湧く水無海浜温泉もその一つ。"
+    }
+   }
+  },
+  {
+   "id": "meito-007",
+   "name": "川湯温泉",
+   "prefecture": "北海道",
+   "address": "北海道弟子屈町",
+   "lat": 43.63778,
+   "lng": 144.43722,
+   "description": "高溫溫泉河流過街道的溫泉鄉，熱氣與硫磺味瀰漫，泉質為硫磺泉與酸性明礬泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%B9%AF%E6%B8%A9%E6%B3%89_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawayu Onsen",
+     "description": "A resort with a hot river running through the streets, amid steam and the smell of sulphur."
+    },
+    "zh-Hant": {
+     "description": "高溫溫泉河流過街道的溫泉鄉，熱氣與硫磺味瀰漫，泉質為硫磺泉與酸性明礬泉。"
+    },
+    "zh-Hans": {
+     "description": "高温温泉河流过街道的温泉乡，热气与硫磺味弥漫，泉质为硫磺泉与酸性明矾泉。"
+    },
+    "ja": {
+     "description": "高温の湯の川が流れる温泉街。湯けむりと硫黄の香りが漂い、硫黄泉や酸性明礬泉が湧く。"
+    }
+   }
+  },
+  {
+   "id": "meito-008",
+   "name": "五所川原温泉",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市",
+   "lat": 40.80921,
+   "lng": 140.44776,
+   "description": "五所川原市區及周邊湧出的溫泉。",
+   "source_url": "https://j100s.com/meitohyakusen.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Goshogawara Onsen",
+     "description": "Hot springs in and around the town centre of Goshogawara."
+    },
+    "zh-Hant": {
+     "description": "五所川原市區及周邊湧出的溫泉。"
+    },
+    "zh-Hans": {
+     "description": "五所川原市区及周边涌出的温泉。"
+    },
+    "ja": {
+     "description": "五所川原の市街地とその周辺に湧く温泉。"
+    }
+   }
+  },
+  {
+   "id": "meito-009",
+   "name": "酸ヶ湯温泉",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.65,
+   "lng": 140.85,
+   "description": "八甲田山的強酸性溫泉，1954年為首批國民保養溫泉地之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%85%B8%E3%83%B6%E6%B9%AF",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sukayu Onsen",
+     "description": "A strongly acidic spring in the Hakkoda Mountains, among the first National Health Resort hot springs in 1954."
+    },
+    "zh-Hant": {
+     "description": "八甲田山的強酸性溫泉，1954年為首批國民保養溫泉地之一。"
+    },
+    "zh-Hans": {
+     "description": "八甲田山的强酸性温泉，1954年为首批国民保养温泉地之一。"
+    },
+    "ja": {
+     "description": "八甲田山にある強い酸性の温泉。1954年、国民保養温泉地の第1号に指定された。"
+    }
+   }
+  },
+  {
+   "id": "meito-010",
+   "name": "十和田温泉郷",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.57886,
+   "lng": 140.995,
+   "description": "奧入瀨溪流附近的溫泉鄉，1963年由約12公里外的猿倉溫泉引湯開設，現稱奧入瀨溪流溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Towada Onsenkyo (Oirase Keiryu Onsen)",
+     "description": "A spa near the Oirase Stream, opened in 1963 with water piped about 12 km from Sarukura. It is now called Oirase Keiryu Onsen."
+    },
+    "zh-Hant": {
+     "description": "奧入瀨溪流附近的溫泉鄉，1963年由約12公里外的猿倉溫泉引湯開設，現稱奧入瀨溪流溫泉。"
+    },
+    "zh-Hans": {
+     "description": "奥入濑溪流附近的温泉乡，1963年由约12公里外的猿仓温泉引汤开设，现称奥入濑溪流温泉。"
+    },
+    "ja": {
+     "description": "奥入瀬渓流に近い温泉郷。1963年に約12km離れた猿倉温泉から湯を引いて開かれ、現在は奥入瀬渓流温泉と呼ぶ。"
+    }
+   }
+  },
+  {
+   "id": "meito-011",
+   "name": "玉川温泉",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.96,
+   "lng": 140.73,
+   "description": "pH約1.05的強酸性溫泉，單一湧出口「大噴」每分鐘湧出9,000公升，為日本之最。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E6%B8%A9%E6%B3%89_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tamagawa Hot Spring",
+     "description": "Extremely acidic water of about pH 1.05. A single vent pours out 9,000 litres a minute, the most in Japan."
+    },
+    "zh-Hant": {
+     "description": "pH約1.05的強酸性溫泉，單一湧出口「大噴」每分鐘湧出9,000公升，為日本之最。"
+    },
+    "zh-Hans": {
+     "description": "pH约1.05的强酸性温泉，单一涌出口「大喷」每分钟涌出9,000公升，为日本之最。"
+    },
+    "ja": {
+     "description": "pH1.05の強酸性泉。「大噴」から毎分9,000リットルが湧き、一つの湧出口としては日本一。"
+    }
+   }
+  },
+  {
+   "id": "meito-012",
+   "name": "大湯温泉",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角市",
+   "lat": 40.29498,
+   "lng": 140.831692,
+   "description": "大湯川沿岸的溫泉，設有四處共同浴場，江戶時代曾是盛岡藩的療養地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B9%AF%E6%B8%A9%E6%B3%89_%28%E9%B9%BF%E8%A7%92%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyu Onsen",
+     "description": "A hot spring along the Oyu River with four public bathhouses, a resort of the Morioka domain in the Edo period."
+    },
+    "zh-Hant": {
+     "description": "大湯川沿岸的溫泉，設有四處共同浴場，江戶時代曾是盛岡藩的療養地。"
+    },
+    "zh-Hans": {
+     "description": "大汤川沿岸的温泉，设有四处共同浴场，江户时代曾是盛冈藩的疗养地。"
+    },
+    "ja": {
+     "description": "大湯川沿いの温泉。4軒の共同浴場があり、江戸時代は盛岡藩の保養地だった。"
+    }
+   }
+  },
+  {
+   "id": "meito-013",
+   "name": "須川温泉",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.979719,
+   "lng": 140.768552,
+   "description": "位於栗駒山麓、岩手與秋田縣境的高原溫泉，含鐵與硫磺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E5%B7%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sukawa Kogen Onsen",
+     "description": "A highland spring on the Iwate-Akita border in Kurikoma Quasi-National Park, rich in iron and sulphur."
+    },
+    "zh-Hant": {
+     "description": "位於栗駒山麓、岩手與秋田縣境的高原溫泉，含鐵與硫磺。"
+    },
+    "zh-Hans": {
+     "description": "位于栗驹山麓、岩手与秋田县境的高原温泉，含铁与硫磺。"
+    },
+    "ja": {
+     "description": "栗駒国定公園内、岩手と秋田の県境にある高原の温泉。鉄と硫黄を含む湯が湧く。"
+    }
+   }
+  },
+  {
+   "id": "meito-014",
+   "name": "繋・鴬宿温泉",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市、岩手県雫石町",
+   "lat": 39.67618,
+   "lng": 141.02228,
+   "description": "盛岡市的繫溫泉與雫石町的鶯宿溫泉，兩處溫泉地的合稱。",
+   "source_url": "https://j100s.com/meitohyakusen.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsunagi and Oshuku Onsen",
+     "description": "A joint name for two hot spring areas, Tsunagi in Morioka and Oshuku in Shizukuishi."
+    },
+    "zh-Hant": {
+     "description": "盛岡市的繫溫泉與雫石町的鶯宿溫泉，兩處溫泉地的合稱。"
+    },
+    "zh-Hans": {
+     "description": "盛冈市的系温泉与雫石町的莺宿温泉，两处温泉地的合称。"
+    },
+    "ja": {
+     "description": "盛岡市のつなぎ温泉と雫石町の鶯宿温泉、二つの温泉地を合わせた呼び名。"
+    }
+   }
+  },
+  {
+   "id": "meito-015",
+   "name": "夏油温泉",
+   "prefecture": "岩手県",
+   "address": "岩手県北上市",
+   "lat": 39.2125,
+   "lng": 140.886944,
+   "description": "燒石岳山腰溪谷中的湯治場，相傳因見到白猿療傷而發現。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E6%B2%B9%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Geto Onsen",
+     "description": "A healing spring in a gorge on Mt. Yakeishi, said to have been found by watching a wounded white monkey bathe."
+    },
+    "zh-Hant": {
+     "description": "燒石岳山腰溪谷中的湯治場，相傳因見到白猿療傷而發現。"
+    },
+    "zh-Hans": {
+     "description": "烧石岳山腰溪谷中的汤治场，相传因见到白猿疗伤而发现。"
+    },
+    "ja": {
+     "description": "焼石岳中腹の渓谷にある湯治場。傷を癒す白猿を見て発見したという伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "meito-016",
+   "name": "上山温泉",
+   "prefecture": "山形県",
+   "address": "山形県上山市",
+   "lat": 38.15832,
+   "lng": 140.27838,
+   "description": "上山城下的溫泉，相傳1458年一位旅僧見鶴以泉水療傷而發現，舊稱「鶴脛之湯」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaminoyama Onsen",
+     "description": "A hot spring in the castle town of Kaminoyama, said to have been found in 1458 by a monk who saw a crane healing its leg there."
+    },
+    "zh-Hant": {
+     "description": "上山城下的溫泉，相傳1458年一位旅僧見鶴以泉水療傷而發現，舊稱「鶴脛之湯」。"
+    },
+    "zh-Hans": {
+     "description": "上山城下的温泉，相传1458年一位旅僧见鹤以泉水疗伤而发现，旧称「鹤胫之汤」。"
+    },
+    "ja": {
+     "description": "上山城の城下に湧く温泉。1458年、旅の僧が湯で傷を癒す鶴を見つけたと伝わり、「鶴脛の湯」とも呼ばれた。"
+    }
+   }
+  },
+  {
+   "id": "meito-017",
+   "name": "肘折温泉",
+   "prefecture": "山形県",
+   "address": "山形県大蔵村",
+   "lat": 38.60901,
+   "lng": 140.16699,
+   "description": "豪雪地帶的湯治溫泉，木造老旅館林立，春至秋季清晨有朝市。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%82%98%E6%8A%98%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hijiori Onsen",
+     "description": "A healing spa in one of Japan's snowiest areas, with old wooden inns and an early morning market from spring to autumn."
+    },
+    "zh-Hant": {
+     "description": "豪雪地帶的湯治溫泉，木造老旅館林立，春至秋季清晨有朝市。"
+    },
+    "zh-Hans": {
+     "description": "豪雪地带的汤治温泉，木造老旅馆林立，春至秋季清晨有朝市。"
+    },
+    "ja": {
+     "description": "豪雪地帯の湯治場。古い木造の旅館が並び、春から秋は早朝に朝市が立つ。"
+    }
+   }
+  },
+  {
+   "id": "meito-018",
+   "name": "湯野浜温泉",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.784417,
+   "lng": 139.754694,
+   "description": "面向日本海的溫泉，相傳漁夫見烏龜泡湯而發現，許多旅館可從浴池眺望夕陽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E9%87%8E%E6%B5%9C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yunohama Onsen",
+     "description": "A seaside hot spring said to have been found when a fisherman saw a turtle bathing, with baths that face the sunset."
+    },
+    "zh-Hant": {
+     "description": "面向日本海的溫泉，相傳漁夫見烏龜泡湯而發現，許多旅館可從浴池眺望夕陽。"
+    },
+    "zh-Hans": {
+     "description": "面向日本海的温泉，相传渔夫见乌龟泡汤而发现，许多旅馆可从浴池眺望夕阳。"
+    },
+    "ja": {
+     "description": "日本海に面した温泉。漁師が湯浴みする亀を見て見つけたと伝わり、夕日を望む湯船の宿が多い。"
+    }
+   }
+  },
+  {
+   "id": "meito-019",
+   "name": "作並温泉",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市",
+   "lat": 38.328958,
+   "lng": 140.617444,
+   "description": "仙台西部廣瀨川河階上的溫泉，相傳由行基發現，1796年起在仙台藩許可下開闢。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%9C%E4%B8%A6%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakunami Onsen",
+     "description": "A hot spring on the terraces of the Hirose River in western Sendai, said to have been found by the monk Gyoki and opened from 1796."
+    },
+    "zh-Hant": {
+     "description": "仙台西部廣瀨川河階上的溫泉，相傳由行基發現，1796年起在仙台藩許可下開闢。"
+    },
+    "zh-Hans": {
+     "description": "仙台西部广濑川河阶上的温泉，相传由行基发现，1796年起在仙台藩许可下开辟。"
+    },
+    "ja": {
+     "description": "広瀬川の河岸段丘に旅館が点在する仙台の温泉。行基の発見と伝わり、1796年に仙台藩の許しを得て開かれた。"
+    }
+   }
+  },
+  {
+   "id": "meito-020",
+   "name": "鳴子温泉郷",
+   "prefecture": "宮城県",
+   "address": "宮城県大崎市",
+   "lat": 38.74261,
+   "lng": 140.71711,
+   "description": "與飯坂、秋保並稱奧州三名湯，擁有硫磺泉等多種泉質。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E5%AD%90%E6%B8%A9%E6%B3%89%E9%83%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naruko Onsenkyo",
+     "description": "One of the three famous springs of northern Honshu, with a wide range of waters."
+    },
+    "zh-Hant": {
+     "description": "與飯坂、秋保並稱奧州三名湯，擁有硫磺泉等多種泉質。"
+    },
+    "zh-Hans": {
+     "description": "与饭坂、秋保并称奥州三名汤，拥有硫磺泉等多种泉质。"
+    },
+    "ja": {
+     "description": "飯坂、秋保とともに奥州三名湯に数えられる。硫黄泉など多様な湯が湧く。"
+    }
+   }
+  },
+  {
+   "id": "meito-021",
+   "name": "飯坂温泉",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.831944,
+   "lng": 140.454444,
+   "description": "奧州三名湯之一，相傳為日本武尊發現，素有「福島奧座敷」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%9D%82%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iizaka Onsen",
+     "description": "One of the three famous springs of northern Honshu, on the outskirts of Fukushima City."
+    },
+    "zh-Hant": {
+     "description": "奧州三名湯之一，相傳為日本武尊發現，素有「福島奧座敷」之稱。"
+    },
+    "zh-Hans": {
+     "description": "奥州三名汤之一，相传为日本武尊发现，素有「福岛奥座敷」之称。"
+    },
+    "ja": {
+     "description": "奥州三名湯の一つ。「福島の奥座敷」と呼ばれ、ヤマトタケルの伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "meito-022",
+   "name": "磐梯熱海温泉",
+   "prefecture": "福島県",
+   "address": "福島県郡山市",
+   "lat": 37.4814,
+   "lng": 140.27113,
+   "description": "與月岡、磐城湯本並稱「磐越三美人湯」的鹼性溫泉，流傳公卿之女萩姬在此治癒重病的傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bandai Atami Onsen",
+     "description": "An alkaline spring counted among three \"beauty baths\" of the region, where Princess Hagi is said to have been cured."
+    },
+    "zh-Hant": {
+     "description": "與月岡、磐城湯本並稱「磐越三美人湯」的鹼性溫泉，流傳公卿之女萩姬在此治癒重病的傳說。"
+    },
+    "zh-Hans": {
+     "description": "与月冈、磐城汤本并称「磐越三美人汤」的碱性温泉，流传公卿之女萩姬在此治愈重病的传说。"
+    },
+    "ja": {
+     "description": "月岡、いわき湯本とともに「磐越三美人湯」に数えられる。都の萩姫が湯治で難病を治したという伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "meito-023",
+   "name": "いわき湯本温泉",
+   "prefecture": "福島県",
+   "address": "福島県いわき市",
+   "lat": 37.01026,
+   "lng": 140.84558,
+   "description": "源泉58度、湧量豐沛的硫磺溫泉，自古聞名，因採煤一度沒落，後來重振，電影《扶桑花女孩》即以此地為背景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%82%8F%E3%81%8D%E6%B9%AF%E6%9C%AC%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwaki Yumoto Onsen",
+     "description": "A sulphur spring known since the Heian period. Its turn from coal mining to tourism was told in the film Hula Girls."
+    },
+    "zh-Hant": {
+     "description": "源泉58度、湧量豐沛的硫磺溫泉，自古聞名，因採煤一度沒落，後來重振，電影《扶桑花女孩》即以此地為背景。"
+    },
+    "zh-Hans": {
+     "description": "源泉58度、涌量丰沛的硫磺温泉，自古闻名，因采煤一度没落，后来重振，电影《扶桑花女孩》即以此地为背景。"
+    },
+    "ja": {
+     "description": "平安時代から知られる硫黄泉。炭鉱の時代を経て温泉地としてよみがえり、その物語は映画『フラガール』になった。"
+    }
+   }
+  },
+  {
+   "id": "meito-024",
+   "name": "土湯温泉",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.682,
+   "lng": 140.326,
+   "description": "海拔約450公尺的溫泉地，位於磐梯朝日國立公園內，也是「日本三大木芥子」產地之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B9%AF%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuchiyu Onsen",
+     "description": "A hot spring town at about 450 m in Bandai-Asahi National Park, also one of Japan's three great kokeshi doll centres."
+    },
+    "zh-Hant": {
+     "description": "海拔約450公尺的溫泉地，位於磐梯朝日國立公園內，也是「日本三大木芥子」產地之一。"
+    },
+    "zh-Hans": {
+     "description": "海拔约450公尺的温泉地，位于磐梯朝日国立公园内，也是「日本三大木芥子」产地之一。"
+    },
+    "ja": {
+     "description": "標高約450m、磐梯朝日国立公園内の温泉。「日本三大こけし」の産地の一つとしても知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-025",
+   "name": "袋田・大子温泉",
+   "prefecture": "茨城県",
+   "address": "茨城県大子町",
+   "lat": 36.75964,
+   "lng": 140.3907,
+   "description": "奧久慈的兩處溫泉。袋田溫泉鄰近袋田瀑布，相傳泉水自田間湧出，古稱「田每之湯」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%8B%E7%94%B0%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuroda and Daigo Onsen",
+     "description": "Two hot springs in Okukuji. Fukuroda, near the falls, was once called the \"bath of the rice fields\" after its source."
+    },
+    "zh-Hant": {
+     "description": "奧久慈的兩處溫泉。袋田溫泉鄰近袋田瀑布，相傳泉水自田間湧出，古稱「田每之湯」。"
+    },
+    "zh-Hans": {
+     "description": "奥久慈的两处温泉。袋田温泉邻近袋田瀑布，相传泉水自田间涌出，古称「田每之汤」。"
+    },
+    "ja": {
+     "description": "奥久慈の二つの温泉。袋田の滝に近い袋田温泉は、田の中から湧いたことから「田毎の湯」とも呼ばれた。"
+    }
+   }
+  },
+  {
+   "id": "meito-026",
+   "name": "塩原温泉",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.9685,
+   "lng": 139.8231,
+   "description": "散布於箒川溪谷的11處溫泉，以泉質多樣著稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%8E%9F%E6%B8%A9%E6%B3%89%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiobara Onsen",
+     "description": "Eleven hot springs along the Hoki River gorge, noted for their variety of waters."
+    },
+    "zh-Hant": {
+     "description": "散布於箒川溪谷的11處溫泉，以泉質多樣著稱。"
+    },
+    "zh-Hans": {
+     "description": "散布于箒川溪谷的11处温泉，以泉质多样著称。"
+    },
+    "ja": {
+     "description": "箒川の谷に点在する11の温泉の総称。多様な泉質がそろう。"
+    }
+   }
+  },
+  {
+   "id": "meito-027",
+   "name": "日光湯元温泉",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.80622,
+   "lng": 139.42452,
+   "description": "湯之湖畔的硫磺泉，相傳788年由開闢日光山的勝道上人發現，街上飄散硫磺氣味。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%B9%AF%E5%85%83%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nikko Yumoto Onsen",
+     "description": "A sulphur spring on the shore of Lake Yunoko, said to have been found in 788 by the monk Shodo."
+    },
+    "zh-Hant": {
+     "description": "湯之湖畔的硫磺泉，相傳788年由開闢日光山的勝道上人發現，街上飄散硫磺氣味。"
+    },
+    "zh-Hans": {
+     "description": "汤之湖畔的硫磺泉，相传788年由开辟日光山的胜道上人发现，街上飘散硫磺气味。"
+    },
+    "ja": {
+     "description": "湯ノ湖のほとりに湧く硫黄泉。788年に勝道上人が見つけたと伝わり、温泉街に硫黄の匂いが漂う。"
+    }
+   }
+  },
+  {
+   "id": "meito-028",
+   "name": "法師温泉",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.74414,
+   "lng": 138.83019,
+   "description": "三國峠附近的獨棟旅館，1895年所建的鹿鳴館風格大浴場留存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%B8%AB%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hoshi Onsen",
+     "description": "A single inn in Minakami, known for its grand bathhouse built in 1895 with arched windows."
+    },
+    "zh-Hant": {
+     "description": "三國峠附近的獨棟旅館，1895年所建的鹿鳴館風格大浴場留存至今。"
+    },
+    "zh-Hans": {
+     "description": "三国峠附近的独栋旅馆，1895年所建的鹿鸣馆风格大浴场留存至今。"
+    },
+    "ja": {
+     "description": "みなかみ町の一軒宿。1895年に建てられた鹿鳴館風の大浴場「法師乃湯」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-029",
+   "name": "伊香保温泉",
+   "prefecture": "群馬県",
+   "address": "群馬県渋川市",
+   "lat": 36.4975,
+   "lng": 138.917778,
+   "description": "《萬葉集》已見其名的古湯，有「黃金之湯」與「白銀之湯」兩種泉水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%A6%99%E4%BF%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikaho Onsen",
+     "description": "An old spa whose name appears in the Man'yoshu, with \"golden\" and \"silver\" waters."
+    },
+    "zh-Hant": {
+     "description": "《萬葉集》已見其名的古湯，有「黃金之湯」與「白銀之湯」兩種泉水。"
+    },
+    "zh-Hans": {
+     "description": "《万叶集》已见其名的古汤，有「黄金之汤」与「白银之汤」两种泉水。"
+    },
+    "ja": {
+     "description": "「万葉集」にも地名が詠まれた古湯。「黄金の湯」と「白銀の湯」の2種類がある。"
+    }
+   }
+  },
+  {
+   "id": "meito-030",
+   "name": "草津温泉",
+   "prefecture": "群馬県",
+   "address": "群馬県草津町",
+   "lat": 36.622806,
+   "lng": 138.596639,
+   "description": "天下三名泉之一，自然湧出量每分鐘超過3萬2,300公升，居日本之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kusatsu Onsen",
+     "description": "One of Japan's three most famous springs, with the country's largest natural flow, over 32,300 litres a minute."
+    },
+    "zh-Hant": {
+     "description": "天下三名泉之一，自然湧出量每分鐘超過3萬2,300公升，居日本之冠。"
+    },
+    "zh-Hans": {
+     "description": "天下三名泉之一，自然涌出量每分钟超过3万2,300公升，居日本之冠。"
+    },
+    "ja": {
+     "description": "天下の三名泉の一つ。自然湧出量は毎分3万2,300リットル以上で日本一。"
+    }
+   }
+  },
+  {
+   "id": "meito-031",
+   "name": "四万・沢渡温泉",
+   "prefecture": "群馬県",
+   "address": "群馬県中之条町",
+   "lat": 36.68617,
+   "lng": 138.77472,
+   "description": "中之條町的兩處山間溫泉。四萬溫泉自古以對腸胃病有益著稱，名稱據說來自可治「四萬種病」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shima and Sawatari Onsen",
+     "description": "Two mountain spas in Nakanojo. Shima has long been valued for stomach ailments and is said to cure \"forty thousand ills\"."
+    },
+    "zh-Hant": {
+     "description": "中之條町的兩處山間溫泉。四萬溫泉自古以對腸胃病有益著稱，名稱據說來自可治「四萬種病」。"
+    },
+    "zh-Hans": {
+     "description": "中之条町的两处山间温泉。四万温泉自古以对肠胃病有益著称，名称据说来自可治「四万种病」。"
+    },
+    "ja": {
+     "description": "中之条町の山あいの二つの温泉。四万温泉は胃腸病に効く名湯とされ、「四万の病を癒す」が名の由来という。"
+    }
+   }
+  },
+  {
+   "id": "meito-032",
+   "name": "勝浦温泉",
+   "prefecture": "千葉県",
+   "address": "千葉県勝浦市",
+   "lat": 35.20471,
+   "lng": 140.28188,
+   "description": "南房總國定公園海岸一帶溫泉的總稱，溫泉水呈淡褐色並含鹽分。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%B5%A6%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katsuura Onsen",
+     "description": "A group of springs on the Minami-Boso coast, with pale brown, slightly salty water."
+    },
+    "zh-Hant": {
+     "description": "南房總國定公園海岸一帶溫泉的總稱，溫泉水呈淡褐色並含鹽分。"
+    },
+    "zh-Hans": {
+     "description": "南房总国定公园海岸一带温泉的总称，温泉水呈淡褐色并含盐分。"
+    },
+    "ja": {
+     "description": "南房総国定公園の海岸周辺にある温泉の総称。淡い褐色で塩分を含む湯が湧く。"
+    }
+   }
+  },
+  {
+   "id": "meito-033",
+   "name": "七沢温泉",
+   "prefecture": "神奈川県",
+   "address": "神奈川県厚木市",
+   "lat": 35.44696,
+   "lng": 139.28707,
+   "description": "江戶時代開湯的山間溫泉，鹼性溫泉水觸感滑潤，常有丹澤登山客造訪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E6%B2%A2%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanasawa Onsen",
+     "description": "An Edo-period spa near the Tanzawa Mountains, its strongly alkaline water notably slippery to the touch."
+    },
+    "zh-Hant": {
+     "description": "江戶時代開湯的山間溫泉，鹼性溫泉水觸感滑潤，常有丹澤登山客造訪。"
+    },
+    "zh-Hans": {
+     "description": "江户时代开汤的山间温泉，碱性温泉水触感滑润，常有丹泽登山客造访。"
+    },
+    "ja": {
+     "description": "江戸時代に開湯した温泉。アルカリ性の湯はぬるぬるとした肌ざわりで、丹沢帰りの客も多い。"
+    }
+   }
+  },
+  {
+   "id": "meito-034",
+   "name": "湯河原温泉",
+   "prefecture": "神奈川県",
+   "address": "神奈川県湯河原町",
+   "lat": 35.145278,
+   "lng": 139.074444,
+   "description": "《萬葉集》曾詠唱的溫泉，相傳的發現者眾多，包括弘法大師與狸貓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B2%B3%E5%8E%9F%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yugawara Onsen",
+     "description": "A spring sung of in the Man'yoshu, with many founding legends, from Kobo Daishi to a raccoon dog."
+    },
+    "zh-Hant": {
+     "description": "《萬葉集》曾詠唱的溫泉，相傳的發現者眾多，包括弘法大師與狸貓。"
+    },
+    "zh-Hans": {
+     "description": "《万叶集》曾咏唱的温泉，相传的发现者众多，包括弘法大师与狸猫。"
+    },
+    "ja": {
+     "description": "「万葉集」に詠まれた温泉。弘法大師やタヌキなど、発見にまつわる伝説が多い。"
+    }
+   }
+  },
+  {
+   "id": "meito-035",
+   "name": "瀬波温泉",
+   "prefecture": "新潟県",
+   "address": "新潟県村上市",
+   "lat": 38.2138,
+   "lng": 139.44322,
+   "description": "1904年因探勘石油而湧出的海邊溫泉，泉溫高達約95度，以日本海夕陽聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%B3%A2%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senami Onsen",
+     "description": "A seaside spa that gushed out during oil drilling in 1904, known for water of about 95°C and Sea of Japan sunsets."
+    },
+    "zh-Hant": {
+     "description": "1904年因探勘石油而湧出的海邊溫泉，泉溫高達約95度，以日本海夕陽聞名。"
+    },
+    "zh-Hans": {
+     "description": "1904年因探勘石油而涌出的海边温泉，泉温高达约95度，以日本海夕阳闻名。"
+    },
+    "ja": {
+     "description": "1904年、石油の試掘中に湧き出した海辺の温泉。約95℃の高温の湯と、日本海に沈む夕日で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-036",
+   "name": "貝掛温泉",
+   "prefecture": "新潟県",
+   "address": "新潟県湯沢町",
+   "lat": 36.872277,
+   "lng": 138.770073,
+   "description": "溪谷中僅有一家旅館的溫泉，泉溫約37度，自古相傳對眼睛有益。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B2%9D%E6%8E%9B%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaikake Onsen",
+     "description": "A single inn in a mountain gorge, whose lukewarm water has long been said to be good for the eyes."
+    },
+    "zh-Hant": {
+     "description": "溪谷中僅有一家旅館的溫泉，泉溫約37度，自古相傳對眼睛有益。"
+    },
+    "zh-Hans": {
+     "description": "溪谷中仅有一家旅馆的温泉，泉温约37度，自古相传对眼睛有益。"
+    },
+    "ja": {
+     "description": "渓谷に立つ一軒宿の温泉。37℃前後のぬる湯で、古くから目によい湯として知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-037",
+   "name": "村杉温泉",
+   "prefecture": "新潟県",
+   "address": "新潟県阿賀野市",
+   "lat": 37.800133,
+   "lng": 139.290834,
+   "description": "傳說1335年發現的鐳泉，泉水含氡，並有「子寶之湯」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E6%9D%89%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Murasugi Onsen",
+     "description": "A radium spring said to have opened in 1335, nicknamed the water that brings children."
+    },
+    "zh-Hant": {
+     "description": "傳說1335年發現的鐳泉，泉水含氡，並有「子寶之湯」之稱。"
+    },
+    "zh-Hans": {
+     "description": "传说1335年发现的镭泉，泉水含氡，并有「子宝之汤」之称。"
+    },
+    "ja": {
+     "description": "1335年の開湯と伝わるラジウム温泉。「子宝の湯」の異名を持つ。"
+    }
+   }
+  },
+  {
+   "id": "meito-038",
+   "name": "宇奈月・鐘釣温泉",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.81613,
+   "lng": 137.582814,
+   "description": "黑部峽谷的兩處溫泉，宇奈月為1923年開湯的溫泉街，鐘釣則以河灘湧泉與露天浴池聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A5%88%E6%9C%88%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unazuki and Kanetsuri Onsen",
+     "description": "Two spas of the Kurobe Gorge: Unazuki, a resort opened in 1923, and Kanetsuri, where hot water wells up on the riverbank."
+    },
+    "zh-Hant": {
+     "description": "黑部峽谷的兩處溫泉，宇奈月為1923年開湯的溫泉街，鐘釣則以河灘湧泉與露天浴池聞名。"
+    },
+    "zh-Hans": {
+     "description": "黑部峡谷的两处温泉，宇奈月为1923年开汤的温泉街，钟钓则以河滩涌泉与露天浴池闻名。"
+    },
+    "ja": {
+     "description": "黒部峡谷にある二つの温泉。宇奈月は1923年開湯の温泉街で、鐘釣は河原に湯が湧く谷あいの湯。"
+    }
+   }
+  },
+  {
+   "id": "meito-039",
+   "name": "加賀八幡温泉",
+   "prefecture": "石川県",
+   "address": "石川県小松市",
+   "lat": 36.39248,
+   "lng": 136.49055,
+   "description": "位於石川縣小松市八幡地區的溫泉。",
+   "source_url": "https://j100s.com/meitohyakusen.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaga Yawata Onsen",
+     "description": "A hot spring in the Yawata area of Komatsu, Ishikawa."
+    },
+    "zh-Hant": {
+     "description": "位於石川縣小松市八幡地區的溫泉。"
+    },
+    "zh-Hans": {
+     "description": "位于石川县小松市八幡地区的温泉。"
+    },
+    "ja": {
+     "description": "石川県小松市の八幡地区にある温泉。"
+    }
+   }
+  },
+  {
+   "id": "meito-040",
+   "name": "湯涌温泉",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.48667,
+   "lng": 136.75611,
+   "description": "有「金澤的奧座敷」之稱的溫泉，相傳718年因白鷺而發現，也與畫家竹久夢二淵源深厚。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B6%8C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yuwaku Onsen",
+     "description": "A small spa in the hills behind Kanazawa, said to have been found in 718 and closely linked with the artist Takehisa Yumeji."
+    },
+    "zh-Hant": {
+     "description": "有「金澤的奧座敷」之稱的溫泉，相傳718年因白鷺而發現，也與畫家竹久夢二淵源深厚。"
+    },
+    "zh-Hans": {
+     "description": "有「金泽的奥座敷」之称的温泉，相传718年因白鹭而发现，也与画家竹久梦二渊源深厚。"
+    },
+    "ja": {
+     "description": "「金沢の奥座敷」と呼ばれる温泉。718年、白鷺が身を浸す姿から見つかったと伝わり、竹久夢二ゆかりの地でもある。"
+    }
+   }
+  },
+  {
+   "id": "meito-041",
+   "name": "山中温泉",
+   "prefecture": "石川県",
+   "address": "石川県加賀市",
+   "lat": 36.247119,
+   "lng": 136.372797,
+   "description": "加賀溫泉鄉之一，松尾芭蕉將其與有馬、草津並稱為名湯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%AD%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamanaka Onsen",
+     "description": "One of the Kaga spas, which the poet Basho ranked alongside Arima and Kusatsu."
+    },
+    "zh-Hant": {
+     "description": "加賀溫泉鄉之一，松尾芭蕉將其與有馬、草津並稱為名湯。"
+    },
+    "zh-Hans": {
+     "description": "加贺温泉乡之一，松尾芭蕉将其与有马、草津并称为名汤。"
+    },
+    "ja": {
+     "description": "加賀温泉郷の一つ。松尾芭蕉が有馬、草津とともに「扶桑三名泉」と讃えた。"
+    }
+   }
+  },
+  {
+   "id": "meito-042",
+   "name": "芦原温泉",
+   "prefecture": "福井県",
+   "address": "福井県あわら市",
+   "lat": 36.22374,
+   "lng": 136.19296,
+   "description": "1883年挖掘灌溉井時湧出的溫泉，各旅館擁有自家源泉，有「關西的奧座敷」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E5%8E%9F%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Awara Onsen",
+     "description": "A spa that sprang from an irrigation well in 1883, where each inn has its own source."
+    },
+    "zh-Hant": {
+     "description": "1883年挖掘灌溉井時湧出的溫泉，各旅館擁有自家源泉，有「關西的奧座敷」之稱。"
+    },
+    "zh-Hans": {
+     "description": "1883年挖掘灌溉井时涌出的温泉，各旅馆拥有自家源泉，有「关西的奥座敷」之称。"
+    },
+    "ja": {
+     "description": "1883年、灌漑用の井戸を掘った際に湧き出した温泉。宿ごとに源泉をもち、「関西の奥座敷」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "meito-043",
+   "name": "石和温泉",
+   "prefecture": "山梨県",
+   "address": "山梨県笛吹市",
+   "lat": 35.65786,
+   "lng": 138.646,
+   "description": "1961年湧出大量溫泉後迅速發展的溫泉鄉，旅館與飯店集中於笛吹市石和一帶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%92%8C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Isawa Onsen",
+     "description": "A hot spring town in Fuefuki that grew quickly after a powerful spring was struck in 1961."
+    },
+    "zh-Hant": {
+     "description": "1961年湧出大量溫泉後迅速發展的溫泉鄉，旅館與飯店集中於笛吹市石和一帶。"
+    },
+    "zh-Hans": {
+     "description": "1961年涌出大量温泉后迅速发展的温泉乡，旅馆与饭店集中于笛吹市石和一带。"
+    },
+    "ja": {
+     "description": "1961年の大量湧出をきっかけに発展した温泉街。笛吹市の石和周辺に旅館やホテルが集まる。"
+    }
+   }
+  },
+  {
+   "id": "meito-044",
+   "name": "下部温泉",
+   "prefecture": "山梨県",
+   "address": "山梨県身延町",
+   "lat": 35.42278,
+   "lng": 138.48194,
+   "description": "位於身延町的溫泉，有武田信玄隱湯之傳說，源泉館以浴池底部直接湧出的泉水聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%83%A8%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimobe Onsen",
+     "description": "A spa in Minobu, by legend a secret bath of Takeda Shingen, where one inn's water wells up from the bath floor."
+    },
+    "zh-Hant": {
+     "description": "位於身延町的溫泉，有武田信玄隱湯之傳說，源泉館以浴池底部直接湧出的泉水聞名。"
+    },
+    "zh-Hans": {
+     "description": "位于身延町的温泉，有武田信玄隐汤之传说，源泉馆以浴池底部直接涌出的泉水闻名。"
+    },
+    "ja": {
+     "description": "身延町の温泉。武田信玄の隠し湯という伝説があり、源泉館の足元から湧く湯が知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-045",
+   "name": "増富温泉",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.864412,
+   "lng": 138.531222,
+   "description": "富含鐳的礦泉，相傳為武田信玄開發金礦時發現的隱湯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%97%E5%AF%8C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Masutomi Onsen",
+     "description": "Mineral springs rich in radium, said to have been found by Takeda Shingen's men while opening gold mines."
+    },
+    "zh-Hant": {
+     "description": "富含鐳的礦泉，相傳為武田信玄開發金礦時發現的隱湯。"
+    },
+    "zh-Hans": {
+     "description": "富含镭的矿泉，相传为武田信玄开发金矿时发现的隐汤。"
+    },
+    "ja": {
+     "description": "ラジウムを多く含む鉱泉。武田信玄が金山開発の際に見つけた隠し湯と伝わる。"
+    }
+   }
+  },
+  {
+   "id": "meito-046",
+   "name": "鹿教湯温泉",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.30136,
+   "lng": 138.13492,
+   "description": "內村川畔的湯治溫泉，相傳文殊菩薩化身為鹿，向獵人指點泉源所在。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E6%95%99%E6%B9%AF%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakeyu Onsen",
+     "description": "A healing spa on the Uchimura River. Legend says the bodhisattva Monju, in the form of a deer, showed it to a hunter."
+    },
+    "zh-Hant": {
+     "description": "內村川畔的湯治溫泉，相傳文殊菩薩化身為鹿，向獵人指點泉源所在。"
+    },
+    "zh-Hans": {
+     "description": "内村川畔的汤治温泉，相传文殊菩萨化身为鹿，向猎人指点泉源所在。"
+    },
+    "ja": {
+     "description": "内村川沿いの湯治場。鹿に姿を変えた文殊菩薩が、猟師に湯のありかを教えたと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "meito-047",
+   "name": "白骨温泉",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.15222,
+   "lng": 137.62761,
+   "description": "乘鞍岳山麓的硫磺泉，相傳武田信玄也曾來此療養。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%AA%A8%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirahone Onsen",
+     "description": "A sulphur spring at the foot of Mt. Norikura, said to have been used by the warlord Takeda Shingen."
+    },
+    "zh-Hant": {
+     "description": "乘鞍岳山麓的硫磺泉，相傳武田信玄也曾來此療養。"
+    },
+    "zh-Hans": {
+     "description": "乘鞍岳山麓的硫磺泉，相传武田信玄也曾来此疗养。"
+    },
+    "ja": {
+     "description": "乗鞍岳のふもとの硫黄泉。武田信玄も湯治に使ったと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "meito-048",
+   "name": "湯田中・渋温泉郷",
+   "prefecture": "長野県",
+   "address": "長野県山ノ内町",
+   "lat": 36.74216,
+   "lng": 138.41747,
+   "description": "橫湯川與夜間瀨川沿岸九處溫泉的總稱，包含湯田中、澀溫泉與地獄谷溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E7%94%B0%E4%B8%AD%E6%B8%8B%E6%B8%A9%E6%B3%89%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yudanaka Shibu Onsenkyo",
+     "description": "A group of nine hot spring villages along two rivers in Yamanouchi, among them Yudanaka, Shibu and Jigokudani."
+    },
+    "zh-Hant": {
+     "description": "橫湯川與夜間瀨川沿岸九處溫泉的總稱，包含湯田中、澀溫泉與地獄谷溫泉。"
+    },
+    "zh-Hans": {
+     "description": "横汤川与夜间濑川沿岸九处温泉的总称，包含汤田中、涩温泉与地狱谷温泉。"
+    },
+    "ja": {
+     "description": "横湯川と夜間瀬川の流域にある九つの温泉の総称。湯田中、渋、地獄谷などがある。"
+    }
+   }
+  },
+  {
+   "id": "meito-049",
+   "name": "小谷温泉",
+   "prefecture": "長野県",
+   "address": "長野県小谷村",
+   "lat": 36.86217,
+   "lng": 137.98019,
+   "description": "妙高戶隱連山國立公園內的湯治場，相傳為武田信玄的隱湯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otari Onsen",
+     "description": "A healing spa in Myoko-Togakushi Renzan National Park, said to have been a secret bath of Takeda Shingen."
+    },
+    "zh-Hant": {
+     "description": "妙高戶隱連山國立公園內的湯治場，相傳為武田信玄的隱湯。"
+    },
+    "zh-Hans": {
+     "description": "妙高户隐连山国立公园内的汤治场，相传为武田信玄的隐汤。"
+    },
+    "ja": {
+     "description": "妙高戸隠連山国立公園内の湯治場。武田信玄の隠し湯だったという伝承もある。"
+    }
+   }
+  },
+  {
+   "id": "meito-050",
+   "name": "戸倉上山田温泉",
+   "prefecture": "長野県",
+   "address": "長野県千曲市",
+   "lat": 36.48086,
+   "lng": 138.14267,
+   "description": "明治中期於千曲川河灘開湯的硫磺泉，昔日為善光寺參拜者返程歡聚之地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E5%80%89%E4%B8%8A%E5%B1%B1%E7%94%B0%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Togura-Kamiyamada Onsen",
+     "description": "Sulphur springs opened on the Chikuma riverbed in the Meiji era, once a favourite stop after a pilgrimage to Zenkoji."
+    },
+    "zh-Hant": {
+     "description": "明治中期於千曲川河灘開湯的硫磺泉，昔日為善光寺參拜者返程歡聚之地。"
+    },
+    "zh-Hans": {
+     "description": "明治中期于千曲川河滩开汤的硫磺泉，昔日为善光寺参拜者返程欢聚之地。"
+    },
+    "ja": {
+     "description": "明治中期に千曲川の河川敷で開湯した硫黄泉。善光寺参りの精進落としの湯としてにぎわった。"
+    }
+   }
+  },
+  {
+   "id": "meito-051",
+   "name": "別所温泉",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.352667,
+   "lng": 138.161694,
+   "description": "被稱為信州最古老的溫泉，周邊有安樂寺、北向觀音等古剎。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E6%89%80%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bessho Onsen",
+     "description": "Said to be the oldest spa in Nagano, close to old temples such as Anraku-ji."
+    },
+    "zh-Hant": {
+     "description": "被稱為信州最古老的溫泉，周邊有安樂寺、北向觀音等古剎。"
+    },
+    "zh-Hans": {
+     "description": "被称为信州最古老的温泉，周边有安乐寺、北向观音等古刹。"
+    },
+    "ja": {
+     "description": "信州最古と伝わる温泉。安楽寺や北向観音などの古刹が近い。"
+    }
+   }
+  },
+  {
+   "id": "meito-052",
+   "name": "下呂温泉",
+   "prefecture": "岐阜県",
+   "address": "岐阜県下呂市",
+   "lat": 35.80889,
+   "lng": 137.24358,
+   "description": "天下三名泉之一，溫泉自飛驒川河岸湧出，為鹼性單純泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gero Onsen",
+     "description": "One of Japan's three most famous springs, an alkaline water rising beside the Hida River."
+    },
+    "zh-Hant": {
+     "description": "天下三名泉之一，溫泉自飛驒川河岸湧出，為鹼性單純泉。"
+    },
+    "zh-Hans": {
+     "description": "天下三名泉之一，温泉自飞驒川河岸涌出，为碱性单纯泉。"
+    },
+    "ja": {
+     "description": "天下の三名泉の一つ。飛騨川の河原に湧くアルカリ性単純温泉。"
+    }
+   }
+  },
+  {
+   "id": "meito-053",
+   "name": "修善寺温泉",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆市",
+   "lat": 34.970472,
+   "lng": 138.927528,
+   "description": "伊豆歷史最悠久的溫泉，溪流中的「獨鈷之湯」為其象徵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shuzenji Onsen",
+     "description": "The oldest spa on the Izu Peninsula. Its symbol is Tokko-no-yu, a spring in the middle of the river."
+    },
+    "zh-Hant": {
+     "description": "伊豆歷史最悠久的溫泉，溪流中的「獨鈷之湯」為其象徵。"
+    },
+    "zh-Hans": {
+     "description": "伊豆历史最悠久的温泉，溪流中的「独钴之汤」为其象征。"
+    },
+    "ja": {
+     "description": "伊豆半島で最も歴史のある温泉。川中の「独鈷の湯」がシンボル。"
+    }
+   }
+  },
+  {
+   "id": "meito-054",
+   "name": "七滝・大滝温泉",
+   "prefecture": "静岡県",
+   "address": "静岡県河津町",
+   "lat": 34.79466,
+   "lng": 138.93526,
+   "description": "河津七瀑旁的溫泉，為《伊豆的舞孃》舞台；大瀧溫泉可在落差30公尺的瀑布前泡湯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E6%B4%A5%E4%B8%83%E6%BB%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanadaru and Otaru Onsen",
+     "description": "Hot springs beside the Seven Falls of Kawazu, setting of The Dancing Girl of Izu, with baths facing the 30 m Otaru waterfall."
+    },
+    "zh-Hant": {
+     "description": "河津七瀑旁的溫泉，為《伊豆的舞孃》舞台；大瀧溫泉可在落差30公尺的瀑布前泡湯。"
+    },
+    "zh-Hans": {
+     "description": "河津七瀑旁的温泉，为《伊豆的舞娘》舞台；大泷温泉可在落差30公尺的瀑布前泡汤。"
+    },
+    "ja": {
+     "description": "河津七滝のそばの温泉。『伊豆の踊子』の舞台で、大滝温泉では落差30mの大滝を眺めて入浴できる。"
+    }
+   }
+  },
+  {
+   "id": "meito-055",
+   "name": "伊豆長岡・古奈温泉",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆の国市",
+   "lat": 35.03528,
+   "lng": 138.92917,
+   "description": "源氏山兩側的溫泉街，東為古奈、西為長岡，相傳源賴朝曾多次到古奈溫泉入浴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E9%95%B7%E5%B2%A1%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izu-Nagaoka and Kona Onsen",
+     "description": "A spa town on both sides of Mount Genji; Minamoto no Yoritomo is said to have bathed often on the older Kona side."
+    },
+    "zh-Hant": {
+     "description": "源氏山兩側的溫泉街，東為古奈、西為長岡，相傳源賴朝曾多次到古奈溫泉入浴。"
+    },
+    "zh-Hans": {
+     "description": "源氏山两侧的温泉街，东为古奈、西为长冈，相传源赖朝曾多次到古奈温泉入浴。"
+    },
+    "ja": {
+     "description": "源氏山をはさみ東の古奈、西の長岡からなる温泉。古奈には源頼朝がたびたび入ったと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "meito-056",
+   "name": "寸又峡温泉",
+   "prefecture": "静岡県",
+   "address": "静岡県川根本町",
+   "lat": 35.174699,
+   "lng": 138.118059,
+   "description": "寸又峽山間的溫泉，屬硫磺泉，因有美肌之效而稱「美人之湯」，附近有夢之吊橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%B8%E5%8F%88%E5%B3%A1%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumatakyo Onsen",
+     "description": "A sulfur spring in the Sumata gorge, nicknamed the \"bath of beauties\" for its effect on the skin, near the Dream Suspension Bridge."
+    },
+    "zh-Hant": {
+     "description": "寸又峽山間的溫泉，屬硫磺泉，因有美肌之效而稱「美人之湯」，附近有夢之吊橋。"
+    },
+    "zh-Hans": {
+     "description": "寸又峡山间的温泉，属硫磺泉，因有美肌之效而称「美人之汤」，附近有梦之吊桥。"
+    },
+    "ja": {
+     "description": "寸又峡の山あいに湧く硫黄泉。肌によいとされ「美人の湯」と呼ばれる。近くに夢の吊橋がある。"
+    }
+   }
+  },
+  {
+   "id": "meito-057",
+   "name": "熱川温泉",
+   "prefecture": "静岡県",
+   "address": "静岡県東伊豆町",
+   "lat": 34.81643,
+   "lng": 139.06869,
+   "description": "相傳太田道灌見受傷的猿猴在河中泡湯而發現的溫泉，以利用溫泉熱的香蕉鱷魚園聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E5%B7%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atagawa Onsen",
+     "description": "A seaside spa said to have been found when Ota Dokan saw a monkey healing its wounds here, home to the Banana and Crocodile Park."
+    },
+    "zh-Hant": {
+     "description": "相傳太田道灌見受傷的猿猴在河中泡湯而發現的溫泉，以利用溫泉熱的香蕉鱷魚園聞名。"
+    },
+    "zh-Hans": {
+     "description": "相传太田道灌见受伤的猿猴在河中泡汤而发现的温泉，以利用温泉热的香蕉鳄鱼园闻名。"
+    },
+    "ja": {
+     "description": "太田道灌が、川の湯で傷を癒やす猿を見て発見したと伝わる温泉。温泉熱を使う熱川バナナワニ園で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-058",
+   "name": "尾張かにえ温泉",
+   "prefecture": "愛知県",
+   "address": "愛知県蟹江町",
+   "lat": 35.133568,
+   "lng": 136.77686,
+   "description": "蟹江町的平地溫泉，將逾50度與約28度的兩種泉水調和至適溫，不加熱也不加水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%BC%B5%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Owari Onsen (Kanie)",
+     "description": "A hot spring in Kanie that blends water of over 50 and about 28 degrees Celsius, with no heating or added tap water."
+    },
+    "zh-Hant": {
+     "description": "蟹江町的平地溫泉，將逾50度與約28度的兩種泉水調和至適溫，不加熱也不加水。"
+    },
+    "zh-Hans": {
+     "description": "蟹江町的平地温泉，将逾50度与约28度的两种泉水调和至适温，不加热也不加水。"
+    },
+    "ja": {
+     "description": "蟹江町に湧く温泉。50度を超える湯と約28度の湯を混ぜて適温にし、加温も加水もしない。"
+    }
+   }
+  },
+  {
+   "id": "meito-059",
+   "name": "榊原温泉",
+   "prefecture": "三重県",
+   "address": "三重県津市",
+   "lat": 34.706389,
+   "lng": 136.375,
+   "description": "古名「七栗之湯」，《枕草子》中與有馬、玉造並列的名湯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A6%8A%E5%8E%9F%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakakibara Onsen",
+     "description": "The \"Nanakuri spring\" named in The Pillow Book alongside Arima and Tamatsukuri."
+    },
+    "zh-Hant": {
+     "description": "古名「七栗之湯」，《枕草子》中與有馬、玉造並列的名湯。"
+    },
+    "zh-Hans": {
+     "description": "古名「七栗之汤」，《枕草子》中与有马、玉造并列的名汤。"
+    },
+    "ja": {
+     "description": "古名は「七栗の湯」。「枕草子」で有馬、玉造とともに名湯に挙げられた。"
+    }
+   }
+  },
+  {
+   "id": "meito-060",
+   "name": "湯の山温泉",
+   "prefecture": "三重県",
+   "address": "三重県菰野町",
+   "lat": 35.01532,
+   "lng": 136.44697,
+   "description": "御在所岳東麓、三瀧川溪谷旁旅館林立的溫泉，因傳說受傷的鹿在此療傷，古稱「鹿之湯」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E3%81%AE%E5%B1%B1%E6%B8%A9%E6%B3%89_%28%E4%B8%89%E9%87%8D%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yunoyama Onsen",
+     "description": "A hot spring village in a valley at the foot of Mount Gozaisho, once called the Deer's Bath because an injured deer was said to have healed here."
+    },
+    "zh-Hant": {
+     "description": "御在所岳東麓、三瀧川溪谷旁旅館林立的溫泉，因傳說受傷的鹿在此療傷，古稱「鹿之湯」。"
+    },
+    "zh-Hans": {
+     "description": "御在所岳东麓、三泷川溪谷旁旅馆林立的温泉，因传说受伤的鹿在此疗伤，古称「鹿之汤」。"
+    },
+    "ja": {
+     "description": "御在所岳の東麓、三滝川の渓谷に宿が並ぶ温泉。傷ついた鹿が癒やしていたことから「鹿ノ湯」とも呼ばれた。"
+    }
+   }
+  },
+  {
+   "id": "meito-061",
+   "name": "十津川温泉",
+   "prefecture": "奈良県",
+   "address": "奈良県十津川村",
+   "lat": 33.940972,
+   "lng": 135.768639,
+   "description": "水庫湖畔的溫泉街，與湯泉地、上湯溫泉合稱十津川溫泉鄉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%B4%A5%E5%B7%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Totsukawa Onsen",
+     "description": "A lakeside spa in deep mountains, one of the three that make up Totsukawa Onsenkyo."
+    },
+    "zh-Hant": {
+     "description": "水庫湖畔的溫泉街，與湯泉地、上湯溫泉合稱十津川溫泉鄉。"
+    },
+    "zh-Hans": {
+     "description": "水库湖畔的温泉街，与汤泉地、上汤温泉合称十津川温泉乡。"
+    },
+    "ja": {
+     "description": "ダム湖畔の温泉街。湯泉地温泉、上湯温泉とともに十津川温泉郷をなす。"
+    }
+   }
+  },
+  {
+   "id": "meito-062",
+   "name": "城崎温泉",
+   "prefecture": "兵庫県",
+   "address": "兵庫県豊岡市",
+   "lat": 35.627778,
+   "lng": 134.8,
+   "description": "平安時代已知名的溫泉街，江戶時代被譽為「海內第一泉」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kinosaki Onsen",
+     "description": "Known since before the Heian period and praised in the Edo period as \"the first spring in the land\"."
+    },
+    "zh-Hant": {
+     "description": "平安時代已知名的溫泉街，江戶時代被譽為「海內第一泉」。"
+    },
+    "zh-Hans": {
+     "description": "平安时代已知名的温泉街，江户时代被誉为「海内第一泉」。"
+    },
+    "ja": {
+     "description": "平安時代以前から知られ、江戸時代には「海内第一泉」と呼ばれた温泉。"
+    }
+   }
+  },
+  {
+   "id": "meito-063",
+   "name": "浜坂・七釜・湯村温泉",
+   "prefecture": "兵庫県",
+   "address": "兵庫県新温泉町",
+   "lat": 35.60925,
+   "lng": 134.47636,
+   "description": "新溫泉町的濱坂、七釜、湯村三處溫泉。七釜1955年發現於岸田川畔，多為源泉直流；湯村的源泉高達98度。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E9%87%9C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamasaka, Shichikama and Yumura Onsen",
+     "description": "Three spas in Shin'onsen: Hamasaka, riverside Shichikama, discovered in 1955, and Yumura, whose source reaches 98°C."
+    },
+    "zh-Hant": {
+     "description": "新溫泉町的濱坂、七釜、湯村三處溫泉。七釜1955年發現於岸田川畔，多為源泉直流；湯村的源泉高達98度。"
+    },
+    "zh-Hans": {
+     "description": "新温泉町的滨坂、七釜、汤村三处温泉。七釜1955年发现于岸田川畔，多为源泉直流；汤村的源泉高达98度。"
+    },
+    "ja": {
+     "description": "新温泉町の浜坂・七釜・湯村の三つの温泉。岸田川畔の七釜は1955年に見つかった源泉かけ流しの湯、湯村は98度の高温の源泉で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-064",
+   "name": "有馬温泉",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.798056,
+   "lng": 135.2475,
+   "description": "日本三古湯與天下三名泉之一，含鐵的泉水呈現紅褐色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E9%A6%AC%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Arima Onsen",
+     "description": "One of Japan's three oldest and three most famous springs, known for its iron-rich water."
+    },
+    "zh-Hant": {
+     "description": "日本三古湯與天下三名泉之一，含鐵的泉水呈現紅褐色。"
+    },
+    "zh-Hans": {
+     "description": "日本三古汤与天下三名泉之一，含铁的泉水呈现红褐色。"
+    },
+    "ja": {
+     "description": "日本三古湯で、天下の三名泉の一つ。鉄分を含む湯で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-065",
+   "name": "南紀白浜温泉",
+   "prefecture": "和歌山県",
+   "address": "和歌山県白浜町",
+   "lat": 33.68292,
+   "lng": 135.34375,
+   "description": "日本三古湯之一，古稱「牟婁之湯」，沿白良濱海岸發展的大型溫泉地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%B4%80%E7%99%BD%E6%B5%9C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanki-Shirahama Onsen",
+     "description": "One of Japan's three oldest spas, spread along the coast around Shirarahama beach."
+    },
+    "zh-Hant": {
+     "description": "日本三古湯之一，古稱「牟婁之湯」，沿白良濱海岸發展的大型溫泉地。"
+    },
+    "zh-Hans": {
+     "description": "日本三古汤之一，古称「牟娄之汤」，沿白良滨海岸发展的大型温泉地。"
+    },
+    "ja": {
+     "description": "日本三古湯の一つで、古くは「牟婁の湯」と呼ばれた。白良浜の海岸沿いに広がる。"
+    }
+   }
+  },
+  {
+   "id": "meito-066",
+   "name": "湯の峰温泉",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.82892,
+   "lng": 135.75744,
+   "description": "熊野朝聖者淨身的古湯，相傳4世紀發現，為日本最古老的溫泉之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E3%81%AE%E5%B3%B0%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yunomine Onsen",
+     "description": "Where Kumano pilgrims purified themselves, said to have been found in the 4th century."
+    },
+    "zh-Hant": {
+     "description": "熊野朝聖者淨身的古湯，相傳4世紀發現，為日本最古老的溫泉之一。"
+    },
+    "zh-Hans": {
+     "description": "熊野朝圣者净身的古汤，相传4世纪发现，为日本最古老的温泉之一。"
+    },
+    "ja": {
+     "description": "熊野詣の人々が身を清めた湯。4世紀頃の発見と伝わり、日本最古の湯ともいわれる。"
+    }
+   }
+  },
+  {
+   "id": "meito-067",
+   "name": "川湯温泉",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.812661,
+   "lng": 135.775328,
+   "description": "挖開河灘就會湧出溫泉的溫泉地，冬季水量減少時，會攔起河水造出巨大的露天浴池「仙人風呂」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%B9%AF%E6%B8%A9%E6%B3%89_%28%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawayu Onsen, Kumano Hongu",
+     "description": "A spa where hot water wells up if you dig into the riverbank. In winter the river is dammed to form the huge Sennin open-air bath."
+    },
+    "zh-Hant": {
+     "description": "挖開河灘就會湧出溫泉的溫泉地，冬季水量減少時，會攔起河水造出巨大的露天浴池「仙人風呂」。"
+    },
+    "zh-Hans": {
+     "description": "挖开河滩就会涌出温泉的温泉地，冬季水量减少时，会拦起河水造出巨大的露天浴池「仙人风吕」。"
+    },
+    "ja": {
+     "description": "川原を掘れば湯が湧く温泉。水量の減る冬には、川をせき止めて巨大な露天風呂「仙人風呂」がつくられる。"
+    }
+   }
+  },
+  {
+   "id": "meito-068",
+   "name": "龍神温泉",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市",
+   "lat": 33.956139,
+   "lng": 135.562111,
+   "description": "日本三美人湯之一，紀州德川家曾在此建造御殿。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E7%A5%9E%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryujin Onsen",
+     "description": "One of Japan's three \"beauty springs\", where the Kishu Tokugawa lords built a lodge."
+    },
+    "zh-Hant": {
+     "description": "日本三美人湯之一，紀州德川家曾在此建造御殿。"
+    },
+    "zh-Hans": {
+     "description": "日本三美人汤之一，纪州德川家曾在此建造御殿。"
+    },
+    "ja": {
+     "description": "日本三美人の湯の一つ。紀州徳川家が御殿を設けた。"
+    }
+   }
+  },
+  {
+   "id": "meito-069",
+   "name": "南紀勝浦温泉",
+   "prefecture": "和歌山県",
+   "address": "和歌山県那智勝浦町",
+   "lat": 33.628417,
+   "lng": 135.941833,
+   "description": "那智勝浦港邊的溫泉，鄰近那智瀑布與熊野那智大社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%B4%80%E5%8B%9D%E6%B5%A6%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanki-Katsuura Onsen",
+     "description": "A seaside spa in Nachikatsuura, close to Nachi Falls and Kumano Nachi Taisha."
+    },
+    "zh-Hant": {
+     "description": "那智勝浦港邊的溫泉，鄰近那智瀑布與熊野那智大社。"
+    },
+    "zh-Hans": {
+     "description": "那智胜浦港边的温泉，邻近那智瀑布与熊野那智大社。"
+    },
+    "ja": {
+     "description": "那智勝浦町の海辺の温泉。那智の滝や熊野那智大社に近い。"
+    }
+   }
+  },
+  {
+   "id": "meito-070",
+   "name": "三朝温泉",
+   "prefecture": "鳥取県",
+   "address": "鳥取県三朝町",
+   "lat": 35.41075,
+   "lng": 133.893083,
+   "description": "三德川兩岸的鐳放射能泉，相傳1164年由追趕白狼的武士發現。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Misasa Onsen",
+     "description": "A radon spring on the Mitoku River, said to have been revealed to a samurai by a white wolf in 1164."
+    },
+    "zh-Hant": {
+     "description": "三德川兩岸的鐳放射能泉，相傳1164年由追趕白狼的武士發現。"
+    },
+    "zh-Hans": {
+     "description": "三德川两岸的镭放射能泉，相传1164年由追赶白狼的武士发现。"
+    },
+    "ja": {
+     "description": "三徳川沿いのラドンを含む温泉。1164年、白狼に導かれた武士が発見したと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "meito-071",
+   "name": "関金温泉",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.362492,
+   "lng": 133.762836,
+   "description": "無色無臭的放射能泉，氡含量在國內僅次於三朝溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%87%91%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sekigane Onsen",
+     "description": "A clear, odourless radon spring, said to be second in Japan only to Misasa."
+    },
+    "zh-Hant": {
+     "description": "無色無臭的放射能泉，氡含量在國內僅次於三朝溫泉。"
+    },
+    "zh-Hans": {
+     "description": "无色无臭的放射能泉，氡含量在国内仅次于三朝温泉。"
+    },
+    "ja": {
+     "description": "無色無臭の放射能泉。ラドンの含有量は国内で三朝温泉に次ぐとされる。"
+    }
+   }
+  },
+  {
+   "id": "meito-072",
+   "name": "玉造温泉",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.417667,
+   "lng": 133.0095,
+   "description": "《枕草子》列舉的名湯之一，鄰近古代製作勾玉的遺跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%80%A0%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tamatsukuri Onsen",
+     "description": "A spring named in The Pillow Book, near the site where ancient craftsmen made magatama beads."
+    },
+    "zh-Hant": {
+     "description": "《枕草子》列舉的名湯之一，鄰近古代製作勾玉的遺跡。"
+    },
+    "zh-Hans": {
+     "description": "《枕草子》列举的名汤之一，邻近古代制作勾玉的遗迹。"
+    },
+    "ja": {
+     "description": "「枕草子」に挙げられた名湯の一つ。古代に勾玉を作った玉作の遺跡が近い。"
+    }
+   }
+  },
+  {
+   "id": "meito-073",
+   "name": "奥津温泉",
+   "prefecture": "岡山県",
+   "address": "岡山県鏡野町",
+   "lat": 35.222972,
+   "lng": 133.920167,
+   "description": "美作三湯之一，昔日為津山藩主專用浴場，以踩踏洗衣的習俗聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E6%B4%A5%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okutsu Onsen",
+     "description": "One of the three springs of Mimasaka, once a bath of the Tsuyama lords, known for foot-stamped laundry."
+    },
+    "zh-Hant": {
+     "description": "美作三湯之一，昔日為津山藩主專用浴場，以踩踏洗衣的習俗聞名。"
+    },
+    "zh-Hans": {
+     "description": "美作三汤之一，昔日为津山藩主专用浴场，以踩踏洗衣的习俗闻名。"
+    },
+    "ja": {
+     "description": "美作三湯の一つ。津山藩の湯治場で、足踏み洗濯の風習でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-074",
+   "name": "湯原温泉",
+   "prefecture": "岡山県",
+   "address": "岡山県真庭市",
+   "lat": 35.201111,
+   "lng": 133.732361,
+   "description": "溫泉位於旭川河谷，湯原水壩下方有河畔大型公共露天浴池「砂湯」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%8E%9F%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yubara Onsen",
+     "description": "Hot springs in the Asahi River valley, known for Sunayu, a large open-air public bath below Yubara Dam."
+    },
+    "zh-Hant": {
+     "description": "溫泉位於旭川河谷，湯原水壩下方有河畔大型公共露天浴池「砂湯」。"
+    },
+    "zh-Hans": {
+     "description": "温泉位于旭川河谷，汤原水坝下方有河畔大型公共露天浴池「砂汤」。"
+    },
+    "ja": {
+     "description": "旭川の谷に湧く温泉。湯原ダムの下に、名所の大きな共同露天風呂「砂湯」がある。"
+    }
+   }
+  },
+  {
+   "id": "meito-075",
+   "name": "湯来・湯の山温泉",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.47519,
+   "lng": 132.24219,
+   "description": "有「廣島的奧座敷」之稱的兩處近郊溫泉，相傳湯來溫泉因白鷺在此療傷而被發現。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%9D%A5%E6%B8%A9%E6%B3%89",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yuki and Yunoyama Onsen",
+     "description": "Two quiet spas in the hills of Hiroshima. Yuki is said to have been found when a white heron came to heal its wounds."
+    },
+    "zh-Hant": {
+     "description": "有「廣島的奧座敷」之稱的兩處近郊溫泉，相傳湯來溫泉因白鷺在此療傷而被發現。"
+    },
+    "zh-Hans": {
+     "description": "有「广岛的奥座敷」之称的两处近郊温泉，相传汤来温泉因白鹭在此疗伤而被发现。"
+    },
+    "ja": {
+     "description": "「広島の奥座敷」と呼ばれる湯来温泉と近くの湯の山温泉。湯来には白鷺が傷を癒したという伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "meito-076",
+   "name": "俵山温泉",
+   "prefecture": "山口県",
+   "address": "山口県長門市",
+   "lat": 34.2913,
+   "lng": 131.10143,
+   "description": "防長四湯之一的湯治溫泉，旅館多無室內浴池，客人前往「白猿之湯」等公共浴場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%B5%E5%B1%B1%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tawarayama Onsen",
+     "description": "An old healing spa where few inns have their own baths, so guests walk to public ones such as Hakuen-no-yu."
+    },
+    "zh-Hant": {
+     "description": "防長四湯之一的湯治溫泉，旅館多無室內浴池，客人前往「白猿之湯」等公共浴場。"
+    },
+    "zh-Hans": {
+     "description": "防长四汤之一的汤治温泉，旅馆多无室内浴池，客人前往「白猿之汤」等公共浴场。"
+    },
+    "ja": {
+     "description": "防長四湯の一つに数えられる湯治の温泉。内湯のある宿は少なく、客は「白猿の湯」などの共同浴場に通う。"
+    }
+   }
+  },
+  {
+   "id": "meito-077",
+   "name": "三丘温泉",
+   "prefecture": "山口県",
+   "address": "山口県周南市",
+   "lat": 34.03493,
+   "lng": 131.99354,
+   "description": "島田川畔田園中的溫泉地，泉源也自河底湧出，相傳受傷的鶴曾在此療傷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%B8%98%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitsuo Onsen",
+     "description": "A spa among fields by the Shimata River, with springs in the riverbed and a legend of a wounded crane healed here."
+    },
+    "zh-Hant": {
+     "description": "島田川畔田園中的溫泉地，泉源也自河底湧出，相傳受傷的鶴曾在此療傷。"
+    },
+    "zh-Hans": {
+     "description": "岛田川畔田园中的温泉地，泉源也自河底涌出，相传受伤的鹤曾在此疗伤。"
+    },
+    "ja": {
+     "description": "島田川沿いの田園に広がる温泉地。川底にも源泉があり、傷ついた鶴が癒したという伝説がある。"
+    }
+   }
+  },
+  {
+   "id": "meito-078",
+   "name": "道後温泉",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.851944,
+   "lng": 132.786389,
+   "description": "日本三古湯之一，《萬葉集》已有記載，也是夏目漱石《少爺》的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dogo Onsen",
+     "description": "One of Japan's three oldest spas, mentioned in the Man'yoshu and in Natsume Soseki's novel Botchan."
+    },
+    "zh-Hant": {
+     "description": "日本三古湯之一，《萬葉集》已有記載，也是夏目漱石《少爺》的舞台。"
+    },
+    "zh-Hans": {
+     "description": "日本三古汤之一，《万叶集》已有记载，也是夏目漱石《少爷》的舞台。"
+    },
+    "ja": {
+     "description": "日本三古湯の一つ。「万葉集」にも見え、夏目漱石の「坊っちゃん」の舞台でもある。"
+    }
+   }
+  },
+  {
+   "id": "meito-079",
+   "name": "湯ノ浦温泉",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 33.99519,
+   "lng": 133.05408,
+   "description": "位於今治東南高地的溫泉鄉，可眺望白砂青松的櫻井海岸，泉水含氡與氟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E3%83%8E%E6%B5%A6%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yunoura Onsen",
+     "description": "A hot spring resort on high ground above the pine-lined Sakurai coast, with water containing radon and fluoride."
+    },
+    "zh-Hant": {
+     "description": "位於今治東南高地的溫泉鄉，可眺望白砂青松的櫻井海岸，泉水含氡與氟。"
+    },
+    "zh-Hans": {
+     "description": "位于今治东南高地的温泉乡，可眺望白砂青松的樱井海岸，泉水含氡与氟。"
+    },
+    "ja": {
+     "description": "白砂青松の桜井海岸を望む高台の温泉郷。湯はラドンやフッ素を含む。"
+    }
+   }
+  },
+  {
+   "id": "meito-080",
+   "name": "蘇鶴温泉",
+   "prefecture": "高知県",
+   "address": "高知県いの町",
+   "lat": 33.57153,
+   "lng": 133.3732,
+   "description": "位於伊野町鹿敷一帶的溫泉，入浴設施「湯元蘇鶴溫泉」現已閉館。",
+   "source_url": "https://j100s.com/meitohyakusen.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sokaku Onsen",
+     "description": "A hot spring in the Kashiki area of Ino, Kochi Prefecture. Its bathhouse, Yumoto Sokaku Onsen, has closed."
+    },
+    "zh-Hant": {
+     "description": "位於伊野町鹿敷一帶的溫泉，入浴設施「湯元蘇鶴溫泉」現已閉館。"
+    },
+    "zh-Hans": {
+     "description": "位于伊野町鹿敷一带的温泉，入浴设施「汤元苏鹤温泉」现已闭馆。"
+    },
+    "ja": {
+     "description": "いの町鹿敷のあたりにある温泉。入浴施設の「湯元蘇鶴温泉」は閉館した。"
+    }
+   }
+  },
+  {
+   "id": "meito-081",
+   "name": "筑後川・吉井温泉",
+   "prefecture": "福岡県",
+   "address": "福岡県うきは市",
+   "lat": 33.35948,
+   "lng": 130.80813,
+   "description": "筑後川畔的溫泉，1955年開湧，以鵜飼聞名，與同市的吉井溫泉一併列名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B7%9D%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikugogawa and Yoshii Onsen",
+     "description": "Two spas in Ukiha. Chikugogawa Onsen, opened in 1955 beside the river, is known for cormorant fishing."
+    },
+    "zh-Hant": {
+     "description": "筑後川畔的溫泉，1955年開湧，以鵜飼聞名，與同市的吉井溫泉一併列名。"
+    },
+    "zh-Hans": {
+     "description": "筑后川畔的温泉，1955年开涌，以鹈饲闻名，与同市的吉井温泉一并列名。"
+    },
+    "ja": {
+     "description": "筑後川のほとりに1955年に開かれた温泉で、鵜飼いで知られる。同じ市内の吉井温泉とあわせて選ばれた。"
+    }
+   }
+  },
+  {
+   "id": "meito-082",
+   "name": "原鶴温泉",
+   "prefecture": "福岡県",
+   "address": "福岡県朝倉市",
+   "lat": 33.35173,
+   "lng": 130.78125,
+   "description": "筑後川沙洲上的溫泉街，旅館林立，以河上鵜飼聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E9%B6%B4%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Harazuru Onsen",
+     "description": "A spa town of riverside inns on an island in the Chikugo River, known for cormorant fishing."
+    },
+    "zh-Hant": {
+     "description": "筑後川沙洲上的溫泉街，旅館林立，以河上鵜飼聞名。"
+    },
+    "zh-Hans": {
+     "description": "筑后川沙洲上的温泉街，旅馆林立，以河上鹈饲闻名。"
+    },
+    "ja": {
+     "description": "筑後川の中州に旅館が並ぶ温泉街。川で行われる鵜飼いが名物。"
+    }
+   }
+  },
+  {
+   "id": "meito-083",
+   "name": "古湯・熊の川温泉",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.37177,
+   "lng": 130.20798,
+   "description": "相鄰的兩處溫泉。古湯溫泉相傳由徐福發現，以38至40度的微溫泉水聞名，為古老的療養地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B9%AF%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Furuyu and Kumanokawa Onsen",
+     "description": "Two spas in the hills of Saga. Furuyu, said to have been found by the Chinese voyager Xu Fu, is known for its lukewarm baths."
+    },
+    "zh-Hant": {
+     "description": "相鄰的兩處溫泉。古湯溫泉相傳由徐福發現，以38至40度的微溫泉水聞名，為古老的療養地。"
+    },
+    "zh-Hans": {
+     "description": "相邻的两处温泉。古汤温泉相传由徐福发现，以38至40度的微温泉水闻名，为古老的疗养地。"
+    },
+    "ja": {
+     "description": "佐賀市富士町の二つの温泉。古湯は徐福が見つけたと伝わる湯治場で、38〜40度のぬる湯で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-084",
+   "name": "雲仙・小浜温泉",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市",
+   "lat": 32.74244,
+   "lng": 130.25994,
+   "description": "雲仙市的兩處溫泉：高原上白煙裊裊的雲仙溫泉，以及面向橘灣、源泉高達105度的小濱溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E4%BB%99%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unzen and Obama Onsen",
+     "description": "Two spas: Unzen, up among steaming vents, and seaside Obama, whose spring water reaches 105°C."
+    },
+    "zh-Hant": {
+     "description": "雲仙市的兩處溫泉：高原上白煙裊裊的雲仙溫泉，以及面向橘灣、源泉高達105度的小濱溫泉。"
+    },
+    "zh-Hans": {
+     "description": "云仙市的两处温泉：高原上白烟袅袅的云仙温泉，以及面向橘湾、源泉高达105度的小滨温泉。"
+    },
+    "ja": {
+     "description": "高原で地獄が噴気を上げる雲仙温泉と、橘湾に面し源泉が105℃に達する小浜温泉の2か所。"
+    }
+   }
+  },
+  {
+   "id": "meito-085",
+   "name": "湯の児温泉",
+   "prefecture": "熊本県",
+   "address": "熊本県水俣市",
+   "lat": 32.23296,
+   "lng": 130.416,
+   "description": "八代海岸邊的溫泉，旅館沿海岸線林立，夏天有許多海水浴客，有「海之溫泉」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E3%81%AE%E5%85%90%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yunoko Onsen",
+     "description": "A seaside spa in Minamata, its inns lined up along the Yatsushiro Sea, popular with bathers in summer."
+    },
+    "zh-Hant": {
+     "description": "八代海岸邊的溫泉，旅館沿海岸線林立，夏天有許多海水浴客，有「海之溫泉」之稱。"
+    },
+    "zh-Hans": {
+     "description": "八代海岸边的温泉，旅馆沿海岸线林立，夏天有许多海水浴客，有「海之温泉」之称。"
+    },
+    "ja": {
+     "description": "八代海の海岸沿いにホテルや旅館が並ぶ温泉。湯の鶴温泉に対して「海の温泉」と呼ばれ、夏は海水浴客でにぎわう。"
+    }
+   }
+  },
+  {
+   "id": "meito-086",
+   "name": "地獄・垂玉温泉",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村",
+   "lat": 32.86061,
+   "lng": 131.03616,
+   "description": "阿蘇山腹的兩處溫泉。地獄溫泉以自池底湧出的「雀之湯」聞名，2016年地震受災後已重新開放。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jigoku and Tarutama Onsen",
+     "description": "Two spas on the slopes of Aso. Jigoku, reopened after the 2016 earthquake, has a pool with hot water rising through its floor."
+    },
+    "zh-Hant": {
+     "description": "阿蘇山腹的兩處溫泉。地獄溫泉以自池底湧出的「雀之湯」聞名，2016年地震受災後已重新開放。"
+    },
+    "zh-Hans": {
+     "description": "阿苏山腹的两处温泉。地狱温泉以自池底涌出的「雀之汤」闻名，2016年地震受灾后已重新开放。"
+    },
+    "ja": {
+     "description": "阿蘇の山腹にある二つの温泉。地獄温泉は湯船の底から湧く「すずめの湯」で知られ、2016年の地震から復活した。"
+    }
+   }
+  },
+  {
+   "id": "meito-087",
+   "name": "菊池温泉",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市",
+   "lat": 32.98506,
+   "lng": 130.81643,
+   "description": "菊池市中心的溫泉，泉質為鹼性，觸感滑潤，有「化妝之湯」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kikuchi Onsen",
+     "description": "A hot spring in central Kikuchi whose smooth alkaline water is nicknamed the \"cosmetic bath\"."
+    },
+    "zh-Hant": {
+     "description": "菊池市中心的溫泉，泉質為鹼性，觸感滑潤，有「化妝之湯」之稱。"
+    },
+    "zh-Hans": {
+     "description": "菊池市中心的温泉，泉质为碱性，触感滑润，有「化妆之汤」之称。"
+    },
+    "ja": {
+     "description": "菊池市の中心部、隈府に湧く温泉。肌にやさしいアルカリ性のなめらかな湯で、「化粧の湯」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "meito-088",
+   "name": "由布院温泉",
+   "prefecture": "大分県",
+   "address": "大分県由布市",
+   "lat": 33.26603,
+   "lng": 131.36861,
+   "description": "由布岳山麓的溫泉地，源泉數與湧出量皆居全國第二。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E9%99%A2%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yufuin Onsen",
+     "description": "A spa town below Mt. Yufu, second in Japan in both number of springs and volume of water."
+    },
+    "zh-Hant": {
+     "description": "由布岳山麓的溫泉地，源泉數與湧出量皆居全國第二。"
+    },
+    "zh-Hans": {
+     "description": "由布岳山麓的温泉地，源泉数与涌出量皆居全国第二。"
+    },
+    "ja": {
+     "description": "由布岳のふもとに広がる温泉地。源泉数、湧出量ともに全国2位を誇る。"
+    }
+   }
+  },
+  {
+   "id": "meito-089",
+   "name": "別府八湯温泉",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.27745,
+   "lng": 131.50598,
+   "description": "別府市內由來各異的八處溫泉地總稱，泉源數與湧出量皆居日本第一，到處可見裊裊蒸氣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E6%B8%A9%E6%B3%89",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Beppu Hatto (Eight Hot Springs of Beppu)",
+     "description": "The eight spa districts of Beppu, each with its own history, together with more springs and more water than anywhere in Japan."
+    },
+    "zh-Hant": {
+     "description": "別府市內由來各異的八處溫泉地總稱，泉源數與湧出量皆居日本第一，到處可見裊裊蒸氣。"
+    },
+    "zh-Hans": {
+     "description": "别府市内由来各异的八处温泉地总称，泉源数与涌出量皆居日本第一，到处可见袅袅蒸气。"
+    },
+    "ja": {
+     "description": "別府市内にある、由来の異なる八つの温泉地の総称。源泉数も湧出量も日本一で、町のあちこちに湯けむりが上がる。"
+    }
+   }
+  },
+  {
+   "id": "meito-090",
+   "name": "指宿温泉",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県指宿市",
+   "lat": 31.22314,
+   "lng": 130.65506,
+   "description": "鹿兒島代表性的海濱溫泉地，以砂蒸溫泉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E5%AE%BF%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ibusuki Onsen",
+     "description": "A seaside resort in southern Kagoshima, famous for its hot sand baths."
+    },
+    "zh-Hant": {
+     "description": "鹿兒島代表性的海濱溫泉地，以砂蒸溫泉聞名。"
+    },
+    "zh-Hans": {
+     "description": "鹿儿岛代表性的海滨温泉地，以砂蒸温泉闻名。"
+    },
+    "ja": {
+     "description": "鹿児島を代表する海辺の温泉地。砂むし温泉で知られる。"
+    }
+   }
+  },
+  {
+   "id": "meito-091",
+   "name": "川内高城温泉",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県薩摩川内市",
+   "lat": 31.91607,
+   "lng": 130.25597,
+   "description": "據稱為鹿兒島縣最古老的溫泉，山間湯田川畔的樸素溫泉街，西鄉隆盛打獵時也曾多次造訪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%86%85%E9%AB%98%E5%9F%8E%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai Takajo Onsen",
+     "description": "Said to be the oldest spa in Kagoshima, a simple riverside village in the hills where Saigo Takamori often stopped while hunting."
+    },
+    "zh-Hant": {
+     "description": "據稱為鹿兒島縣最古老的溫泉，山間湯田川畔的樸素溫泉街，西鄉隆盛打獵時也曾多次造訪。"
+    },
+    "zh-Hans": {
+     "description": "据称为鹿儿岛县最古老的温泉，山间汤田川畔的朴素温泉街，西乡隆盛打猎时也曾多次造访。"
+    },
+    "ja": {
+     "description": "鹿児島県で最も古いとされる温泉。山あいの川沿いに素朴な宿が並び、西郷隆盛も狩りの途中にたびたび立ち寄ったという。"
+    }
+   }
+  },
+  {
+   "id": "meito-092",
+   "name": "霧島温泉郷",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.9,
+   "lng": 130.83,
+   "description": "散布於霧島山腰的溫泉群總稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E6%B8%A9%E6%B3%89%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kirishima Onsen",
+     "description": "A cluster of hot springs scattered across the slopes of the Kirishima mountains."
+    },
+    "zh-Hant": {
+     "description": "散布於霧島山腰的溫泉群總稱。"
+    },
+    "zh-Hans": {
+     "description": "散布于雾岛山腰的温泉群总称。"
+    },
+    "ja": {
+     "description": "霧島山の中腹に点在する温泉群の総称。"
+    }
+   }
+  }
+ ]
+}

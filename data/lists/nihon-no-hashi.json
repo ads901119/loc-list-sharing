@@ -1,0 +1,2808 @@
+{
+ "id": "nihon-no-hashi",
+ "name": "日本の橋100選",
+ "description": "由《Pia》（ぴあ）編輯團隊為佳能的攝影網站「CANON iMAGE GATEWAY」選出的日本名橋，涵蓋鐵道橋、吊橋、木橋與石橋。名稱雖為100選，現存的名單實際列有103座。",
+ "source_urls": [
+  "https://j100s.com/nipponnohashi.html",
+  "https://burubon1111.amebaownd.com/posts/4248715/"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由《Pia》（ぴあ）編輯團隊為佳能的攝影網站「CANON iMAGE GATEWAY」選出的日本名橋，涵蓋鐵道橋、吊橋、木橋與石橋。名稱雖為100選，現存的名單實際列有103座。"
+  },
+  "zh-Hans": {
+   "description": "由《Pia》（ぴあ）编辑团队为佳能的摄影网站「CANON iMAGE GATEWAY」选出的日本名桥，涵盖铁道桥、吊桥、木桥与石桥。名称虽为100选，现存的名单实际列有103座。"
+  },
+  "en": {
+   "name": "100 Bridges of Japan (Pia / Canon)",
+   "description": "Notable bridges across Japan picked by the editors of Pia for Canon's photo website CANON iMAGE GATEWAY, from railway and suspension bridges to wooden and stone ones. Despite its name, the surviving list holds 103 bridges."
+  },
+  "ja": {
+   "description": "キヤノンの写真サイト「CANON iMAGE GATEWAY」で、ぴあ編集チームが選んだ全国の名橋です。鉄道橋、吊り橋、木橋、石橋など幅広く、名前は100選ですが、伝わっている一覧には103の橋が載っています。",
+   "name": "日本の橋100選"
+  }
+ },
+ "places": [
+  {
+   "id": "nihon-no-hashi-001",
+   "name": "旭橋",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.778333,
+   "lng": 142.36,
+   "description": "北海道三大名橋中唯一保留原貌的鋼拱橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E6%A9%8B_%28%E6%97%AD%E5%B7%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asahi Bridge",
+     "description": "The only one of Hokkaido's three great bridges still in its original form."
+    },
+    "zh-Hant": {
+     "description": "北海道三大名橋中唯一保留原貌的鋼拱橋。"
+    },
+    "zh-Hans": {
+     "description": "北海道三大名桥中唯一保留原貌的钢拱桥。"
+    },
+    "ja": {
+     "description": "北海道三大名橋のうち、架橋当時の姿を残す唯一の橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-002",
+   "name": "神居大橋",
+   "prefecture": "北海道",
+   "address": "北海道旭川市",
+   "lat": 43.732418,
+   "lng": 142.201298,
+   "description": "架於石狩川上的吊橋，為旭川市現存最古老，所在的神居古潭自古是愛努人的聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B1%85%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamui Ohashi Bridge",
+     "description": "Asahikawa's oldest suspension bridge, crossing the Ishikari River at Kamuikotan, a place sacred to the Ainu."
+    },
+    "zh-Hant": {
+     "description": "架於石狩川上的吊橋，為旭川市現存最古老，所在的神居古潭自古是愛努人的聖地。"
+    },
+    "zh-Hans": {
+     "description": "架于石狩川上的吊桥，为旭川市现存最古老，所在的神居古潭自古是爱努人的圣地。"
+    },
+    "ja": {
+     "description": "石狩川に架かる、旭川市に現存する最古の吊り橋。神居古潭はアイヌの人々の聖地とされてきた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-003",
+   "name": "タウシュベツ橋梁",
+   "prefecture": "北海道",
+   "address": "北海道上士幌町",
+   "lat": 43.41562,
+   "lng": 143.1892,
+   "description": "糠平湖中的舊國鐵士幌線混凝土拱橋，隨水位時隱時現，又稱「夢幻之橋」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A6%E3%82%B7%E3%83%A5%E3%83%99%E3%83%84%E5%B7%9D%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taushubetsu Bridge",
+     "description": "A concrete arch bridge of the old Shihoro Line in Lake Nukabira, called the phantom bridge because it vanishes when the water rises."
+    },
+    "zh-Hant": {
+     "description": "糠平湖中的舊國鐵士幌線混凝土拱橋，隨水位時隱時現，又稱「夢幻之橋」。"
+    },
+    "zh-Hans": {
+     "description": "糠平湖中的旧国铁士幌线混凝土拱桥，随水位时隐时现，又称「梦幻之桥」。"
+    },
+    "ja": {
+     "description": "糠平湖にある旧国鉄士幌線のコンクリートアーチ橋。水位によって姿を消すため「幻の橋」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-004",
+   "name": "青森ベイブリッジ",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.82999,
+   "lng": 140.73728,
+   "description": "橫跨青森港的斜張橋，全長1219公尺，橋塔與鋼索處處可見代表青森的「A」字。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aomori Bay Bridge",
+     "description": "A 1,219 m cable-stayed bridge over Aomori Port, with the letter A for Aomori worked into its towers and cables."
+    },
+    "zh-Hant": {
+     "description": "橫跨青森港的斜張橋，全長1219公尺，橋塔與鋼索處處可見代表青森的「A」字。"
+    },
+    "zh-Hans": {
+     "description": "横跨青森港的斜张桥，全长1219公尺，桥塔与钢索处处可见代表青森的「A」字。"
+    },
+    "ja": {
+     "description": "青森港に架かる全長1219mの斜張橋。橋脚やケーブルには青森の頭文字「A」の形があしらわれている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-005",
+   "name": "鶴の舞橋",
+   "prefecture": "青森県",
+   "address": "青森県鶴田町",
+   "lat": 40.75206,
+   "lng": 140.37715,
+   "description": "以青森羅漢柏建造的三連太鼓木橋，全長300公尺，背後可望岩木山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E3%81%AE%E8%88%9E%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuru-no-Mai Bridge",
+     "description": "A 300 m wooden bridge of three arches, built of local hiba cypress on a reservoir facing Mount Iwaki."
+    },
+    "zh-Hant": {
+     "description": "以青森羅漢柏建造的三連太鼓木橋，全長300公尺，背後可望岩木山。"
+    },
+    "zh-Hans": {
+     "description": "以青森罗汉柏建造的三连太鼓木桥，全长300公尺，背后可望岩木山。"
+    },
+    "ja": {
+     "description": "青森県産のヒバで造られた全長300mの三連太鼓橋。湖の向こうに岩木山を望む。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-006",
+   "name": "開運橋",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.70261,
+   "lng": 141.1404,
+   "description": "橫跨北上川、連接盛岡車站與市中心的橋梁，初代橋為1890年車站啟用時所建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%8B%E9%81%8B%E6%A9%8B_%28%E7%9B%9B%E5%B2%A1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaiunbashi Bridge",
+     "description": "The bridge over the Kitakami River between Morioka Station and downtown, first built when the station opened in 1890."
+    },
+    "zh-Hant": {
+     "description": "橫跨北上川、連接盛岡車站與市中心的橋梁，初代橋為1890年車站啟用時所建。"
+    },
+    "zh-Hans": {
+     "description": "横跨北上川、连接盛冈车站与市中心的桥梁，初代桥为1890年车站启用时所建。"
+    },
+    "ja": {
+     "description": "北上川に架かり、盛岡駅と市の中心部を結ぶ橋。初代は1890年の駅開業に合わせて架けられた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-007",
+   "name": "めがね橋",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.347257,
+   "lng": 141.349589,
+   "description": "JR釜石線跨越宮守川的拱橋，舊橋曾是宮澤賢治童話的靈感來源，夜間會點燈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%AE%88%E5%B7%9D%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meganebashi (Miyamorigawa Bridge)",
+     "description": "An arched railway bridge on the JR Kamaishi Line, lit at night. Its predecessor inspired a story by Kenji Miyazawa."
+    },
+    "zh-Hant": {
+     "description": "JR釜石線跨越宮守川的拱橋，舊橋曾是宮澤賢治童話的靈感來源，夜間會點燈。"
+    },
+    "zh-Hans": {
+     "description": "JR釜石线跨越宫守川的拱桥，旧桥曾是宫泽贤治童话的灵感来源，夜间会点灯。"
+    },
+    "ja": {
+     "description": "宮守川をまたぐJR釜石線のアーチ橋。旧橋は宮沢賢治の童話のモチーフとなり、夜はライトアップされる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-008",
+   "name": "大深沢橋",
+   "prefecture": "宮城県",
+   "address": "宮城県大崎市",
+   "lat": 38.73012,
+   "lng": 140.68921,
+   "description": "1962年架設的鋼橋，長約100公尺，橫跨斷崖深達80至100公尺的鳴子峽，周邊為紅葉名勝。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ofukazawa Bridge",
+     "description": "A steel bridge of 1962, about 100 m long, over Naruko Canyon, a gorge 80 to 100 m deep famous for its autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "1962年架設的鋼橋，長約100公尺，橫跨斷崖深達80至100公尺的鳴子峽，周邊為紅葉名勝。"
+    },
+    "zh-Hans": {
+     "description": "1962年架设的钢桥，长约100公尺，横跨断崖深达80至100公尺的鸣子峡，周边为红叶名胜。"
+    },
+    "ja": {
+     "description": "深さ80〜100mの断崖が続く鳴子峡に、1962年に架けられた長さ約100mの鋼橋。一帯は紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-009",
+   "name": "比立内川橋梁",
+   "prefecture": "秋田県",
+   "address": "秋田県北秋田市",
+   "lat": 39.90122,
+   "lng": 140.45939,
+   "description": "秋田內陸線跨越比立內川的鐵道橋，位於北秋田市阿仁地區。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hitachinai River Bridge",
+     "description": "A railway bridge that carries the Akita Nairiku Line over the Hitachinai River in Ani, Kitaakita."
+    },
+    "zh-Hant": {
+     "description": "秋田內陸線跨越比立內川的鐵道橋，位於北秋田市阿仁地區。"
+    },
+    "zh-Hans": {
+     "description": "秋田内陆线跨越比立内川的铁道桥，位于北秋田市阿仁地区。"
+    },
+    "ja": {
+     "description": "北秋田市阿仁で、秋田内陸線が比立内川を渡る鉄道橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-010",
+   "name": "臥龍橋",
+   "prefecture": "山形県",
+   "address": "山形県寒河江市",
+   "lat": 38.407417,
+   "lng": 140.239611,
+   "description": "寒河江川上的混凝土拱橋，建於1937年，位於通往出羽三山的舊道上，1827年時曾是聞名的懸臂木橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%87%A5%E9%BE%8D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Garyu Bridge, Sagae",
+     "description": "A 1937 concrete arch over the Sagae River, on the old pilgrim road to Dewa Sanzan, where a famed cantilever bridge stood in 1827."
+    },
+    "zh-Hant": {
+     "description": "寒河江川上的混凝土拱橋，建於1937年，位於通往出羽三山的舊道上，1827年時曾是聞名的懸臂木橋。"
+    },
+    "zh-Hans": {
+     "description": "寒河江川上的混凝土拱桥，建于1937年，位于通往出羽三山的旧道上，1827年时曾是闻名的悬臂木桥。"
+    },
+    "ja": {
+     "description": "寒河江川に架かる1937年のコンクリートアーチ橋。出羽三山へ向かう道にあたり、1827年には刎橋が架けられ名所となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-011",
+   "name": "明鏡橋",
+   "prefecture": "山形県",
+   "address": "山形県朝日町",
+   "lat": 38.33345,
+   "lng": 140.1716,
+   "description": "1875年最上川幹流上首座架設的橋梁，現存舊橋為1936年竣工的混凝土拱橋，與2005年通車的新橋並存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E9%8F%A1%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meikyo Bridge",
+     "description": "The first bridge on the main Mogami River, from 1875. The concrete arch of 1936 is still in use beside a newer bridge."
+    },
+    "zh-Hant": {
+     "description": "1875年最上川幹流上首座架設的橋梁，現存舊橋為1936年竣工的混凝土拱橋，與2005年通車的新橋並存。"
+    },
+    "zh-Hans": {
+     "description": "1875年最上川干流上首座架设的桥梁，现存旧桥为1936年竣工的混凝土拱桥，与2005年通车的新桥并存。"
+    },
+    "ja": {
+     "description": "1875年、最上川の本流に初めて架けられた橋。1936年竣工のコンクリートアーチの旧橋が今も使われ、新橋と並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-012",
+   "name": "最上川橋梁",
+   "prefecture": "山形県",
+   "address": "山形県白鷹町",
+   "lat": 38.1853,
+   "lng": 140.09089,
+   "description": "日本現役最古老的鐵道橋之一，1887年起用於東海道本線木曾川，大正時期移設至此。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E4%B8%8A%E5%B7%9D%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mogami River Railway Bridge, Arato",
+     "description": "One of Japan's oldest railway bridges in use, built for the Kiso River in 1887 and moved here in the 1920s."
+    },
+    "zh-Hant": {
+     "description": "日本現役最古老的鐵道橋之一，1887年起用於東海道本線木曾川，大正時期移設至此。"
+    },
+    "zh-Hans": {
+     "description": "日本现役最古老的铁道桥之一，1887年起用于东海道本线木曾川，大正时期移设至此。"
+    },
+    "ja": {
+     "description": "国内最古の現役鉄道橋とされる一つ。1887年から東海道本線の木曽川で使われ、大正時代に移設された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-013",
+   "name": "一ノ戸川橋梁",
+   "prefecture": "福島県",
+   "address": "福島県喜多方市",
+   "lat": 37.64084,
+   "lng": 139.77777,
+   "description": "1910年通車的磐越西線鐵橋，長445公尺、高24公尺，中央為現存稀少的巴爾的摩桁架。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E3%83%8E%E6%88%B8%E5%B7%9D%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinotogawa Bridge",
+     "description": "A 445 m railway bridge of the Ban'etsu West Line, 24 m high and in use since 1910, with a rare Baltimore truss in the middle."
+    },
+    "zh-Hant": {
+     "description": "1910年通車的磐越西線鐵橋，長445公尺、高24公尺，中央為現存稀少的巴爾的摩桁架。"
+    },
+    "zh-Hans": {
+     "description": "1910年通车的磐越西线铁桥，长445公尺、高24公尺，中央为现存稀少的巴尔的摩桁架。"
+    },
+    "ja": {
+     "description": "1910年に開通した磐越西線の鉄橋。長さ445m、高さ24mで、中央に現存例の少ないボルチモアトラスを使う。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-014",
+   "name": "只見川第一橋梁",
+   "prefecture": "福島県",
+   "address": "福島県三島町",
+   "lat": 37.48457,
+   "lng": 139.67121,
+   "description": "只見線橫跨只見川的拱形鐵道橋，漆成桐花般的淡紫色，附近設有拍攝用的觀景步道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E5%8F%AA%E8%A6%8B%E5%B7%9D%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "No. 1 Tadami River Bridge",
+     "description": "A pale purple arch carrying the Tadami Line over the Tadami River, with a well-known viewpoint trail for photographers."
+    },
+    "zh-Hant": {
+     "description": "只見線橫跨只見川的拱形鐵道橋，漆成桐花般的淡紫色，附近設有拍攝用的觀景步道。"
+    },
+    "zh-Hans": {
+     "description": "只见线横跨只见川的拱形铁道桥，漆成桐花般的淡紫色，附近设有拍摄用的观景步道。"
+    },
+    "ja": {
+     "description": "只見線が只見川を渡るアーチ橋。桐の花と同じ薄紫色に塗られ、近くに撮影の名所の遊歩道がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-015",
+   "name": "竜神大吊橋",
+   "prefecture": "茨城県",
+   "address": "茨城県常陸太田市",
+   "lat": 36.68243,
+   "lng": 140.46673,
+   "description": "橫跨龍神水壩湖上的行人專用吊橋，全長375公尺，距湖面約100公尺，秋季可賞紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E7%A5%9E%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryujin Suspension Bridge",
+     "description": "A 375 m pedestrian suspension bridge about 100 m above a dam lake, popular for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "橫跨龍神水壩湖上的行人專用吊橋，全長375公尺，距湖面約100公尺，秋季可賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "横跨龙神水坝湖上的行人专用吊桥，全长375公尺，距湖面约100公尺，秋季可赏红叶。"
+    },
+    "ja": {
+     "description": "竜神ダムの湖の上にかかる長さ375mの歩行者専用吊橋。湖面からの高さは約100mで、紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-016",
+   "name": "花貫川第一発電所第三号水路橋(めがね橋)",
+   "prefecture": "茨城県",
+   "address": "茨城県高萩市",
+   "lat": 36.72792,
+   "lng": 140.64302,
+   "description": "大正時代所建、為花貫川水力發電所輸水的水路橋，俗稱「眼鏡橋」，為登錄有形文化財。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hananuki River No. 1 Power Station Aqueduct No. 3",
+     "description": "A Taisho-era aqueduct serving a hydroelectric plant on the Hananuki River, known as Megane Bridge and registered as a cultural property."
+    },
+    "zh-Hant": {
+     "description": "大正時代所建、為花貫川水力發電所輸水的水路橋，俗稱「眼鏡橋」，為登錄有形文化財。"
+    },
+    "zh-Hans": {
+     "description": "大正时代所建、为花贯川水力发电所输水的水路桥，俗称「眼镜桥」，为登录有形文化财。"
+    },
+    "ja": {
+     "description": "花貫川の水力発電所へ水を送る大正時代の水路橋。「めがね橋」の名で親しまれ、国の登録有形文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-017",
+   "name": "銚子大橋",
+   "prefecture": "千葉県・茨城県",
+   "address": "千葉県銚子市、茨城県神栖市",
+   "lat": 35.73953,
+   "lng": 140.82402,
+   "description": "跨越利根川河口、連結千葉與茨城的橋，是利根川最下游的橋，現為第二代斜張橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Choshi Bridge",
+     "description": "The last bridge on the Tone River before the sea, linking Chiba and Ibaraki. The present one is a cable-stayed successor."
+    },
+    "zh-Hant": {
+     "description": "跨越利根川河口、連結千葉與茨城的橋，是利根川最下游的橋，現為第二代斜張橋。"
+    },
+    "zh-Hans": {
+     "description": "跨越利根川河口、连结千叶与茨城的桥，是利根川最下游的桥，现为第二代斜张桥。"
+    },
+    "ja": {
+     "description": "利根川の河口近くで千葉と茨城を結ぶ、同川で最も下流の橋。現在は2代目の斜張橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-018",
+   "name": "東京湾アクアブリッジ(東京湾アクアライン)",
+   "prefecture": "千葉県",
+   "address": "千葉県木更津市",
+   "lat": 35.44891,
+   "lng": 139.89709,
+   "description": "東京灣跨海公路木更津側的橋梁段，為日本最長的橋，通往人工島「海螢」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B9%BE%E3%82%A2%E3%82%AF%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Bay Aqua-Bridge",
+     "description": "Japan's longest bridge, carrying the Tokyo Bay Aqua-Line from Kisarazu to the man-made island of Umihotaru."
+    },
+    "zh-Hant": {
+     "description": "東京灣跨海公路木更津側的橋梁段，為日本最長的橋，通往人工島「海螢」。"
+    },
+    "zh-Hans": {
+     "description": "东京湾跨海公路木更津侧的桥梁段，为日本最长的桥，通往人工岛「海萤」。"
+    },
+    "ja": {
+     "description": "東京湾アクアラインの木更津側にあたる日本一長い橋。人工島の海ほたるへ続く。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-019",
+   "name": "中の島大橋",
+   "prefecture": "千葉県",
+   "address": "千葉県木更津市",
+   "lat": 35.384637,
+   "lng": 139.912028,
+   "description": "通往木更津港中之島的人行橋，高27公尺，為日劇《木更津貓眼》的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E3%81%AE%E5%B3%B6_%28%E5%8D%83%E8%91%89%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakanoshima Ohashi Bridge",
+     "description": "A 27 m high footbridge to an islet in Kisarazu Port, made famous by the TV drama Kisarazu Cat's Eye."
+    },
+    "zh-Hant": {
+     "description": "通往木更津港中之島的人行橋，高27公尺，為日劇《木更津貓眼》的舞台。"
+    },
+    "zh-Hans": {
+     "description": "通往木更津港中之岛的人行桥，高27公尺，为日剧《木更津猫眼》的舞台。"
+    },
+    "ja": {
+     "description": "木更津港の中の島に渡る高さ27mの歩道橋。ドラマ『木更津キャッツアイ』の舞台として知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-020",
+   "name": "渡良瀬橋",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.333507,
+   "lng": 139.444128,
+   "description": "1934年完工的六連桁架橋，因歌手森高千里的同名歌曲聞名全國，可眺望美麗夕陽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%89%AF%E7%80%AC%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Watarase Bridge",
+     "description": "A six-span truss bridge of 1934, made famous by Chisato Moritaka's song of the same name and loved for its sunsets."
+    },
+    "zh-Hant": {
+     "description": "1934年完工的六連桁架橋，因歌手森高千里的同名歌曲聞名全國，可眺望美麗夕陽。"
+    },
+    "zh-Hans": {
+     "description": "1934年完工的六连桁架桥，因歌手森高千里的同名歌曲闻名全国，可眺望美丽夕阳。"
+    },
+    "ja": {
+     "description": "1934年竣工の6連トラス橋。森高千里の同名の曲で全国に知られ、橋から見る夕日が美しい。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-021",
+   "name": "日光二荒山神社・神橋",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.75336,
+   "lng": 139.604,
+   "description": "架於大谷川上的朱紅色橋梁，為日光神社與寺院的入口，1902年遭洪水沖毀，1904年重建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinkyo Bridge",
+     "description": "The vermilion bridge over the Daiya River at the gateway to Nikko's shrines, rebuilt in 1904 after a flood."
+    },
+    "zh-Hant": {
+     "description": "架於大谷川上的朱紅色橋梁，為日光神社與寺院的入口，1902年遭洪水沖毀，1904年重建。"
+    },
+    "zh-Hans": {
+     "description": "架于大谷川上的朱红色桥梁，为日光神社与寺院的入口，1902年遭洪水冲毁，1904年重建。"
+    },
+    "ja": {
+     "description": "大谷川にかかる朱塗りの橋で、日光の社寺の入口にある。1902年の洪水で流され、1904年に架け替えられた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-022",
+   "name": "晩翠橋",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市、栃木県那須町",
+   "lat": 36.97726,
+   "lng": 140.06068,
+   "description": "1932年架於那珂川上的鋼拱橋，長約128公尺，為第五代的晚翠橋，列入土木學會選獎土木遺產。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bansui Bridge",
+     "description": "A steel arch bridge of 1932 over the Naka River, about 128 m long, the fifth on the site and a civil engineering heritage structure."
+    },
+    "zh-Hant": {
+     "description": "1932年架於那珂川上的鋼拱橋，長約128公尺，為第五代的晚翠橋，列入土木學會選獎土木遺產。"
+    },
+    "zh-Hans": {
+     "description": "1932年架于那珂川上的钢拱桥，长约128公尺，为第五代的晚翠桥，列入土木学会选奖土木遗产。"
+    },
+    "ja": {
+     "description": "1932年に那珂川に架けられた長さ約128mの鋼アーチ橋。5代目の晩翠橋で、土木学会の選奨土木遺産。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-023",
+   "name": "もみじ谷大吊橋",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.95364,
+   "lng": 139.88074,
+   "description": "1999年完工、橫跨鹽原水壩湖的行人專用吊橋，全長320公尺，春季新綠與秋季紅葉映照湖面。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%8E%9F%E3%83%80%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momijidani Suspension Bridge",
+     "description": "A 320 m pedestrian suspension bridge of 1999 over the Shiobara Dam lake, with fresh green in spring and red leaves in autumn."
+    },
+    "zh-Hant": {
+     "description": "1999年完工、橫跨鹽原水壩湖的行人專用吊橋，全長320公尺，春季新綠與秋季紅葉映照湖面。"
+    },
+    "zh-Hans": {
+     "description": "1999年完工、横跨盐原水坝湖的行人专用吊桥，全长320公尺，春季新绿与秋季红叶映照湖面。"
+    },
+    "ja": {
+     "description": "1999年に完成した長さ320mの歩行者専用吊橋。塩原ダムの湖をまたぎ、新緑や紅葉が湖面に映る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-024",
+   "name": "碓氷第三橋梁",
+   "prefecture": "群馬県",
+   "address": "群馬県安中市",
+   "lat": 36.358056,
+   "lng": 138.698333,
+   "description": "俗稱「眼鏡橋」，日本現存最大的紅磚拱橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A2%93%E6%B0%B7%E7%AC%AC%E4%B8%89%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usui Bridge No. 3",
+     "description": "Japan's largest surviving brick bridge, an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "俗稱「眼鏡橋」，日本現存最大的紅磚拱橋。"
+    },
+    "zh-Hans": {
+     "description": "俗称「眼镜桥」，日本现存最大的红砖拱桥。"
+    },
+    "ja": {
+     "description": "現存する国内最大規模のれんが造りの橋。重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-025",
+   "name": "けさかけ橋",
+   "prefecture": "群馬県",
+   "address": "群馬県みどり市",
+   "lat": 36.58632,
+   "lng": 139.32543,
+   "description": "可眺望小中大瀑布的行人吊橋，長51公尺，橋面呈階梯狀，最大傾斜44度，以陡峭聞名。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kesakake Bridge",
+     "description": "A 51 m pedestrian suspension bridge with a stepped deck sloping up to 44 degrees, built for viewing Konaka Otaki Falls."
+    },
+    "zh-Hant": {
+     "description": "可眺望小中大瀑布的行人吊橋，長51公尺，橋面呈階梯狀，最大傾斜44度，以陡峭聞名。"
+    },
+    "zh-Hans": {
+     "description": "可眺望小中大瀑布的行人吊桥，长51公尺，桥面呈阶梯状，最大倾斜44度，以陡峭闻名。"
+    },
+    "ja": {
+     "description": "小中大滝を望む歩行者用の吊橋。長さ51m、階段状の橋で、最大傾斜は44度に達する。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-026",
+   "name": "上野スカイブリッジ(天空回廊)",
+   "prefecture": "群馬県",
+   "address": "群馬県上野村",
+   "lat": 36.071904,
+   "lng": 138.778525,
+   "description": "跨越深山溪谷的行人專用吊橋，長225公尺，最高處離地90公尺，連結不二洞一帶與「Mahoba之森」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueno Skybridge",
+     "description": "A 225 m pedestrian suspension bridge up to 90 m above a mountain valley, linking the Fujido Cave park with Mahoba no Mori."
+    },
+    "zh-Hant": {
+     "description": "跨越深山溪谷的行人專用吊橋，長225公尺，最高處離地90公尺，連結不二洞一帶與「Mahoba之森」。"
+    },
+    "zh-Hans": {
+     "description": "跨越深山溪谷的行人专用吊桥，长225公尺，最高处离地90公尺，连结不二洞一带与「Mahoba之森」。"
+    },
+    "ja": {
+     "description": "深い山あいをまたぐ長さ225m、最大地上高90mの歩行者専用吊橋。不二洞のある公園とまほーばの森を結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-027",
+   "name": "秩父公園橋",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市",
+   "lat": 36.00281,
+   "lng": 139.07189,
+   "description": "橫跨荒川的斜張橋，斜拉索採半扇形配置，也顧及景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%A9%E7%88%B6%E5%85%AC%E5%9C%92%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chichibu Park Bridge",
+     "description": "A cable-stayed bridge over the Arakawa River in Chichibu, its cables set in a semi-fan pattern with the view in mind."
+    },
+    "zh-Hant": {
+     "description": "橫跨荒川的斜張橋，斜拉索採半扇形配置，也顧及景觀。"
+    },
+    "zh-Hans": {
+     "description": "横跨荒川的斜张桥，斜拉索采半扇形配置，也顾及景观。"
+    },
+    "ja": {
+     "description": "荒川に架かる斜張橋。ケーブルの配置は景観にも配慮したセミファン型。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-028",
+   "name": "豆焼橋",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市",
+   "lat": 35.91118,
+   "lng": 138.82146,
+   "description": "國道140號跨越豆燒川的鋼拱橋，全長220公尺，四周是奧秩父的賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%86%E7%84%BC%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mameyaki Bridge",
+     "description": "A 220 m steel arch carrying National Route 140 over the Mameyaki River, amid Okuchichibu's autumn colours."
+    },
+    "zh-Hant": {
+     "description": "國道140號跨越豆燒川的鋼拱橋，全長220公尺，四周是奧秩父的賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "国道140号跨越豆烧川的钢拱桥，全长220公尺，四周是奥秩父的赏枫名所。"
+    },
+    "ja": {
+     "description": "国道140号が豆焼川を渡る長さ220mの鋼アーチ橋。周辺は奥秩父の紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-029",
+   "name": "二重橋",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.68,
+   "lng": 139.7533,
+   "description": "皇居正門與宮殿之間的橋，正式名稱為正門鐵橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%87%8D%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijubashi",
+     "description": "The famous bridge of the Imperial Palace, officially the Main Gate Iron Bridge."
+    },
+    "zh-Hant": {
+     "description": "皇居正門與宮殿之間的橋，正式名稱為正門鐵橋。"
+    },
+    "zh-Hans": {
+     "description": "皇居正门与宫殿之间的桥，正式名称为正门铁桥。"
+    },
+    "ja": {
+     "description": "皇居正門と宮殿を結ぶ橋の通称。正式には正門鉄橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-030",
+   "name": "永代橋",
+   "prefecture": "東京都",
+   "address": "東京都中央区、東京都江東区",
+   "lat": 35.676389,
+   "lng": 139.7875,
+   "description": "曾為日本首座公路鐵橋所在，今橋為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BB%A3%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eitai Bridge",
+     "description": "A blue Sumida River arch, successor to Japan's first iron road bridge."
+    },
+    "zh-Hant": {
+     "description": "曾為日本首座公路鐵橋所在，今橋為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "曾为日本首座公路铁桥所在，今桥为重要文化财。"
+    },
+    "ja": {
+     "description": "日本初の道路用の鉄橋が架けられた隅田川の橋。重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-031",
+   "name": "レインボーブリッジ",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.635344,
+   "lng": 139.767198,
+   "description": "1993年通車、連結芝浦與台場的吊橋，主橋長798公尺，橋面高約52公尺供大型客輪通過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rainbow Bridge",
+     "description": "A 798 m suspension bridge between Shibaura and Odaiba, opened in 1993 with 52 m of clearance for ocean liners."
+    },
+    "zh-Hant": {
+     "description": "1993年通車、連結芝浦與台場的吊橋，主橋長798公尺，橋面高約52公尺供大型客輪通過。"
+    },
+    "zh-Hans": {
+     "description": "1993年通车、连结芝浦与台场的吊桥，主桥长798公尺，桥面高约52公尺供大型客轮通过。"
+    },
+    "ja": {
+     "description": "1993年に開通した芝浦と台場を結ぶ吊橋。長さ798m、大型客船が通れるよう桁の高さは52mある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-032",
+   "name": "東京ゲートブリッジ",
+   "prefecture": "東京都",
+   "address": "東京都江東区",
+   "lat": 35.611652,
+   "lng": 139.828236,
+   "description": "2012年通車、全長2618公尺的桁架橋，因外形如兩隻恐龍相對而有「恐龍橋」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B2%E3%83%BC%E3%83%88%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Gate Bridge",
+     "description": "A 2,618 m truss bridge opened in 2012, nicknamed Dinosaur Bridge because it looks like two dinosaurs face to face."
+    },
+    "zh-Hant": {
+     "description": "2012年通車、全長2618公尺的桁架橋，因外形如兩隻恐龍相對而有「恐龍橋」之稱。"
+    },
+    "zh-Hans": {
+     "description": "2012年通车、全长2618公尺的桁架桥，因外形如两只恐龙相对而有「恐龙桥」之称。"
+    },
+    "ja": {
+     "description": "2012年に開通した全長2618mのトラス橋。向かい合う恐竜のような姿から「恐竜橋」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-033",
+   "name": "横浜ベイブリッジ",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市鶴見区、神奈川県横浜市中区",
+   "lat": 35.454378,
+   "lng": 139.673907,
+   "description": "1989年開通、橫濱港的雪白斜張橋，全長860公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Bay Bridge",
+     "description": "An 860 m cable-stayed bridge over Yokohama Port, opened in 1989."
+    },
+    "zh-Hant": {
+     "description": "1989年開通、橫濱港的雪白斜張橋，全長860公尺。"
+    },
+    "zh-Hans": {
+     "description": "1989年开通、横滨港的雪白斜张桥，全长860公尺。"
+    },
+    "ja": {
+     "description": "1989年に開通した、横浜港の長さ860mの斜張橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-034",
+   "name": "称名寺太鼓橋",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市金沢区",
+   "lat": 35.34366,
+   "lng": 139.6301,
+   "description": "架在稱名寺阿字池上的紅色拱橋，1986年度復原，與平橋相連通往金堂。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shomyoji Arched Bridge",
+     "description": "A red arched bridge over the pond of Shomyoji Temple, restored in the 1980s and leading toward the main hall."
+    },
+    "zh-Hant": {
+     "description": "架在稱名寺阿字池上的紅色拱橋，1986年度復原，與平橋相連通往金堂。"
+    },
+    "zh-Hans": {
+     "description": "架在称名寺阿字池上的红色拱桥，1986年度复原，与平桥相连通往金堂。"
+    },
+    "ja": {
+     "description": "称名寺の阿字ヶ池に架かる朱塗りの反橋。1986年度に復元され、平橋とともに金堂へと続く。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-035",
+   "name": "萬代橋",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市中央区",
+   "lat": 37.919444,
+   "lng": 139.053056,
+   "description": "信濃川上的六連混凝土拱橋，國家重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%AC%E4%BB%A3%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bandai Bridge",
+     "description": "Niigata's graceful row of early concrete arches, an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "信濃川上的六連混凝土拱橋，國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "信浓川上的六连混凝土拱桥，国家重要文化财。"
+    },
+    "ja": {
+     "description": "信濃川に架かる、昭和初期のコンクリートアーチ橋。重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-036",
+   "name": "長生橋",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.44445,
+   "lng": 138.83324,
+   "description": "1937年竣工、橫跨信濃川的桁架橋，全長約850公尺，也是長岡煙火的背景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%94%9F%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chosei Bridge",
+     "description": "An 850 m truss bridge over the Shinano River, completed in 1937 and a backdrop to Nagaoka's fireworks."
+    },
+    "zh-Hant": {
+     "description": "1937年竣工、橫跨信濃川的桁架橋，全長約850公尺，也是長岡煙火的背景。"
+    },
+    "zh-Hans": {
+     "description": "1937年竣工、横跨信浓川的桁架桥，全长约850公尺，也是长冈烟火的背景。"
+    },
+    "ja": {
+     "description": "1937年に完成した、信濃川を渡る全長約850mのトラス橋。長岡の花火の舞台としても親しまれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-037",
+   "name": "毛渡沢橋梁",
+   "prefecture": "新潟県",
+   "address": "新潟県湯沢町",
+   "lat": 36.8781,
+   "lng": 138.8546,
+   "description": "1931年隨上越線延伸而架設的鐵路橋，在土樽車站附近跨越毛渡澤溪谷，為土木遺產。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kedosawa Railway Bridge",
+     "description": "A railway bridge over the Kedosawa stream near Tsuchitaru, built for the Joetsu Line in 1931 and listed as civil engineering heritage."
+    },
+    "zh-Hant": {
+     "description": "1931年隨上越線延伸而架設的鐵路橋，在土樽車站附近跨越毛渡澤溪谷，為土木遺產。"
+    },
+    "zh-Hans": {
+     "description": "1931年随上越线延伸而架设的铁路桥，在土樽车站附近跨越毛渡泽溪谷，为土木遗产。"
+    },
+    "ja": {
+     "description": "1931年の上越線延伸に伴って架けられた鉄道橋。土樽駅の近くで毛渡沢を渡り、土木遺産に認定されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-038",
+   "name": "甲斐の猿橋",
+   "prefecture": "山梨県",
+   "address": "山梨県大月市",
+   "lat": 35.615722,
+   "lng": 138.980222,
+   "description": "日本三奇橋之一，無橋墩的刎橋，國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saruhashi Bridge",
+     "description": "One of Japan's three strangest bridges, held up without any piers."
+    },
+    "zh-Hant": {
+     "description": "日本三奇橋之一，無橋墩的刎橋，國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "日本三奇桥之一，无桥墩的刎桥，国家名胜。"
+    },
+    "ja": {
+     "description": "日本三奇橋の一つ。橋脚のない刎橋で、国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-039",
+   "name": "東沢大橋",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.93108,
+   "lng": 138.41386,
+   "description": "位於清里、跨越川俣川溪谷的橋，連結大泉町與高根町，秋季可賞紅葉。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Higashizawa Bridge (Kiyosato)",
+     "description": "A bridge at the Kawamata River gorge in Kiyosato, between Oizumi and Takane, also known for autumn colours."
+    },
+    "zh-Hant": {
+     "description": "位於清里、跨越川俣川溪谷的橋，連結大泉町與高根町，秋季可賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "位于清里、跨越川俣川溪谷的桥，连结大泉町与高根町，秋季可赏红叶。"
+    },
+    "ja": {
+     "description": "清里の川俣川渓谷に架かる橋。大泉町と高根町の境にあり、紅葉の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-040",
+   "name": "河童橋",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.248843,
+   "lng": 137.637838,
+   "description": "橫跨上高地梓川的木造吊橋，長約37公尺，可眺望穗高岳與燒岳，為上高地的象徵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E7%AB%A5%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kappa Bridge",
+     "description": "A wooden suspension bridge about 37 m long over the Azusa River, the symbol of Kamikochi, with views of the Hotaka peaks."
+    },
+    "zh-Hant": {
+     "description": "橫跨上高地梓川的木造吊橋，長約37公尺，可眺望穗高岳與燒岳，為上高地的象徵。"
+    },
+    "zh-Hans": {
+     "description": "横跨上高地梓川的木造吊桥，长约37公尺，可眺望穗高岳与烧岳，为上高地的象征。"
+    },
+    "ja": {
+     "description": "上高地の梓川に架かる長さ約37mの木の吊橋。穂高岳や焼岳を望む、上高地の象徴。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-041",
+   "name": "上田ローマン橋",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.40847,
+   "lng": 138.3062,
+   "description": "上信越自動車道的連續拱橋，全長714.5公尺，因形似古羅馬水道橋而得名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E3%83%AD%E3%83%BC%E3%83%9E%E3%83%B3%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueda Roman Bridge",
+     "description": "A 714.5 m expressway viaduct of 20 arches, named for its likeness to a Roman aqueduct."
+    },
+    "zh-Hant": {
+     "description": "上信越自動車道的連續拱橋，全長714.5公尺，因形似古羅馬水道橋而得名。"
+    },
+    "zh-Hans": {
+     "description": "上信越自动车道的连续拱桥，全长714.5公尺，因形似古罗马水道桥而得名。"
+    },
+    "ja": {
+     "description": "上信越自動車道の全長714.5mの連続アーチ橋。古代ローマの水道橋を思わせる姿から名付けられた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-042",
+   "name": "桃介橋(桃の橋)",
+   "prefecture": "長野県",
+   "address": "長野県南木曽町",
+   "lat": 35.600833,
+   "lng": 137.606944,
+   "description": "1922年由福澤桃介建造的木構吊橋，全長約248公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BB%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momosuke Bridge",
+     "description": "A 248 m wood-stiffened suspension bridge over the Kiso River."
+    },
+    "zh-Hant": {
+     "description": "1922年由福澤桃介建造的木構吊橋，全長約248公尺。"
+    },
+    "zh-Hans": {
+     "description": "1922年由福泽桃介建造的木构吊桥，全长约248公尺。"
+    },
+    "ja": {
+     "description": "福沢桃介が発電所工事のために架けた、約248mの木の吊橋。重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-043",
+   "name": "新山彦橋",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.81428,
+   "lng": 137.58908,
+   "description": "1986年完工的紅色鐵道拱橋，黑部峽谷小火車自宇奈月車站出發後即在此渡過黑部川。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A6%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shin-Yamabiko Bridge",
+     "description": "A red arch bridge of 1986 that carries the Kurobe Gorge trolley train over the river just after Unazuki."
+    },
+    "zh-Hant": {
+     "description": "1986年完工的紅色鐵道拱橋，黑部峽谷小火車自宇奈月車站出發後即在此渡過黑部川。"
+    },
+    "zh-Hans": {
+     "description": "1986年完工的红色铁道拱桥，黑部峡谷小火车自宇奈月车站出发后即在此渡过黑部川。"
+    },
+    "ja": {
+     "description": "1986年に完成した赤いアーチの鉄道橋。宇奈月駅を出たトロッコ電車が、まもなく黒部川を渡る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-044",
+   "name": "東橋",
+   "prefecture": "富山県",
+   "address": "富山県射水市",
+   "lat": 36.77957,
+   "lng": 137.09081,
+   "description": "架設在新湊運河「內川」上的橋，沿岸漁船成排停泊。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Azuma Bridge",
+     "description": "A bridge over the Uchikawa, a waterway lined with moored fishing boats in the old port town of Shinminato."
+    },
+    "zh-Hant": {
+     "description": "架設在新湊運河「內川」上的橋，沿岸漁船成排停泊。"
+    },
+    "zh-Hans": {
+     "description": "架设在新凑运河「内川」上的桥，沿岸渔船成排停泊。"
+    },
+    "ja": {
+     "description": "新湊の町を流れる内川に架かる橋。漁船が並ぶ水辺の風景の中にある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-045",
+   "name": "浅野川大橋",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.5721,
+   "lng": 136.66448,
+   "description": "1922年完工、橫跨淺野川的三孔混凝土拱橋，鄰近東茶屋街與主計町茶屋街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E5%B7%9D%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asanogawa Ohashi Bridge",
+     "description": "A concrete arch bridge of 1922 over the Asano River, close to the Higashi and Kazuemachi teahouse districts."
+    },
+    "zh-Hant": {
+     "description": "1922年完工、橫跨淺野川的三孔混凝土拱橋，鄰近東茶屋街與主計町茶屋街。"
+    },
+    "zh-Hans": {
+     "description": "1922年完工、横跨浅野川的三孔混凝土拱桥，邻近东茶屋街与主计町茶屋街。"
+    },
+    "ja": {
+     "description": "1922年に完成した、浅野川に架かるコンクリートのアーチ橋。ひがし茶屋街や主計町茶屋街に近い。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-046",
+   "name": "こおろぎ橋",
+   "prefecture": "石川県",
+   "address": "石川県加賀市",
+   "lat": 36.24133,
+   "lng": 136.37183,
+   "description": "架設在大聖寺川上的木橋，為山中溫泉的象徵，下游連接景勝地鶴仙溪。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Korogi Bridge",
+     "description": "A wooden bridge over the Daishoji River, the symbol of Yamanaka Onsen and the start of the Kakusenkei gorge."
+    },
+    "zh-Hant": {
+     "description": "架設在大聖寺川上的木橋，為山中溫泉的象徵，下游連接景勝地鶴仙溪。"
+    },
+    "zh-Hans": {
+     "description": "架设在大圣寺川上的木桥，为山中温泉的象征，下游连接景胜地鹤仙溪。"
+    },
+    "ja": {
+     "description": "大聖寺川に架かる木の橋で、山中温泉のシンボル。ここから下流に景勝地の鶴仙渓が続く。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-047",
+   "name": "第一九頭竜川橋梁",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 35.97244,
+   "lng": 136.57014,
+   "description": "JR越美北線跨越九頭龍川的鐵路橋，位於柿島站附近。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "First Kuzuryu River Railway Bridge",
+     "description": "A railway bridge carrying the JR Etsumi-Hoku Line over the Kuzuryu River near Kakigashima Station."
+    },
+    "zh-Hant": {
+     "description": "JR越美北線跨越九頭龍川的鐵路橋，位於柿島站附近。"
+    },
+    "zh-Hans": {
+     "description": "JR越美北线跨越九头龙川的铁路桥，位于柿岛站附近。"
+    },
+    "ja": {
+     "description": "JR越美北線が九頭竜川を渡る鉄道橋。柿ケ島駅のすぐ近くにある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-048",
+   "name": "かずら橋",
+   "prefecture": "福井県",
+   "address": "福井県池田町",
+   "lat": 35.86088,
+   "lng": 136.36577,
+   "description": "架於足羽川溪谷的藤蔓吊橋，長44公尺，踏板間隙寬，可直視腳下溪流。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kazurabashi Vine Bridge (Ikeda)",
+     "description": "A 44 m vine suspension bridge over the Asuwa River gorge, with gaps between the planks that show the water below."
+    },
+    "zh-Hant": {
+     "description": "架於足羽川溪谷的藤蔓吊橋，長44公尺，踏板間隙寬，可直視腳下溪流。"
+    },
+    "zh-Hans": {
+     "description": "架于足羽川溪谷的藤蔓吊桥，长44公尺，踏板间隙宽，可直视脚下溪流。"
+    },
+    "ja": {
+     "description": "足羽川の渓谷に架かる長さ44mのかずらの吊橋。踏み板のすき間から川の流れが見える。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-049",
+   "name": "旧揖斐川橋梁",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市、岐阜県安八町",
+   "lat": 35.37867,
+   "lng": 136.65558,
+   "description": "橫跨揖斐川的東海道本線第一代鐵橋，後來轉為道路橋保存至今，為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%8F%96%E6%96%90%E5%B7%9D%E6%A9%8B%E6%A2%81_%28%E6%9D%B1%E6%B5%B7%E9%81%93%E6%9C%AC%E7%B7%9A%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Old Ibi River Railway Bridge",
+     "description": "The first Tokaido Line railway bridge over the Ibi River, later turned into a road bridge and now an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "橫跨揖斐川的東海道本線第一代鐵橋，後來轉為道路橋保存至今，為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "横跨揖斐川的东海道本线第一代铁桥，后来转为道路桥保存至今，为重要文化财。"
+    },
+    "ja": {
+     "description": "揖斐川に架かる東海道本線の初代の鉄橋。道路橋に転用されて今も残り、重要文化財に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-050",
+   "name": "中橋",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.14,
+   "lng": 137.259222,
+   "description": "高山祭屋台通過的朱紅欄杆橋，為高山象徵。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%A9%8B_%28%E5%AE%AE%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakabashi Bridge",
+     "description": "The red bridge of Takayama, crossed during the spring festival."
+    },
+    "zh-Hant": {
+     "description": "高山祭屋台通過的朱紅欄杆橋，為高山象徵。"
+    },
+    "zh-Hans": {
+     "description": "高山祭屋台通过的朱红栏杆桥，为高山象征。"
+    },
+    "ja": {
+     "description": "春の高山祭の舞台となる、宮川の赤い橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-051",
+   "name": "永保寺 無際橋",
+   "prefecture": "岐阜県",
+   "address": "岐阜県多治見市",
+   "lat": 35.346769,
+   "lng": 137.130239,
+   "description": "禪寺永保寺臥龍池上的拱形廊橋。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Musai Bridge, Eihoji Temple",
+     "description": "An arched bridge over the pond of a Zen temple."
+    },
+    "zh-Hant": {
+     "description": "禪寺永保寺臥龍池上的拱形廊橋。"
+    },
+    "zh-Hans": {
+     "description": "禅寺永保寺卧龙池上的拱形廊桥。"
+    },
+    "ja": {
+     "description": "禅寺・永保寺の池に架かる反り橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-052",
+   "name": "美濃橋",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃市",
+   "lat": 35.54911,
+   "lng": 136.91349,
+   "description": "1916年完工的長良川吊橋，為日本現存最古老的近代吊橋，指定為重要文化財，僅供行人與自行車通行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%BF%83%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mino Bridge",
+     "description": "A 1916 suspension bridge over the Nagara River, Japan's oldest surviving modern one, open to walkers and cyclists only."
+    },
+    "zh-Hant": {
+     "description": "1916年完工的長良川吊橋，為日本現存最古老的近代吊橋，指定為重要文化財，僅供行人與自行車通行。"
+    },
+    "zh-Hans": {
+     "description": "1916年完工的长良川吊桥，为日本现存最古老的近代吊桥，指定为重要文化财，仅供行人与自行车通行。"
+    },
+    "ja": {
+     "description": "1916年に完成した長良川の吊橋。現存する最古の近代吊橋で重要文化財。歩行者と自転車専用。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-053",
+   "name": "門脇吊橋",
+   "prefecture": "静岡県",
+   "address": "静岡県伊東市",
+   "lat": 34.89057,
+   "lng": 139.13878,
+   "description": "架於城崎海岸熔岩海灣上的吊橋，長48公尺、高23公尺，為海岸步道的焦點。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kadowaki Suspension Bridge",
+     "description": "A 48 m suspension bridge hanging 23 m above a lava-rock inlet, the highlight of the Jogasaki Coast walking trail."
+    },
+    "zh-Hant": {
+     "description": "架於城崎海岸熔岩海灣上的吊橋，長48公尺、高23公尺，為海岸步道的焦點。"
+    },
+    "zh-Hans": {
+     "description": "架于城崎海岸熔岩海湾上的吊桥，长48公尺、高23公尺，为海岸步道的焦点。"
+    },
+    "ja": {
+     "description": "城ヶ崎海岸の溶岩の入り江に架かる、長さ48m、高さ23mの吊橋。海岸のハイキングコースの見どころ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-054",
+   "name": "蓬莱橋",
+   "prefecture": "静岡県",
+   "address": "静岡県島田市",
+   "lat": 34.825426,
+   "lng": 138.18451,
+   "description": "1879年架設於大井川的木造人行橋，全長約897公尺，1997年獲金氏世界紀錄認定為世界最長木造步行橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%93%AC%E8%90%8A%E6%A9%8B_%28%E5%A4%A7%E4%BA%95%E5%B7%9D%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Horai Bridge",
+     "description": "A wooden footbridge first built over the Oi River in 1879, about 897 m long and recognized by Guinness as the world's longest."
+    },
+    "zh-Hant": {
+     "description": "1879年架設於大井川的木造人行橋，全長約897公尺，1997年獲金氏世界紀錄認定為世界最長木造步行橋。"
+    },
+    "zh-Hans": {
+     "description": "1879年架设于大井川的木造人行桥，全长约897公尺，1997年获金氏世界纪录认定为世界最长木造步行桥。"
+    },
+    "ja": {
+     "description": "1879年に大井川に架けられた木の歩道橋。長さ約897mで、1997年に世界一長い木造歩道橋としてギネス認定された。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-055",
+   "name": "奥大井レインボーブリッジ",
+   "prefecture": "静岡県",
+   "address": "静岡県川根本町",
+   "lat": 35.16784,
+   "lng": 138.18073,
+   "description": "大井川鐵道井川線跨越接岨湖的鐵橋，架設於奧大井湖上車站兩側，距湖底約70公尺。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okuoi Rainbow Bridge",
+     "description": "Railway bridges over Lake Sesso on either side of Okuoikojo Station, about 70 m above the lake bed."
+    },
+    "zh-Hant": {
+     "description": "大井川鐵道井川線跨越接岨湖的鐵橋，架設於奧大井湖上車站兩側，距湖底約70公尺。"
+    },
+    "zh-Hans": {
+     "description": "大井川铁道井川线跨越接岨湖的铁桥，架设于奥大井湖上车站两侧，距湖底约70公尺。"
+    },
+    "ja": {
+     "description": "大井川鐵道井川線が接岨湖を渡る鉄橋。奥大井湖上駅の両側に架かり、湖底からの高さは約70m。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-056",
+   "name": "夢の吊橋",
+   "prefecture": "静岡県",
+   "address": "静岡県川根本町",
+   "lat": 35.18107,
+   "lng": 138.11195,
+   "description": "架於寸又峽大間水庫湖上的吊橋，長90公尺，距水面8公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%81%AE%E5%90%8A%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dream Suspension Bridge",
+     "description": "A 90 m suspension bridge at Sumatakyo, hanging 8 m above the lake of Oma Dam."
+    },
+    "zh-Hant": {
+     "description": "架於寸又峽大間水庫湖上的吊橋，長90公尺，距水面8公尺。"
+    },
+    "zh-Hans": {
+     "description": "架于寸又峡大间水库湖上的吊桥，长90公尺，距水面8公尺。"
+    },
+    "ja": {
+     "description": "寸又峡の大間ダム湖に架かる長さ90m、水面からの高さ8mの吊橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-057",
+   "name": "納屋橋",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市中村区、愛知県名古屋市中区",
+   "lat": 35.167917,
+   "lng": 136.892028,
+   "description": "架於堀川，橋名源自尾張藩米倉旁的納屋町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%8D%E5%B1%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naya Bridge",
+     "description": "A canal bridge in central Nagoya named for old rice storehouses."
+    },
+    "zh-Hant": {
+     "description": "架於堀川，橋名源自尾張藩米倉旁的納屋町。"
+    },
+    "zh-Hans": {
+     "description": "架于堀川，桥名源自尾张藩米仓旁的纳屋町。"
+    },
+    "ja": {
+     "description": "堀川に架かる。名は尾張藩の米蔵のあった納屋町にちなむとされる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-058",
+   "name": "待月橋",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.13194,
+   "lng": 137.31301,
+   "description": "橫跨巴川、香嵐溪的象徵橋梁，1953年命名，秋季是欣賞紅葉的焦點。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taigetsukyo Bridge",
+     "description": "The bridge over the Tomoe River that symbolizes the Korankei maple valley, given its present name in 1953."
+    },
+    "zh-Hant": {
+     "description": "橫跨巴川、香嵐溪的象徵橋梁，1953年命名，秋季是欣賞紅葉的焦點。"
+    },
+    "zh-Hans": {
+     "description": "横跨巴川、香岚溪的象征桥梁，1953年命名，秋季是欣赏红叶的焦点。"
+    },
+    "ja": {
+     "description": "香嵐渓のシンボルとされる橋。巴川に架かり、名は1953年に付けられた。秋は紅葉に包まれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-059",
+   "name": "名港トリトン",
+   "prefecture": "愛知県",
+   "address": "愛知県東海市、愛知県名古屋市港区、愛知県飛島村",
+   "lat": 35.05341,
+   "lng": 136.86043,
+   "description": "伊勢灣岸自動車道跨越名古屋港的三座斜張橋總稱，愛稱取自海神「特里頓」，並寓「三」之意。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E6%B8%AF%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meiko Triton",
+     "description": "Three cable-stayed bridges carrying the Isewangan Expressway over the Port of Nagoya, named after the sea god Triton and the number three."
+    },
+    "zh-Hant": {
+     "description": "伊勢灣岸自動車道跨越名古屋港的三座斜張橋總稱，愛稱取自海神「特里頓」，並寓「三」之意。"
+    },
+    "zh-Hans": {
+     "description": "伊势湾岸自动车道跨越名古屋港的三座斜张桥总称，爱称取自海神「特里顿」，并寓「三」之意。"
+    },
+    "ja": {
+     "description": "伊勢湾岸自動車道が名古屋港を渡る3つの斜張橋の愛称。海神トリトンと、「3」を表す語にちなむ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-060",
+   "name": "トゥインクル(湾岸木曽川橋・湾岸揖斐川橋)",
+   "prefecture": "三重県",
+   "address": "三重県桑名市",
+   "lat": 35.03835,
+   "lng": 136.74189,
+   "description": "伊勢灣岸自動車道跨越木曾三川的一對雙子橋，為世界首見結合混凝土與鋼梁的矮塔斜張橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A5%E3%82%A4%E3%83%B3%E3%82%AF%E3%83%AB_%28%E6%A9%8B%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Twinkle (Wangan Kisogawa and Ibigawa Bridges)",
+     "description": "Twin expressway bridges over the Kiso, Nagara and Ibi rivers, the world's first extradosed bridges combining concrete and steel girders."
+    },
+    "zh-Hant": {
+     "description": "伊勢灣岸自動車道跨越木曾三川的一對雙子橋，為世界首見結合混凝土與鋼梁的矮塔斜張橋。"
+    },
+    "zh-Hans": {
+     "description": "伊势湾岸自动车道跨越木曾三川的一对双子桥，为世界首见结合混凝土与钢梁的矮塔斜张桥。"
+    },
+    "ja": {
+     "description": "伊勢湾岸自動車道が木曽三川を渡る双子の橋。コンクリート桁と鋼桁を組み合わせたエクストラドーズド橋としては世界初。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-061",
+   "name": "瀬田の唐橋",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 34.973096,
+   "lng": 135.906072,
+   "description": "日本三大橋之一，以「瀨田夕照」列入近江八景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E7%94%B0%E3%81%AE%E5%94%90%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seta no Karahashi",
+     "description": "One of Japan's three great old bridges, painted at sunset in the Eight Views of Omi."
+    },
+    "zh-Hant": {
+     "description": "日本三大橋之一，以「瀨田夕照」列入近江八景。"
+    },
+    "zh-Hans": {
+     "description": "日本三大桥之一，以「濑田夕照」列入近江八景。"
+    },
+    "ja": {
+     "description": "日本三大橋の一つ。近江八景「瀬田の夕照」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-062",
+   "name": "近江大鳥橋",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市、滋賀県甲賀市",
+   "lat": 34.94208,
+   "lng": 136.03189,
+   "description": "新名神高速公路跨越山谷的橋梁，最高處離地103公尺，主塔造型宛如兩隻背對背飛向天空的鶴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%A4%A7%E9%B3%A5%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omi Otori Bridge",
+     "description": "An expressway bridge up to 103 m above the ground, with towers shaped like two cranes flying skyward back to back."
+    },
+    "zh-Hant": {
+     "description": "新名神高速公路跨越山谷的橋梁，最高處離地103公尺，主塔造型宛如兩隻背對背飛向天空的鶴。"
+    },
+    "zh-Hans": {
+     "description": "新名神高速公路跨越山谷的桥梁，最高处离地103公尺，主塔造型宛如两只背对背飞向天空的鹤。"
+    },
+    "ja": {
+     "description": "新名神高速道路が谷を渡る橋。最大地上高は103mで、主塔は2羽の鶴が背中合わせに飛び立つ姿をかたどる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-063",
+   "name": "通天橋",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区",
+   "lat": 34.97729,
+   "lng": 135.77367,
+   "description": "東福寺內橫跨洗玉澗溪谷的廊橋，相傳春屋妙葩為免僧侶渡谷之苦而建，是賞楓名勝。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsutenkyo Bridge",
+     "description": "A roofed corridor bridge over the ravine at Tofukuji, said to have been built to spare the monks the climb, and famous for its maples."
+    },
+    "zh-Hant": {
+     "description": "東福寺內橫跨洗玉澗溪谷的廊橋，相傳春屋妙葩為免僧侶渡谷之苦而建，是賞楓名勝。"
+    },
+    "zh-Hans": {
+     "description": "东福寺内横跨洗玉涧溪谷的廊桥，相传春屋妙葩为免僧侣渡谷之苦而建，是赏枫名胜。"
+    },
+    "ja": {
+     "description": "東福寺の渓谷・洗玉澗に架かる屋根付きの橋廊。谷を渡る僧の労苦を救うため架けたと伝わり、紅葉の名所として名高い。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-064",
+   "name": "渡月橋",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区、京都府京都市西京区",
+   "lat": 35.012806,
+   "lng": 135.677722,
+   "description": "橫跨桂川、長155公尺的橋，為嵐山象徵，相傳龜山上皇見明月渡橋之景而有此名，現橋建於1934年。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E6%9C%88%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Togetsukyo Bridge",
+     "description": "The 155 m bridge that symbolises Arashiyama, named after a retired emperor saw the moon seem to cross it. The present one dates from 1934."
+    },
+    "zh-Hant": {
+     "description": "橫跨桂川、長155公尺的橋，為嵐山象徵，相傳龜山上皇見明月渡橋之景而有此名，現橋建於1934年。"
+    },
+    "zh-Hans": {
+     "description": "横跨桂川、长155公尺的桥，为岚山象征，相传龟山上皇见明月渡桥之景而有此名，现桥建于1934年。"
+    },
+    "ja": {
+     "description": "桂川に架かる長さ155mの橋で、嵐山のシンボル。月が橋の上を渡るように見えた亀山上皇の故事が名の由来。現在の橋は1934年の完成。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-065",
+   "name": "宇治橋",
+   "prefecture": "京都府",
+   "address": "京都府宇治市",
+   "lat": 34.892944,
+   "lng": 135.806222,
+   "description": "相傳646年始建，日本三古橋之一，《源氏物語》舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E6%A9%8B_%28%E5%AE%87%E6%B2%BB%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uji bridge",
+     "description": "Said to date from 646 and home to the legend of the bridge maiden."
+    },
+    "zh-Hant": {
+     "description": "相傳646年始建，日本三古橋之一，《源氏物語》舞台。"
+    },
+    "zh-Hans": {
+     "description": "相传646年始建，日本三古桥之一，《源氏物语》舞台。"
+    },
+    "ja": {
+     "description": "646年に初めて架けられたと伝わる、橋姫伝説の橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-066",
+   "name": "港大橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市港区、大阪府大阪市住之江区",
+   "lat": 34.644953,
+   "lng": 135.438266,
+   "description": "1974年通車的紅色雙層桁架橋，全長980公尺，中央跨距510公尺為日本桁架橋之最。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minato Bridge",
+     "description": "A double-deck truss bridge over Osaka Port opened in 1974. Its 510 m central span is the longest of its kind in Japan."
+    },
+    "zh-Hant": {
+     "description": "1974年通車的紅色雙層桁架橋，全長980公尺，中央跨距510公尺為日本桁架橋之最。"
+    },
+    "zh-Hans": {
+     "description": "1974年通车的红色双层桁架桥，全长980公尺，中央跨距510公尺为日本桁架桥之最。"
+    },
+    "ja": {
+     "description": "1974年に供用された全長980mの2層トラス橋。中央径間510mはトラス橋として日本最長。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-067",
+   "name": "水晶橋",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.694258,
+   "lng": 135.502967,
+   "description": "1929年作為淨化堂島川水質的活動堰而建，優美的拱形結構今為行人專用橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%99%B6%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suisho Bridge",
+     "description": "Built in 1929 as a movable weir to clean the Dojima River, this graceful row of arches is now a footbridge."
+    },
+    "zh-Hant": {
+     "description": "1929年作為淨化堂島川水質的活動堰而建，優美的拱形結構今為行人專用橋。"
+    },
+    "zh-Hans": {
+     "description": "1929年作为净化堂岛川水质的活动堰而建，优美的拱形结构今为行人专用桥。"
+    },
+    "ja": {
+     "description": "1929年に堂島川の水質浄化のための可動堰として建てられたアーチ橋。今は歩行者専用。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-068",
+   "name": "星のブランコ(府民の森ほしだ園地吊り橋)",
+   "prefecture": "大阪府",
+   "address": "大阪府交野市",
+   "lat": 34.755703,
+   "lng": 135.689564,
+   "description": "位於星田園地、長280公尺、最高離地50公尺的木板人行吊橋，規模在日本同類吊橋中名列前茅，秋天可賞紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hoshi no Buranko (Star Swing) Bridge",
+     "description": "A 280 m footbridge hung up to 50 m above a wooded valley, one of Japan's largest with a wooden deck."
+    },
+    "zh-Hant": {
+     "description": "位於星田園地、長280公尺、最高離地50公尺的木板人行吊橋，規模在日本同類吊橋中名列前茅，秋天可賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "位于星田园地、长280公尺、最高离地50公尺的木板人行吊桥，规模在日本同类吊桥中名列前茅，秋天可赏红叶。"
+    },
+    "ja": {
+     "description": "ほしだ園地にある長さ280m、最大地上高50mの人道吊橋。木床版の人道吊橋としては国内最大級で、紅葉も見事。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-069",
+   "name": "六甲大橋",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市東灘区",
+   "lat": 34.701913,
+   "lng": 135.267308,
+   "description": "連接東灘區與人工島六甲島的橋，1977年通車，為世界首座雙層連續桁架式斜張橋，長400公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rokko Bridge",
+     "description": "A 400 m bridge to man-made Rokko Island, opened in 1977 as the world's first double-deck continuous-truss cable-stayed bridge."
+    },
+    "zh-Hant": {
+     "description": "連接東灘區與人工島六甲島的橋，1977年通車，為世界首座雙層連續桁架式斜張橋，長400公尺。"
+    },
+    "zh-Hans": {
+     "description": "连接东滩区与人工岛六甲岛的桥，1977年通车，为世界首座双层连续桁架式斜张桥，长400公尺。"
+    },
+    "ja": {
+     "description": "東灘区と人工島の六甲アイランドを結ぶ長さ400mの橋。1977年に開通した、世界初のダブルデッキ連続トラス式斜張橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-070",
+   "name": "明石海峡大橋",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市垂水区、兵庫県淡路市",
+   "lat": 34.616389,
+   "lng": 135.020278,
+   "description": "連接神戶與淡路島的吊橋，1998年通車，中央跨距1991公尺，直到2022年為世界最長。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akashi Kaikyo Bridge",
+     "description": "A suspension bridge between Kobe and Awaji Island, opened in 1998. Its 1,991 m main span was the world's longest until 2022."
+    },
+    "zh-Hant": {
+     "description": "連接神戶與淡路島的吊橋，1998年通車，中央跨距1991公尺，直到2022年為世界最長。"
+    },
+    "zh-Hans": {
+     "description": "连接神户与淡路岛的吊桥，1998年通车，中央跨距1991公尺，直到2022年为世界最长。"
+    },
+    "ja": {
+     "description": "神戸と淡路島を結び、1998年に開通した吊橋。中央支間1991mは日本最長で、2022年までは世界最長だった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-071",
+   "name": "武庫大橋",
+   "prefecture": "兵庫県",
+   "address": "兵庫県尼崎市、兵庫県西宮市",
+   "lat": 34.731778,
+   "lng": 135.380333,
+   "description": "橫跨武庫川、連接尼崎與西宮的國道2號橋梁，在增田淳指導下於1920年代建成，昔日路面電車也行駛其上。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%BA%AB%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Muko Bridge",
+     "description": "A 1920s bridge carrying National Route 2 over the Muko River between Amagasaki and Nishinomiya. Trams once crossed it too."
+    },
+    "zh-Hant": {
+     "description": "橫跨武庫川、連接尼崎與西宮的國道2號橋梁，在增田淳指導下於1920年代建成，昔日路面電車也行駛其上。"
+    },
+    "zh-Hans": {
+     "description": "横跨武库川、连接尼崎与西宫的国道2号桥梁，在增田淳指导下于1920年代建成，昔日路面电车也行驶其上。"
+    },
+    "ja": {
+     "description": "武庫川に架かり、尼崎と西宮を結ぶ国道2号の橋。増田淳の指導で1920年代に完成し、かつては路面電車も走った。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-072",
+   "name": "大鳴門橋",
+   "prefecture": "兵庫県・徳島県",
+   "address": "兵庫県南あわじ市、徳島県鳴門市",
+   "lat": 34.237664,
+   "lng": 134.647495,
+   "description": "1985年開通、橫跨鳴門海峽的1629公尺吊橋，橋墩採用不影響漩渦的特殊工法，橋下設有步道「渦之道」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onaruto Bridge",
+     "description": "A 1,629 m suspension bridge across the Naruto Strait, opened in 1985, with foundations designed not to disturb the whirlpools below."
+    },
+    "zh-Hant": {
+     "description": "1985年開通、橫跨鳴門海峽的1629公尺吊橋，橋墩採用不影響漩渦的特殊工法，橋下設有步道「渦之道」。"
+    },
+    "zh-Hans": {
+     "description": "1985年开通、横跨鸣门海峡的1629公尺吊桥，桥墩采用不影响漩涡的特殊工法，桥下设有步道「涡之道」。"
+    },
+    "ja": {
+     "description": "鳴門海峡をまたぐ長さ1629mの吊橋で、1985年に開通。渦潮に影響しない基礎工法が採られ、橋桁の下に遊歩道「渦の道」がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-073",
+   "name": "祖谷のかずら橋",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 33.875246,
+   "lng": 133.835333,
+   "description": "以藤蔓編成的吊橋，長45公尺，距谷底14公尺，為日本三奇橋之一與重要有形民俗文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iya Kazurabashi Vine Bridge",
+     "description": "A 45 m bridge woven from mountain vines, 14 m above the river, one of Japan's three most unusual bridges."
+    },
+    "zh-Hant": {
+     "description": "以藤蔓編成的吊橋，長45公尺，距谷底14公尺，為日本三奇橋之一與重要有形民俗文化財。"
+    },
+    "zh-Hans": {
+     "description": "以藤蔓编成的吊桥，长45公尺，距谷底14公尺，为日本三奇桥之一与重要有形民俗文化财。"
+    },
+    "ja": {
+     "description": "サルナシなどのつるで編んだ長さ45m、高さ14mの吊橋。日本三奇橋の一つで、重要有形民俗文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-074",
+   "name": "谷瀬の吊橋",
+   "prefecture": "奈良県",
+   "address": "奈良県十津川村",
+   "lat": 34.101291,
+   "lng": 135.763121,
+   "description": "長297公尺的生活用吊橋，曾為日本最長。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E7%80%AC%E3%81%AE%E5%90%8A%E3%82%8A%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanize Suspension Bridge",
+     "description": "Japan's longest wire footbridge built for everyday use."
+    },
+    "zh-Hant": {
+     "description": "長297公尺的生活用吊橋，曾為日本最長。"
+    },
+    "zh-Hans": {
+     "description": "长297公尺的生活用吊桥，曾为日本最长。"
+    },
+    "ja": {
+     "description": "日本最長の生活用鉄線吊橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-075",
+   "name": "南海本線紀ノ川橋梁",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.24512,
+   "lng": 135.17213,
+   "description": "南海電鐵橫跨紀之川的鐵橋。1903年架設的上行線以平行弦桁架與鋼梁組成，由木村懋設計、美國廠商製造。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%80%E3%83%8E%E5%B7%9D%E6%A9%8B%E6%A2%81_%28%E5%8D%97%E6%B5%B7%E6%9C%AC%E7%B7%9A%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nankai Kinokawa Bridge",
+     "description": "A Nankai Railway bridge over the Kino River. Its older line dates from 1903, designed by Tsutomu Kimura and made in the United States."
+    },
+    "zh-Hant": {
+     "description": "南海電鐵橫跨紀之川的鐵橋。1903年架設的上行線以平行弦桁架與鋼梁組成，由木村懋設計、美國廠商製造。"
+    },
+    "zh-Hans": {
+     "description": "南海电铁横跨纪之川的铁桥。1903年架设的上行线以平行弦桁架与钢梁组成，由木村懋设计、美国厂商制造。"
+    },
+    "ja": {
+     "description": "紀の川を渡る南海電鉄の鉄橋。1903年架設の上り線はピン結合のトラス橋を含み、木村懋の設計、アメリカ製。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-076",
+   "name": "椿山レイクブリッジ",
+   "prefecture": "和歌山県",
+   "address": "和歌山県日高川町",
+   "lat": 33.96581,
+   "lng": 135.39319,
+   "description": "架於日高川椿山水庫湖上、全長200公尺的人行橋，位於水庫上游約1公里處，對岸半島設有綠地公園。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsubayama Lake Bridge",
+     "description": "A 200 m footbridge across the Tsubayama Dam lake on the Hidaka River, leading to a park on a small peninsula."
+    },
+    "zh-Hant": {
+     "description": "架於日高川椿山水庫湖上、全長200公尺的人行橋，位於水庫上游約1公里處，對岸半島設有綠地公園。"
+    },
+    "zh-Hans": {
+     "description": "架于日高川椿山水库湖上、全长200公尺的人行桥，位于水库上游约1公里处，对岸半岛设有绿地公园。"
+    },
+    "ja": {
+     "description": "日高川の椿山ダム湖に架かる、全長200mの歩行者専用の橋。渡った先の半島にグリーンパーク椿山がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-077",
+   "name": "三滝つり橋",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.37466,
+   "lng": 134.07107,
+   "description": "架設於三瀧溪的吊橋，1983年落成後溪谷變得容易親近。溪中有落差80公尺的千丈瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%BB%9D%E6%B8%93",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitaki Suspension Bridge",
+     "description": "A suspension bridge built in 1983 that made the Mitaki valley, with its 80 m Senjo Falls, easy to visit."
+    },
+    "zh-Hant": {
+     "description": "架設於三瀧溪的吊橋，1983年落成後溪谷變得容易親近。溪中有落差80公尺的千丈瀑布。"
+    },
+    "zh-Hans": {
+     "description": "架设于三泷溪的吊桥，1983年落成后溪谷变得容易亲近。溪中有落差80公尺的千丈瀑布。"
+    },
+    "ja": {
+     "description": "三滝渓に架かる吊橋。1983年に設けられ、渓谷を気軽に訪れられるようになった。渓谷には落差80mの千丈滝がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-078",
+   "name": "境水道大橋",
+   "prefecture": "鳥取県・島根県",
+   "address": "鳥取県境港市、島根県松江市",
+   "lat": 35.54905,
+   "lng": 133.24476,
+   "description": "連接境港與松江、長709公尺的連續桁架橋，1972年通車，高架於水道之上，可供大型船舶通過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B0%B4%E9%81%93%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakai Suido Ohashi Bridge",
+     "description": "A 709 m truss bridge between Sakaiminato and Matsue, opened in 1972 and built high enough for ocean-going ships to pass beneath."
+    },
+    "zh-Hant": {
+     "description": "連接境港與松江、長709公尺的連續桁架橋，1972年通車，高架於水道之上，可供大型船舶通過。"
+    },
+    "zh-Hans": {
+     "description": "连接境港与松江、长709公尺的连续桁架桥，1972年通车，高架于水道之上，可供大型船舶通过。"
+    },
+    "ja": {
+     "description": "境港と松江を結ぶ長さ709mの連続トラス橋。1972年に開通し、大型船が下を通れるよう高く架けられた。土木学会田中賞を受賞。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-079",
+   "name": "松江大橋",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.467861,
+   "lng": 133.055083,
+   "description": "連接松江南北市區的橋，1608年首建，現存為1937年竣工的第17代，流傳名為源助的人被埋為「人柱」獻祭的傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A9%8B_%28%E5%A4%A7%E6%A9%8B%E5%B7%9D%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsue Ohashi Bridge",
+     "description": "The bridge joining north and south Matsue, first built in 1608. The present one, the 17th, dates from 1937, and a legend of human sacrifice survives."
+    },
+    "zh-Hant": {
+     "description": "連接松江南北市區的橋，1608年首建，現存為1937年竣工的第17代，流傳名為源助的人被埋為「人柱」獻祭的傳說。"
+    },
+    "zh-Hans": {
+     "description": "连接松江南北市区的桥，1608年首建，现存为1937年竣工的第17代，流传名为源助的人被埋为「人柱」献祭的传说。"
+    },
+    "ja": {
+     "description": "大橋川に架かり松江の南北を結ぶ橋。初代は1608年の完成で、現在は1937年竣工の17代目。源助の人柱伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-080",
+   "name": "瀬戸大橋",
+   "prefecture": "岡山県・香川県",
+   "address": "岡山県倉敷市、香川県坂出市",
+   "lat": 34.398333,
+   "lng": 133.81,
+   "description": "連接本州與四國的10座橋總稱，公路鐵路兩用。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Great Seto Bridge",
+     "description": "Ten road-and-rail bridges that first joined Honshu and Shikoku."
+    },
+    "zh-Hant": {
+     "description": "連接本州與四國的10座橋總稱，公路鐵路兩用。"
+    },
+    "zh-Hans": {
+     "description": "连接本州与四国的10座桥总称，公路铁路两用。"
+    },
+    "ja": {
+     "description": "本州と四国を結ぶ10の橋の総称。道路と鉄道が通る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-081",
+   "name": "鞘橋",
+   "prefecture": "香川県",
+   "address": "香川県琴平町",
+   "lat": 34.18572,
+   "lng": 133.82177,
+   "description": "橫跨金倉川的廊橋，有銅瓦屋頂與唐破風，僅在金刀比羅宮祭典等神事時開放通行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9E%98%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sayabashi Covered Bridge",
+     "description": "A roofed bridge with curved gables over the Kanakura River, crossed only in rites of Kotohiragu Shrine."
+    },
+    "zh-Hant": {
+     "description": "橫跨金倉川的廊橋，有銅瓦屋頂與唐破風，僅在金刀比羅宮祭典等神事時開放通行。"
+    },
+    "zh-Hans": {
+     "description": "横跨金仓川的廊桥，有铜瓦屋顶与唐破风，仅在金刀比罗宫祭典等神事时开放通行。"
+    },
+    "ja": {
+     "description": "金倉川に架かる銅ぶき唐破風の屋根付き橋。金刀比羅宮の大祭などの神事の時だけ渡られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-082",
+   "name": "因島大橋",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.35723,
+   "lng": 133.18036,
+   "description": "島波海道上連接向島與因島的吊橋，全長1270公尺，1983年通車，可騎自行車通過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E5%B3%B6%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Innoshima Bridge",
+     "description": "A 1,270 m suspension bridge linking Mukaishima and Innoshima on the Shimanami Kaido, opened in 1983 and open to cyclists."
+    },
+    "zh-Hant": {
+     "description": "島波海道上連接向島與因島的吊橋，全長1270公尺，1983年通車，可騎自行車通過。"
+    },
+    "zh-Hans": {
+     "description": "岛波海道上连接向岛与因岛的吊桥，全长1270公尺，1983年通车，可骑自行车通过。"
+    },
+    "ja": {
+     "description": "しまなみ海道の一部として向島と因島を結ぶ長さ1270mの吊橋。1983年に開通し、自転車でも渡れる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-083",
+   "name": "多々羅大橋",
+   "prefecture": "広島県・愛媛県",
+   "address": "広島県尾道市、愛媛県今治市",
+   "lat": 34.25981,
+   "lng": 133.06479,
+   "description": "連接生口島與大三島的斜張橋，中央跨距890公尺，1999年完工時為世界最大的斜張橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E3%80%85%E7%BE%85%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tatara Bridge",
+     "description": "A cable-stayed bridge between Ikuchijima and Omishima with an 890 m main span, the world's largest of its kind when it opened in 1999."
+    },
+    "zh-Hant": {
+     "description": "連接生口島與大三島的斜張橋，中央跨距890公尺，1999年完工時為世界最大的斜張橋。"
+    },
+    "zh-Hans": {
+     "description": "连接生口岛与大三岛的斜张桥，中央跨距890公尺，1999年完工时为世界最大的斜张桥。"
+    },
+    "ja": {
+     "description": "生口島と大三島を結ぶしまなみ海道の斜張橋。中央支間は890mで、1999年の完成時は世界最大だった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-084",
+   "name": "長浜大橋",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市",
+   "lat": 33.61,
+   "lng": 132.479778,
+   "description": "架於肱川河口的紅色開合橋，1935年竣工，為國家重要文化財，俗稱「赤橋」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagahama Bridge",
+     "description": "A red bascule bridge at the mouth of the Hiji River, completed in 1935 and now an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "架於肱川河口的紅色開合橋，1935年竣工，為國家重要文化財，俗稱「赤橋」。"
+    },
+    "zh-Hans": {
+     "description": "架于肱川河口的红色开合桥，1935年竣工，为国家重要文化财，俗称「赤桥」。"
+    },
+    "ja": {
+     "description": "肱川の河口に架かる可動橋。1935年に完成し、国の重要文化財に指定されている。「赤橋」の名で親しまれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-085",
+   "name": "関門橋",
+   "prefecture": "山口県・福岡県",
+   "address": "山口県下関市、福岡県北九州市門司区",
+   "lat": 33.96167,
+   "lng": 130.9588,
+   "description": "跨越關門海峽、連接本州與九州的吊橋，全長1068公尺，1973年通車時為亞洲最長。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%96%80%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanmon Bridge",
+     "description": "A 1,068 m suspension bridge between Honshu and Kyushu, the longest in Asia when it opened in 1973."
+    },
+    "zh-Hant": {
+     "description": "跨越關門海峽、連接本州與九州的吊橋，全長1068公尺，1973年通車時為亞洲最長。"
+    },
+    "zh-Hans": {
+     "description": "跨越关门海峡、连接本州与九州的吊桥，全长1068公尺，1973年通车时为亚洲最长。"
+    },
+    "ja": {
+     "description": "関門海峡をまたいで本州と九州を結ぶ長さ1068mの吊橋。1973年の開通時は東洋最長だった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-086",
+   "name": "錦帯橋",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.167603,
+   "lng": 132.178367,
+   "description": "1673年岩國藩主吉川廣嘉興建的五連木拱橋，橫跨錦川，日本三名橋之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B8%AF%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kintaikyo Bridge",
+     "description": "Five wooden arches over the Nishiki River, first built in 1673 by the lord of Iwakuni and among Japan's most famous bridges."
+    },
+    "zh-Hant": {
+     "description": "1673年岩國藩主吉川廣嘉興建的五連木拱橋，橫跨錦川，日本三名橋之一。"
+    },
+    "zh-Hans": {
+     "description": "1673年岩国藩主吉川广嘉兴建的五连木拱桥，横跨锦川，日本三名桥之一。"
+    },
+    "ja": {
+     "description": "1673年に岩国藩主・吉川広嘉が架けた五連の木造アーチ橋。日本三名橋に数えられる国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-087",
+   "name": "南河内橋",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市八幡東区",
+   "lat": 33.82912,
+   "lng": 130.80048,
+   "description": "架於河內蓄水池上的雙弧鐵橋，1920年代由製鐵所技師興建，為日本僅存的透鏡形桁架橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B2%B3%E5%86%85%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minami-Kawachi Bridge",
+     "description": "A 1920s steelworks bridge over Kawachi Reservoir, the only surviving lenticular truss bridge in Japan."
+    },
+    "zh-Hant": {
+     "description": "架於河內蓄水池上的雙弧鐵橋，1920年代由製鐵所技師興建，為日本僅存的透鏡形桁架橋。"
+    },
+    "zh-Hans": {
+     "description": "架于河内蓄水池上的双弧铁桥，1920年代由制铁所技师兴建，为日本仅存的透镜形桁架桥。"
+    },
+    "ja": {
+     "description": "河内貯水池に架かる鉄橋。レンズ形のトラスを二つ連ねた、日本に現存する唯一のレンティキュラートラス橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-088",
+   "name": "筑後川昇開橋",
+   "prefecture": "福岡県・佐賀県",
+   "address": "福岡県大川市、佐賀県佐賀市",
+   "lat": 33.215,
+   "lng": 130.36194,
+   "description": "舊國鐵佐賀線的可動橋，中央部可升降，重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B7%9D%E6%98%87%E9%96%8B%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikugo River Lift Bridge",
+     "description": "A former railway lift bridge, an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "舊國鐵佐賀線的可動橋，中央部可升降，重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "旧国铁佐贺线的可动桥，中央部可升降，重要文化财。"
+    },
+    "ja": {
+     "description": "船を通すため中央が上がる、旧国鉄佐賀線の可動橋。重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-089",
+   "name": "栗木野橋梁(金剛野橋)",
+   "prefecture": "福岡県",
+   "address": "福岡県東峰村",
+   "lat": 33.42332,
+   "lng": 130.88412,
+   "description": "東峰村寶珠山的鐵路拱橋，屬日田彥山線。該線這一段2017年因豪雨受災，現改由BRT公車行駛。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurikino Bridge (Kongono Bridge)",
+     "description": "An arched railway bridge at Hoshuyama in Toho. After flood damage in 2017, buses replaced trains on this part of the line."
+    },
+    "zh-Hant": {
+     "description": "東峰村寶珠山的鐵路拱橋，屬日田彥山線。該線這一段2017年因豪雨受災，現改由BRT公車行駛。"
+    },
+    "zh-Hans": {
+     "description": "东峰村宝珠山的铁路拱桥，属日田彦山线。该线这一段2017年因豪雨受灾，现改由BRT公车行驶。"
+    },
+    "ja": {
+     "description": "東峰村宝珠山にある日田彦山線のアーチ橋。区間は2017年の豪雨で被災し、いまはBRTが列車に代わって走る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-090",
+   "name": "佐田沈下橋",
+   "prefecture": "高知県",
+   "address": "高知県四万十市",
+   "lat": 33.01518,
+   "lng": 132.88395,
+   "description": "四萬十川最下游、也是最長的沉下橋，無欄杆，漲水時會沒入水中。正式名稱為今成橋。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sada Submersible Bridge",
+     "description": "The longest and farthest downstream of the low, railless bridges on the Shimanto River, built to go under water in floods."
+    },
+    "zh-Hant": {
+     "description": "四萬十川最下游、也是最長的沉下橋，無欄杆，漲水時會沒入水中。正式名稱為今成橋。"
+    },
+    "zh-Hans": {
+     "description": "四万十川最下游、也是最长的沉下桥，无栏杆，涨水时会没入水中。正式名称为今成桥。"
+    },
+    "ja": {
+     "description": "四万十川の沈下橋で最も下流にあり、最も長い。欄干がなく、増水時には水に沈む。正式名は今成橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-091",
+   "name": "四万十川橋(赤鉄橋)",
+   "prefecture": "高知県",
+   "address": "高知県四万十市",
+   "lat": 32.9896,
+   "lng": 132.92694,
+   "description": "架在四萬十川上、位於中村街區旁的鐵橋，因漆成紅色而俗稱「赤鐵橋」。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimanto River Bridge (Red Iron Bridge)",
+     "description": "A steel bridge over the Shimanto River at Nakamura, known for its colour as the Red Iron Bridge."
+    },
+    "zh-Hant": {
+     "description": "架在四萬十川上、位於中村街區旁的鐵橋，因漆成紅色而俗稱「赤鐵橋」。"
+    },
+    "zh-Hans": {
+     "description": "架在四万十川上、位于中村街区旁的铁桥，因漆成红色而俗称「赤铁桥」。"
+    },
+    "ja": {
+     "description": "中村の町のそばで四万十川を渡る鉄橋。赤い色から「赤鉄橋」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-092",
+   "name": "眼鏡橋",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.747207,
+   "lng": 129.880087,
+   "description": "1634年由興福寺僧默子如定所建，倒影如眼鏡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%BC%E9%8F%A1%E6%A9%8B_%28%E9%95%B7%E5%B4%8E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Megane Bridge",
+     "description": "A twin-arched stone bridge whose reflection looks like spectacles."
+    },
+    "zh-Hant": {
+     "description": "1634年由興福寺僧默子如定所建，倒影如眼鏡。"
+    },
+    "zh-Hans": {
+     "description": "1634年由兴福寺僧默子如定所建，倒影如眼镜。"
+    },
+    "ja": {
+     "description": "中国僧の黙子如定が架けた石造二連アーチ橋。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-093",
+   "name": "西海橋",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市、長崎県西海市",
+   "lat": 33.053056,
+   "lng": 129.757778,
+   "description": "橫跨伊之浦瀨戶的拱橋，日本首座跨距超過200公尺的橋梁，結束了西彼杵半島「陸上孤島」的時代。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B5%B7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saikai Bridge",
+     "description": "An arch over a strait of racing tides, the first bridge in Japan with a span above 200 m, linking the Nishisonogi Peninsula to Sasebo."
+    },
+    "zh-Hant": {
+     "description": "橫跨伊之浦瀨戶的拱橋，日本首座跨距超過200公尺的橋梁，結束了西彼杵半島「陸上孤島」的時代。"
+    },
+    "zh-Hans": {
+     "description": "横跨伊之浦濑户的拱桥，日本首座跨距超过200公尺的桥梁，结束了西彼杵半岛「陆上孤岛」的时代。"
+    },
+    "ja": {
+     "description": "急潮の伊ノ浦瀬戸に架かるアーチ橋。日本で初めて支間200mを超え、西彼杵半島を佐世保と陸路で結んだ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-094",
+   "name": "平戸大橋",
+   "prefecture": "長崎県",
+   "address": "長崎県平戸市",
+   "lat": 33.356573,
+   "lng": 129.57325,
+   "description": "1977年通車、全長665公尺的吊橋，橫跨平戶瀨戶，連結平戶島與九州本土。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%88%B8%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirado Bridge",
+     "description": "A 665 m suspension bridge, opened in 1977, joining Hirado Island to mainland Kyushu."
+    },
+    "zh-Hant": {
+     "description": "1977年通車、全長665公尺的吊橋，橫跨平戶瀨戶，連結平戶島與九州本土。"
+    },
+    "zh-Hans": {
+     "description": "1977年通车、全长665公尺的吊桥，横跨平户濑户，连结平户岛与九州本土。"
+    },
+    "ja": {
+     "description": "平戸島と九州本土を結ぶ吊橋。平戸瀬戸に架かり、長さ665m。1977年に開通した。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-095",
+   "name": "第一白川橋梁",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村",
+   "lat": 32.87281,
+   "lng": 130.98167,
+   "description": "南阿蘇鐵道跨越白川溪谷的鐵橋，軌道距河面約60公尺。2016年熊本地震受損後重建，2023年恢復通車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%A2%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daiichi-Shirakawa Bridge",
+     "description": "A railway bridge about 60 m above the Shira River. Rebuilt after the 2016 earthquake, it has carried trains again since 2023."
+    },
+    "zh-Hant": {
+     "description": "南阿蘇鐵道跨越白川溪谷的鐵橋，軌道距河面約60公尺。2016年熊本地震受損後重建，2023年恢復通車。"
+    },
+    "zh-Hans": {
+     "description": "南阿苏铁道跨越白川溪谷的铁桥，轨道距河面约60公尺。2016年熊本地震受损后重建，2023年恢复通车。"
+    },
+    "ja": {
+     "description": "白川の谷を渡る南阿蘇鉄道の鉄橋。川からレールまで約60mある。2016年の熊本地震で被災し、架け替えを経て2023年に運行を再開した。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-096",
+   "name": "通潤橋",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町",
+   "lat": 32.681444,
+   "lng": 130.991639,
+   "description": "江戶時代建造的石造單拱水道橋，拱徑與高度在同時代石橋中居日本之冠，2023年指定為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%80%9A%E6%BD%A4%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsujun Bridge",
+     "description": "A stone aqueduct bridge, the largest arch of its kind from the Edo period, named a National Treasure in 2023."
+    },
+    "zh-Hant": {
+     "description": "江戶時代建造的石造單拱水道橋，拱徑與高度在同時代石橋中居日本之冠，2023年指定為國寶。"
+    },
+    "zh-Hans": {
+     "description": "江户时代建造的石造单拱水道桥，拱径与高度在同时代石桥中居日本之冠，2023年指定为国宝。"
+    },
+    "ja": {
+     "description": "江戸時代に造られた石造アーチの水路橋。同時代の石橋ではアーチの径も高さも国内最大で、2023年に国宝となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-097",
+   "name": "耶馬渓橋",
+   "prefecture": "大分県",
+   "address": "大分県中津市",
+   "lat": 33.503111,
+   "lng": 131.170137,
+   "description": "日本唯一的八連石造拱橋，長116公尺，也是日本最長的石拱橋，1923年完工，為國家重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%80%B6%E9%A6%AC%E6%B8%93%E6%A9%8B",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yabakei Bridge",
+     "description": "Japan's only eight-arch stone bridge and its longest stone arch bridge, 116 m long, completed in 1923."
+    },
+    "zh-Hant": {
+     "description": "日本唯一的八連石造拱橋，長116公尺，也是日本最長的石拱橋，1923年完工，為國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "日本唯一的八连石造拱桥，长116公尺，也是日本最长的石拱桥，1923年完工，为国家重要文化财。"
+    },
+    "ja": {
+     "description": "長さ116m、日本で唯一の8連の石造アーチ橋で、石橋として日本最長。1923年に完成した国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-098",
+   "name": "九重“夢”大吊橋",
+   "prefecture": "大分県",
+   "address": "大分県九重町",
+   "lat": 33.175233,
+   "lng": 131.228218,
+   "description": "橫跨九重山間溪谷的行人專用吊橋，高173公尺、長390公尺，高度居日本行人專用橋之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%22%E5%A4%A2%22%E5%A4%A7%E5%90%8A%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kokonoe Yume Suspension Bridge",
+     "description": "A footbridge hung 173 m above a mountain gorge, the highest pedestrian bridge in Japan, 390 m long."
+    },
+    "zh-Hant": {
+     "description": "橫跨九重山間溪谷的行人專用吊橋，高173公尺、長390公尺，高度居日本行人專用橋之冠。"
+    },
+    "zh-Hans": {
+     "description": "横跨九重山间溪谷的行人专用吊桥，高173公尺、长390公尺，高度居日本行人专用桥之冠。"
+    },
+    "ja": {
+     "description": "高さ173m、長さ390mの歩行者専用の吊橋。歩行者専用橋としては日本一の高さを誇る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-099",
+   "name": "高千穂大橋",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.70546,
+   "lng": 131.29869,
+   "description": "昭和時代架設於高千穗峽上的鋼鐵橋，與石造的神橋、混凝土造的神都高千穗大橋合稱「高千穗三橋」。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takachiho Ohashi Bridge",
+     "description": "A steel bridge of the Showa era over Takachiho Gorge, one of three bridges that cross here, with one of stone and one of concrete."
+    },
+    "zh-Hant": {
+     "description": "昭和時代架設於高千穗峽上的鋼鐵橋，與石造的神橋、混凝土造的神都高千穗大橋合稱「高千穗三橋」。"
+    },
+    "zh-Hans": {
+     "description": "昭和时代架设于高千穗峡上的钢铁桥，与石造的神桥、混凝土造的神都高千穗大桥合称「高千穗三桥」。"
+    },
+    "ja": {
+     "description": "高千穂峡の五ヶ瀬川をまたぐ、昭和に架けられた鋼鉄の橋。石造りの神橋、コンクリートの神都高千穂大橋とともに「高千穂三橋」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-100",
+   "name": "第三五ヶ瀬川橋梁",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日之影町",
+   "lat": 32.62319,
+   "lng": 131.41957,
+   "description": "2008年廢線的高千穗鐵道橋梁，跨越五瀨川。混凝土與鋼鐵並用的結構列為國家重要文化財，現為步道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E9%89%84%E9%81%93%E9%AB%98%E5%8D%83%E7%A9%82%E7%B7%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Third Gokasegawa Bridge",
+     "description": "A concrete and steel bridge of the Takachiho Railway, closed in 2008. Now an Important Cultural Property, it can be crossed on foot."
+    },
+    "zh-Hant": {
+     "description": "2008年廢線的高千穗鐵道橋梁，跨越五瀨川。混凝土與鋼鐵並用的結構列為國家重要文化財，現為步道。"
+    },
+    "zh-Hans": {
+     "description": "2008年废线的高千穗铁道桥梁，跨越五濑川。混凝土与钢铁并用的结构列为国家重要文化财，现为步道。"
+    },
+    "ja": {
+     "description": "2008年に廃線となった高千穂鉄道の橋。コンクリートと鉄を組み合わせた構造で国の重要文化財に指定され、今は遊歩道として歩ける。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-101",
+   "name": "神之川虹のつりはし大滝橋",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県錦江町",
+   "lat": 31.25705,
+   "lng": 130.81411,
+   "description": "架在神川大瀑布下游的吊橋，可眺望寬35公尺、高25公尺的瀑布。",
+   "source_url": "https://j100s.com/nipponnohashi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaminokawa Rainbow Suspension Bridge (Otaki Bridge)",
+     "description": "A suspension bridge just below Kamikawa Otaki, with a view of this waterfall 35 m wide and 25 m high."
+    },
+    "zh-Hant": {
+     "description": "架在神川大瀑布下游的吊橋，可眺望寬35公尺、高25公尺的瀑布。"
+    },
+    "zh-Hans": {
+     "description": "架在神川大瀑布下游的吊桥，可眺望宽35公尺、高25公尺的瀑布。"
+    },
+    "ja": {
+     "description": "神川大滝のすぐ下流に架かる吊り橋。幅35m、高さ25mの滝を望める。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-102",
+   "name": "池間大橋",
+   "prefecture": "沖縄県",
+   "address": "沖縄県宮古島市",
+   "lat": 24.915694,
+   "lng": 125.266054,
+   "description": "連接宮古島與池間島、全長1425公尺的橋梁，1992年通車，兩側是翡翠綠的海面，為宮古島代表景點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E9%96%93%E5%A4%A7%E6%A9%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikema Bridge",
+     "description": "A 1,425 m bridge across emerald sea between Miyako Island and Ikema Island, opened in 1992."
+    },
+    "zh-Hant": {
+     "description": "連接宮古島與池間島、全長1425公尺的橋梁，1992年通車，兩側是翡翠綠的海面，為宮古島代表景點。"
+    },
+    "zh-Hans": {
+     "description": "连接宫古岛与池间岛、全长1425公尺的桥梁，1992年通车，两侧是翡翠绿的海面，为宫古岛代表景点。"
+    },
+    "ja": {
+     "description": "宮古島と池間島を結ぶ全長1425mの橋。1992年に開通した。エメラルドグリーンの海を渡る、宮古島を代表する名所。"
+    }
+   }
+  },
+  {
+   "id": "nihon-no-hashi-103",
+   "name": "古宇利大橋",
+   "prefecture": "沖縄県",
+   "address": "沖縄県今帰仁村、沖縄県名護市",
+   "lat": 26.68598,
+   "lng": 128.01694,
+   "description": "2005年通車，連接屋我地島與古宇利島，完工時為日本最長的免費離島大橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%9C%8C%E9%81%93247%E5%8F%B7%E5%8F%A4%E5%AE%87%E5%88%A9%E5%B1%8B%E6%88%91%E5%9C%B0%E7%B7%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kouri Bridge",
+     "description": "The bridge from Yagaji Island to Kouri Island. When finished in 2005 it was the longest toll-free bridge to an island in Japan."
+    },
+    "zh-Hant": {
+     "description": "2005年通車，連接屋我地島與古宇利島，完工時為日本最長的免費離島大橋。"
+    },
+    "zh-Hans": {
+     "description": "2005年通车，连接屋我地岛与古宇利岛，完工时为日本最长的免费离岛大桥。"
+    },
+    "ja": {
+     "description": "屋我地島と古宇利島を結び、2005年に完成した橋。当時、離島に架かる無料の橋では日本一の長さだった。"
+    }
+   }
+  }
+ ]
+}

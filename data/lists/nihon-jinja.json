@@ -1,0 +1,2729 @@
+{
+ "id": "nihon-jinja",
+ "name": "日本神社100選",
+ "description": "秋田書店於1971年出版、國文學者臼田甚五郎監修的書籍《日本神社100選》所介紹的神社，以歷史悠久、淵源深厚者為主。共100項，其中出羽三山、熊野三山等數社合為一項，沖繩縣沒有神社入選。",
+ "source_urls": [
+  "https://j100s.com/nipponjinja.html",
+  "https://origamijapan.net/origami/2018/10/19/jinjya100/",
+  "https://jinja-gosyuin.com/jinja100sen/",
+  "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001235031"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "秋田書店於1971年出版、國文學者臼田甚五郎監修的書籍《日本神社100選》所介紹的神社，以歷史悠久、淵源深厚者為主。共100項，其中出羽三山、熊野三山等數社合為一項，沖繩縣沒有神社入選。"
+  },
+  "zh-Hans": {
+   "description": "秋田书店于1971年出版、国文学者臼田甚五郎监修的书籍《日本神社100选》所介绍的神社，以历史悠久、渊源深厚者为主。共100项，其中出羽三山、熊野三山等数社合为一项，冲绳县没有神社入选。"
+  },
+  "en": {
+   "name": "100 Selected Japanese Shrines",
+   "description": "Historic shrines presented in the book Nihon Jinja 100-sen, supervised by the scholar Usuda Jingoro and published by Akita Shoten in 1971. It has 100 entries, some covering several shrines, such as Dewa Sanzan and Kumano Sanzan. None is in Okinawa."
+  },
+  "ja": {
+   "description": "国文学者の臼田甚五郎が監修し、秋田書店が1971年に出版した『日本神社100選』が取り上げた、歴史と由緒のある神社の一覧。全100件で、出羽三山や熊野三山などは数社で1件。沖縄県の神社はない。",
+   "name": "日本神社100選"
+  }
+ },
+ "places": [
+  {
+   "id": "nihon-jinja-001",
+   "name": "北海道神宮",
+   "prefecture": "北海道",
+   "address": "北海道札幌市中央区",
+   "lat": 43.05458,
+   "lng": 141.309201,
+   "description": "祭祀開拓三神與明治天皇的神社，境內的開拓神社供奉間宮林藏等開拓功臣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hokkaido Jingu Shrine",
+     "description": "A shrine to three guardian deities of Hokkaido and Emperor Meiji, with a smaller shrine honouring the island's pioneers."
+    },
+    "zh-Hant": {
+     "description": "祭祀開拓三神與明治天皇的神社，境內的開拓神社供奉間宮林藏等開拓功臣。"
+    },
+    "zh-Hans": {
+     "description": "祭祀开拓三神与明治天皇的神社，境内的开拓神社供奉间宫林藏等开拓功臣。"
+    },
+    "ja": {
+     "description": "大国魂神など三柱と明治天皇をまつる神社。末社の開拓神社には間宮林蔵ら開拓の功労者をまつる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-002",
+   "name": "岩木山神社",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.62089,
+   "lng": 140.341654,
+   "description": "位於岩木山東南麓，樓門與拜殿由歷代弘前藩主所建，為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9C%A8%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwakiyama Shrine",
+     "description": "A shrine at the foot of Mount Iwaki, whose tower gate and worship hall were built by the lords of Hirosaki."
+    },
+    "zh-Hant": {
+     "description": "位於岩木山東南麓，樓門與拜殿由歷代弘前藩主所建，為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "位于岩木山东南麓，楼门与拜殿由历代弘前藩主所建，为重要文化财。"
+    },
+    "ja": {
+     "description": "岩木山の南東麓にある神社。歴代の弘前藩主が造営した楼門や拝殿などが重要文化財に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-003",
+   "name": "駒形神社",
+   "prefecture": "岩手県",
+   "address": "岩手県奥州市",
+   "lat": 39.1371,
+   "lng": 141.138318,
+   "description": "祭祀駒岳神靈的神社，山頂設有奧宮；境內與水澤公園以樹齡逾250年的彼岸櫻老樹聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E5%BD%A2%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komagata Shrine",
+     "description": "A shrine to the spirit of Mount Komagatake, with an inner shrine on the summit and cherry trees over 250 years old."
+    },
+    "zh-Hant": {
+     "description": "祭祀駒岳神靈的神社，山頂設有奧宮；境內與水澤公園以樹齡逾250年的彼岸櫻老樹聞名。"
+    },
+    "zh-Hans": {
+     "description": "祭祀驹岳神灵的神社，山顶设有奥宫；境内与水泽公园以树龄逾250年的彼岸樱老树闻名。"
+    },
+    "ja": {
+     "description": "駒ヶ岳の神霊をまつる神社で、山頂に奥宮がある。境内と水沢公園は樹齢250年を超すヒガン系の桜で知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-004",
+   "name": "志波彦神社・鹽竈神社",
+   "prefecture": "宮城県",
+   "address": "宮城県塩竈市",
+   "lat": 38.31918,
+   "lng": 141.01265,
+   "description": "志波彥神社與鹽竈神社同在一處境內，後者為陸奧國一宮。境內的鹽竈櫻為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BD%E7%AB%88%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiogama Shrine and Shiwahiko Shrine",
+     "description": "Two shrines on one hilltop site. Shiogama was the first shrine of Mutsu Province, and its cherry trees are a Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "志波彥神社與鹽竈神社同在一處境內，後者為陸奧國一宮。境內的鹽竈櫻為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "志波彦神社与盐灶神社同在一处境内，后者为陆奥国一宫。境内的盐灶樱为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "志波彦神社と鹽竈神社が同じ境内に鎮座する。鹽竈神社は陸奥国一宮で、境内の塩竈桜は国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-005",
+   "name": "出羽三山（月山神社・湯殿山神社・出羽神社）",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市、山形県庄内町",
+   "lat": 38.54869,
+   "lng": 140.02684,
+   "description": "月山、羽黑山、湯殿山三座修驗道聖山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%BE%BD%E4%B8%89%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dewa Sanzan",
+     "description": "Three sacred mountains of the yamabushi ascetics."
+    },
+    "zh-Hant": {
+     "description": "月山、羽黑山、湯殿山三座修驗道聖山。"
+    },
+    "zh-Hans": {
+     "description": "月山、羽黑山、汤殿山三座修验道圣山。"
+    },
+    "ja": {
+     "description": "月山・羽黒山・湯殿山、修験道の聖なる三つの山。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-006",
+   "name": "古四王神社",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.736307,
+   "lng": 140.083146,
+   "description": "祭祀武甕槌命與大毘古命的神社，相傳為阿倍比羅夫所創，曾列國幣小社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%9B%9B%E7%8E%8B%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koshio Shrine",
+     "description": "A shrine to the gods Takemikazuchi and Ohiko, said to have been founded in the 7th century by Abe no Hirafu."
+    },
+    "zh-Hant": {
+     "description": "祭祀武甕槌命與大毘古命的神社，相傳為阿倍比羅夫所創，曾列國幣小社。"
+    },
+    "zh-Hans": {
+     "description": "祭祀武瓮槌命与大毘古命的神社，相传为阿倍比罗夫所创，曾列国币小社。"
+    },
+    "ja": {
+     "description": "武甕槌命と大毘古命をまつる神社。阿倍比羅夫の創建と伝わり、国幣小社に列せられた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-007",
+   "name": "都々古別神社（馬場・八槻）",
+   "prefecture": "福島県",
+   "address": "福島県棚倉町",
+   "lat": 37.0318,
+   "lng": 140.37612,
+   "description": "棚倉町馬場與八槻的兩座同名古社，祭祀味耜高彥根命與日本武尊，中世以來稱為陸奧國一宮。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E3%80%85%E5%8F%A4%E5%88%A5%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsutsukowake Shrines (Baba and Yatsuki)",
+     "description": "A pair of old shrines of the same name at Baba and Yatsuki in Tanagura, each called the first shrine of Mutsu Province."
+    },
+    "zh-Hant": {
+     "description": "棚倉町馬場與八槻的兩座同名古社，祭祀味耜高彥根命與日本武尊，中世以來稱為陸奧國一宮。"
+    },
+    "zh-Hans": {
+     "description": "棚仓町马场与八槻的两座同名古社，祭祀味耜高彦根命与日本武尊，中世以来称为陆奥国一宫。"
+    },
+    "ja": {
+     "description": "棚倉町の馬場と八槻にある二つの古社。味耜高彦根命と日本武尊をまつり、陸奥国一宮とも称される。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-008",
+   "name": "貫前神社",
+   "prefecture": "群馬県",
+   "address": "群馬県富岡市",
+   "lat": 36.254959,
+   "lng": 138.857602,
+   "description": "上野國一宮，以罕見的「下行宮」著稱：登上石階過總門後，須再往下走才到社殿，為德川家光時所建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%8B%E5%AE%AE%E8%B2%AB%E5%89%8D%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinomiya Nukisaki Shrine",
+     "description": "The chief shrine of old Kozuke Province, where you climb to the gate and then walk down to halls built under Shogun Iemitsu."
+    },
+    "zh-Hant": {
+     "description": "上野國一宮，以罕見的「下行宮」著稱：登上石階過總門後，須再往下走才到社殿，為德川家光時所建。"
+    },
+    "zh-Hans": {
+     "description": "上野国一宫，以罕见的「下行宫」著称：登上石阶过总门后，须再往下走才到社殿，为德川家光时所建。"
+    },
+    "ja": {
+     "description": "上野国一宮。石段を上がって総門をくぐり、今度は下って社殿に着く「下り宮」。社殿は徳川家光の時代の造営。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-009",
+   "name": "鹿島神宮",
+   "prefecture": "茨城県",
+   "address": "茨城県鹿嶋市",
+   "lat": 35.96927,
+   "lng": 140.63152,
+   "description": "全國鹿島神社的總本社，祭祀武神武甕槌神，社殿為重要文化財，巨大直刀「韴靈劍」為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashima Jingu",
+     "description": "The head of Japan's Kashima shrines, dedicated to the god Takemikazuchi, with historic halls and a huge National Treasure sword."
+    },
+    "zh-Hant": {
+     "description": "全國鹿島神社的總本社，祭祀武神武甕槌神，社殿為重要文化財，巨大直刀「韴靈劍」為國寶。"
+    },
+    "zh-Hans": {
+     "description": "全国鹿岛神社的总本社，祭祀武神武瓮槌神，社殿为重要文化财，巨大直刀「韴灵剑」为国宝。"
+    },
+    "ja": {
+     "description": "全国の鹿島神社の総本社。武甕槌神を祀る東国の古社で、社殿は重要文化財、長大な直刀は国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-010",
+   "name": "大洗磯前神社",
+   "prefecture": "茨城県",
+   "address": "茨城県大洗町",
+   "lat": 36.315514,
+   "lng": 140.587624,
+   "description": "祭祀大己貴命與少彥名命，立於浪濤間岩礁上的「神磯鳥居」為其象徵，元旦日出亦聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%97%E7%A3%AF%E5%89%8D%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oarai Isosaki Shrine",
+     "description": "A shrine to the gods Onamuchi and Sukunahikona, known for its Kamiiso torii on wave-washed rocks and the New Year sunrise."
+    },
+    "zh-Hant": {
+     "description": "祭祀大己貴命與少彥名命，立於浪濤間岩礁上的「神磯鳥居」為其象徵，元旦日出亦聞名。"
+    },
+    "zh-Hans": {
+     "description": "祭祀大己贵命与少彦名命，立于浪涛间岩礁上的「神矶鸟居」为其象征，元旦日出亦闻名。"
+    },
+    "ja": {
+     "description": "大己貴命と少彦名命を祀る。波を受けて磯に立つ「神磯の鳥居」が象徴で、初日の出の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-011",
+   "name": "日光二荒山神社",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.7584,
+   "lng": 139.59666,
+   "description": "以男體山為中心的山岳信仰古社，日光連山皆為其境內，面積達3400公頃，奧宮位於男體山頂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nikko Futarasan Shrine",
+     "description": "An ancient shrine to the mountains of Nikko. Its 3,400-hectare grounds include Kegon Falls and the summit of Mount Nantai."
+    },
+    "zh-Hant": {
+     "description": "以男體山為中心的山岳信仰古社，日光連山皆為其境內，面積達3400公頃，奧宮位於男體山頂。"
+    },
+    "zh-Hans": {
+     "description": "以男体山为中心的山岳信仰古社，日光连山皆为其境内，面积达3400公顷，奥宫位于男体山顶。"
+    },
+    "ja": {
+     "description": "男体山など日光の山々を神として祀る古社。境内は華厳滝やいろは坂も含む3400haに及び、奥宮は男体山頂にある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-012",
+   "name": "日光東照宮",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.757638,
+   "lng": 139.59911,
+   "description": "祭祀德川家康的東照宮總本社，陽明門滿布色彩絢麗的雕刻，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nikko Toshogu",
+     "description": "The shrine to Tokugawa Ieyasu, first shogun of the Edo era, famous for the Yomeimon gate covered in vivid carvings."
+    },
+    "zh-Hant": {
+     "description": "祭祀德川家康的東照宮總本社，陽明門滿布色彩絢麗的雕刻，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "祭祀德川家康的东照宫总本社，阳明门满布色彩绚丽的雕刻，为世界遗产。"
+    },
+    "ja": {
+     "description": "徳川家康を祀る、全国の東照宮の総本社的な存在。極彩色の彫刻で覆われた陽明門で名高い世界遺産。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-013",
+   "name": "香取神宮",
+   "prefecture": "千葉県",
+   "address": "千葉県香取市",
+   "lat": 35.883505,
+   "lng": 140.527286,
+   "description": "各地香取神社的總本社，供奉武神經津主神，江戶時代的本殿與樓門為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%8F%96%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katori Shrine",
+     "description": "Head of the Katori shrines nationwide, dedicated to a god of war, with an Edo-period main hall and gate."
+    },
+    "zh-Hant": {
+     "description": "各地香取神社的總本社，供奉武神經津主神，江戶時代的本殿與樓門為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "各地香取神社的总本社，供奉武神经津主神，江户时代的本殿与楼门为重要文化财。"
+    },
+    "ja": {
+     "description": "全国の香取神社の総本社。武神として崇敬される経津主神をまつり、江戸時代の本殿と楼門は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-014",
+   "name": "安房神社",
+   "prefecture": "千葉県",
+   "address": "千葉県館山市",
+   "lat": 34.922709,
+   "lng": 139.837013,
+   "description": "安房國一宮，相傳由自阿波渡海而來的忌部氏創建，櫻花季時參道花開滿徑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%88%BF%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Awa Shrine",
+     "description": "The chief shrine of old Awa Province, said to have been founded by settlers from Shikoku, with cherries along its approach."
+    },
+    "zh-Hant": {
+     "description": "安房國一宮，相傳由自阿波渡海而來的忌部氏創建，櫻花季時參道花開滿徑。"
+    },
+    "zh-Hans": {
+     "description": "安房国一宫，相传由自阿波渡海而来的忌部氏创建，樱花季时参道花开满径。"
+    },
+    "ja": {
+     "description": "安房国の一宮。阿波から渡ってきた忌部氏の創建と伝わり、春は参道が桜に覆われる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-015",
+   "name": "氷川神社",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市大宮区",
+   "lat": 35.91677,
+   "lng": 139.62976,
+   "description": "東京與埼玉一帶約280座冰川神社的總本社，「大宮」地名即源於此。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E5%B7%9D%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikawa Shrine",
+     "description": "The head of about 280 Hikawa shrines around Tokyo and Saitama. The place name Omiya, \"great shrine\", comes from it."
+    },
+    "zh-Hant": {
+     "description": "東京與埼玉一帶約280座冰川神社的總本社，「大宮」地名即源於此。"
+    },
+    "zh-Hans": {
+     "description": "东京与埼玉一带约280座冰川神社的总本社，「大宫」地名即源于此。"
+    },
+    "ja": {
+     "description": "東京・埼玉一帯に約280社ある氷川神社の総本社。武蔵国一宮で、「大宮」の地名の由来でもある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-016",
+   "name": "三峯神社",
+   "prefecture": "埼玉県",
+   "address": "埼玉県秩父市",
+   "lat": 35.925665,
+   "lng": 138.929831,
+   "description": "相傳由日本武尊創建的山中神社，以狼為守護神，境內以狼像代替狛犬，並有罕見的三鳥居。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%AF%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitsumine Shrine",
+     "description": "A mountain shrine said to have been founded by Yamato Takeru, guarded by wolf statues and a rare triple torii gate."
+    },
+    "zh-Hant": {
+     "description": "相傳由日本武尊創建的山中神社，以狼為守護神，境內以狼像代替狛犬，並有罕見的三鳥居。"
+    },
+    "zh-Hans": {
+     "description": "相传由日本武尊创建的山中神社，以狼为守护神，境内以狼像代替狛犬，并有罕见的三鸟居。"
+    },
+    "ja": {
+     "description": "日本武尊の創建と伝わる山の神社。狼を守り神とし、狛犬の代わりに狼の像が立つ。珍しい三ツ鳥居もある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-017",
+   "name": "大國魂神社",
+   "prefecture": "東京都",
+   "address": "東京都府中市",
+   "lat": 35.667479,
+   "lng": 139.47897,
+   "description": "武藏國總社，合祀國內六座主要神社之神，例大祭「暗闇祭」為關東三大奇祭之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9C%8B%E9%AD%82%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okunitama Shrine",
+     "description": "The joint shrine of old Musashi Province, honouring the gods of its six chief shrines and known for the Darkness Festival."
+    },
+    "zh-Hant": {
+     "description": "武藏國總社，合祀國內六座主要神社之神，例大祭「暗闇祭」為關東三大奇祭之一。"
+    },
+    "zh-Hans": {
+     "description": "武藏国总社，合祀国内六座主要神社之神，例大祭「暗暗祭」为关东三大奇祭之一。"
+    },
+    "ja": {
+     "description": "武蔵国の総社。一之宮から六之宮までを合わせてまつる。例大祭は「くらやみ祭」として名高い。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-018",
+   "name": "靖国神社",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.693912,
+   "lng": 139.745233,
+   "description": "1869年以東京招魂社之名創建，合祀幕末以來戰歿者等約246萬人，境內有用來判定東京櫻花開花的標本樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yasukuni Shrine",
+     "description": "Founded in 1869, it enshrines about 2.46 million people, mostly war dead. The cherry tree used to declare Tokyo's bloom stands in the grounds."
+    },
+    "zh-Hant": {
+     "description": "1869年以東京招魂社之名創建，合祀幕末以來戰歿者等約246萬人，境內有用來判定東京櫻花開花的標本樹。"
+    },
+    "zh-Hans": {
+     "description": "1869年以东京招魂社之名创建，合祀幕末以来战殁者等约246万人，境内有用来判定东京樱花开花的标本树。"
+    },
+    "ja": {
+     "description": "1869年に東京招魂社として創建され、幕末以降の戦没者ら約246万柱をまつる。境内には桜の標本木がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-019",
+   "name": "明治神宮",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.676111,
+   "lng": 139.699167,
+   "description": "1920年創建，祀奉明治天皇與昭憲皇太后，新年參拜人數居全國之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meiji Shrine",
+     "description": "Founded in 1920 to honour Emperor Meiji and Empress Shoken, it draws Japan's largest crowds at New Year."
+    },
+    "zh-Hant": {
+     "description": "1920年創建，祀奉明治天皇與昭憲皇太后，新年參拜人數居全國之冠。"
+    },
+    "zh-Hans": {
+     "description": "1920年创建，祀奉明治天皇与昭宪皇太后，新年参拜人数居全国之冠。"
+    },
+    "ja": {
+     "description": "1920年に創建され、明治天皇と昭憲皇太后をまつる。初詣の参拝者の多さは全国一。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-020",
+   "name": "神田神社",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.70194,
+   "lng": 139.767739,
+   "description": "通稱神田明神，相傳創建於730年，以江戶三大祭之一的神田祭聞名，也供奉平將門。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanda Shrine (Kanda Myojin)",
+     "description": "Better known as Kanda Myojin, said to date from 730 and home of the Kanda Festival, one of Edo's three great festivals."
+    },
+    "zh-Hant": {
+     "description": "通稱神田明神，相傳創建於730年，以江戶三大祭之一的神田祭聞名，也供奉平將門。"
+    },
+    "zh-Hans": {
+     "description": "通称神田明神，相传创建于730年，以江户三大祭之一的神田祭闻名，也供奉平将门。"
+    },
+    "ja": {
+     "description": "神田明神の名で親しまれる。730年の創建と伝わり、平将門もまつる。神田祭は江戸三大祭りの一つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-021",
+   "name": "日枝神社",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.674685,
+   "lng": 139.739882,
+   "description": "德川家康奉為江戶城守護神的神社，舉行江戶三大祭之一的山王祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9E%9D%E7%A5%9E%E7%A4%BE_%28%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hie Shrine",
+     "description": "The shrine Tokugawa Ieyasu made guardian of Edo Castle, known for the Sanno Festival."
+    },
+    "zh-Hant": {
+     "description": "德川家康奉為江戶城守護神的神社，舉行江戶三大祭之一的山王祭。"
+    },
+    "zh-Hans": {
+     "description": "德川家康奉为江户城守护神的神社，举行江户三大祭之一的山王祭。"
+    },
+    "ja": {
+     "description": "徳川家康が江戸城の鎮守とした神社。江戸三大祭の一つ、山王祭で知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-022",
+   "name": "鶴岡八幡宮",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.325184,
+   "lng": 139.556179,
+   "description": "源賴義於1063年創建的神社，深受源賴朝尊崇，現存本宮為1828年重建，為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsurugaoka Hachimangu Shrine",
+     "description": "A shrine founded in 1063 and closely tied to the shogun Yoritomo; its main hall was rebuilt in 1828."
+    },
+    "zh-Hant": {
+     "description": "源賴義於1063年創建的神社，深受源賴朝尊崇，現存本宮為1828年重建，為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "源赖义于1063年创建的神社，深受源赖朝尊崇，现存本宫为1828年重建，为重要文化财。"
+    },
+    "ja": {
+     "description": "1063年に源頼義が創建し、源頼朝ゆかりの社として知られる。1828年再建の本宮は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-023",
+   "name": "寒川神社",
+   "prefecture": "神奈川県",
+   "address": "神奈川県寒川町",
+   "lat": 35.378895,
+   "lng": 139.383077,
+   "description": "相模國首屈一指的古社，供奉「八方除」守護神，消災祈福者眾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E5%B7%9D%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Samukawa Shrine",
+     "description": "The highest-ranked shrine of old Sagami Province, visited for protection from misfortune in every direction."
+    },
+    "zh-Hant": {
+     "description": "相模國首屈一指的古社，供奉「八方除」守護神，消災祈福者眾。"
+    },
+    "zh-Hans": {
+     "description": "相模国首屈一指的古社，供奉「八方除」守护神，消灾祈福者众。"
+    },
+    "ja": {
+     "description": "相模国で最も格の高い古社。八方除の守護神として信仰され、初詣には多くの人が訪れる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-024",
+   "name": "大山阿夫利神社",
+   "prefecture": "神奈川県",
+   "address": "神奈川県伊勢原市",
+   "lat": 35.43158,
+   "lng": 139.239,
+   "description": "山頂本社與山腰下社相望的大山信仰神社，可搭登山纜車抵達下社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E9%98%BF%E5%A4%AB%E5%88%A9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyama Afuri Shrine",
+     "description": "A shrine of mountain worship with a main hall on the summit of Mount Oyama and a lower shrine reached by cable car."
+    },
+    "zh-Hant": {
+     "description": "山頂本社與山腰下社相望的大山信仰神社，可搭登山纜車抵達下社。"
+    },
+    "zh-Hans": {
+     "description": "山顶本社与山腰下社相望的大山信仰神社，可搭登山缆车抵达下社。"
+    },
+    "ja": {
+     "description": "古くからの山岳信仰の社。大山の山頂に本社、中腹に下社があり、下社へはケーブルカーで行ける。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-025",
+   "name": "箱根神社",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.203973,
+   "lng": 139.025583,
+   "description": "蘆之湖畔的古社，深受源賴朝等武家崇敬，湖上立有「和平鳥居」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakone Shrine",
+     "description": "A shrine on Lake Ashi revered by Minamoto no Yoritomo and later warriors, with a torii gate standing in the water."
+    },
+    "zh-Hant": {
+     "description": "蘆之湖畔的古社，深受源賴朝等武家崇敬，湖上立有「和平鳥居」。"
+    },
+    "zh-Hans": {
+     "description": "芦之湖畔的古社，深受源赖朝等武家崇敬，湖上立有「和平鸟居」。"
+    },
+    "ja": {
+     "description": "芦ノ湖畔の古社。源頼朝をはじめ武家の崇敬を受け、湖上には「平和の鳥居」が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-026",
+   "name": "彌彦神社",
+   "prefecture": "新潟県",
+   "address": "新潟県弥彦村",
+   "lat": 37.7066,
+   "lng": 138.826,
+   "description": "《萬葉集》曾詠唱的古社，供奉越後開拓之祖天香山命。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%8C%E5%BD%A6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yahiko Shrine",
+     "description": "An ancient shrine sung of in the Man'yoshu, dedicated to the deity said to have opened up Echigo."
+    },
+    "zh-Hant": {
+     "description": "《萬葉集》曾詠唱的古社，供奉越後開拓之祖天香山命。"
+    },
+    "zh-Hans": {
+     "description": "《万叶集》曾咏唱的古社，供奉越后开拓之祖天香山命。"
+    },
+    "ja": {
+     "description": "『万葉集』に詠まれた古社。越後を開いた祖神とされる天香山命を祀る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-027",
+   "name": "高瀬神社",
+   "prefecture": "富山県",
+   "address": "富山県南砺市",
+   "lat": 36.570772,
+   "lng": 136.948342,
+   "description": "越中的古老神社，曾被奉為越中國一宮，9世紀的史書《日本三代實錄》已有記載。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%80%AC%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takase Shrine",
+     "description": "An ancient shrine once held to be the chief shrine of Etchu Province and recorded in the year 859 in a court history."
+    },
+    "zh-Hant": {
+     "description": "越中的古老神社，曾被奉為越中國一宮，9世紀的史書《日本三代實錄》已有記載。"
+    },
+    "zh-Hans": {
+     "description": "越中的古老神社，曾被奉为越中国一宫，9世纪的史书《日本三代实录》已有记载。"
+    },
+    "ja": {
+     "description": "越中国の一宮とされた古社。貞観元年（859年）の神階昇叙が『日本三代実録』に記されている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-028",
+   "name": "気多大社",
+   "prefecture": "石川県",
+   "address": "石川県羽咋市",
+   "lat": 36.925008,
+   "lng": 136.76707,
+   "description": "能登國一宮，《萬葉集》亦有大伴家持參拜之歌，後方原始林「不入之森」為天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E5%A4%9A%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Keta Taisha Shrine",
+     "description": "The chief shrine of old Noto, visited by the poet Otomo no Yakamochi, with a sacred forest closed to all but its priests."
+    },
+    "zh-Hant": {
+     "description": "能登國一宮，《萬葉集》亦有大伴家持參拜之歌，後方原始林「不入之森」為天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "能登国一宫，《万叶集》亦有大伴家持参拜之歌，后方原始林「不入之森」为天然纪念物。"
+    },
+    "ja": {
+     "description": "能登国一宮。『万葉集』に大伴家持が参詣した歌が残り、社叢「入らずの森」は国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-029",
+   "name": "白山比咩神社",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.434739,
+   "lng": 136.636244,
+   "description": "全日本2000多座白山神社的總本社，以白山為神體山，山頂御前峰設有奧宮。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B1%B1%E6%AF%94%E5%92%A9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirayama Hime Shrine",
+     "description": "The head of over 2,000 Hakusan shrines, dedicated to Mount Haku, with an inner shrine on the summit."
+    },
+    "zh-Hant": {
+     "description": "全日本2000多座白山神社的總本社，以白山為神體山，山頂御前峰設有奧宮。"
+    },
+    "zh-Hans": {
+     "description": "全日本2000多座白山神社的总本社，以白山为神体山，山顶御前峰设有奥宫。"
+    },
+    "ja": {
+     "description": "全国に2000社以上ある白山神社の総本社。白山を神体山とし、山頂の御前峰に奥宮がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-030",
+   "name": "氣比神宮",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.654408,
+   "lng": 136.073745,
+   "description": "越前國一宮，又稱「北陸道總鎮守」。1645年建造的朱漆大鳥居為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%A3%E6%AF%94%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kehi Jingu Shrine",
+     "description": "The chief shrine of old Echizen Province. Its great vermilion torii of 1645 is an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "越前國一宮，又稱「北陸道總鎮守」。1645年建造的朱漆大鳥居為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "越前国一宫，又称「北陆道总镇守」。1645年建造的朱漆大鸟居为重要文化财。"
+    },
+    "ja": {
+     "description": "越前国一宮で、「北陸道総鎮守」とも称された。1645年造営の朱塗りの大鳥居は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-031",
+   "name": "若狭彦神社",
+   "prefecture": "福井県",
+   "address": "福井県小浜市",
+   "lat": 35.46642,
+   "lng": 135.77938,
+   "description": "若狹國一宮，由祭祀彥火火出見尊的上社與分祀而成的下社若狹姬神社組成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E5%BD%A6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakasahiko Shrine",
+     "description": "The chief shrine of old Wakasa Province, made up of an upper shrine and its offshoot, Wakasahime Shrine."
+    },
+    "zh-Hant": {
+     "description": "若狹國一宮，由祭祀彥火火出見尊的上社與分祀而成的下社若狹姬神社組成。"
+    },
+    "zh-Hans": {
+     "description": "若狭国一宫，由祭祀彦火火出见尊的上社与分祀而成的下社若狭姬神社组成。"
+    },
+    "ja": {
+     "description": "若狭国一宮。彦火火出見尊をまつる上社と、そこから分かれた下社・若狭姫神社からなる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-032",
+   "name": "諏訪大社",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市、長野県茅野市、長野県下諏訪町",
+   "lat": 35.997983,
+   "lng": 138.120239,
+   "description": "全國約2萬5000座諏訪神社的總本社，分四處環繞諏訪湖，社殿四角立有御柱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suwa Taisha",
+     "description": "Head of some 25,000 Suwa shrines, set at four sites around the lake, each hall framed by four great wooden pillars."
+    },
+    "zh-Hant": {
+     "description": "全國約2萬5000座諏訪神社的總本社，分四處環繞諏訪湖，社殿四角立有御柱。"
+    },
+    "zh-Hans": {
+     "description": "全国约2万5000座诹访神社的总本社，分四处环绕诹访湖，社殿四角立有御柱。"
+    },
+    "ja": {
+     "description": "全国に約2万5000ある諏訪神社の総本社。諏訪湖の周りに四社があり、社殿の四隅に御柱が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-033",
+   "name": "浅間神社",
+   "prefecture": "山梨県",
+   "address": "山梨県笛吹市",
+   "lat": 35.647769,
+   "lng": 138.697456,
+   "description": "甲斐國一宮，祭祀富士山之神木花開耶姬命。1558年重建的社殿為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE_%28%E7%AC%9B%E5%90%B9%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinomiya Asama Shrine",
+     "description": "The chief shrine of old Kai Province, dedicated to the goddess of Mount Fuji. Its hall of 1558 is an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "甲斐國一宮，祭祀富士山之神木花開耶姬命。1558年重建的社殿為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "甲斐国一宫，祭祀富士山之神木花开耶姬命。1558年重建的社殿为重要文化财。"
+    },
+    "ja": {
+     "description": "甲斐国一宮。富士山の神・木花開耶姫命をまつる。1558年再建の社殿は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-034",
+   "name": "富士山本宮浅間大社",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.227804,
+   "lng": 138.61014,
+   "description": "供奉富士山之神的神社，本殿由德川家康興建，為「淺間造」樣式；境內湧玉池湧出富士山泉水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E6%9C%AC%E5%AE%AE%E6%B5%85%E9%96%93%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fujisan Hongu Sengen Taisha",
+     "description": "A shrine to Mount Fuji whose main hall was built by Tokugawa Ieyasu, with a pond fed by the mountain's spring water."
+    },
+    "zh-Hant": {
+     "description": "供奉富士山之神的神社，本殿由德川家康興建，為「淺間造」樣式；境內湧玉池湧出富士山泉水。"
+    },
+    "zh-Hans": {
+     "description": "供奉富士山之神的神社，本殿由德川家康兴建，为「浅间造」样式；境内涌玉池涌出富士山泉水。"
+    },
+    "ja": {
+     "description": "富士山をまつる神社。徳川家康が建てた「浅間造」の本殿は重要文化財で、境内の湧玉池に富士山の水が湧く。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-035",
+   "name": "三嶋大社",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.12183,
+   "lng": 138.919164,
+   "description": "伊豆國一宮，深受源賴朝崇敬。本殿等社殿為重要文化財，並藏有相傳由北條政子奉納的國寶手箱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B6%8B%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mishima Taisha",
+     "description": "The chief shrine of Izu, revered by Minamoto no Yoritomo, with a National Treasure lacquer box said to be from Hojo Masako."
+    },
+    "zh-Hant": {
+     "description": "伊豆國一宮，深受源賴朝崇敬。本殿等社殿為重要文化財，並藏有相傳由北條政子奉納的國寶手箱。"
+    },
+    "zh-Hans": {
+     "description": "伊豆国一宫，深受源赖朝崇敬。本殿等社殿为重要文化财，并藏有相传由北条政子奉纳的国宝手箱。"
+    },
+    "ja": {
+     "description": "源頼朝が崇敬した伊豆国一宮。社殿は重要文化財で、北条政子の奉納と伝わる国宝の手箱を所蔵する。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-036",
+   "name": "砥鹿神社",
+   "prefecture": "愛知県",
+   "address": "愛知県豊川市",
+   "lat": 34.846693,
+   "lng": 137.420726,
+   "description": "三河國一宮，供奉大己貴命，里宮位於山麓，奧宮則在本宮山頂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A0%A5%E9%B9%BF%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toga Shrine",
+     "description": "The chief shrine of old Mikawa Province, with its main grounds at the foot of Mount Hongu and an inner shrine on the summit."
+    },
+    "zh-Hant": {
+     "description": "三河國一宮，供奉大己貴命，里宮位於山麓，奧宮則在本宮山頂。"
+    },
+    "zh-Hans": {
+     "description": "三河国一宫，供奉大己贵命，里宫位于山麓，奥宫则在本宫山顶。"
+    },
+    "ja": {
+     "description": "大己貴命をまつる三河国一宮。ふもとの里宮と、本宮山の山頂にある奥宮からなる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-037",
+   "name": "熱田神宮",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市熱田区",
+   "lat": 35.125431,
+   "lng": 136.909254,
+   "description": "供奉三種神器之一草薙劍的神社，自古受人崇敬，相傳與日本武尊淵源深厚。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atsuta Shrine",
+     "description": "An ancient shrine linked with Prince Yamato Takeru that enshrines the Kusanagi sword, one of the three imperial regalia."
+    },
+    "zh-Hant": {
+     "description": "供奉三種神器之一草薙劍的神社，自古受人崇敬，相傳與日本武尊淵源深厚。"
+    },
+    "zh-Hans": {
+     "description": "供奉三种神器之一草薙剑的神社，自古受人崇敬，相传与日本武尊渊源深厚。"
+    },
+    "ja": {
+     "description": "三種の神器の一つ、草薙剣をまつる神社。日本武尊ゆかりの社として古くから信仰を集める。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-038",
+   "name": "真清田神社",
+   "prefecture": "愛知県",
+   "address": "愛知県一宮市",
+   "lat": 35.3067,
+   "lng": 136.801712,
+   "description": "尾張國一宮，一宮市的地名即由此而來。藏有古老的舞樂面具，4月3日舉行桃花祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E6%B8%85%E7%94%B0%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Masumida Shrine",
+     "description": "The chief shrine of old Owari Province, which gave Ichinomiya its name, with ancient dance masks and a Peach Blossom Festival on 3 April."
+    },
+    "zh-Hant": {
+     "description": "尾張國一宮，一宮市的地名即由此而來。藏有古老的舞樂面具，4月3日舉行桃花祭。"
+    },
+    "zh-Hans": {
+     "description": "尾张国一宫，一宫市的地名即由此而来。藏有古老的舞乐面具，4月3日举行桃花祭。"
+    },
+    "ja": {
+     "description": "尾張国の一宮で、一宮市の地名の由来となった神社。重要文化財の舞楽面を伝え、4月3日に桃花祭が行われる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-039",
+   "name": "津島神社",
+   "prefecture": "愛知県",
+   "address": "愛知県津島市",
+   "lat": 35.177636,
+   "lng": 136.718903,
+   "description": "與京都八坂神社並列為牛頭天王信仰的兩大中心，樓門由豐臣秀吉捐建，天王祭以船上表演聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsushima Shrine",
+     "description": "A centre of the Gozu Tenno faith alongside Kyoto's Yasaka Shrine, with a gate given by Toyotomi Hideyoshi and a festival of decorated boats."
+    },
+    "zh-Hant": {
+     "description": "與京都八坂神社並列為牛頭天王信仰的兩大中心，樓門由豐臣秀吉捐建，天王祭以船上表演聞名。"
+    },
+    "zh-Hans": {
+     "description": "与京都八坂神社并列为牛头天王信仰的两大中心，楼门由丰臣秀吉捐建，天王祭以船上表演闻名。"
+    },
+    "ja": {
+     "description": "八坂神社と並ぶ牛頭天王信仰の中心。楼門は豊臣秀吉の寄進で、車楽舟が出る天王祭が知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-040",
+   "name": "南宮大社",
+   "prefecture": "岐阜県",
+   "address": "岐阜県垂井町",
+   "lat": 35.361123,
+   "lng": 136.526591,
+   "description": "美濃國一宮，祭祀礦山之神金山彥命，為全國礦業與金屬業的總本宮。社殿於1642年由德川家光重建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%AE%AE%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nangu Taisha",
+     "description": "The chief shrine of old Mino Province, honoured by miners and metalworkers. Rebuilt by Tokugawa Iemitsu in 1642."
+    },
+    "zh-Hant": {
+     "description": "美濃國一宮，祭祀礦山之神金山彥命，為全國礦業與金屬業的總本宮。社殿於1642年由德川家光重建。"
+    },
+    "zh-Hans": {
+     "description": "美浓国一宫，祭祀矿山之神金山彦命，为全国矿业与金属业的总本宫。社殿于1642年由德川家光重建。"
+    },
+    "ja": {
+     "description": "美濃国一宮。鉱山の神・金山彦命をまつり、鉱山・金属業の総本宮とされる。社殿は1642年に徳川家光が再建した。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-041",
+   "name": "水無神社",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.085373,
+   "lng": 137.251807,
+   "description": "飛驒國一宮，以位山為神體山的神社，每年4月3日舉行祈求養蠶與農業興盛的「生雛祭」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%A8%A8%E4%B8%80%E5%AE%AE%E6%B0%B4%E7%84%A1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hida Ichinomiya Minashi Shrine",
+     "description": "The chief shrine of old Hida Province, devoted to Mount Kurai, and known for its Living Hina Doll Festival on 3 April."
+    },
+    "zh-Hant": {
+     "description": "飛驒國一宮，以位山為神體山的神社，每年4月3日舉行祈求養蠶與農業興盛的「生雛祭」。"
+    },
+    "zh-Hans": {
+     "description": "飞驒国一宫，以位山为神体山的神社，每年4月3日举行祈求养蚕与农业兴盛的「生雏祭」。"
+    },
+    "ja": {
+     "description": "位山を神体山とする飛騨国一宮。4月3日に、養蚕と農業の振興を祈る「飛騨生きびな祭り」が行われる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-042",
+   "name": "伊勢神宮（内宮・外宮）",
+   "prefecture": "三重県",
+   "address": "三重県伊勢市",
+   "lat": 34.455,
+   "lng": 136.725175,
+   "description": "由供奉天照大御神的內宮與供奉豐受大御神的外宮組成，每20年重建社殿一次，稱「式年遷宮」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ise Jingu",
+     "description": "Japan's highest-ranking shrine, made up of the Inner Shrine of the sun goddess and the Outer Shrine, rebuilt every 20 years."
+    },
+    "zh-Hant": {
+     "description": "由供奉天照大御神的內宮與供奉豐受大御神的外宮組成，每20年重建社殿一次，稱「式年遷宮」。"
+    },
+    "zh-Hans": {
+     "description": "由供奉天照大御神的内宫与供奉丰受大御神的外宫组成，每20年重建社殿一次，称「式年迁宫」。"
+    },
+    "ja": {
+     "description": "天照大御神をまつる内宮と、豊受大御神をまつる外宮を中心とする神社。20年に一度、社殿を建て替える式年遷宮が行われる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-043",
+   "name": "椿大神社",
+   "prefecture": "三重県",
+   "address": "三重県鈴鹿市",
+   "lat": 34.96307,
+   "lng": 136.453016,
+   "description": "伊勢國的一宮，被視為全國祭祀猿田彥大神神社的總本社，又稱猿田彥大本宮。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%BF%E5%A4%A7%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsubaki Grand Shrine",
+     "description": "The chief shrine of old Ise Province, regarded as head of all shrines dedicated to the god Sarutahiko."
+    },
+    "zh-Hant": {
+     "description": "伊勢國的一宮，被視為全國祭祀猿田彥大神神社的總本社，又稱猿田彥大本宮。"
+    },
+    "zh-Hans": {
+     "description": "伊势国的一宫，被视为全国祭祀猿田彦大神神社的总本社，又称猿田彦大本宫。"
+    },
+    "ja": {
+     "description": "伊勢国の一宮。猿田彦大神を祀る神社の総本社とされ、猿田彦大本宮とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-044",
+   "name": "敢國神社",
+   "prefecture": "三重県",
+   "address": "三重県伊賀市",
+   "lat": 34.787061,
+   "lng": 136.164041,
+   "description": "伊賀國的一宮，主祭神為大彥命，並祀少彥名命與金山比咩命，與附近的南宮山信仰淵源深厚。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%95%A2%E5%9C%8B%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aekuni Shrine",
+     "description": "The chief shrine of old Iga Province, dedicated to Ohiko no Mikoto and tied to the worship of nearby Mount Nangu."
+    },
+    "zh-Hant": {
+     "description": "伊賀國的一宮，主祭神為大彥命，並祀少彥名命與金山比咩命，與附近的南宮山信仰淵源深厚。"
+    },
+    "zh-Hans": {
+     "description": "伊贺国的一宫，主祭神为大彦命，并祀少彦名命与金山比咩命，与附近的南宫山信仰渊源深厚。"
+    },
+    "ja": {
+     "description": "伊賀国の一宮。大彦命を主祭神とし、少彦名命と金山比咩命を配祀する。南宮山への信仰と関わりが深い。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-045",
+   "name": "日吉大社",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.071122,
+   "lng": 135.865569,
+   "description": "全國約3800座日吉、日枝、山王神社的總本社，位於比叡山東麓，以猿猴為神使。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%89%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiyoshi Taisha",
+     "description": "Head of some 3,800 Hiyoshi, Hie and Sanno shrines, at the eastern foot of Mount Hiei, with the monkey as its messenger."
+    },
+    "zh-Hant": {
+     "description": "全國約3800座日吉、日枝、山王神社的總本社，位於比叡山東麓，以猿猴為神使。"
+    },
+    "zh-Hans": {
+     "description": "全国约3800座日吉、日枝、山王神社的总本社，位于比叡山东麓，以猿猴为神使。"
+    },
+    "ja": {
+     "description": "全国に約3800社ある日吉・日枝・山王神社の総本社。比叡山の東麓に鎮座し、猿を神の使いとする。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-046",
+   "name": "多賀大社",
+   "prefecture": "滋賀県",
+   "address": "滋賀県多賀町",
+   "lat": 35.225378,
+   "lng": 136.290472,
+   "description": "祭祀伊邪那岐命與伊邪那美命的神社，自中世以來以祈求長壽聞名，豐臣秀吉也曾在此為母親祈壽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%B3%80%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taga Taisha",
+     "description": "Dedicated to the gods Izanagi and Izanami and known for prayers for long life; Toyotomi Hideyoshi prayed here for his mother."
+    },
+    "zh-Hant": {
+     "description": "祭祀伊邪那岐命與伊邪那美命的神社，自中世以來以祈求長壽聞名，豐臣秀吉也曾在此為母親祈壽。"
+    },
+    "zh-Hans": {
+     "description": "祭祀伊邪那岐命与伊邪那美命的神社，自中世以来以祈求长寿闻名，丰臣秀吉也曾在此为母亲祈寿。"
+    },
+    "ja": {
+     "description": "伊邪那岐命・伊邪那美命を祀る「お多賀さん」。長寿祈願で知られ、豊臣秀吉も母の延命を祈った。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-047",
+   "name": "賀茂別雷神社・賀茂御祖神社",
+   "prefecture": "京都府",
+   "address": "京都府京都市北区、京都府京都市左京区",
+   "lat": 35.06047,
+   "lng": 135.75226,
+   "description": "上賀茂神社與下鴨神社兩社的合稱，天皇敕使參與的葵祭是兩社共同的例祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B3%80%E8%8C%82%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamo Shrines (Kamigamo and Shimogamo)",
+     "description": "The paired Kamigamo and Shimogamo shrines, whose Aoi Matsuri still welcomes an envoy of the emperor."
+    },
+    "zh-Hant": {
+     "description": "上賀茂神社與下鴨神社兩社的合稱，天皇敕使參與的葵祭是兩社共同的例祭。"
+    },
+    "zh-Hans": {
+     "description": "上贺茂神社与下鸭神社两社的合称，天皇敕使参与的葵祭是两社共同的例祭。"
+    },
+    "ja": {
+     "description": "上賀茂神社（賀茂別雷神社）と下鴨神社（賀茂御祖神社）。両社の例祭・葵祭は天皇の勅使を迎える古式の祭り。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-048",
+   "name": "平野神社",
+   "prefecture": "京都府",
+   "address": "京都府京都市北区",
+   "lat": 35.032379,
+   "lng": 135.732482,
+   "description": "花山天皇手植櫻樹以來的賞櫻名勝，江戶時代便以「平野夜櫻」聞名，每年春天舉行櫻祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirano Shrine",
+     "description": "A shrine loved for cherry blossom since Emperor Kazan planted trees here, and for viewing them at night since the Edo period."
+    },
+    "zh-Hant": {
+     "description": "花山天皇手植櫻樹以來的賞櫻名勝，江戶時代便以「平野夜櫻」聞名，每年春天舉行櫻祭。"
+    },
+    "zh-Hans": {
+     "description": "花山天皇手植樱树以来的赏樱名胜，江户时代便以「平野夜樱」闻名，每年春天举行樱祭。"
+    },
+    "ja": {
+     "description": "花山天皇のお手植え以来の桜の名所とされ、江戸時代から「平野の夜桜」で知られる神社。春に桜祭を行う。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-049",
+   "name": "松尾大社",
+   "prefecture": "京都府",
+   "address": "京都府京都市西京区",
+   "lat": 35.001226,
+   "lng": 135.687242,
+   "description": "源自松尾山磐座信仰、由秦氏奉為氏神的古社，中世以來被尊為酒神，深受釀酒業者信仰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsunoo Taisha",
+     "description": "An ancient shrine of the Hata clan that began with worship of a rock on Mount Matsuo, revered by brewers as home of the god of sake."
+    },
+    "zh-Hant": {
+     "description": "源自松尾山磐座信仰、由秦氏奉為氏神的古社，中世以來被尊為酒神，深受釀酒業者信仰。"
+    },
+    "zh-Hans": {
+     "description": "源自松尾山磐座信仰、由秦氏奉为氏神的古社，中世以来被尊为酒神，深受酿酒业者信仰。"
+    },
+    "ja": {
+     "description": "松尾山の磐座の祭祀に始まり、秦氏が氏神とした古社。中世からは酒の神として醸造家の信仰があつい。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-050",
+   "name": "八坂神社",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区",
+   "lat": 35.003603,
+   "lng": 135.778261,
+   "description": "祭祀素戔嗚尊的神社，也是祇園祭的主祭神社，將本殿與拜殿合於一頂之下的「祇園造」本殿為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yasaka Shrine",
+     "description": "The shrine behind the Gion Matsuri, dedicated to Susanoo, with a National Treasure main hall in the unique Gion style."
+    },
+    "zh-Hant": {
+     "description": "祭祀素戔嗚尊的神社，也是祇園祭的主祭神社，將本殿與拜殿合於一頂之下的「祇園造」本殿為國寶。"
+    },
+    "zh-Hans": {
+     "description": "祭祀素戋呜尊的神社，也是祇园祭的主祭神社，将本殿与拜殿合于一顶之下的「祇园造」本殿为国宝。"
+    },
+    "ja": {
+     "description": "素戔嗚尊を祀り、祇園祭で知られる神社。「祇園造」と呼ばれる独特な様式の本殿は国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-051",
+   "name": "伏見稲荷大社",
+   "prefecture": "京都府",
+   "address": "京都府京都市伏見区",
+   "lat": 34.968937,
+   "lng": 135.763009,
+   "description": "稻荷信仰的總本社，以整座稻荷山為神域，信眾奉獻的朱紅鳥居層層相連，形成千本鳥居。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fushimi Inari Taisha",
+     "description": "Head shrine of Inari worship at the foot of sacred Mount Inari, famous for its tunnels of vermilion torii given by worshippers."
+    },
+    "zh-Hant": {
+     "description": "稻荷信仰的總本社，以整座稻荷山為神域，信眾奉獻的朱紅鳥居層層相連，形成千本鳥居。"
+    },
+    "zh-Hans": {
+     "description": "稻荷信仰的总本社，以整座稻荷山为神域，信众奉献的朱红鸟居层层相连，形成千本鸟居。"
+    },
+    "ja": {
+     "description": "稲荷信仰の本社。稲荷山全体を神域とし、参拝者が奉納した朱色の鳥居が連なる千本鳥居で知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-052",
+   "name": "石清水八幡宮",
+   "prefecture": "京都府",
+   "address": "京都府八幡市",
+   "lat": 34.879043,
+   "lng": 135.700258,
+   "description": "859年由宇佐八幡宮分靈至男山的神社，為日本三大八幡宮之一，本殿等10棟建築為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B8%85%E6%B0%B4%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwashimizu Hachimangu Shrine",
+     "description": "Enshrined on Mount Otoko after an oracle in 859, one of Japan's three great Hachiman shrines, with ten National Treasure buildings."
+    },
+    "zh-Hant": {
+     "description": "859年由宇佐八幡宮分靈至男山的神社，為日本三大八幡宮之一，本殿等10棟建築為國寶。"
+    },
+    "zh-Hans": {
+     "description": "859年由宇佐八幡宫分灵至男山的神社，为日本三大八幡宫之一，本殿等10栋建筑为国宝。"
+    },
+    "ja": {
+     "description": "貞観元年（859年）に宇佐八幡宮の神託を受けて男山に祀られた、日本三大八幡宮の一つ。本殿など10棟が国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-053",
+   "name": "籠神社",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.582645,
+   "lng": 135.196758,
+   "description": "丹後國一宮，又稱元伊勢，相傳伊勢神宮外宮的豐受大神原本奉祀於此，藏有日本現存最古老的家譜。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%A0%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kono Shrine",
+     "description": "Chief shrine of old Tango Province, said to be where the goddess of Ise's Outer Shrine first dwelt. It keeps Japan's oldest surviving family tree."
+    },
+    "zh-Hant": {
+     "description": "丹後國一宮，又稱元伊勢，相傳伊勢神宮外宮的豐受大神原本奉祀於此，藏有日本現存最古老的家譜。"
+    },
+    "zh-Hans": {
+     "description": "丹后国一宫，又称元伊势，相传伊势神宫外宫的丰受大神原本奉祀于此，藏有日本现存最古老的家谱。"
+    },
+    "ja": {
+     "description": "丹後国の一宮で「元伊勢」と称する神社。伊勢神宮外宮の豊受大神がもと鎮まった地と伝わり、現存最古の系図を伝える。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-054",
+   "name": "北野天満宮",
+   "prefecture": "京都府",
+   "address": "京都府京都市上京区",
+   "lat": 35.030475,
+   "lng": 135.734918,
+   "description": "祭祀學問之神菅原道真，與太宰府天滿宮同為天神信仰的中心，1607年所建的社殿為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%87%8E%E5%A4%A9%E6%BA%80%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitano Tenmangu Shrine",
+     "description": "Dedicated to the scholar Sugawara no Michizane and, with Dazaifu, the centre of Tenjin worship. Its Momoyama-style main hall is a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "祭祀學問之神菅原道真，與太宰府天滿宮同為天神信仰的中心，1607年所建的社殿為國寶。"
+    },
+    "zh-Hans": {
+     "description": "祭祀学问之神菅原道真，与太宰府天满宫同为天神信仰的中心，1607年所建的社殿为国宝。"
+    },
+    "ja": {
+     "description": "菅原道真を祀り、太宰府天満宮とともに天神信仰の中心となる神社。桃山建築の社殿は国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-055",
+   "name": "春日大社",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.680506,
+   "lng": 135.846075,
+   "description": "為守護平城京而創建、供奉藤原氏氏神的神社，以信眾奉獻的眾多燈籠聞名，為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kasuga Taisha",
+     "description": "A World Heritage shrine founded to protect the capital and honour the gods of the Fujiwara clan, known for its many donated lanterns."
+    },
+    "zh-Hant": {
+     "description": "為守護平城京而創建、供奉藤原氏氏神的神社，以信眾奉獻的眾多燈籠聞名，為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "为守护平城京而创建、供奉藤原氏氏神的神社，以信众奉献的众多灯笼闻名，为世界遗产。"
+    },
+    "ja": {
+     "description": "平城京の守護を願って創建され、藤原氏の氏神を祀る神社。奉納された数多くの燈籠で知られ、世界遺産に含まれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-056",
+   "name": "石上神宮",
+   "prefecture": "奈良県",
+   "address": "奈良県天理市",
+   "lat": 34.597696,
+   "lng": 135.851874,
+   "description": "見於《古事記》與《日本書紀》的古社，由物部氏奉祀，供奉神劍布都御魂，並以傳世的七支刀聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%B8%8A%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Isonokami Shrine",
+     "description": "An ancient shrine named in Japan's earliest chronicles, dedicated to the spirit of a sacred sword and known for its seven-branched sword."
+    },
+    "zh-Hant": {
+     "description": "見於《古事記》與《日本書紀》的古社，由物部氏奉祀，供奉神劍布都御魂，並以傳世的七支刀聞名。"
+    },
+    "zh-Hans": {
+     "description": "见于《古事记》与《日本书纪》的古社，由物部氏奉祀，供奉神剑布都御魂，并以传世的七支刀闻名。"
+    },
+    "ja": {
+     "description": "『古事記』『日本書紀』に記される古社。物部氏ゆかりで、神剣・布都御魂剣の神霊を祀り、伝来の七支刀で名高い。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-057",
+   "name": "大和神社",
+   "prefecture": "奈良県",
+   "address": "奈良県天理市",
+   "lat": 34.570359,
+   "lng": 135.841261,
+   "description": "祭祀日本大國魂大神的古社。戰艦大和號的艦內神社曾奉祀此社分靈，境內也供奉艦上陣亡者。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyamato Shrine",
+     "description": "An old shrine to the spirit of the land of Yamato. A branch of its deity was enshrined aboard the battleship Yamato."
+    },
+    "zh-Hant": {
+     "description": "祭祀日本大國魂大神的古社。戰艦大和號的艦內神社曾奉祀此社分靈，境內也供奉艦上陣亡者。"
+    },
+    "zh-Hans": {
+     "description": "祭祀日本大国魂大神的古社。战舰大和号的舰内神社曾奉祀此社分灵，境内也供奉舰上阵亡者。"
+    },
+    "ja": {
+     "description": "日本大国魂大神を祀る古社。戦艦大和の艦内神社には当社の分霊が祀られていた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-058",
+   "name": "大神神社",
+   "prefecture": "奈良県",
+   "address": "奈良県桜井市",
+   "lat": 34.528753,
+   "lng": 135.851757,
+   "description": "以三輪山為神體的古社，不設本殿，信眾透過拜殿後方的三座相連鳥居遙拜神山，也供奉釀酒之神。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%A5%9E%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omiwa Shrine",
+     "description": "An ancient shrine with no main hall. Worshippers face sacred Mount Miwa itself through a triple torii behind the prayer hall."
+    },
+    "zh-Hant": {
+     "description": "以三輪山為神體的古社，不設本殿，信眾透過拜殿後方的三座相連鳥居遙拜神山，也供奉釀酒之神。"
+    },
+    "zh-Hans": {
+     "description": "以三轮山为神体的古社，不设本殿，信众透过拜殿后方的三座相连鸟居遥拜神山，也供奉酿酒之神。"
+    },
+    "ja": {
+     "description": "三輪山を神体山とする古社。本殿を持たず、拝殿奥の三ツ鳥居を通して山を拝む。酒の神としても信仰される。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-059",
+   "name": "橿原神宮",
+   "prefecture": "奈良県",
+   "address": "奈良県橿原市",
+   "lat": 34.488333,
+   "lng": 135.786111,
+   "description": "1890年創建於畝傍山麓的神社，祭祀初代天皇神武天皇，相傳此處即其即位的橿原宮所在。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A9%BF%E5%8E%9F%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashihara Shrine",
+     "description": "A shrine founded in 1890 at the foot of Mount Unebi, on the supposed site of the palace where the legendary first emperor took the throne."
+    },
+    "zh-Hant": {
+     "description": "1890年創建於畝傍山麓的神社，祭祀初代天皇神武天皇，相傳此處即其即位的橿原宮所在。"
+    },
+    "zh-Hans": {
+     "description": "1890年创建于亩傍山麓的神社，祭祀初代天皇神武天皇，相传此处即其即位的橿原宫所在。"
+    },
+    "ja": {
+     "description": "初代天皇とされる神武天皇を祀り、1890年に畝傍山の麓に創建された神社。即位の地と伝わる橿原宮の推定地に建つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-060",
+   "name": "日前神宮・國懸神宮",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.228641,
+   "lng": 135.201989,
+   "description": "同一境內並立的兩座古社，分別以日像鏡與日矛鏡為神體，相傳與伊勢神宮的八咫鏡地位相當。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%89%8D%E7%A5%9E%E5%AE%AE%E3%83%BB%E5%9C%8B%E6%87%B8%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hinokuma and Kunikakasu Shrines",
+     "description": "Two ancient shrines side by side in one precinct, each housing a sacred mirror ranked in legend with that of Ise."
+    },
+    "zh-Hant": {
+     "description": "同一境內並立的兩座古社，分別以日像鏡與日矛鏡為神體，相傳與伊勢神宮的八咫鏡地位相當。"
+    },
+    "zh-Hans": {
+     "description": "同一境内并立的两座古社，分别以日像镜与日矛镜为神体，相传与伊势神宫的八咫镜地位相当。"
+    },
+    "ja": {
+     "description": "同じ境内に並ぶ二つの古社。神体の日像鏡と日矛鏡は、伊勢神宮の八咫鏡と同等のものと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-061",
+   "name": "熊野三山（熊野本宮大社・熊野速玉大社・熊野那智大社）",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市、和歌山県新宮市、和歌山県那智勝浦町",
+   "lat": 33.8404,
+   "lng": 135.7736,
+   "description": "熊野本宮、速玉、那智三座大社的總稱，為世界遺產的朝聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E4%B8%89%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumano Sanzan",
+     "description": "The three grand shrines of Kumano, a pilgrimage centre that is part of a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "熊野本宮、速玉、那智三座大社的總稱，為世界遺產的朝聖地。"
+    },
+    "zh-Hans": {
+     "description": "熊野本宫、速玉、那智三座大社的总称，为世界遗产的朝圣地。"
+    },
+    "ja": {
+     "description": "熊野本宮大社、熊野速玉大社、熊野那智大社の総称。世界遺産に含まれる信仰の地。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-062",
+   "name": "竈山神社",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.20101,
+   "lng": 135.20448,
+   "description": "祭祀神武天皇長兄彥五瀨命的神社，本殿後方有相傳為其陵墓的竈山墓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%88%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamayama Shrine",
+     "description": "A shrine to Hikoitsuse, elder brother of the legendary first emperor, with what is said to be his tomb behind the main hall."
+    },
+    "zh-Hant": {
+     "description": "祭祀神武天皇長兄彥五瀨命的神社，本殿後方有相傳為其陵墓的竈山墓。"
+    },
+    "zh-Hans": {
+     "description": "祭祀神武天皇长兄彦五濑命的神社，本殿后方有相传为其陵墓的灶山墓。"
+    },
+    "ja": {
+     "description": "神武天皇の長兄・彦五瀬命を祀る神社。本殿の背後に、その墓と伝わる竈山墓がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-063",
+   "name": "住吉大社",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市住吉区",
+   "lat": 34.61239,
+   "lng": 135.49378,
+   "description": "全國住吉神社的總本社，祭祀航海守護神，古代曾為遣唐使船祈求平安，四座「住吉造」本殿均為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumiyoshi Taisha",
+     "description": "Head of Japan's Sumiyoshi shrines, honouring gods who protect seafarers. Its four main halls in an ancient style are National Treasures."
+    },
+    "zh-Hant": {
+     "description": "全國住吉神社的總本社，祭祀航海守護神，古代曾為遣唐使船祈求平安，四座「住吉造」本殿均為國寶。"
+    },
+    "zh-Hans": {
+     "description": "全国住吉神社的总本社，祭祀航海守护神，古代曾为遣唐使船祈求平安，四座「住吉造」本殿均为国宝。"
+    },
+    "ja": {
+     "description": "全国の住吉神社の総本社。古くは遣唐使船も守った航海の神を祀る。「住吉造」の本殿4棟は国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-064",
+   "name": "枚岡神社",
+   "prefecture": "大阪府",
+   "address": "大阪府東大阪市",
+   "lat": 34.669953,
+   "lng": 135.65107,
+   "description": "主祭神為中臣氏祖神天兒屋根命，創建春日大社時由此分靈，因而又稱「元春日」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9E%9A%E5%B2%A1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiraoka Shrine",
+     "description": "A shrine to the ancestral god of the Nakatomi clan, called the original Kasuga because deities were taken from here to found Kasuga Taisha."
+    },
+    "zh-Hant": {
+     "description": "主祭神為中臣氏祖神天兒屋根命，創建春日大社時由此分靈，因而又稱「元春日」。"
+    },
+    "zh-Hans": {
+     "description": "主祭神为中臣氏祖神天儿屋根命，创建春日大社时由此分灵，因而又称「元春日」。"
+    },
+    "ja": {
+     "description": "中臣氏の祖神・天児屋根命を祀る神社。春日大社の創建の際に分霊が迎えられ、「元春日」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-065",
+   "name": "大阪天満宮",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.69609,
+   "lng": 135.512765,
+   "description": "祭祀菅原道真的神社，相傳他赴太宰府途中曾在此祈求旅途平安。7月的天神祭為日本三大祭之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A4%A9%E6%BA%80%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Tenmangu Shrine",
+     "description": "Dedicated to Sugawara no Michizane, who is said to have prayed here on his way into exile. Its Tenjin Matsuri is one of Japan's three great festivals."
+    },
+    "zh-Hant": {
+     "description": "祭祀菅原道真的神社，相傳他赴太宰府途中曾在此祈求旅途平安。7月的天神祭為日本三大祭之一。"
+    },
+    "zh-Hans": {
+     "description": "祭祀菅原道真的神社，相传他赴太宰府途中曾在此祈求旅途平安。7月的天神祭为日本三大祭之一。"
+    },
+    "ja": {
+     "description": "菅原道真を祀る神社。大宰府へ向かう道真が旅の安全を祈った地と伝わる。7月24・25日の天神祭は日本三大祭の一つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-066",
+   "name": "西宮神社",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.73516,
+   "lng": 135.334677,
+   "description": "全國約3500座惠比壽神社的總本社，每年1月十日戎期間舉行奔向本殿的「選福男」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%AE%AE%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishinomiya Shrine",
+     "description": "The head of about 3,500 Ebisu shrines. At the Toka Ebisu festival in January, men race to the main hall to become the year's lucky man."
+    },
+    "zh-Hant": {
+     "description": "全國約3500座惠比壽神社的總本社，每年1月十日戎期間舉行奔向本殿的「選福男」。"
+    },
+    "zh-Hans": {
+     "description": "全国约3500座惠比寿神社的总本社，每年1月十日戎期间举行奔向本殿的「选福男」。"
+    },
+    "ja": {
+     "description": "全国に約3500社あるえびす神社の総本社。1月の十日えびすでは、本殿まで駆ける「福男選び」が行われる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-067",
+   "name": "伊和神社",
+   "prefecture": "兵庫県",
+   "address": "兵庫県宍粟市",
+   "lat": 35.087585,
+   "lng": 134.586487,
+   "description": "播磨國的一宮，主祭神為大己貴神。相傳因白鶴立於石上而建社，該「鶴石」至今仍供奉於本殿後方。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%92%8C%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwa Shrine",
+     "description": "The chief shrine of old Harima Province. A stone behind the main hall recalls the legend of two white cranes that marked the site."
+    },
+    "zh-Hant": {
+     "description": "播磨國的一宮，主祭神為大己貴神。相傳因白鶴立於石上而建社，該「鶴石」至今仍供奉於本殿後方。"
+    },
+    "zh-Hans": {
+     "description": "播磨国的一宫，主祭神为大己贵神。相传因白鹤立于石上而建社，该「鹤石」至今仍供奉于本殿后方。"
+    },
+    "ja": {
+     "description": "播磨国の一宮で、大己貴神を祀る。白鶴が眠っていたという伝説の「鶴石」が本殿の裏に残る。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-068",
+   "name": "伊弉諾神宮",
+   "prefecture": "兵庫県",
+   "address": "兵庫県淡路市",
+   "lat": 34.459539,
+   "lng": 134.853628,
+   "description": "祭祀日本國土創生神話中伊弉諾尊與伊弉冉尊的神社，相傳建於伊弉諾尊隱居的幽宮之地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%BC%89%E8%AB%BE%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izanagi Shrine",
+     "description": "A shrine to Izanagi, the god who created the land in Japanese myth, said to stand where he spent his last days."
+    },
+    "zh-Hant": {
+     "description": "祭祀日本國土創生神話中伊弉諾尊與伊弉冉尊的神社，相傳建於伊弉諾尊隱居的幽宮之地。"
+    },
+    "zh-Hans": {
+     "description": "祭祀日本国土创生神话中伊弉诺尊与伊弉冉尊的神社，相传建于伊弉诺尊隐居的幽宫之地。"
+    },
+    "ja": {
+     "description": "国生み神話の伊弉諾尊を祀る神社。伊弉諾尊が余生を過ごしたという幽宮の地と伝わる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-069",
+   "name": "湊川神社",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市中央区",
+   "lat": 34.681578,
+   "lng": 135.175494,
+   "description": "祭祀1336年在湊川之戰中殉節的武將楠木正成，明治天皇下令創建，境內有德川光圀所立墓碑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%8A%E5%B7%9D%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minatogawa Shrine",
+     "description": "A shrine to the warrior Kusunoki Masashige, who died in battle here. It was founded under Emperor Meiji beside a tomb set up by Tokugawa Mitsukuni."
+    },
+    "zh-Hant": {
+     "description": "祭祀1336年在湊川之戰中殉節的武將楠木正成，明治天皇下令創建，境內有德川光圀所立墓碑。"
+    },
+    "zh-Hans": {
+     "description": "祭祀1336年在凑川之战中殉节的武将楠木正成，明治天皇下令创建，境内有德川光圀所立墓碑。"
+    },
+    "ja": {
+     "description": "湊川の戦いで討死した楠木正成を祀る神社。明治天皇の命で創建され、徳川光圀が建てた「嗚呼忠臣楠子之墓」の碑がある。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-070",
+   "name": "生田神社",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市中央区",
+   "lat": 34.69461,
+   "lng": 135.190617,
+   "description": "祭祀稚日女尊的古社，相傳始於神功皇后時代；其社領的民戶「神戶」即為神戶地名的由來。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E7%94%B0%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikuta Shrine",
+     "description": "An old shrine to the goddess Wakahirume, linked by legend to Empress Jingu. The lands that supported it gave Kobe its name."
+    },
+    "zh-Hant": {
+     "description": "祭祀稚日女尊的古社，相傳始於神功皇后時代；其社領的民戶「神戶」即為神戶地名的由來。"
+    },
+    "zh-Hans": {
+     "description": "祭祀稚日女尊的古社，相传始于神功皇后时代；其社领的民户「神户」即为神户地名的由来。"
+    },
+    "ja": {
+     "description": "稚日女尊を祀り、神功皇后の時代の創建と伝わる古社。一帯が社領だったことが「神戸」の地名の語源となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-071",
+   "name": "吉備津神社",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市北区",
+   "lat": 34.671447,
+   "lng": 133.850802,
+   "description": "日本唯一的比翼入母屋造本殿為國寶，並以依釜鳴聲占卜吉凶的「鳴釜神事」聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%82%99%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kibitsu Shrine",
+     "description": "A shrine whose twin-gabled main hall, the only one of its kind, is a National Treasure. Fortunes are told by the sound of a cauldron."
+    },
+    "zh-Hant": {
+     "description": "日本唯一的比翼入母屋造本殿為國寶，並以依釜鳴聲占卜吉凶的「鳴釜神事」聞名。"
+    },
+    "zh-Hans": {
+     "description": "日本唯一的比翼入母屋造本殿为国宝，并以依釜鸣声占卜吉凶的「鸣釜神事」闻名。"
+    },
+    "ja": {
+     "description": "全国唯一の比翼入母屋造の本殿は国宝。釜の鳴る音で吉凶を占う鳴釜神事でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-072",
+   "name": "吉備津彦神社",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市北区",
+   "lat": 34.67736,
+   "lng": 133.865379,
+   "description": "位於吉備中山山麓的備前國一宮，本殿為1697年池田綱政所建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%82%99%E6%B4%A5%E5%BD%A6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kibitsuhiko Shrine",
+     "description": "The first shrine of old Bizen Province, at the foot of Mt. Kibi-no-Nakayama, with a main hall completed in 1697."
+    },
+    "zh-Hant": {
+     "description": "位於吉備中山山麓的備前國一宮，本殿為1697年池田綱政所建。"
+    },
+    "zh-Hans": {
+     "description": "位于吉备中山山麓的备前国一宫，本殿为1697年池田纲政所建。"
+    },
+    "ja": {
+     "description": "吉備の中山のふもとに鎮座する備前国一宮。本殿は元禄10年、池田綱政の時代の造営。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-073",
+   "name": "嚴島神社",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.296022,
+   "lng": 132.319894,
+   "description": "相傳由平清盛奠定今日規模的海上神社，本殿與迴廊等為國寶，海中立有高16公尺的大鳥居。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itsukushima Shrine",
+     "description": "A shrine built over the sea, given its present scale by Taira no Kiyomori, with National Treasure halls and a 16 m gate in the water."
+    },
+    "zh-Hant": {
+     "description": "相傳由平清盛奠定今日規模的海上神社，本殿與迴廊等為國寶，海中立有高16公尺的大鳥居。"
+    },
+    "zh-Hans": {
+     "description": "相传由平清盛奠定今日规模的海上神社，本殿与回廊等为国宝，海中立有高16公尺的大鸟居。"
+    },
+    "ja": {
+     "description": "平清盛が今に伝わる海上の社殿を整えた神社。本殿や回廊は国宝で、海中に高さ16mの大鳥居が立つ。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-074",
+   "name": "玉祖神社",
+   "prefecture": "山口県",
+   "address": "山口県防府市",
+   "lat": 34.057677,
+   "lng": 131.533656,
+   "description": "周防國一宮，供奉製作勾玉之神，受珠寶、眼鏡業者信仰，也相傳是黑柏雞的發祥地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E7%A5%96%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tamanooya Shrine",
+     "description": "The first shrine of old Suo Province, dedicated to the god who made sacred jewels and honoured by jewellers and opticians."
+    },
+    "zh-Hant": {
+     "description": "周防國一宮，供奉製作勾玉之神，受珠寶、眼鏡業者信仰，也相傳是黑柏雞的發祥地。"
+    },
+    "zh-Hans": {
+     "description": "周防国一宫，供奉制作勾玉之神，受珠宝、眼镜业者信仰，也相传是黑柏鸡的发祥地。"
+    },
+    "ja": {
+     "description": "周防国の一宮。勾玉を作った神を祀り、宝石や眼鏡の関係者が信仰する。黒柏鶏発祥の地ともいわれる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-075",
+   "name": "住吉神社",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 33.999783,
+   "lng": 130.956868,
+   "description": "長門國一宮，日本三大住吉之一，1370年由大內弘世興建、五殿相連的本殿為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE_%28%E4%B8%8B%E9%96%A2%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumiyoshi Shrine (Shimonoseki)",
+     "description": "The first shrine of old Nagato Province. Its main hall, five sanctuaries in a row built in 1370, is a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "長門國一宮，日本三大住吉之一，1370年由大內弘世興建、五殿相連的本殿為國寶。"
+    },
+    "zh-Hans": {
+     "description": "长门国一宫，日本三大住吉之一，1370年由大内弘世兴建、五殿相连的本殿为国宝。"
+    },
+    "ja": {
+     "description": "長門国の一宮で、日本三大住吉の一つ。応安3年に大内弘世が造営した五殿の連なる本殿は国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-076",
+   "name": "赤間神宮",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 33.959703,
+   "lng": 130.948693,
+   "description": "祭祀於壇之浦投海的安德天皇，設有龍宮造型的水天門，也是「無耳芳一」故事的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E9%96%93%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akama Jingu Shrine",
+     "description": "A shrine to the child emperor Antoku, drowned at Dannoura, with a sea-palace style gate and ties to the tale of Hoichi the Earless."
+    },
+    "zh-Hant": {
+     "description": "祭祀於壇之浦投海的安德天皇，設有龍宮造型的水天門，也是「無耳芳一」故事的舞台。"
+    },
+    "zh-Hans": {
+     "description": "祭祀于坛之浦投海的安德天皇，设有龙宫造型的水天门，也是「无耳芳一」故事的舞台。"
+    },
+    "ja": {
+     "description": "壇ノ浦で入水した安徳天皇を祀る。竜宮造の水天門が立ち、『耳なし芳一』の舞台としても知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-077",
+   "name": "宇倍神社",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.480939,
+   "lng": 134.268754,
+   "description": "因幡國的一宮，祭祀長壽之神武內宿禰。1899年社殿成為日本首座登上紙幣圖案的神社，也被奉為財運之神。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%80%8D%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ube Shrine",
+     "description": "The chief shrine of old Inaba, dedicated to the long-lived Takenouchi no Sukune. In 1899 it became the first shrine shown on a Japanese banknote."
+    },
+    "zh-Hant": {
+     "description": "因幡國的一宮，祭祀長壽之神武內宿禰。1899年社殿成為日本首座登上紙幣圖案的神社，也被奉為財運之神。"
+    },
+    "zh-Hans": {
+     "description": "因幡国的一宫，祭祀长寿之神武内宿祢。1899年社殿成为日本首座登上纸币图案的神社，也被奉为财运之神。"
+    },
+    "ja": {
+     "description": "因幡国の一宮で、長寿の神・武内宿禰を祀る。1899年に神社として初めて紙幣の図案となり、金運の神ともされる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-078",
+   "name": "出雲大社",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.401944,
+   "lng": 132.685444,
+   "description": "供奉大國主神、眾神十月齊聚的古社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumo Taisha",
+     "description": "The ancient shrine where all the gods are said to gather each autumn."
+    },
+    "zh-Hant": {
+     "description": "供奉大國主神、眾神十月齊聚的古社。"
+    },
+    "zh-Hans": {
+     "description": "供奉大国主神、众神十月齐聚的古社。"
+    },
+    "ja": {
+     "description": "大国主神をまつり、旧暦10月に神々が集うと伝わる社。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-079",
+   "name": "物部神社",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.154805,
+   "lng": 132.513153,
+   "description": "石見國的一宮，祭祀物部氏始祖宇摩志麻遲命。相傳祂乘鶴降臨，因此以背負紅日的鶴為神紋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%A9%E9%83%A8%E7%A5%9E%E7%A4%BE_%28%E5%A4%A7%E7%94%B0%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mononobe Shrine",
+     "description": "The chief shrine of old Iwami, dedicated to the first head of the Mononobe clan, who in legend came down riding a crane."
+    },
+    "zh-Hant": {
+     "description": "石見國的一宮，祭祀物部氏始祖宇摩志麻遲命。相傳祂乘鶴降臨，因此以背負紅日的鶴為神紋。"
+    },
+    "zh-Hans": {
+     "description": "石见国的一宫，祭祀物部氏始祖宇摩志麻迟命。相传祂乘鹤降临，因此以背负红日的鹤为神纹。"
+    },
+    "ja": {
+     "description": "石見国の一宮で、物部氏の初代・宇摩志麻遅命を祀る。鶴に乗って降臨したという伝承から、日を負う鶴を神紋とする。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-080",
+   "name": "水若酢神社",
+   "prefecture": "島根県",
+   "address": "島根県隠岐の島町",
+   "lat": 36.280121,
+   "lng": 133.248817,
+   "description": "隱岐國一宮，本殿為獨特的「隱岐造」建築，列為國家重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%8B%A5%E9%85%A2%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mizuwakasu Shrine",
+     "description": "The first shrine of old Oki Province, with a main hall in the islands' own Oki style, an Important Cultural Property."
+    },
+    "zh-Hant": {
+     "description": "隱岐國一宮，本殿為獨特的「隱岐造」建築，列為國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "隐岐国一宫，本殿为独特的「隐岐造」建筑，列为国家重要文化财。"
+    },
+    "ja": {
+     "description": "隠岐国の一宮。「隠岐造」と呼ばれる独特な様式の本殿は、国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-081",
+   "name": "忌部神社",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.060259,
+   "lng": 134.54573,
+   "description": "祭祀阿波忌部氏祖神天日鷲命，該氏族以向天皇即位大嘗祭進獻麻織物而聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BF%8C%E9%83%A8%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inbe Shrine",
+     "description": "A shrine to the ancestral god of the Inbe clan, who supplied hemp cloth for the enthronement rites of emperors."
+    },
+    "zh-Hant": {
+     "description": "祭祀阿波忌部氏祖神天日鷲命，該氏族以向天皇即位大嘗祭進獻麻織物而聞名。"
+    },
+    "zh-Hans": {
+     "description": "祭祀阿波忌部氏祖神天日鹫命，该氏族以向天皇即位大尝祭进献麻织物而闻名。"
+    },
+    "ja": {
+     "description": "阿波忌部氏の祖神・天日鷲命を祀る。忌部氏は天皇即位の大嘗祭に麻の織物を納めてきた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-082",
+   "name": "金刀比羅宮",
+   "prefecture": "香川県",
+   "address": "香川県琴平町",
+   "lat": 34.183988,
+   "lng": 133.80939,
+   "description": "暱稱「金毘羅神」、受航海者信仰的神社，位於象頭山山腰，至奧社的石階共1368級。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%88%80%E6%AF%94%E7%BE%85%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kotohiragu Shrine",
+     "description": "A mountainside shrine to the guardian of seafarers, fondly called Konpira-san, with 1,368 stone steps up to its inner shrine."
+    },
+    "zh-Hant": {
+     "description": "暱稱「金毘羅神」、受航海者信仰的神社，位於象頭山山腰，至奧社的石階共1368級。"
+    },
+    "zh-Hans": {
+     "description": "暱称「金毘罗神」、受航海者信仰的神社，位于象头山山腰，至奥社的石阶共1368级。"
+    },
+    "ja": {
+     "description": "「こんぴらさん」と呼ばれる海の守り神。象頭山の中腹に立ち、奥社まで1368段の石段が続く。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-083",
+   "name": "田村神社",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.286785,
+   "lng": 134.027939,
+   "description": "建於湧泉之上、信仰水神的讚岐國一宮，週日早市的烏龍麵也很有名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E7%A5%9E%E7%A4%BE_%28%E9%AB%98%E6%9D%BE%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tamura Shrine",
+     "description": "The first shrine of old Sanuki Province, built over a spring sacred to a water god. Its Sunday market is known for udon."
+    },
+    "zh-Hant": {
+     "description": "建於湧泉之上、信仰水神的讚岐國一宮，週日早市的烏龍麵也很有名。"
+    },
+    "zh-Hans": {
+     "description": "建于涌泉之上、信仰水神的赞岐国一宫，周日早市的乌龙面也很有名。"
+    },
+    "ja": {
+     "description": "湧水の上に奥殿が立つ、水神信仰の讃岐国一宮。日曜朝市の讃岐うどんでも知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-084",
+   "name": "土佐神社",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.589458,
+   "lng": 133.577132,
+   "description": "昔日土佐國的大社。戰國大名長宗我部元親所建的社殿，與土佐藩主山內忠義所建的樓門皆為重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E4%BD%90%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tosa Shrine",
+     "description": "An ancient shrine whose main halls were built by the warlord Chosokabe Motochika. They are Important Cultural Properties."
+    },
+    "zh-Hant": {
+     "description": "昔日土佐國的大社。戰國大名長宗我部元親所建的社殿，與土佐藩主山內忠義所建的樓門皆為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "昔日土佐国的大社。战国大名长宗我部元亲所建的社殿，与土佐藩主山内忠义所建的楼门皆为重要文化财。"
+    },
+    "ja": {
+     "description": "土佐国で唯一の大社とされた古社。長宗我部元親が造営した社殿と、山内忠義による楼門・鼓楼は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-085",
+   "name": "大山祇神社",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.247887,
+   "lng": 133.005712,
+   "description": "全國大山積神社的總本社，以收藏大量武具聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%A5%87%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyamazumi Shrine",
+     "description": "The head shrine of all those dedicated to Oyamazumi, known for its collection of arms and armour."
+    },
+    "zh-Hant": {
+     "description": "全國大山積神社的總本社，以收藏大量武具聞名。"
+    },
+    "zh-Hans": {
+     "description": "全国大山积神社的总本社，以收藏大量武具闻名。"
+    },
+    "ja": {
+     "description": "大山積神をまつる全国の神社の総本社。武具の収蔵で知られる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-086",
+   "name": "筥崎宮",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市東区",
+   "lat": 33.617503,
+   "lng": 130.41535,
+   "description": "日本三大八幡宮之一。樓門懸有「敵國降伏」匾額，源自元寇時龜山上皇的祈願。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%A5%E5%B4%8E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakozaki Shrine",
+     "description": "One of Japan's three great Hachiman shrines. A plaque on its gate recalls prayers for victory over the Mongol invaders."
+    },
+    "zh-Hant": {
+     "description": "日本三大八幡宮之一。樓門懸有「敵國降伏」匾額，源自元寇時龜山上皇的祈願。"
+    },
+    "zh-Hans": {
+     "description": "日本三大八幡宫之一。楼门悬有「敌国降伏」匾额，源自元寇时龟山上皇的祈愿。"
+    },
+    "ja": {
+     "description": "日本三大八幡宮の一つ。楼門に、元寇のとき亀山上皇が祈願した「敵国降伏」の額が掲げられている。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-087",
+   "name": "香椎宮",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市東区",
+   "lat": 33.65362,
+   "lng": 130.45271,
+   "description": "祀奉仲哀天皇與神功皇后，起源於古代靈廟。本殿為獨特的「香椎造」建築，屬重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%A4%8E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kashii Shrine",
+     "description": "A shrine to Emperor Chuai and Empress Jingu that began as a mausoleum, with a main hall in a style all its own."
+    },
+    "zh-Hant": {
+     "description": "祀奉仲哀天皇與神功皇后，起源於古代靈廟。本殿為獨特的「香椎造」建築，屬重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "祀奉仲哀天皇与神功皇后，起源于古代灵庙。本殿为独特的「香椎造」建筑，属重要文化财。"
+    },
+    "ja": {
+     "description": "仲哀天皇と神功皇后をまつる。古代の霊廟が始まりで、「香椎造」と呼ばれる独特の本殿は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-088",
+   "name": "宗像大社",
+   "prefecture": "福岡県",
+   "address": "福岡県宗像市",
+   "lat": 33.830241,
+   "lng": 130.514542,
+   "description": "由沖之島、大島與本土三宮組成的神社，祀奉宗像三女神。沖之島出土的約8萬件文物為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E5%83%8F%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Munakata Taisha",
+     "description": "Three shrines, on two islands and the mainland, to three sister goddesses. Some 80,000 finds from Okinoshima are National Treasures."
+    },
+    "zh-Hant": {
+     "description": "由沖之島、大島與本土三宮組成的神社，祀奉宗像三女神。沖之島出土的約8萬件文物為國寶。"
+    },
+    "zh-Hans": {
+     "description": "由冲之岛、大岛与本土三宫组成的神社，祀奉宗像三女神。冲之岛出土的约8万件文物为国宝。"
+    },
+    "ja": {
+     "description": "沖ノ島の沖津宮、大島の中津宮、本土の辺津宮の三社に宗像三女神をまつる。沖ノ島の出土品約8万点は国宝。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-089",
+   "name": "宮地嶽神社",
+   "prefecture": "福岡県",
+   "address": "福岡県福津市",
+   "lat": 33.780017,
+   "lng": 130.485876,
+   "description": "以巨大注連繩聞名的開運神社。每年兩度，夕陽會落在參道盡頭的海上，形成「光之道」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9C%B0%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyajidake Shrine",
+     "description": "A shrine of good fortune with a huge sacred rope. Twice a year the sun sets in line with its approach, the Path of Light."
+    },
+    "zh-Hant": {
+     "description": "以巨大注連繩聞名的開運神社。每年兩度，夕陽會落在參道盡頭的海上，形成「光之道」。"
+    },
+    "zh-Hans": {
+     "description": "以巨大注连绳闻名的开运神社。每年两度，夕阳会落在参道尽头的海上，形成「光之道」。"
+    },
+    "ja": {
+     "description": "巨大な注連縄で知られる開運の神社。年に2度、参道の延長線上の海に夕日が沈み、「光の道」が現れる。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-090",
+   "name": "田島神社",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.555803,
+   "lng": 129.89054,
+   "description": "坐落於加部島的古社，為《延喜式》所載肥前國唯一的名神大社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tashima Shrine",
+     "description": "An ancient shrine on Kabe Island, the only one in Hizen Province given the highest rank in a 10th-century register."
+    },
+    "zh-Hant": {
+     "description": "坐落於加部島的古社，為《延喜式》所載肥前國唯一的名神大社。"
+    },
+    "zh-Hans": {
+     "description": "坐落于加部岛的古社，为《延喜式》所载肥前国唯一的名神大社。"
+    },
+    "ja": {
+     "description": "呼子の加部島に鎮座する古社。延喜式で肥前国唯一の名神大社とされた。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-091",
+   "name": "祐徳稲荷神社",
+   "prefecture": "佐賀県",
+   "address": "佐賀県鹿島市",
+   "lat": 33.074397,
+   "lng": 130.108065,
+   "description": "日本三大稻荷之一，祈求生意興隆的神社。塗漆本殿立於117級石階上的高台，樓門仿日光陽明門。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%90%E5%BE%B3%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yutoku Inari Shrine",
+     "description": "One of Japan's three great Inari shrines, with a lacquered main hall raised on a tall stage at the top of 117 steps."
+    },
+    "zh-Hant": {
+     "description": "日本三大稻荷之一，祈求生意興隆的神社。塗漆本殿立於117級石階上的高台，樓門仿日光陽明門。"
+    },
+    "zh-Hans": {
+     "description": "日本三大稻荷之一，祈求生意兴隆的神社。涂漆本殿立于117级石阶上的高台，楼门仿日光阳明门。"
+    },
+    "ja": {
+     "description": "日本三大稲荷の一つ。総漆塗りの本殿は117段の階段の上の舞台に立ち、楼門は日光の陽明門を模す。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-092",
+   "name": "諏訪神社",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.754077,
+   "lng": 129.881895,
+   "description": "以10月7日至9日的例祭「長崎宮日節」聞名的神社，祭典自1634年起奉獻舞蹈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8E%AE%E8%A5%BF%E5%A4%A7%E7%A4%BE%E8%AB%8F%E8%A8%AA%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Suwa Shrine",
+     "description": "The shrine behind Nagasaki Kunchi, a festival of dances held from 7 to 9 October since 1634."
+    },
+    "zh-Hant": {
+     "description": "以10月7日至9日的例祭「長崎宮日節」聞名的神社，祭典自1634年起奉獻舞蹈。"
+    },
+    "zh-Hans": {
+     "description": "以10月7日至9日的例祭「长崎宫日节」闻名的神社，祭典自1634年起奉献舞蹈。"
+    },
+    "ja": {
+     "description": "10月7日から9日の例祭「長崎くんち」で知られる神社。1634年に踊りの奉納が始まった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-093",
+   "name": "阿蘇神社",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇市",
+   "lat": 32.947708,
+   "lng": 131.116116,
+   "description": "主祭神為健磐龍命的古社，18公尺高的樓門列日本三大樓門之一。2016年地震中倒塌，2023年修復完成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aso Shrine",
+     "description": "An ancient shrine whose 18 m tower gate is counted among Japan's three greatest. Toppled by the 2016 earthquake, it was restored in 2023."
+    },
+    "zh-Hant": {
+     "description": "主祭神為健磐龍命的古社，18公尺高的樓門列日本三大樓門之一。2016年地震中倒塌，2023年修復完成。"
+    },
+    "zh-Hans": {
+     "description": "主祭神为健磐龙命的古社，18公尺高的楼门列日本三大楼门之一。2016年地震中倒塌，2023年修复完成。"
+    },
+    "ja": {
+     "description": "健磐龍命をまつる古社。高さ18mの楼門は日本三大楼門の一つに数えられる。2016年の地震で倒壊し、2023年に復旧した。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-094",
+   "name": "柞原八幡宮",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.238345,
+   "lng": 131.550876,
+   "description": "相傳創建於平安時代、源自宇佐八幡的神社，本殿、樓門與迴廊等10棟建築為國家重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%9E%E5%8E%9F%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yusuhara Hachimangu Shrine",
+     "description": "A shrine said to have been founded in the 9th century after an oracle from Usa Hachiman. Ten of its buildings are Important Cultural Properties."
+    },
+    "zh-Hant": {
+     "description": "相傳創建於平安時代、源自宇佐八幡的神社，本殿、樓門與迴廊等10棟建築為國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "相传创建于平安时代、源自宇佐八幡的神社，本殿、楼门与回廊等10栋建筑为国家重要文化财。"
+    },
+    "ja": {
+     "description": "平安時代に宇佐八幡の神託を受けて創建されたと伝わる神社。本殿や楼門、回廊など10棟が国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-095",
+   "name": "宇佐神宮",
+   "prefecture": "大分県",
+   "address": "大分県宇佐市",
+   "lat": 33.526019,
+   "lng": 131.374627,
+   "description": "全國約44,000座八幡宮的總本社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%BD%90%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usa Jingu",
+     "description": "The head shrine of Japan's roughly 44,000 Hachiman shrines."
+    },
+    "zh-Hant": {
+     "description": "全國約44,000座八幡宮的總本社。"
+    },
+    "zh-Hans": {
+     "description": "全国约44,000座八幡宫的总本社。"
+    },
+    "ja": {
+     "description": "全国に約44,000社ある八幡宮の総本社。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-096",
+   "name": "鵜戸神宮",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.649165,
+   "lng": 131.466117,
+   "description": "本殿坐落於日向灘斷崖洞窟中的神社，須沿崖壁石階向下參拜，是少見的「下行宮」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B5%9C%E6%88%B8%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Udo Jingu",
+     "description": "A shrine whose main hall stands inside a sea cave in a cliff above the Pacific. Unusually, visitors walk down the steps to reach it."
+    },
+    "zh-Hant": {
+     "description": "本殿坐落於日向灘斷崖洞窟中的神社，須沿崖壁石階向下參拜，是少見的「下行宮」。"
+    },
+    "zh-Hans": {
+     "description": "本殿坐落于日向滩断崖洞窟中的神社，须沿崖壁石阶向下参拜，是少见的「下行宫」。"
+    },
+    "ja": {
+     "description": "日向灘に面した断崖の岩窟の中に本殿がある。崖沿いの石段を下りて参拝する、珍しい「下り宮」。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-097",
+   "name": "宮崎神宮",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.934997,
+   "lng": 131.424271,
+   "description": "祭祀神武天皇，社傳為其東征前宮居之地，當地人暱稱「神武樣」。境內的大白藤為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyazaki Jingu",
+     "description": "A shrine to Emperor Jimmu on the spot where he is said to have lived before setting out east. Its great white wisteria is a natural monument."
+    },
+    "zh-Hant": {
+     "description": "祭祀神武天皇，社傳為其東征前宮居之地，當地人暱稱「神武樣」。境內的大白藤為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "祭祀神武天皇，社传为其东征前宫居之地，当地人暱称「神武样」。境内的大白藤为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "神武天皇をまつり、東征の前に宮を営んだ地と伝わる。地元では「神武さま」と親しまれ、境内のオオシラフジは国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-098",
+   "name": "鹿児島神宮",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.753624,
+   "lng": 130.737968,
+   "description": "供奉山幸彥（彥火火出見尊）與豐玉姬的古社，古代南九州地位最高的式內大社。本殿等為國家重要文化財。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagoshima Jingu",
+     "description": "The highest-ranked shrine of ancient southern Kyushu, dedicated to the god Hikohohodemi and the sea princess Toyotama."
+    },
+    "zh-Hant": {
+     "description": "供奉山幸彥（彥火火出見尊）與豐玉姬的古社，古代南九州地位最高的式內大社。本殿等為國家重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "供奉山幸彦（彦火火出见尊）与丰玉姬的古社，古代南九州地位最高的式内大社。本殿等为国家重要文化财。"
+    },
+    "ja": {
+     "description": "山幸彦として知られる彦火火出見尊と豊玉姫をまつる。古代の南九州で最も格の高い式内社で、本殿や拝殿などは国の重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-099",
+   "name": "霧島神宮",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県霧島市",
+   "lat": 31.855085,
+   "lng": 130.870414,
+   "description": "主祀瓊瓊杵尊，相傳6世紀創建於高千穗峰附近。本殿、幣殿與拜殿於2022年指定為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kirishima Jingu",
+     "description": "A shrine to Ninigi, grandson of the sun goddess. Its main halls became a National Treasure in 2022."
+    },
+    "zh-Hant": {
+     "description": "主祀瓊瓊杵尊，相傳6世紀創建於高千穗峰附近。本殿、幣殿與拜殿於2022年指定為國寶。"
+    },
+    "zh-Hans": {
+     "description": "主祀琼琼杵尊，相传6世纪创建于高千穗峰附近。本殿、币殿与拜殿于2022年指定为国宝。"
+    },
+    "ja": {
+     "description": "天孫ニニギノミコトをまつる神社。はじめは高千穂峰の近くに建てられたと伝わる。本殿・幣殿・拝殿は2022年に国宝となった。"
+    }
+   }
+  },
+  {
+   "id": "nihon-jinja-100",
+   "name": "枚聞神社",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県指宿市",
+   "lat": 31.207873,
+   "lng": 130.539771,
+   "description": "薩摩國一宮，一般認為源自以開聞岳為神體的山岳信仰，位於其北麓。附近有相傳日本最古老的井「玉之井」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9E%9A%E8%81%9E%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirasaki Shrine",
+     "description": "The chief shrine of old Satsuma Province, at the northern foot of Mount Kaimon, the volcano first worshipped here as a god."
+    },
+    "zh-Hant": {
+     "description": "薩摩國一宮，一般認為源自以開聞岳為神體的山岳信仰，位於其北麓。附近有相傳日本最古老的井「玉之井」。"
+    },
+    "zh-Hans": {
+     "description": "萨摩国一宫，一般认为源自以开闻岳为神体的山岳信仰，位于其北麓。附近有相传日本最古老的井「玉之井」。"
+    },
+    "ja": {
+     "description": "薩摩国一宮。開聞岳を神体とする山岳信仰に始まるとみられ、その北のふもとに立つ。近くに日本最古の井戸といわれる「玉の井」がある。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2888 @@
+{
+ "id": "canon-pia-sakura",
+ "name": "桜の名所 100選",
+ "description": "由「Pia」旗下的休閒團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的全國賞櫻景點。名為百選，實際收錄106處，與日本櫻花協會的「櫻花名所100選」不同。",
+ "source_urls": [
+  "https://j100s.com/sakuranomeisyo.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由「Pia」旗下的休閒團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的全國賞櫻景點。名為百選，實際收錄106處，與日本櫻花協會的「櫻花名所100選」不同。"
+  },
+  "zh-Hans": {
+   "description": "由「Pia」旗下的休闲团队挑选，刊登于佳能会员网站「CANON iMAGE GATEWAY」的全国赏樱景点。名为百选，实际收录106处，与日本樱花协会的「樱花名所100选」不同。"
+  },
+  "en": {
+   "name": "Cherry Blossom Spots 100 (Canon and Pia)",
+   "description": "Cherry blossom spots across Japan picked by the Pia Leisure Group for the Canon iMAGE GATEWAY website. It has 106 places and is not the Japan Cherry Blossom Association list."
+  },
+  "ja": {
+   "description": "ぴあレジャーグループが選び、「CANON iMAGE GATEWAY」に掲載した全国のお花見スポット。名称は100選だが106か所あり、日本さくらの会の「日本さくら名所100選」とは別のもの。",
+   "name": "桜の名所 100選"
+  }
+ },
+ "places": [
+  {
+   "id": "canon-pia-sakura-001",
+   "name": "二十間道路桜並木",
+   "prefecture": "北海道",
+   "address": "北海道新ひだか町",
+   "lat": 42.39567,
+   "lng": 142.44231,
+   "description": "長約7公里、寬36公尺的櫻花大道，貫穿馬產地日高的田園風景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E9%96%93%E9%81%93%E8%B7%AF%E6%A1%9C%E4%B8%A6%E6%9C%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nijukken Road Cherry Trees",
+     "description": "A 7 km avenue of cherry trees, 36 m wide, running through the horse-breeding country of Hidaka."
+    },
+    "zh-Hant": {
+     "description": "長約7公里、寬36公尺的櫻花大道，貫穿馬產地日高的田園風景。"
+    },
+    "zh-Hans": {
+     "description": "长约7公里、宽36公尺的樱花大道，贯穿马产地日高的田园风景。"
+    },
+    "ja": {
+     "description": "長さ約7km、幅36mの桜並木道。馬産地・日高ののどかな風景の中をまっすぐ延びる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-002",
+   "name": "五稜郭公園",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.7969,
+   "lng": 140.756961,
+   "description": "幕末築成的星形要塞，約1600株櫻花環繞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E7%A8%9C%E9%83%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goryokaku Park",
+     "description": "A star-shaped fort of the 1860s ringed by some 1,600 cherry trees."
+    },
+    "zh-Hant": {
+     "description": "幕末築成的星形要塞，約1600株櫻花環繞。"
+    },
+    "zh-Hans": {
+     "description": "幕末筑成的星形要塞，约1600株樱花环绕。"
+    },
+    "ja": {
+     "description": "江戸末期に築かれた星形の城郭。約1600本の桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-003",
+   "name": "津軽鉄道 芦野公園駅付近",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市",
+   "lat": 40.91232,
+   "lng": 140.45136,
+   "description": "津輕鐵道蘆野公園站緊鄰賞櫻名所，花季時形成櫻花隧道；開業時的木造站舍現為咖啡館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E9%87%8E%E5%85%AC%E5%9C%92%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashino-Koen Station, Tsugaru Railway",
+     "description": "A Tsugaru Railway stop beside a park famous for cherry blossom, which arches over the station in spring. The old wooden station is a cafe."
+    },
+    "zh-Hant": {
+     "description": "津輕鐵道蘆野公園站緊鄰賞櫻名所，花季時形成櫻花隧道；開業時的木造站舍現為咖啡館。"
+    },
+    "zh-Hans": {
+     "description": "津轻铁道芦野公园站紧邻赏樱名所，花季时形成樱花隧道；开业时的木造站舍现为咖啡馆。"
+    },
+    "ja": {
+     "description": "桜の名所・芦野公園に隣り合う津軽鉄道の駅。花の時期は桜のトンネルができ、開業時の木造駅舎は喫茶店になっている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-004",
+   "name": "弘前公園(鷹揚園)",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.608028,
+   "lng": 140.463806,
+   "description": "弘前城所在的公園，約有2,600棵櫻花，春天舉辦弘前櫻花祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Park",
+     "description": "The grounds of Hirosaki Castle, with about 2,600 cherry trees and a well-known spring festival."
+    },
+    "zh-Hant": {
+     "description": "弘前城所在的公園，約有2,600棵櫻花，春天舉辦弘前櫻花祭。"
+    },
+    "zh-Hans": {
+     "description": "弘前城所在的公园，约有2,600棵樱花，春天举办弘前樱花祭。"
+    },
+    "ja": {
+     "description": "弘前城のある公園。約2,600本の桜があり、春に弘前さくらまつりが開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-005",
+   "name": "北上市立公園展勝地",
+   "prefecture": "岩手県",
+   "address": "岩手県北上市",
+   "lat": 39.280992,
+   "lng": 141.12925,
+   "description": "北上川畔約1萬棵櫻花的名勝，染井吉野櫻並木綿延約2公里，為陸奧三大櫻花名所之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B8%8A%E5%B8%82%E7%AB%8B%E5%85%AC%E5%9C%92%E5%B1%95%E5%8B%9D%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenshochi Park",
+     "description": "About 10,000 cherry trees by the Kitakami River, including a 2 km avenue. One of the three great cherry spots of northern Tohoku."
+    },
+    "zh-Hant": {
+     "description": "北上川畔約1萬棵櫻花的名勝，染井吉野櫻並木綿延約2公里，為陸奧三大櫻花名所之一。"
+    },
+    "zh-Hans": {
+     "description": "北上川畔约1万棵樱花的名胜，染井吉野樱并木绵延约2公里，为陆奥三大樱花名所之一。"
+    },
+    "ja": {
+     "description": "北上川沿いに約1万本の桜が咲く。ソメイヨシノの並木は約2km続き、みちのく三大桜名所の一つ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-006",
+   "name": "小岩井農場の一本桜",
+   "prefecture": "岩手県",
+   "address": "岩手県雫石町",
+   "lat": 39.75428,
+   "lng": 141.00523,
+   "description": "小岩井農場牧草地中的一株江戶彼岸櫻，據傳是明治40年代（1907至1912年）為替牛隻遮陽而種。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koiwai Farm Lone Cherry Tree",
+     "description": "A lone old cherry in a meadow at Koiwai Farm, said to have been planted in the early 1900s to give cattle shade."
+    },
+    "zh-Hant": {
+     "description": "小岩井農場牧草地中的一株江戶彼岸櫻，據傳是明治40年代（1907至1912年）為替牛隻遮陽而種。"
+    },
+    "zh-Hans": {
+     "description": "小岩井农场牧草地中的一株江户彼岸樱，据传是明治40年代（1907至1912年）为替牛只遮阳而种。"
+    },
+    "ja": {
+     "description": "小岩井農場の牧草地に立つエドヒガンの古木。明治40年代に、牛の日陰をつくるために植えられたとされる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-007",
+   "name": "白石川堤一目千本桜",
+   "prefecture": "宮城県",
+   "address": "宮城県大河原町、宮城県柴田町",
+   "lat": 38.06187,
+   "lng": 140.77071,
+   "description": "白石川堤防上綿延約1200株的櫻花林蔭道，始於1923年捐贈種植的千餘株染井吉野櫻。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiroishi River Hitome Senbonzakura",
+     "description": "About 1,200 cherry trees along the banks of the Shiroishi River, begun with over 1,000 saplings donated in 1923."
+    },
+    "zh-Hant": {
+     "description": "白石川堤防上綿延約1200株的櫻花林蔭道，始於1923年捐贈種植的千餘株染井吉野櫻。"
+    },
+    "zh-Hans": {
+     "description": "白石川堤防上绵延约1200株的樱花林荫道，始于1923年捐赠种植的千余株染井吉野樱。"
+    },
+    "ja": {
+     "description": "白石川の堤に約1200本が続く桜並木。1923年に寄贈された1000本余りのソメイヨシノに始まる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-008",
+   "name": "志波彦神社・鹽竈神社",
+   "prefecture": "宮城県",
+   "address": "宮城県塩竈市",
+   "lat": 38.31918,
+   "lng": 141.01265,
+   "description": "志波彥神社與鹽竈神社同在一處境內，後者為陸奧國一宮。境內的鹽竈櫻為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B9%BD%E7%AB%88%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiogama Shrine and Shiwahiko Shrine",
+     "description": "Two shrines on one hilltop site. Shiogama was the first shrine of Mutsu Province, and its cherry trees are a Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "志波彥神社與鹽竈神社同在一處境內，後者為陸奧國一宮。境內的鹽竈櫻為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "志波彦神社与盐灶神社同在一处境内，后者为陆奥国一宫。境内的盐灶樱为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "志波彦神社と鹽竈神社が同じ境内に鎮座する。鹽竈神社は陸奥国一宮で、境内の塩竈桜は国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-009",
+   "name": "桧木内川堤のソメイヨシノ",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.59965,
+   "lng": 140.55863,
+   "description": "角館檜木內川左岸堤防上成排的染井吉野櫻，為國家名勝。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hinokinai Riverbank Cherry Trees",
+     "description": "A row of Somei Yoshino cherries on the riverbank in Kakunodate, a national Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "角館檜木內川左岸堤防上成排的染井吉野櫻，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "角馆桧木内川左岸堤防上成排的染井吉野樱，为国家名胜。"
+    },
+    "ja": {
+     "description": "角館を流れる桧木内川の左岸の堤に続くソメイヨシノの並木。国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-010",
+   "name": "角館武家屋敷のシダレザクラ",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.59783,
+   "lng": 140.56216,
+   "description": "武家屋敷通兩旁的垂枝櫻，相傳源自從京都帶來的樹苗，為國家天然紀念物。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Weeping Cherries of Kakunodate Samurai District",
+     "description": "Weeping cherries among the samurai houses, said to descend from trees brought from Kyoto, a national Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "武家屋敷通兩旁的垂枝櫻，相傳源自從京都帶來的樹苗，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "武家屋敷通两旁的垂枝樱，相传源自从京都带来的树苗，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "武家屋敷通りを彩るシダレザクラ。京都から持ち込まれたのが始まりと伝わり、国の天然記念物に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-011",
+   "name": "伊佐沢の久保桜",
+   "prefecture": "山形県",
+   "address": "山形県長井市",
+   "lat": 38.09392,
+   "lng": 140.06684,
+   "description": "相傳樹齡約1200年的江戶彼岸櫻古木，為國家天然紀念物，昔日枝展寬廣，又稱「四反櫻」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BD%90%E6%B2%A2%E3%81%AE%E4%B9%85%E4%BF%9D%E3%82%B6%E3%82%AF%E3%83%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kubo-zakura of Isazawa",
+     "description": "An old cherry tree said to be about 1,200 years old, a national Natural Monument, its branches once spreading far wider."
+    },
+    "zh-Hant": {
+     "description": "相傳樹齡約1200年的江戶彼岸櫻古木，為國家天然紀念物，昔日枝展寬廣，又稱「四反櫻」。"
+    },
+    "zh-Hans": {
+     "description": "相传树龄约1200年的江户彼岸樱古木，为国家天然纪念物，昔日枝展宽广，又称「四反樱」。"
+    },
+    "ja": {
+     "description": "樹齢約1200年と伝わるエドヒガンの古木で、国の天然記念物。かつて枝が大きく広がり「四反桜」とも呼ばれた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-012",
+   "name": "三春滝桜",
+   "prefecture": "福島県",
+   "address": "福島県三春町",
+   "lat": 37.408039,
+   "lng": 140.499828,
+   "description": "樹齡推定超過千年的巨大紅枝垂櫻「三春瀧櫻」，為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%98%A5%E6%BB%9D%E6%A1%9C",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miharu Takizakura",
+     "description": "Miharu Takizakura, a giant weeping cherry thought to be over 1,000 years old, a national Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "樹齡推定超過千年的巨大紅枝垂櫻「三春瀧櫻」，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "树龄推定超过千年的巨大红枝垂樱「三春泷樱」，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "推定樹齢1000年を超える枝垂れ桜の巨木「三春滝桜」。国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-013",
+   "name": "花見山公園",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.738661,
+   "lng": 140.49605,
+   "description": "花農免費開放的私有花山，攝影家秋山庄太郎讚為「福島有桃源鄉」，春季花木齊放。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hanamiyama Park",
+     "description": "A flower farmer's hillside opened free to visitors; photographer Shotaro Akiyama called it Fukushima's Shangri-La."
+    },
+    "zh-Hant": {
+     "description": "花農免費開放的私有花山，攝影家秋山庄太郎讚為「福島有桃源鄉」，春季花木齊放。"
+    },
+    "zh-Hans": {
+     "description": "花农免费开放的私有花山，摄影家秋山庄太郎赞为「福岛有桃源乡」，春季花木齐放。"
+    },
+    "ja": {
+     "description": "花き農家が無料で開放する花の山。写真家の秋山庄太郎が「福島に桃源郷あり」とたたえた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-014",
+   "name": "合戦場のしだれ桜",
+   "prefecture": "福島県",
+   "address": "福島県二本松市",
+   "lat": 37.53764,
+   "lng": 140.57956,
+   "description": "位於二本松市舊岩代町的垂枝櫻。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kassenba Weeping Cherry",
+     "description": "Weeping cherry trees in the former town of Iwashiro, now part of Nihonmatsu."
+    },
+    "zh-Hant": {
+     "description": "位於二本松市舊岩代町的垂枝櫻。"
+    },
+    "zh-Hans": {
+     "description": "位于二本松市旧岩代町的垂枝樱。"
+    },
+    "ja": {
+     "description": "二本松市の旧岩代町にあるしだれ桜。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-015",
+   "name": "鶴ヶ城公園",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.487778,
+   "lng": 139.929722,
+   "description": "會津藩的居城若松城遺址，戊辰戰爭的激戰地，如今以櫻花襯托天守。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsurugajo Castle Park",
+     "description": "The site of Aizu-Wakamatsu Castle, scene of fierce fighting in the Boshin War, now ringed with cherry trees."
+    },
+    "zh-Hant": {
+     "description": "會津藩的居城若松城遺址，戊辰戰爭的激戰地，如今以櫻花襯托天守。"
+    },
+    "zh-Hans": {
+     "description": "会津藩的居城若松城遗址，戊辰战争的激战地，如今以樱花衬托天守。"
+    },
+    "ja": {
+     "description": "会津藩の居城で、戊辰戦争の激戦地となった若松城の跡。天守を桜が囲む。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-016",
+   "name": "かみね公園・平和通り",
+   "prefecture": "茨城県",
+   "address": "茨城県日立市",
+   "lat": 36.608944,
+   "lng": 140.657333,
+   "description": "包含動物園與遊樂園的日立市公園，與市區的平和通櫻花並木一同入選。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamine Park and Heiwa-dori",
+     "description": "A Hitachi city park with a zoo and amusement park, selected together with the cherry-lined Heiwa-dori avenue."
+    },
+    "zh-Hant": {
+     "description": "包含動物園與遊樂園的日立市公園，與市區的平和通櫻花並木一同入選。"
+    },
+    "zh-Hans": {
+     "description": "包含动物园与游乐园的日立市公园，与市区的平和通樱花并木一同入选。"
+    },
+    "ja": {
+     "description": "動物園や遊園地のある日立市の公園。市街地の平和通りの桜並木とともに選ばれた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-017",
+   "name": "静峰ふるさと公園",
+   "prefecture": "茨城県",
+   "address": "茨城県那珂市",
+   "lat": 36.501333,
+   "lng": 140.419944,
+   "description": "位於靜神社附近的丘陵，約2,000棵櫻花以八重櫻為主。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B3%B0%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shizumine Park",
+     "description": "A hillside park near Shizu Shrine with about 2,000 cherry trees, mostly double-flowered."
+    },
+    "zh-Hant": {
+     "description": "位於靜神社附近的丘陵，約2,000棵櫻花以八重櫻為主。"
+    },
+    "zh-Hans": {
+     "description": "位于静神社附近的丘陵，约2,000棵樱花以八重樱为主。"
+    },
+    "ja": {
+     "description": "静神社に近い丘陵の公園。約2,000本の桜は主にヤエザクラ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-018",
+   "name": "太平山県立自然公園",
+   "prefecture": "栃木県",
+   "address": "栃木県栃木市",
+   "lat": 36.366667,
+   "lng": 139.6875,
+   "description": "海拔341公尺的太平山一帶，視野開闊的謙信平是春季賞櫻的好去處。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%B1%B1_%28%E6%A0%83%E6%9C%A8%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ohirasan Prefectural Natural Park",
+     "description": "The hills around 341 m Mount Ohira, where the Kenshindaira lookout draws visitors in cherry blossom season."
+    },
+    "zh-Hant": {
+     "description": "海拔341公尺的太平山一帶，視野開闊的謙信平是春季賞櫻的好去處。"
+    },
+    "zh-Hans": {
+     "description": "海拔341公尺的太平山一带，视野开阔的谦信平是春季赏樱的好去处。"
+    },
+    "ja": {
+     "description": "標高341mの太平山の一帯。見晴らしのよい謙信平では、春に花見が楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-019",
+   "name": "真岡鐵道 北真岡駅付近の桜並木",
+   "prefecture": "栃木県",
+   "address": "栃木県真岡市",
+   "lat": 36.44908,
+   "lng": 140.01387,
+   "description": "北真岡車站東側約1公里的沿線，櫻花與油菜花齊放，春季可拍攝蒸汽火車駛過花間的景象。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%9C%9F%E5%B2%A1%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cherry Trees near Kita-Moka Station",
+     "description": "Cherry trees and rapeseed bloom along about 1 km of track, where steam trains pass through the flowers."
+    },
+    "zh-Hant": {
+     "description": "北真岡車站東側約1公里的沿線，櫻花與油菜花齊放，春季可拍攝蒸汽火車駛過花間的景象。"
+    },
+    "zh-Hans": {
+     "description": "北真冈车站东侧约1公里的沿线，樱花与油菜花齐放，春季可拍摄蒸汽火车驶过花间的景象。"
+    },
+    "ja": {
+     "description": "北真岡駅の東側1kmほどに桜と菜の花が咲き、蒸気機関車と花を一緒に写真に収められる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-020",
+   "name": "桜山公園",
+   "prefecture": "群馬県",
+   "address": "群馬県藤岡市",
+   "lat": 36.16169,
+   "lng": 139.02117,
+   "description": "以冬櫻聞名的山頂公園，秋冬之際可同時欣賞櫻花與紅葉，為國家名勝及天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B1%B1_%28%E7%BE%A4%E9%A6%AC%E7%9C%8C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakurayama Park",
+     "description": "A hilltop park known for winter-flowering cherries, which bloom together with the autumn leaves; a national Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "以冬櫻聞名的山頂公園，秋冬之際可同時欣賞櫻花與紅葉，為國家名勝及天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "以冬樱闻名的山顶公园，秋冬之际可同时欣赏樱花与红叶，为国家名胜及天然纪念物。"
+    },
+    "ja": {
+     "description": "冬桜で名高い山上の公園。季節には桜と紅葉が同時に楽しめる。国の名勝・天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-021",
+   "name": "妙義神社しだれ桜",
+   "prefecture": "群馬県",
+   "address": "群馬県富岡市",
+   "lat": 36.30145,
+   "lng": 138.76373,
+   "description": "妙義山東麓的神社，社殿為重要文化財，春季境內垂枝櫻盛開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%BE%A9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Weeping Cherries of Myogi Shrine",
+     "description": "Weeping cherries in the grounds of a shrine at the eastern foot of craggy Mount Myogi, whose halls are Important Cultural Properties."
+    },
+    "zh-Hant": {
+     "description": "妙義山東麓的神社，社殿為重要文化財，春季境內垂枝櫻盛開。"
+    },
+    "zh-Hans": {
+     "description": "妙义山东麓的神社，社殿为重要文化财，春季境内垂枝樱盛开。"
+    },
+    "ja": {
+     "description": "妙義山の東麓に鎮座する神社。社殿は重要文化財で、春はしだれ桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-022",
+   "name": "わたらせ渓谷鐵道 水沼駅付近",
+   "prefecture": "群馬県",
+   "address": "群馬県桐生市",
+   "lat": 36.49984,
+   "lng": 139.27746,
+   "description": "渡良瀨溪谷鐵道水沼車站周邊的賞櫻景點，月台旁附設天然溫泉設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%B2%BC%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mizunuma Station",
+     "description": "Cherry trees around a small railway station in the Watarase valley that has its own hot spring bath beside the platform."
+    },
+    "zh-Hant": {
+     "description": "渡良瀨溪谷鐵道水沼車站周邊的賞櫻景點，月台旁附設天然溫泉設施。"
+    },
+    "zh-Hans": {
+     "description": "渡良濑溪谷铁道水沼车站周边的赏樱景点，月台旁附设天然温泉设施。"
+    },
+    "ja": {
+     "description": "わたらせ渓谷鐵道の水沼駅の周辺に桜が咲く。ホームに天然温泉の施設が併設された駅でもある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-023",
+   "name": "幸手権現堂堤(県営権現堂公園)",
+   "prefecture": "埼玉県",
+   "address": "埼玉県幸手市",
+   "lat": 36.0908,
+   "lng": 139.72493,
+   "description": "中川堤防上約1000棵櫻樹綿延約1公里，另有油菜花、繡球花與約100萬株曼珠沙華依季綻放。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%A9%E7%8F%BE%E5%A0%82%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gongendo Park, Satte",
+     "description": "About 1,000 cherry trees along 1 km of embankment, followed through the year by rapeseed, hydrangeas and spider lilies."
+    },
+    "zh-Hant": {
+     "description": "中川堤防上約1000棵櫻樹綿延約1公里，另有油菜花、繡球花與約100萬株曼珠沙華依季綻放。"
+    },
+    "zh-Hans": {
+     "description": "中川堤防上约1000棵樱树绵延约1公里，另有油菜花、绣球花与约100万株曼珠沙华依季绽放。"
+    },
+    "ja": {
+     "description": "中川の堤に約1km、約1000本の桜並木が続く。菜の花やアジサイ、約100万本の曼珠沙華も季節ごとに咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-024",
+   "name": "石戸蒲ザクラ",
+   "prefecture": "埼玉県",
+   "address": "埼玉県北本市",
+   "lat": 36.00637,
+   "lng": 139.51285,
+   "description": "江戶彼岸櫻與山櫻的自然雜交古樹，名稱據傳源自武將源範賴的別名「蒲冠者」，為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%88%B8%E8%92%B2%E3%82%B6%E3%82%AF%E3%83%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ishido Kabazakura",
+     "description": "An ancient natural hybrid cherry named after the warrior Minamoto no Noriyori, protected as a national Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "江戶彼岸櫻與山櫻的自然雜交古樹，名稱據傳源自武將源範賴的別名「蒲冠者」，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "江户彼岸樱与山樱的自然杂交古树，名称据传源自武将源范赖的别名「蒲冠者」，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "エドヒガンとヤマザクラの自然雑種とされる古木。名は「蒲冠者」源範頼に由来するという。国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-025",
+   "name": "熊谷桜堤",
+   "prefecture": "埼玉県",
+   "address": "埼玉県熊谷市",
+   "lat": 36.13628,
+   "lng": 139.3845,
+   "description": "荒川左岸約2公里的堤防上，種有約500棵櫻花，每年舉辦熊谷櫻花祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E6%A1%9C%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumagaya Sakura Embankment",
+     "description": "About 500 cherry trees along 2 km of the Arakawa embankment, with a festival each spring."
+    },
+    "zh-Hant": {
+     "description": "荒川左岸約2公里的堤防上，種有約500棵櫻花，每年舉辦熊谷櫻花祭。"
+    },
+    "zh-Hans": {
+     "description": "荒川左岸约2公里的堤防上，种有约500棵樱花，每年举办熊谷樱花祭。"
+    },
+    "ja": {
+     "description": "荒川左岸の堤に約2km、約500本の桜が並ぶ。毎年、熊谷さくら祭が開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-026",
+   "name": "泉自然公園",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市若葉区",
+   "lat": 35.576944,
+   "lng": 140.226667,
+   "description": "1969年開園，面積42.5公頃，約七成為樹林，春天除櫻花外還有豬牙花等野花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumi Nature Park",
+     "description": "A 42.5 ha park opened in 1969, about 70 percent woodland, with wildflowers as well as cherries."
+    },
+    "zh-Hant": {
+     "description": "1969年開園，面積42.5公頃，約七成為樹林，春天除櫻花外還有豬牙花等野花。"
+    },
+    "zh-Hans": {
+     "description": "1969年开园，面积42.5公顷，约七成为树林，春天除樱花外还有猪牙花等野花。"
+    },
+    "ja": {
+     "description": "1969年開園、面積42.5ha。敷地の約7割が樹林で、桜のほかカタクリなどの野草も楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-027",
+   "name": "マザー牧場",
+   "prefecture": "千葉県",
+   "address": "千葉県富津市",
+   "lat": 35.245921,
+   "lng": 139.934083,
+   "description": "鬼淚山上的觀光牧場，以四季花卉聞名，春天有櫻花與油菜花田可賞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B6%E3%83%BC%E7%89%A7%E5%A0%B4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mother Farm",
+     "description": "A hilltop tourist farm known for its flowers, with cherry blossoms and fields of rape blossom in spring."
+    },
+    "zh-Hant": {
+     "description": "鬼淚山上的觀光牧場，以四季花卉聞名，春天有櫻花與油菜花田可賞。"
+    },
+    "zh-Hans": {
+     "description": "鬼泪山上的观光牧场，以四季花卉闻名，春天有樱花与油菜花田可赏。"
+    },
+    "ja": {
+     "description": "鬼泪山にある観光牧場。花の名所として知られ、春は桜や菜の花畑が楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-028",
+   "name": "六義園",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.733056,
+   "lng": 139.746667,
+   "description": "柳澤吉保於元祿年間營造的迴遊式庭園，以和歌名勝選出八十八景，春櫻秋楓皆美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rikugien Garden",
+     "description": "A strolling garden built by Yanagisawa Yoshiyasu around 1700, with scenes drawn from classical poetry, cherries and maples."
+    },
+    "zh-Hant": {
+     "description": "柳澤吉保於元祿年間營造的迴遊式庭園，以和歌名勝選出八十八景，春櫻秋楓皆美。"
+    },
+    "zh-Hans": {
+     "description": "柳泽吉保于元禄年间营造的回游式庭园，以和歌名胜选出八十八景，春樱秋枫皆美。"
+    },
+    "ja": {
+     "description": "柳沢吉保が元禄年間に築いた回遊式庭園。和歌の名所にちなむ八十八境を写し、春の桜と秋の紅葉も名高い。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-029",
+   "name": "隅田公園",
+   "prefecture": "東京都",
+   "address": "東京都墨田区、東京都台東区",
+   "lat": 35.71194,
+   "lng": 139.80364,
+   "description": "橫跨台東區與墨田區的隅田川兩岸公園，春天賞櫻、夏天有煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumida Park",
+     "description": "A park on both banks of the Sumida River, busy for cherry blossoms in spring and fireworks in summer."
+    },
+    "zh-Hant": {
+     "description": "橫跨台東區與墨田區的隅田川兩岸公園，春天賞櫻、夏天有煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "横跨台东区与墨田区的隅田川两岸公园，春天赏樱、夏天有烟火大会。"
+    },
+    "ja": {
+     "description": "隅田川をはさんで台東区と墨田区に広がる公園。春は桜、夏は花火大会でにぎわう。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-030",
+   "name": "千鳥ケ淵緑道",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.69094,
+   "lng": 139.74726,
+   "description": "沿皇居西北側護城河而設的步道，櫻花季夜間點燈，也可划船賞花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E9%B3%A5%E3%83%B6%E6%B7%B5",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chidorigafuchi Green Way",
+     "description": "A moatside path by the Imperial Palace, lit up at night in cherry season. Rowing boats can be hired below."
+    },
+    "zh-Hant": {
+     "description": "沿皇居西北側護城河而設的步道，櫻花季夜間點燈，也可划船賞花。"
+    },
+    "zh-Hans": {
+     "description": "沿皇居西北侧护城河而设的步道，樱花季夜间点灯，也可划船赏花。"
+    },
+    "ja": {
+     "description": "皇居北西の堀に沿う桜の名所。花の時期は夜にライトアップされ、ボートからも眺められる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-031",
+   "name": "上野恩賜公園",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.714167,
+   "lng": 139.7725,
+   "description": "美術館、博物館與動物園雲集的賞櫻名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E6%81%A9%E8%B3%9C%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueno Imperial Grant Park",
+     "description": "Cherry blossoms, museums and a zoo in the heart of Tokyo."
+    },
+    "zh-Hant": {
+     "description": "美術館、博物館與動物園雲集的賞櫻名勝。"
+    },
+    "zh-Hans": {
+     "description": "美术馆、博物馆与动物园云集的赏樱名胜。"
+    },
+    "ja": {
+     "description": "美術館や博物館、動物園が集まる桜の名所。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-032",
+   "name": "長興山紹太寺のしだれ桜",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.24389,
+   "lng": 139.1154,
+   "description": "黃檗宗紹太寺舊境內的垂枝櫻，此寺由小田原城主稻葉正則創建，1669年遷至此地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%B9%E5%A4%AA%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Weeping Cherry of Shotaiji Temple",
+     "description": "A weeping cherry tied to Shotaiji, a Zen temple founded by the lord of Odawara and moved here in 1669."
+    },
+    "zh-Hant": {
+     "description": "黃檗宗紹太寺舊境內的垂枝櫻，此寺由小田原城主稻葉正則創建，1669年遷至此地。"
+    },
+    "zh-Hans": {
+     "description": "黄檗宗绍太寺旧境内的垂枝樱，此寺由小田原城主稻叶正则创建，1669年迁至此地。"
+    },
+    "ja": {
+     "description": "黄檗宗の紹太寺ゆかりのしだれ桜。寺は小田原城主の稲葉正則が開き、1669年にこの地へ移った。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-033",
+   "name": "小田原城址公園・城山公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.25075,
+   "lng": 139.154778,
+   "description": "以1960年重建的天守閣為中心，整建自小田原城本丸的公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odawara Castle Park",
+     "description": "A park on the site of Odawara Castle, centred on the keep rebuilt in 1960."
+    },
+    "zh-Hant": {
+     "description": "以1960年重建的天守閣為中心，整建自小田原城本丸的公園。"
+    },
+    "zh-Hans": {
+     "description": "以1960年重建的天守阁为中心，整建自小田原城本丸的公园。"
+    },
+    "ja": {
+     "description": "1960年に復興された天守閣を中心とする、小田原城本丸跡の公園。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-034",
+   "name": "県立三ツ池公園",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市鶴見区",
+   "lat": 35.522889,
+   "lng": 139.660306,
+   "description": "因園內三座江戶時代蓄水池得名，種有35個品種、超過1,000棵櫻花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AB%8B%E4%B8%89%E3%83%84%E6%B1%A0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitsuike Park",
+     "description": "Named after its three Edo-period ponds, the park has over 1,000 cherry trees of 35 varieties."
+    },
+    "zh-Hant": {
+     "description": "因園內三座江戶時代蓄水池得名，種有35個品種、超過1,000棵櫻花。"
+    },
+    "zh-Hans": {
+     "description": "因园内三座江户时代蓄水池得名，种有35个品种、超过1,000棵樱花。"
+    },
+    "ja": {
+     "description": "江戸時代のため池3つが名の由来。35品種、1,000本を超える桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-035",
+   "name": "御殿場線沿線の桜並木",
+   "prefecture": "神奈川県",
+   "address": "神奈川県山北町",
+   "lat": 35.36075,
+   "lng": 139.08017,
+   "description": "山北車站一帶、御殿場線鐵道兩側的櫻花行道樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8C%97%E9%A7%85",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gotemba Line Cherry Trees at Yamakita",
+     "description": "Rows of cherry trees beside the Gotemba Line tracks around Yamakita Station."
+    },
+    "zh-Hant": {
+     "description": "山北車站一帶、御殿場線鐵道兩側的櫻花行道樹。"
+    },
+    "zh-Hans": {
+     "description": "山北车站一带、御殿场线铁道两侧的樱花行道树。"
+    },
+    "ja": {
+     "description": "山北駅の周辺で、御殿場線の線路沿いに続く桜並木。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-036",
+   "name": "大河津分水",
+   "prefecture": "新潟県",
+   "address": "新潟県燕市",
+   "lat": 37.61337,
+   "lng": 138.8425,
+   "description": "將信濃川洪水導入日本海的分水路，全長9.1公里，堤防為賞櫻名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%B3%E6%B4%A5%E5%88%86%E6%B0%B4%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ohkouzu Diversion Channel",
+     "description": "A 9.1 km channel that carries Shinano River floodwater to the Sea of Japan, with cherry trees on its banks."
+    },
+    "zh-Hant": {
+     "description": "將信濃川洪水導入日本海的分水路，全長9.1公里，堤防為賞櫻名所。"
+    },
+    "zh-Hans": {
+     "description": "将信浓川洪水导入日本海的分水路，全长9.1公里，堤防为赏樱名所。"
+    },
+    "ja": {
+     "description": "信濃川の水を日本海へ流す全長9.1kmの分水路。堤が桜の名所となっている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-037",
+   "name": "高田公園",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.10901,
+   "lng": 138.25521,
+   "description": "高田城遺址公園，約4,000棵櫻花配上約3,000盞燈籠，2020年改名為高田城址公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takada Park",
+     "description": "The site of Takada Castle, where some 3,000 lanterns light about 4,000 cherry trees. Renamed Takada Castle Site Park in 2020."
+    },
+    "zh-Hant": {
+     "description": "高田城遺址公園，約4,000棵櫻花配上約3,000盞燈籠，2020年改名為高田城址公園。"
+    },
+    "zh-Hans": {
+     "description": "高田城遗址公园，约4,000棵樱花配上约3,000盏灯笼，2020年改名为高田城址公园。"
+    },
+    "ja": {
+     "description": "高田城の跡に広がる公園。約4,000本の桜を約3,000個のぼんぼりが照らす。2020年に高田城址公園と改称。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-038",
+   "name": "山高神代桜(実相寺)",
+   "prefecture": "山梨県",
+   "address": "山梨県北杜市",
+   "lat": 35.78034,
+   "lng": 138.36774,
+   "description": "實相寺境內的江戶彼岸櫻老樹，樹齡據說達1800年或2000年，為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E4%BB%A3%E6%A1%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamataka Jindai Zakura",
+     "description": "An ancient cherry tree at Jissoji Temple, said to be 1,800 or even 2,000 years old. A national Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "實相寺境內的江戶彼岸櫻老樹，樹齡據說達1800年或2000年，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "实相寺境内的江户彼岸樱老树，树龄据说达1800年或2000年，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "実相寺の境内に立つエドヒガンの老木。樹齢1800年とも2000年ともいわれる国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-039",
+   "name": "わに塚のサクラ",
+   "prefecture": "山梨県",
+   "address": "山梨県韮崎市",
+   "lat": 35.70831,
+   "lng": 138.42586,
+   "description": "韮崎市神山町的一本櫻，樹齡超過300年，花季夜間點燈。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wanizuka Cherry Tree",
+     "description": "A lone cherry tree in Nirasaki, more than 300 years old and lit up at night in season."
+    },
+    "zh-Hant": {
+     "description": "韮崎市神山町的一本櫻，樹齡超過300年，花季夜間點燈。"
+    },
+    "zh-Hans": {
+     "description": "韮崎市神山町的一本樱，树龄超过300年，花季夜间点灯。"
+    },
+    "ja": {
+     "description": "韮崎市神山町に立つ一本桜。樹齢は300年を超え、花の時期にはライトアップされる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-040",
+   "name": "慈雲寺のイトザクラ",
+   "prefecture": "山梨県",
+   "address": "山梨県甲州市",
+   "lat": 35.718435,
+   "lng": 138.756245,
+   "description": "樹齡推定逾300年的枝垂櫻巨樹，花色濃豔，垂枝直達地面。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%85%88%E9%9B%B2%E5%AF%BA_%28%E7%94%B2%E5%B7%9E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jiunji Weeping Cherry",
+     "description": "A weeping cherry thought to be over 300 years old, with deep pink flowers on branches that reach the ground."
+    },
+    "zh-Hant": {
+     "description": "樹齡推定逾300年的枝垂櫻巨樹，花色濃豔，垂枝直達地面。"
+    },
+    "zh-Hans": {
+     "description": "树龄推定逾300年的枝垂樱巨树，花色浓艳，垂枝直达地面。"
+    },
+    "ja": {
+     "description": "推定樹齢300年を超える枝垂れ桜の巨木。花の色が濃く、枝先は地面まで届く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-041",
+   "name": "身延山久遠寺のしだれ桜",
+   "prefecture": "山梨県",
+   "address": "山梨県身延町",
+   "lat": 35.3816,
+   "lng": 138.42628,
+   "description": "日蓮宗總本山，境內有相傳樹齡400年的枝垂櫻，3月下旬至4月上旬盛開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E9%81%A0%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuonji Weeping Cherries",
+     "description": "Weeping cherries said to be 400 years old bloom from late March at the head temple of Nichiren Buddhism."
+    },
+    "zh-Hant": {
+     "description": "日蓮宗總本山，境內有相傳樹齡400年的枝垂櫻，3月下旬至4月上旬盛開。"
+    },
+    "zh-Hans": {
+     "description": "日莲宗总本山，境内有相传树龄400年的枝垂樱，3月下旬至4月上旬盛开。"
+    },
+    "ja": {
+     "description": "日蓮宗の総本山。樹齢400年といわれるしだれ桜が、3月下旬から4月上旬に境内を彩る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-042",
+   "name": "駒つなぎの桜",
+   "prefecture": "長野県",
+   "address": "長野県阿智村",
+   "lat": 35.46046,
+   "lng": 137.65972,
+   "description": "阿智村園原的一本櫻，相傳源義經前往奧州途中曾在此樹拴馬。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komatsunagi Cherry Tree",
+     "description": "A lone cherry tree in Sonohara, Achi, where Minamoto no Yoshitsune is said to have tied his horse on his way north."
+    },
+    "zh-Hant": {
+     "description": "阿智村園原的一本櫻，相傳源義經前往奧州途中曾在此樹拴馬。"
+    },
+    "zh-Hans": {
+     "description": "阿智村园原的一本樱，相传源义经前往奥州途中曾在此树拴马。"
+    },
+    "ja": {
+     "description": "阿智村園原の一本桜。源義経が奥州へ下るとき馬をつないだと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-043",
+   "name": "高遠城址公園",
+   "prefecture": "長野県",
+   "address": "長野県伊那市",
+   "lat": 35.833472,
+   "lng": 138.062306,
+   "description": "武田信玄家臣山本勘助規劃的高遠城遺址，春天整座公園染成櫻色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%81%A0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takato Castle Site Park",
+     "description": "The site of Takato Castle, said to have been laid out by Yamamoto Kansuke, covered in blossom each April."
+    },
+    "zh-Hant": {
+     "description": "武田信玄家臣山本勘助規劃的高遠城遺址，春天整座公園染成櫻色。"
+    },
+    "zh-Hans": {
+     "description": "武田信玄家臣山本勘助规划的高远城遗址，春天整座公园染成樱色。"
+    },
+    "ja": {
+     "description": "山本勘助が縄張りしたと伝わる高遠城の跡。春は公園全体が桜色に包まれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-044",
+   "name": "高岡古城公園",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.749167,
+   "lng": 137.020556,
+   "description": "高岡城遺址公園，幾乎完整保有築城當時的護城河，可賞春櫻與秋日紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takaoka Kojo Park",
+     "description": "A park on the site of Takaoka Castle, its original moats intact, with cherry blossom in spring and red leaves in autumn."
+    },
+    "zh-Hant": {
+     "description": "高岡城遺址公園，幾乎完整保有築城當時的護城河，可賞春櫻與秋日紅葉。"
+    },
+    "zh-Hans": {
+     "description": "高冈城遗址公园，几乎完整保有筑城当时的护城河，可赏春樱与秋日红叶。"
+    },
+    "ja": {
+     "description": "高岡城の跡に広がる公園。築城当時の水濠がほぼそのまま残り、春の桜と秋の紅葉が楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-045",
+   "name": "兼六園",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.561944,
+   "lng": 136.6625,
+   "description": "日本三名園之一，加賀前田家歷代藩主營造的大名庭園，櫻花、紅葉與雪景皆著名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%BC%E5%85%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kenrokuen Garden",
+     "description": "One of Japan's three great gardens, shaped by generations of Maeda lords and loved for its cherry blossom and maples."
+    },
+    "zh-Hant": {
+     "description": "日本三名園之一，加賀前田家歷代藩主營造的大名庭園，櫻花、紅葉與雪景皆著名。"
+    },
+    "zh-Hans": {
+     "description": "日本三名园之一，加贺前田家历代藩主营造的大名庭园，樱花、红叶与雪景皆著名。"
+    },
+    "ja": {
+     "description": "日本三名園の一つ。加賀藩主前田家が代々手を加えた大名庭園で、桜や紅葉の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-046",
+   "name": "喜多家しだれ桜",
+   "prefecture": "石川県",
+   "address": "石川県かほく市",
+   "lat": 36.71378,
+   "lng": 136.72489,
+   "description": "上山田喜多家的枝垂櫻，1895年以兼六園帶回的種子栽種，4月上旬至中旬盛開，夜間點燈。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Weeping Cherry of the Kita Residence",
+     "description": "A weeping cherry at the Kita family home in Kahoku, grown from Kenrokuen seed in 1895. It peaks in early to mid April and is lit at night."
+    },
+    "zh-Hant": {
+     "description": "上山田喜多家的枝垂櫻，1895年以兼六園帶回的種子栽種，4月上旬至中旬盛開，夜間點燈。"
+    },
+    "zh-Hans": {
+     "description": "上山田喜多家的枝垂樱，1895年以兼六园带回的种子栽种，4月上旬至中旬盛开，夜间点灯。"
+    },
+    "ja": {
+     "description": "かほく市上山田の喜多家にあるしだれ桜。1895年に兼六園の種から育てられ、4月上旬から中旬の見ごろにはライトアップされる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-047",
+   "name": "足羽川・足羽山公園",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.05139,
+   "lng": 136.20056,
+   "description": "標高約116公尺的足羽山與山下足羽川堤防，春賞櫻花、初夏賞繡球花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%BE%BD%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asuwa River and Mt. Asuwa Park",
+     "description": "The Asuwa riverbank and the 116 m hill beside it, known for cherries in spring and hydrangeas in early summer."
+    },
+    "zh-Hant": {
+     "description": "標高約116公尺的足羽山與山下足羽川堤防，春賞櫻花、初夏賞繡球花。"
+    },
+    "zh-Hans": {
+     "description": "标高约116公尺的足羽山与山下足羽川堤防，春赏樱花、初夏赏绣球花。"
+    },
+    "ja": {
+     "description": "標高約116mの足羽山と足羽川の堤からなる名所。初夏のアジサイでも知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-048",
+   "name": "臥龍桜",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.089104,
+   "lng": 137.24797,
+   "description": "因枝幹如臥龍伏地而得名的老櫻，位於大幢寺境內，為國家天然紀念物，周邊闢為臥龍公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%87%A5%E9%BE%8D%E6%A1%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Garyu Cherry Tree",
+     "description": "An old cherry tree at Daidoji Temple named for its likeness to a reclining dragon, a national Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "因枝幹如臥龍伏地而得名的老櫻，位於大幢寺境內，為國家天然紀念物，周邊闢為臥龍公園。"
+    },
+    "zh-Hans": {
+     "description": "因枝干如卧龙伏地而得名的老樱，位于大幢寺境内，为国家天然纪念物，周边辟为卧龙公园。"
+    },
+    "ja": {
+     "description": "龍が地に臥すような姿から名が付いた一本桜。大幢寺にあり、国の天然記念物。周囲は臥龍公園になっている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-049",
+   "name": "根尾谷淡墨桜",
+   "prefecture": "岐阜県",
+   "address": "岐阜県本巣市",
+   "lat": 35.632147,
+   "lng": 136.608899,
+   "description": "推定樹齡逾1500年的江戶彼岸櫻，與三春瀧櫻、山高神代櫻並列日本三大櫻，花謝時轉為淡墨色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B7%A1%E5%A2%A8%E6%A1%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usuzumi Cherry Tree",
+     "description": "A cherry tree thought to be over 1,500 years old, one of Japan's three great cherries, whose petals turn pale grey as they fall."
+    },
+    "zh-Hant": {
+     "description": "推定樹齡逾1500年的江戶彼岸櫻，與三春瀧櫻、山高神代櫻並列日本三大櫻，花謝時轉為淡墨色。"
+    },
+    "zh-Hans": {
+     "description": "推定树龄逾1500年的江户彼岸樱，与三春泷樱、山高神代樱并列日本三大樱，花谢时转为淡墨色。"
+    },
+    "ja": {
+     "description": "樹齢1500年以上とされるエドヒガン。日本三大桜の一つで、散りぎわに花が淡い墨色になる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-050",
+   "name": "霞間ヶ渓",
+   "prefecture": "岐阜県",
+   "address": "岐阜県池田町",
+   "lat": 35.430358,
+   "lng": 136.548686,
+   "description": "池田山東側的陡峭溪谷，自古野生櫻花繁盛，為國家名勝及天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9C%9E%E9%96%93%E3%83%B6%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamagatani",
+     "description": "A steep valley on Mt. Ikeda where wild cherries have long grown, a national Place of Scenic Beauty and Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "池田山東側的陡峭溪谷，自古野生櫻花繁盛，為國家名勝及天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "池田山东侧的陡峭溪谷，自古野生樱花繁盛，为国家名胜及天然纪念物。"
+    },
+    "ja": {
+     "description": "池田山東斜面の険しい渓谷。古くから桜が自生し、国の名勝・天然記念物に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-051",
+   "name": "狩宿の下馬桜",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.301267,
+   "lng": 138.588524,
+   "description": "樹齡逾800年的山櫻，相傳1193年源賴朝在富士狩獵時曾於此下馬，為國家特別天然紀念物，日本五大櫻之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8B%A9%E5%AE%BF%E3%81%AE%E4%B8%8B%E9%A6%AC%E3%82%B6%E3%82%AF%E3%83%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kariyado no Gebazakura Cherry Tree",
+     "description": "A wild cherry over 800 years old where Minamoto no Yoritomo is said to have stopped in 1193, a Special Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "樹齡逾800年的山櫻，相傳1193年源賴朝在富士狩獵時曾於此下馬，為國家特別天然紀念物，日本五大櫻之一。"
+    },
+    "zh-Hans": {
+     "description": "树龄逾800年的山樱，相传1193年源赖朝在富士狩猎时曾于此下马，为国家特别天然纪念物，日本五大樱之一。"
+    },
+    "ja": {
+     "description": "1193年の富士の巻狩りで源頼朝が立ち寄ったと伝わるヤマザクラ。樹齢800年を超える国の特別天然記念物で、日本五大桜の一つ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-052",
+   "name": "家山の桜トンネル",
+   "prefecture": "静岡県",
+   "address": "静岡県島田市",
+   "lat": 34.93731,
+   "lng": 138.07376,
+   "description": "大井川鐵道家山車站附近縣道旁的櫻花林道，花季時枝葉交織成隧道。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ieyama Cherry Tunnel",
+     "description": "Cherry trees arching over the road near Ieyama Station on the Oigawa Railway."
+    },
+    "zh-Hant": {
+     "description": "大井川鐵道家山車站附近縣道旁的櫻花林道，花季時枝葉交織成隧道。"
+    },
+    "zh-Hans": {
+     "description": "大井川铁道家山车站附近县道旁的樱花林道，花季时枝叶交织成隧道。"
+    },
+    "ja": {
+     "description": "大井川鐵道の家山駅近く、県道沿いの桜並木。花の時期には桜のトンネルになる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-053",
+   "name": "岡崎城・岡崎公園",
+   "prefecture": "愛知県",
+   "address": "愛知県岡崎市",
+   "lat": 34.956389,
+   "lng": 137.158889,
+   "description": "以德川家康出生的岡崎城為中心的公園，春天可賞櫻花與紫藤。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okazaki Park",
+     "description": "A park around Okazaki Castle, birthplace of Tokugawa Ieyasu, known for cherry and wisteria blossom."
+    },
+    "zh-Hant": {
+     "description": "以德川家康出生的岡崎城為中心的公園，春天可賞櫻花與紫藤。"
+    },
+    "zh-Hans": {
+     "description": "以德川家康出生的冈崎城为中心的公园，春天可赏樱花与紫藤。"
+    },
+    "ja": {
+     "description": "徳川家康の生誕地・岡崎城を中心とする公園。春は桜と藤で知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-054",
+   "name": "五条川",
+   "prefecture": "愛知県",
+   "address": "愛知県岩倉市",
+   "lat": 35.28271,
+   "lng": 136.87562,
+   "description": "流經大口町、江南市與岩倉市的賞櫻河川，岩倉一帶花季可見在河中清洗鯉魚旗的景象。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%9D%A1%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gojo River",
+     "description": "A cherry-lined river through Oguchi, Konan and Iwakura, where carp streamers are washed in the water at blossom time."
+    },
+    "zh-Hant": {
+     "description": "流經大口町、江南市與岩倉市的賞櫻河川，岩倉一帶花季可見在河中清洗鯉魚旗的景象。"
+    },
+    "zh-Hans": {
+     "description": "流经大口町、江南市与岩仓市的赏樱河川，岩仓一带花季可见在河中清洗鲤鱼旗的景象。"
+    },
+    "ja": {
+     "description": "大口町・江南市・岩倉市を流れる川沿いの名所。岩倉では花の季節に、こいのぼりの「のんぼり洗い」が見られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-055",
+   "name": "名古屋城",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市中区",
+   "lat": 35.185556,
+   "lng": 136.898611,
+   "description": "德川家康為尾張德川家所築，以金鯱聞名，本丸御殿已華麗復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Castle",
+     "description": "Built by order of Tokugawa Ieyasu, famous for its golden shachi and lavishly rebuilt palace."
+    },
+    "zh-Hant": {
+     "description": "德川家康為尾張德川家所築，以金鯱聞名，本丸御殿已華麗復原。"
+    },
+    "zh-Hans": {
+     "description": "德川家康为尾张德川家所筑，以金𩾇闻名，本丸御殿已华丽复原。"
+    },
+    "ja": {
+     "description": "徳川家康が築かせた尾張徳川家の居城。金のシャチホコで名高く、本丸御殿が復元された。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-056",
+   "name": "三多気",
+   "prefecture": "三重県",
+   "address": "三重県津市",
+   "lat": 34.5213,
+   "lng": 136.21985,
+   "description": "通往真福院山門約1.5公里的參道，兩旁山櫻成列，為國家名勝。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitake",
+     "description": "Mountain cherries line the 1.5 km approach to Shinpukuin temple, a national Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "通往真福院山門約1.5公里的參道，兩旁山櫻成列，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "通往真福院山门约1.5公里的参道，两旁山樱成列，为国家名胜。"
+    },
+    "ja": {
+     "description": "真福院の山門へ続く約1.5kmの参道にヤマザクラが並ぶ。国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-057",
+   "name": "海津大崎(琵琶湖)",
+   "prefecture": "滋賀県",
+   "address": "滋賀県高島市",
+   "lat": 35.44927,
+   "lng": 136.08763,
+   "description": "突出於琵琶湖的岩礁地帶，沿湖道路櫻花成列，為琵琶湖八景之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E6%B4%A5%E5%A4%A7%E5%B4%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaizu Osaki",
+     "description": "A rocky headland on Lake Biwa with cherry trees along the lakeside road, one of the Eight Views of the lake."
+    },
+    "zh-Hant": {
+     "description": "突出於琵琶湖的岩礁地帶，沿湖道路櫻花成列，為琵琶湖八景之一。"
+    },
+    "zh-Hans": {
+     "description": "突出于琵琶湖的岩礁地带，沿湖道路樱花成列，为琵琶湖八景之一。"
+    },
+    "ja": {
+     "description": "琵琶湖に突き出した岩礁地帯。湖岸の道に桜が続き、琵琶湖八景の一つに数えられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-058",
+   "name": "彦根城",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.276422,
+   "lng": 136.251889,
+   "description": "彥根藩井伊家的居城，國寶天守保存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikone Castle",
+     "description": "The seat of the Hikone domain, with an original keep that is a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "彥根藩井伊家的居城，國寶天守保存至今。"
+    },
+    "zh-Hans": {
+     "description": "彦根藩井伊家的居城，国宝天守保存至今。"
+    },
+    "ja": {
+     "description": "彦根藩の政庁が置かれた城。国宝の天守が残る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-059",
+   "name": "畑のシダレザクラ",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲賀市",
+   "lat": 34.88505,
+   "lng": 136.00198,
+   "description": "信樂町畑地區的垂枝櫻，春天於山村綻放。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Weeping Cherry of Hata",
+     "description": "A weeping cherry in the village of Hata in Shigaraki."
+    },
+    "zh-Hant": {
+     "description": "信樂町畑地區的垂枝櫻，春天於山村綻放。"
+    },
+    "zh-Hans": {
+     "description": "信乐町畑地区的垂枝樱，春天于山村绽放。"
+    },
+    "ja": {
+     "description": "信楽町畑の山里に咲くシダレザクラ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-060",
+   "name": "嵐山",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区、京都府京都市西京区",
+   "lat": 35.009583,
+   "lng": 135.666389,
+   "description": "京都西郊的名勝，相傳13世紀末龜山上皇自吉野移植了數百棵櫻花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B5%90%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Arashiyama",
+     "description": "A scenic area west of Kyoto, where Emperor Kameyama is said to have transplanted cherries from Yoshino in the late 13th century."
+    },
+    "zh-Hant": {
+     "description": "京都西郊的名勝，相傳13世紀末龜山上皇自吉野移植了數百棵櫻花。"
+    },
+    "zh-Hans": {
+     "description": "京都西郊的名胜，相传13世纪末龟山上皇自吉野移植了数百棵樱花。"
+    },
+    "ja": {
+     "description": "京都西郊の景勝地。13世紀末に亀山上皇が吉野から桜を移したと伝わる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-061",
+   "name": "円山公園",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区",
+   "lat": 35.003333,
+   "lng": 135.781389,
+   "description": "京都市最早的公園，以「祇園枝垂櫻」聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maruyama Park",
+     "description": "Kyoto's first city park, famous for its great weeping cherry."
+    },
+    "zh-Hant": {
+     "description": "京都市最早的公園，以「祇園枝垂櫻」聞名。"
+    },
+    "zh-Hans": {
+     "description": "京都市最早的公园，以「祇园枝垂樱」闻名。"
+    },
+    "ja": {
+     "description": "京都市初の都市公園。「祇園枝垂桜」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-062",
+   "name": "仁和寺・御室桜",
+   "prefecture": "京都府",
+   "address": "京都府京都市右京区",
+   "lat": 35.031111,
+   "lng": 135.713889,
+   "description": "世界遺產仁和寺的櫻花，樹形低矮、花期較晚，是京都春季尾聲的名景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%81%E5%92%8C%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omuro Cherries (Ninna-ji)",
+     "description": "The low-growing, late-blooming cherries of Ninna-ji, a World Heritage temple."
+    },
+    "zh-Hant": {
+     "description": "世界遺產仁和寺的櫻花，樹形低矮、花期較晚，是京都春季尾聲的名景。"
+    },
+    "zh-Hans": {
+     "description": "世界遗产仁和寺的樱花，树形低矮、花期较晚，是京都春季尾声的名景。"
+    },
+    "ja": {
+     "description": "世界遺産・仁和寺の桜。背が低く遅咲きで、京都の春の終わりを飾る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-063",
+   "name": "醍醐寺",
+   "prefecture": "京都府",
+   "address": "京都府京都市伏見区",
+   "lat": 34.951111,
+   "lng": 135.819444,
+   "description": "豐臣秀吉舉辦「醍醐賞花」的寺院，為世界遺產，收藏約15萬件寺寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%86%8D%E9%86%90%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daigo-ji Temple",
+     "description": "The temple where Toyotomi Hideyoshi held his famous blossom party, now a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉舉辦「醍醐賞花」的寺院，為世界遺產，收藏約15萬件寺寶。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉举办「醍醐赏花」的寺院，为世界遗产，收藏约15万件寺宝。"
+    },
+    "ja": {
+     "description": "豊臣秀吉が「醍醐の花見」を催した寺。世界遺産で、約15万点の寺宝を所蔵する。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-064",
+   "name": "平野神社",
+   "prefecture": "京都府",
+   "address": "京都府京都市北区",
+   "lat": 35.032379,
+   "lng": 135.732482,
+   "description": "花山天皇手植櫻樹以來的賞櫻名勝，江戶時代便以「平野夜櫻」聞名，每年春天舉行櫻祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirano Shrine",
+     "description": "A shrine loved for cherry blossom since Emperor Kazan planted trees here, and for viewing them at night since the Edo period."
+    },
+    "zh-Hant": {
+     "description": "花山天皇手植櫻樹以來的賞櫻名勝，江戶時代便以「平野夜櫻」聞名，每年春天舉行櫻祭。"
+    },
+    "zh-Hans": {
+     "description": "花山天皇手植樱树以来的赏樱名胜，江户时代便以「平野夜樱」闻名，每年春天举行樱祭。"
+    },
+    "ja": {
+     "description": "花山天皇のお手植え以来の桜の名所とされ、江戸時代から「平野の夜桜」で知られる神社。春に桜祭を行う。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-065",
+   "name": "平安神宮神苑",
+   "prefecture": "京都府",
+   "address": "京都府京都市左京区",
+   "lat": 35.016282,
+   "lng": 135.781893,
+   "description": "平安神宮的池泉迴遊式庭園，由造園家七代目小川治兵衛歷時20多年打造，為國家名勝，也是賞櫻名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heian Jingu Shrine Garden",
+     "description": "The strolling garden of Heian Jingu, made over more than twenty years by Ogawa Jihei VII and known for its cherry trees."
+    },
+    "zh-Hant": {
+     "description": "平安神宮的池泉迴遊式庭園，由造園家七代目小川治兵衛歷時20多年打造，為國家名勝，也是賞櫻名所。"
+    },
+    "zh-Hans": {
+     "description": "平安神宫的池泉回游式庭园，由造园家七代目小川治兵卫历时20多年打造，为国家名胜，也是赏樱名所。"
+    },
+    "ja": {
+     "description": "7代目小川治兵衛が20年以上かけて造った池泉回遊式庭園。国の名勝で、桜の名所。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-066",
+   "name": "万博記念公園",
+   "prefecture": "大阪府",
+   "address": "大阪府吹田市",
+   "lat": 34.810122,
+   "lng": 135.5276,
+   "description": "1970年大阪萬國博覽會會場遺址所建的公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E5%8D%9A%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Expo '70 Commemorative Park",
+     "description": "A park created on the site of the 1970 World Exposition in Osaka."
+    },
+    "zh-Hant": {
+     "description": "1970年大阪萬國博覽會會場遺址所建的公園。"
+    },
+    "zh-Hans": {
+     "description": "1970年大阪万国博览会会场遗址所建的公园。"
+    },
+    "ja": {
+     "description": "1970年に開かれた日本万国博覧会の跡地を整備した公園。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-067",
+   "name": "大阪城公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市中央区",
+   "lat": 34.687378,
+   "lng": 135.525844,
+   "description": "環繞大阪城的歷史公園，西之丸庭園等處櫻花盛開，梅林與桃園也接連綻放。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osaka Castle Park",
+     "description": "The historical park around Osaka Castle, with cherry trees in the Nishinomaru Garden as well as plum and peach groves."
+    },
+    "zh-Hant": {
+     "description": "環繞大阪城的歷史公園，西之丸庭園等處櫻花盛開，梅林與桃園也接連綻放。"
+    },
+    "zh-Hans": {
+     "description": "环绕大阪城的历史公园，西之丸庭园等处樱花盛开，梅林与桃园也接连绽放。"
+    },
+    "ja": {
+     "description": "大阪城を囲む歴史公園。西の丸庭園などの桜をはじめ、梅林や桃園も花見の名所。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-068",
+   "name": "造幣局桜の通り抜け",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.6968,
+   "lng": 135.521,
+   "description": "每年4月中旬開放約一週間的「櫻花通道」，560公尺的院內道路兩旁有多種八重櫻。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%80%A0%E5%B9%A3%E5%B1%80_%28%E6%97%A5%E6%9C%AC%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Japan Mint",
+     "description": "For about a week in mid-April the Mint opens its 560 m lane of many cherry varieties to the public."
+    },
+    "zh-Hant": {
+     "description": "每年4月中旬開放約一週間的「櫻花通道」，560公尺的院內道路兩旁有多種八重櫻。"
+    },
+    "zh-Hans": {
+     "description": "每年4月中旬开放约一周间的「樱花通道」，560公尺的院内道路两旁有多种八重樱。"
+    },
+    "ja": {
+     "description": "4月中旬の約1週間、構内の560mの通路を開放する「桜の通り抜け」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-069",
+   "name": "姫路城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.839444,
+   "lng": 134.693611,
+   "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeji Castle",
+     "description": "A World Heritage castle whose early 17th-century keep and turrets survive, its white walls set off by the blossoms."
+    },
+    "zh-Hant": {
+     "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。"
+    },
+    "zh-Hans": {
+     "description": "江户初期的天守与橹保存至今，国宝兼世界遗产，白色城郭与樱花相映。"
+    },
+    "ja": {
+     "description": "江戸時代初期の天守や櫓が残る国宝で世界遺産。白い城と桜の対比が美しい。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-070",
+   "name": "竹田城跡",
+   "prefecture": "兵庫県",
+   "address": "兵庫県朝来市",
+   "lat": 35.3005,
+   "lng": 134.829,
+   "description": "標高約350公尺山頂的石牆遺跡，秋冬清晨浮現於雲海之上，被稱為天空之城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takeda Castle",
+     "description": "Stone ruins on a 350 m mountaintop, called the castle in the sky when they float above morning fog."
+    },
+    "zh-Hant": {
+     "description": "標高約350公尺山頂的石牆遺跡，秋冬清晨浮現於雲海之上，被稱為天空之城。"
+    },
+    "zh-Hans": {
+     "description": "标高约350公尺山顶的石墙遗迹，秋冬清晨浮现于云海之上，被称为天空之城。"
+    },
+    "ja": {
+     "description": "標高約350mの山上に残る石垣の城。雲海に浮かぶ姿から「天空の城」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-071",
+   "name": "吉野山",
+   "prefecture": "奈良県",
+   "address": "奈良県吉野町",
+   "lat": 34.356433,
+   "lng": 135.870617,
+   "description": "自吉野川南岸綿延約8公里的山脊，金峯山寺等寺社散布其間，自古為櫻花聖地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Yoshino",
+     "description": "An 8 km ridge dotted with temples and shrines such as Kinpusen-ji, famous for cherry blossom since ancient times."
+    },
+    "zh-Hant": {
+     "description": "自吉野川南岸綿延約8公里的山脊，金峯山寺等寺社散布其間，自古為櫻花聖地。"
+    },
+    "zh-Hans": {
+     "description": "自吉野川南岸绵延约8公里的山脊，金峰山寺等寺社散布其间，自古为樱花圣地。"
+    },
+    "ja": {
+     "description": "吉野川の南から約8km続く尾根。金峯山寺などの社寺が点在し、古くから桜の名所。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-072",
+   "name": "又兵衛桜",
+   "prefecture": "奈良県",
+   "address": "奈良県宇陀市",
+   "lat": 34.47393,
+   "lng": 135.91776,
+   "description": "宇陀市本鄉的一棵垂枝櫻，相傳立於戰國武將後藤又兵衛的宅邸遺址，因出現在大河劇片頭而廣為人知。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%88%E5%85%B5%E8%A1%9B%E6%A1%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matabei-zakura",
+     "description": "A lone weeping cherry on the supposed site of the samurai Goto Matabei's home, made famous by a historical TV drama."
+    },
+    "zh-Hant": {
+     "description": "宇陀市本鄉的一棵垂枝櫻，相傳立於戰國武將後藤又兵衛的宅邸遺址，因出現在大河劇片頭而廣為人知。"
+    },
+    "zh-Hans": {
+     "description": "宇陀市本乡的一棵垂枝樱，相传立于战国武将后藤又兵卫的宅邸遗址，因出现在大河剧片头而广为人知。"
+    },
+    "ja": {
+     "description": "宇陀市大宇陀本郷のシダレザクラの一本桜。後藤又兵衛の屋敷跡に立つと伝わり、大河ドラマの映像で有名になった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-073",
+   "name": "根来寺",
+   "prefecture": "和歌山県",
+   "address": "和歌山県岩出市",
+   "lat": 34.28715,
+   "lng": 135.31665,
+   "description": "起源於12世紀的古寺，境內有高40公尺、日本最大的木造多寶塔，垂枝櫻為岩出市指定天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%9D%A5%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Negoroji Temple",
+     "description": "The head temple of Shingi Shingon Buddhism, with Japan's largest wooden tahoto pagoda, 40 m high, and a protected weeping cherry."
+    },
+    "zh-Hant": {
+     "description": "起源於12世紀的古寺，境內有高40公尺、日本最大的木造多寶塔，垂枝櫻為岩出市指定天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "起源于12世纪的古寺，境内有高40公尺、日本最大的木造多宝塔，垂枝樱为岩出市指定天然纪念物。"
+    },
+    "ja": {
+     "description": "新義真言宗の総本山。高さ40mの大塔は木造では日本最大の多宝塔で、境内のしだれ桜は岩出市の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-074",
+   "name": "和歌山城",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.23,
+   "lng": 135.17,
+   "description": "御三家之一紀州德川家的居城，天守於1958年重建，留有多種砌法的石牆。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakayama Castle",
+     "description": "Seat of the Kishu Tokugawa, with varied styles of stone wall and a keep rebuilt in 1958."
+    },
+    "zh-Hant": {
+     "description": "御三家之一紀州德川家的居城，天守於1958年重建，留有多種砌法的石牆。"
+    },
+    "zh-Hans": {
+     "description": "御三家之一纪州德川家的居城，天守于1958年重建，留有多种砌法的石墙。"
+    },
+    "ja": {
+     "description": "徳川御三家の一つ、紀州徳川家の居城。天守は1958年の再建で、多様な石垣が見られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-075",
+   "name": "打吹公園",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.429917,
+   "lng": 133.821972,
+   "description": "打吹山麓的公園，1904年開園，有櫻花約4,000棵、杜鵑約4萬株。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%93%E5%90%B9%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsubuki Park",
+     "description": "Opened in 1904 at the foot of Mt. Utsubuki, with about 4,000 cherry trees and 40,000 azaleas."
+    },
+    "zh-Hant": {
+     "description": "打吹山麓的公園，1904年開園，有櫻花約4,000棵、杜鵑約4萬株。"
+    },
+    "zh-Hans": {
+     "description": "打吹山麓的公园，1904年开园，有樱花约4,000棵、杜鹃约4万株。"
+    },
+    "ja": {
+     "description": "打吹山のふもとに1904年に開園。桜約4,000本とツツジ約4万本が植わる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-076",
+   "name": "松江城山公園",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.474978,
+   "lng": 133.050556,
+   "description": "環繞國寶松江城天守的公園，自天守可眺望宍道湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsue Castle Park",
+     "description": "The grounds of Matsue Castle, whose keep, a National Treasure, looks out over Lake Shinji."
+    },
+    "zh-Hant": {
+     "description": "環繞國寶松江城天守的公園，自天守可眺望宍道湖。"
+    },
+    "zh-Hans": {
+     "description": "环绕国宝松江城天守的公园，自天守可眺望宍道湖。"
+    },
+    "ja": {
+     "description": "国宝の天守をもつ松江城の公園。天守からは宍道湖を望む。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-077",
+   "name": "三隅大平桜",
+   "prefecture": "島根県",
+   "address": "島根県浜田市",
+   "lat": 34.73667,
+   "lng": 131.96867,
+   "description": "濱田市三隅町矢原的櫻花巨木，推定樹齡約660年，為國家天然紀念物。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Misumi Obira Cherry Tree",
+     "description": "A spreading cherry tree in Misumi, Hamada, thought to be some 660 years old and protected as a Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "濱田市三隅町矢原的櫻花巨木，推定樹齡約660年，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "滨田市三隅町矢原的樱花巨木，推定树龄约660年，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "浜田市三隅町矢原に立つ桜の巨木。推定樹齢は約660年で、国の天然記念物に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-078",
+   "name": "斐伊川堤防桜並木",
+   "prefecture": "島根県",
+   "address": "島根県雲南市",
+   "lat": 35.2953,
+   "lng": 132.90122,
+   "description": "木次町斐伊川堤防約2公里的櫻花並木，約有800棵染井吉野櫻。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%90%E4%BC%8A%E5%B7%9D%E5%A0%A4%E9%98%B2%E6%A1%9C%E4%B8%A6%E6%9C%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hii River Cherry Embankment",
+     "description": "About 800 Somei Yoshino cherries along 2 km of the Hii River embankment in Kisuki."
+    },
+    "zh-Hant": {
+     "description": "木次町斐伊川堤防約2公里的櫻花並木，約有800棵染井吉野櫻。"
+    },
+    "zh-Hans": {
+     "description": "木次町斐伊川堤防约2公里的樱花并木，约有800棵染井吉野樱。"
+    },
+    "ja": {
+     "description": "木次町の斐伊川堤防に約2km続く並木。約800本のソメイヨシノが咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-079",
+   "name": "津山城(鶴山公園)",
+   "prefecture": "岡山県",
+   "address": "岡山県津山市",
+   "lat": 35.0628,
+   "lng": 134.005,
+   "description": "森忠政所築，層層石牆氣勢磅礡，約千株櫻花盛開，備中櫓已復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuyama Castle",
+     "description": "Built by Mori Tadamasa, with tier upon tier of stone walls and about 1,000 cherry trees."
+    },
+    "zh-Hant": {
+     "description": "森忠政所築，層層石牆氣勢磅礡，約千株櫻花盛開，備中櫓已復原。"
+    },
+    "zh-Hans": {
+     "description": "森忠政所筑，层层石墙气势磅礡，约千株樱花盛开，备中橹已复原。"
+    },
+    "ja": {
+     "description": "森忠政が築いた城。幾重にも重なる石垣と約1000本の桜が見事で、備中櫓が復元されている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-080",
+   "name": "醍醐桜",
+   "prefecture": "岡山県",
+   "address": "岡山県真庭市",
+   "lat": 35.024105,
+   "lng": 133.647188,
+   "description": "樹高18公尺的江戶彼岸櫻，相傳樹齡700至1000年，後醍醐天皇流放途中曾讚賞此樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%86%8D%E9%86%90%E6%A1%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daigo Cherry Tree",
+     "description": "An 18 m Edohigan cherry said to be 700 to 1,000 years old, named for Emperor Go-Daigo, who is said to have admired it."
+    },
+    "zh-Hant": {
+     "description": "樹高18公尺的江戶彼岸櫻，相傳樹齡700至1000年，後醍醐天皇流放途中曾讚賞此樹。"
+    },
+    "zh-Hans": {
+     "description": "树高18公尺的江户彼岸樱，相传树龄700至1000年，后醍醐天皇流放途中曾赞赏此树。"
+    },
+    "ja": {
+     "description": "樹高18mのエドヒガン。樹齢は700年とも1000年ともいわれ、後醍醐天皇が愛でたという伝説が名の由来。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-081",
+   "name": "岡山後楽園",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市北区",
+   "lat": 34.667664,
+   "lng": 133.935056,
+   "description": "岡山藩主池田綱政所造的大名庭園，日本三名園之一，廣闊草坪以岡山城為借景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Korakuen Garden",
+     "description": "One of Japan's three famous gardens, made by lord Ikeda Tsunamasa, with wide lawns and Okayama Castle as a backdrop."
+    },
+    "zh-Hant": {
+     "description": "岡山藩主池田綱政所造的大名庭園，日本三名園之一，廣闊草坪以岡山城為借景。"
+    },
+    "zh-Hans": {
+     "description": "冈山藩主池田纲政所造的大名庭园，日本三名园之一，广阔草坪以冈山城为借景。"
+    },
+    "ja": {
+     "description": "岡山藩主池田綱政が造った日本三名園の一つ。広い芝生の向こうに岡山城を望む回遊式庭園。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-082",
+   "name": "千光寺公園",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.410278,
+   "lng": 133.196667,
+   "description": "從千光寺山頂延伸至山腰的公園，可俯瞰尾道市區與瀨戶內海，始於1894年。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senkoji Park",
+     "description": "Spread over the upper slopes of Mt. Senkoji and begun in 1894, it overlooks Onomichi and the sea."
+    },
+    "zh-Hant": {
+     "description": "從千光寺山頂延伸至山腰的公園，可俯瞰尾道市區與瀨戶內海，始於1894年。"
+    },
+    "zh-Hans": {
+     "description": "从千光寺山顶延伸至山腰的公园，可俯瞰尾道市区与濑户内海，始于1894年。"
+    },
+    "ja": {
+     "description": "千光寺山の山頂から中腹に広がる公園。1894年に始まり、尾道の街と海を見下ろす。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-083",
+   "name": "宮島",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.29528,
+   "lng": 132.31935,
+   "description": "日本三景之一的島嶼，春季櫻花點綴立於海上的朱紅嚴島神社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyajima (Itsukushima)",
+     "description": "One of Japan's three classic views, where cherry blossom adds to the red shrine standing in the sea."
+    },
+    "zh-Hant": {
+     "description": "日本三景之一的島嶼，春季櫻花點綴立於海上的朱紅嚴島神社。"
+    },
+    "zh-Hans": {
+     "description": "日本三景之一的岛屿，春季樱花点缀立于海上的朱红严岛神社。"
+    },
+    "ja": {
+     "description": "日本三景の一つに数えられる島。春は桜が、海に立つ朱塗りの厳島神社に彩りを添える。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-084",
+   "name": "千鳥別尺の山桜",
+   "prefecture": "広島県",
+   "address": "広島県庄原市",
+   "lat": 35.01,
+   "lng": 133.27588,
+   "description": "佇立於庄原市東城町千鳥別尺的山櫻巨木，據說樹齡約400年，為東城三大櫻之一。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chidori-Besshaku Mountain Cherry",
+     "description": "A great wild mountain cherry in Tojo, Shobara, said to be 400 years old and counted among the town's three finest cherry trees."
+    },
+    "zh-Hant": {
+     "description": "佇立於庄原市東城町千鳥別尺的山櫻巨木，據說樹齡約400年，為東城三大櫻之一。"
+    },
+    "zh-Hans": {
+     "description": "伫立于庄原市东城町千鸟别尺的山樱巨木，据说树龄约400年，为东城三大樱之一。"
+    },
+    "ja": {
+     "description": "庄原市東城町の千鳥別尺に立つヤマザクラの巨木。樹齢400年といわれ、東城三大桜の一つに数えられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-085",
+   "name": "吉香公園・錦帯橋",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.170103,
+   "lng": 132.175761,
+   "description": "岩國藩主吉川家神社旁的公園，與橫跨錦川的五連木拱橋錦帶橋一同入選。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%A6%99%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kikko Park and Kintaikyo Bridge",
+     "description": "A park linked to the Kikkawa lords of Iwakuni, selected with the five-arched wooden Kintaikyo Bridge."
+    },
+    "zh-Hant": {
+     "description": "岩國藩主吉川家神社旁的公園，與橫跨錦川的五連木拱橋錦帶橋一同入選。"
+    },
+    "zh-Hans": {
+     "description": "岩国藩主吉川家神社旁的公园，与横跨锦川的五连木拱桥锦带桥一同入选。"
+    },
+    "ja": {
+     "description": "岩国藩主・吉川家ゆかりの公園。錦川に架かる五連の木造アーチ橋、錦帯橋とともに選ばれた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-086",
+   "name": "瑠璃光寺 五重塔(香山公園)",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.189833,
+   "lng": 131.471778,
+   "description": "國寶五重塔所在的公園，春天櫻花與塔影相映，也是賞梅名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rurikoji Five-Storied Pagoda (Kozan Park)",
+     "description": "The park around the National Treasure pagoda of Rurikoji, known for its cherry and plum blossom."
+    },
+    "zh-Hant": {
+     "description": "國寶五重塔所在的公園，春天櫻花與塔影相映，也是賞梅名所。"
+    },
+    "zh-Hans": {
+     "description": "国宝五重塔所在的公园，春天樱花与塔影相映，也是赏梅名所。"
+    },
+    "ja": {
+     "description": "国宝の五重塔を囲む瑠璃光寺の公園。春は桜、早春は梅が咲く名所。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-087",
+   "name": "西部公園",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.06938,
+   "lng": 134.51335,
+   "description": "位於眉山山腰，1958年由舊陸軍墓地整建而成，約有500棵染井吉野櫻。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seibu Park",
+     "description": "A park on Mt. Bizan opened in 1958 on a former army cemetery, with about 500 cherry trees."
+    },
+    "zh-Hant": {
+     "description": "位於眉山山腰，1958年由舊陸軍墓地整建而成，約有500棵染井吉野櫻。"
+    },
+    "zh-Hans": {
+     "description": "位于眉山山腰，1958年由旧陆军墓地整建而成，约有500棵染井吉野樱。"
+    },
+    "ja": {
+     "description": "眉山にある公園。旧陸軍墓地を整備して1958年に開設。約500本のソメイヨシノが咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-088",
+   "name": "眉山公園",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.067,
+   "lng": 134.53372,
+   "description": "1958年開園的公園，位於德島市的象徵眉山上，以櫻花與夜景聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%89%E5%B1%B1%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bizan Park",
+     "description": "A park opened in 1958 on Mt. Bizan, the symbol of Tokushima, known for cherry blossom and night views."
+    },
+    "zh-Hant": {
+     "description": "1958年開園的公園，位於德島市的象徵眉山上，以櫻花與夜景聞名。"
+    },
+    "zh-Hans": {
+     "description": "1958年开园的公园，位于德岛市的象征眉山上，以樱花与夜景闻名。"
+    },
+    "ja": {
+     "description": "徳島市のシンボル・眉山に1958年に開園した公園。桜と夜景の名所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-089",
+   "name": "紫雲出山",
+   "prefecture": "香川県",
+   "address": "香川県三豊市",
+   "lat": 34.2447,
+   "lng": 133.5956,
+   "description": "標高352公尺，山頂公園俯瞰瀨戶內海，春季櫻花盛開。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E9%9B%B2%E5%87%BA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Shiude",
+     "description": "A 352 m hill whose cherry-planted summit looks over the Inland Sea."
+    },
+    "zh-Hant": {
+     "description": "標高352公尺，山頂公園俯瞰瀨戶內海，春季櫻花盛開。"
+    },
+    "zh-Hans": {
+     "description": "标高352公尺，山顶公园俯瞰濑户内海，春季樱花盛开。"
+    },
+    "ja": {
+     "description": "標高352m。桜の咲く山頂の公園から瀬戸内海を見下ろす。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-090",
+   "name": "積善山三千本桜",
+   "prefecture": "愛媛県",
+   "address": "愛媛県上島町",
+   "lat": 34.256728,
+   "lng": 133.147339,
+   "description": "岩城島最高處的山，約3000棵櫻花沿山路綻放，宛如「天女羽衣」，並可俯瞰瀨戶內海。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E5%96%84%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Sekizen Cherry Trees",
+     "description": "A 370 m island peak above the Inland Sea, where some 3,000 cherry trees form a ribbon likened to a heavenly maiden's robe."
+    },
+    "zh-Hant": {
+     "description": "岩城島最高處的山，約3000棵櫻花沿山路綻放，宛如「天女羽衣」，並可俯瞰瀨戶內海。"
+    },
+    "zh-Hans": {
+     "description": "岩城岛最高处的山，约3000棵樱花沿山路绽放，宛如「天女羽衣」，并可俯瞰濑户内海。"
+    },
+    "ja": {
+     "description": "岩城島の標高約370mの山。山道に沿う約3000本の桜は「天女の羽衣」にたとえられ、瀬戸内海も見渡せる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-091",
+   "name": "松山城(城山公園)",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.8455,
+   "lng": 132.7657,
+   "description": "四國最大的城郭，位於松山市中心的山上，保存江戶時代天守，也是賞櫻名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsuyama Castle",
+     "description": "Shikoku's largest castle, with its original keep, on a hill in central Matsuyama that is popular for cherry blossoms."
+    },
+    "zh-Hant": {
+     "description": "四國最大的城郭，位於松山市中心的山上，保存江戶時代天守，也是賞櫻名所。"
+    },
+    "zh-Hans": {
+     "description": "四国最大的城郭，位于松山市中心的山上，保存江户时代天守，也是赏樱名所。"
+    },
+    "ja": {
+     "description": "四国最大の城郭で、現存天守をもつ。松山市中心部の勝山に立つ平山城で、桜の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-092",
+   "name": "ひょうたん桜",
+   "prefecture": "高知県",
+   "address": "高知県仁淀川町",
+   "lat": 33.58806,
+   "lng": 133.16941,
+   "description": "推定樹齡500年、高約21公尺的江戶彼岸櫻，因膨脹的花苞形似葫蘆而得名。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hyotan Cherry Tree",
+     "description": "An Edohigan cherry about 500 years old and 21 m tall, named for buds that swell into the shape of a gourd."
+    },
+    "zh-Hant": {
+     "description": "推定樹齡500年、高約21公尺的江戶彼岸櫻，因膨脹的花苞形似葫蘆而得名。"
+    },
+    "zh-Hans": {
+     "description": "推定树龄500年、高约21公尺的江户彼岸樱，因膨胀的花苞形似葫芦而得名。"
+    },
+    "ja": {
+     "description": "推定樹齢500年、高さ約21mのエドヒガン。ふくらんだつぼみがひょうたんに似ることから名がついた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-093",
+   "name": "浅井の一本桜",
+   "prefecture": "福岡県",
+   "address": "福岡県久留米市",
+   "lat": 33.30712,
+   "lng": 130.61043,
+   "description": "樹齡約110年、高約18公尺的山櫻，花色粉紅，倒映於池面的「倒影櫻」最為人稱道。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asai Lone Cherry Tree",
+     "description": "A wild cherry about 110 years old and 18 m tall, loved for its reflection in the pond beside it."
+    },
+    "zh-Hant": {
+     "description": "樹齡約110年、高約18公尺的山櫻，花色粉紅，倒映於池面的「倒影櫻」最為人稱道。"
+    },
+    "zh-Hans": {
+     "description": "树龄约110年、高约18公尺的山樱，花色粉红，倒映于池面的「倒影樱」最为人称道。"
+    },
+    "ja": {
+     "description": "樹齢約110年、高さ約18mのヤマザクラ。ピンク色の花が池に映る「逆さ桜」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-094",
+   "name": "小倉城(勝山公園)",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市小倉北区",
+   "lat": 33.884329,
+   "lng": 130.873757,
+   "description": "小倉藩的城堡，天守於1959年重建，春季舉行櫻花祭，也可欣賞夜櫻。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%80%89%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kokura Castle (Katsuyama Park)",
+     "description": "A castle with a keep rebuilt in 1959, where a cherry festival and night viewing are held in spring."
+    },
+    "zh-Hant": {
+     "description": "小倉藩的城堡，天守於1959年重建，春季舉行櫻花祭，也可欣賞夜櫻。"
+    },
+    "zh-Hans": {
+     "description": "小仓藩的城堡，天守于1959年重建，春季举行樱花祭，也可欣赏夜樱。"
+    },
+    "ja": {
+     "description": "1959年に天守が復興された城。春には桜まつりが開かれ、夜桜見物も楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-095",
+   "name": "小城公園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城市",
+   "lat": 33.289139,
+   "lng": 130.196694,
+   "description": "小城藩主鍋島家歷經兩代所建，庭園「自樂園」周圍約有3,000棵櫻花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogi Park",
+     "description": "Created by two generations of the Nabeshima lords, with about 3,000 cherry trees around the Jirakuen garden."
+    },
+    "zh-Hant": {
+     "description": "小城藩主鍋島家歷經兩代所建，庭園「自樂園」周圍約有3,000棵櫻花。"
+    },
+    "zh-Hans": {
+     "description": "小城藩主锅岛家历经两代所建，庭园「自乐园」周围约有3,000棵樱花。"
+    },
+    "ja": {
+     "description": "小城藩主・鍋島家が二代にわたり築いた。庭園「自楽園」の周辺に約3,000本の桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-096",
+   "name": "納戸料の百年桜",
+   "prefecture": "佐賀県",
+   "address": "佐賀県嬉野市",
+   "lat": 33.08674,
+   "lng": 130.01813,
+   "description": "佇立於嬉野市吉田納戶料茶園間的一株老櫻，人稱「百年櫻」，櫻花與茶園相映成趣。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nandoryo Hundred-Year Cherry Tree",
+     "description": "A lone old cherry tree among the tea fields of Nandoryo in Ureshino, known as the hundred-year cherry."
+    },
+    "zh-Hant": {
+     "description": "佇立於嬉野市吉田納戶料茶園間的一株老櫻，人稱「百年櫻」，櫻花與茶園相映成趣。"
+    },
+    "zh-Hans": {
+     "description": "伫立于嬉野市吉田纳户料茶园间的一株老樱，人称「百年樱」，樱花与茶园相映成趣。"
+    },
+    "ja": {
+     "description": "嬉野市吉田の納戸料、茶畑の中に立つ一本桜。「百年桜」と呼ばれ、花と茶畑の緑の対比が美しい。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-097",
+   "name": "馬場の山桜",
+   "prefecture": "佐賀県",
+   "address": "佐賀県武雄市",
+   "lat": 33.22295,
+   "lng": 129.97809,
+   "description": "武雄市武內町馬場的一棵大山櫻。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Baba Wild Cherry Tree",
+     "description": "A large wild cherry tree at Baba in Takeuchi, Takeo."
+    },
+    "zh-Hant": {
+     "description": "武雄市武內町馬場的一棵大山櫻。"
+    },
+    "zh-Hans": {
+     "description": "武雄市武内町马场的一棵大山樱。"
+    },
+    "ja": {
+     "description": "武雄市武内町の馬場に立つ大きなヤマザクラ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-098",
+   "name": "大村公園",
+   "prefecture": "長崎県",
+   "address": "長崎県大村市",
+   "lat": 32.898056,
+   "lng": 129.958611,
+   "description": "由玖島城遺址整建，可見國家天然紀念物「大村櫻」與花菖蒲。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omura Park",
+     "description": "On the site of Kushima Castle, known for the rare Omura cherry, a Natural Monument, and for irises."
+    },
+    "zh-Hant": {
+     "description": "由玖島城遺址整建，可見國家天然紀念物「大村櫻」與花菖蒲。"
+    },
+    "zh-Hans": {
+     "description": "由玖岛城遗址整建，可见国家天然纪念物「大村樱」与花菖蒲。"
+    },
+    "ja": {
+     "description": "玖島城跡の公園。国の天然記念物オオムラザクラやハナショウブが咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-099",
+   "name": "一心行公園「一心行の大桜」",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村",
+   "lat": 32.82841,
+   "lng": 131.05049,
+   "description": "樹齡400年以上、高14公尺的山櫻，枝葉橫展達26公尺，被視為守護戰國武將中村惟冬之墓的樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%BF%83%E8%A1%8C%E3%81%AE%E5%A4%A7%E6%A1%9C",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Isshingyo Great Cherry Tree",
+     "description": "A wild cherry over 400 years old, 14 m tall and up to 26 m across, growing over the grave of a local warlord."
+    },
+    "zh-Hant": {
+     "description": "樹齡400年以上、高14公尺的山櫻，枝葉橫展達26公尺，被視為守護戰國武將中村惟冬之墓的樹。"
+    },
+    "zh-Hans": {
+     "description": "树龄400年以上、高14公尺的山樱，枝叶横展达26公尺，被视为守护战国武将中村惟冬之墓的树。"
+    },
+    "ja": {
+     "description": "樹齢400年以上、高さ14mのヤマザクラ。枝張りは最大26mに及び、武将・中村惟冬の墓を守る菩提樹とされる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-100",
+   "name": "熊本城",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市中央区",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "description": "加藤清正所築名城，櫻花與天守、石牆相映成景。2016年與2026年兩度遭地震損壞，仍在修復中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle",
+     "description": "Cherry trees bloom around the keep and stone walls of Kato Kiyomasa's castle, under repair since the earthquakes of 2016 and 2026."
+    },
+    "zh-Hant": {
+     "description": "加藤清正所築名城，櫻花與天守、石牆相映成景。2016年與2026年兩度遭地震損壞，仍在修復中。"
+    },
+    "zh-Hans": {
+     "description": "加藤清正所筑名城，樱花与天守、石墙相映成景。2016年与2026年两度遭地震损坏，仍在修复中。"
+    },
+    "ja": {
+     "description": "加藤清正が築いた名城。天守や石垣を背に桜が咲く。2016年と2026年の地震で被災し、修復が続く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-101",
+   "name": "大原の大しだれ桜",
+   "prefecture": "大分県",
+   "address": "大分県日田市",
+   "lat": 33.32089,
+   "lng": 130.94444,
+   "description": "大原八幡宮附近的垂枝櫻巨木，高12公尺、樹齡約200年，數百根枝條垂覆在灌溉水渠上。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8E%9F%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ohara Weeping Cherry Tree",
+     "description": "A weeping cherry about 200 years old near Ohara Hachimangu, its hundreds of branches hanging over an old irrigation canal."
+    },
+    "zh-Hant": {
+     "description": "大原八幡宮附近的垂枝櫻巨木，高12公尺、樹齡約200年，數百根枝條垂覆在灌溉水渠上。"
+    },
+    "zh-Hans": {
+     "description": "大原八幡宫附近的垂枝樱巨木，高12公尺、树龄约200年，数百根枝条垂覆在灌溉水渠上。"
+    },
+    "ja": {
+     "description": "大原八幡宮の近くにあるしだれ桜。高さ12m、樹齢約200年で、数百の枝が用水路に覆いかぶさるように垂れる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-102",
+   "name": "一心寺",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.163906,
+   "lng": 131.554581,
+   "description": "山谷間的寺院，種有約1000棵八重櫻，4月中旬起盛開，自山路俯瞰的景色稱為「櫻之雲海」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%BF%83%E5%AF%BA_%28%E5%A4%A7%E5%88%86%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Isshinji Temple (Oita)",
+     "description": "A valley temple with about 1,000 double-flowered cherry trees, in bloom from mid-April. Seen from above they are called a \"sea of cherry clouds\"."
+    },
+    "zh-Hant": {
+     "description": "山谷間的寺院，種有約1000棵八重櫻，4月中旬起盛開，自山路俯瞰的景色稱為「櫻之雲海」。"
+    },
+    "zh-Hans": {
+     "description": "山谷间的寺院，种有约1000棵八重樱，4月中旬起盛开，自山路俯瞰的景色称为「樱之云海」。"
+    },
+    "ja": {
+     "description": "谷あいの寺に約1000本の八重桜が咲く。見ごろは4月中旬からで、山道から見下ろす景色は「桜の雲海」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-103",
+   "name": "西都原古墳群",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.117778,
+   "lng": 131.389444,
+   "description": "高台上散布著300餘座古墳，為日本規模最大的古墳群之一。春天櫻花盛開，也是國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%BD%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitobaru Burial Mounds",
+     "description": "One of Japan's largest groups of burial mounds, over 300 on an open plateau where cherry trees bloom in spring."
+    },
+    "zh-Hant": {
+     "description": "高台上散布著300餘座古墳，為日本規模最大的古墳群之一。春天櫻花盛開，也是國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "高台上散布著300余座古坟，为日本规模最大的古坟群之一。春天樱花盛开，也是国家特别史迹。"
+    },
+    "ja": {
+     "description": "台地に300基を超える古墳が点在する日本最大級の古墳群。春は桜の名所となる。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-104",
+   "name": "浄専寺のしだれ桜",
+   "prefecture": "宮崎県",
+   "address": "宮崎県五ヶ瀬町",
+   "lat": 32.67109,
+   "lng": 131.21265,
+   "description": "五瀨町淨專寺的垂枝櫻，為町內具代表性的賞櫻名勝之一。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Josenji Temple Weeping Cherry",
+     "description": "A weeping cherry at Josenji, a temple in the mountain town of Gokase."
+    },
+    "zh-Hant": {
+     "description": "五瀨町淨專寺的垂枝櫻，為町內具代表性的賞櫻名勝之一。"
+    },
+    "zh-Hans": {
+     "description": "五濑町净专寺的垂枝樱，为町内具代表性的赏樱名胜之一。"
+    },
+    "ja": {
+     "description": "五ヶ瀬町三ヶ所の浄専寺に咲くしだれ桜。町を代表する名所の一つ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-105",
+   "name": "忠元公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県伊佐市",
+   "lat": 32.04979,
+   "lng": 130.61429,
+   "description": "以祭祀戰國武將新納忠元的忠元神社為中心，約2公里的步道種有約800棵櫻花。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tadamoto Park",
+     "description": "A park around the shrine of the warrior Niiro Tadamoto, with about 800 cherry trees along a 2 km avenue."
+    },
+    "zh-Hant": {
+     "description": "以祭祀戰國武將新納忠元的忠元神社為中心，約2公里的步道種有約800棵櫻花。"
+    },
+    "zh-Hans": {
+     "description": "以祭祀战国武将新纳忠元的忠元神社为中心，约2公里的步道种有约800棵樱花。"
+    },
+    "ja": {
+     "description": "戦国武将・新納忠元をまつる忠元神社を中心とする公園。約2kmの並木に約800本の桜が咲く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-sakura-106",
+   "name": "魚見岳",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県指宿市",
+   "lat": 31.26206,
+   "lng": 130.65432,
+   "description": "標高215公尺、面向鹿兒島灣的火山，山形有「東洋鑽石頭山」之稱，為指宿的賞櫻名勝。",
+   "source_url": "https://j100s.com/sakuranomeisyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Uomi",
+     "description": "A 215 m volcanic hill above Kagoshima Bay, likened to Hawaii's Diamond Head and known for its cherry blossom."
+    },
+    "zh-Hant": {
+     "description": "標高215公尺、面向鹿兒島灣的火山，山形有「東洋鑽石頭山」之稱，為指宿的賞櫻名勝。"
+    },
+    "zh-Hans": {
+     "description": "标高215公尺、面向鹿儿岛湾的火山，山形有「东洋钻石头山」之称，为指宿的赏樱名胜。"
+    },
+    "ja": {
+     "description": "鹿児島湾に臨む標高215mの火山。「東洋のダイヤモンドヘッド」ともいわれる山容で、指宿の桜の名所。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2680 @@
+{
+ "id": "unagi-hyakusen",
+ "name": "うなぎ百撰",
+ "description": "1984年創刊的鰻魚飲食文化雜誌《うなぎ百撰》的會員店名單，這本雜誌在日本各地的蒲燒鰻魚專門店免費發放。它不是評選排名，名單會隨時間變動，這裡收錄98家，其中包括1處養鰻場。",
+ "source_urls": [
+  "https://j100s.com/unagi.html",
+  "https://www.unagi.co.jp/whats.html",
+  "https://www.unagi.co.jp/shopall.html/page/2",
+  "https://www.unagi.co.jp/shopall.html/page/3",
+  "https://www.unagi.co.jp/shopall.html/page/5",
+  "https://www.unagi.co.jp/shopall.html/page/6",
+  "https://www.unagi.co.jp/shopall.html/page/7",
+  "https://www.unagi.co.jp/shopall.html/page/8",
+  "https://www.unagi.co.jp/shop050.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "1984年創刊的鰻魚飲食文化雜誌《うなぎ百撰》的會員店名單，這本雜誌在日本各地的蒲燒鰻魚專門店免費發放。它不是評選排名，名單會隨時間變動，這裡收錄98家，其中包括1處養鰻場。"
+  },
+  "zh-Hans": {
+   "description": "1984年创刊的鳗鱼饮食文化杂志《うなぎ百撰》的会员店名单，这本杂志在日本各地的蒲烧鳗鱼专门店免费发放。它不是评选排名，名单会随时间变动，这里收录98家，其中包括1处养鳗场。"
+  },
+  "en": {
+   "name": "Unagi Hyakusen Eel Restaurants",
+   "description": "Member shops of Unagi Hyakusen, a magazine on eel food culture founded in 1984 and handed out free at grilled eel restaurants across Japan. It is a changing membership list and not a ranking; this version has 98 entries, one of them an eel farm."
+  },
+  "ja": {
+   "description": "1984年創刊のうなぎの食文化誌「うなぎ百撰」の会員店の一覧。雑誌は全国の蒲焼専門店で無料で配布されている。順位を付けた選定ではなく、店は入れ替わる。ここでは98件を収め、そのうち1件は養鰻場。",
+   "name": "うなぎ百撰"
+  }
+ },
+ "places": [
+  {
+   "id": "unagi-hyakusen-001",
+   "name": "かど屋 四条店",
+   "prefecture": "北海道",
+   "address": "北海道札幌市中央区",
+   "lat": 43.05562,
+   "lng": 141.35509,
+   "description": "位於札幌市中央區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Kadoya Shijo",
+     "description": "An eel restaurant in Chuo Ward, central Sapporo."
+    },
+    "zh-Hant": {
+     "description": "位於札幌市中央區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于札幌市中央区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "札幌市中央区にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-002",
+   "name": "札幌のうなぎや",
+   "prefecture": "北海道",
+   "address": "北海道札幌市北区",
+   "lat": 43.09711,
+   "lng": 141.32446,
+   "description": "位於札幌市北區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sapporo no Unagiya",
+     "description": "An eel restaurant in Kita Ward, Sapporo."
+    },
+    "zh-Hant": {
+     "description": "位於札幌市北區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于札幌市北区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "札幌市北区にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-003",
+   "name": "塩釜",
+   "prefecture": "北海道",
+   "address": "北海道室蘭市",
+   "lat": 42.31714,
+   "lng": 140.9731,
+   "description": "位於室蘭市中央町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Shiogama",
+     "description": "An eel restaurant in the Chuo-cho area of Muroran, Hokkaido."
+    },
+    "zh-Hant": {
+     "description": "位於室蘭市中央町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于室兰市中央町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "室蘭市中央町にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-004",
+   "name": "横田屋",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.71618,
+   "lng": 140.11724,
+   "description": "位於秋田市大町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokotaya",
+     "description": "An eel restaurant in the Omachi area of Akita City."
+    },
+    "zh-Hant": {
+     "description": "位於秋田市大町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于秋田市大町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "秋田市大町にあるうなぎ料理店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-005",
+   "name": "開盛庵",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市青葉区",
+   "lat": 38.25756,
+   "lng": 140.87313,
+   "description": "位於仙台市青葉區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaiseian",
+     "description": "An eel restaurant in Aoba Ward, central Sendai."
+    },
+    "zh-Hant": {
+     "description": "位於仙台市青葉區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于仙台市青叶区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "仙台市青葉区にあるうなぎ料理店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-006",
+   "name": "うなぎ 竹亭本店",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市泉区",
+   "lat": 38.29666,
+   "lng": 140.90739,
+   "description": "位於仙台市泉區南光台東的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Chikutei Honten",
+     "description": "An eel restaurant in the Nankodai-higashi area of Izumi Ward, Sendai."
+    },
+    "zh-Hant": {
+     "description": "位於仙台市泉區南光台東的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于仙台市泉区南光台东的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "仙台市泉区南光台東にあるうなぎ料理店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-007",
+   "name": "鰻・割烹 大観楼",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市青葉区",
+   "lat": 38.26102,
+   "lng": 140.8713,
+   "description": "位於仙台市一番町的鰻魚與日本料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Kappo Taikanro",
+     "description": "A restaurant serving eel and Japanese cuisine in Ichibancho, Sendai."
+    },
+    "zh-Hant": {
+     "description": "位於仙台市一番町的鰻魚與日本料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于仙台市一番町的鳗鱼与日本料理店。"
+    },
+    "ja": {
+     "description": "仙台市青葉区一番町にある、うなぎと割烹の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-008",
+   "name": "味処 大番",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.7811,
+   "lng": 140.46396,
+   "description": "位於福島市御山町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ajidokoro Oban",
+     "description": "An eel restaurant in the Oyamacho area of Fukushima City."
+    },
+    "zh-Hant": {
+     "description": "位於福島市御山町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于福岛市御山町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "福島市御山町にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-009",
+   "name": "鰻の えびや",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市",
+   "lat": 37.49722,
+   "lng": 139.93051,
+   "description": "位於會津若松市的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi no Ebiya",
+     "description": "An eel restaurant in the castle town of Aizuwakamatsu."
+    },
+    "zh-Hant": {
+     "description": "位於會津若松市的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于会津若松市的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "会津若松市にあるうなぎ料理店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-010",
+   "name": "中川楼本店",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.38045,
+   "lng": 140.46045,
+   "description": "位於水戶市的鰻魚料理店「中川樓」本店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakagawaro Honten",
+     "description": "The main branch of Nakagawaro, an eel restaurant in Mito."
+    },
+    "zh-Hant": {
+     "description": "位於水戶市的鰻魚料理店「中川樓」本店。"
+    },
+    "zh-Hans": {
+     "description": "位于水户市的鳗鱼料理店「中川楼」本店。"
+    },
+    "ja": {
+     "description": "水戸市にあるうなぎの店、中川楼の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-011",
+   "name": "金沢八景 鰻松",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市金沢区",
+   "lat": 35.33304,
+   "lng": 139.62618,
+   "description": "位於橫濱市金澤八景的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unamatsu, Kanazawa Hakkei",
+     "description": "A restaurant serving eel in the Kanazawa Hakkei area of Yokohama."
+    },
+    "zh-Hant": {
+     "description": "位於橫濱市金澤八景的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于横滨市金泽八景的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "横浜の金沢八景にある、うなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-012",
+   "name": "うな善",
+   "prefecture": "神奈川県",
+   "address": "神奈川県藤沢市",
+   "lat": 35.3633,
+   "lng": 139.47221,
+   "description": "位於藤澤市善行的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unazen",
+     "description": "A restaurant serving eel in the Zengyo area of Fujisawa."
+    },
+    "zh-Hant": {
+     "description": "位於藤澤市善行的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于藤泽市善行的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "藤沢市善行にある、うなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-013",
+   "name": "鳥かつ楼",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.25038,
+   "lng": 139.16189,
+   "description": "位於神奈川縣小田原市濱町的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Torikatsuro",
+     "description": "An eel restaurant in Hamacho, Odawara, in Kanagawa Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於神奈川縣小田原市濱町的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于神奈川县小田原市滨町的鳗鱼店。"
+    },
+    "ja": {
+     "description": "神奈川県小田原市浜町にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-014",
+   "name": "うなぎ 福本",
+   "prefecture": "埼玉県",
+   "address": "埼玉県久喜市",
+   "lat": 36.06571,
+   "lng": 139.67534,
+   "description": "位於久喜市久喜中央的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Fukumoto",
+     "description": "An eel restaurant in central Kuki, Saitama."
+    },
+    "zh-Hant": {
+     "description": "位於久喜市久喜中央的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于久喜市久喜中央的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "久喜市久喜中央にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-015",
+   "name": "いちのや",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.91935,
+   "lng": 139.4855,
+   "description": "位於川越市松江町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinoya (Kawagoe)",
+     "description": "An eel restaurant in Matsuecho, Kawagoe."
+    },
+    "zh-Hant": {
+     "description": "位於川越市松江町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于川越市松江町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "川越市松江町にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-016",
+   "name": "ぽんぽこ亭",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.88379,
+   "lng": 139.49584,
+   "description": "位於川越市藤間的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ponpokotei",
+     "description": "An eel restaurant in the Fujima area of Kawagoe."
+    },
+    "zh-Hant": {
+     "description": "位於川越市藤間的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于川越市藤间的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "川越市藤間にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-017",
+   "name": "畑屋",
+   "prefecture": "埼玉県",
+   "address": "埼玉県飯能市",
+   "lat": 35.8547,
+   "lng": 139.31479,
+   "description": "位於埼玉縣飯能市的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hataya",
+     "description": "An eel restaurant in the city of Hanno, Saitama Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣飯能市的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县饭能市的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "埼玉県飯能市にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-018",
+   "name": "山崎屋",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市浦和区",
+   "lat": 35.8604,
+   "lng": 139.65344,
+   "description": "位於埼玉市浦和區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamazakiya (Urawa)",
+     "description": "An eel restaurant in Urawa, Saitama City."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉市浦和區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉市浦和区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "さいたま市浦和区にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-019",
+   "name": "満寿家",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市浦和区",
+   "lat": 35.85608,
+   "lng": 139.65434,
+   "description": "位於埼玉市浦和區岸町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Masuya (Urawa)",
+     "description": "An eel restaurant in Kishicho, Urawa, in Saitama City."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉市浦和區岸町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉市浦和区岸町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "さいたま市浦和区岸町にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-020",
+   "name": "おおみや 山家",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市大宮区",
+   "lat": 35.90676,
+   "lng": 139.62624,
+   "description": "位於埼玉市大宮區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omiya Yamaya",
+     "description": "An eel restaurant in Omiya, Saitama City."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉市大宮區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉市大宫区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "さいたま市大宮区にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-021",
+   "name": "う匠 山家膳兵衛",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市大宮区",
+   "lat": 35.90608,
+   "lng": 139.62359,
+   "description": "位於大宮車站大樓LUMINE大宮的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usho Yamaya Zenbei",
+     "description": "An eel restaurant in the Lumine Omiya shopping centre."
+    },
+    "zh-Hant": {
+     "description": "位於大宮車站大樓LUMINE大宮的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于大宫车站大楼LUMINE大宫的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "ルミネ大宮にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-022",
+   "name": "うなぎ 荒川",
+   "prefecture": "埼玉県",
+   "address": "埼玉県加須市",
+   "lat": 36.10169,
+   "lng": 139.57189,
+   "description": "位於加須市舊騎西町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Arakawa",
+     "description": "An eel restaurant in the former town of Kisai, now part of Kazo."
+    },
+    "zh-Hant": {
+     "description": "位於加須市舊騎西町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于加须市旧骑西町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "加須市の旧騎西町にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-023",
+   "name": "ほてい家",
+   "prefecture": "埼玉県",
+   "address": "埼玉県さいたま市岩槻区",
+   "lat": 35.94675,
+   "lng": 139.69909,
+   "description": "位於埼玉市岩槻區仲町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hoteiya (Iwatsuki)",
+     "description": "An eel restaurant in Nakacho, Iwatsuki, in Saitama City."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉市岩槻區仲町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉市岩槻区仲町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "さいたま市岩槻区仲町にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-024",
+   "name": "魚庄本店",
+   "prefecture": "埼玉県",
+   "address": "埼玉県蓮田市",
+   "lat": 35.98135,
+   "lng": 139.66202,
+   "description": "位於埼玉縣蓮田市川島的鰻魚店，為魚庄的本店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uosho Honten",
+     "description": "The main branch of Uosho, an eel restaurant in Kawashima, Hasuda."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣蓮田市川島的鰻魚店，為魚庄的本店。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县莲田市川岛的鳗鱼店，为鱼庄的本店。"
+    },
+    "ja": {
+     "description": "埼玉県蓮田市川島にあるうなぎ店。魚庄の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-025",
+   "name": "魚庄別館",
+   "prefecture": "埼玉県",
+   "address": "埼玉県蓮田市",
+   "lat": 36.00917,
+   "lng": 139.65487,
+   "description": "位於埼玉縣蓮田市西新宿的鰻魚店，為魚庄的別館。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uosho Annex",
+     "description": "An eel restaurant in Nishi-Shinjuku, Hasuda (Saitama), the annexe of Uosho."
+    },
+    "zh-Hant": {
+     "description": "位於埼玉縣蓮田市西新宿的鰻魚店，為魚庄的別館。"
+    },
+    "zh-Hans": {
+     "description": "位于埼玉县莲田市西新宿的鳗鱼店，为鱼庄的别馆。"
+    },
+    "ja": {
+     "description": "埼玉県蓮田市西新宿にあるうなぎ店。魚庄の別館。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-026",
+   "name": "割烹 恵比寿亭",
+   "prefecture": "埼玉県",
+   "address": "埼玉県上尾市",
+   "lat": 35.97507,
+   "lng": 139.58945,
+   "description": "位於上尾市、供應鰻魚的日式割烹料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kappo Ebisutei",
+     "description": "A traditional Japanese restaurant serving eel in Ageo, Saitama."
+    },
+    "zh-Hant": {
+     "description": "位於上尾市、供應鰻魚的日式割烹料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于上尾市、供应鳗鱼的日式割烹料理店。"
+    },
+    "ja": {
+     "description": "埼玉県上尾市にある、うなぎを出す割烹。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-027",
+   "name": "いも膳",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.9155,
+   "lng": 139.46766,
+   "description": "位於川越市小室的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Imozen",
+     "description": "An eel restaurant in the Komuro area of Kawagoe."
+    },
+    "zh-Hant": {
+     "description": "位於川越市小室的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于川越市小室的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "川越市小室にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-028",
+   "name": "割烹 安田",
+   "prefecture": "千葉県",
+   "address": "千葉県千葉市中央区",
+   "lat": 35.6036,
+   "lng": 140.12426,
+   "description": "位於千葉市中央區市場町、供應鰻魚料理的割烹餐廳。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kappo Yasuda",
+     "description": "A traditional Japanese restaurant serving eel in Ichiba-cho, central Chiba."
+    },
+    "zh-Hant": {
+     "description": "位於千葉市中央區市場町、供應鰻魚料理的割烹餐廳。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶市中央区市场町、供应鳗鱼料理的割烹餐厅。"
+    },
+    "ja": {
+     "description": "千葉市中央区市場町にある、うなぎを出す割烹。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-029",
+   "name": "稲荷屋",
+   "prefecture": "千葉県",
+   "address": "千葉県船橋市",
+   "lat": 35.69876,
+   "lng": 139.98376,
+   "description": "位於船橋市的日本料理店，供應以紀州備長炭燒烤的鰻魚。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Funabashi Inariya",
+     "description": "A Japanese restaurant in Funabashi serving eel grilled over Kishu binchotan charcoal."
+    },
+    "zh-Hant": {
+     "description": "位於船橋市的日本料理店，供應以紀州備長炭燒烤的鰻魚。"
+    },
+    "zh-Hans": {
+     "description": "位于船桥市的日本料理店，供应以纪州备长炭烧烤的鳗鱼。"
+    },
+    "ja": {
+     "description": "船橋市にある日本料理店。紀州備長炭で焼いた鰻を出す。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-030",
+   "name": "川魚料理 千歳家",
+   "prefecture": "千葉県",
+   "address": "千葉県野田市",
+   "lat": 35.9446,
+   "lng": 139.85537,
+   "description": "位於千葉縣野田市中野台的河魚料理店，也供應鰻魚。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chitoseya",
+     "description": "A river-fish restaurant serving eel in Nakanodai, Noda, in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣野田市中野台的河魚料理店，也供應鰻魚。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县野田市中野台的河鱼料理店，也供应鳗鱼。"
+    },
+    "ja": {
+     "description": "千葉県野田市中野台にある、うなぎなどの川魚料理店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-031",
+   "name": "八幡屋",
+   "prefecture": "千葉県",
+   "address": "千葉県市原市",
+   "lat": 35.52206,
+   "lng": 140.16976,
+   "description": "位於千葉縣市原市潤井戶的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yawataya",
+     "description": "An eel restaurant in Uruido, Ichihara, in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣市原市潤井戶的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县市原市润井户的鳗鱼店。"
+    },
+    "ja": {
+     "description": "千葉県市原市潤井戸にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-032",
+   "name": "鰻 大和田",
+   "prefecture": "千葉県",
+   "address": "千葉県柏市",
+   "lat": 35.86304,
+   "lng": 139.96746,
+   "description": "位於千葉縣柏市明原的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Owada",
+     "description": "An eel restaurant in Akehara, Kashiwa, in Chiba Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於千葉縣柏市明原的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于千叶县柏市明原的鳗鱼店。"
+    },
+    "ja": {
+     "description": "千葉県柏市明原にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-033",
+   "name": "うなぎ小林 本店",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.01741,
+   "lng": 138.12704,
+   "description": "位於諏訪市四賀的鰻魚料理店本店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Kobayashi Main Branch",
+     "description": "The main branch of an eel restaurant in the Shiga district of Suwa."
+    },
+    "zh-Hant": {
+     "description": "位於諏訪市四賀的鰻魚料理店本店。"
+    },
+    "zh-Hans": {
+     "description": "位于诹访市四贺的鳗鱼料理店本店。"
+    },
+    "ja": {
+     "description": "諏訪市四賀にあるうなぎ料理店の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-034",
+   "name": "桜家",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.23565,
+   "lng": 137.97119,
+   "description": "位於松本市大手、松本城附近市區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakuraya (Matsumoto)",
+     "description": "An eel restaurant in the Ote district of central Matsumoto."
+    },
+    "zh-Hant": {
+     "description": "位於松本市大手、松本城附近市區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于松本市大手、松本城附近市区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "松本市大手にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-035",
+   "name": "伊勢定",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.68564,
+   "lng": 139.77458,
+   "description": "1946年創業的鰻魚店，本店位於日本橋室町，在客人面前剖鰻並炭烤。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nihonbashi Isesada",
+     "description": "An eel restaurant founded in 1946. At the main shop in Nihonbashi the eel is filleted and grilled in front of guests."
+    },
+    "zh-Hant": {
+     "description": "1946年創業的鰻魚店，本店位於日本橋室町，在客人面前剖鰻並炭烤。"
+    },
+    "zh-Hans": {
+     "description": "1946年创业的鳗鱼店，本店位于日本桥室町，在客人面前剖鳗并炭烤。"
+    },
+    "ja": {
+     "description": "1946年創業のうなぎ店。日本橋室町の本店では、客の前で鰻をさばいて焼く。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-036",
+   "name": "鰻割烹 いづもや",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.68778,
+   "lng": 139.77094,
+   "description": "1946年創業的鰻魚割烹，位於日本橋本石町，以備長炭燒烤，醬汁清爽，並設有包廂。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nihonbashi Izumoya",
+     "description": "An eel restaurant in Nihonbashi founded in 1946, grilling over binchotan charcoal with a light sauce. It has private rooms."
+    },
+    "zh-Hant": {
+     "description": "1946年創業的鰻魚割烹，位於日本橋本石町，以備長炭燒烤，醬汁清爽，並設有包廂。"
+    },
+    "zh-Hans": {
+     "description": "1946年创业的鳗鱼割烹，位于日本桥本石町，以备长炭烧烤，酱汁清爽，并设有包厢。"
+    },
+    "ja": {
+     "description": "日本橋本石町にある1946年創業の鰻割烹。備長炭で焼き、たれはあっさりめ。個室もある。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-037",
+   "name": "大江戸",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.68991,
+   "lng": 139.77514,
+   "description": "日本橋本町的鰻魚割烹，相傳創業於1800年，設有座敷包廂。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Kappo Oedo",
+     "description": "An eel restaurant in Nihonbashi said to date from 1800, with private tatami rooms."
+    },
+    "zh-Hant": {
+     "description": "日本橋本町的鰻魚割烹，相傳創業於1800年，設有座敷包廂。"
+    },
+    "zh-Hans": {
+     "description": "日本桥本町的鳗鱼割烹，相传创业于1800年，设有座敷包厢。"
+    },
+    "ja": {
+     "description": "日本橋本町にある老舗のうなぎ割烹。寛政12年（1800年）の創業と伝わり、座敷の個室もある。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-038",
+   "name": "喜代川",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.68265,
+   "lng": 139.78081,
+   "description": "1874年創業的鰻魚老店，位於日本橋小網町，1927年落成的店舖為國家登錄有形文化財。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Kiyokawa",
+     "description": "An eel restaurant in Nihonbashi Koamicho founded in 1874. Its 1927 building is a registered cultural property."
+    },
+    "zh-Hant": {
+     "description": "1874年創業的鰻魚老店，位於日本橋小網町，1927年落成的店舖為國家登錄有形文化財。"
+    },
+    "zh-Hans": {
+     "description": "1874年创业的鳗鱼老店，位于日本桥小网町，1927年落成的店舖为国家登录有形文化财。"
+    },
+    "ja": {
+     "description": "日本橋小網町で1874年に創業したうなぎの老舗。1927年竣工の店舗は国の登録有形文化財。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-039",
+   "name": "高嶋家",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.68728,
+   "lng": 139.77824,
+   "description": "1875年創業、位於日本橋小舟町的鰻魚專門店，醬汁風味自創業以來一脈相承。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takashimaya (Nihonbashi Kobunacho)",
+     "description": "An eel specialist in Nihonbashi since 1875, still using the sauce recipe it began with."
+    },
+    "zh-Hant": {
+     "description": "1875年創業、位於日本橋小舟町的鰻魚專門店，醬汁風味自創業以來一脈相承。"
+    },
+    "zh-Hans": {
+     "description": "1875年创业、位于日本桥小舟町的鳗鱼专门店，酱汁风味自创业以来一脉相承。"
+    },
+    "ja": {
+     "description": "日本橋小舟町で1875年に創業したうなぎ専門店。創業以来のたれの味を守る。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-040",
+   "name": "赤坂 ふきぬき",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.67331,
+   "lng": 139.73835,
+   "description": "位於東京赤坂三丁目的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akasaka Fukinuki",
+     "description": "An eel restaurant in Akasaka 3-chome, Minato Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京赤坂三丁目的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京赤坂三丁目的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都港区赤坂3丁目にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-041",
+   "name": "渋谷 松川 本店",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.65971,
+   "lng": 139.69994,
+   "description": "位於東京都澀谷區的鰻魚店，為松川本店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shibuya Matsukawa Honten",
+     "description": "The main branch of Matsukawa, an eel restaurant in Shibuya, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都澀谷區的鰻魚店，為松川本店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都涩谷区的鳗鱼店，为松川本店。"
+    },
+    "ja": {
+     "description": "東京都渋谷区にあるうなぎ店、松川の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-042",
+   "name": "渋谷 松川 東急東横店",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.65859,
+   "lng": 139.70094,
+   "description": "曾位於東急百貨店東橫店內的鰻魚店，百貨店於2020年3月結束營業，此店亦已不存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%80%A5%E7%99%BE%E8%B2%A8%E5%BA%97%E6%9D%B1%E6%A8%AA%E5%BA%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shibuya Matsukawa, Tokyu Toyoko Store",
+     "description": "An eel restaurant inside Tokyu's Toyoko department store in Shibuya. The store closed in March 2020 and the restaurant is gone."
+    },
+    "zh-Hant": {
+     "description": "曾位於東急百貨店東橫店內的鰻魚店，百貨店於2020年3月結束營業，此店亦已不存。"
+    },
+    "zh-Hans": {
+     "description": "曾位于东急百货店东横店内的鳗鱼店，百货店于2020年3月结束营业，此店亦已不存。"
+    },
+    "ja": {
+     "description": "東急百貨店東横店にあったうなぎ店。百貨店は2020年3月に閉店し、この店も今はない。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-043",
+   "name": "やっこ",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.71163,
+   "lng": 139.79236,
+   "description": "相傳創業於18世紀末寬政年間的淺草鰻魚老店，以備長炭燒烤，醬汁清爽。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Yakko",
+     "description": "An Asakusa eel restaurant said to date from the 1790s, grilling over binchotan charcoal with a light sauce."
+    },
+    "zh-Hant": {
+     "description": "相傳創業於18世紀末寬政年間的淺草鰻魚老店，以備長炭燒烤，醬汁清爽。"
+    },
+    "zh-Hans": {
+     "description": "相传创业于18世纪末宽政年间的浅草鳗鱼老店，以备长炭烧烤，酱汁清爽。"
+    },
+    "ja": {
+     "description": "寛政年間の創業と伝わる浅草のうなぎの老舗。備長炭で焼き、継ぎ足したあっさりめのたれで出す。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-044",
+   "name": "宮川本廛",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.66955,
+   "lng": 139.77232,
+   "description": "位於東京築地一丁目的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyagawa Honten (Tsukiji)",
+     "description": "An eel restaurant in Tsukiji 1-chome, Chuo Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京築地一丁目的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京筑地一丁目的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都中央区築地1丁目にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-045",
+   "name": "上野 伊豆栄",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.70968,
+   "lng": 139.77269,
+   "description": "位於東京上野二丁目的鰻魚店，為伊豆榮本店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ueno Izuei Honten",
+     "description": "The main branch of Izuei, an eel restaurant in Ueno 2-chome, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京上野二丁目的鰻魚店，為伊豆榮本店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京上野二丁目的鳗鱼店，为伊豆荣本店。"
+    },
+    "ja": {
+     "description": "東京・上野2丁目にあるうなぎ店、伊豆栄の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-046",
+   "name": "うなぎ 藤田",
+   "prefecture": "東京都",
+   "address": "東京都日野市",
+   "lat": 35.66508,
+   "lng": 139.37511,
+   "description": "位於東京都日野市多摩平的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Fujita",
+     "description": "An eel restaurant in Tamadaira, Hino, in western Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都日野市多摩平的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都日野市多摩平的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都日野市多摩平にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-047",
+   "name": "桜新町 川信",
+   "prefecture": "東京都",
+   "address": "東京都世田谷区",
+   "lat": 35.63166,
+   "lng": 139.64455,
+   "description": "位於東京都世田谷區櫻新町的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakurashinmachi Kawanobu",
+     "description": "An eel restaurant in Sakurashinmachi, Setagaya Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都世田谷區櫻新町的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都世田谷区樱新町的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都世田谷区桜新町にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-048",
+   "name": "はせ川",
+   "prefecture": "東京都",
+   "address": "東京都大田区",
+   "lat": 35.57836,
+   "lng": 139.73152,
+   "description": "位於東京都大田區大森西的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hasegawa (Omori-Nishi)",
+     "description": "An eel restaurant in Omori-Nishi, Ota Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都大田區大森西的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都大田区大森西的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都大田区大森西にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-049",
+   "name": "前川",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.70823,
+   "lng": 139.79632,
+   "description": "19世紀初創業於隅田川畔的鰻魚老店，深受高村光太郎、池波正太郎喜愛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E5%BD%A2%E5%89%8D%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komagata Maekawa",
+     "description": "An eel restaurant founded by the Sumida River in the early 1800s and loved by the writers Takamura Kotaro and Ikenami Shotaro."
+    },
+    "zh-Hant": {
+     "description": "19世紀初創業於隅田川畔的鰻魚老店，深受高村光太郎、池波正太郎喜愛。"
+    },
+    "zh-Hans": {
+     "description": "19世纪初创业于隅田川畔的鳗鱼老店，深受高村光太郎、池波正太郎喜爱。"
+    },
+    "ja": {
+     "description": "文化・文政年間に隅田川のほとりで創業したうなぎの老舗。高村光太郎や池波正太郎に愛された。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-050",
+   "name": "川千家",
+   "prefecture": "東京都",
+   "address": "東京都葛飾区",
+   "lat": 35.758345,
+   "lng": 139.877014,
+   "description": "相傳創業於18世紀安永年間、位於柴又的河魚料理老店，以鰻魚料理為主。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%8D%83%E5%AE%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawachiya",
+     "description": "A restaurant in Shibamata said to date from the 1770s, serving eel and other river fish."
+    },
+    "zh-Hant": {
+     "description": "相傳創業於18世紀安永年間、位於柴又的河魚料理老店，以鰻魚料理為主。"
+    },
+    "zh-Hans": {
+     "description": "相传创业于18世纪安永年间、位于柴又的河鱼料理老店，以鳗鱼料理为主。"
+    },
+    "ja": {
+     "description": "安永年間の創業と伝わる柴又の老舗。うなぎを中心に川魚料理を出す。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-051",
+   "name": "うなぎ 若松",
+   "prefecture": "東京都",
+   "address": "東京都大田区",
+   "lat": 35.55803,
+   "lng": 139.72447,
+   "description": "位於東京都大田區南蒲田的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Wakamatsu",
+     "description": "An eel restaurant in Minami-Kamata, Ota Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都大田區南蒲田的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都大田区南蒲田的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都大田区南蒲田にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-052",
+   "name": "小福",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.7075,
+   "lng": 139.77014,
+   "description": "位於東京都文京區湯島的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kofuku (Yushima)",
+     "description": "An eel restaurant in Yushima, Bunkyo Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都文京區湯島的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都文京区汤岛的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都文京区湯島にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-053",
+   "name": "明神下 神田川本店",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.700428,
+   "lng": 139.768982,
+   "description": "1805年由武家廚役出身的神田茂七創業的鰻魚老店，木造兩層店舖建於1952年。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%A5%9E%E4%B8%8B_%E7%A5%9E%E7%94%B0%E5%B7%9D%E6%9C%AC%E5%BA%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Myojinshita Kandagawa Honten",
+     "description": "An eel restaurant founded in 1805 by a man who had cooked for a samurai household. Its wooden building dates from 1952."
+    },
+    "zh-Hant": {
+     "description": "1805年由武家廚役出身的神田茂七創業的鰻魚老店，木造兩層店舖建於1952年。"
+    },
+    "zh-Hans": {
+     "description": "1805年由武家厨役出身的神田茂七创业的鳗鱼老店，木造两层店舖建于1952年。"
+    },
+    "ja": {
+     "description": "1805年に武家の賄方だった神田茂七が創業したうなぎの老舗。木造2階建ての店は1952年築。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-054",
+   "name": "竹葉亭",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.66651,
+   "lng": 139.76404,
+   "description": "幕末創業的老字號鰻魚店，1866年起以竹葉亭為名，本店位於銀座八丁目。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E8%91%89%E4%BA%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikuyotei",
+     "description": "A long-established eel restaurant founded in the last decades of the Edo period and named Chikuyotei in 1866."
+    },
+    "zh-Hant": {
+     "description": "幕末創業的老字號鰻魚店，1866年起以竹葉亭為名，本店位於銀座八丁目。"
+    },
+    "zh-Hans": {
+     "description": "幕末创业的老字号鳗鱼店，1866年起以竹叶亭为名，本店位于银座八丁目。"
+    },
+    "ja": {
+     "description": "幕末創業の老舗うなぎ店。1866年に竹葉亭と名乗り、本店は銀座8丁目にある。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-055",
+   "name": "町田双葉",
+   "prefecture": "東京都",
+   "address": "東京都町田市",
+   "lat": 35.54371,
+   "lng": 139.44479,
+   "description": "位於東京都町田市原町田的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Machida Futaba",
+     "description": "An eel restaurant in Haramachida, Machida, in western Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都町田市原町田的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都町田市原町田的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都町田市原町田にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-056",
+   "name": "池之端 かめや 一睡亭",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.70997,
+   "lng": 139.773,
+   "description": "位於上野不忍池附近的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kameya Issuitei",
+     "description": "An eel restaurant near Shinobazu Pond in Ueno, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於上野不忍池附近的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于上野不忍池附近的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京・上野の不忍池の近くにあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-057",
+   "name": "八ッ目や にしむら",
+   "prefecture": "東京都",
+   "address": "東京都豊島区",
+   "lat": 35.73529,
+   "lng": 139.73577,
+   "description": "位於東京都豐島區巢鴨的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yatsumeya Nishimura",
+     "description": "An eel restaurant in Sugamo, Toshima Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都豐島區巢鴨的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都丰岛区巢鸭的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都豊島区巣鴨にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-058",
+   "name": "登三松",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.67076,
+   "lng": 139.7698,
+   "description": "位於東京銀座三丁目的鰻魚店，店名讀作「Tomimatsu」。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tomimatsu",
+     "description": "An eel restaurant in Ginza 3-chome, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京銀座三丁目的鰻魚店，店名讀作「Tomimatsu」。"
+    },
+    "zh-Hans": {
+     "description": "位于东京银座三丁目的鳗鱼店，店名读作「Tomimatsu」。"
+    },
+    "ja": {
+     "description": "銀座3丁目にあるうなぎ店。「とみまつ」と読む。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-059",
+   "name": "神泉 いちのや",
+   "prefecture": "東京都",
+   "address": "東京都渋谷区",
+   "lat": 35.65707,
+   "lng": 139.69146,
+   "description": "位於東京都澀谷區神泉町的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinsen Ichinoya",
+     "description": "An eel restaurant in Shinsencho, Shibuya Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都澀谷區神泉町的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都涩谷区神泉町的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都渋谷区神泉町にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-060",
+   "name": "西麻布 いちのや",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.6588,
+   "lng": 139.72348,
+   "description": "位於東京都港區西麻布四丁目的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishi-Azabu Ichinoya",
+     "description": "An eel restaurant in Nishi-Azabu 4-chome, Minato Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都港區西麻布四丁目的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都港区西麻布四丁目的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都港区西麻布4丁目にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-061",
+   "name": "かぐら坂 志満金",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.70059,
+   "lng": 139.74207,
+   "description": "位於神樂坂二丁目的鰻魚割烹，創業已逾150年。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagurazaka Shimakin",
+     "description": "An eel restaurant in Kagurazaka with a history of more than 150 years."
+    },
+    "zh-Hant": {
+     "description": "位於神樂坂二丁目的鰻魚割烹，創業已逾150年。"
+    },
+    "zh-Hans": {
+     "description": "位于神乐坂二丁目的鳗鱼割烹，创业已逾150年。"
+    },
+    "ja": {
+     "description": "神楽坂2丁目にあるうなぎ割烹。創業から150年を超える。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-062",
+   "name": "つきじ 宮川本店 伊勢丹新宿店",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.69164,
+   "lng": 139.7046,
+   "description": "位於伊勢丹新宿店內的鰻魚店，為築地宮川本店的分店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsukiji Miyagawa Honten, Isetan Shinjuku",
+     "description": "A branch of the eel restaurant Tsukiji Miyagawa Honten in the Isetan department store in Shinjuku."
+    },
+    "zh-Hant": {
+     "description": "位於伊勢丹新宿店內的鰻魚店，為築地宮川本店的分店。"
+    },
+    "zh-Hans": {
+     "description": "位于伊势丹新宿店内的鳗鱼店，为筑地宫川本店的分店。"
+    },
+    "ja": {
+     "description": "伊勢丹新宿店の中にある、つきじ宮川本店のうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-063",
+   "name": "ての字",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.68676,
+   "lng": 139.765,
+   "description": "位於東京大手町商業區的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenoji (Otemachi)",
+     "description": "An eel restaurant in Tokyo's Otemachi business district."
+    },
+    "zh-Hant": {
+     "description": "位於東京大手町商業區的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京大手町商业区的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京のビジネス街、大手町にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-064",
+   "name": "鐵五郎",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.66913,
+   "lng": 139.75087,
+   "description": "位於東京虎之門一丁目的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tetsugoro",
+     "description": "An eel restaurant in Toranomon 1-chome, Minato Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京虎之門一丁目的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京虎之门一丁目的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都港区虎ノ門1丁目にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-065",
+   "name": "うなぎ 本丸",
+   "prefecture": "東京都",
+   "address": "東京都港区",
+   "lat": 35.66345,
+   "lng": 139.75181,
+   "description": "位於東京都港區西新橋三丁目的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Honmaru",
+     "description": "An eel restaurant in Nishi-Shimbashi 3-chome, Minato Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都港區西新橋三丁目的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都港区西新桥三丁目的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都港区西新橋3丁目にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-066",
+   "name": "三友",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.69986,
+   "lng": 139.77524,
+   "description": "位於東京都千代田區神田松永町的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mitomo",
+     "description": "An eel restaurant in Kanda-Matsunagacho, Chiyoda Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都千代田區神田松永町的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都千代田区神田松永町的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都千代田区神田松永町にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-067",
+   "name": "和田平 新宿ヒルトピア店",
+   "prefecture": "東京都",
+   "address": "東京都新宿区",
+   "lat": 35.69278,
+   "lng": 139.6909,
+   "description": "位於西新宿東京希爾頓地下商場的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wadahei, Shinjuku Hiltopia",
+     "description": "An eel restaurant in Hiltopia, the arcade beneath the Hilton Tokyo in Nishi-Shinjuku."
+    },
+    "zh-Hant": {
+     "description": "位於西新宿東京希爾頓地下商場的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于西新宿东京希尔顿地下商场的鳗鱼店。"
+    },
+    "ja": {
+     "description": "西新宿のヒルトン東京の地下、ヒルトピアにあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-068",
+   "name": "和田平 玉川高島屋SC南館6階店",
+   "prefecture": "東京都",
+   "address": "東京都世田谷区",
+   "lat": 35.6133,
+   "lng": 139.62653,
+   "description": "位於世田谷區「玉川高島屋S.C.」南館6樓的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wadahei, Tamagawa Takashimaya S.C.",
+     "description": "An eel restaurant on the sixth floor of the Tamagawa Takashimaya shopping centre."
+    },
+    "zh-Hant": {
+     "description": "位於世田谷區「玉川高島屋S.C.」南館6樓的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于世田谷区「玉川高岛屋S.C.」南馆6楼的鳗鱼店。"
+    },
+    "ja": {
+     "description": "玉川高島屋S.C.の南館6階にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-069",
+   "name": "浅草うな鐵",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.71368,
+   "lng": 139.7926,
+   "description": "淺草國際通上的鰻魚店，屬於首創「淺草鰻魚飯三吃」的淺草鰻鐵。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asakusa Unatetsu Kokusai-dori",
+     "description": "An eel restaurant in Asakusa, one of the Unatetsu shops credited with creating the area's own hitsumabushi."
+    },
+    "zh-Hant": {
+     "description": "淺草國際通上的鰻魚店，屬於首創「淺草鰻魚飯三吃」的淺草鰻鐵。"
+    },
+    "zh-Hans": {
+     "description": "浅草国际通上的鳗鱼店，属于首创「浅草鳗鱼饭三吃」的浅草鳗铁。"
+    },
+    "ja": {
+     "description": "浅草の国際通りにあるうなぎ店。「浅草ひつまぶし」発祥の店とされる浅草うな鐵の一店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-070",
+   "name": "ひつまぶし名古屋備長 銀座店",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.67426,
+   "lng": 139.7654,
+   "description": "位於銀座二丁目的名古屋式鰻魚飯三吃專門店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hitsumabushi Nagoya Bincho Ginza",
+     "description": "A restaurant in Ginza 2-chome serving hitsumabushi, the Nagoya style of chopped grilled eel on rice."
+    },
+    "zh-Hant": {
+     "description": "位於銀座二丁目的名古屋式鰻魚飯三吃專門店。"
+    },
+    "zh-Hans": {
+     "description": "位于银座二丁目的名古屋式鳗鱼饭三吃专门店。"
+    },
+    "ja": {
+     "description": "銀座2丁目にある、名古屋名物ひつまぶしの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-071",
+   "name": "うなぎ 魚政",
+   "prefecture": "東京都",
+   "address": "東京都葛飾区",
+   "lat": 35.7321,
+   "lng": 139.83559,
+   "description": "位於東京都葛飾區四木的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Uomasa",
+     "description": "An eel restaurant in Yotsugi, Katsushika Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京都葛飾區四木的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京都葛饰区四木的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都葛飾区四つ木にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-072",
+   "name": "うなぎ 久保田",
+   "prefecture": "東京都",
+   "address": "東京都千代田区",
+   "lat": 35.70364,
+   "lng": 139.77295,
+   "description": "位於東京外神田五丁目的鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Kubota",
+     "description": "An eel restaurant in Sotokanda 5-chome, Chiyoda Ward, Tokyo."
+    },
+    "zh-Hant": {
+     "description": "位於東京外神田五丁目的鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于东京外神田五丁目的鳗鱼店。"
+    },
+    "ja": {
+     "description": "東京都千代田区外神田5丁目にあるうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-073",
+   "name": "田舎割烹 ひろ田",
+   "prefecture": "静岡県",
+   "address": "静岡県御殿場市",
+   "lat": 35.30226,
+   "lng": 138.93494,
+   "description": "位於御殿場市的鰻魚與日本料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirota",
+     "description": "An eel and Japanese cuisine restaurant in the city of Gotemba."
+    },
+    "zh-Hant": {
+     "description": "位於御殿場市的鰻魚與日本料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于御殿场市的鳗鱼与日本料理店。"
+    },
+    "ja": {
+     "description": "御殿場市にある、うなぎと割烹の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-074",
+   "name": "うなぎすみの坊 本町店",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.12037,
+   "lng": 138.91461,
+   "description": "位於三島市本町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Suminobo Honcho",
+     "description": "An eel restaurant on Honcho street in the city of Mishima."
+    },
+    "zh-Hant": {
+     "description": "位於三島市本町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于三岛市本町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "三島市本町にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-075",
+   "name": "姫沙羅",
+   "prefecture": "静岡県",
+   "address": "静岡県函南町",
+   "lat": 35.08763,
+   "lng": 138.94518,
+   "description": "位於函南町大土肥的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeshara",
+     "description": "An eel restaurant in the town of Kannami, Shizuoka."
+    },
+    "zh-Hant": {
+     "description": "位於函南町大土肥的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于函南町大土肥的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "函南町大土肥にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-076",
+   "name": "沼津 うなよし",
+   "prefecture": "静岡県",
+   "address": "静岡県沼津市",
+   "lat": 35.09788,
+   "lng": 138.85788,
+   "description": "位於沼津市上土町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unayoshi",
+     "description": "An eel restaurant in Agetsuchi, central Numazu."
+    },
+    "zh-Hant": {
+     "description": "位於沼津市上土町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于沼津市上土町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "沼津市上土町にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-077",
+   "name": "うなぎ料理 八百徳",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市中央区",
+   "lat": 34.7065,
+   "lng": 137.7344,
+   "description": "位於濱松市板屋町的鰻魚料理店，濱松車站南口也有分店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yaotoku",
+     "description": "An eel restaurant with its main shop in Itayamachi, Hamamatsu, and a branch south of the station."
+    },
+    "zh-Hant": {
+     "description": "位於濱松市板屋町的鰻魚料理店，濱松車站南口也有分店。"
+    },
+    "zh-Hans": {
+     "description": "位于滨松市板屋町的鳗鱼料理店，滨松车站南口也有分店。"
+    },
+    "ja": {
+     "description": "浜松市板屋町に本店を置くうなぎ料理の店。浜松駅の南側にも店がある。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-078",
+   "name": "蒲焼割烹 凡道留 修善寺店",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆の国市",
+   "lat": 34.98998,
+   "lng": 138.93879,
+   "description": "位於伊豆之國市大仁的蒲燒鰻魚與日本料理店，雖名為修善寺店，地點卻在大仁。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bondoru Shuzenji",
+     "description": "A grilled eel and Japanese cuisine restaurant in Ohito, Izunokuni, despite the Shuzenji in its name."
+    },
+    "zh-Hant": {
+     "description": "位於伊豆之國市大仁的蒲燒鰻魚與日本料理店，雖名為修善寺店，地點卻在大仁。"
+    },
+    "zh-Hans": {
+     "description": "位于伊豆之国市大仁的蒲烧鳗鱼与日本料理店，虽名为修善寺店，地点却在大仁。"
+    },
+    "ja": {
+     "description": "伊豆の国市大仁にあるうなぎの蒲焼と割烹の店。店名は修善寺店だが、場所は大仁。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-079",
+   "name": "蒲焼割烹 凡道留 富士店",
+   "prefecture": "静岡県",
+   "address": "静岡県富士市",
+   "lat": 35.16419,
+   "lng": 138.67035,
+   "description": "位於富士市永田町的蒲燒鰻魚與日本料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bondoru Fuji",
+     "description": "A grilled eel and Japanese cuisine restaurant in Nagatacho, Fuji."
+    },
+    "zh-Hant": {
+     "description": "位於富士市永田町的蒲燒鰻魚與日本料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于富士市永田町的蒲烧鳗鱼与日本料理店。"
+    },
+    "ja": {
+     "description": "富士市永田町にある、うなぎの蒲焼と割烹の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-080",
+   "name": "うなぎ 藤田 浜松店",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市中央区",
+   "lat": 34.75496,
+   "lng": 137.72911,
+   "description": "位於濱松市中央區的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Fujita Hamamatsu",
+     "description": "An eel restaurant in Chuo Ward, Hamamatsu."
+    },
+    "zh-Hant": {
+     "description": "位於濱松市中央區的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于滨松市中央区的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "浜松市中央区にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-081",
+   "name": "浜名湖うなぎ 丸浜",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市中央区",
+   "lat": 34.70319,
+   "lng": 137.73421,
+   "description": "位於濱松車站的鰻魚料理店，供應濱名湖鰻魚。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hamanako Unagi Maruhama",
+     "description": "A restaurant at Hamamatsu Station serving Lake Hamana eel."
+    },
+    "zh-Hant": {
+     "description": "位於濱松車站的鰻魚料理店，供應濱名湖鰻魚。"
+    },
+    "zh-Hans": {
+     "description": "位于滨松车站的鳗鱼料理店，供应滨名湖鳗鱼。"
+    },
+    "ja": {
+     "description": "浜松駅にある、浜名湖うなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-082",
+   "name": "共水養鰻場",
+   "prefecture": "静岡県",
+   "address": "静岡県焼津市",
+   "lat": 34.80425,
+   "lng": 138.29785,
+   "description": "位於燒津市藤守的鰻魚養殖場，不是餐廳，而是培育「共水鰻」的產地。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyosui Eel Farm",
+     "description": "An eel farm in Fujimori, Yaizu, rather than a restaurant; it raises the Kyosui brand of eel."
+    },
+    "zh-Hant": {
+     "description": "位於燒津市藤守的鰻魚養殖場，不是餐廳，而是培育「共水鰻」的產地。"
+    },
+    "zh-Hans": {
+     "description": "位于烧津市藤守的鳗鱼养殖场，不是餐厅，而是培育「共水鳗」的产地。"
+    },
+    "ja": {
+     "description": "焼津市藤守にあるうなぎの養殖場。食堂ではなく、「共水うなぎ」を育てる生産者。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-083",
+   "name": "炭焼 うな富士",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市昭和区",
+   "lat": 35.14993,
+   "lng": 136.91457,
+   "description": "位於名古屋市昭和區的炭烤鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumiyaki Unafuji",
+     "description": "A charcoal-grilled eel restaurant in Showa Ward, Nagoya."
+    },
+    "zh-Hant": {
+     "description": "位於名古屋市昭和區的炭烤鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于名古屋市昭和区的炭烤鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "名古屋市昭和区にある、炭焼きのうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-084",
+   "name": "新城",
+   "prefecture": "三重県",
+   "address": "三重県桑名市",
+   "lat": 35.06183,
+   "lng": 136.68487,
+   "description": "位於桑名市中央町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinjo Eel Restaurant",
+     "description": "An eel restaurant in Chuo-cho, Kuwana."
+    },
+    "zh-Hant": {
+     "description": "位於桑名市中央町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于桑名市中央町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "桑名市中央町にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-085",
+   "name": "炭焼うなぎ 喜多川",
+   "prefecture": "三重県",
+   "address": "三重県四日市市",
+   "lat": 34.9582,
+   "lng": 136.62696,
+   "description": "位於四日市市昌榮町的炭烤鰻魚店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumiyaki Unagi Kitagawa",
+     "description": "A restaurant in Shoei-cho, Yokkaichi, serving charcoal-grilled eel."
+    },
+    "zh-Hant": {
+     "description": "位於四日市市昌榮町的炭烤鰻魚店。"
+    },
+    "zh-Hans": {
+     "description": "位于四日市市昌荣町的炭烤鳗鱼店。"
+    },
+    "ja": {
+     "description": "四日市市昌栄町にある炭焼きのうなぎ店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-086",
+   "name": "つや本",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.14484,
+   "lng": 137.25653,
+   "description": "曾位於高山市本町的鰻魚料理店，現已歇業。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuyamoto",
+     "description": "An eel restaurant that stood on Honmachi street in Takayama. It has since closed."
+    },
+    "zh-Hant": {
+     "description": "曾位於高山市本町的鰻魚料理店，現已歇業。"
+    },
+    "zh-Hans": {
+     "description": "曾位于高山市本町的鳗鱼料理店，现已歇业。"
+    },
+    "ja": {
+     "description": "高山市の本町にあったうなぎ料理の店。すでに閉店している。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-087",
+   "name": "うな信",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36.05671,
+   "lng": 136.2151,
+   "description": "位於福井市的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unashin (Fukui)",
+     "description": "An eel restaurant in Fukui City."
+    },
+    "zh-Hant": {
+     "description": "位於福井市的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于福井市的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "福井市にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-088",
+   "name": "志津可",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.69442,
+   "lng": 135.50565,
+   "description": "位於大阪西天滿、傳承至第四代的江戶式鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shizuka",
+     "description": "An Edo-style eel restaurant in Nishitenma, Osaka, now in its fourth generation."
+    },
+    "zh-Hant": {
+     "description": "位於大阪西天滿、傳承至第四代的江戶式鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于大阪西天满、传承至第四代的江户式鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "大阪・西天満にある江戸流のうなぎ料理店。四代目を名乗る。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-089",
+   "name": "江戸川 ならまち店",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.67864,
+   "lng": 135.82915,
+   "description": "位於奈良老街「奈良町」一帶下御門町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi Edogawa Naramachi",
+     "description": "An eel restaurant in Shimomikado-cho, in Nara's old Naramachi quarter."
+    },
+    "zh-Hant": {
+     "description": "位於奈良老街「奈良町」一帶下御門町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于奈良老街「奈良町」一带下御门町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "奈良市下御門町、ならまちにあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-090",
+   "name": "柳橋こだに",
+   "prefecture": "広島県",
+   "address": "広島県広島市中区",
+   "lat": 34.39189,
+   "lng": 132.46861,
+   "description": "位於廣島市中區銀山町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yanagibashi Kodani",
+     "description": "An eel restaurant in Kanayama-cho, central Hiroshima."
+    },
+    "zh-Hant": {
+     "description": "位於廣島市中區銀山町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于广岛市中区银山町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "広島市中区銀山町にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-091",
+   "name": "うなぎ処 柳川屋(本社・工場)",
+   "prefecture": "福岡県",
+   "address": "福岡県粕屋町",
+   "lat": 33.62228,
+   "lng": 130.49633,
+   "description": "鰻魚專門業者「柳川屋」的總公司兼工廠，並非用餐的店面。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yanagawaya Head Office and Factory",
+     "description": "The head office and factory of the Yanagawaya eel restaurants. It is not a place to eat."
+    },
+    "zh-Hant": {
+     "description": "鰻魚專門業者「柳川屋」的總公司兼工廠，並非用餐的店面。"
+    },
+    "zh-Hans": {
+     "description": "鳗鱼专门业者「柳川屋」的总公司兼工厂，并非用餐的店面。"
+    },
+    "ja": {
+     "description": "うなぎ処「柳川屋」の本社と工場。食事をする店ではない。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-092",
+   "name": "博多名代 吉塚うなぎ屋本店",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市博多区",
+   "lat": 33.59271,
+   "lng": 130.40909,
+   "description": "位於博多中洲的鰻魚料理店「吉塚」總店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoshizuka Unagiya Main Shop",
+     "description": "The main branch of an eel restaurant in Nakasu, Hakata."
+    },
+    "zh-Hant": {
+     "description": "位於博多中洲的鰻魚料理店「吉塚」總店。"
+    },
+    "zh-Hans": {
+     "description": "位于博多中洲的鳗鱼料理店「吉冢」总店。"
+    },
+    "ja": {
+     "description": "博多・中洲にあるうなぎの店「吉塚うなぎ屋」の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-093",
+   "name": "田舎庵",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市",
+   "lat": 33.88356,
+   "lng": 130.88178,
+   "description": "位於小倉鍛冶町的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Inakaan",
+     "description": "An eel restaurant in the Kajimachi district of Kokura, Kitakyushu."
+    },
+    "zh-Hant": {
+     "description": "位於小倉鍛冶町的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于小仓锻冶町的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "小倉の鍛冶町にあるうなぎの店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-094",
+   "name": "うなぎ割烹 北御門 諫早本店",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市",
+   "lat": 32.84623,
+   "lng": 130.05424,
+   "description": "諫早市的鰻魚割烹店總店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitamikado Isahaya Main Branch",
+     "description": "The main branch of a traditional eel restaurant in Isahaya."
+    },
+    "zh-Hant": {
+     "description": "諫早市的鰻魚割烹店總店。"
+    },
+    "zh-Hans": {
+     "description": "谏早市的鳗鱼割烹店总店。"
+    },
+    "ja": {
+     "description": "諫早市にあるうなぎ割烹の本店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-095",
+   "name": "うなぎ割烹 北御門 長崎店",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.7448,
+   "lng": 129.88055,
+   "description": "諫早鰻魚割烹「北御門」在長崎市古川町的分店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitamikado Nagasaki Branch",
+     "description": "The Nagasaki branch, in Furukawamachi, of an eel restaurant from Isahaya."
+    },
+    "zh-Hant": {
+     "description": "諫早鰻魚割烹「北御門」在長崎市古川町的分店。"
+    },
+    "zh-Hans": {
+     "description": "谏早鳗鱼割烹「北御门」在长崎市古川町的分店。"
+    },
+    "ja": {
+     "description": "諫早のうなぎ割烹「北御門」の長崎店。古川町にある。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-096",
+   "name": "志おやうなぎ",
+   "prefecture": "大分県",
+   "address": "大分県宇佐市",
+   "lat": 33.53188,
+   "lng": 131.33377,
+   "description": "位於宇佐市的鰻魚料理店。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shioya Unagi (Usa)",
+     "description": "An eel restaurant in the city of Usa, Oita Prefecture."
+    },
+    "zh-Hant": {
+     "description": "位於宇佐市的鰻魚料理店。"
+    },
+    "zh-Hans": {
+     "description": "位于宇佐市的鳗鱼料理店。"
+    },
+    "ja": {
+     "description": "大分県宇佐市にあるうなぎ料理の店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-097",
+   "name": "うなぎ処 鰻楽",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.98956,
+   "lng": 131.47202,
+   "description": "宮崎市的鰻魚料理店，鄰近鰻魚養殖興盛的佐土原。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagidokoro Manraku",
+     "description": "An eel restaurant in Miyazaki City, close to the eel-farming district of Sadowara."
+    },
+    "zh-Hant": {
+     "description": "宮崎市的鰻魚料理店，鄰近鰻魚養殖興盛的佐土原。"
+    },
+    "zh-Hans": {
+     "description": "宫崎市的鳗鱼料理店，邻近鳗鱼养殖兴盛的佐土原。"
+    },
+    "ja": {
+     "description": "うなぎの産地・佐土原に近い、宮崎市のうなぎ料理店。"
+    }
+   }
+  },
+  {
+   "id": "unagi-hyakusen-098",
+   "name": "うなぎの末よし",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.59108,
+   "lng": 130.55534,
+   "description": "位於鹿兒島市鬧區天文館的鰻魚料理店，鹿兒島縣是日本數一數二的鰻魚產地。",
+   "source_url": "https://j100s.com/unagi.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Unagi no Sueyoshi",
+     "description": "An eel restaurant in Tenmonkan, the lively centre of Kagoshima, in one of Japan's top eel-farming prefectures."
+    },
+    "zh-Hant": {
+     "description": "位於鹿兒島市鬧區天文館的鰻魚料理店，鹿兒島縣是日本數一數二的鰻魚產地。"
+    },
+    "zh-Hans": {
+     "description": "位于鹿儿岛市闹区天文馆的鳗鱼料理店，鹿儿岛县是日本数一数二的鳗鱼产地。"
+    },
+    "ja": {
+     "description": "鹿児島市の繁華街・天文館にあるうなぎ料理の店。鹿児島県は全国有数のうなぎの産地。"
+    }
+   }
+  }
+ ]
+}

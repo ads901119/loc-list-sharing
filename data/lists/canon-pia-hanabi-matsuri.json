@@ -1,0 +1,2892 @@
+{
+ "id": "canon-pia-hanabi-matsuri",
+ "name": "日本の花火&夏祭り 100選",
+ "description": "由「Pia」編輯團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的全國煙火大會與夏日祭典。名為百選，實際收錄106項，其中部分活動現已停辦或改名。",
+ "source_urls": [
+  "https://j100s.com/hanabimatsuri.html",
+  "https://ja.wikipedia.org/wiki/神奈川新聞花火大会",
+  "https://ja.wikipedia.org/wiki/ドッコイセ福知山花火大会",
+  "https://ja.wikipedia.org/wiki/長良川全国花火大会",
+  "https://ja.wikipedia.org/wiki/東京湾大華火祭"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由「Pia」編輯團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的全國煙火大會與夏日祭典。名為百選，實際收錄106項，其中部分活動現已停辦或改名。"
+  },
+  "zh-Hans": {
+   "description": "由「Pia」编辑团队挑选，刊登于佳能会员网站「CANON iMAGE GATEWAY」的全国烟火大会与夏日祭典。名为百选，实际收录106项，其中部分活动现已停办或改名。"
+  },
+  "en": {
+   "name": "Fireworks and Summer Festivals 100 (Canon and Pia)",
+   "description": "Fireworks shows and summer festivals across Japan picked by the Pia editorial team for the Canon iMAGE GATEWAY website. It has 106 events, some of which have since ended or been renamed."
+  },
+  "ja": {
+   "description": "ぴあ編集チームが選び、「CANON iMAGE GATEWAY」に掲載した全国の花火大会と夏祭り。名称は100選だが106件を収め、すでに終了や改称した催しも含む。",
+   "name": "日本の花火&夏祭り 100選"
+  }
+ },
+ "places": [
+  {
+   "id": "canon-pia-hanabi-matsuri-001",
+   "name": "おたる潮まつり 道新納涼花火大会",
+   "prefecture": "北海道",
+   "address": "北海道小樽市",
+   "lat": 43.20275,
+   "lng": 141.00825,
+   "description": "每年7月下旬舉行三天的港都夏日祭典，最後一天施放大型煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%9F%E3%82%8B%E6%BD%AE%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otaru Ushio Festival Fireworks",
+     "description": "A summer festival held over three days in late July in the port city of Otaru, ending with a large fireworks display."
+    },
+    "zh-Hant": {
+     "description": "每年7月下旬舉行三天的港都夏日祭典，最後一天施放大型煙火。"
+    },
+    "zh-Hans": {
+     "description": "每年7月下旬举行三天的港都夏日祭典，最后一天施放大型烟火。"
+    },
+    "ja": {
+     "description": "7月下旬に3日間開かれる、港町小樽の夏祭り。最終日に大花火大会が行われる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-002",
+   "name": "勝毎花火大会",
+   "prefecture": "北海道",
+   "address": "北海道帯広市",
+   "lat": 42.93471,
+   "lng": 143.21846,
+   "description": "每年8月13日在十勝川河畔舉行，煙火與音樂、火焰、雷射光同步，以金色錦冠連發收尾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E6%AF%8E%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kachimai Fireworks",
+     "description": "Held on 13 August beside the Tokachi River, with fireworks set to music, flames and lasers and a finale of golden brocade-crown shells."
+    },
+    "zh-Hant": {
+     "description": "每年8月13日在十勝川河畔舉行，煙火與音樂、火焰、雷射光同步，以金色錦冠連發收尾。"
+    },
+    "zh-Hans": {
+     "description": "每年8月13日在十胜川河畔举行，烟火与音乐、火焰、雷射光同步，以金色锦冠连发收尾。"
+    },
+    "ja": {
+     "description": "毎年8月13日に十勝川河川敷で開催。音楽や炎、レーザーと同期し、最後は「錦冠」の連発で締めくくる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-003",
+   "name": "青森ねぶた祭",
+   "prefecture": "青森県",
+   "address": "青森県青森市",
+   "lat": 40.82957,
+   "lng": 140.73595,
+   "description": "東北三大祭之一，以歌舞伎或傳說場面製成的巨型燈籠山車，8月2日至7日巡遊青森市區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E3%81%AD%E3%81%B6%E3%81%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aomori Nebuta Festival",
+     "description": "One of Tohoku's three great festivals, when huge lantern figures from kabuki and legend parade through the city from 2 to 7 August."
+    },
+    "zh-Hant": {
+     "description": "東北三大祭之一，以歌舞伎或傳說場面製成的巨型燈籠山車，8月2日至7日巡遊青森市區。"
+    },
+    "zh-Hans": {
+     "description": "东北三大祭之一，以歌舞伎或传说场面制成的巨型灯笼山车，8月2日至7日巡游青森市区。"
+    },
+    "ja": {
+     "description": "東北三大祭りの一つ。歌舞伎や伝説の場面をかたどった巨大な灯籠が、8月2日から7日に青森市内を巡る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-004",
+   "name": "弘前ねぷたまつり",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.6039,
+   "lng": 140.4649,
+   "description": "「呀呀咚」吆喝聲中，約80台燈籠山車遊行弘前市區的夏季祭典，扇形山車上繪有武者圖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E3%81%AD%E3%81%B7%E3%81%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Neputa Festival",
+     "description": "A summer festival of some 80 lantern floats, many fan-shaped and painted with warriors, pulled through town to chants."
+    },
+    "zh-Hant": {
+     "description": "「呀呀咚」吆喝聲中，約80台燈籠山車遊行弘前市區的夏季祭典，扇形山車上繪有武者圖。"
+    },
+    "zh-Hans": {
+     "description": "「呀呀咚」吆喝声中，约80台灯笼山车游行弘前市区的夏季祭典，扇形山车上绘有武者图。"
+    },
+    "ja": {
+     "description": "「ヤーヤドー」の掛け声とともに、武者絵の扇ねぷたなど約80台が弘前の街を練り歩く夏祭り。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-005",
+   "name": "北上・みちのく芸能まつり(花火大会)",
+   "prefecture": "岩手県",
+   "address": "岩手県北上市",
+   "lat": 39.28428,
+   "lng": 141.13109,
+   "description": "8月第一個週六起連續三天，百餘團體演出鬼劍舞與鹿舞等民俗藝能，最後一天施放煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B8%8A%E3%83%BB%E3%81%BF%E3%81%A1%E3%81%AE%E3%81%8F%E8%8A%B8%E8%83%BD%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitakami Michinoku Traditional Dance Festival",
+     "description": "Three days in August when over 100 groups perform demon sword dances and other folk arts, ending with fireworks."
+    },
+    "zh-Hant": {
+     "description": "8月第一個週六起連續三天，百餘團體演出鬼劍舞與鹿舞等民俗藝能，最後一天施放煙火。"
+    },
+    "zh-Hans": {
+     "description": "8月第一个周六起连续三天，百余团体演出鬼剑舞与鹿舞等民俗艺能，最后一天施放烟火。"
+    },
+    "ja": {
+     "description": "8月第1土曜から3日間、鬼剣舞や鹿踊りなど100組を超す団体が演舞。最終日には花火大会がある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-006",
+   "name": "一関夏まつり磐井川川開き花火大会",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.93073,
+   "lng": 141.12955,
+   "description": "一關夏日祭典的煙火大會，在流經市區的磐井川畔舉行。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichinoseki Summer Festival Iwai River Fireworks",
+     "description": "A fireworks display on the banks of the Iwai River in central Ichinoseki, part of the city's summer festival."
+    },
+    "zh-Hant": {
+     "description": "一關夏日祭典的煙火大會，在流經市區的磐井川畔舉行。"
+    },
+    "zh-Hans": {
+     "description": "一关夏日祭典的烟火大会，在流经市区的磐井川畔举行。"
+    },
+    "ja": {
+     "description": "一関の夏まつりを彩る花火大会。市街地を流れる磐井川の河畔で開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-007",
+   "name": "盛岡さんさ踊り",
+   "prefecture": "岩手県",
+   "address": "岩手県盛岡市",
+   "lat": 39.704,
+   "lng": 141.15206,
+   "description": "每年8月初在盛岡中央通舉行的祭典，眾多太鼓與舞者伴著獨特的吆喝聲列隊前進。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E3%81%95%E3%82%93%E3%81%95%E8%B8%8A%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Morioka Sansa Odori",
+     "description": "An early August festival in central Morioka, with dancers and huge numbers of taiko drums parading along Chuo-dori."
+    },
+    "zh-Hant": {
+     "description": "每年8月初在盛岡中央通舉行的祭典，眾多太鼓與舞者伴著獨特的吆喝聲列隊前進。"
+    },
+    "zh-Hans": {
+     "description": "每年8月初在盛冈中央通举行的祭典，众多太鼓与舞者伴著独特的吆喝声列队前进。"
+    },
+    "ja": {
+     "description": "8月初めに盛岡の中央通で行われる祭り。「サッコラチョイワヤッセ」のかけ声と太鼓に合わせて踊り手が進む。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-008",
+   "name": "仙台七夕まつり",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市青葉区",
+   "lat": 38.258918,
+   "lng": 140.873107,
+   "description": "東北三大祭之一，仙台市中心的商店街掛滿大型七夕裝飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E4%B8%83%E5%A4%95",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai Tanabata Festival",
+     "description": "One of Tohoku's three great festivals, when huge Tanabata streamers fill the shopping arcades of central Sendai."
+    },
+    "zh-Hant": {
+     "description": "東北三大祭之一，仙台市中心的商店街掛滿大型七夕裝飾。"
+    },
+    "zh-Hans": {
+     "description": "东北三大祭之一，仙台市中心的商店街挂满大型七夕装饰。"
+    },
+    "ja": {
+     "description": "東北三大祭りの一つ。一番町や中央通りのアーケード街が大きな七夕飾りで埋まる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-009",
+   "name": "松島流灯会 海の盆",
+   "prefecture": "宮城県",
+   "address": "宮城県松島町",
+   "lat": 38.36972,
+   "lng": 141.06421,
+   "description": "在松島海岸舉行的盂蘭盆祭典，供養祖先、放流燈籠，並跳盆舞。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsushima Ryutoe Umi no Bon",
+     "description": "A Bon festival on the Matsushima waterfront, with lanterns set afloat on the sea in memory of ancestors, and Bon dancing."
+    },
+    "zh-Hant": {
+     "description": "在松島海岸舉行的盂蘭盆祭典，供養祖先、放流燈籠，並跳盆舞。"
+    },
+    "zh-Hans": {
+     "description": "在松岛海岸举行的盂兰盆祭典，供养祖先、放流灯笼，并跳盆舞。"
+    },
+    "ja": {
+     "description": "松島海岸で行われるお盆の祭り。先祖を供養して海に灯籠を流し、盆踊りも催される。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-010",
+   "name": "全国花火競技大会(大曲の花火)",
+   "prefecture": "秋田県",
+   "address": "秋田県大仙市",
+   "lat": 39.45781,
+   "lng": 140.46623,
+   "description": "始於1910年的煙火競技大會，通稱「大曲煙火」，於雄物川河畔舉行，也有白天施放的煙火競賽。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E8%8A%B1%E7%81%AB%E7%AB%B6%E6%8A%80%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omagari National Fireworks Competition",
+     "description": "A fireworks contest dating from 1910, held by the Omono River in late August, with a daytime division as well."
+    },
+    "zh-Hant": {
+     "description": "始於1910年的煙火競技大會，通稱「大曲煙火」，於雄物川河畔舉行，也有白天施放的煙火競賽。"
+    },
+    "zh-Hans": {
+     "description": "始于1910年的烟火竞技大会，通称「大曲烟火」，于雄物川河畔举行，也有白天施放的烟火竞赛。"
+    },
+    "ja": {
+     "description": "1910年に始まった花火の競技大会。「大曲の花火」の名で知られ、昼花火の部もある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-011",
+   "name": "秋田竿燈まつり",
+   "prefecture": "秋田県",
+   "address": "秋田県秋田市",
+   "lat": 39.71829,
+   "lng": 140.11369,
+   "description": "東北三大祭之一，將掛滿燈籠的長竹竿比作稻穗，以額頭、腰、肩頂起，祈求豐收。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%BF%E7%87%88",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akita Kanto Festival",
+     "description": "One of Tohoku's three great festivals. Performers balance tall poles of lanterns, likened to ears of rice, on forehead, hip and shoulder."
+    },
+    "zh-Hant": {
+     "description": "東北三大祭之一，將掛滿燈籠的長竹竿比作稻穗，以額頭、腰、肩頂起，祈求豐收。"
+    },
+    "zh-Hans": {
+     "description": "东北三大祭之一，将挂满灯笼的长竹竿比作稻穗，以额头、腰、肩顶起，祈求丰收。"
+    },
+    "ja": {
+     "description": "東北三大祭りの一つ。提灯を連ねた竿を稲穂に見立て、額や腰、肩にのせて豊作を祈る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-012",
+   "name": "山形大花火大会",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.27079,
+   "lng": 140.27479,
+   "description": "始於1980年的煙火大會，每年盂蘭盆期間的8月14日於須川河畔舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%A4%A7%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamagata Grand Fireworks Festival",
+     "description": "A fireworks festival begun in 1980 and held on August 14, in the Bon season, beside the Sukawa River."
+    },
+    "zh-Hant": {
+     "description": "始於1980年的煙火大會，每年盂蘭盆期間的8月14日於須川河畔舉行。"
+    },
+    "zh-Hans": {
+     "description": "始于1980年的烟火大会，每年盂兰盆期间的8月14日于须川河畔举行。"
+    },
+    "ja": {
+     "description": "1980年に始まった花火大会。お盆の8月14日に須川の河畔で開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-013",
+   "name": "赤川花火大会",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市",
+   "lat": 38.73222,
+   "lng": 139.84694,
+   "description": "在鶴岡市赤川河畔舉行的全國設計煙火競技大會，搭配音樂施放，發射範圍長達2公里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E5%B7%9D%E6%B2%B3%E5%B7%9D%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akagawa Fireworks Festival",
+     "description": "A national contest of fireworks set to music, launched along 2 km of the Aka River in Tsuruoka."
+    },
+    "zh-Hant": {
+     "description": "在鶴岡市赤川河畔舉行的全國設計煙火競技大會，搭配音樂施放，發射範圍長達2公里。"
+    },
+    "zh-Hans": {
+     "description": "在鹤冈市赤川河畔举行的全国设计烟火竞技大会，搭配音乐施放，发射范围长达2公里。"
+    },
+    "ja": {
+     "description": "鶴岡市の赤川河畔で開かれる全国デザイン花火競技大会。長さ2kmに及ぶ会場から、音楽に合わせて花火が上がる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-014",
+   "name": "酒田花火ショー",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.89573,
+   "lng": 139.83817,
+   "description": "在酒田市最上川河畔舉行的煙火大會，源於1929年紀念港口的煙火，現稱「酒田花火」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E8%8A%B1%E7%81%AB%E3%82%B7%E3%83%A7%E3%83%BC",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakata Fireworks Show",
+     "description": "Fireworks by the Mogami River in Sakata, tracing back to a 1929 display for the port, now called Sakata no Hanabi."
+    },
+    "zh-Hant": {
+     "description": "在酒田市最上川河畔舉行的煙火大會，源於1929年紀念港口的煙火，現稱「酒田花火」。"
+    },
+    "zh-Hans": {
+     "description": "在酒田市最上川河畔举行的烟火大会，源于1929年纪念港口的烟火，现称「酒田花火」。"
+    },
+    "ja": {
+     "description": "酒田市の最上川河畔で開かれる花火大会。1929年に港の記念で上げた花火が原点で、今は「酒田の花火」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-015",
+   "name": "山形花笠まつり",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.25241,
+   "lng": 140.33857,
+   "description": "每年8月5日至7日，手持紅花裝飾斗笠的舞者隨「花笠音頭」在山形市街頭列隊起舞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E7%AC%A0%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamagata Hanagasa Festival",
+     "description": "From August 5 to 7, dancers carrying straw hats trimmed with red flowers parade through Yamagata to the song Hanagasa Ondo."
+    },
+    "zh-Hant": {
+     "description": "每年8月5日至7日，手持紅花裝飾斗笠的舞者隨「花笠音頭」在山形市街頭列隊起舞。"
+    },
+    "zh-Hans": {
+     "description": "每年8月5日至7日，手持红花装饰斗笠的舞者随「花笠音头」在山形市街头列队起舞。"
+    },
+    "ja": {
+     "description": "8月5日から7日に山形市で行われる祭り。赤い花飾りの花笠を手に、花笠音頭に合わせて踊り歩く。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-016",
+   "name": "いわき花火大会",
+   "prefecture": "福島県",
+   "address": "福島県いわき市",
+   "lat": 36.94726,
+   "lng": 140.90091,
+   "description": "在磐城市小名濱港舉行的煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwaki Fireworks Festival",
+     "description": "A fireworks festival at Onahama Port in Iwaki."
+    },
+    "zh-Hant": {
+     "description": "在磐城市小名濱港舉行的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在磐城市小名滨港举行的烟火大会。"
+    },
+    "ja": {
+     "description": "いわき市の小名浜港で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-017",
+   "name": "須賀川市釈迦堂川全国花火大会",
+   "prefecture": "福島県",
+   "address": "福島県須賀川市",
+   "lat": 37.28909,
+   "lng": 140.35433,
+   "description": "始於1979年，在釋迦堂川畔舉行的煙火大會，為福島縣內規模最大級，最大施放15號煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%88%E8%BF%A6%E5%A0%82%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shakadogawa Fireworks Festival",
+     "description": "A fireworks festival held by the Shakado River since 1979, among the largest in Fukushima, with shells up to No. 15 size."
+    },
+    "zh-Hant": {
+     "description": "始於1979年，在釋迦堂川畔舉行的煙火大會，為福島縣內規模最大級，最大施放15號煙火。"
+    },
+    "zh-Hans": {
+     "description": "始于1979年，在释迦堂川畔举行的烟火大会，为福岛县内规模最大级，最大施放15号烟火。"
+    },
+    "ja": {
+     "description": "1979年に始まった、福島県内最大規模の花火大会。釈迦堂川を舞台に最大15号玉が上がる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-018",
+   "name": "水戸黄門まつり花火大会",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.37,
+   "lng": 140.46111,
+   "description": "在千波湖畔舉行的煙火大會，原為水戶黃門祭的前夜活動，2019年改稱「水戶偕樂園花火大會」並移至7月。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E9%BB%84%E9%96%80%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mito Komon Festival Fireworks",
+     "description": "Fireworks over Lake Senba, once the eve of the Mito Komon Festival; renamed the Mito Kairakuen Fireworks and moved to July in 2019."
+    },
+    "zh-Hant": {
+     "description": "在千波湖畔舉行的煙火大會，原為水戶黃門祭的前夜活動，2019年改稱「水戶偕樂園花火大會」並移至7月。"
+    },
+    "zh-Hans": {
+     "description": "在千波湖畔举行的烟火大会，原为水户黄门祭的前夜活动，2019年改称「水户偕乐园花火大会」并移至7月。"
+    },
+    "ja": {
+     "description": "千波湖畔の花火大会。もとは水戸黄門まつりの前夜祭で、2019年に「水戸偕楽園花火大会」と改称し7月に移った。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-019",
+   "name": "土浦全国花火競技大会",
+   "prefecture": "茨城県",
+   "address": "茨城県土浦市",
+   "lat": 36.08726,
+   "lng": 140.18054,
+   "description": "日本三大煙火大會之一，1925年由神龍寺住持發起，秋季在櫻川河畔由煙火師競技。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B5%A6%E5%85%A8%E5%9B%BD%E8%8A%B1%E7%81%AB%E7%AB%B6%E6%8A%80%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuchiura All Japan Fireworks Competition",
+     "description": "One of Japan's three great fireworks events, a contest among makers begun in 1925 by a temple priest and held in autumn."
+    },
+    "zh-Hant": {
+     "description": "日本三大煙火大會之一，1925年由神龍寺住持發起，秋季在櫻川河畔由煙火師競技。"
+    },
+    "zh-Hans": {
+     "description": "日本三大烟火大会之一，1925年由神龙寺住持发起，秋季在樱川河畔由烟火师竞技。"
+    },
+    "ja": {
+     "description": "日本三大花火大会の一つ。1925年に神龍寺の住職が始めた競技大会で、秋に桜川のほとりで開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-020",
+   "name": "足利花火大会",
+   "prefecture": "栃木県",
+   "address": "栃木県足利市",
+   "lat": 36.33186,
+   "lng": 139.44868,
+   "description": "每年8月於渡良瀨川河畔舉行，被稱為北關東歷史最悠久的煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashikaga Fireworks Festival",
+     "description": "Held each August by the Watarase River, this is regarded as the most traditional fireworks show in northern Kanto."
+    },
+    "zh-Hant": {
+     "description": "每年8月於渡良瀨川河畔舉行，被稱為北關東歷史最悠久的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "每年8月于渡良濑川河畔举行，被称为北关东历史最悠久的烟火大会。"
+    },
+    "ja": {
+     "description": "毎年8月に渡良瀬川の河川敷で開かれる、北関東で最も伝統があるとされる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-021",
+   "name": "小山の花火",
+   "prefecture": "栃木県",
+   "address": "栃木県小山市",
+   "lat": 36.31815,
+   "lng": 139.79794,
+   "description": "在小山市思川河畔、觀晃橋下游舉行的煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyama Fireworks Festival",
+     "description": "A fireworks festival on the banks of the Omoi River in Oyama."
+    },
+    "zh-Hant": {
+     "description": "在小山市思川河畔、觀晃橋下游舉行的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在小山市思川河畔、观晃桥下游举行的烟火大会。"
+    },
+    "ja": {
+     "description": "小山市の思川河畔、観晃橋の下流で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-022",
+   "name": "うつのみや花火大会",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.56308,
+   "lng": 139.97017,
+   "description": "由市民組成的非營利組織主辦，以「百年後仍不間斷」為願，於鬼怒川河畔舉行的煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%A4%E3%81%AE%E3%81%BF%E3%82%84%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Utsunomiya Fireworks Festival",
+     "description": "Fireworks by the Kinu River, run by a citizens' non-profit that hopes to keep the show going for a hundred years."
+    },
+    "zh-Hant": {
+     "description": "由市民組成的非營利組織主辦，以「百年後仍不間斷」為願，於鬼怒川河畔舉行的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "由市民组成的非营利组织主办，以「百年后仍不间断」为愿，于鬼怒川河畔举行的烟火大会。"
+    },
+    "ja": {
+     "description": "「百年先も続くように」と市民のNPOが主催する花火大会。鬼怒川の河川敷で開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-023",
+   "name": "前橋花火大会",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.40654,
+   "lng": 139.05289,
+   "description": "在前橋市利根川河畔、大渡橋南北兩側舉行的煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maebashi Fireworks Festival",
+     "description": "A fireworks festival on the Tone River in Maebashi, held on both sides of Owatari Bridge."
+    },
+    "zh-Hant": {
+     "description": "在前橋市利根川河畔、大渡橋南北兩側舉行的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在前桥市利根川河畔、大渡桥南北两侧举行的烟火大会。"
+    },
+    "ja": {
+     "description": "前橋市の利根川河畔、大渡橋の南北で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-024",
+   "name": "高崎まつり大花火大会",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市",
+   "lat": 36.32306,
+   "lng": 138.99723,
+   "description": "群馬縣規模最大的祭典「高崎祭」的煙火大會，於8月下旬在烏川畔施放約1萬5000發。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takasaki Festival Fireworks",
+     "description": "Some 15,000 fireworks over the Karasu River in late August, part of Gunma's biggest festival."
+    },
+    "zh-Hant": {
+     "description": "群馬縣規模最大的祭典「高崎祭」的煙火大會，於8月下旬在烏川畔施放約1萬5000發。"
+    },
+    "zh-Hans": {
+     "description": "群马县规模最大的祭典「高崎祭」的烟火大会，于8月下旬在乌川畔施放约1万5000发。"
+    },
+    "ja": {
+     "description": "群馬県最大規模の「高崎まつり」の花火大会。8月下旬、烏川のほとりで約1万5000発が上がる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-025",
+   "name": "熊谷花火大会",
+   "prefecture": "埼玉県",
+   "address": "埼玉県熊谷市",
+   "lat": 36.13628,
+   "lng": 139.3845,
+   "description": "起源於1948年紀念空襲災後復興的煙火大會，於荒川河畔舉行，被視為埼玉縣內歷史最悠久者。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumagaya Fireworks Festival",
+     "description": "Begun in 1948 to mark recovery from wartime bombing and held by the Arakawa River, this is regarded as Saitama's oldest fireworks festival."
+    },
+    "zh-Hant": {
+     "description": "起源於1948年紀念空襲災後復興的煙火大會，於荒川河畔舉行，被視為埼玉縣內歷史最悠久者。"
+    },
+    "zh-Hans": {
+     "description": "起源于1948年纪念空袭灾后复兴的烟火大会，于荒川河畔举行，被视为埼玉县内历史最悠久者。"
+    },
+    "ja": {
+     "description": "1948年、熊谷空襲からの復興を記念して始まった花火大会。荒川の河川敷で開かれ、埼玉県内で最も古いとされる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-026",
+   "name": "戸田橋花火大会",
+   "prefecture": "埼玉県",
+   "address": "埼玉県戸田市",
+   "lat": 35.8013,
+   "lng": 139.68269,
+   "description": "始於1951年、每年8月在荒川河畔舉行的煙火大會，對岸的板橋同日亦有煙火施放。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E6%A9%8B%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Todabashi Fireworks Festival",
+     "description": "Held each August by the Arakawa River since 1951, on the same night as the Itabashi fireworks on the opposite bank."
+    },
+    "zh-Hant": {
+     "description": "始於1951年、每年8月在荒川河畔舉行的煙火大會，對岸的板橋同日亦有煙火施放。"
+    },
+    "zh-Hans": {
+     "description": "始于1951年、每年8月在荒川河畔举行的烟火大会，对岸的板桥同日亦有烟火施放。"
+    },
+    "ja": {
+     "description": "1951年に始まり、毎年8月に荒川の河川敷で開かれる。対岸では「いたばし花火大会」が同日に行われる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-027",
+   "name": "市川市民納涼花火大会",
+   "prefecture": "千葉県",
+   "address": "千葉県市川市",
+   "lat": 35.71842,
+   "lng": 139.90572,
+   "description": "8月第一個週六在江戶川河岸與對岸江戶川區同時舉行，施放約1萬4000發煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A_%28%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%E3%83%BB%E5%B8%82%E5%B7%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichikawa Fireworks Festival",
+     "description": "About 14,000 fireworks over the Edogawa River on the first Saturday of August, held jointly with Tokyo's Edogawa Ward."
+    },
+    "zh-Hant": {
+     "description": "8月第一個週六在江戶川河岸與對岸江戶川區同時舉行，施放約1萬4000發煙火。"
+    },
+    "zh-Hans": {
+     "description": "8月第一个周六在江户川河岸与对岸江户川区同时举行，施放约1万4000发烟火。"
+    },
+    "ja": {
+     "description": "8月第1土曜日、江戸川の河川敷で対岸の江戸川区と同時に開かれ、約1万4000発が上がる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-028",
+   "name": "浦安市花火大会",
+   "prefecture": "千葉県",
+   "address": "千葉県浦安市",
+   "lat": 35.63545,
+   "lng": 139.92726,
+   "description": "在浦安市明海、綜合公園周邊舉行的煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Urayasu Fireworks Festival",
+     "description": "A fireworks display held around Sogo Park in Akemi, Urayasu."
+    },
+    "zh-Hant": {
+     "description": "在浦安市明海、綜合公園周邊舉行的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在浦安市明海、综合公园周边举行的烟火大会。"
+    },
+    "ja": {
+     "description": "浦安市明海、総合公園の周辺で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-029",
+   "name": "佐原の大祭夏祭り",
+   "prefecture": "千葉県",
+   "address": "千葉県香取市",
+   "lat": 35.88973,
+   "lng": 140.5017,
+   "description": "7月的八坂神社祇園祭，載著歷史人物大人偶的山車伴隨佐原囃子巡行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E5%A4%A7%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sawara Summer Festival",
+     "description": "The July festival of Yasaka Shrine, when floats topped with giant figures parade to Sawara's own festival music."
+    },
+    "zh-Hant": {
+     "description": "7月的八坂神社祇園祭，載著歷史人物大人偶的山車伴隨佐原囃子巡行。"
+    },
+    "zh-Hans": {
+     "description": "7月的八坂神社祇园祭，载著历史人物大人偶的山车伴随佐原𠱞子巡行。"
+    },
+    "ja": {
+     "description": "7月に行われる八坂神社の祇園祭。大人形を載せた山車が佐原囃子を奏でながら町をめぐる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-030",
+   "name": "東京湾大華火祭",
+   "prefecture": "東京都",
+   "address": "東京都中央区",
+   "lat": 35.64808,
+   "lng": 139.77158,
+   "description": "1988至2015年在晴海舉行、施放約1萬2000發的煙火大會，停辦後宣布於2026年10月重啟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B9%BE%E5%A4%A7%E8%8F%AF%E7%81%AB%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokyo Bay Grand Fireworks Festival",
+     "description": "A display of about 12,000 fireworks at Harumi from 1988 to 2015. After a long break, a return was announced for October 2026."
+    },
+    "zh-Hant": {
+     "description": "1988至2015年在晴海舉行、施放約1萬2000發的煙火大會，停辦後宣布於2026年10月重啟。"
+    },
+    "zh-Hans": {
+     "description": "1988至2015年在晴海举行、施放约1万2000发的烟火大会，停办后宣布于2026年10月重启。"
+    },
+    "ja": {
+     "description": "1988年から2015年まで晴海で開かれ、約1万2000発を打ち上げた花火大会。休止を経て2026年10月の開催が発表された。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-031",
+   "name": "隅田川花火大会",
+   "prefecture": "東京都",
+   "address": "東京都台東区、東京都墨田区",
+   "lat": 35.71293,
+   "lng": 139.80029,
+   "description": "每年7月最後一個週六舉行，源於江戶時代隅田川納涼期間的煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumidagawa Fireworks Festival",
+     "description": "A display held on the last Saturday of July, with its roots in the summer fireworks on the river in the Edo period."
+    },
+    "zh-Hant": {
+     "description": "每年7月最後一個週六舉行，源於江戶時代隅田川納涼期間的煙火。"
+    },
+    "zh-Hans": {
+     "description": "每年7月最后一个周六举行，源于江户时代隅田川纳凉期间的烟火。"
+    },
+    "ja": {
+     "description": "毎年7月の最終土曜日に開かれる花火大会。江戸時代の隅田川の納涼花火に由来する。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-032",
+   "name": "江戸川区花火大会",
+   "prefecture": "東京都",
+   "address": "東京都江戸川区",
+   "lat": 35.71567,
+   "lng": 139.9042,
+   "description": "8月第一個週六與對岸市川市同時舉行，開場5秒內連發1000發，共約1萬4000發。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A_%28%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%E3%83%BB%E5%B8%82%E5%B7%9D%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Edogawa Fireworks Festival",
+     "description": "About 14,000 fireworks on the first Saturday of August, opening with 1,000 in five seconds. Held jointly with Ichikawa."
+    },
+    "zh-Hant": {
+     "description": "8月第一個週六與對岸市川市同時舉行，開場5秒內連發1000發，共約1萬4000發。"
+    },
+    "zh-Hans": {
+     "description": "8月第一个周六与对岸市川市同时举行，开场5秒内连发1000发，共约1万4000发。"
+    },
+    "ja": {
+     "description": "8月第1土曜日に対岸の市川市と同時に開催。5秒間に1000発の幕開けから約1万4000発が上がる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-033",
+   "name": "足立の花火",
+   "prefecture": "東京都",
+   "address": "東京都足立区",
+   "lat": 35.75916,
+   "lng": 139.80277,
+   "description": "在荒川河岸舉行的煙火大會，為避開酷暑，2025年起改於5月底舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E3%81%AE%E8%8A%B1%E7%81%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Adachi Fireworks",
+     "description": "A fireworks display on the banks of the Arakawa River, moved to late May from 2025 to avoid the summer heat."
+    },
+    "zh-Hant": {
+     "description": "在荒川河岸舉行的煙火大會，為避開酷暑，2025年起改於5月底舉行。"
+    },
+    "zh-Hans": {
+     "description": "在荒川河岸举行的烟火大会，为避开酷暑，2025年起改于5月底举行。"
+    },
+    "ja": {
+     "description": "荒川の河川敷で開かれる花火大会。夏の猛暑を避け、2025年から5月末の開催となった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-034",
+   "name": "東京高円寺阿波おどり大会",
+   "prefecture": "東京都",
+   "address": "東京都杉並区",
+   "lat": 35.70494,
+   "lng": 139.64991,
+   "description": "8月下旬舉行的阿波舞大會，始於1957年，規模為東京周邊最大。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%AB%98%E5%86%86%E5%AF%BA%E9%98%BF%E6%B3%A2%E3%81%8A%E3%81%A9%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koenji Awa Odori",
+     "description": "A late-August Awa dance festival begun by local shopkeepers in 1957, the largest of its kind around Tokyo."
+    },
+    "zh-Hant": {
+     "description": "8月下旬舉行的阿波舞大會，始於1957年，規模為東京周邊最大。"
+    },
+    "zh-Hans": {
+     "description": "8月下旬举行的阿波舞大会，始于1957年，规模为东京周边最大。"
+    },
+    "ja": {
+     "description": "8月下旬に開かれる阿波踊り。1957年に商店街の町おこしとして始まり、東京周辺では最大規模。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-035",
+   "name": "阿佐谷七夕まつり",
+   "prefecture": "東京都",
+   "address": "東京都杉並区",
+   "lat": 35.70273,
+   "lng": 139.63661,
+   "description": "8月在阿佐谷拱廊商店街舉行，始於1954年，以各店手作的巨大紙糊人偶聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E4%BD%90%E8%B0%B7%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asagaya Tanabata Festival",
+     "description": "An August festival since 1954 in Asagaya's shopping arcade, famous for giant papier-mache figures made by the shops."
+    },
+    "zh-Hant": {
+     "description": "8月在阿佐谷拱廊商店街舉行，始於1954年，以各店手作的巨大紙糊人偶聞名。"
+    },
+    "zh-Hans": {
+     "description": "8月在阿佐谷拱廊商店街举行，始于1954年，以各店手作的巨大纸糊人偶闻名。"
+    },
+    "ja": {
+     "description": "8月に阿佐谷のアーケード商店街で開かれる七夕まつり。1954年に始まり、各店手作りの巨大な張りぼてが名物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-036",
+   "name": "神奈川新聞花火大会",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市西区",
+   "lat": 35.46088,
+   "lng": 139.63693,
+   "description": "1986年至2016年在橫濱港舉辦的煙火大會，可同時欣賞港灣夜景，現已停辦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%A5%88%E5%B7%9D%E6%96%B0%E8%81%9E%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanagawa Shimbun Fireworks Festival",
+     "description": "A summer fireworks show over Yokohama harbour, held from 1986 to 2016 and since discontinued."
+    },
+    "zh-Hant": {
+     "description": "1986年至2016年在橫濱港舉辦的煙火大會，可同時欣賞港灣夜景，現已停辦。"
+    },
+    "zh-Hans": {
+     "description": "1986年至2016年在横滨港举办的烟火大会，可同时欣赏港湾夜景，现已停办。"
+    },
+    "ja": {
+     "description": "1986年から2016年まで横浜港で開かれた花火大会。港の夜景とともに楽しめたが、現在は終了している。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-037",
+   "name": "あつぎ鮎まつり大花火大会",
+   "prefecture": "神奈川県",
+   "address": "神奈川県厚木市",
+   "lat": 35.44834,
+   "lng": 139.36861,
+   "description": "8月第一個週六前後舉行，約1萬發煙火照亮相模川，相傳源於慰祭祖先的放水燈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%A4%E3%81%8E%E9%AE%8E%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atsugi Ayu Festival Fireworks",
+     "description": "A festival around the first Saturday of August, with some 10,000 fireworks. It is said to have begun with lanterns floated for ancestors."
+    },
+    "zh-Hant": {
+     "description": "8月第一個週六前後舉行，約1萬發煙火照亮相模川，相傳源於慰祭祖先的放水燈。"
+    },
+    "zh-Hans": {
+     "description": "8月第一个周六前后举行，约1万发烟火照亮相模川，相传源于慰祭祖先的放水灯。"
+    },
+    "ja": {
+     "description": "8月第1土曜日を中心に開かれる祭り。先祖を慰める灯籠流しが起源とされ、花火は約1万発。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-038",
+   "name": "三浦海岸納涼まつり花火大会",
+   "prefecture": "神奈川県",
+   "address": "神奈川県三浦市",
+   "lat": 35.18506,
+   "lng": 139.65518,
+   "description": "在三浦海岸沙灘舉行的夏夜煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B5%A6%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miura Beach Fireworks Festival",
+     "description": "A summer fireworks display held at Miura Beach on the Miura Peninsula."
+    },
+    "zh-Hant": {
+     "description": "在三浦海岸沙灘舉行的夏夜煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在三浦海岸沙滩举行的夏夜烟火大会。"
+    },
+    "ja": {
+     "description": "三浦半島の三浦海岸で開かれてきた夏の花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-039",
+   "name": "芦ノ湖夏まつりウィーク湖水まつり花火大会",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.214483,
+   "lng": 139.001997,
+   "description": "箱根神社湖水祭之際在蘆之湖舉行的夏季煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E3%83%8E%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Ashi Kosui Festival Fireworks",
+     "description": "Summer fireworks over Lake Ashi, held for the lake festival of Hakone Shrine."
+    },
+    "zh-Hant": {
+     "description": "箱根神社湖水祭之際在蘆之湖舉行的夏季煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "箱根神社湖水祭之际在芦之湖举行的夏季烟火大会。"
+    },
+    "ja": {
+     "description": "箱根神社の湖水まつりにあわせ、芦ノ湖で開かれる夏の花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-040",
+   "name": "湘南ひらつか七夕まつり",
+   "prefecture": "神奈川県",
+   "address": "神奈川県平塚市",
+   "lat": 35.33001,
+   "lng": 139.3502,
+   "description": "7月舉行的關東代表性七夕祭，全市約3000件裝飾，商店街高掛大型竹飾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%98%E5%8D%97%E3%81%B2%E3%82%89%E3%81%A4%E3%81%8B%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shonan Hiratsuka Tanabata Festival",
+     "description": "One of the best-known Tanabata festivals in the Kanto region, held in July with some 3,000 decorations across the city."
+    },
+    "zh-Hant": {
+     "description": "7月舉行的關東代表性七夕祭，全市約3000件裝飾，商店街高掛大型竹飾。"
+    },
+    "zh-Hans": {
+     "description": "7月举行的关东代表性七夕祭，全市约3000件装饰，商店街高挂大型竹饰。"
+    },
+    "ja": {
+     "description": "7月に開かれる関東を代表する七夕まつり。市内に約3000本の飾りが並び、商店街には大型の竹飾りが下がる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-041",
+   "name": "新潟まつり花火大会",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市中央区",
+   "lat": 37.91517,
+   "lng": 139.04944,
+   "description": "為新潟祭壓軸的煙火大會，在信濃川河畔施放約1萬2000發。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niigata Festival Fireworks",
+     "description": "The finale of the Niigata Festival, with about 12,000 fireworks launched over the Shinano River."
+    },
+    "zh-Hant": {
+     "description": "為新潟祭壓軸的煙火大會，在信濃川河畔施放約1萬2000發。"
+    },
+    "zh-Hans": {
+     "description": "为新潟祭压轴的烟火大会，在信浓川河畔施放约1万2000发。"
+    },
+    "ja": {
+     "description": "新潟まつりの最後を飾る花火大会。信濃川の河畔から約1万2000発が打ち上げられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-042",
+   "name": "長岡まつり大花火大会",
+   "prefecture": "新潟県",
+   "address": "新潟県長岡市",
+   "lat": 37.44445,
+   "lng": 138.83324,
+   "description": "日本三大煙火大會之一，起源於長岡空襲後的復興祭，寄託悼念與重建之願。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagaoka Festival Fireworks",
+     "description": "One of Japan's three great fireworks shows, held in memory of the 1945 air raid and in hope of recovery."
+    },
+    "zh-Hant": {
+     "description": "日本三大煙火大會之一，起源於長岡空襲後的復興祭，寄託悼念與重建之願。"
+    },
+    "zh-Hans": {
+     "description": "日本三大烟火大会之一，起源于长冈空袭后的复兴祭，寄托悼念与重建之愿。"
+    },
+    "ja": {
+     "description": "日本三大花火大会の一つ。長岡空襲からの復興を願う祭りで、慰霊と復興への思いを込めて打ち上げる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-043",
+   "name": "ぎおん柏崎まつり 海の大花火大会",
+   "prefecture": "新潟県",
+   "address": "新潟県柏崎市",
+   "lat": 37.37096,
+   "lng": 138.54436,
+   "description": "在柏崎中央海岸施放的海上煙火，為越後三大煙火之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8E%E3%81%8A%E3%82%93%E6%9F%8F%E5%B4%8E%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gion Kashiwazaki Festival Sea Fireworks",
+     "description": "Fireworks over the sea at Kashiwazaki, one of the three great displays of the Echigo region."
+    },
+    "zh-Hant": {
+     "description": "在柏崎中央海岸施放的海上煙火，為越後三大煙火之一。"
+    },
+    "zh-Hans": {
+     "description": "在柏崎中央海岸施放的海上烟火，为越后三大烟火之一。"
+    },
+    "ja": {
+     "description": "柏崎の海岸で打ち上げられる海の花火。越後三大花火の一つに数えられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-044",
+   "name": "片貝まつり 奉納大煙火",
+   "prefecture": "新潟県",
+   "address": "新潟県小千谷市",
+   "lat": 37.36996,
+   "lng": 138.77481,
+   "description": "獻給淺原神社的秋祭煙火，以綻放直徑約800公尺的四尺玉巨型煙火聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%87%E8%B2%9D%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Katakai Festival Fireworks",
+     "description": "Fireworks offered to Asahara Shrine each autumn, famed for giant shells that open about 800 m wide."
+    },
+    "zh-Hant": {
+     "description": "獻給淺原神社的秋祭煙火，以綻放直徑約800公尺的四尺玉巨型煙火聞名。"
+    },
+    "zh-Hans": {
+     "description": "献给浅原神社的秋祭烟火，以绽放直径约800公尺的四尺玉巨型烟火闻名。"
+    },
+    "ja": {
+     "description": "浅原神社に奉納される秋祭りの花火。直径約800mに開く四尺玉で全国に知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-045",
+   "name": "神明の花火大会",
+   "prefecture": "山梨県",
+   "address": "山梨県市川三郷町",
+   "lat": 35.56744,
+   "lng": 138.49008,
+   "description": "每年8月7日舉行、山梨縣規模最大的煙火大會，源自當地製作狼煙的技術。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%98%8E%E3%81%AE%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinmei Fireworks Festival",
+     "description": "Yamanashi's largest fireworks show, held on August 7. Its roots lie in making signal fires for the Takeda clan."
+    },
+    "zh-Hant": {
+     "description": "每年8月7日舉行、山梨縣規模最大的煙火大會，源自當地製作狼煙的技術。"
+    },
+    "zh-Hans": {
+     "description": "每年8月7日举行、山梨县规模最大的烟火大会，源自当地制作狼烟的技术。"
+    },
+    "ja": {
+     "description": "毎年8月7日に開かれる山梨県最大の花火大会。武田氏の狼煙づくりの技が花火の起こりとされる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-046",
+   "name": "石和温泉花火大会",
+   "prefecture": "山梨県",
+   "address": "山梨県笛吹市",
+   "lat": 35.64716,
+   "lng": 138.64057,
+   "description": "於石和溫泉旁的笛吹川河灘舉行的夏季煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Isawa Onsen Fireworks Festival",
+     "description": "A summer fireworks show on the banks of the Fuefuki River at Isawa Onsen."
+    },
+    "zh-Hant": {
+     "description": "於石和溫泉旁的笛吹川河灘舉行的夏季煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "于石和温泉旁的笛吹川河滩举行的夏季烟火大会。"
+    },
+    "ja": {
+     "description": "石和温泉の夏の花火大会。笛吹川の河川敷で開かれる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-047",
+   "name": "諏訪湖祭湖上花火大会",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.05312,
+   "lng": 138.11217,
+   "description": "每年8月15日於諏訪湖舉行，施放約4萬發煙火，以湖面上綻放的水上大型連發最著名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E6%B9%96%E7%A5%AD%E6%B9%96%E4%B8%8A%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Suwa Fireworks Festival",
+     "description": "About 40,000 fireworks go up over Lake Suwa on August 15, with famous half-circle bursts on the water."
+    },
+    "zh-Hant": {
+     "description": "每年8月15日於諏訪湖舉行，施放約4萬發煙火，以湖面上綻放的水上大型連發最著名。"
+    },
+    "zh-Hans": {
+     "description": "每年8月15日于诹访湖举行，施放约4万发烟火，以湖面上绽放的水上大型连发最著名。"
+    },
+    "ja": {
+     "description": "毎年8月15日に諏訪湖で開かれる花火大会。約4万発が上がり、水上大スターマインが名高い。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-048",
+   "name": "全国新作花火競技大会",
+   "prefecture": "長野県",
+   "address": "長野県諏訪市",
+   "lat": 36.05312,
+   "lng": 138.11217,
+   "description": "9月第一個週六於諏訪湖舉行，由年輕煙火師配合音樂施放創作煙火，互相競技。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E6%96%B0%E4%BD%9C%E8%8A%B1%E7%81%AB%E7%AB%B6%E6%8A%80%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "National New Fireworks Competition",
+     "description": "Young pyrotechnicians compete over Lake Suwa in early September with new fireworks set to music."
+    },
+    "zh-Hant": {
+     "description": "9月第一個週六於諏訪湖舉行，由年輕煙火師配合音樂施放創作煙火，互相競技。"
+    },
+    "zh-Hans": {
+     "description": "9月第一个周六于诹访湖举行，由年轻烟火师配合音乐施放创作烟火，互相竞技。"
+    },
+    "ja": {
+     "description": "例年9月の第1土曜日に諏訪湖で開かれる。若手花火師が音楽に合わせた創作花火で腕を競う。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-049",
+   "name": "北日本新聞納涼花火(高岡会場)",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.71204,
+   "lng": 137.02407,
+   "description": "每年8月4日在高岡庄川河畔舉行的夏季煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%97%A5%E6%9C%AC%E6%96%B0%E8%81%9E%E7%B4%8D%E6%B6%BC%E8%8A%B1%E7%81%AB",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kitanippon Shimbun Summer Fireworks, Takaoka",
+     "description": "A summer fireworks show held on 4 August on the banks of the Sho River in Takaoka."
+    },
+    "zh-Hant": {
+     "description": "每年8月4日在高岡庄川河畔舉行的夏季煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "每年8月4日在高冈庄川河畔举行的夏季烟火大会。"
+    },
+    "ja": {
+     "description": "毎年8月4日、高岡市の庄川河川敷で開かれる夏の花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-050",
+   "name": "越中おわら風の盆",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.57701,
+   "lng": 137.13586,
+   "description": "每年9月1日至3日，舞者隨著哀婉的胡弓與歌聲，靜靜舞過八尾的坡道街巷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%8F%E3%82%89%E9%A2%A8%E3%81%AE%E7%9B%86",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Etchu Owara Kaze no Bon",
+     "description": "From 1 to 3 September, silent dancers move through the sloping streets of Yatsuo to the sound of the kokyu fiddle."
+    },
+    "zh-Hant": {
+     "description": "每年9月1日至3日，舞者隨著哀婉的胡弓與歌聲，靜靜舞過八尾的坡道街巷。"
+    },
+    "zh-Hans": {
+     "description": "每年9月1日至3日，舞者随著哀婉的胡弓与歌声，静静舞过八尾的坡道街巷。"
+    },
+    "ja": {
+     "description": "毎年9月1日から3日、哀愁を帯びた胡弓と唄にのせて、踊り手たちが八尾の坂の町を静かに踊り流す。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-051",
+   "name": "北國花火 金沢大会",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.56873,
+   "lng": 136.63498,
+   "description": "北國新聞主辦的夏季煙火大會，7月下旬在金澤犀川河畔施放。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hokkoku Fireworks Kanazawa",
+     "description": "A fireworks show held by the Hokkoku Shimbun newspaper on the Sai River in Kanazawa in late July."
+    },
+    "zh-Hant": {
+     "description": "北國新聞主辦的夏季煙火大會，7月下旬在金澤犀川河畔施放。"
+    },
+    "zh-Hans": {
+     "description": "北国新闻主办的夏季烟火大会，7月下旬在金泽犀川河畔施放。"
+    },
+    "ja": {
+     "description": "北國新聞が主催し、7月下旬に金沢の犀川のほとりで開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-052",
+   "name": "川北まつり 北國大花火川北大会",
+   "prefecture": "石川県",
+   "address": "石川県川北町",
+   "lat": 36.46348,
+   "lng": 136.54073,
+   "description": "川北祭的壓軸，在手取川河畔施放的夏季煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawakita Festival Fireworks",
+     "description": "A summer fireworks show on the banks of the Tedori River, part of the Kawakita Festival."
+    },
+    "zh-Hant": {
+     "description": "川北祭的壓軸，在手取川河畔施放的夏季煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "川北祭的压轴，在手取川河畔施放的夏季烟火大会。"
+    },
+    "ja": {
+     "description": "手取川の河川敷で開かれる、川北まつりの花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-053",
+   "name": "とうろう流しと大花火大会",
+   "prefecture": "福井県",
+   "address": "福井県敦賀市",
+   "lat": 35.65556,
+   "lng": 136.05,
+   "description": "於氣比松原海邊舉行，煙火與漂在海上的燈籠同時點亮夏夜。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E6%AF%94%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuruga Lantern Floating and Fireworks Festival",
+     "description": "A summer event at the beach of Kehi no Matsubara, combining fireworks with lanterns set afloat on the sea."
+    },
+    "zh-Hant": {
+     "description": "於氣比松原海邊舉行，煙火與漂在海上的燈籠同時點亮夏夜。"
+    },
+    "zh-Hans": {
+     "description": "于气比松原海边举行，烟火与漂在海上的灯笼同时点亮夏夜。"
+    },
+    "ja": {
+     "description": "気比の松原の海辺で開かれる夏の行事。花火の打ち上げと灯籠流しがあわせて行われる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-054",
+   "name": "三国花火大会",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.22223,
+   "lng": 136.13569,
+   "description": "8月11日於三國日落海灘舉行的煙火大會，自戰前延續至今，可見兩尺大型煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikuni Fireworks Festival",
+     "description": "Held on Mikuni Sunset Beach on August 11, a festival dating from before the war, with shells up to two shaku (about 60 cm) across."
+    },
+    "zh-Hant": {
+     "description": "8月11日於三國日落海灘舉行的煙火大會，自戰前延續至今，可見兩尺大型煙火。"
+    },
+    "zh-Hans": {
+     "description": "8月11日于三国日落海滩举行的烟火大会，自战前延续至今，可见两尺大型烟火。"
+    },
+    "ja": {
+     "description": "毎年8月11日に三国サンセットビーチで開かれる、戦前から続く花火大会。2尺玉も打ち上げられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-055",
+   "name": "全国花火大会",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.4403,
+   "lng": 136.76991,
+   "description": "1946年起在長良川畔舉行的煙火大會，2023年與另一場大會合併為「岐阜長良川煙火大會」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E5%B7%9D%E5%85%A8%E5%9B%BD%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagara River National Fireworks Festival",
+     "description": "A fireworks festival held on the Nagara River from 1946, merged with another in 2023 as the Gifu Nagaragawa Fireworks."
+    },
+    "zh-Hant": {
+     "description": "1946年起在長良川畔舉行的煙火大會，2023年與另一場大會合併為「岐阜長良川煙火大會」。"
+    },
+    "zh-Hans": {
+     "description": "1946年起在长良川畔举行的烟火大会，2023年与另一场大会合并为「岐阜长良川烟火大会」。"
+    },
+    "ja": {
+     "description": "1946年から長良川河畔で開かれた花火大会。2023年に中日花火と統合し「ぎふ長良川花火大会」となった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-056",
+   "name": "郡上おどり",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.74986,
+   "lng": 136.95937,
+   "description": "自7月中旬跳到9月上旬的盆舞，盂蘭盆期間通宵達旦，為日本三大盆舞之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E4%B8%8A%E3%81%8A%E3%81%A9%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gujo Odori",
+     "description": "A Bon dance held on many nights from mid-July to early September, with all-night dancing at Obon, one of Japan's three great Bon dances."
+    },
+    "zh-Hant": {
+     "description": "自7月中旬跳到9月上旬的盆舞，盂蘭盆期間通宵達旦，為日本三大盆舞之一。"
+    },
+    "zh-Hans": {
+     "description": "自7月中旬跳到9月上旬的盆舞，盂兰盆期间通宵达旦，为日本三大盆舞之一。"
+    },
+    "ja": {
+     "description": "7月中旬から9月上旬まで続く盆踊り。お盆には夜通し踊る徹夜踊りがあり、日本三大盆踊りに数えられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-057",
+   "name": "安倍川花火大会",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市葵区",
+   "lat": 34.97639,
+   "lng": 138.35814,
+   "description": "7月最後一個星期六在安倍川畔舉行的煙火大會，始於1953年，寓有悼念戰爭罹難者與復興城市之意。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%80%8D%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Abe River Fireworks Festival",
+     "description": "Fireworks on the Abe River on the last Saturday of July, begun in 1953 to remember the war dead and mark the city's recovery."
+    },
+    "zh-Hant": {
+     "description": "7月最後一個星期六在安倍川畔舉行的煙火大會，始於1953年，寓有悼念戰爭罹難者與復興城市之意。"
+    },
+    "zh-Hans": {
+     "description": "7月最后一个星期六在安倍川畔举行的烟火大会，始于1953年，寓有悼念战争罹难者与复兴城市之意。"
+    },
+    "ja": {
+     "description": "7月最終土曜に安倍川の河川敷で開かれる花火大会。1953年、戦災からの復興と犠牲者の追悼の思いを込めて始まった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-058",
+   "name": "ふくろい遠州の花火",
+   "prefecture": "静岡県",
+   "address": "静岡県袋井市",
+   "lat": 34.74786,
+   "lng": 137.94269,
+   "description": "每年7月下旬在原野谷川親水公園舉行的煙火大會，施放約3萬發，為靜岡縣內最大規模。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%8F%E3%82%8D%E3%81%84%E9%81%A0%E5%B7%9E%E3%81%AE%E8%8A%B1%E7%81%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuroi Enshu Fireworks",
+     "description": "A late July fireworks show at Haranoyagawa Shinsui Park with about 30,000 shells, the largest in Shizuoka Prefecture."
+    },
+    "zh-Hant": {
+     "description": "每年7月下旬在原野谷川親水公園舉行的煙火大會，施放約3萬發，為靜岡縣內最大規模。"
+    },
+    "zh-Hans": {
+     "description": "每年7月下旬在原野谷川亲水公园举行的烟火大会，施放约3万发，为静冈县内最大规模。"
+    },
+    "ja": {
+     "description": "7月下旬に原野谷川親水公園で開かれる花火大会。約3万発を打ち上げ、静岡県内で最大の規模。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-059",
+   "name": "豊田おいでんまつり花火大会",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.0862,
+   "lng": 137.16584,
+   "description": "豐田Oiden祭的壓軸煙火大會，週日夜晚於豐田體育場周邊的矢作川畔施放約2萬發。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E3%81%8A%E3%81%84%E3%81%A7%E3%82%93%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyota Oiden Festival Fireworks",
+     "description": "The Sunday-night finale of Toyota's summer festival, with about 20,000 fireworks over the Yahagi River by Toyota Stadium."
+    },
+    "zh-Hant": {
+     "description": "豐田Oiden祭的壓軸煙火大會，週日夜晚於豐田體育場周邊的矢作川畔施放約2萬發。"
+    },
+    "zh-Hans": {
+     "description": "丰田Oiden祭的压轴烟火大会，周日夜晚于丰田体育场周边的矢作川畔施放约2万发。"
+    },
+    "ja": {
+     "description": "豊田おいでんまつりを締めくくる花火大会。日曜の夜、豊田スタジアム周辺の矢作川で約2万発を打ち上げる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-060",
+   "name": "名古屋みなと祭花火大会",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市港区",
+   "lat": 35.09013,
+   "lng": 136.8827,
+   "description": "始於1946年的港口祭典，壓軸煙火大會自1948年延續至今，於花園碼頭舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E3%81%AE%E6%97%A5%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%BF%E3%81%AA%E3%81%A8%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagoya Port Festival Fireworks",
+     "description": "The fireworks finale of a port festival begun in 1946; the display itself dates from 1948 and is held at Garden Pier."
+    },
+    "zh-Hant": {
+     "description": "始於1946年的港口祭典，壓軸煙火大會自1948年延續至今，於花園碼頭舉行。"
+    },
+    "zh-Hans": {
+     "description": "始于1946年的港口祭典，压轴烟火大会自1948年延续至今，于花园码头举行。"
+    },
+    "ja": {
+     "description": "1946年に始まった港の祭り。フィナーレを飾る花火大会は1948年からの歴史をもち、ガーデンふ頭で行われる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-061",
+   "name": "にっぽんど真ん中祭り",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市中区",
+   "lat": 35.16737,
+   "lng": 136.90883,
+   "description": "始於1999年、由學生發起的舞蹈祭典，8月底各地團隊齊聚名古屋，全體共舞的「總踊」為一大看點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%A3%E3%81%BD%E3%82%93%E3%81%A9%E7%9C%9F%E3%82%93%E4%B8%AD%E7%A5%AD%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nippon Domannaka Festival",
+     "description": "A late August dance festival started by students in 1999, bringing teams to Nagoya and known for its mass dance for all."
+    },
+    "zh-Hant": {
+     "description": "始於1999年、由學生發起的舞蹈祭典，8月底各地團隊齊聚名古屋，全體共舞的「總踊」為一大看點。"
+    },
+    "zh-Hans": {
+     "description": "始于1999年、由学生发起的舞蹈祭典，8月底各地团队齐聚名古屋，全体共舞的「总踊」为一大看点。"
+    },
+    "ja": {
+     "description": "1999年に学生たちが始めた踊りの祭り。8月末に各地のチームが名古屋に集まり、全員で踊る「総踊り」が名物。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-062",
+   "name": "伊勢神宮奉納全国花火大会",
+   "prefecture": "三重県",
+   "address": "三重県伊勢市",
+   "lat": 34.49208,
+   "lng": 136.68252,
+   "description": "始於1953年、向伊勢神宮奉獻的煙火競技大會，全國花火師齊聚宮川畔，為日本三大競技煙火之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE%E5%A5%89%E7%B4%8D%E5%85%A8%E5%9B%BD%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ise Jingu Dedication National Fireworks Festival",
+     "description": "A fireworks contest dedicated to Ise Jingu since 1953, one of Japan's three great competitions, held on the Miya River."
+    },
+    "zh-Hant": {
+     "description": "始於1953年、向伊勢神宮奉獻的煙火競技大會，全國花火師齊聚宮川畔，為日本三大競技煙火之一。"
+    },
+    "zh-Hans": {
+     "description": "始于1953年、向伊势神宫奉献的烟火竞技大会，全国花火师齐聚宫川畔，为日本三大竞技烟火之一。"
+    },
+    "ja": {
+     "description": "1953年に始まった、伊勢神宮に奉納する花火の競技大会。全国の花火師が宮川の河畔で腕を競い、日本三大競技花火大会に数えられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-063",
+   "name": "熊野大花火大会",
+   "prefecture": "三重県",
+   "address": "三重県熊野市",
+   "lat": 33.8834,
+   "lng": 136.098,
+   "description": "每年8月17日在七里御濱海岸舉行的煙火大會，「鬼城大仕掛」利用海蝕洞的回音，使爆炸聲響更加震撼。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%A4%A7%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumano Great Fireworks Festival",
+     "description": "Fireworks held every 17 August on Shichirimi Beach, with one display set off so that the blasts echo in the sea caves of Onigajo."
+    },
+    "zh-Hant": {
+     "description": "每年8月17日在七里御濱海岸舉行的煙火大會，「鬼城大仕掛」利用海蝕洞的回音，使爆炸聲響更加震撼。"
+    },
+    "zh-Hans": {
+     "description": "每年8月17日在七里御滨海岸举行的烟火大会，「鬼城大仕挂」利用海蚀洞的回音，使爆炸声响更加震撼。"
+    },
+    "ja": {
+     "description": "毎年8月17日に七里御浜で開かれる花火大会。鬼ヶ城の洞窟の反響を生かした「鬼ヶ城大仕掛」がある。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-064",
+   "name": "びわ湖大花火大会",
+   "prefecture": "滋賀県",
+   "address": "滋賀県大津市",
+   "lat": 35.01308,
+   "lng": 135.86713,
+   "description": "每年8月8日前後在大津港外的湖面施放，以在水面綻放及斜向射出的大範圍連發煙火最具特色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B3%E3%82%8F%E6%B9%96%E5%A4%A7%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Biwa Great Fireworks Festival",
+     "description": "Fireworks over Lake Biwa off Otsu Port around 8 August, with bursts on the water and wide angled volleys."
+    },
+    "zh-Hant": {
+     "description": "每年8月8日前後在大津港外的湖面施放，以在水面綻放及斜向射出的大範圍連發煙火最具特色。"
+    },
+    "zh-Hans": {
+     "description": "每年8月8日前后在大津港外的湖面施放，以在水面绽放及斜向射出的大范围连发烟火最具特色。"
+    },
+    "ja": {
+     "description": "毎年8月8日前後に大津港沖で開かれる花火大会。水中スターマインや斜めに打ち出すワイドスターマインが見どころ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-065",
+   "name": "ドッコイセ福知山花火大会",
+   "prefecture": "京都府",
+   "address": "京都府福知山市",
+   "lat": 35.30195,
+   "lng": 135.12724,
+   "description": "始於1932年的由良川畔煙火大會，2013年攤位爆炸事故後停辦，2024年改以「福知山HANABI」小規模重啟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%83%E3%82%B3%E3%82%A4%E3%82%BB%E7%A6%8F%E7%9F%A5%E5%B1%B1%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dokkoise Fukuchiyama Fireworks Festival",
+     "description": "Riverside fireworks begun in 1932 and halted after a stall explosion in 2013. A smaller Fukuchiyama HANABI was held from 2024."
+    },
+    "zh-Hant": {
+     "description": "始於1932年的由良川畔煙火大會，2013年攤位爆炸事故後停辦，2024年改以「福知山HANABI」小規模重啟。"
+    },
+    "zh-Hans": {
+     "description": "始于1932年的由良川畔烟火大会，2013年摊位爆炸事故后停办，2024年改以「福知山HANABI」小规模重启。"
+    },
+    "ja": {
+     "description": "1932年に始まった由良川河畔の花火大会。2013年の露店爆発事故で休止し、2024年に「福知山HANABI」として小規模に再開した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-066",
+   "name": "祇園祭",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区、京都府京都市下京区、京都府京都市中京区",
+   "lat": 35.0036,
+   "lng": 135.77826,
+   "description": "始於平安時代貞觀年間的八坂神社祭禮，7月的山鉾巡行以精美工藝裝飾，有「移動的美術館」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%87%E5%9C%92%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gion Matsuri",
+     "description": "Yasaka Shrine's festival, dating from the 9th century. Its July procession of richly decorated floats is likened to a moving museum."
+    },
+    "zh-Hant": {
+     "description": "始於平安時代貞觀年間的八坂神社祭禮，7月的山鉾巡行以精美工藝裝飾，有「移動的美術館」之稱。"
+    },
+    "zh-Hans": {
+     "description": "始于平安时代贞观年间的八坂神社祭礼，7月的山𫓴巡行以精美工艺装饰，有「移动的美术馆」之称。"
+    },
+    "ja": {
+     "description": "平安時代の貞観年間に始まる八坂神社の祭礼。美術工芸品で飾った山鉾が7月の都大路を巡り、「動く美術館」と例えられる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-067",
+   "name": "京都五山送り火",
+   "prefecture": "京都府",
+   "address": "京都府京都市左京区、京都府京都市北区、京都府京都市右京区",
+   "lat": 35.02307,
+   "lng": 135.80431,
+   "description": "每年8月16日夜晚，環繞京都的五座山依序燃起「大」、「妙法」、船形與鳥居形的火焰，送別祖先之靈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%B1%B1%E9%80%81%E3%82%8A%E7%81%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gozan no Okuribi (Daimonji)",
+     "description": "On the night of 16 August, giant fires in the shapes of characters, a boat and a torii burn on five hills to send off ancestral spirits."
+    },
+    "zh-Hant": {
+     "description": "每年8月16日夜晚，環繞京都的五座山依序燃起「大」、「妙法」、船形與鳥居形的火焰，送別祖先之靈。"
+    },
+    "zh-Hans": {
+     "description": "每年8月16日夜晚，环绕京都的五座山依序燃起「大」、「妙法」、船形与鸟居形的火焰，送别祖先之灵。"
+    },
+    "ja": {
+     "description": "毎年8月16日の夜、京都を囲む五つの山に「大」や「妙法」、船形、鳥居形の火をともし、先祖の霊を送る行事。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-068",
+   "name": "なにわ淀川花火大会",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市淀川区",
+   "lat": 34.70994,
+   "lng": 135.47898,
+   "description": "始於1989年的淀川煙火大會，由當地「十三」地區的居民等志工營運，長年於8月舉行，2025年改在10月。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%AB%E3%82%8F%E6%B7%80%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naniwa Yodogawa Fireworks Festival",
+     "description": "Fireworks over the Yodo River, begun in 1989 and run by local volunteers from the Juso area. Long an August event, it moved to October in 2025."
+    },
+    "zh-Hant": {
+     "description": "始於1989年的淀川煙火大會，由當地「十三」地區的居民等志工營運，長年於8月舉行，2025年改在10月。"
+    },
+    "zh-Hans": {
+     "description": "始于1989年的淀川烟火大会，由当地「十三」地区的居民等志工营运，长年于8月举行，2025年改在10月。"
+    },
+    "ja": {
+     "description": "1989年に始まった淀川の花火大会。地元・十三（じゅうそう）の人々がボランティアで運営する。長く8月に開かれ、2025年は10月に行われた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-069",
+   "name": "天神祭",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市北区",
+   "lat": 34.69609,
+   "lng": 135.512765,
+   "description": "每年7月24、25日舉行的大阪天滿宮祭典，為日本三大祭之一，也是大阪夏季的代表盛會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%A4%A9%E6%BA%80%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tenjin Matsuri",
+     "description": "The festival of Osaka Tenmangu Shrine on 24 and 25 July, counted among the three great festivals of Japan."
+    },
+    "zh-Hant": {
+     "description": "每年7月24、25日舉行的大阪天滿宮祭典，為日本三大祭之一，也是大阪夏季的代表盛會。"
+    },
+    "zh-Hans": {
+     "description": "每年7月24、25日举行的大阪天满宫祭典，为日本三大祭之一，也是大阪夏季的代表盛会。"
+    },
+    "ja": {
+     "description": "毎年7月24日・25日に行われる大阪天満宮の祭礼。日本三大祭、大阪三大夏祭りの一つ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-070",
+   "name": "岸和田だんじり祭",
+   "prefecture": "大阪府",
+   "address": "大阪府岸和田市",
+   "lat": 34.45908,
+   "lng": 135.36827,
+   "description": "每年9月舉行，拖曳雕刻精美的地車奔馳於舊城下町，高速轉過街角的「やりまわし」最為精彩。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E5%92%8C%E7%94%B0%E3%81%A0%E3%82%93%E3%81%98%E3%82%8A%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kishiwada Danjiri Matsuri",
+     "description": "In September teams race carved wooden floats through the old castle town, the thrill being the full-speed corner turns."
+    },
+    "zh-Hant": {
+     "description": "每年9月舉行，拖曳雕刻精美的地車奔馳於舊城下町，高速轉過街角的「やりまわし」最為精彩。"
+    },
+    "zh-Hans": {
+     "description": "每年9月举行，拖曳雕刻精美的地车奔驰于旧城下町，高速转过街角的「やりまわし」最为精彩。"
+    },
+    "ja": {
+     "description": "毎年9月、旧城下町を彫刻で飾られただんじりが駆ける祭り。勢いよく角を曲がる「やりまわし」が見どころ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-071",
+   "name": "みなとこうべ海上花火大会",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市中央区",
+   "lat": 34.68331,
+   "lng": 135.18932,
+   "description": "過去每年8月在神戶港海上施放的煙火大會，2020年起停辦，後由分散舉行的「港灣HANABI」取代。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%A8%E3%81%93%E3%81%86%E3%81%B9%E6%B5%B7%E4%B8%8A%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minato Kobe Fireworks Festival",
+     "description": "Fireworks once set off over Kobe harbour every August. Cancelled from 2020, the event has been replaced by smaller displays."
+    },
+    "zh-Hant": {
+     "description": "過去每年8月在神戶港海上施放的煙火大會，2020年起停辦，後由分散舉行的「港灣HANABI」取代。"
+    },
+    "zh-Hans": {
+     "description": "过去每年8月在神户港海上施放的烟火大会，2020年起停办，后由分散举行的「港湾HANABI」取代。"
+    },
+    "ja": {
+     "description": "毎年8月に神戸港で開かれていた花火大会。2020年から中止となり、分散型の「みなとHANABI」に引き継がれた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-072",
+   "name": "加古川まつり花火大会",
+   "prefecture": "兵庫県",
+   "address": "兵庫県加古川市",
+   "lat": 34.76873,
+   "lng": 134.81673,
+   "description": "作為加古川祭的一環，於兵庫縣最大河川加古川的河岸施放的煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakogawa Festival Fireworks",
+     "description": "Fireworks of the Kakogawa festival, held on the banks of the Kako River, the largest river in Hyogo."
+    },
+    "zh-Hant": {
+     "description": "作為加古川祭的一環，於兵庫縣最大河川加古川的河岸施放的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "作为加古川祭的一环，于兵库县最大河川加古川的河岸施放的烟火大会。"
+    },
+    "ja": {
+     "description": "加古川まつりの花火大会。兵庫県最大の川、加古川の河川敷を会場とする。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-073",
+   "name": "吉野川祭り納涼花火大会",
+   "prefecture": "奈良県",
+   "address": "奈良県五條市",
+   "lat": 34.34892,
+   "lng": 135.69725,
+   "description": "在五條市吉野川河灘舉行的夏季祭典煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoshinogawa Festival Fireworks",
+     "description": "A summer festival with fireworks on the banks of the Yoshino River in Gojo."
+    },
+    "zh-Hant": {
+     "description": "在五條市吉野川河灘舉行的夏季祭典煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在五条市吉野川河滩举行的夏季祭典烟火大会。"
+    },
+    "ja": {
+     "description": "五條市の吉野川河川敷で開かれる夏祭りの花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-074",
+   "name": "なら燈花会",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.68554,
+   "lng": 135.8421,
+   "description": "自1999年起每年8月上旬舉行10天，奈良公園一帶擺滿燭火，已成為奈良夏夜的代表景致。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%82%89%E7%87%88%E8%8A%B1%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nara Tokae",
+     "description": "For ten nights in early August since 1999, thousands of candles have been set out across the Nara Park area."
+    },
+    "zh-Hant": {
+     "description": "自1999年起每年8月上旬舉行10天，奈良公園一帶擺滿燭火，已成為奈良夏夜的代表景致。"
+    },
+    "zh-Hans": {
+     "description": "自1999年起每年8月上旬举行10天，奈良公园一带摆满烛火，已成为奈良夏夜的代表景致。"
+    },
+    "ja": {
+     "description": "1999年に始まり、毎年8月上旬の10日間、奈良公園一帯にろうそくを灯す催し。奈良の夏の風物詩として定着した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-075",
+   "name": "スターライトイリュージョン",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.155163,
+   "lng": 135.181621,
+   "description": "在和歌山灣人工島「和歌山Marina City」施放的煙火活動。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%86%E3%82%A3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Starlight Illusion",
+     "description": "A fireworks event on Wakayama Marina City, a man-made island in Wakayama Bay."
+    },
+    "zh-Hant": {
+     "description": "在和歌山灣人工島「和歌山Marina City」施放的煙火活動。"
+    },
+    "zh-Hans": {
+     "description": "在和歌山湾人工岛「和歌山Marina City」施放的烟火活动。"
+    },
+    "ja": {
+     "description": "和歌山湾の人工島、和歌山マリーナシティを会場とする花火のイベント。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-076",
+   "name": "港まつり花火大会",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.2175,
+   "lng": 135.14386,
+   "description": "在和歌山港舉行的港口祭典煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Wakayama Port Festival Fireworks",
+     "description": "The fireworks display of the port festival at Wakayama harbour."
+    },
+    "zh-Hant": {
+     "description": "在和歌山港舉行的港口祭典煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在和歌山港举行的港口祭典烟火大会。"
+    },
+    "ja": {
+     "description": "和歌山港で開かれる、港まつりの花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-077",
+   "name": "鳥取しゃんしゃん祭 市民納涼花火大会",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市",
+   "lat": 35.49842,
+   "lng": 134.21372,
+   "description": "鳥取市8月傘舞祭典「鏘鏘祭」期間的煙火大會，在千代川河畔舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E3%81%97%E3%82%83%E3%82%93%E3%81%97%E3%82%83%E3%82%93%E7%A5%AD",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tottori Shan-Shan Festival Fireworks",
+     "description": "Fireworks by the Sendai River during Tottori's August festival, best known for its mass umbrella dance."
+    },
+    "zh-Hant": {
+     "description": "鳥取市8月傘舞祭典「鏘鏘祭」期間的煙火大會，在千代川河畔舉行。"
+    },
+    "zh-Hans": {
+     "description": "鸟取市8月伞舞祭典「锵锵祭」期间的烟火大会，在千代川河畔举行。"
+    },
+    "ja": {
+     "description": "傘踊りで知られる8月の鳥取しゃんしゃん祭にあわせ、千代川の河川敷で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-078",
+   "name": "米子がいな祭 がいな大花火大会",
+   "prefecture": "鳥取県",
+   "address": "鳥取県米子市",
+   "lat": 35.42811,
+   "lng": 133.32128,
+   "description": "米子夏季祭典的煙火大會，「がいな」為當地方言「大」之意，湊山公園是熱門觀賞地點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E3%81%8C%E3%81%84%E3%81%AA%E7%A5%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yonago Gaina Festival Fireworks",
+     "description": "The fireworks of Yonago's summer festival, whose name uses the local word for big. Crowds watch from Minatoyama Park."
+    },
+    "zh-Hant": {
+     "description": "米子夏季祭典的煙火大會，「がいな」為當地方言「大」之意，湊山公園是熱門觀賞地點。"
+    },
+    "zh-Hans": {
+     "description": "米子夏季祭典的烟火大会，「がいな」为当地方言「大」之意，凑山公园是热门观赏地点。"
+    },
+    "ja": {
+     "description": "米子の夏祭り「がいな祭」の花火大会。「がいな」は方言で「大きい」の意味。湊山公園が見物客でにぎわう。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-079",
+   "name": "松江水郷祭 「湖上花火大会」",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.46572,
+   "lng": 133.0529,
+   "description": "每年8月上旬在宍道湖上施放的煙火大會，始於1929年，原與湖中嫁島上竹生島神社的祭典同時舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E6%B0%B4%E9%83%B7%E7%A5%AD%E6%B9%96%E4%B8%8A%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsue Suigosai Lake Fireworks",
+     "description": "Fireworks over Lake Shinji in early August, first held in 1929 to coincide with a shrine festival on the lake's little island."
+    },
+    "zh-Hant": {
+     "description": "每年8月上旬在宍道湖上施放的煙火大會，始於1929年，原與湖中嫁島上竹生島神社的祭典同時舉行。"
+    },
+    "zh-Hans": {
+     "description": "每年8月上旬在宍道湖上施放的烟火大会，始于1929年，原与湖中嫁岛上竹生岛神社的祭典同时举行。"
+    },
+    "ja": {
+     "description": "毎年8月上旬に宍道湖上で開かれる花火大会。1929年、嫁ヶ島の竹生島神社の例大祭にあわせて始まった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-080",
+   "name": "おかやま桃太郎まつり 納涼花火大会",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市中区",
+   "lat": 34.66225,
+   "lng": 133.93861,
+   "description": "曾為岡山桃太郎祭重頭戲、於旭川河岸舉行的煙火大會，2017年後未再舉辦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%82%84%E3%81%BE%E6%A1%83%E5%A4%AA%E9%83%8E%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okayama Momotaro Festival Fireworks",
+     "description": "Fireworks by the Asahi River, once the highlight of Okayama's Momotaro Festival. They have not been held since 2017."
+    },
+    "zh-Hant": {
+     "description": "曾為岡山桃太郎祭重頭戲、於旭川河岸舉行的煙火大會，2017年後未再舉辦。"
+    },
+    "zh-Hans": {
+     "description": "曾为冈山桃太郎祭重头戏、于旭川河岸举行的烟火大会，2017年后未再举办。"
+    },
+    "ja": {
+     "description": "おかやま桃太郎まつりの目玉だった、旭川河川敷の花火大会。2017年を最後に開かれていない。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-081",
+   "name": "おのみち住吉花火まつり",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.40818,
+   "lng": 133.20287,
+   "description": "住吉神社的祭典煙火，在尾道水道上空綻放，聲響迴盪於三面群山之間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%AE%E3%81%BF%E3%81%A1%E4%BD%8F%E5%90%89%E8%8A%B1%E7%81%AB%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onomichi Sumiyoshi Fireworks Festival",
+     "description": "Summer fireworks for Sumiyoshi Shrine, set off over the Onomichi Channel and echoing off the hills on three sides."
+    },
+    "zh-Hant": {
+     "description": "住吉神社的祭典煙火，在尾道水道上空綻放，聲響迴盪於三面群山之間。"
+    },
+    "zh-Hans": {
+     "description": "住吉神社的祭典烟火，在尾道水道上空绽放，声响回荡于三面群山之间。"
+    },
+    "ja": {
+     "description": "住吉神社の祭りの花火。尾道水道の沖で打ち上げられ、三方の山に音がこだまする。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-082",
+   "name": "宮島水中花火大会",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.2973,
+   "lng": 132.31814,
+   "description": "以水中煙火映照海上大鳥居剪影而聞名的煙火大會，2019年後已停辦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B3%B6%E6%B0%B4%E4%B8%AD%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyajima Water Fireworks Festival",
+     "description": "Fireworks set off in the water that lit up the great gate of Itsukushima. The event ended after 2019."
+    },
+    "zh-Hant": {
+     "description": "以水中煙火映照海上大鳥居剪影而聞名的煙火大會，2019年後已停辦。"
+    },
+    "zh-Hans": {
+     "description": "以水中烟火映照海上大鸟居剪影而闻名的烟火大会，2019年后已停办。"
+    },
+    "ja": {
+     "description": "水中花火が海上の大鳥居を浮かび上がらせた花火大会。2019年を最後に打ち切られた。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-083",
+   "name": "広島みなと 夢 花火大会",
+   "prefecture": "広島県",
+   "address": "広島県広島市南区",
+   "lat": 34.35291,
+   "lng": 132.45504,
+   "description": "在廣島港舉行、廣島代表性的煙火大會之一，連續停辦四年後於2024年恢復舉行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%81%BF%E3%81%AA%E3%81%A8%E5%A4%A2%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hiroshima Port Dream Fireworks Festival",
+     "description": "One of Hiroshima's best-known fireworks shows, held at the port. It returned in 2024 after four years of cancellations."
+    },
+    "zh-Hant": {
+     "description": "在廣島港舉行、廣島代表性的煙火大會之一，連續停辦四年後於2024年恢復舉行。"
+    },
+    "zh-Hans": {
+     "description": "在广岛港举行、广岛代表性的烟火大会之一，连续停办四年后于2024年恢复举行。"
+    },
+    "ja": {
+     "description": "広島港で開かれる、広島を代表する花火大会の一つ。4年続けて中止された後、2024年に再開した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-084",
+   "name": "関門海峡花火大会(下関会場)",
+   "prefecture": "山口県",
+   "address": "山口県下関市",
+   "lat": 33.95349,
+   "lng": 130.94121,
+   "description": "隔著關門海峽，下關與門司兩岸同時舉行的夏季煙火大會，下關側始於1985年。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%96%80%E6%B5%B7%E5%B3%A1%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanmon Straits Fireworks Festival (Shimonoseki)",
+     "description": "Summer fireworks fired from both shores of the Kanmon Strait. The event began on the Shimonoseki side in 1985."
+    },
+    "zh-Hant": {
+     "description": "隔著關門海峽，下關與門司兩岸同時舉行的夏季煙火大會，下關側始於1985年。"
+    },
+    "zh-Hans": {
+     "description": "隔著关门海峡，下关与门司两岸同时举行的夏季烟火大会，下关侧始于1985年。"
+    },
+    "ja": {
+     "description": "関門海峡をはさんで下関と門司の両岸で打ち上げる夏の花火大会。下関側で1985年に始まった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-085",
+   "name": "鳴門市納涼花火大会",
+   "prefecture": "徳島県",
+   "address": "徳島県鳴門市",
+   "lat": 34.17112,
+   "lng": 134.612,
+   "description": "撫養川沿岸舉行的煙火大會，曾為德島縣內最大規模，2025年起易地改為歌曲與煙火秀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%B8%82%E7%B4%8D%E6%B6%BC%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naruto Fireworks Festival",
+     "description": "Fireworks along the Muya River, once the largest in Tokushima. Since 2025 it has been a music and fireworks show at a new site."
+    },
+    "zh-Hant": {
+     "description": "撫養川沿岸舉行的煙火大會，曾為德島縣內最大規模，2025年起易地改為歌曲與煙火秀。"
+    },
+    "zh-Hans": {
+     "description": "抚养川沿岸举行的烟火大会，曾为德岛县内最大规模，2025年起易地改为歌曲与烟火秀。"
+    },
+    "ja": {
+     "description": "撫養川沿いで開かれてきた、徳島県内最大規模の花火大会。2025年から会場を移し、歌と花火の催しになった。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-086",
+   "name": "徳島阿波おどり",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.07014,
+   "lng": 134.54521,
+   "description": "約400年歷史的盆舞，日本三大盆舞之一，舞者與觀眾規模居日本之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E8%B8%8A%E3%82%8A",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Awa Odori",
+     "description": "A Bon dance with some 400 years of history, the largest in Japan by number of dancers and spectators."
+    },
+    "zh-Hant": {
+     "description": "約400年歷史的盆舞，日本三大盆舞之一，舞者與觀眾規模居日本之冠。"
+    },
+    "zh-Hans": {
+     "description": "约400年历史的盆舞，日本三大盆舞之一，舞者与观众规模居日本之冠。"
+    },
+    "ja": {
+     "description": "約400年の歴史をもつ盆踊り。日本三大盆踊りの一つで、踊り子や観客の数は国内最大規模。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-087",
+   "name": "さぬき高松まつり花火大会",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.35305,
+   "lng": 134.04642,
+   "description": "每年8月中旬高松夏日祭典的煙火，中斷後於2023年縮小規模恢復舉辦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%AC%E3%81%8D%E9%AB%98%E6%9D%BE%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sanuki Takamatsu Festival Fireworks",
+     "description": "Fireworks of Takamatsu's mid-August summer festival, back on a smaller scale since 2023."
+    },
+    "zh-Hant": {
+     "description": "每年8月中旬高松夏日祭典的煙火，中斷後於2023年縮小規模恢復舉辦。"
+    },
+    "zh-Hans": {
+     "description": "每年8月中旬高松夏日祭典的烟火，中断后于2023年缩小规模恢复举办。"
+    },
+    "ja": {
+     "description": "8月中旬のさぬき高松まつりを彩る花火。中断を経て、2023年に規模を縮小して再開した。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-088",
+   "name": "松山港まつり・三津浜花火大会",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.8642,
+   "lng": 132.70854,
+   "description": "每年8月在三津濱港舉行的煙火大會，結合陸上、海上與水中煙火，並施放在四國屬最大尺寸的15號煙火彈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E6%B8%AF%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsuyama Port Festival Mitsuhama Fireworks",
+     "description": "An August fireworks show at Mitsuhama Port, combining shells fired from land, sea and under water."
+    },
+    "zh-Hant": {
+     "description": "每年8月在三津濱港舉行的煙火大會，結合陸上、海上與水中煙火，並施放在四國屬最大尺寸的15號煙火彈。"
+    },
+    "zh-Hans": {
+     "description": "每年8月在三津滨港举行的烟火大会，结合陆上、海上与水中烟火，并施放在四国属最大尺寸的15号烟火弹。"
+    },
+    "ja": {
+     "description": "毎年8月に三津浜港で開かれる花火大会。四国最大級の15号玉のほか、陸・海上・水中の花火を組み合わせる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-089",
+   "name": "おんまく花火",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.06998,
+   "lng": 133.0049,
+   "description": "今治夏日祭典「おんまく」的壓軸煙火，在今治港施放。祭典始於1998年，以自由編舞的隊伍舞蹈聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%82%93%E3%81%BE%E3%81%8F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onmaku Fireworks",
+     "description": "The harbour fireworks that close Onmaku, Imabari's summer festival of music and dance held since 1998."
+    },
+    "zh-Hant": {
+     "description": "今治夏日祭典「おんまく」的壓軸煙火，在今治港施放。祭典始於1998年，以自由編舞的隊伍舞蹈聞名。"
+    },
+    "zh-Hans": {
+     "description": "今治夏日祭典「おんまく」的压轴烟火，在今治港施放。祭典始于1998年，以自由编舞的队伍舞蹈闻名。"
+    },
+    "ja": {
+     "description": "1998年に始まった今治の夏祭り「おんまく」の最後を飾る、今治港の花火。祭りは自由な振り付けの踊りで知られる。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-090",
+   "name": "高知市納涼花火大会",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.55538,
+   "lng": 133.53446,
+   "description": "夜來祭前夜、8月9日在鏡川河畔舉行的煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kochi Summer Evening Fireworks",
+     "description": "Fireworks by the Kagami River on 9 August, the eve of the Yosakoi Festival."
+    },
+    "zh-Hant": {
+     "description": "夜來祭前夜、8月9日在鏡川河畔舉行的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "夜来祭前夜、8月9日在镜川河畔举行的烟火大会。"
+    },
+    "ja": {
+     "description": "よさこい祭りの前夜、8月9日に鏡川の河畔で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-091",
+   "name": "よさこい祭り",
+   "prefecture": "高知県",
+   "address": "高知県高知市",
+   "lat": 33.56216,
+   "lng": 133.53747,
+   "description": "始於1954年的高知夏日祭典。約200支隊伍手持鳴子，在市內各會場起舞，為四國三大祭之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%88%E3%81%95%E3%81%93%E3%81%84%E7%A5%AD%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yosakoi Festival",
+     "description": "Kochi's summer dance festival, first held in 1954. Some 200 teams dance through the city with wooden clappers in hand."
+    },
+    "zh-Hant": {
+     "description": "始於1954年的高知夏日祭典。約200支隊伍手持鳴子，在市內各會場起舞，為四國三大祭之一。"
+    },
+    "zh-Hans": {
+     "description": "始于1954年的高知夏日祭典。约200支队伍手持鸣子，在市内各会场起舞，为四国三大祭之一。"
+    },
+    "ja": {
+     "description": "1954年に始まった高知の夏祭り。鳴子を手にした約200チームが市内の会場で踊る。四国三大祭りの一つ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-092",
+   "name": "関門海峡花火大会(門司会場)",
+   "prefecture": "福岡県",
+   "address": "福岡県北九州市門司区",
+   "lat": 33.94633,
+   "lng": 130.96038,
+   "description": "關門海峽兩岸的門司與下關同時施放的煙火大會，為日本唯一跨越海峽合辦的煙火盛會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%96%80%E6%B5%B7%E5%B3%A1%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kanmon Straits Fireworks Festival (Moji)",
+     "description": "Fireworks launched together from Moji and Shimonoseki, the only joint display in Japan held across a strait."
+    },
+    "zh-Hant": {
+     "description": "關門海峽兩岸的門司與下關同時施放的煙火大會，為日本唯一跨越海峽合辦的煙火盛會。"
+    },
+    "zh-Hans": {
+     "description": "关门海峡两岸的门司与下关同时施放的烟火大会，为日本唯一跨越海峡合办的烟火盛会。"
+    },
+    "ja": {
+     "description": "関門海峡をはさんで門司と下関が同時に打ち上げる花火大会。海峡を越えた合同開催は日本で唯一。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-093",
+   "name": "筑後川花火大会",
+   "prefecture": "福岡県",
+   "address": "福岡県久留米市",
+   "lat": 33.32036,
+   "lng": 130.4968,
+   "description": "獻給水天宮夏季大祭的煙火大會。起源於1650年藩主捐建社殿時的慶賀煙火，規模在西日本數一數二。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikugo River Fireworks Festival",
+     "description": "Fireworks offered to Suitengu Shrine since 1650, now among the largest displays in western Japan."
+    },
+    "zh-Hant": {
+     "description": "獻給水天宮夏季大祭的煙火大會。起源於1650年藩主捐建社殿時的慶賀煙火，規模在西日本數一數二。"
+    },
+    "zh-Hans": {
+     "description": "献给水天宫夏季大祭的烟火大会。起源于1650年藩主捐建社殿时的庆贺烟火，规模在西日本数一数二。"
+    },
+    "ja": {
+     "description": "水天宮の夏大祭に奉納される花火。1650年の社殿寄進を祝った花火が起源で、西日本最大級の規模を誇る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-094",
+   "name": "博多祇園山笠",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市博多区",
+   "lat": 33.59307,
+   "lng": 130.41068,
+   "description": "向博多守護神社櫛田神社奉獻「山笠」的祭典，為日本三大祇園祭之一，列入聯合國無形文化遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E7%A5%87%E5%9C%92%E5%B1%B1%E7%AC%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakata Gion Yamakasa",
+     "description": "A festival of great yamakasa floats offered to Kushida Shrine, listed as UNESCO Intangible Cultural Heritage."
+    },
+    "zh-Hant": {
+     "description": "向博多守護神社櫛田神社奉獻「山笠」的祭典，為日本三大祇園祭之一，列入聯合國無形文化遺產。"
+    },
+    "zh-Hans": {
+     "description": "向博多守护神社栉田神社奉献「山笠」的祭典，为日本三大祇园祭之一，列入联合国无形文化遗产。"
+    },
+    "ja": {
+     "description": "博多の総鎮守・櫛田神社に山笠を奉納する祭り。日本三大祇園祭の一つで、ユネスコ無形文化遺産。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-095",
+   "name": "九州花火大会",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.45682,
+   "lng": 129.96572,
+   "description": "在唐津市西之濱舉行的夏季煙火大會。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyushu Fireworks Festival",
+     "description": "A fireworks festival on Nishinohama beach in Karatsu."
+    },
+    "zh-Hant": {
+     "description": "在唐津市西之濱舉行的夏季煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "在唐津市西之滨举行的夏季烟火大会。"
+    },
+    "ja": {
+     "description": "唐津市の西の浜で開かれる花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-096",
+   "name": "ながさきみなとまつり",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.740194,
+   "lng": 129.869304,
+   "description": "於長崎港畔水邊之森公園一帶舉行的夏日港口祭典與煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E6%B0%B4%E8%BE%BA%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagasaki Port Festival",
+     "description": "A summer harbour festival with fireworks at the Seaside Park on Nagasaki's waterfront."
+    },
+    "zh-Hant": {
+     "description": "於長崎港畔水邊之森公園一帶舉行的夏日港口祭典與煙火。"
+    },
+    "zh-Hans": {
+     "description": "于长崎港畔水边之森公园一带举行的夏日港口祭典与烟火。"
+    },
+    "ja": {
+     "description": "長崎港に面した水辺の森公園で開かれる、港の夏祭りと花火。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-097",
+   "name": "させぼシーサイドフェスティバル 花火大会",
+   "prefecture": "長崎県",
+   "address": "長崎県佐世保市",
+   "lat": 33.16374,
+   "lng": 129.72247,
+   "description": "每年8月上旬週末於佐世保港舉行的夏日祭典煙火。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%9B%E3%81%BC%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasebo Seaside Festival Fireworks",
+     "description": "Fireworks over Sasebo harbour during the city's summer festival on an early August weekend."
+    },
+    "zh-Hant": {
+     "description": "每年8月上旬週末於佐世保港舉行的夏日祭典煙火。"
+    },
+    "zh-Hans": {
+     "description": "每年8月上旬周末于佐世保港举行的夏日祭典烟火。"
+    },
+    "ja": {
+     "description": "8月上旬の週末に佐世保港で開かれる夏祭りの花火。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-098",
+   "name": "やつしろ全国花火競技大会",
+   "prefecture": "熊本県",
+   "address": "熊本県八代市",
+   "lat": 32.49514,
+   "lng": 130.62445,
+   "description": "每年10月於球磨川河畔舉行的煙火競技大會，全國煙火師在此較量技藝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%A4%E3%81%97%E3%82%8D%E5%85%A8%E5%9B%BD%E8%8A%B1%E7%81%AB%E7%AB%B6%E6%8A%80%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yatsushiro National Fireworks Competition",
+     "description": "An October contest on the banks of the Kuma River, where fireworks makers from all over Japan compete."
+    },
+    "zh-Hant": {
+     "description": "每年10月於球磨川河畔舉行的煙火競技大會，全國煙火師在此較量技藝。"
+    },
+    "zh-Hans": {
+     "description": "每年10月于球磨川河畔举行的烟火竞技大会，全国烟火师在此较量技艺。"
+    },
+    "ja": {
+     "description": "毎年10月、球磨川の河川敷で全国の花火師が腕を競う花火競技大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-099",
+   "name": "山鹿灯籠まつり",
+   "prefecture": "熊本県",
+   "address": "熊本県山鹿市",
+   "lat": 33.01191,
+   "lng": 130.69508,
+   "description": "大宮神社的祭典，每年8月15日起舉行，高潮是女子頭戴燈籠、眾人齊舞的「千人燈籠舞」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%B9%BF%E7%81%AF%E7%B1%A0%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamaga Lantern Festival",
+     "description": "The festival of Omiya Shrine, held from August 15 each year, when women dance with paper lanterns on their heads in the Thousand Lantern Dance."
+    },
+    "zh-Hant": {
+     "description": "大宮神社的祭典，每年8月15日起舉行，高潮是女子頭戴燈籠、眾人齊舞的「千人燈籠舞」。"
+    },
+    "zh-Hans": {
+     "description": "大宫神社的祭典，每年8月15日起举行，高潮是女子头戴灯笼、众人齐舞的「千人灯笼舞」。"
+    },
+    "ja": {
+     "description": "大宮神社の祭りで、毎年8月15日から行われる。金灯籠を頭にのせて踊る「千人灯籠踊り」が最大の見せ場。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-100",
+   "name": "別府夏の宵まつり納涼花火大会",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.2841,
+   "lng": 131.50535,
+   "description": "別府夏季祭典的煙火大會，在海邊的的濱公園舉行。祭典自2016年起改稱「別府火之海祭」。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Beppu Summer Festival Fireworks",
+     "description": "The fireworks of Beppu's summer festival, set off by the sea at Matogahama Park. Since 2016 the festival has been called Beppu Hinoumi Matsuri."
+    },
+    "zh-Hant": {
+     "description": "別府夏季祭典的煙火大會，在海邊的的濱公園舉行。祭典自2016年起改稱「別府火之海祭」。"
+    },
+    "zh-Hans": {
+     "description": "别府夏季祭典的烟火大会，在海边的的滨公园举行。祭典自2016年起改称「别府火之海祭」。"
+    },
+    "ja": {
+     "description": "別府の夏祭りを飾る花火大会で、会場は海辺の的ヶ浜公園。祭りは2016年から「べっぷ火の海まつり」の名で開かれている。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-101",
+   "name": "みやざき納涼花火大会",
+   "prefecture": "宮崎県",
+   "address": "宮崎県宮崎市",
+   "lat": 31.90599,
+   "lng": 131.42412,
+   "description": "在流經宮崎市中心的大淀川河畔舉行的夏季煙火大會，歷史悠久。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miyazaki Summer Fireworks Festival",
+     "description": "A long-running summer fireworks show on the banks of the Oyodo River in central Miyazaki."
+    },
+    "zh-Hant": {
+     "description": "在流經宮崎市中心的大淀川河畔舉行的夏季煙火大會，歷史悠久。"
+    },
+    "zh-Hans": {
+     "description": "在流经宫崎市中心的大淀川河畔举行的夏季烟火大会，历史悠久。"
+    },
+    "ja": {
+     "description": "宮崎市街を流れる大淀川の河畔で開かれる夏の花火大会。70回を超える歴史をもつ。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-102",
+   "name": "かごしま錦江湾サマーナイト大花火大会",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.5929,
+   "lng": 130.56348,
+   "description": "每年8月中下旬的週六，在面向櫻島的鹿兒島港施放，是九州規模最大的煙火大會之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E9%8C%A6%E6%B1%9F%E6%B9%BE%E3%82%B5%E3%83%9E%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%88%E5%A4%A7%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kagoshima Kinko Bay Summer Night Fireworks",
+     "description": "One of Kyushu's largest fireworks shows, held on a Saturday in mid or late August over Kagoshima Port, facing Sakurajima."
+    },
+    "zh-Hant": {
+     "description": "每年8月中下旬的週六，在面向櫻島的鹿兒島港施放，是九州規模最大的煙火大會之一。"
+    },
+    "zh-Hans": {
+     "description": "每年8月中下旬的周六，在面向樱岛的鹿儿岛港施放，是九州规模最大的烟火大会之一。"
+    },
+    "ja": {
+     "description": "毎年8月中旬か下旬の土曜日、桜島を望む鹿児島港の本港区で開かれる。九州最大級の花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-103",
+   "name": "川内川花火大会",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県薩摩川内市",
+   "lat": 31.81834,
+   "lng": 130.29977,
+   "description": "每年8月16日於川內川河岸舉行，煙火與音樂共演，橫跨河面1公里的「尼加拉瀑布」煙火與壓軸的3000發連射為焦點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%86%85%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sendai River Fireworks Festival",
+     "description": "Held on August 16 by the Sendai River, with fireworks set to music, a 1 km \"Niagara\" across the water and a 3,000-shot finale."
+    },
+    "zh-Hant": {
+     "description": "每年8月16日於川內川河岸舉行，煙火與音樂共演，橫跨河面1公里的「尼加拉瀑布」煙火與壓軸的3000發連射為焦點。"
+    },
+    "zh-Hans": {
+     "description": "每年8月16日于川内川河岸举行，烟火与音乐共演，横跨河面1公里的「尼加拉瀑布」烟火与压轴的3000发连射为焦点。"
+    },
+    "ja": {
+     "description": "毎年8月16日に川内川の河川敷で開かれる。音楽と花火の共演で、川を渡る1kmのナイアガラと3000連発のフィナーレが目玉。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-104",
+   "name": "海洋博公園花火大会",
+   "prefecture": "沖縄県",
+   "address": "沖縄県本部町",
+   "lat": 26.690972,
+   "lng": 127.877917,
+   "description": "每年7月於海洋博公園翡翠海灘一帶舉行，為沖繩縣內規模最大的煙火大會。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%B2%96%E7%B8%84%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ocean Expo Park Fireworks Festival",
+     "description": "The largest fireworks show in Okinawa, held each July at Emerald Beach in Ocean Expo Park."
+    },
+    "zh-Hant": {
+     "description": "每年7月於海洋博公園翡翠海灘一帶舉行，為沖繩縣內規模最大的煙火大會。"
+    },
+    "zh-Hans": {
+     "description": "每年7月于海洋博公园翡翠海滩一带举行，为冲绳县内规模最大的烟火大会。"
+    },
+    "ja": {
+     "description": "毎年7月、海洋博公園のサマーフェスティバルで打ち上げられる。沖縄県内で一番の規模の花火大会。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-105",
+   "name": "シーポートちゃたんカーニバル",
+   "prefecture": "沖縄県",
+   "address": "沖縄県北谷町",
+   "lat": 26.31317,
+   "lng": 127.7551,
+   "description": "北谷町以日落海灘為主會場舉行的夏季祭典，煙火為夜空增色。",
+   "source_url": "https://j100s.com/hanabimatsuri.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seaport Chatan Carnival",
+     "description": "A summer festival with fireworks in Chatan, held mainly at Sunset Beach on the East China Sea."
+    },
+    "zh-Hant": {
+     "description": "北谷町以日落海灘為主會場舉行的夏季祭典，煙火為夜空增色。"
+    },
+    "zh-Hans": {
+     "description": "北谷町以日落海滩为主会场举行的夏季祭典，烟火为夜空增色。"
+    },
+    "ja": {
+     "description": "北谷町の夏祭り。サンセットビーチを主会場とし、花火が夜空を彩る。"
+    }
+   }
+  },
+  {
+   "id": "canon-pia-hanabi-matsuri-106",
+   "name": "沖縄全島エイサーまつり",
+   "prefecture": "沖縄県",
+   "address": "沖縄県沖縄市",
+   "lat": 26.33239,
+   "lng": 127.78719,
+   "description": "每年舊曆盂蘭盆節後的週末舉行，為縣內最大的太鼓舞「Eisa」盛會，始於1956年。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E5%85%A8%E5%B3%B6%E3%82%A8%E3%82%A4%E3%82%B5%E3%83%BC%E3%81%BE%E3%81%A4%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okinawa Zento Eisa Festival",
+     "description": "Okinawa's biggest gathering of eisa, the drum dance of the Bon season, held since 1956 on the weekend after Bon by the old calendar."
+    },
+    "zh-Hant": {
+     "description": "每年舊曆盂蘭盆節後的週末舉行，為縣內最大的太鼓舞「Eisa」盛會，始於1956年。"
+    },
+    "zh-Hans": {
+     "description": "每年旧历盂兰盆节后的周末举行，为县内最大的太鼓舞「Eisa」盛会，始于1956年。"
+    },
+    "ja": {
+     "description": "毎年旧盆の翌週末に開かれる、県内最大のエイサーの祭典。1956年にコザ市のコンクールとして始まった。"
+    }
+   }
+  }
+ ]
+}

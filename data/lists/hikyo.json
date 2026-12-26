@@ -1,0 +1,2729 @@
+{
+ "id": "hikyo",
+ "name": "日本の秘境100選",
+ "description": "1989年，日本交通公社（JTB）的旅遊雜誌《旅》為紀念第750期舉辦座談會，由岡田喜秋、C.W.尼可、立松和平、椎名誠等6人選出的100處秘境，涵蓋山岳、海岸、離島、山村與遺跡。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E7%A7%98%E5%A2%83100%E9%81%B8",
+  "https://j100s.com/hikyo.html",
+  "https://47.tdfk-q.com/k1ran_hikyou_ne/",
+  "https://47.tdfk-q.com/k1ran_hikyou_sw/"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "1989年，日本交通公社（JTB）的旅遊雜誌《旅》為紀念第750期舉辦座談會，由岡田喜秋、C.W.尼可、立松和平、椎名誠等6人選出的100處秘境，涵蓋山岳、海岸、離島、山村與遺跡。"
+  },
+  "zh-Hans": {
+   "description": "1989年，日本交通公社（JTB）的旅游杂志《旅》为纪念第750期举办座谈会，由冈田喜秋、C.W.尼可、立松和平、椎名诚等6人选出的100处秘境，涵盖山岳、海岸、离岛、山村与遗迹。"
+  },
+  "en": {
+   "name": "Japan's 100 Hidden Places",
+   "description": "100 remote places chosen in 1989 at a symposium marking the 750th issue of the travel magazine Tabi (JTB), by Yoshiaki Okada, C. W. Nicol, Wahei Tatematsu, Jun Henmi, Makoto Shiina and Tomosuke Noda. They include mountains, coasts, islands, villages and ruins."
+  },
+  "ja": {
+   "description": "1989年、JTBの雑誌「旅」が通巻750号の記念に開いたシンポジウムで、岡田喜秋、C・W・ニコル、立松和平、辺見じゅん、椎名誠、野田知佑が選んだ100の秘境。山、海岸、離島、山里、遺跡などがある。",
+   "name": "日本の秘境100選"
+  }
+ },
+ "places": [
+  {
+   "id": "hikyo-001",
+   "name": "礼文島",
+   "prefecture": "北海道",
+   "address": "北海道礼文町",
+   "lat": 45.437222,
+   "lng": 141.037778,
+   "description": "位於稚內以西60公里的島嶼，海拔0公尺起即有高山植物綻放，別名「花之浮島」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A4%BC%E6%96%87%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rebun Island",
+     "description": "An island 60 km west of Wakkanai, called the floating island of flowers because alpine plants bloom even at sea level."
+    },
+    "zh-Hant": {
+     "description": "位於稚內以西60公里的島嶼，海拔0公尺起即有高山植物綻放，別名「花之浮島」。"
+    },
+    "zh-Hans": {
+     "description": "位于稚内以西60公里的岛屿，海拔0公尺起即有高山植物绽放，别名「花之浮岛」。"
+    },
+    "ja": {
+     "description": "稚内の西方60kmに浮かぶ島。海抜0m付近から高山植物が咲き、「花の浮島」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-002",
+   "name": "大雪山",
+   "prefecture": "北海道",
+   "address": "北海道東川町、北海道上川町、北海道美瑛町",
+   "lat": 43.663583,
+   "lng": 142.854139,
+   "description": "北海道中央的火山群，高山植物的寶庫，主峰旭岳標高2291公尺；日本最早的紅葉也在此。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%9B%AA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisetsuzan Volcanic Group",
+     "description": "A volcanic massif in central Hokkaido, rich in alpine flowers and the first place in Japan to turn to autumn colour."
+    },
+    "zh-Hant": {
+     "description": "北海道中央的火山群，高山植物的寶庫，主峰旭岳標高2291公尺；日本最早的紅葉也在此。"
+    },
+    "zh-Hans": {
+     "description": "北海道中央的火山群，高山植物的宝库，主峰旭岳标高2291公尺；日本最早的红叶也在此。"
+    },
+    "ja": {
+     "description": "北海道の中央に広がる火山群。高山植物の宝庫で、日本で最も早い紅葉も見られる。主峰は標高2291mの旭岳。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-003",
+   "name": "北オホーツク海岸",
+   "prefecture": "北海道",
+   "address": "北海道稚内市、北海道猿払村、北海道浜頓別町、北海道枝幸町",
+   "lat": 45.14746,
+   "lng": 142.36918,
+   "description": "從稚內東側經猿拂、濱頓別至枝幸的鄂霍次克海沿岸。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Northern Okhotsk Coast",
+     "description": "The Sea of Okhotsk coast at the top of Hokkaido, from Wakkanai through Sarufutsu and Hamatonbetsu to Esashi."
+    },
+    "zh-Hant": {
+     "description": "從稚內東側經猿拂、濱頓別至枝幸的鄂霍次克海沿岸。"
+    },
+    "zh-Hans": {
+     "description": "从稚内东侧经猿拂、滨顿别至枝幸的鄂霍次克海沿岸。"
+    },
+    "ja": {
+     "description": "稚内の東から猿払、浜頓別を経て枝幸へ続くオホーツク海の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-004",
+   "name": "知床",
+   "prefecture": "北海道",
+   "address": "北海道斜里町、北海道羅臼町",
+   "lat": 44.033333,
+   "lng": 145.083333,
+   "description": "突出於鄂霍次克海的半島，長約70公里，保有原始自然，為世界自然遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiretoko Peninsula",
+     "description": "A 70 km peninsula reaching into the Sea of Okhotsk, a World Heritage wilderness."
+    },
+    "zh-Hant": {
+     "description": "突出於鄂霍次克海的半島，長約70公里，保有原始自然，為世界自然遺產。"
+    },
+    "zh-Hans": {
+     "description": "突出于鄂霍次克海的半岛，长约70公里，保有原始自然，为世界自然遗产。"
+    },
+    "ja": {
+     "description": "オホーツク海に突き出た長さ約70kmの半島。原生的な自然が残る世界自然遺産。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-005",
+   "name": "野付半島",
+   "prefecture": "北海道",
+   "address": "北海道別海町、北海道標津町",
+   "lat": 43.58147,
+   "lng": 145.32649,
+   "description": "伸入根室海峽的沙嘴，全長約26公里，為日本最大，名稱源自愛努語。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E4%BB%98%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Notsuke Peninsula",
+     "description": "Japan's largest sand spit, curving about 26 km into the Nemuro Strait, with a name from the Ainu language."
+    },
+    "zh-Hant": {
+     "description": "伸入根室海峽的沙嘴，全長約26公里，為日本最大，名稱源自愛努語。"
+    },
+    "zh-Hans": {
+     "description": "伸入根室海峡的沙嘴，全长约26公里，为日本最大，名称源自爱努语。"
+    },
+    "ja": {
+     "description": "根室海峡に突き出た全長約26kmの砂嘴。規模は日本最大で、名はアイヌ語に由来する。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-006",
+   "name": "釧路湿原",
+   "prefecture": "北海道",
+   "address": "北海道釧路市、北海道釧路町、北海道標茶町、北海道鶴居村",
+   "lat": 43.09801,
+   "lng": 144.4495,
+   "description": "日本最大的濕原，面積約2萬6000公頃，釧路川蜿蜒其間，是丹頂鶴的棲息地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E6%B9%BF%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kushiro Wetland",
+     "description": "Japan's largest wetland, about 26,000 ha, where the Kushiro River winds through the home of red-crowned cranes."
+    },
+    "zh-Hant": {
+     "description": "日本最大的濕原，面積約2萬6000公頃，釧路川蜿蜒其間，是丹頂鶴的棲息地。"
+    },
+    "zh-Hans": {
+     "description": "日本最大的湿原，面积约2万6000公顷，钏路川蜿蜒其间，是丹顶鹤的栖息地。"
+    },
+    "ja": {
+     "description": "面積約2万6000haの日本最大の湿原。釧路川が大きく蛇行し、タンチョウがすむ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-007",
+   "name": "然別湖・東雲湖",
+   "prefecture": "北海道",
+   "address": "北海道鹿追町、北海道上士幌町",
+   "lat": 43.281539,
+   "lng": 143.116752,
+   "description": "然別湖標高810公尺，為北海道最高的湖泊；鄰近的東雲湖一帶有鼠兔棲息。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%84%B6%E5%88%A5%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lakes Shikaribetsu and Shinonome",
+     "description": "Lake Shikaribetsu, at 810 m the highest lake in Hokkaido, and little Lake Shinonome, where pikas live."
+    },
+    "zh-Hant": {
+     "description": "然別湖標高810公尺，為北海道最高的湖泊；鄰近的東雲湖一帶有鼠兔棲息。"
+    },
+    "zh-Hans": {
+     "description": "然别湖标高810公尺，为北海道最高的湖泊；邻近的东云湖一带有鼠兔栖息。"
+    },
+    "ja": {
+     "description": "標高810m、北海道で最も高い所にある然別湖。隣の東雲湖の周辺にはナキウサギがすむ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-008",
+   "name": "渡島半島北西岸",
+   "prefecture": "北海道",
+   "address": "北海道寿都町、北海道島牧村、北海道せたな町",
+   "lat": 42.61452,
+   "lng": 139.82794,
+   "description": "從壽都經島牧延伸至瀨棚的日本海沿岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E5%B3%B6%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Northwest Coast of the Oshima Peninsula",
+     "description": "The Sea of Japan coast of the Oshima Peninsula, running from Suttsu through Shimamaki to Setana."
+    },
+    "zh-Hant": {
+     "description": "從壽都經島牧延伸至瀨棚的日本海沿岸。"
+    },
+    "zh-Hans": {
+     "description": "从寿都经岛牧延伸至濑棚的日本海沿岸。"
+    },
+    "ja": {
+     "description": "寿都から島牧、せたなへと続く、渡島半島北西部の日本海の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-009",
+   "name": "サロベツ原野",
+   "prefecture": "北海道",
+   "address": "北海道豊富町、北海道幌延町",
+   "lat": 45.11087,
+   "lng": 141.70392,
+   "description": "東西8公里、南北27公里的遼闊濕原，高層濕原規模居日本之冠，初夏至初秋百花綻放。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AD%E3%83%99%E3%83%84%E5%8E%9F%E9%87%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sarobetsu Plain",
+     "description": "A mire 8 km wide and 27 km long, with Japan's largest raised bog and many flowers from early summer to early autumn."
+    },
+    "zh-Hant": {
+     "description": "東西8公里、南北27公里的遼闊濕原，高層濕原規模居日本之冠，初夏至初秋百花綻放。"
+    },
+    "zh-Hans": {
+     "description": "东西8公里、南北27公里的辽阔湿原，高层湿原规模居日本之冠，初夏至初秋百花绽放。"
+    },
+    "ja": {
+     "description": "東西8km、南北27kmに及ぶ湿原。高層湿原としては日本最大で、初夏から初秋にかけて多くの花が咲く。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-010",
+   "name": "オンネトー",
+   "prefecture": "北海道",
+   "address": "北海道足寄町",
+   "lat": 43.384583,
+   "lng": 143.969917,
+   "description": "湖面顏色隨時變化，又稱「五色沼」，位於雌阿寒岳西麓的赤蝦夷松林中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%B3%E3%83%8D%E3%83%88%E3%83%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Onneto",
+     "description": "A lake in spruce forest west of Mount Meakan, also called the five-coloured pond for its ever-changing water."
+    },
+    "zh-Hant": {
+     "description": "湖面顏色隨時變化，又稱「五色沼」，位於雌阿寒岳西麓的赤蝦夷松林中。"
+    },
+    "zh-Hans": {
+     "description": "湖面颜色随时变化，又称「五色沼」，位于雌阿寒岳西麓的赤虾夷松林中。"
+    },
+    "ja": {
+     "description": "湖面が刻々と色を変え「五色沼」とも呼ばれる湖。雌阿寒岳の西麓、アカエゾマツの林の中にある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-011",
+   "name": "積丹半島西岸",
+   "prefecture": "北海道",
+   "address": "北海道積丹町、北海道神恵内村、北海道泊村",
+   "lat": 43.26067,
+   "lng": 140.33113,
+   "description": "面向日本海的積丹半島西岸，由積丹町經神惠內村延伸至泊村，北端有神威岬。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E4%B8%B9%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "West Coast of the Shakotan Peninsula",
+     "description": "The western shore of a peninsula jutting into the Sea of Japan, running from Cape Kamui down to Kamoenai and Tomari."
+    },
+    "zh-Hant": {
+     "description": "面向日本海的積丹半島西岸，由積丹町經神惠內村延伸至泊村，北端有神威岬。"
+    },
+    "zh-Hans": {
+     "description": "面向日本海的积丹半岛西岸，由积丹町经神惠内村延伸至泊村，北端有神威岬。"
+    },
+    "ja": {
+     "description": "日本海に突き出た積丹半島の西側、積丹町から神恵内村、泊村へ続く海岸。先端に神威岬がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-012",
+   "name": "八甲田山",
+   "prefecture": "青森県",
+   "address": "青森県青森市、青森県十和田市",
+   "lat": 40.658833,
+   "lng": 140.87725,
+   "description": "青森市南方的火山群總稱，由18座山組成，主峰大岳標高1584公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%94%B2%E7%94%B0%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakkoda Mountains",
+     "description": "A group of 18 volcanic peaks south of Aomori City. The main peak, Odake, stands 1,584 m high."
+    },
+    "zh-Hant": {
+     "description": "青森市南方的火山群總稱，由18座山組成，主峰大岳標高1584公尺。"
+    },
+    "zh-Hans": {
+     "description": "青森市南方的火山群总称，由18座山组成，主峰大岳标高1584公尺。"
+    },
+    "ja": {
+     "description": "青森市の南にそびえる18の山々からなる火山群の総称。主峰の大岳は標高1584m。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-013",
+   "name": "下北半島/恐山・仏ヶ浦",
+   "prefecture": "青森県",
+   "address": "青森県むつ市、青森県佐井村",
+   "lat": 41.32749,
+   "lng": 141.08806,
+   "description": "本州最北的下北半島，有靈場恐山，以及海岸奇岩連綿逾2公里的佛浦。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shimokita Peninsula: Osorezan and Hotokegaura",
+     "description": "Honshu's northern tip, with the holy mountain Osorezan and the weird cliffs of Hotokegaura stretching over 2 km."
+    },
+    "zh-Hant": {
+     "description": "本州最北的下北半島，有靈場恐山，以及海岸奇岩連綿逾2公里的佛浦。"
+    },
+    "zh-Hans": {
+     "description": "本州最北的下北半岛，有灵场恐山，以及海岸奇岩连绵逾2公里的佛浦。"
+    },
+    "ja": {
+     "description": "本州最北の下北半島。霊場の恐山と、奇岩が2km以上続く海岸の仏ヶ浦がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-014",
+   "name": "津軽半島西岸",
+   "prefecture": "青森県",
+   "address": "青森県つがる市、青森県五所川原市、青森県中泊町",
+   "lat": 41.02399,
+   "lng": 140.35039,
+   "description": "津輕半島面向日本海的海岸，有十三湖、小泊岬與花開遍野的Bense濕原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%BB%BD%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "West Coast of the Tsugaru Peninsula",
+     "description": "The Sea of Japan side of the Tsugaru Peninsula, with Cape Kodomari, Lake Jusan and the flowers of Bense Marsh."
+    },
+    "zh-Hant": {
+     "description": "津輕半島面向日本海的海岸，有十三湖、小泊岬與花開遍野的Bense濕原。"
+    },
+    "zh-Hans": {
+     "description": "津轻半岛面向日本海的海岸，有十三湖、小泊岬与花开遍野的Bense湿原。"
+    },
+    "ja": {
+     "description": "津軽半島の日本海側。小泊岬や十三湖、花の咲くベンセ湿原が続く。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-015",
+   "name": "八幡平・乳頭温泉郷",
+   "prefecture": "秋田県・岩手県",
+   "address": "秋田県鹿角市、秋田県仙北市、岩手県八幡平市",
+   "lat": 39.957778,
+   "lng": 140.854167,
+   "description": "散布沼澤與溫泉的火山高原八幡平，以及隱身乳頭山麓的七處溫泉旅館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hachimantai and Nyuto Onsenkyo",
+     "description": "The volcanic plateau of Hachimantai with its ponds and hot springs, and the seven scattered inns of Nyuto Onsen."
+    },
+    "zh-Hant": {
+     "description": "散布沼澤與溫泉的火山高原八幡平，以及隱身乳頭山麓的七處溫泉旅館。"
+    },
+    "zh-Hans": {
+     "description": "散布沼泽与温泉的火山高原八幡平，以及隐身乳头山麓的七处温泉旅馆。"
+    },
+    "ja": {
+     "description": "沼や温泉が点在する高原の八幡平と、乳頭山麓に7軒の宿が散らばる乳頭温泉郷。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-016",
+   "name": "出羽三山",
+   "prefecture": "山形県",
+   "address": "山形県鶴岡市、山形県庄内町、山形県西川町",
+   "lat": 38.54869,
+   "lng": 140.02684,
+   "description": "月山、羽黑山、湯殿山三座修驗道聖山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E7%BE%BD%E4%B8%89%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dewa Sanzan",
+     "description": "Three sacred mountains of the yamabushi ascetics."
+    },
+    "zh-Hant": {
+     "description": "月山、羽黑山、湯殿山三座修驗道聖山。"
+    },
+    "zh-Hans": {
+     "description": "月山、羽黑山、汤殿山三座修验道圣山。"
+    },
+    "ja": {
+     "description": "月山・羽黒山・湯殿山、修験道の聖なる三つの山。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-017",
+   "name": "檜枝岐・野岩鉄道沿線",
+   "prefecture": "福島県・栃木県",
+   "address": "福島県檜枝岐村、福島県南会津町、栃木県日光市",
+   "lat": 37.02419,
+   "lng": 139.38892,
+   "description": "流傳平家落人傳說與檜枝岐歌舞伎的山村，以及從會津通往日光的野岩鐵道沿線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AA%9C%E6%9E%9D%E5%B2%90%E6%9D%91",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hinoemata and Yagan Railway Line",
+     "description": "A mountain village with tales of Heike refugees and its own kabuki, and the Yagan Railway line running south toward Nikko."
+    },
+    "zh-Hant": {
+     "description": "流傳平家落人傳說與檜枝岐歌舞伎的山村，以及從會津通往日光的野岩鐵道沿線。"
+    },
+    "zh-Hans": {
+     "description": "流传平家落人传说与桧枝岐歌舞伎的山村，以及从会津通往日光的野岩铁道沿线。"
+    },
+    "ja": {
+     "description": "平家の落人伝説と檜枝岐歌舞伎の残る山村と、会津から日光へ向かう野岩鉄道の沿線。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-018",
+   "name": "裏磐梯・雄国沼",
+   "prefecture": "福島県",
+   "address": "福島県北塩原村",
+   "lat": 37.65442,
+   "lng": 140.07731,
+   "description": "磐梯山北側標高約800公尺的高原，1888年噴火造就眾多湖沼，雄國沼亦在附近。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E9%AB%98%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Urabandai and Oguninuma",
+     "description": "A highland at about 800 m north of Mount Bandai, dotted with lakes from the 1888 eruption, with the marsh Oguninuma nearby."
+    },
+    "zh-Hant": {
+     "description": "磐梯山北側標高約800公尺的高原，1888年噴火造就眾多湖沼，雄國沼亦在附近。"
+    },
+    "zh-Hans": {
+     "description": "磐梯山北侧标高约800公尺的高原，1888年喷火造就众多湖沼，雄国沼亦在附近。"
+    },
+    "ja": {
+     "description": "磐梯山の北に広がる標高約800mの高原。1888年の噴火で多くの湖沼が生まれた。近くに雄国沼がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-019",
+   "name": "遠野盆地",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.33243,
+   "lng": 141.53115,
+   "description": "北上山地最大的盆地，為柳田國男《遠野物語》的舞台，流傳河童與座敷童子的故事。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Tono Basin",
+     "description": "The largest basin in the Kitakami Mountains, setting of the folk tales in Kunio Yanagita's Tono Monogatari."
+    },
+    "zh-Hant": {
+     "description": "北上山地最大的盆地，為柳田國男《遠野物語》的舞台，流傳河童與座敷童子的故事。"
+    },
+    "zh-Hans": {
+     "description": "北上山地最大的盆地，为柳田国男《远野物语》的舞台，流传河童与座敷童子的故事。"
+    },
+    "ja": {
+     "description": "北上山地で最大の盆地。柳田國男『遠野物語』の舞台で、河童や座敷童子の民話が伝わる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-020",
+   "name": "内間木洞",
+   "prefecture": "岩手県",
+   "address": "岩手県久慈市",
+   "lat": 40.045285,
+   "lng": 141.642605,
+   "description": "冬季有冰筍林立的鐘乳石洞，棲息多種蝙蝠，平時不開放，僅每年特定日子可入內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%85%E9%96%93%E6%9C%A8%E6%B4%9E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uchimagi Cave",
+     "description": "A limestone cave where ice pillars grow in winter. To protect its bats, it opens only on a few set days a year."
+    },
+    "zh-Hant": {
+     "description": "冬季有冰筍林立的鐘乳石洞，棲息多種蝙蝠，平時不開放，僅每年特定日子可入內。"
+    },
+    "zh-Hans": {
+     "description": "冬季有冰笋林立的钟乳石洞，栖息多种蝙蝠，平时不开放，仅每年特定日子可入内。"
+    },
+    "ja": {
+     "description": "冬に氷筍が林立する鍾乳洞。コウモリなど貴重な動物を守るため、公開は年に数日だけ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-021",
+   "name": "重茂半島",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市、岩手県山田町",
+   "lat": 39.54659,
+   "lng": 142.07125,
+   "description": "位於太平洋岸、本州最東端的半島，東側的魹崎立有燈塔與紀念碑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8D%E8%8C%82%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Omoe Peninsula",
+     "description": "The easternmost peninsula of Honshu, with a lighthouse and a monument at Cape Todogasaki."
+    },
+    "zh-Hant": {
+     "description": "位於太平洋岸、本州最東端的半島，東側的魹崎立有燈塔與紀念碑。"
+    },
+    "zh-Hans": {
+     "description": "位于太平洋岸、本州最东端的半岛，东侧的魹崎立有灯塔与纪念碑。"
+    },
+    "ja": {
+     "description": "太平洋に突き出た本州最東端の半島。東側の魹ヶ崎に灯台と記念碑が立つ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-022",
+   "name": "十二湖・白神山地",
+   "prefecture": "青森県",
+   "address": "青森県深浦町、青森県鰺ヶ沢町、青森県西目屋村",
+   "lat": 40.56039,
+   "lng": 139.98493,
+   "description": "白神山地保有世界最大級的原生山毛櫸林，西麓有十二湖湖沼群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%A5%9E%E5%B1%B1%E5%9C%B0",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Juniko and Shirakami-Sanchi",
+     "description": "Shirakami-Sanchi holds one of the world's largest pristine beech forests, with the Juniko group of lakes on its western side."
+    },
+    "zh-Hant": {
+     "description": "白神山地保有世界最大級的原生山毛櫸林，西麓有十二湖湖沼群。"
+    },
+    "zh-Hans": {
+     "description": "白神山地保有世界最大级的原生山毛榉林，西麓有十二湖湖沼群。"
+    },
+    "ja": {
+     "description": "世界最大級の原生的なブナ林が広がる白神山地と、その西側にある湖沼群・十二湖。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-023",
+   "name": "飛島",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 39.194444,
+   "lng": 139.548889,
+   "description": "酒田外海的小島，為山形縣唯一有人島，留有繩文時代遺跡，傳說為鳥海山頂噴飛所成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E5%B3%B6_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tobishima Island",
+     "description": "Yamagata's only inhabited island, off Sakata, said in legend to be the top of Mount Chokai blown off in an eruption."
+    },
+    "zh-Hant": {
+     "description": "酒田外海的小島，為山形縣唯一有人島，留有繩文時代遺跡，傳說為鳥海山頂噴飛所成。"
+    },
+    "zh-Hans": {
+     "description": "酒田外海的小岛，为山形县唯一有人岛，留有绳文时代遗迹，传说为鸟海山顶喷飞所成。"
+    },
+    "ja": {
+     "description": "酒田の沖にある、山形県唯一の有人島。鳥海山の頂が噴火で飛んで島になったという伝説がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-024",
+   "name": "笹谷峠",
+   "prefecture": "宮城県・山形県",
+   "address": "宮城県川崎町、山形県山形市",
+   "lat": 38.23,
+   "lng": 140.47,
+   "description": "連接宮城與山形的最古老峠道，標高906公尺，江戶時代為仙台與山形間的主要路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E8%B0%B7%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasaya Pass",
+     "description": "A 906 m pass, the oldest route between Miyagi and Yamagata."
+    },
+    "zh-Hant": {
+     "description": "連接宮城與山形的最古老峠道，標高906公尺，江戶時代為仙台與山形間的主要路線。"
+    },
+    "zh-Hans": {
+     "description": "连接宫城与山形的最古老峠道，标高906公尺，江户时代为仙台与山形间的主要路线。"
+    },
+    "ja": {
+     "description": "宮城と山形を結ぶ最古の峠とされ標高906m。江戸時代は仙台と山形を結ぶ主要路だった。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-025",
+   "name": "小笠原",
+   "prefecture": "東京都",
+   "address": "東京都小笠原村",
+   "lat": 27.07089,
+   "lng": 142.20957,
+   "description": "位於東京以南約1000公里的島群，從未與大陸相連，孕育許多固有物種，2011年列為世界自然遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%AB%B8%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Ogasawara Islands",
+     "description": "Islands about 1,000 km south of Tokyo that were never joined to a continent, a World Heritage site full of endemic species."
+    },
+    "zh-Hant": {
+     "description": "位於東京以南約1000公里的島群，從未與大陸相連，孕育許多固有物種，2011年列為世界自然遺產。"
+    },
+    "zh-Hans": {
+     "description": "位于东京以南约1000公里的岛群，从未与大陆相连，孕育许多固有物种，2011年列为世界自然遗产。"
+    },
+    "ja": {
+     "description": "東京の南約1000kmに浮かぶ島々。大陸と一度も陸続きにならず、固有の生き物が多い世界自然遺産。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-026",
+   "name": "上高地",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.246969,
+   "lng": 137.633333,
+   "description": "梓川清流沿岸的山谷，自河童橋可仰望穗高連峰，為國家特別名勝與特別天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamikochi",
+     "description": "A valley on the clear Azusa River below the Hotaka peaks, protected as a Special Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "梓川清流沿岸的山谷，自河童橋可仰望穗高連峰，為國家特別名勝與特別天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "梓川清流沿岸的山谷，自河童桥可仰望穗高连峰，为国家特别名胜与特别天然纪念物。"
+    },
+    "ja": {
+     "description": "梓川の清流に沿う山岳景勝地。河童橋から穂高の峰々を望む。国の特別名勝・特別天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-027",
+   "name": "佐渡・外海府",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.32098,
+   "lng": 138.46123,
+   "description": "佐渡北部綿延約50公里的海岸，奇岩斷崖連綿，為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B5%B7%E5%BA%9C%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sotokaifu Coast",
+     "description": "About 50 km of strange rocks and cliffs along northern Sado, a national Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "佐渡北部綿延約50公里的海岸，奇岩斷崖連綿，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "佐渡北部绵延约50公里的海岸，奇岩断崖连绵，为国家名胜。"
+    },
+    "ja": {
+     "description": "佐渡島の北部に約50km続く海岸。奇岩や断崖が連なり、国の名勝に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-028",
+   "name": "秋山郷",
+   "prefecture": "長野県・新潟県",
+   "address": "長野県栄村、新潟県津南町",
+   "lat": 36.86579,
+   "lng": 138.63329,
+   "description": "位於苗場山與鳥甲山之間、中津川沿岸的豪雪山村地帶，有平家落人傳說與豐富溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%B1%B1%E9%83%B7",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Akiyamago",
+     "description": "A snowy, remote valley between two mountains on the Nagano-Niigata border, with hot springs and tales of Heike fugitives."
+    },
+    "zh-Hant": {
+     "description": "位於苗場山與鳥甲山之間、中津川沿岸的豪雪山村地帶，有平家落人傳說與豐富溫泉。"
+    },
+    "zh-Hans": {
+     "description": "位于苗场山与鸟甲山之间、中津川沿岸的豪雪山村地带，有平家落人传说与丰富温泉。"
+    },
+    "ja": {
+     "description": "苗場山と鳥甲山に挟まれた中津川沿いの豪雪地帯。平家の落人伝説が残り、温泉も豊富。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-029",
+   "name": "遠山郷",
+   "prefecture": "長野県",
+   "address": "長野県飯田市",
+   "lat": 35.35052,
+   "lng": 137.95618,
+   "description": "南阿爾卑斯山腳的深山谷地，有陡坡上的下栗之里，12月舉行通宵神樂「霜月祭」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E5%B1%B1%E9%83%B7",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Toyamago",
+     "description": "A deep valley along the Toyama River, known for the hillside hamlet of Shimoguri and its all-night December festivals."
+    },
+    "zh-Hant": {
+     "description": "南阿爾卑斯山腳的深山谷地，有陡坡上的下栗之里，12月舉行通宵神樂「霜月祭」。"
+    },
+    "zh-Hans": {
+     "description": "南阿尔卑斯山脚的深山谷地，有陡坡上的下栗之里，12月举行通宵神乐「霜月祭」。"
+    },
+    "ja": {
+     "description": "天竜川の支流・遠山川に沿う山深い谷。急斜面の下栗の里や、12月に夜通し行われる霜月祭で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-030",
+   "name": "青木ヶ原樹海",
+   "prefecture": "山梨県",
+   "address": "山梨県富士河口湖町、山梨県鳴沢村",
+   "lat": 35.47,
+   "lng": 138.619722,
+   "description": "富士山西北麓、生長於熔岩上的廣大原生林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E3%83%B6%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aokigahara",
+     "description": "A dense forest that grew on lava northwest of Mt. Fuji."
+    },
+    "zh-Hant": {
+     "description": "富士山西北麓、生長於熔岩上的廣大原生林。"
+    },
+    "zh-Hans": {
+     "description": "富士山西北麓、生长于熔岩上的广大原生林。"
+    },
+    "ja": {
+     "description": "富士山の北西に広がる森。富士山の噴火で流れた溶岩の上に育った。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-031",
+   "name": "尾瀬",
+   "prefecture": "群馬県・新潟県・福島県",
+   "address": "群馬県片品村、新潟県魚沼市、福島県檜枝岐村",
+   "lat": 36.93984,
+   "lng": 139.2416,
+   "description": "跨四縣的高地盆地，有日本最大的山地濕原尾瀨之原與尾瀨沼，以水芭蕉等濕原植物聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E7%80%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oze",
+     "description": "A highland basin across four prefectures, with Japan's largest mountain marsh, a lake and fields of skunk cabbage."
+    },
+    "zh-Hant": {
+     "description": "跨四縣的高地盆地，有日本最大的山地濕原尾瀨之原與尾瀨沼，以水芭蕉等濕原植物聞名。"
+    },
+    "zh-Hans": {
+     "description": "跨四县的高地盆地，有日本最大的山地湿原尾濑之原与尾濑沼，以水芭蕉等湿原植物闻名。"
+    },
+    "ja": {
+     "description": "4県にまたがる高地の盆地。日本最大の山地湿原の尾瀬ヶ原と尾瀬沼があり、ミズバショウなどが咲く。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-032",
+   "name": "奥鬼怒",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.868611,
+   "lng": 139.393889,
+   "description": "鬼怒川源流地帶的四處溫泉，也是前往鬼怒沼、尾瀨的登山據點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E9%AC%BC%E6%80%92%E6%B8%A9%E6%B3%89%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okukinu Onsenkyo",
+     "description": "Mountain springs near the source of the Kinu River, used by hikers bound for Kinunuma and Oze."
+    },
+    "zh-Hant": {
+     "description": "鬼怒川源流地帶的四處溫泉，也是前往鬼怒沼、尾瀨的登山據點。"
+    },
+    "zh-Hans": {
+     "description": "鬼怒川源流地带的四处温泉，也是前往鬼怒沼、尾濑的登山据点。"
+    },
+    "ja": {
+     "description": "鬼怒川の源流部にある温泉の総称。鬼怒沼や尾瀬への登山客も多い。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-033",
+   "name": "西沢渓谷",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.86456,
+   "lng": 138.73203,
+   "description": "笛吹川源流的溪谷，沿健行步道可見連續的瀑布與深潭，秋季紅葉尤其出色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B2%A2%E6%B8%93%E8%B0%B7%E3%81%A8%E6%9D%B1%E6%B2%A2%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishizawa Gorge",
+     "description": "A gorge at the source of the Fuefuki River, with a trail past waterfalls and pools and splendid autumn colours."
+    },
+    "zh-Hant": {
+     "description": "笛吹川源流的溪谷，沿健行步道可見連續的瀑布與深潭，秋季紅葉尤其出色。"
+    },
+    "zh-Hans": {
+     "description": "笛吹川源流的溪谷，沿健行步道可见连续的瀑布与深潭，秋季红叶尤其出色。"
+    },
+    "ja": {
+     "description": "笛吹川の源流にある渓谷。滝や淵の続く遊歩道があり、秋の紅葉がとりわけ見事。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-034",
+   "name": "大菩薩峠",
+   "prefecture": "山梨県",
+   "address": "山梨県甲州市、山梨県小菅村",
+   "lat": 35.735833,
+   "lng": 138.853333,
+   "description": "位於甲州市與小菅村交界的山口，昔為青梅街道最大難關，10月中下旬紅葉正美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%8F%A9%E8%96%A9%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daibosatsu Pass",
+     "description": "A pass between Koshu and Kosuge, once the hardest stretch of the Ome Kaido, with fine autumn colours in October."
+    },
+    "zh-Hant": {
+     "description": "位於甲州市與小菅村交界的山口，昔為青梅街道最大難關，10月中下旬紅葉正美。"
+    },
+    "zh-Hans": {
+     "description": "位于甲州市与小菅村交界的山口，昔为青梅街道最大难关，10月中下旬红叶正美。"
+    },
+    "ja": {
+     "description": "甲州市と小菅村の境にある峠。青梅街道最大の難所だった所で、10月中旬から下旬の紅葉でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-035",
+   "name": "上路の里",
+   "prefecture": "新潟県",
+   "address": "新潟県糸魚川市",
+   "lat": 36.97481,
+   "lng": 137.6867,
+   "description": "位於絲魚川市山間的聚落，流傳謠曲《山姥》的傳說。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Agero Hamlet",
+     "description": "A mountain hamlet in Itoigawa tied to the legend of the mountain witch in the Noh play Yamanba."
+    },
+    "zh-Hant": {
+     "description": "位於絲魚川市山間的聚落，流傳謠曲《山姥》的傳說。"
+    },
+    "zh-Hans": {
+     "description": "位于丝鱼川市山间的聚落，流传谣曲《山姥》的传说。"
+    },
+    "ja": {
+     "description": "謡曲「山姥」の伝説が残る、糸魚川市の山あいの集落。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-036",
+   "name": "木曽路",
+   "prefecture": "長野県",
+   "address": "長野県塩尻市、長野県木祖村、長野県木曽町、長野県上松町、長野県大桑村、長野県南木曽町",
+   "lat": 35.77187,
+   "lng": 137.70032,
+   "description": "沿木曾川V形深谷而行的中山道路段，以檜木林聞名，留有妻籠、奈良井等宿場町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%BD%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kisoji Road",
+     "description": "The stretch of the Nakasendo through the deep Kiso Valley, with cypress forests and post towns such as Tsumago and Narai."
+    },
+    "zh-Hant": {
+     "description": "沿木曾川V形深谷而行的中山道路段，以檜木林聞名，留有妻籠、奈良井等宿場町。"
+    },
+    "zh-Hans": {
+     "description": "沿木曾川V形深谷而行的中山道路段，以桧木林闻名，留有妻笼、奈良井等宿场町。"
+    },
+    "ja": {
+     "description": "木曽川の深いV字谷を通る中山道の道筋。ヒノキの美林で知られ、妻籠や奈良井などの宿場町が残る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-037",
+   "name": "奥裾花",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.79161,
+   "lng": 137.99035,
+   "description": "奧裾花自然園有本州最大規模的水芭蕉群落。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oku-Susobana",
+     "description": "Oku-Susobana has Honshu's largest colony of white skunk cabbage."
+    },
+    "zh-Hant": {
+     "description": "奧裾花自然園有本州最大規模的水芭蕉群落。"
+    },
+    "zh-Hans": {
+     "description": "奥裾花自然园有本州最大规模的水芭蕉群落。"
+    },
+    "ja": {
+     "description": "奥裾花自然園のミズバショウは本州最大規模の群落。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-038",
+   "name": "鍋倉山",
+   "prefecture": "長野県・新潟県",
+   "address": "長野県飯山市、新潟県上越市",
+   "lat": 36.97656,
+   "lng": 138.38232,
+   "description": "關田山脈中的一座山，位於長野與新潟縣境的豪雪地帶，以山毛櫸林聞名。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nabekura",
+     "description": "A mountain of the snowy Sekida range on the Nagano-Niigata border, known for its beech forests."
+    },
+    "zh-Hant": {
+     "description": "關田山脈中的一座山，位於長野與新潟縣境的豪雪地帶，以山毛櫸林聞名。"
+    },
+    "zh-Hans": {
+     "description": "关田山脉中的一座山，位于长野与新潟县境的豪雪地带，以山毛榉林闻名。"
+    },
+    "ja": {
+     "description": "長野・新潟県境の関田山脈にある山。豪雪地帯に広がるブナ林で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-039",
+   "name": "奥日光",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.77889,
+   "lng": 139.44267,
+   "description": "日光連山到金精峠一帶的高地，海拔比日光市區高出600公尺以上，夏季涼爽，有中禪寺湖與湯元溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E6%97%A5%E5%85%89",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Okunikko",
+     "description": "The highlands from the Nikko mountains to Konsei Pass, over 600 m above the town and cool even in summer."
+    },
+    "zh-Hant": {
+     "description": "日光連山到金精峠一帶的高地，海拔比日光市區高出600公尺以上，夏季涼爽，有中禪寺湖與湯元溫泉。"
+    },
+    "zh-Hans": {
+     "description": "日光连山到金精峠一带的高地，海拔比日光市区高出600公尺以上，夏季凉爽，有中禅寺湖与汤元温泉。"
+    },
+    "ja": {
+     "description": "日光連山から金精峠にかけての高地。日光市街より600m以上高く夏も涼しい。中禅寺湖や湯元温泉がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-040",
+   "name": "足尾銅山跡",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.633333,
+   "lng": 139.439722,
+   "description": "曾為日本產量第一的銅山，也因日本最早的公害事件而聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%B0%BE%E9%8A%85%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashio Copper Mine",
+     "description": "Once Japan's most productive copper mine, and the scene of its first major pollution disaster."
+    },
+    "zh-Hant": {
+     "description": "曾為日本產量第一的銅山，也因日本最早的公害事件而聞名。"
+    },
+    "zh-Hans": {
+     "description": "曾为日本产量第一的铜山，也因日本最早的公害事件而闻名。"
+    },
+    "ja": {
+     "description": "かつて日本一の産出量を誇った銅山。日本初の公害とされる鉱毒事件でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-041",
+   "name": "奥那須",
+   "prefecture": "栃木県",
+   "address": "栃木県那須町、栃木県那須塩原市",
+   "lat": 37.13836,
+   "lng": 139.94569,
+   "description": "茶臼岳後方的山區，海拔約1460公尺的三斗小屋溫泉只能徒步前往，有兩家旅館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%96%97%E5%B0%8F%E5%B1%8B%E6%B8%A9%E6%B3%89",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Okunasu",
+     "description": "The mountains behind Mount Chausu, where Santogoya Onsen, with two inns at about 1,460 m, can be reached only on foot."
+    },
+    "zh-Hant": {
+     "description": "茶臼岳後方的山區，海拔約1460公尺的三斗小屋溫泉只能徒步前往，有兩家旅館。"
+    },
+    "zh-Hans": {
+     "description": "茶臼岳后方的山区，海拔约1460公尺的三斗小屋温泉只能徒步前往，有两家旅馆。"
+    },
+    "ja": {
+     "description": "茶臼岳の奥に広がる山と温泉の一帯。標高約1460mの三斗小屋温泉へは歩いてしか行けない。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-042",
+   "name": "奥秩父/両神山",
+   "prefecture": "埼玉県",
+   "address": "埼玉県小鹿野町、埼玉県秩父市",
+   "lat": 36.023333,
+   "lng": 138.841389,
+   "description": "標高1723公尺，鋸齒狀的岩稜十分醒目，是秩父的信仰之山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E7%A5%9E%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ryokami",
+     "description": "A 1,723 m sacred peak in Chichibu with a jagged, saw-toothed ridge."
+    },
+    "zh-Hant": {
+     "description": "標高1723公尺，鋸齒狀的岩稜十分醒目，是秩父的信仰之山。"
+    },
+    "zh-Hans": {
+     "description": "标高1723公尺，锯齿状的岩棱十分醒目，是秩父的信仰之山。"
+    },
+    "ja": {
+     "description": "標高1723m。のこぎりの歯のような岩稜が特徴で、秩父の信仰の山。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-043",
+   "name": "青ヶ島",
+   "prefecture": "東京都",
+   "address": "東京都青ヶ島村",
+   "lat": 32.45843,
+   "lng": 139.75931,
+   "description": "伊豆群島最南端的有人火山島，外輪山環抱破火山口，青島村是日本人口最少的市町村。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E3%83%B6%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Aogashima",
+     "description": "A volcanic island ringed by crater walls, the southernmost inhabited one in the Izu chain and Japan's least populous village."
+    },
+    "zh-Hant": {
+     "description": "伊豆群島最南端的有人火山島，外輪山環抱破火山口，青島村是日本人口最少的市町村。"
+    },
+    "zh-Hans": {
+     "description": "伊豆群岛最南端的有人火山岛，外轮山环抱破火山口，青岛村是日本人口最少的市町村。"
+    },
+    "ja": {
+     "description": "伊豆諸島の有人島で最も南にある火山島。外輪山がカルデラを囲む。村の人口は日本の市町村で最も少ない。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-044",
+   "name": "奥久慈",
+   "prefecture": "茨城県",
+   "address": "茨城県大子町",
+   "lat": 36.76419,
+   "lng": 140.40736,
+   "description": "以大子町為中心的久慈川上游山區，有袋田瀑布與連綿陡峻的山脊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%8B%E7%94%B0%E3%81%AE%E6%BB%9D",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Okukuji",
+     "description": "The mountainous upper Kuji River country around Daigo, with Fukuroda Falls and a long line of steep ridges."
+    },
+    "zh-Hant": {
+     "description": "以大子町為中心的久慈川上游山區，有袋田瀑布與連綿陡峻的山脊。"
+    },
+    "zh-Hans": {
+     "description": "以大子町为中心的久慈川上游山区，有袋田瀑布与连绵陡峻的山脊。"
+    },
+    "ja": {
+     "description": "大子町を中心とする久慈川上流の山あい。袋田の滝や、男体山を中心に連なる険しい尾根がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-045",
+   "name": "黒部峡谷",
+   "prefecture": "富山県",
+   "address": "富山県黒部市、富山県立山町",
+   "lat": 36.64444,
+   "lng": 137.68333,
+   "description": "黑部川切鑿花崗岩而成的峽谷，深度居日本之冠，為特別名勝與特別天然紀念物，10月紅葉最盛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E5%B3%A1%E8%B0%B7",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurobe Gorge",
+     "description": "Japan's deepest gorge, cut through granite by the Kurobe River and at its busiest in the October autumn colour."
+    },
+    "zh-Hant": {
+     "description": "黑部川切鑿花崗岩而成的峽谷，深度居日本之冠，為特別名勝與特別天然紀念物，10月紅葉最盛。"
+    },
+    "zh-Hans": {
+     "description": "黑部川切凿花岗岩而成的峡谷，深度居日本之冠，为特别名胜与特别天然纪念物，10月红叶最盛。"
+    },
+    "ja": {
+     "description": "黒部川が花崗岩を刻んだ、日本一深い峡谷。国の特別名勝・特別天然記念物で、10月は紅葉に染まる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-046",
+   "name": "能登外浦海岸",
+   "prefecture": "石川県",
+   "address": "石川県珠洲市、石川県輪島市",
+   "lat": 37.46088,
+   "lng": 137.07772,
+   "description": "祿剛崎至輪島的能登半島北岸，奇岩連綿，2024年地震使海岸隆起，著名的窗岩也崩落。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E3%80%85%E6%9C%A8%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Noto Sotoura Coast",
+     "description": "Noto's rugged north coast, where the 2024 earthquake lifted the shoreline and brought down the famous Window Rock."
+    },
+    "zh-Hant": {
+     "description": "祿剛崎至輪島的能登半島北岸，奇岩連綿，2024年地震使海岸隆起，著名的窗岩也崩落。"
+    },
+    "zh-Hans": {
+     "description": "禄刚崎至轮岛的能登半岛北岸，奇岩连绵，2024年地震使海岸隆起，著名的窗岩也崩落。"
+    },
+    "ja": {
+     "description": "禄剛崎から輪島へ続く奇岩の海岸。2024年の地震で海岸が隆起し、名所の窓岩は崩落した。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-047",
+   "name": "白山北麓",
+   "prefecture": "石川県",
+   "address": "石川県白山市",
+   "lat": 36.17538,
+   "lng": 136.62577,
+   "description": "白山北側山麓、以舊白峰村為中心的深山地區。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Northern Foothills of Mount Haku",
+     "description": "The remote country at the northern foot of Mount Haku, around the former village of Shiramine."
+    },
+    "zh-Hant": {
+     "description": "白山北側山麓、以舊白峰村為中心的深山地區。"
+    },
+    "zh-Hans": {
+     "description": "白山北侧山麓、以旧白峰村为中心的深山地区。"
+    },
+    "ja": {
+     "description": "白山の北側のふもと、旧白峰村を中心とする山深い地域。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-048",
+   "name": "五箇山・白川郷",
+   "prefecture": "富山県・岐阜県",
+   "address": "富山県南砺市、岐阜県白川村",
+   "lat": 36.42721,
+   "lng": 136.93631,
+   "description": "白川鄉荻町與五箇山相倉、菅沼的三座聚落，陡峭茅草屋頂的合掌造民宅為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D%E9%83%B7%E3%83%BB%E4%BA%94%E7%AE%87%E5%B1%B1%E3%81%AE%E5%90%88%E6%8E%8C%E9%80%A0%E3%82%8A%E9%9B%86%E8%90%BD",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Historic Villages of Shirakawa-go and Gokayama",
+     "description": "Three World Heritage villages of steep-roofed thatched farmhouses: Ogimachi, Ainokura and Suganuma."
+    },
+    "zh-Hant": {
+     "description": "白川鄉荻町與五箇山相倉、菅沼的三座聚落，陡峭茅草屋頂的合掌造民宅為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "白川乡荻町与五个山相仓、菅沼的三座聚落，陡峭茅草屋顶的合掌造民宅为世界遗产。"
+    },
+    "ja": {
+     "description": "白川郷の荻町と、五箇山の相倉、菅沼。急な茅葺き屋根の合掌造り民家が並ぶ世界遺産の集落。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-049",
+   "name": "寸又峡・大井川源流",
+   "prefecture": "静岡県",
+   "address": "静岡県川根本町、静岡県静岡市",
+   "lat": 35.178792,
+   "lng": 138.105753,
+   "description": "大井川上游與支流寸又川深入南阿爾卑斯的溪谷地帶，寸又峽以夢之吊橋與紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%B8%E5%8F%88%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sumatakyo and the Upper Oi River",
+     "description": "Deep valleys of the upper Oi River and its tributary the Sumata, known for the Dream Suspension Bridge and autumn colour."
+    },
+    "zh-Hant": {
+     "description": "大井川上游與支流寸又川深入南阿爾卑斯的溪谷地帶，寸又峽以夢之吊橋與紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "大井川上游与支流寸又川深入南阿尔卑斯的溪谷地带，寸又峡以梦之吊桥与红叶闻名。"
+    },
+    "ja": {
+     "description": "大井川の上流と支流の寸又川が刻む深い谷。寸又峡は夢の吊橋と紅葉で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-050",
+   "name": "柿田川",
+   "prefecture": "静岡県",
+   "address": "静岡県清水町",
+   "lat": 35.10508,
+   "lng": 138.90171,
+   "description": "富士山伏流水湧出的清流，全長僅約1.2公里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%BF%E7%94%B0%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakita River Springs",
+     "description": "A river just 1.2 km long, born of Mt. Fuji's springs and among Japan's clearest."
+    },
+    "zh-Hant": {
+     "description": "富士山伏流水湧出的清流，全長僅約1.2公里。"
+    },
+    "zh-Hans": {
+     "description": "富士山伏流水涌出的清流，全长仅约1.2公里。"
+    },
+    "ja": {
+     "description": "富士山の伏流水が湧く清流。全長約1.2kmと短く、日本三大清流に数えられる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-051",
+   "name": "長良川上流",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.81262,
+   "lng": 136.89498,
+   "description": "長良川自大日岳發源後的上游溪谷，清澈水中棲息著岩魚、天魚等溪流魚。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E5%B7%9D",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Upper Nagara River",
+     "description": "The upper reaches of the clear Nagara River below Mount Dainichi, home to char and amago trout."
+    },
+    "zh-Hant": {
+     "description": "長良川自大日岳發源後的上游溪谷，清澈水中棲息著岩魚、天魚等溪流魚。"
+    },
+    "zh-Hans": {
+     "description": "长良川自大日岳发源后的上游溪谷，清澈水中栖息著岩鱼、天鱼等溪流鱼。"
+    },
+    "ja": {
+     "description": "大日ヶ岳に発する長良川の上流域。清らかな流れにイワナやアマゴがすむ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-052",
+   "name": "岩村城跡",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.360333,
+   "lng": 137.451306,
+   "description": "日本三大山城之一，六段石牆氣勢雄偉，曾有女城主治理的故事。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9D%91%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwamura Castle",
+     "description": "One of Japan's three great mountain castles, with six-tiered walls and the story of a woman lord."
+    },
+    "zh-Hant": {
+     "description": "日本三大山城之一，六段石牆氣勢雄偉，曾有女城主治理的故事。"
+    },
+    "zh-Hans": {
+     "description": "日本三大山城之一，六段石墙气势雄伟，曾有女城主治理的故事。"
+    },
+    "ja": {
+     "description": "日本三大山城の一つ。6段に重なる石垣が見事で、女城主の話でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-053",
+   "name": "八尾の里",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.57439,
+   "lng": 137.13301,
+   "description": "富山市的坡道老街，以每年9月初的「風之盆」舞蹈聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B0%BE%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yatsuo",
+     "description": "A hillside town where several ridges meet, known for the Owara Kaze no Bon dance festival."
+    },
+    "zh-Hant": {
+     "description": "富山市的坡道老街，以每年9月初的「風之盆」舞蹈聞名。"
+    },
+    "zh-Hans": {
+     "description": "富山市的坡道老街，以每年9月初的「风之盆」舞蹈闻名。"
+    },
+    "ja": {
+     "description": "おわら風の盆で知られる坂の町。いくつもの尾根と谷が集まる地にある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-054",
+   "name": "旧板取宿・木ノ芽峠",
+   "prefecture": "福井県",
+   "address": "福井県南越前町、福井県敦賀市",
+   "lat": 35.716889,
+   "lng": 136.140583,
+   "description": "分隔福井縣南北的木之芽峠，以及山麓北陸道上的舊宿場板取。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E3%83%8E%E8%8A%BD%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itadori Post Station and Kinome Pass",
+     "description": "The Kinome Pass, which divides Fukui in two, and the old post station of Itadori below it."
+    },
+    "zh-Hant": {
+     "description": "分隔福井縣南北的木之芽峠，以及山麓北陸道上的舊宿場板取。"
+    },
+    "zh-Hans": {
+     "description": "分隔福井县南北的木之芽峠，以及山麓北陆道上的旧宿场板取。"
+    },
+    "ja": {
+     "description": "福井県を南北に分ける木ノ芽峠と、そのふもとにある旧宿場の板取。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-055",
+   "name": "中伊豆/猫越峠",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆市、静岡県西伊豆町",
+   "lat": 34.85,
+   "lng": 138.86861,
+   "description": "位於伊豆市與西伊豆町交界的山口，沿山稜延伸的伊豆山稜線步道行經此處。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nekko Pass",
+     "description": "A pass between Izu and Nishiizu on the ridge trail that runs along the backbone of the peninsula."
+    },
+    "zh-Hant": {
+     "description": "位於伊豆市與西伊豆町交界的山口，沿山稜延伸的伊豆山稜線步道行經此處。"
+    },
+    "zh-Hans": {
+     "description": "位于伊豆市与西伊豆町交界的山口，沿山棱延伸的伊豆山棱线步道行经此处。"
+    },
+    "ja": {
+     "description": "伊豆市と西伊豆町の境にある峠。伊豆山稜線歩道が通る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-056",
+   "name": "桶ヶ谷沼",
+   "prefecture": "静岡県",
+   "address": "静岡県磐田市",
+   "lat": 34.741667,
+   "lng": 137.883333,
+   "description": "棲息63種蜻蜓，日本首屈一指的蜻蜓樂園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A1%B6%E3%83%B6%E8%B0%B7%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okegaya Marsh",
+     "description": "One of Japan's great dragonfly havens, with 63 species."
+    },
+    "zh-Hant": {
+     "description": "棲息63種蜻蜓，日本首屈一指的蜻蜓樂園。"
+    },
+    "zh-Hans": {
+     "description": "栖息63种蜻蜓，日本首屈一指的蜻蜓乐园。"
+    },
+    "ja": {
+     "description": "63種のトンボがすむ、全国でも有数の「トンボの楽園」。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-057",
+   "name": "野麦峠",
+   "prefecture": "岐阜県・長野県",
+   "address": "岐阜県高山市、長野県松本市",
+   "lat": 36.051944,
+   "lng": 137.605278,
+   "description": "標高1672公尺，明治、大正時代飛驒的年輕女工翻越此峠前往信州製絲廠，因紀實作品《啊，野麥峠》聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E9%BA%A6%E5%B3%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nomugi Pass",
+     "description": "A 1,672 m pass crossed by young women from Hida on their way to work in Shinshu's silk mills."
+    },
+    "zh-Hant": {
+     "description": "標高1672公尺，明治、大正時代飛驒的年輕女工翻越此峠前往信州製絲廠，因紀實作品《啊，野麥峠》聞名。"
+    },
+    "zh-Hans": {
+     "description": "标高1672公尺，明治、大正时代飞驒的年轻女工翻越此峠前往信州制丝厂，因纪实作品《啊，野麦峠》闻名。"
+    },
+    "ja": {
+     "description": "標高1672m。飛騨の若い女性たちが信州の製糸工場へ働きに出るため越えた峠で、『あゝ野麦峠』で知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-058",
+   "name": "十津川郷",
+   "prefecture": "奈良県",
+   "address": "奈良県十津川村",
+   "lat": 33.9885,
+   "lng": 135.79248,
+   "description": "奈良縣最南端、面積約672平方公里的廣大山村，聚落散布深谷之間，有吊橋、溫泉與參拜古道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%B4%A5%E5%B7%9D%E6%9D%91",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Totsukawa",
+     "description": "A vast mountain village of 672 sq km at the southern tip of Nara, with hamlets, footbridges and hot springs in deep valleys."
+    },
+    "zh-Hant": {
+     "description": "奈良縣最南端、面積約672平方公里的廣大山村，聚落散布深谷之間，有吊橋、溫泉與參拜古道。"
+    },
+    "zh-Hans": {
+     "description": "奈良县最南端、面积约672平方公里的广大山村，聚落散布深谷之间，有吊桥、温泉与参拜古道。"
+    },
+    "ja": {
+     "description": "奈良県の最南端、面積約672km²の広大な山村。深い谷あいに集落が点在し、吊橋や温泉、参詣道が残る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-059",
+   "name": "琵琶湖/竹生島",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.422206,
+   "lng": 136.143699,
+   "description": "琵琶湖北部的無人島，有寶嚴寺與都久夫須麻神社，存有國寶建築，所祀辯才天為日本三大辯天之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%9F%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chikubu Island",
+     "description": "An uninhabited island in northern Lake Biwa, home to Hogonji Temple and Tsukubusuma Shrine with National Treasure buildings."
+    },
+    "zh-Hant": {
+     "description": "琵琶湖北部的無人島，有寶嚴寺與都久夫須麻神社，存有國寶建築，所祀辯才天為日本三大辯天之一。"
+    },
+    "zh-Hans": {
+     "description": "琵琶湖北部的无人岛，有宝严寺与都久夫须麻神社，存有国宝建筑，所祀辩才天为日本三大辩天之一。"
+    },
+    "ja": {
+     "description": "琵琶湖の北部に浮かぶ無人島。宝厳寺と都久夫須麻神社に国宝の建物が残り、弁才天は日本三大弁天の一つ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-060",
+   "name": "大台ケ原/大杉谷",
+   "prefecture": "奈良県・三重県",
+   "address": "奈良県上北山村、三重県大台町",
+   "lat": 34.18521,
+   "lng": 136.10919,
+   "description": "橫跨奈良與三重縣境的山岳地帶，日出岳標高1695公尺，森林中棲息著黑熊、日本髭羚與大台原山椒魚。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8F%B0%E3%83%B6%E5%8E%9F%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odaigahara and Osugi Valley",
+     "description": "Mountain country on the Nara and Mie border, topped by 1,695 m Hidegatake and home to serow, black bears and a local salamander."
+    },
+    "zh-Hant": {
+     "description": "橫跨奈良與三重縣境的山岳地帶，日出岳標高1695公尺，森林中棲息著黑熊、日本髭羚與大台原山椒魚。"
+    },
+    "zh-Hans": {
+     "description": "横跨奈良与三重县境的山岳地带，日出岳标高1695公尺，森林中栖息著黑熊、日本髭羚与大台原山椒鱼。"
+    },
+    "ja": {
+     "description": "奈良・三重県境に広がる山岳地帯。標高1695mの日出ヶ岳を最高点とし、カモシカやオオダイガハラサンショウウオがすむ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-061",
+   "name": "熊野古道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県田辺市、和歌山県那智勝浦町、和歌山県新宮市",
+   "lat": 33.8404,
+   "lng": 135.7736,
+   "description": "通往熊野三山的參拜古道總稱，由中邊路、小邊路、伊勢路等路線組成，2004年部分列入世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumano Kodo",
+     "description": "The network of pilgrim roads leading to the three Kumano shrines, much of it World Heritage since 2004."
+    },
+    "zh-Hant": {
+     "description": "通往熊野三山的參拜古道總稱，由中邊路、小邊路、伊勢路等路線組成，2004年部分列入世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "通往熊野三山的参拜古道总称，由中边路、小边路、伊势路等路线组成，2004年部分列入世界遗产。"
+    },
+    "ja": {
+     "description": "熊野三山へ通じる参詣道の総称。中辺路、小辺路、伊勢路などがあり、2004年に一部が世界遺産に登録された。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-062",
+   "name": "蛭子山・作山古墳",
+   "prefecture": "京都府",
+   "address": "京都府与謝野町",
+   "lat": 35.50645,
+   "lng": 135.10502,
+   "description": "相鄰的兩處古墳群，蛭子山1號墳長145公尺，為日本海三大古墳之一，現整備為古墳公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%9B%AD%E5%AD%90%E5%B1%B1%E5%8F%A4%E5%A2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ebisuyama and Tsukuriyama Kofun",
+     "description": "Two neighbouring groups of burial mounds, now a park. The 145 m Ebisuyama No. 1 is one of the great three on the Sea of Japan side."
+    },
+    "zh-Hant": {
+     "description": "相鄰的兩處古墳群，蛭子山1號墳長145公尺，為日本海三大古墳之一，現整備為古墳公園。"
+    },
+    "zh-Hans": {
+     "description": "相邻的两处古坟群，蛭子山1号坟长145公尺，为日本海三大古坟之一，现整备为古坟公园。"
+    },
+    "ja": {
+     "description": "谷を隔てて隣り合う古墳群。墳丘長145mの蛭子山1号墳は「日本海三大古墳」の一つで、古墳公園として整備されている。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-063",
+   "name": "芦生原生林",
+   "prefecture": "京都府",
+   "address": "京都府南丹市",
+   "lat": 35.3089,
+   "lng": 135.71653,
+   "description": "京都府北部的深山森林，保有原生林，並有日光黃萱等冰河期孑遺植物，屬京都大學研究林，入林須辦手續。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E7%A7%91%E5%AD%A6%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E6%A3%AE%E6%9E%97%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%8A%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E6%9E%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashiu Primeval Forest",
+     "description": "Deep mountain woodland with plants surviving from the ice age. It is run by Kyoto University and entry needs a permit."
+    },
+    "zh-Hant": {
+     "description": "京都府北部的深山森林，保有原生林，並有日光黃萱等冰河期孑遺植物，屬京都大學研究林，入林須辦手續。"
+    },
+    "zh-Hans": {
+     "description": "京都府北部的深山森林，保有原生林，并有日光黄萱等冰河期孑遗植物，属京都大学研究林，入林须办手续。"
+    },
+    "ja": {
+     "description": "京都府の北の山奥に残る森。ニッコウキスゲなど氷河期の遺存種も育つ。京都大学の研究林で、入林には手続きが要る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-064",
+   "name": "瀞川渓谷",
+   "prefecture": "兵庫県",
+   "address": "兵庫県香美町",
+   "lat": 35.43793,
+   "lng": 134.56732,
+   "description": "瀞川山中腹被原生林覆蓋的溪谷，有落差60公尺的瀞川不動瀑布，步道沿途供奉十三佛。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Torokawa Valley",
+     "description": "A valley in old-growth forest on Mount Torokawa, with a 60 m waterfall and thirteen Buddhas along the path."
+    },
+    "zh-Hant": {
+     "description": "瀞川山中腹被原生林覆蓋的溪谷，有落差60公尺的瀞川不動瀑布，步道沿途供奉十三佛。"
+    },
+    "zh-Hans": {
+     "description": "瀞川山中腹被原生林覆盖的溪谷，有落差60公尺的瀞川不动瀑布，步道沿途供奉十三佛。"
+    },
+    "ja": {
+     "description": "瀞川山の中腹、原生林に覆われた渓谷。落差60mの不動滝があり、遊歩道沿いに十三仏が祀られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-065",
+   "name": "石楠花渓",
+   "prefecture": "滋賀県",
+   "address": "滋賀県日野町",
+   "lat": 34.98333,
+   "lng": 136.29083,
+   "description": "日野町的鎌掛谷，低海拔處罕見地成片生長本石楠，4月下旬至5月中旬開花，為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E6%8E%9B%E8%B0%B7%E3%83%9B%E3%83%B3%E3%82%B7%E3%83%A3%E3%82%AF%E3%83%8A%E3%82%B2%E7%BE%A4%E8%90%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shakunage Valley (Kamagakedani)",
+     "description": "A valley in Hino where rhododendrons grow in a large colony at an unusually low altitude, blooming from late April to mid-May."
+    },
+    "zh-Hant": {
+     "description": "日野町的鎌掛谷，低海拔處罕見地成片生長本石楠，4月下旬至5月中旬開花，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "日野町的镰挂谷，低海拔处罕见地成片生长本石楠，4月下旬至5月中旬开花，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "日野町の鎌掛谷。低い標高では珍しいホンシャクナゲの群落が広がり、4月下旬から5月中旬に咲く。国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-066",
+   "name": "神島",
+   "prefecture": "三重県",
+   "address": "三重県鳥羽市",
+   "lat": 34.54635,
+   "lng": 136.98194,
+   "description": "伊勢灣口周長3.9公里的小島，以三島由紀夫小說《潮騷》的舞台聞名，島上可見喀斯特地形。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B3%B6_%28%E4%B8%89%E9%87%8D%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamishima",
+     "description": "A small island at the mouth of Ise Bay, the setting of Mishima Yukio's novel The Sound of Waves, with some karst scenery."
+    },
+    "zh-Hant": {
+     "description": "伊勢灣口周長3.9公里的小島，以三島由紀夫小說《潮騷》的舞台聞名，島上可見喀斯特地形。"
+    },
+    "zh-Hans": {
+     "description": "伊势湾口周长3.9公里的小岛，以三岛由纪夫小说《潮骚》的舞台闻名，岛上可见喀斯特地形。"
+    },
+    "ja": {
+     "description": "伊勢湾口に浮かぶ周囲3.9kmの島。三島由紀夫の小説『潮騒』の舞台で、カルスト地形も見られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-067",
+   "name": "古座川",
+   "prefecture": "和歌山県",
+   "address": "和歌山県古座川町、和歌山県串本町",
+   "lat": 33.54647,
+   "lng": 135.72062,
+   "description": "流過一枚岩等奇岩的清流，沿岸亦為賞櫻地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%BA%A7%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koza River",
+     "description": "A clear river past the great Kozagawa monolith, with cherry trees midway."
+    },
+    "zh-Hant": {
+     "description": "流過一枚岩等奇岩的清流，沿岸亦為賞櫻地。"
+    },
+    "zh-Hans": {
+     "description": "流过一枚岩等奇岩的清流，沿岸亦为赏樱地。"
+    },
+    "ja": {
+     "description": "一枚岩などの景勝が続く清流。中流は桜の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-068",
+   "name": "裏高野",
+   "prefecture": "和歌山県",
+   "address": "和歌山県高野町",
+   "lat": 34.26158,
+   "lng": 135.69921,
+   "description": "高野町高野山後方的深山地區，具體範圍並不明確。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Ura-Koya",
+     "description": "The remote mountain country behind Koyasan. Its exact extent is not clearly defined."
+    },
+    "zh-Hant": {
+     "description": "高野町高野山後方的深山地區，具體範圍並不明確。"
+    },
+    "zh-Hans": {
+     "description": "高野町高野山后方的深山地区，具体范围并不明确。"
+    },
+    "ja": {
+     "description": "高野町の、高野山の奥に広がる山深い一帯。どこまでを指すかははっきりしない。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-069",
+   "name": "祖谷",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 33.87525,
+   "lng": 133.83533,
+   "description": "德島縣西部的深山地區，相傳在屋島之戰落敗的平家武士逃到此地定居。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%96%E8%B0%B7%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Iya",
+     "description": "A remote mountain area of western Tokushima where defeated Heike warriors are said to have settled."
+    },
+    "zh-Hant": {
+     "description": "德島縣西部的深山地區，相傳在屋島之戰落敗的平家武士逃到此地定居。"
+    },
+    "zh-Hans": {
+     "description": "德岛县西部的深山地区，相传在屋岛之战落败的平家武士逃到此地定居。"
+    },
+    "ja": {
+     "description": "徳島県西部の山深い地域。屋島の戦いに敗れた平家の落人が住み着いたという伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-070",
+   "name": "佐田岬",
+   "prefecture": "愛媛県",
+   "address": "愛媛県伊方町",
+   "lat": 33.342459,
+   "lng": 132.01474,
+   "description": "四國最西端的海岬，隔豐予海峽與九州相望。周邊多礁石，為有名的航海險處。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E7%94%B0%E5%B2%AC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Sada",
+     "description": "The westernmost point of Shikoku, facing Kyushu across the Hoyo Strait, among reefs that make the sea here hard to navigate."
+    },
+    "zh-Hant": {
+     "description": "四國最西端的海岬，隔豐予海峽與九州相望。周邊多礁石，為有名的航海險處。"
+    },
+    "zh-Hans": {
+     "description": "四国最西端的海岬，隔丰予海峡与九州相望。周边多礁石，为有名的航海险处。"
+    },
+    "ja": {
+     "description": "四国最西端の岬。豊予海峡をはさんで九州と向かい合い、岩礁の多い海の難所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-071",
+   "name": "四万十川",
+   "prefecture": "高知県",
+   "address": "高知県四万十市、高知県四万十町、高知県中土佐町、高知県津野町",
+   "lat": 33.01518,
+   "lng": 132.88395,
+   "description": "「日本最後的清流」，以沉下橋風景聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimanto River",
+     "description": "Called Japan's last clear river, with no major dam on its main stream."
+    },
+    "zh-Hant": {
+     "description": "「日本最後的清流」，以沉下橋風景聞名。"
+    },
+    "zh-Hans": {
+     "description": "「日本最后的清流」，以沉下桥风景闻名。"
+    },
+    "ja": {
+     "description": "「日本最後の清流」と呼ばれる川。本流に大規模なダムがない。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-072",
+   "name": "隠岐/国賀海岸",
+   "prefecture": "島根県",
+   "address": "島根県西ノ島町",
+   "lat": 36.10333,
+   "lng": 132.96778,
+   "description": "隱岐西之島約13公里的巨大海蝕崖海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%B3%80%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuniga Coast",
+     "description": "Some 13 km of towering sea cliffs on Nishinoshima, Oki Islands."
+    },
+    "zh-Hant": {
+     "description": "隱岐西之島約13公里的巨大海蝕崖海岸。"
+    },
+    "zh-Hans": {
+     "description": "隐岐西之岛约13公里的巨大海蚀崖海岸。"
+    },
+    "ja": {
+     "description": "隠岐・西ノ島に約13km続く大海食崖の海岸。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-073",
+   "name": "島根半島北岸",
+   "prefecture": "島根県",
+   "address": "島根県松江市、島根県出雲市",
+   "lat": 35.57817,
+   "lng": 133.0487,
+   "description": "島根半島面向日本海的北岸，為曲折的沉降海岸，屬大山隱岐國立公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%A0%B9%E5%8D%8A%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "North Coast of the Shimane Peninsula",
+     "description": "The deeply indented Sea of Japan shore of the Shimane Peninsula, part of Daisen-Oki National Park."
+    },
+    "zh-Hant": {
+     "description": "島根半島面向日本海的北岸，為曲折的沉降海岸，屬大山隱岐國立公園。"
+    },
+    "zh-Hans": {
+     "description": "岛根半岛面向日本海的北岸，为曲折的沉降海岸，属大山隐岐国立公园。"
+    },
+    "ja": {
+     "description": "日本海に面した島根半島の北岸。入り組んだリアス式海岸が続き、大山隠岐国立公園に含まれる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-074",
+   "name": "比婆山",
+   "prefecture": "広島県",
+   "address": "広島県庄原市",
+   "lat": 35.06499,
+   "lng": 133.05641,
+   "description": "海拔1264公尺的山，山頂山毛櫸林中有苔石覆蓋的圓丘，相傳為女神伊邪那美的陵墓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AF%94%E5%A9%86%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Hiba",
+     "description": "A 1,264 m mountain where a mound with mossy rocks in the beech forest is said to be the tomb of the goddess Izanami."
+    },
+    "zh-Hant": {
+     "description": "海拔1264公尺的山，山頂山毛櫸林中有苔石覆蓋的圓丘，相傳為女神伊邪那美的陵墓。"
+    },
+    "zh-Hans": {
+     "description": "海拔1264公尺的山，山顶山毛榉林中有苔石覆盖的圆丘，相传为女神伊邪那美的陵墓。"
+    },
+    "ja": {
+     "description": "標高1264mの山。ブナ林の中に苔むした巨石のある円丘があり、イザナミの陵と伝わる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-075",
+   "name": "氷ノ山西麓",
+   "prefecture": "鳥取県",
+   "address": "鳥取県若桜町",
+   "lat": 35.35758,
+   "lng": 134.49107,
+   "description": "標高1510公尺的冰之山鳥取縣側山林，海拔900公尺以上為山毛櫸與日本七葉樹的自然林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E3%83%8E%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Western Foot of Mount Hyono",
+     "description": "The Tottori side of 1,510 m Mount Hyono, where natural forest of beech and horse chestnut covers the slopes above 900 m."
+    },
+    "zh-Hant": {
+     "description": "標高1510公尺的冰之山鳥取縣側山林，海拔900公尺以上為山毛櫸與日本七葉樹的自然林。"
+    },
+    "zh-Hans": {
+     "description": "标高1510公尺的冰之山鸟取县侧山林，海拔900公尺以上为山毛榉与日本七叶树的自然林。"
+    },
+    "ja": {
+     "description": "標高1510mの氷ノ山の鳥取県側、若桜町に広がる山地。標高900m以上の一帯はブナやトチノキの自然林となっている。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-076",
+   "name": "別子銅山跡",
+   "prefecture": "愛媛県",
+   "address": "愛媛県新居浜市",
+   "lat": 33.86528,
+   "lng": 133.32806,
+   "description": "住友家經營283年的銅礦，總產量居日本第二。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%AD%90%E9%8A%85%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Besshi copper mine",
+     "description": "A copper mine run by the Sumitomo family for 283 years, second in Japan in total output."
+    },
+    "zh-Hant": {
+     "description": "住友家經營283年的銅礦，總產量居日本第二。"
+    },
+    "zh-Hans": {
+     "description": "住友家经营283年的铜矿，总产量居日本第二。"
+    },
+    "ja": {
+     "description": "住友家が283年にわたって営んだ銅山。総産銅量は日本第2位。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-077",
+   "name": "千本山",
+   "prefecture": "高知県",
+   "address": "高知県馬路村",
+   "lat": 33.67435,
+   "lng": 134.09611,
+   "description": "標高1084.5公尺的山，天然魚梁瀨杉巨木林立，是此地區僅存的天然杉林。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Senbon",
+     "description": "A 1,084.5 m mountain covered with giant wild Yanase cedars, the last natural cedar forest in the area."
+    },
+    "zh-Hant": {
+     "description": "標高1084.5公尺的山，天然魚梁瀨杉巨木林立，是此地區僅存的天然杉林。"
+    },
+    "zh-Hans": {
+     "description": "标高1084.5公尺的山，天然鱼梁濑杉巨木林立，是此地区仅存的天然杉林。"
+    },
+    "ja": {
+     "description": "標高1084.5m。魚梁瀬スギと呼ばれる天然スギの巨木が立ち並び、地域に唯一残る天然林を歩ける。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-078",
+   "name": "野根山街道",
+   "prefecture": "高知県",
+   "address": "高知県奈半利町、高知県北川村、高知県東洋町",
+   "lat": 33.48041,
+   "lng": 134.16109,
+   "description": "連結奈半利與東洋町的山脊古道，奈良時代開闢。途中的岩佐清水，相傳土御門上皇曾在此解渴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%A0%B9%E5%B1%B1%E8%A1%97%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Noneyama Kaido",
+     "description": "An old ridge road between Nahari and Toyo, with a spring where the exiled Emperor Tsuchimikado is said to have drunk."
+    },
+    "zh-Hant": {
+     "description": "連結奈半利與東洋町的山脊古道，奈良時代開闢。途中的岩佐清水，相傳土御門上皇曾在此解渴。"
+    },
+    "zh-Hans": {
+     "description": "连结奈半利与东洋町的山脊古道，奈良时代开辟。途中的岩佐清水，相传土御门上皇曾在此解渴。"
+    },
+    "ja": {
+     "description": "奈半利町と東洋町を結ぶ尾根伝いの古道。途中の「岩佐の清水」で土御門上皇がのどを潤したという。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-079",
+   "name": "大堂海岸",
+   "prefecture": "高知県",
+   "address": "高知県大月町",
+   "lat": 32.7722,
+   "lng": 132.64381,
+   "description": "高120至130公尺的花崗岩斷崖相連的海岸，有海中巨岩觀音岩，也棲息著野生日本獼猴。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A0%82%E6%B5%B7%E5%B2%B8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odo Coast",
+     "description": "A coast of cliffs 120 to 130 m high, with the sea stack Kannon Rock and wild Japanese macaques."
+    },
+    "zh-Hant": {
+     "description": "高120至130公尺的花崗岩斷崖相連的海岸，有海中巨岩觀音岩，也棲息著野生日本獼猴。"
+    },
+    "zh-Hans": {
+     "description": "高120至130公尺的花岗岩断崖相连的海岸，有海中巨岩观音岩，也栖息著野生日本猕猴。"
+    },
+    "ja": {
+     "description": "高さ120〜130mの断崖が続く海岸。観音岩などの奇岩があり、野生のニホンザルもすむ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-080",
+   "name": "奥物部",
+   "prefecture": "高知県",
+   "address": "高知県香美市",
+   "lat": 33.76331,
+   "lng": 134.03112,
+   "description": "物部川上游山區，多屬奧物部縣立自然公園，北面聳立著高知縣最高峰三嶺。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Oku-Monobe",
+     "description": "The mountain country of the upper Monobe River, a prefectural nature park below Mount Sanrei, the highest peak in Kochi."
+    },
+    "zh-Hant": {
+     "description": "物部川上游山區，多屬奧物部縣立自然公園，北面聳立著高知縣最高峰三嶺。"
+    },
+    "zh-Hans": {
+     "description": "物部川上游山区，多属奥物部县立自然公园，北面耸立著高知县最高峰三岭。"
+    },
+    "ja": {
+     "description": "物部川の上流域で、県立自然公園に指定されている山里。北には高知県の最高峰・三嶺がそびえる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-081",
+   "name": "小豆島",
+   "prefecture": "香川県",
+   "address": "香川県土庄町、香川県小豆島町",
+   "lat": 34.5136,
+   "lng": 134.2856,
+   "description": "瀨戶內海的島嶼，日本橄欖栽培的發祥地，也以醬油、素麵和寒霞溪峽谷聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shodoshima",
+     "description": "An Inland Sea island where olive growing in Japan began, also known for soy sauce, somen noodles and Kankakei gorge."
+    },
+    "zh-Hant": {
+     "description": "瀨戶內海的島嶼，日本橄欖栽培的發祥地，也以醬油、素麵和寒霞溪峽谷聞名。"
+    },
+    "zh-Hans": {
+     "description": "濑户内海的岛屿，日本橄榄栽培的发祥地，也以酱油、素面和寒霞溪峡谷闻名。"
+    },
+    "ja": {
+     "description": "瀬戸内海に浮かぶ、国内のオリーブ栽培発祥の島。醤油や素麺の産地で、渓谷の寒霞渓も名高い。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-082",
+   "name": "鯉ヶ窪湿原",
+   "prefecture": "岡山県",
+   "address": "岡山県新見市",
+   "lat": 34.918056,
+   "lng": 133.354444,
+   "description": "池畔濕原有300種以上植物，為國家天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AF%89%E3%83%B6%E7%AA%AA%E6%B9%BF%E5%8E%9F",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koigakubo Pond and Marsh",
+     "description": "Over 300 plant species grow in the marsh beside it, a Natural Monument."
+    },
+    "zh-Hant": {
+     "description": "池畔濕原有300種以上植物，為國家天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "池畔湿原有300种以上植物，为国家天然纪念物。"
+    },
+    "ja": {
+     "description": "池のほとりの湿原に300種を超える植物が自生する。国の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-083",
+   "name": "引き明けの森",
+   "prefecture": "広島県",
+   "address": "広島県安芸太田町",
+   "lat": 34.54519,
+   "lng": 132.27265,
+   "description": "天上山約8公頃的原生林，樹齡100至400年的杉、檜、冷杉、七葉樹等混生。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%95%E3%81%8D%E6%98%8E%E3%81%91%E3%81%AE%E6%A3%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikiake Forest",
+     "description": "An 8 ha old-growth forest on Mt. Tenjo, where cedar, cypress, fir and horse chestnut 100 to 400 years old grow together."
+    },
+    "zh-Hant": {
+     "description": "天上山約8公頃的原生林，樹齡100至400年的杉、檜、冷杉、七葉樹等混生。"
+    },
+    "zh-Hans": {
+     "description": "天上山约8公顷的原生林，树龄100至400年的杉、桧、冷杉、七叶树等混生。"
+    },
+    "ja": {
+     "description": "天上山にある約8haの原生林。樹齢100〜400年の杉、檜、樅、栃などが混じって育つ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-084",
+   "name": "宮島",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.27145,
+   "lng": 132.30887,
+   "description": "日本三景之一的島嶼，有海上的嚴島神社與彌山原始林，同為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Miyajima (Itsukushima)",
+     "description": "One of Japan's three classic views, an island whose shrine in the sea and virgin forest on Mt. Misen are World Heritage."
+    },
+    "zh-Hant": {
+     "description": "日本三景之一的島嶼，有海上的嚴島神社與彌山原始林，同為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "日本三景之一的岛屿，有海上的严岛神社与弥山原始林，同为世界遗产。"
+    },
+    "ja": {
+     "description": "日本三景の一つに数えられる島。海に立つ厳島神社と弥山の原始林が世界遺産に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-085",
+   "name": "高千穂の里",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.70261,
+   "lng": 131.30083,
+   "description": "相傳天孫瓊瓊杵尊降臨的山鄉，以高千穗峽與世代相傳的夜神樂聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takachiho",
+     "description": "A mountain town where myth says the grandson of the sun goddess came down to earth, with a famous gorge and all-night kagura dances."
+    },
+    "zh-Hant": {
+     "description": "相傳天孫瓊瓊杵尊降臨的山鄉，以高千穗峽與世代相傳的夜神樂聞名。"
+    },
+    "zh-Hans": {
+     "description": "相传天孙琼琼杵尊降临的山乡，以高千穗峡与世代相传的夜神乐闻名。"
+    },
+    "ja": {
+     "description": "天孫降臨の地と伝わる山里。高千穂峡や天岩戸神社があり、夜を徹して舞う「高千穂の夜神楽」が受け継がれる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-086",
+   "name": "トカラ列島",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県十島村",
+   "lat": 29.8501,
+   "lng": 129.86608,
+   "description": "位於屋久島與奄美大島之間的群島，全域屬十島村。流傳平家後裔傳說，最高峰為中之島的御岳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%AB%E3%83%A9%E5%88%97%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Tokara Islands",
+     "description": "A chain of islands in the village of Toshima, south of Yakushima, with legends of defeated Heike warriors."
+    },
+    "zh-Hant": {
+     "description": "位於屋久島與奄美大島之間的群島，全域屬十島村。流傳平家後裔傳說，最高峰為中之島的御岳。"
+    },
+    "zh-Hans": {
+     "description": "位于屋久岛与奄美大岛之间的群岛，全域属十岛村。流传平家后裔传说，最高峰为中之岛的御岳。"
+    },
+    "ja": {
+     "description": "屋久島と奄美大島の間に連なる島々で、全域が十島村。平家の落人伝説が伝わり、最高峰は中之島の御岳。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-087",
+   "name": "吉野ヶ里遺跡",
+   "prefecture": "佐賀県",
+   "address": "佐賀県吉野ヶ里町、佐賀県神埼市",
+   "lat": 33.323611,
+   "lng": 130.390694,
+   "description": "彌生時代的大型環濠聚落，復原了望樓與祭殿，為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E3%83%B6%E9%87%8C%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoshinogari site",
+     "description": "A huge moated Yayoi settlement with rebuilt watchtowers, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "彌生時代的大型環濠聚落，復原了望樓與祭殿，為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "弥生时代的大型环濠聚落，复原了望楼与祭殿，为特别史迹。"
+    },
+    "ja": {
+     "description": "弥生時代の大規模な環濠集落の跡。物見櫓などが復元された国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-088",
+   "name": "坊がつる",
+   "prefecture": "大分県",
+   "address": "大分県竹田市",
+   "lat": 33.0979,
+   "lng": 131.25915,
+   "description": "九重群山環抱、標高約1200公尺的盆地濕原，中間濕原面積居日本前列，為拉姆薩公約登錄濕地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E3%82%AC%E3%83%84%E3%83%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bogatsuru Wetland",
+     "description": "A wetland in a mountain basin at about 1,200 m, among the largest of its kind in Japan and listed under the Ramsar Convention."
+    },
+    "zh-Hant": {
+     "description": "九重群山環抱、標高約1200公尺的盆地濕原，中間濕原面積居日本前列，為拉姆薩公約登錄濕地。"
+    },
+    "zh-Hans": {
+     "description": "九重群山环抱、标高约1200公尺的盆地湿原，中间湿原面积居日本前列，为拉姆萨公约登录湿地。"
+    },
+    "ja": {
+     "description": "くじゅうの山々に囲まれた標高約1200mの盆地に広がる湿原。中間湿原として国内最大級で、ラムサール条約の登録湿地。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-089",
+   "name": "五島列島/嵯峨ノ島",
+   "prefecture": "長崎県",
+   "address": "長崎県五島市",
+   "lat": 32.72567,
+   "lng": 128.59584,
+   "description": "由男岳、女岳兩座火山相連的小島，西岸遭海浪侵蝕，露出火山內部構造，為長崎縣天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B5%AF%E5%B3%A8%E3%83%8E%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saganoshima Island",
+     "description": "An island of two joined volcanoes off Fukue, whose western cliffs have been cut away by the sea to show their insides."
+    },
+    "zh-Hant": {
+     "description": "由男岳、女岳兩座火山相連的小島，西岸遭海浪侵蝕，露出火山內部構造，為長崎縣天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "由男岳、女岳两座火山相连的小岛，西岸遭海浪侵蚀，露出火山内部构造，为长崎县天然纪念物。"
+    },
+    "ja": {
+     "description": "男岳と女岳の二つの火山がつながった島。西岸は波に削られ、火山の内部が見える断崖が続く。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-090",
+   "name": "阿蘇",
+   "prefecture": "熊本県",
+   "address": "熊本県阿蘇市、熊本県高森町、熊本県南阿蘇村",
+   "lat": 32.88417,
+   "lng": 131.10389,
+   "description": "擁有世界級破火山口的活火山，最高峰高岳標高1592公尺，中岳仍持續噴煙。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Aso",
+     "description": "An active volcano inside one of the world's great calderas. Its highest peak, Takadake, is 1,592 m."
+    },
+    "zh-Hant": {
+     "description": "擁有世界級破火山口的活火山，最高峰高岳標高1592公尺，中岳仍持續噴煙。"
+    },
+    "zh-Hans": {
+     "description": "拥有世界级破火山口的活火山，最高峰高岳标高1592公尺，中岳仍持续喷烟。"
+    },
+    "ja": {
+     "description": "世界有数のカルデラをもつ活火山。最高峰の高岳は標高1592mで、中岳は噴煙を上げる。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-091",
+   "name": "椎葉の里",
+   "prefecture": "宮崎県",
+   "address": "宮崎県椎葉村",
+   "lat": 32.46466,
+   "lng": 131.15499,
+   "description": "日本三大祕境之一的山村，傳承著日本唯一的火耕農業，也流傳平家後裔鶴富姬與源氏追兵的愛情故事。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%8E%E8%91%89%E6%9D%91",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiiba Village",
+     "description": "A remote mountain village where slash-and-burn farming survives, known for the legend of a Heike princess and the warrior sent after her."
+    },
+    "zh-Hant": {
+     "description": "日本三大祕境之一的山村，傳承著日本唯一的火耕農業，也流傳平家後裔鶴富姬與源氏追兵的愛情故事。"
+    },
+    "zh-Hans": {
+     "description": "日本三大秘境之一的山村，传承著日本唯一的火耕农业，也流传平家后裔鹤富姬与源氏追兵的爱情故事。"
+    },
+    "ja": {
+     "description": "日本三大秘境の一つに数えられる山里。焼畑農業を今に受け継ぎ、平家の落人・鶴富姫と追っ手の那須大八郎の恋の伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-092",
+   "name": "屋久島原生林",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県屋久島町",
+   "lat": 30.358611,
+   "lng": 130.528611,
+   "description": "在雨量號稱日本第一的島上，屋久杉繁茂成林。島的約兩成為世界自然遺產，杉樹原始林為特別天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Natural Forest of Yakushima",
+     "description": "Forests of ancient cedar on one of the rainiest islands in Japan. About a fifth of the island is a World Natural Heritage site."
+    },
+    "zh-Hant": {
+     "description": "在雨量號稱日本第一的島上，屋久杉繁茂成林。島的約兩成為世界自然遺產，杉樹原始林為特別天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "在雨量号称日本第一的岛上，屋久杉繁茂成林。岛的约两成为世界自然遗产，杉树原始林为特别天然纪念物。"
+    },
+    "ja": {
+     "description": "日本一といわれる雨量が育てた、屋久杉の茂る森。島の約21%が世界自然遺産で、スギ原始林は国の特別天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-093",
+   "name": "西表島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.2925,
+   "lng": 123.861944,
+   "description": "八重山列島最大的島，九成為亞熱帶自然林覆蓋，河口紅樹林廣布，是西表山貓等珍稀動物的家園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%A1%A8%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iriomote Island",
+     "description": "The largest of the Yaeyama Islands, 90% covered in subtropical forest, with wide mangroves and the rare Iriomote wildcat."
+    },
+    "zh-Hant": {
+     "description": "八重山列島最大的島，九成為亞熱帶自然林覆蓋，河口紅樹林廣布，是西表山貓等珍稀動物的家園。"
+    },
+    "zh-Hans": {
+     "description": "八重山列岛最大的岛，九成为亚热带自然林覆盖，河口红树林广布，是西表山猫等珍稀动物的家园。"
+    },
+    "ja": {
+     "description": "八重山列島で最も大きな島。9割を亜熱帯の自然林が覆い、川の下流にマングローブ林が広がる。イリオモテヤマネコもすむ。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-094",
+   "name": "鷹島海底遺跡",
+   "prefecture": "長崎県",
+   "address": "長崎県松浦市",
+   "lat": 33.42694,
+   "lng": 129.77222,
+   "description": "元寇之際蒙古、高麗聯軍船隊遭暴風雨沉沒的海域，為日本首處列為國家史跡的水下遺跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B7%B9%E5%B3%B6%E7%A5%9E%E5%B4%8E%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takashima Underwater Site",
+     "description": "The seabed where a Mongol invasion fleet sank in a storm in 1281, the first underwater site named a National Historic Site."
+    },
+    "zh-Hant": {
+     "description": "元寇之際蒙古、高麗聯軍船隊遭暴風雨沉沒的海域，為日本首處列為國家史跡的水下遺跡。"
+    },
+    "zh-Hans": {
+     "description": "元寇之际蒙古、高丽联军船队遭暴风雨沉没的海域，为日本首处列为国家史迹的水下遗迹。"
+    },
+    "ja": {
+     "description": "1281年の元寇で、暴風雨に遭った元と高麗の船団が沈んだ海。水中遺跡として初めて国の史跡となった。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-095",
+   "name": "国東半島/六郷満山",
+   "prefecture": "大分県",
+   "address": "大分県国東市、大分県豊後高田市、大分県杵築市",
+   "lat": 33.5741,
+   "lng": 131.60353,
+   "description": "國東半島約百處寺院與岩窟的總稱，相傳由仁聞菩薩開創，留有國寶富貴寺大堂與熊野磨崖佛等遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E9%83%B7%E6%BA%80%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Rokugo Manzan, Kunisaki Peninsula",
+     "description": "About a hundred temples and rock-cut halls across the Kunisaki Peninsula, with Heian treasures such as Fukiji's hall and the Kumano cliff Buddhas."
+    },
+    "zh-Hant": {
+     "description": "國東半島約百處寺院與岩窟的總稱，相傳由仁聞菩薩開創，留有國寶富貴寺大堂與熊野磨崖佛等遺產。"
+    },
+    "zh-Hans": {
+     "description": "国东半岛约百处寺院与岩窟的总称，相传由仁闻菩萨开创，留有国宝富贵寺大堂与熊野磨崖佛等遗产。"
+    },
+    "ja": {
+     "description": "国東半島にある約100の寺院や岩屋の総称。仁聞菩薩の開創と伝え、国宝の富貴寺大堂や熊野磨崖仏など平安の遺産が残る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-096",
+   "name": "五家荘",
+   "prefecture": "熊本県",
+   "address": "熊本県八代市",
+   "lat": 32.49206,
+   "lng": 130.90718,
+   "description": "八代東部五處深山聚落的總稱，流傳平家後人隱居的傳說，昔日以木器製作、火耕與種茶維生。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%AE%B6%E5%BA%84",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Gokanosho",
+     "description": "Five remote mountain hamlets with legends of Heike fugitives, where people lived by woodturning, slash-and-burn fields and tea."
+    },
+    "zh-Hant": {
+     "description": "八代東部五處深山聚落的總稱，流傳平家後人隱居的傳說，昔日以木器製作、火耕與種茶維生。"
+    },
+    "zh-Hans": {
+     "description": "八代东部五处深山聚落的总称，流传平家后人隐居的传说，昔日以木器制作、火耕与种茶维生。"
+    },
+    "ja": {
+     "description": "八代市東部の山深い五つの集落の総称。平家の落人伝説が残り、木地師の仕事や焼畑、茶づくりで暮らしてきた。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-097",
+   "name": "銀鏡",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.25911,
+   "lng": 131.25367,
+   "description": "西都市深山中的聚落，以銀鏡神社傳承的「銀鏡神樂」聞名，為國家重要無形民俗文化財。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiromi",
+     "description": "A hamlet deep in the mountains of Saito, known for Shiromi Kagura, sacred dances handed down at its shrine."
+    },
+    "zh-Hant": {
+     "description": "西都市深山中的聚落，以銀鏡神社傳承的「銀鏡神樂」聞名，為國家重要無形民俗文化財。"
+    },
+    "zh-Hans": {
+     "description": "西都市深山中的聚落，以银镜神社传承的「银镜神乐」闻名，为国家重要无形民俗文化财。"
+    },
+    "ja": {
+     "description": "西都市の山深い集落。銀鏡神社に伝わる「銀鏡神楽」は国の重要無形民俗文化財で、冬に奉納される。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-098",
+   "name": "石垣島・竹富島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県石垣市、沖縄県竹富町",
+   "lat": 24.47102,
+   "lng": 124.23851,
+   "description": "八重山列島的兩座島嶼。石垣島有紅樹林、椰子林與白保的藍珊瑚大群落，竹富島保有紅瓦聚落。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%9E%A3%E5%B3%B6",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Ishigaki Island and Taketomi Island",
+     "description": "Two of the Yaeyama Islands: Ishigaki, with mangroves, palm groves and a great blue coral colony, and Taketomi with its red-tiled village."
+    },
+    "zh-Hant": {
+     "description": "八重山列島的兩座島嶼。石垣島有紅樹林、椰子林與白保的藍珊瑚大群落，竹富島保有紅瓦聚落。"
+    },
+    "zh-Hans": {
+     "description": "八重山列岛的两座岛屿。石垣岛有红树林、椰子林与白保的蓝珊瑚大群落，竹富岛保有红瓦聚落。"
+    },
+    "ja": {
+     "description": "八重山列島の二つの島。石垣島にはマングローブやヤシの群落、白保のアオサンゴの大群落があり、竹富島には赤瓦の集落が残る。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-099",
+   "name": "与那国島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県与那国町",
+   "lat": 24.45559,
+   "lng": 122.98761,
+   "description": "日本最西端的島嶼，草原上放牧著與那國馬，海底有1986年發現的巨大岩石地形。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E9%82%A3%E5%9B%BD%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yonaguni Island",
+     "description": "Japan's westernmost island, with native Yonaguni ponies on its pastures and strange underwater rock formations found in 1986."
+    },
+    "zh-Hant": {
+     "description": "日本最西端的島嶼，草原上放牧著與那國馬，海底有1986年發現的巨大岩石地形。"
+    },
+    "zh-Hans": {
+     "description": "日本最西端的岛屿，草原上放牧著与那国马，海底有1986年发现的巨大岩石地形。"
+    },
+    "ja": {
+     "description": "日本最西端の島。牧場には在来の与那国馬が暮らし、海中には1986年に見つかった「海底遺跡」と呼ばれる地形がある。"
+    }
+   }
+  },
+  {
+   "id": "hikyo-100",
+   "name": "竹島・黒島・硫黄島",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県三島村",
+   "lat": 30.79047,
+   "lng": 130.29334,
+   "description": "構成三島村的三座離島，位於薩摩半島以南約40公里，全域為鬼界破火山口地質公園。硫黃島的火山終年噴煙。",
+   "source_url": "https://j100s.com/hikyo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Takeshima, Kuroshima and Iojima (Mishima Village)",
+     "description": "Three remote islands some 40 km south of the Satsuma Peninsula, one with a constantly smoking volcano. All belong to a geopark."
+    },
+    "zh-Hant": {
+     "description": "構成三島村的三座離島，位於薩摩半島以南約40公里，全域為鬼界破火山口地質公園。硫黃島的火山終年噴煙。"
+    },
+    "zh-Hans": {
+     "description": "构成三岛村的三座离岛，位于萨摩半岛以南约40公里，全域为鬼界破火山口地质公园。硫黄岛的火山终年喷烟。"
+    },
+    "ja": {
+     "description": "薩摩半島の南約40kmに浮かぶ、三島村の三つの島。硫黄島では硫黄岳が噴煙を上げ、全域が鬼界カルデラのジオパーク。"
+    }
+   }
+  }
+ ]
+}

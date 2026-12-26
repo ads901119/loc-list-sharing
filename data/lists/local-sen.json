@@ -1,0 +1,2726 @@
+{
+ "id": "local-sen",
+ "name": "ローカル線100選",
+ "description": "由日本出版社「Pia」（ぴあ）旗下團隊從全國挑選，刊載於佳能網站「CANON iMAGE GATEWAY」的100條地方鐵道，並介紹沿線車窗風景與順遊景點。",
+ "source_urls": [
+  "https://j100s.com/localline.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由日本出版社「Pia」（ぴあ）旗下團隊從全國挑選，刊載於佳能網站「CANON iMAGE GATEWAY」的100條地方鐵道，並介紹沿線車窗風景與順遊景點。"
+  },
+  "zh-Hans": {
+   "description": "由日本出版社「Pia」（ぴあ）旗下团队从全国挑选，刊载于佳能网站「CANON iMAGE GATEWAY」的100条地方铁道，并介绍沿线车窗风景与顺游景点。"
+  },
+  "en": {
+   "name": "100 Best Local Railway Lines",
+   "description": "One hundred local railway lines chosen across Japan by the Pia leisure group for the CANON iMAGE GATEWAY website, which also introduced window views and places to stop."
+  },
+  "ja": {
+   "description": "ぴあレジャーグループが全国から選び、キヤノンの「CANON iMAGE GATEWAY」で紹介した100のローカル線。車窓風景や立ち寄りスポットも案内した。",
+   "name": "ローカル線100選"
+  }
+ },
+ "places": [
+  {
+   "id": "local-sen-001",
+   "name": "JR釧網本線",
+   "prefecture": "北海道",
+   "address": "北海道網走市、北海道釧路市",
+   "lat": 43.61642,
+   "lng": 144.45797,
+   "description": "連接網走與東釧路的166.2公里鐵路，沿途可見流冰海岸、原生花園與釧路濕原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E7%B6%B2%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Senmo Main Line",
+     "description": "A line between Abashiri and Kushiro with views of drift ice, the Koshimizu wildflower coast and the Kushiro Wetland."
+    },
+    "zh-Hant": {
+     "description": "連接網走與東釧路的166.2公里鐵路，沿途可見流冰海岸、原生花園與釧路濕原。"
+    },
+    "zh-Hans": {
+     "description": "连接网走与东钏路的166.2公里铁路，沿途可见流冰海岸、原生花园与钏路湿原。"
+    },
+    "ja": {
+     "description": "網走と東釧路を結ぶ路線。オホーツク海の流氷や小清水原生花園、釧路湿原を車窓に楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-002",
+   "name": "JR根室本線",
+   "prefecture": "北海道",
+   "address": "北海道滝川市、北海道根室市",
+   "lat": 42.81744,
+   "lng": 143.53878,
+   "description": "由瀧川通往根室的北海道橫貫幹線；富良野至新得間已於2024年4月廢線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Nemuro Main Line",
+     "description": "A main line across Hokkaido from Takikawa to Nemuro. The Furano to Shintoku section closed in April 2024."
+    },
+    "zh-Hant": {
+     "description": "由瀧川通往根室的北海道橫貫幹線；富良野至新得間已於2024年4月廢線。"
+    },
+    "zh-Hans": {
+     "description": "由泷川通往根室的北海道横贯干线；富良野至新得间已于2024年4月废线。"
+    },
+    "ja": {
+     "description": "滝川から道東の根室へ向かう幹線。富良野・新得間は2024年4月に廃止された。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-003",
+   "name": "JR富良野線",
+   "prefecture": "北海道",
+   "address": "北海道旭川市、北海道富良野市",
+   "lat": 43.53765,
+   "lng": 142.44738,
+   "description": "連接旭川與富良野的54.8公里鐵路，沿線有美瑛與薰衣草花田等景點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E8%89%AF%E9%87%8E%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Furano Line",
+     "description": "A 54.8 km line from Asahikawa to Furano, passing Biei and the lavender fields."
+    },
+    "zh-Hant": {
+     "description": "連接旭川與富良野的54.8公里鐵路，沿線有美瑛與薰衣草花田等景點。"
+    },
+    "zh-Hans": {
+     "description": "连接旭川与富良野的54.8公里铁路，沿线有美瑛与薰衣草花田等景点。"
+    },
+    "ja": {
+     "description": "旭川と富良野を結ぶ54.8kmの路線。沿線には美瑛などの観光地やラベンダー畑がある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-004",
+   "name": "JR大湊線",
+   "prefecture": "青森県",
+   "address": "青森県野辺地町、青森県むつ市",
+   "lat": 41.08638,
+   "lng": 141.24982,
+   "description": "沿下北半島陸奧灣側行駛的58.4公里鐵路，連接野邊地與大湊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B9%8A%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Ominato Line",
+     "description": "A 58.4 km line along the Mutsu Bay side of the Shimokita Peninsula, from Noheji to Ominato."
+    },
+    "zh-Hant": {
+     "description": "沿下北半島陸奧灣側行駛的58.4公里鐵路，連接野邊地與大湊。"
+    },
+    "zh-Hans": {
+     "description": "沿下北半岛陆奥湾侧行驶的58.4公里铁路，连接野边地与大凑。"
+    },
+    "ja": {
+     "description": "野辺地と大湊を結ぶ58.4kmの路線。下北半島の陸奥湾側を、海岸に沿って走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-005",
+   "name": "津軽鉄道",
+   "prefecture": "青森県",
+   "address": "青森県五所川原市、青森県中泊町",
+   "lat": 40.88132,
+   "lng": 140.46914,
+   "description": "連接津輕五所川原與津輕中里的20.7公里鐵路，冬季行駛燒煤炭的「火爐列車」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E8%BB%BD%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Tsugaru Railway",
+     "description": "A 20.7 km line known for its winter stove train, heated by coal-burning potbelly stoves."
+    },
+    "zh-Hant": {
+     "description": "連接津輕五所川原與津輕中里的20.7公里鐵路，冬季行駛燒煤炭的「火爐列車」。"
+    },
+    "zh-Hans": {
+     "description": "连接津轻五所川原与津轻中里的20.7公里铁路，冬季行驶烧煤炭的「火炉列车」。"
+    },
+    "ja": {
+     "description": "津軽五所川原と津軽中里を結ぶ20.7kmの路線。冬は石炭だるまストーブの「ストーブ列車」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-006",
+   "name": "JR五能線",
+   "prefecture": "秋田県・青森県",
+   "address": "秋田県能代市、青森県田舎館村",
+   "lat": 40.65026,
+   "lng": 139.92923,
+   "description": "沿日本海岸連接東能代與川部的鐵路，觀光列車「Resort白神」行駛其間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%83%BD%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Gono Line",
+     "description": "A line along the Sea of Japan coast between Higashi-Noshiro and Kawabe, served by the Resort Shirakami sightseeing trains."
+    },
+    "zh-Hant": {
+     "description": "沿日本海岸連接東能代與川部的鐵路，觀光列車「Resort白神」行駛其間。"
+    },
+    "zh-Hans": {
+     "description": "沿日本海岸连接东能代与川部的铁路，观光列车「Resort白神」行驶其间。"
+    },
+    "ja": {
+     "description": "日本海沿いを走り、東能代と川部を結ぶ路線。観光列車「リゾートしらかみ」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-007",
+   "name": "三陸鉄道北リアス線",
+   "prefecture": "岩手県",
+   "address": "岩手県宮古市、岩手県久慈市",
+   "lat": 39.93397,
+   "lng": 141.93405,
+   "description": "沿三陸海岸連接宮古與久慈的鐵路，2019年起併入三陸鐵道里亞斯線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%99%B8%E9%89%84%E9%81%93%E3%83%AA%E3%82%A2%E3%82%B9%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Sanriku Railway Kita-Rias Line (Rias Line)",
+     "description": "A railway between Miyako and Kuji on the Sanriku coast, part of the Rias Line since 2019."
+    },
+    "zh-Hant": {
+     "description": "沿三陸海岸連接宮古與久慈的鐵路，2019年起併入三陸鐵道里亞斯線。"
+    },
+    "zh-Hans": {
+     "description": "沿三陆海岸连接宫古与久慈的铁路，2019年起并入三陆铁道里亚斯线。"
+    },
+    "ja": {
+     "description": "三陸海岸に沿って宮古と久慈を結ぶ路線。2019年から三陸鉄道リアス線の一部になった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-008",
+   "name": "JR釜石線",
+   "prefecture": "岩手県",
+   "address": "岩手県花巻市、岩手県釜石市",
+   "lat": 39.33243,
+   "lng": 141.53115,
+   "description": "連接花卷與釜石的鐵路，前身岩手輕便鐵道據說是宮澤賢治《銀河鐵道之夜》的原型。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Kamaishi Line",
+     "description": "The line from Hanamaki to Kamaishi, whose predecessor is said to have inspired Kenji Miyazawa's Night on the Galactic Railroad."
+    },
+    "zh-Hant": {
+     "description": "連接花卷與釜石的鐵路，前身岩手輕便鐵道據說是宮澤賢治《銀河鐵道之夜》的原型。"
+    },
+    "zh-Hans": {
+     "description": "连接花卷与釜石的铁路，前身岩手轻便铁道据说是宫泽贤治《银河铁道之夜》的原型。"
+    },
+    "ja": {
+     "description": "花巻と釜石を結ぶ路線。前身の岩手軽便鉄道は宮沢賢治『銀河鉄道の夜』のモデルとされる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-009",
+   "name": "JR仙山線",
+   "prefecture": "宮城県・山形県",
+   "address": "宮城県仙台市、山形県山形市",
+   "lat": 38.31773,
+   "lng": 140.63262,
+   "description": "連接仙台與山形的山岳鐵路，途經作並與山寺，是日本首條採用交流電化的路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%B1%B1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Senzan Line",
+     "description": "A line across the mountains between Sendai and Yamagata by way of Yamadera, the first in Japan to use AC electrification."
+    },
+    "zh-Hant": {
+     "description": "連接仙台與山形的山岳鐵路，途經作並與山寺，是日本首條採用交流電化的路線。"
+    },
+    "zh-Hans": {
+     "description": "连接仙台与山形的山岳铁路，途经作并与山寺，是日本首条采用交流电化的路线。"
+    },
+    "ja": {
+     "description": "仙台と山形を結び、作並や山寺を通る路線。日本で初めて交流電化が行われた。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-010",
+   "name": "JR陸羽東線",
+   "prefecture": "宮城県・山形県",
+   "address": "宮城県美里町、山形県新庄市",
+   "lat": 38.74314,
+   "lng": 140.71615,
+   "description": "從大崎平野田園穿越奧羽山脈、途經鳴子溫泉的鐵路，愛稱「奧之細道湯煙線」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%99%B8%E7%BE%BD%E6%9D%B1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Rikuu East Line",
+     "description": "A line from the Osaki plain over the mountains to Shinjo, passing hot spring towns such as Naruko."
+    },
+    "zh-Hant": {
+     "description": "從大崎平野田園穿越奧羽山脈、途經鳴子溫泉的鐵路，愛稱「奧之細道湯煙線」。"
+    },
+    "zh-Hans": {
+     "description": "从大崎平野田园穿越奥羽山脉、途经鸣子温泉的铁路，爱称「奥之细道汤烟线」。"
+    },
+    "ja": {
+     "description": "大崎平野の田園から鳴子温泉などを抜けて新庄へ向かう路線。愛称は「奥の細道湯けむりライン」。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-011",
+   "name": "秋田内陸線",
+   "prefecture": "秋田県",
+   "address": "秋田県北秋田市、秋田県仙北市",
+   "lat": 39.90504,
+   "lng": 140.45272,
+   "description": "連接鷹巢與角館的山間鐵路，最初為運送阿仁礦山的礦石而規劃興建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%86%85%E9%99%B8%E7%B8%A6%E8%B2%AB%E9%89%84%E9%81%93%E7%A7%8B%E7%94%B0%E5%86%85%E9%99%B8%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Akita Nairiku Line",
+     "description": "A line through the hills from Takanosu to Kakunodate, first planned to carry ore from the Ani mines."
+    },
+    "zh-Hant": {
+     "description": "連接鷹巢與角館的山間鐵路，最初為運送阿仁礦山的礦石而規劃興建。"
+    },
+    "zh-Hans": {
+     "description": "连接鹰巢与角馆的山间铁路，最初为运送阿仁矿山的矿石而规划兴建。"
+    },
+    "ja": {
+     "description": "鷹巣と角館を結ぶ山あいの路線。阿仁鉱山の鉱石を運ぶために建設が始まった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-012",
+   "name": "JR米坂線",
+   "prefecture": "山形県・新潟県",
+   "address": "山形県米沢市、新潟県村上市",
+   "lat": 38.0286,
+   "lng": 139.872,
+   "description": "連接米澤與新潟縣坂町的鐵路，2022年8月豪雨受災後，今泉至坂町間停駛，改由巴士代行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%9D%82%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Yonesaka Line",
+     "description": "The line from Yonezawa to Sakamachi in Niigata. Buses have replaced trains west of Imaizumi since heavy rain in August 2022."
+    },
+    "zh-Hant": {
+     "description": "連接米澤與新潟縣坂町的鐵路，2022年8月豪雨受災後，今泉至坂町間停駛，改由巴士代行。"
+    },
+    "zh-Hans": {
+     "description": "连接米泽与新潟县坂町的铁路，2022年8月豪雨受灾后，今泉至坂町间停驶，改由巴士代行。"
+    },
+    "ja": {
+     "description": "米沢と新潟県の坂町を結ぶ路線。2022年8月の豪雨で被災し、今泉・坂町間は運休して代行バスが走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-013",
+   "name": "山形鉄道フラワー長井線",
+   "prefecture": "山形県",
+   "address": "山形県南陽市、山形県白鷹町",
+   "lat": 38.0768,
+   "lng": 140.0298,
+   "description": "連接赤湯與荒砥的地方鐵路，因沿線多賞花名勝而得名，荒砥附近行經明治時期的鐵橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E9%89%84%E9%81%93%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E9%95%B7%E4%BA%95%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Yamagata Railway Flower Nagai Line",
+     "description": "A local line from Akayu to Arato, named for the many flower spots along it, which crosses a Meiji-era iron bridge near Arato."
+    },
+    "zh-Hant": {
+     "description": "連接赤湯與荒砥的地方鐵路，因沿線多賞花名勝而得名，荒砥附近行經明治時期的鐵橋。"
+    },
+    "zh-Hans": {
+     "description": "连接赤汤与荒砥的地方铁路，因沿线多赏花名胜而得名，荒砥附近行经明治时期的铁桥。"
+    },
+    "ja": {
+     "description": "赤湯と荒砥を結ぶローカル線。沿線に花の名所が多いことが名の由来で、荒砥の近くでは明治の鉄橋を渡る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-014",
+   "name": "会津鉄道会津線",
+   "prefecture": "福島県",
+   "address": "福島県会津若松市、福島県南会津町",
+   "lat": 37.26652,
+   "lng": 139.89017,
+   "description": "連接會津若松與南會津町的第三部門鐵路，附設榻榻米座席與小火車車廂的觀光列車行駛其間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E9%89%84%E9%81%93%E4%BC%9A%E6%B4%A5%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Aizu Railway Aizu Line",
+     "description": "A line south from Aizuwakamatsu with a sightseeing train that combines tatami seating and an open-air carriage."
+    },
+    "zh-Hant": {
+     "description": "連接會津若松與南會津町的第三部門鐵路，附設榻榻米座席與小火車車廂的觀光列車行駛其間。"
+    },
+    "zh-Hans": {
+     "description": "连接会津若松与南会津町的第三部门铁路，附设榻榻米座席与小火车车厢的观光列车行驶其间。"
+    },
+    "ja": {
+     "description": "西若松と会津高原尾瀬口を結ぶ第三セクターの路線。お座敷とトロッコの「お座トロ展望列車」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-015",
+   "name": "福島交通飯坂線",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.7873,
+   "lng": 140.43967,
+   "description": "連結福島車站與飯坂溫泉車站的9.2公里電車路線，當地暱稱「飯坂電車」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E4%BA%A4%E9%80%9A%E9%A3%AF%E5%9D%82%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Iizaka Line",
+     "description": "A 9.2 km electric line from Fukushima Station to the hot spring town of Iizaka, known locally as the Iizaka Densha."
+    },
+    "zh-Hant": {
+     "description": "連結福島車站與飯坂溫泉車站的9.2公里電車路線，當地暱稱「飯坂電車」。"
+    },
+    "zh-Hans": {
+     "description": "连结福岛车站与饭坂温泉车站的9.2公里电车路线，当地暱称「饭坂电车」。"
+    },
+    "ja": {
+     "description": "福島駅と飯坂温泉駅を結ぶ9.2kmの電車。「飯坂電車」の愛称で親しまれる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-016",
+   "name": "JR水郡線",
+   "prefecture": "茨城県・福島県",
+   "address": "茨城県水戸市、福島県郡山市",
+   "lat": 36.85001,
+   "lng": 140.39562,
+   "description": "連結水戶與郡山市安積永盛的鐵路，另有通往常陸太田的支線，愛稱「奧久慈清流線」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%83%A1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Suigun Line",
+     "description": "A line from Mito to Asaka-Nagamori in Koriyama, with a branch to Hitachi-Ota, nicknamed the Okukuji Seiryu (Clear Stream) Line."
+    },
+    "zh-Hant": {
+     "description": "連結水戶與郡山市安積永盛的鐵路，另有通往常陸太田的支線，愛稱「奧久慈清流線」。"
+    },
+    "zh-Hans": {
+     "description": "连结水户与郡山市安积永盛的铁路，另有通往常陆太田的支线，爱称「奥久慈清流线」。"
+    },
+    "ja": {
+     "description": "水戸と郡山市の安積永盛を結ぶ路線。常陸太田への支線もある。愛称は「奥久慈清流ライン」。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-017",
+   "name": "JR磐越西線",
+   "prefecture": "福島県・新潟県",
+   "address": "福島県郡山市、新潟県新潟市",
+   "lat": 37.6439,
+   "lng": 139.8683,
+   "description": "由郡山經會津若松通往新潟縣新津的鐵路，會津若松以西暱稱「森林、水與浪漫的鐵道」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E8%B6%8A%E8%A5%BF%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Ban'etsu West Line",
+     "description": "A line from Koriyama to Niitsu in Niigata; the stretch west of Aizuwakamatsu is nicknamed the railway of forest, water and romance."
+    },
+    "zh-Hant": {
+     "description": "由郡山經會津若松通往新潟縣新津的鐵路，會津若松以西暱稱「森林、水與浪漫的鐵道」。"
+    },
+    "zh-Hans": {
+     "description": "由郡山经会津若松通往新潟县新津的铁路，会津若松以西暱称「森林、水与浪漫的铁道」。"
+    },
+    "ja": {
+     "description": "郡山から会津若松を経て新潟県の新津へ至る路線。会津若松から先は「森と水とロマンの鉄道」の愛称をもつ。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-018",
+   "name": "ひたちなか海浜鉄道",
+   "prefecture": "茨城県",
+   "address": "茨城県ひたちなか市",
+   "lat": 36.34508,
+   "lng": 140.58812,
+   "description": "由勝田車站經那珂湊通往阿字浦的14.3公里地方鐵路，1913年開通首段。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%81%9F%E3%81%A1%E3%81%AA%E3%81%8B%E6%B5%B7%E6%B5%9C%E9%89%84%E9%81%93%E6%B9%8A%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hitachinaka Seaside Railway",
+     "description": "A 14.3 km local line from Katsuta through Nakaminato to Ajigaura, first opened in 1913."
+    },
+    "zh-Hant": {
+     "description": "由勝田車站經那珂湊通往阿字浦的14.3公里地方鐵路，1913年開通首段。"
+    },
+    "zh-Hans": {
+     "description": "由胜田车站经那珂凑通往阿字浦的14.3公里地方铁路，1913年开通首段。"
+    },
+    "ja": {
+     "description": "勝田駅から那珂湊を経て阿字ヶ浦へ向かう14.3kmの路線。1913年に勝田と那珂湊の間で開業した。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-019",
+   "name": "真岡鐵道",
+   "prefecture": "茨城県・栃木県",
+   "address": "茨城県筑西市、栃木県茂木町",
+   "lat": 36.45362,
+   "lng": 140.0486,
+   "description": "連結下館與茂木的41.9公里鐵路，以週末假日為主行駛蒸汽火車「SL真岡號」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E5%B2%A1%E9%90%B5%E9%81%93%E7%9C%9F%E5%B2%A1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Moka Railway",
+     "description": "A 41.9 km line from Shimodate to Motegi, where the SL Moka steam train runs mainly on weekends and holidays."
+    },
+    "zh-Hant": {
+     "description": "連結下館與茂木的41.9公里鐵路，以週末假日為主行駛蒸汽火車「SL真岡號」。"
+    },
+    "zh-Hans": {
+     "description": "连结下馆与茂木的41.9公里铁路，以周末假日为主行驶蒸汽火车「SL真冈号」。"
+    },
+    "ja": {
+     "description": "下館と茂木を結ぶ41.9kmの路線。土日祝日を中心に蒸気機関車の「SLもおか」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-020",
+   "name": "JR両毛線",
+   "prefecture": "栃木県・群馬県",
+   "address": "栃木県小山市、群馬県前橋市",
+   "lat": 36.34727,
+   "lng": 139.41122,
+   "description": "連結小山與新前橋的84.4公里鐵路，原為運送兩毛地區的生絲與桐生織等絲織品而建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%A1%E6%AF%9B%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Ryomo Line",
+     "description": "An 84.4 km line from Oyama to Shin-Maebashi, first built to carry raw silk and silk fabrics such as Kiryu weaving."
+    },
+    "zh-Hant": {
+     "description": "連結小山與新前橋的84.4公里鐵路，原為運送兩毛地區的生絲與桐生織等絲織品而建。"
+    },
+    "zh-Hans": {
+     "description": "连结小山与新前桥的84.4公里铁路，原为运送两毛地区的生丝与桐生织等丝织品而建。"
+    },
+    "ja": {
+     "description": "小山と新前橋を結ぶ84.4kmの路線。もとは生糸や桐生織などの絹織物を運ぶために造られた。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-021",
+   "name": "わたらせ渓谷鐵道",
+   "prefecture": "群馬県・栃木県",
+   "address": "群馬県桐生市、栃木県日光市",
+   "lat": 36.53742,
+   "lng": 139.35634,
+   "description": "沿渡良瀨川溪谷行駛的44.1公里鐵路，前身為足尾銅山運送礦石的路線，亦有觀光小火車行駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%9F%E3%82%89%E3%81%9B%E6%B8%93%E8%B0%B7%E9%90%B5%E9%81%93%E3%82%8F%E3%81%9F%E3%82%89%E3%81%9B%E6%B8%93%E8%B0%B7%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Watarase Keikoku Railway",
+     "description": "A 44.1 km line up the Watarase gorge, built to haul ore from the Ashio Copper Mine, now with open-air sightseeing trains."
+    },
+    "zh-Hant": {
+     "description": "沿渡良瀨川溪谷行駛的44.1公里鐵路，前身為足尾銅山運送礦石的路線，亦有觀光小火車行駛。"
+    },
+    "zh-Hans": {
+     "description": "沿渡良濑川溪谷行驶的44.1公里铁路，前身为足尾铜山运送矿石的路线，亦有观光小火车行驶。"
+    },
+    "ja": {
+     "description": "渡良瀬川の渓谷に沿う44.1kmの路線。足尾銅山の鉱石を運ぶ鉄道が前身で、トロッコ列車も走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-022",
+   "name": "JR上越線",
+   "prefecture": "群馬県・新潟県",
+   "address": "群馬県高崎市、新潟県長岡市",
+   "lat": 36.87475,
+   "lng": 138.8622,
+   "description": "連結高崎與新潟縣長岡市宮內，以清水隧道與前後兩處螺旋隧道穿越縣境山脈，1931年全線通車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%B6%8A%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Joetsu Line",
+     "description": "A line from Takasaki into Niigata, completed in 1931, crossing the mountains by a long tunnel with a spiral loop on each side."
+    },
+    "zh-Hant": {
+     "description": "連結高崎與新潟縣長岡市宮內，以清水隧道與前後兩處螺旋隧道穿越縣境山脈，1931年全線通車。"
+    },
+    "zh-Hans": {
+     "description": "连结高崎与新潟县长冈市宫内，以清水隧道与前后两处螺旋隧道穿越县境山脉，1931年全线通车。"
+    },
+    "ja": {
+     "description": "高崎と新潟県長岡市の宮内を結ぶ路線。清水トンネルとその前後のループ線で県境の山を越え、1931年に全通した。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-023",
+   "name": "上信電鉄",
+   "prefecture": "群馬県",
+   "address": "群馬県高崎市、群馬県下仁田町",
+   "lat": 36.25629,
+   "lng": 138.92968,
+   "description": "1897年開業、連結高崎與下仁田的33.7公里鐵路，途經世界遺產富岡製絲廠最近的車站。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E4%BF%A1%E9%9B%BB%E9%89%84%E4%B8%8A%E4%BF%A1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Joshin Line",
+     "description": "A 33.7 km line opened in 1897 from Takasaki to Shimonita, passing the station for the Tomioka Silk Mill."
+    },
+    "zh-Hant": {
+     "description": "1897年開業、連結高崎與下仁田的33.7公里鐵路，途經世界遺產富岡製絲廠最近的車站。"
+    },
+    "zh-Hans": {
+     "description": "1897年开业、连结高崎与下仁田的33.7公里铁路，途经世界遗产富冈制丝厂最近的车站。"
+    },
+    "ja": {
+     "description": "1897年に開業した、高崎と下仁田を結ぶ33.7kmの路線。世界遺産の富岡製糸場への最寄り駅を通る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-024",
+   "name": "秩父鉄道",
+   "prefecture": "埼玉県",
+   "address": "埼玉県羽生市、埼玉県秩父市",
+   "lat": 36.11774,
+   "lng": 139.19394,
+   "description": "連結羽生與三峰口的秩父本線，沿途經過長瀞，有蒸氣列車「SL Paleo Express」運行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%A9%E7%88%B6%E9%89%84%E9%81%93%E7%A7%A9%E7%88%B6%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Chichibu Railway",
+     "description": "The line from Hanyu to Mitsumineguchi by way of Nagatoro, on which the steam-hauled SL Paleo Express also runs."
+    },
+    "zh-Hant": {
+     "description": "連結羽生與三峰口的秩父本線，沿途經過長瀞，有蒸氣列車「SL Paleo Express」運行。"
+    },
+    "zh-Hans": {
+     "description": "连结羽生与三峰口的秩父本线，沿途经过长瀞，有蒸气列车「SL Paleo Express」运行。"
+    },
+    "ja": {
+     "description": "羽生駅と三峰口駅を結ぶ秩父本線。長瀞を通り、蒸気機関車が牽く「SLパレオエクスプレス」も走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-025",
+   "name": "いすみ線",
+   "prefecture": "千葉県",
+   "address": "千葉県いすみ市、千葉県大多喜町",
+   "lat": 35.2865,
+   "lng": 140.24379,
+   "description": "連結大原與上總中野的鄉間鐵道，沿線有櫻花與大多喜城景致，2024年10月因出軌事故全線停駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%99%E3%81%BF%E9%89%84%E9%81%93%E3%81%84%E3%81%99%E3%81%BF%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Isumi Line",
+     "description": "A rural line passing cherry trees and Otaki Castle. A derailment in October 2024 halted all trains."
+    },
+    "zh-Hant": {
+     "description": "連結大原與上總中野的鄉間鐵道，沿線有櫻花與大多喜城景致，2024年10月因出軌事故全線停駛。"
+    },
+    "zh-Hans": {
+     "description": "连结大原与上总中野的乡间铁道，沿线有樱花与大多喜城景致，2024年10月因出轨事故全线停驶。"
+    },
+    "ja": {
+     "description": "大原と上総中野を結ぶ鉄道。桜並木や大多喜城の眺めで知られる。2024年10月の脱線事故で全線運休となった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-026",
+   "name": "小湊鐵道",
+   "prefecture": "千葉県",
+   "address": "千葉県市原市、千葉県大多喜町",
+   "lat": 35.3814,
+   "lng": 140.16517,
+   "description": "連結五井與上總中野的非電氣化單線鐵道，保留老車站風情，並有觀光小火車行駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B9%8A%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kominato Railway",
+     "description": "A single-track diesel line with old-fashioned stations and an open-air sightseeing train through the hills."
+    },
+    "zh-Hant": {
+     "description": "連結五井與上總中野的非電氣化單線鐵道，保留老車站風情，並有觀光小火車行駛。"
+    },
+    "zh-Hans": {
+     "description": "连结五井与上总中野的非电气化单线铁道，保留老车站风情，并有观光小火车行驶。"
+    },
+    "ja": {
+     "description": "五井と上総中野を結ぶ非電化単線の鉄道。古い駅舎が残り、里山をトロッコ列車が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-027",
+   "name": "銚子電気鉄道",
+   "prefecture": "千葉県",
+   "address": "千葉県銚子市",
+   "lat": 35.72544,
+   "lng": 140.85984,
+   "description": "連結銚子與外川、全長6.4公里的小鐵道，1923年開業，途經犬吠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Choshi Electric Railway",
+     "description": "A tiny 6.4 km railway from Choshi to Tokawa by way of Inubo, opened in 1923."
+    },
+    "zh-Hant": {
+     "description": "連結銚子與外川、全長6.4公里的小鐵道，1923年開業，途經犬吠。"
+    },
+    "zh-Hans": {
+     "description": "连结铫子与外川、全长6.4公里的小铁道，1923年开业，途经犬吠。"
+    },
+    "ja": {
+     "description": "銚子と外川を結ぶ全長6.4kmの小さな鉄道。1923年に開業し、犬吠を通る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-028",
+   "name": "JR青梅線",
+   "prefecture": "東京都",
+   "address": "東京都立川市、東京都奥多摩町",
+   "lat": 35.79041,
+   "lng": 139.25833,
+   "description": "全長37公里、連結立川與奧多摩的路線，青梅以西暱稱「東京冒險線」，駛入山區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Ome Line",
+     "description": "A 37 km line from Tachikawa to Okutama. The stretch beyond Ome is nicknamed the Tokyo Adventure Line."
+    },
+    "zh-Hant": {
+     "description": "全長37公里、連結立川與奧多摩的路線，青梅以西暱稱「東京冒險線」，駛入山區。"
+    },
+    "zh-Hans": {
+     "description": "全长37公里、连结立川与奥多摩的路线，青梅以西暱称「东京冒险线」，驶入山区。"
+    },
+    "ja": {
+     "description": "立川と奥多摩を結ぶ37kmの路線。青梅から先は「東京アドベンチャーライン」の愛称で呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-029",
+   "name": "都電荒川線",
+   "prefecture": "東京都",
+   "address": "東京都荒川区、東京都新宿区",
+   "lat": 35.75266,
+   "lng": 139.73837,
+   "description": "三之輪橋至早稻田的12.2公里路面電車，為唯一留存的都電，沿線可賞薔薇與櫻花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E9%9B%BB%E8%8D%92%E5%B7%9D%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Toden Arakawa Line",
+     "description": "The last of Tokyo's city tram lines, running 12.2 km past roses and cherry trees from Minowabashi to Waseda."
+    },
+    "zh-Hant": {
+     "description": "三之輪橋至早稻田的12.2公里路面電車，為唯一留存的都電，沿線可賞薔薇與櫻花。"
+    },
+    "zh-Hans": {
+     "description": "三之轮桥至早稻田的12.2公里路面电车，为唯一留存的都电，沿线可赏蔷薇与樱花。"
+    },
+    "ja": {
+     "description": "三ノ輪橋と早稲田を結ぶ12.2kmの路面電車。唯一残る都電で、沿線はバラや桜でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-030",
+   "name": "江ノ島電鉄",
+   "prefecture": "神奈川県",
+   "address": "神奈川県藤沢市、神奈川県鎌倉市",
+   "lat": 35.30672,
+   "lng": 139.50059,
+   "description": "連接藤澤與鎌倉的10公里單線鐵路，部分路段在馬路上與汽車並行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%83%8E%E5%B3%B6%E9%9B%BB%E9%89%84%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Enoshima Electric Railway (Enoden)",
+     "description": "A 10 km single-track line between Fujisawa and Kamakura that runs along the street for part of the way."
+    },
+    "zh-Hant": {
+     "description": "連接藤澤與鎌倉的10公里單線鐵路，部分路段在馬路上與汽車並行。"
+    },
+    "zh-Hans": {
+     "description": "连接藤泽与镰仓的10公里单线铁路，部分路段在马路上与汽车并行。"
+    },
+    "ja": {
+     "description": "藤沢と鎌倉を結ぶ全長10kmの単線。腰越と江ノ島の間では道路の上を走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-031",
+   "name": "箱根登山鉄道",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市、神奈川県箱根町",
+   "lat": 35.23865,
+   "lng": 139.07402,
+   "description": "日本坡度最陡的黏著式鐵路，最大達千分之80，自小田原駛往箱根強羅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E6%80%A5%E7%AE%B1%E6%A0%B9%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hakone Tozan Railway",
+     "description": "A mountain railway to Gora in Hakone, climbing gradients of 8 percent, the steepest in Japan without a rack."
+    },
+    "zh-Hant": {
+     "description": "日本坡度最陡的黏著式鐵路，最大達千分之80，自小田原駛往箱根強羅。"
+    },
+    "zh-Hans": {
+     "description": "日本坡度最陡的黏著式铁路，最大达千分之80，自小田原驶往箱根强罗。"
+    },
+    "ja": {
+     "description": "小田原と強羅を結ぶ登山鉄道。勾配は最大80‰で、レールと車輪の摩擦だけで登る鉄道では日本一急。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-032",
+   "name": "JR御殿場線",
+   "prefecture": "神奈川県・静岡県",
+   "address": "神奈川県小田原市、静岡県沼津市",
+   "lat": 35.33297,
+   "lng": 138.98153,
+   "description": "自國府津經御殿場至沼津，1934年丹那隧道通車前為東海道本線，沿途可望富士山。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Gotemba Line",
+     "description": "A line from Kozu to Numazu by way of Gotemba, with views of Mount Fuji. It was part of the Tokaido main line until 1934."
+    },
+    "zh-Hant": {
+     "description": "自國府津經御殿場至沼津，1934年丹那隧道通車前為東海道本線，沿途可望富士山。"
+    },
+    "zh-Hans": {
+     "description": "自国府津经御殿场至沼津，1934年丹那隧道通车前为东海道本线，沿途可望富士山。"
+    },
+    "ja": {
+     "description": "国府津から御殿場を経て沼津へ至る路線。1934年に丹那トンネルが開通するまでは東海道本線だった。車窓に富士山を望む。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-033",
+   "name": "JR大糸線",
+   "prefecture": "長野県・新潟県",
+   "address": "長野県松本市、新潟県糸魚川市",
+   "lat": 36.63694,
+   "lng": 137.84136,
+   "description": "沿北阿爾卑斯東麓行駛的鐵道，連結松本與新潟縣的日本海側，途經仁科三湖與白馬。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%B3%B8%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Oito Line",
+     "description": "A line along the eastern side of the Northern Alps from Matsumoto to Itoigawa, by way of the Nishina Lakes and Hakuba."
+    },
+    "zh-Hant": {
+     "description": "沿北阿爾卑斯東麓行駛的鐵道，連結松本與新潟縣的日本海側，途經仁科三湖與白馬。"
+    },
+    "zh-Hans": {
+     "description": "沿北阿尔卑斯东麓行驶的铁道，连结松本与新潟县的日本海侧，途经仁科三湖与白马。"
+    },
+    "ja": {
+     "description": "松本と糸魚川を結び、北アルプスの東側を走る路線。仁科三湖や白馬への足でもある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-034",
+   "name": "富士急行線",
+   "prefecture": "山梨県",
+   "address": "山梨県大月市、山梨県富士河口湖町",
+   "lat": 35.53633,
+   "lng": 138.87093,
+   "description": "自大月站駛往富士山北麓河口湖站的鐵道，號稱「離富士山最近的鐵路」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E9%BA%93%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93%E5%AF%8C%E5%A3%AB%E6%80%A5%E8%A1%8C%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Fujikyuko Line",
+     "description": "A line climbing from Otsuki to Lake Kawaguchi that calls itself the railway closest to Mount Fuji."
+    },
+    "zh-Hant": {
+     "description": "自大月站駛往富士山北麓河口湖站的鐵道，號稱「離富士山最近的鐵路」。"
+    },
+    "zh-Hans": {
+     "description": "自大月站驶往富士山北麓河口湖站的铁道，号称「离富士山最近的铁路」。"
+    },
+    "ja": {
+     "description": "大月駅から富士山北麓の河口湖駅まで登る路線。「富士山に一番近い鉄道」をうたう。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-035",
+   "name": "JR小海線",
+   "prefecture": "山梨県・長野県",
+   "address": "山梨県北杜市、長野県小諸市",
+   "lat": 36.0612,
+   "lng": 138.4705,
+   "description": "連結小淵澤與小諸的高原鐵道，清里與野邊山之間標高1375公尺處為JR全線最高點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%B7%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Koumi Line",
+     "description": "A highland line from Kobuchizawa to Komoro that passes the highest point on any JR railway, at 1,375 m."
+    },
+    "zh-Hant": {
+     "description": "連結小淵澤與小諸的高原鐵道，清里與野邊山之間標高1375公尺處為JR全線最高點。"
+    },
+    "zh-Hans": {
+     "description": "连结小渊泽与小诸的高原铁道，清里与野边山之间标高1375公尺处为JR全线最高点。"
+    },
+    "ja": {
+     "description": "小淵沢と小諸を結ぶ高原の路線。清里駅と野辺山駅の間に、標高1375mのJR最高地点がある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-036",
+   "name": "上田電鉄別所線",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.36297,
+   "lng": 138.21735,
+   "description": "連結上田與別所溫泉的地方鐵道，以昔日「圓窗電車」為象徵，2021年修復鐵橋後全線通車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E9%9B%BB%E9%89%84%E5%88%A5%E6%89%80%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Bessho Line",
+     "description": "A local line from Ueda to Bessho Onsen, known for its old round-window trains. Its storm-damaged bridge reopened in 2021."
+    },
+    "zh-Hant": {
+     "description": "連結上田與別所溫泉的地方鐵道，以昔日「圓窗電車」為象徵，2021年修復鐵橋後全線通車。"
+    },
+    "zh-Hans": {
+     "description": "连结上田与别所温泉的地方铁道，以昔日「圆窗电车」为象征，2021年修复铁桥后全线通车。"
+    },
+    "ja": {
+     "description": "上田と別所温泉を結ぶ路線。「丸窓電車」で知られ、台風で崩れた千曲川の鉄橋は2021年に復旧した。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-037",
+   "name": "JR飯田線",
+   "prefecture": "愛知県・長野県・静岡県",
+   "address": "愛知県豊橋市、長野県辰野町、静岡県浜松市",
+   "lat": 35.27367,
+   "lng": 137.8536,
+   "description": "連接豐橋與長野縣辰野、全長195.7公里的山線鐵路，沿天龍川溪谷行駛，沿途有小和田等祕境車站。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Iida Line",
+     "description": "A 195.7 km line from Toyohashi to Tatsuno that winds through the Tenryu River gorge, past remote stations such as Kowada."
+    },
+    "zh-Hant": {
+     "description": "連接豐橋與長野縣辰野、全長195.7公里的山線鐵路，沿天龍川溪谷行駛，沿途有小和田等祕境車站。"
+    },
+    "zh-Hans": {
+     "description": "连接丰桥与长野县辰野、全长195.7公里的山线铁路，沿天龙川溪谷行驶，沿途有小和田等秘境车站。"
+    },
+    "ja": {
+     "description": "豊橋と辰野を結ぶ195.7kmの路線。天竜川の険しい渓谷を縫い、小和田駅などの秘境駅がある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-038",
+   "name": "しなの鉄道",
+   "prefecture": "長野県",
+   "address": "長野県軽井沢町、長野県長野市",
+   "lat": 36.354,
+   "lng": 138.329,
+   "description": "1997年新幹線通車時由JR信越本線分離的鐵道，連結輕井澤與長野一帶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%AE%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Shinano Railway",
+     "description": "A line from Karuizawa towards Nagano, taken over from JR when the bullet train opened in 1997."
+    },
+    "zh-Hant": {
+     "description": "1997年新幹線通車時由JR信越本線分離的鐵道，連結輕井澤與長野一帶。"
+    },
+    "zh-Hans": {
+     "description": "1997年新干线通车时由JR信越本线分离的铁道，连结轻井泽与长野一带。"
+    },
+    "ja": {
+     "description": "1997年の新幹線開業に伴い、JR信越本線から引き継がれた路線。軽井沢と長野方面を結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-039",
+   "name": "黒部峡谷鉄道",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.76713,
+   "lng": 137.63375,
+   "description": "行駛於宇奈月至櫸平間20.1公里的窄軌小火車，原為興建水力發電設施的專用鐵道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E5%B3%A1%E8%B0%B7%E9%89%84%E9%81%93%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kurobe Gorge Railway",
+     "description": "A narrow-gauge trolley train running 20.1 km along the Kurobe River, first built for hydroelectric works."
+    },
+    "zh-Hant": {
+     "description": "行駛於宇奈月至櫸平間20.1公里的窄軌小火車，原為興建水力發電設施的專用鐵道。"
+    },
+    "zh-Hans": {
+     "description": "行驶于宇奈月至榉平间20.1公里的窄轨小火车，原为兴建水力发电设施的专用铁道。"
+    },
+    "ja": {
+     "description": "宇奈月と欅平を結ぶ全長20.1kmのトロッコ電車。もとは黒部川の電源開発のための鉄道だった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-040",
+   "name": "富山地方鉄道",
+   "prefecture": "富山県",
+   "address": "富山県富山市、富山県黒部市、富山県立山町",
+   "lat": 36.76207,
+   "lng": 137.33989,
+   "description": "以富山市為起點，通往宇奈月溫泉與立山等地的私鐵路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%9C%B0%E6%96%B9%E9%89%84%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Toyama Chiho Railway",
+     "description": "A private railway running from Toyama to Unazuki Onsen, Tateyama and elsewhere in the region."
+    },
+    "zh-Hant": {
+     "description": "以富山市為起點，通往宇奈月溫泉與立山等地的私鐵路線。"
+    },
+    "zh-Hans": {
+     "description": "以富山市为起点，通往宇奈月温泉与立山等地的私铁路线。"
+    },
+    "ja": {
+     "description": "富山市から宇奈月温泉や立山などへ向かう私鉄。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-041",
+   "name": "のと鉄道七尾線",
+   "prefecture": "石川県",
+   "address": "石川県七尾市、石川県穴水町",
+   "lat": 37.10916,
+   "lng": 136.85335,
+   "description": "連接七尾與穴水的33公里鐵路，行駛觀光列車「能登里山里海號」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%AE%E3%81%A8%E9%89%84%E9%81%93%E4%B8%83%E5%B0%BE%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Noto Railway Nanao Line",
+     "description": "A 33 km line between Nanao and Anamizu on the Noto Peninsula, with a sightseeing train."
+    },
+    "zh-Hant": {
+     "description": "連接七尾與穴水的33公里鐵路，行駛觀光列車「能登里山里海號」。"
+    },
+    "zh-Hans": {
+     "description": "连接七尾与穴水的33公里铁路，行驶观光列车「能登里山里海号」。"
+    },
+    "ja": {
+     "description": "七尾と穴水を結ぶ33kmの路線。観光列車「のと里山里海号」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-042",
+   "name": "北陸鉄道石川線・浅野川線",
+   "prefecture": "石川県",
+   "address": "石川県金沢市、石川県白山市、石川県内灘町",
+   "lat": 36.51859,
+   "lng": 136.61888,
+   "description": "連接金澤與近郊的兩條私鐵路線，石川線通往鶴來，淺野川線通往內灘。",
+   "source_url": "https://j100s.com/localline.html",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hokuriku Railroad Ishikawa and Asanogawa Lines",
+     "description": "Two short private lines from Kanazawa: the Ishikawa Line to Tsurugi and the Asanogawa Line to Uchinada."
+    },
+    "zh-Hant": {
+     "description": "連接金澤與近郊的兩條私鐵路線，石川線通往鶴來，淺野川線通往內灘。"
+    },
+    "zh-Hans": {
+     "description": "连接金泽与近郊的两条私铁路线，石川线通往鹤来，浅野川线通往内滩。"
+    },
+    "ja": {
+     "description": "金沢と近郊を結ぶ二つの私鉄路線。石川線は鶴来へ、浅野川線は内灘へ向かう。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-043",
+   "name": "えちぜん鉄道三国芦原線",
+   "prefecture": "福井県",
+   "address": "福井県福井市、福井県坂井市",
+   "lat": 36.18666,
+   "lng": 136.20389,
+   "description": "連結福井口與三國港的越前鐵道路線，沿途可通往蘆原溫泉與東尋坊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%A1%E3%81%9C%E3%82%93%E9%89%84%E9%81%93%E4%B8%89%E5%9B%BD%E8%8A%A6%E5%8E%9F%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Mikuni Awara Line",
+     "description": "An Echizen Railway line from Fukuiguchi to Mikuni-Minato, serving Awara Onsen and the Tojinbo cliffs."
+    },
+    "zh-Hant": {
+     "description": "連結福井口與三國港的越前鐵道路線，沿途可通往蘆原溫泉與東尋坊。"
+    },
+    "zh-Hans": {
+     "description": "连结福井口与三国港的越前铁道路线，沿途可通往芦原温泉与东寻坊。"
+    },
+    "ja": {
+     "description": "福井口と三国港を結ぶえちぜん鉄道の路線。沿線に芦原温泉や東尋坊がある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-044",
+   "name": "福井鉄道福武線",
+   "prefecture": "福井県",
+   "address": "福井県越前市、福井県福井市",
+   "lat": 35.98908,
+   "lng": 136.19377,
+   "description": "連結越前市與福井市的鐵道，進入福井市區後行駛於路面軌道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E9%89%84%E9%81%93%E7%A6%8F%E6%AD%A6%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Fukui Railway Fukubu Line",
+     "description": "A line linking Echizen City and Fukui, where the trains run along the streets as trams."
+    },
+    "zh-Hant": {
+     "description": "連結越前市與福井市的鐵道，進入福井市區後行駛於路面軌道。"
+    },
+    "zh-Hans": {
+     "description": "连结越前市与福井市的铁道，进入福井市区后行驶于路面轨道。"
+    },
+    "ja": {
+     "description": "越前市と福井市を結ぶ路線。福井の市街地では道路上の併用軌道を走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-045",
+   "name": "明知鉄道",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.38693,
+   "lng": 137.43732,
+   "description": "惠那至明智約25公里的地方鐵路，翻越兩座山嶺，坡陡彎急，也有供應寒天料理的觀光列車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%A5%E9%89%84%E9%81%93%E6%98%8E%E7%9F%A5%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Akechi Railway",
+     "description": "A 25 km line from Ena to Akechi with steep grades and tight curves over two passes, known for a train serving meals made with agar."
+    },
+    "zh-Hant": {
+     "description": "惠那至明智約25公里的地方鐵路，翻越兩座山嶺，坡陡彎急，也有供應寒天料理的觀光列車。"
+    },
+    "zh-Hans": {
+     "description": "惠那至明智约25公里的地方铁路，翻越两座山岭，坡陡弯急，也有供应寒天料理的观光列车。"
+    },
+    "ja": {
+     "description": "恵那と明智を結ぶ約25kmの路線。二つの峠を越える急勾配と急カーブが続き、寒天列車などの企画列車も走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-046",
+   "name": "樽見鉄道",
+   "prefecture": "岐阜県",
+   "address": "岐阜県大垣市、岐阜県本巣市",
+   "lat": 35.48755,
+   "lng": 136.67004,
+   "description": "連接大垣與本巢市樽見的34.5公里鐵路，沿根尾川溪谷行駛，春天是前往淡墨櫻賞花的路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A8%BD%E8%A6%8B%E9%89%84%E9%81%93%E6%A8%BD%E8%A6%8B%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Tarumi Railway",
+     "description": "A 34.5 km line from Ogaki to Tarumi along the Neo River valley, busy in spring with visitors to the Usuzumi cherry tree."
+    },
+    "zh-Hant": {
+     "description": "連接大垣與本巢市樽見的34.5公里鐵路，沿根尾川溪谷行駛，春天是前往淡墨櫻賞花的路線。"
+    },
+    "zh-Hans": {
+     "description": "连接大垣与本巢市樽见的34.5公里铁路，沿根尾川溪谷行驶，春天是前往淡墨樱赏花的路线。"
+    },
+    "ja": {
+     "description": "大垣と本巣市の樽見を結ぶ34.5kmの路線。根尾川の渓谷に沿って走り、春は淡墨桜の花見客を運ぶ。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-047",
+   "name": "長良川鉄道",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃加茂市、岐阜県郡上市",
+   "lat": 35.63809,
+   "lng": 136.95,
+   "description": "美濃太田至北濃72.1公里的鐵路，自美濃市起沿長良川上行，有供應沿線食材料理的觀光列車「長良」號。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%89%AF%E5%B7%9D%E9%89%84%E9%81%93%E8%B6%8A%E7%BE%8E%E5%8D%97%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Nagaragawa Railway",
+     "description": "A 72.1 km line from Mino-Ota to Hokuno, following the Nagara River beyond the city of Mino, with a dining train called Nagara."
+    },
+    "zh-Hant": {
+     "description": "美濃太田至北濃72.1公里的鐵路，自美濃市起沿長良川上行，有供應沿線食材料理的觀光列車「長良」號。"
+    },
+    "zh-Hans": {
+     "description": "美浓太田至北浓72.1公里的铁路，自美浓市起沿长良川上行，有供应沿线食材料理的观光列车「长良」号。"
+    },
+    "ja": {
+     "description": "美濃太田と北濃を結ぶ72.1kmの路線。美濃市から先は長良川に沿い、食事を楽しめる観光列車「ながら」も走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-048",
+   "name": "伊豆急行",
+   "prefecture": "静岡県",
+   "address": "静岡県伊東市、静岡県下田市",
+   "lat": 34.82702,
+   "lng": 139.07569,
+   "description": "連接伊東與伊豆急下田，沿伊豆半島東岸行駛，片瀨白田至伊豆稻取一段緊鄰海岸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B1%86%E6%80%A5%E8%A1%8C%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Izu Kyuko Line",
+     "description": "A line down the east side of the Izu Peninsula from Ito to Shimoda, running almost at the water's edge near Izu-Inatori."
+    },
+    "zh-Hant": {
+     "description": "連接伊東與伊豆急下田，沿伊豆半島東岸行駛，片瀨白田至伊豆稻取一段緊鄰海岸。"
+    },
+    "zh-Hans": {
+     "description": "连接伊东与伊豆急下田，沿伊豆半岛东岸行驶，片濑白田至伊豆稻取一段紧邻海岸。"
+    },
+    "ja": {
+     "description": "伊東と伊豆急下田を結び、伊豆半島の東岸を走る。片瀬白田から伊豆稲取にかけては波打ち際に近い。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-049",
+   "name": "遠州鉄道鉄道線",
+   "prefecture": "静岡県",
+   "address": "静岡県浜松市",
+   "lat": 34.77669,
+   "lng": 137.77386,
+   "description": "連接新濱松與西鹿島的電車路線，以「赤電」的暱稱深受當地人喜愛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E5%B7%9E%E9%89%84%E9%81%93%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Enshu Railway Line",
+     "description": "A commuter line from Shin-Hamamatsu to Nishi-Kajima, affectionately called the Akaden, or red train."
+    },
+    "zh-Hant": {
+     "description": "連接新濱松與西鹿島的電車路線，以「赤電」的暱稱深受當地人喜愛。"
+    },
+    "zh-Hans": {
+     "description": "连接新滨松与西鹿岛的电车路线，以「赤电」的暱称深受当地人喜爱。"
+    },
+    "ja": {
+     "description": "新浜松と西鹿島を結ぶ電車。「赤電」の愛称で親しまれている。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-050",
+   "name": "大井川鐵道井川線",
+   "prefecture": "静岡県",
+   "address": "静岡県川根本町、静岡県静岡市",
+   "lat": 35.16805,
+   "lng": 138.18103,
+   "description": "沿大井川上游自千頭至井川25.5公里的鐵路，為克服千分之九十的陡坡，部分區間採日本唯一的齒軌鐵路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95%E5%B7%9D%E9%90%B5%E9%81%93%E4%BA%95%E5%B7%9D%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Oigawa Railway Ikawa Line",
+     "description": "A 25.5 km mountain line along the upper Oi River, with Japan's only rack-and-pinion section for a 9 percent grade."
+    },
+    "zh-Hant": {
+     "description": "沿大井川上游自千頭至井川25.5公里的鐵路，為克服千分之九十的陡坡，部分區間採日本唯一的齒軌鐵路。"
+    },
+    "zh-Hans": {
+     "description": "沿大井川上游自千头至井川25.5公里的铁路，为克服千分之九十的陡坡，部分区间采日本唯一的齿轨铁路。"
+    },
+    "ja": {
+     "description": "千頭と井川を結ぶ25.5kmの路線。90‰の急勾配を越えるため、一部に日本で唯一のアプト式を採用している。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-051",
+   "name": "岳南鉄道",
+   "prefecture": "静岡県",
+   "address": "静岡県富士市",
+   "lat": 35.1659,
+   "lng": 138.70562,
+   "description": "自吉原行經工廠林立地帶至岳南江尾的短程鐵路，2013年起由岳南電車營運，以關燈行駛的「夜景電車」聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%B3%E5%8D%97%E9%9B%BB%E8%BB%8A%E5%B2%B3%E5%8D%97%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Gakunan Railway",
+     "description": "A short line through the factory district of Fuji, run by Gakunan Densha since 2013 and known for its lights-out night view trains."
+    },
+    "zh-Hant": {
+     "description": "自吉原行經工廠林立地帶至岳南江尾的短程鐵路，2013年起由岳南電車營運，以關燈行駛的「夜景電車」聞名。"
+    },
+    "zh-Hans": {
+     "description": "自吉原行经工厂林立地带至岳南江尾的短程铁路，2013年起由岳南电车营运，以关灯行驶的「夜景电车」闻名。"
+    },
+    "ja": {
+     "description": "吉原から工場の並ぶ町を抜けて岳南江尾へ至る路線。2013年から岳南電車が運営し、車内灯を消して走る「夜景電車」が名物。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-052",
+   "name": "天竜浜名湖鉄道",
+   "prefecture": "静岡県",
+   "address": "静岡県掛川市、静岡県湖西市",
+   "lat": 34.83039,
+   "lng": 137.77362,
+   "description": "掛川至新所原67.7公里的鐵路，行經內陸與濱名湖北岸，原為東海道本線的替代路線而建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%AB%9C%E6%B5%9C%E5%90%8D%E6%B9%96%E9%89%84%E9%81%93%E5%A4%A9%E7%AB%9C%E6%B5%9C%E5%90%8D%E6%B9%96%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Tenryu Hamanako Railway",
+     "description": "A 67.7 km line through the countryside and around the north shore of Lake Hamana, built as a backup to the Tokaido Line."
+    },
+    "zh-Hant": {
+     "description": "掛川至新所原67.7公里的鐵路，行經內陸與濱名湖北岸，原為東海道本線的替代路線而建。"
+    },
+    "zh-Hans": {
+     "description": "挂川至新所原67.7公里的铁路，行经内陆与滨名湖北岸，原为东海道本线的替代路线而建。"
+    },
+    "ja": {
+     "description": "掛川と新所原を結ぶ67.7kmの路線。内陸を走り浜名湖の北岸をめぐる。もとは東海道本線の迂回路として造られた。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-053",
+   "name": "JR関西本線",
+   "prefecture": "愛知県・三重県・京都府・奈良県・大阪府",
+   "address": "愛知県名古屋市、三重県亀山市、京都府木津川市、奈良県奈良市、大阪府大阪市",
+   "lat": 34.789,
+   "lng": 136.12351,
+   "description": "自名古屋經龜山、奈良至大阪難波的鐵路，龜山以西的區間可欣賞木津川溪谷風光。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E8%A5%BF%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Kansai Main Line",
+     "description": "A line from Nagoya to Osaka's Namba by way of Kameyama and Nara, with a scenic stretch along the Kizu River gorge."
+    },
+    "zh-Hant": {
+     "description": "自名古屋經龜山、奈良至大阪難波的鐵路，龜山以西的區間可欣賞木津川溪谷風光。"
+    },
+    "zh-Hans": {
+     "description": "自名古屋经龟山、奈良至大阪难波的铁路，龟山以西的区间可欣赏木津川溪谷风光。"
+    },
+    "ja": {
+     "description": "名古屋から亀山、奈良を経て難波に至る路線。木津川の渓谷美を車窓から楽しめる区間がある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-054",
+   "name": "豊橋鉄道市内線東田本線",
+   "prefecture": "愛知県",
+   "address": "愛知県豊橋市",
+   "lat": 34.76582,
+   "lng": 137.40009,
+   "description": "東海地方唯一的路面電車，井原站附近有半徑11公尺、日本最急的鐵路彎道，也有可品嘗關東煮的電車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E9%89%84%E9%81%93%E6%9D%B1%E7%94%B0%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Toyohashi Streetcar (Azumada Main Line)",
+     "description": "The only streetcar left in the Tokai region, with Japan's tightest rail curve, 11 m in radius, and an oden party tram."
+    },
+    "zh-Hant": {
+     "description": "東海地方唯一的路面電車，井原站附近有半徑11公尺、日本最急的鐵路彎道，也有可品嘗關東煮的電車。"
+    },
+    "zh-Hans": {
+     "description": "东海地方唯一的路面电车，井原站附近有半径11公尺、日本最急的铁路弯道，也有可品尝关东煮的电车。"
+    },
+    "ja": {
+     "description": "東海地方で唯一の路面電車。井原には日本一急な半径11mのカーブがあり、「おでんしゃ」などの企画電車も走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-055",
+   "name": "三岐鉄道北勢線",
+   "prefecture": "三重県",
+   "address": "三重県桑名市、三重県いなべ市",
+   "lat": 35.07789,
+   "lng": 136.58757,
+   "description": "連接西桑名與阿下喜的20.4公里鐵道，軌距僅762公釐，是日本所剩不多的窄軌客運路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B2%90%E9%89%84%E9%81%93%E5%8C%97%E5%8B%A2%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Sangi Railway Hokusei Line",
+     "description": "A 20.4 km line from Nishi-Kuwana to Ageki, one of the few 762 mm narrow-gauge railways still running in Japan."
+    },
+    "zh-Hant": {
+     "description": "連接西桑名與阿下喜的20.4公里鐵道，軌距僅762公釐，是日本所剩不多的窄軌客運路線。"
+    },
+    "zh-Hans": {
+     "description": "连接西桑名与阿下喜的20.4公里铁道，轨距仅762公厘，是日本所剩不多的窄轨客运路线。"
+    },
+    "ja": {
+     "description": "西桑名と阿下喜を結ぶ20.4kmの路線。日本でも数少ない軌間762mmのナローゲージ鉄道。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-056",
+   "name": "近江鉄道本線",
+   "prefecture": "滋賀県",
+   "address": "滋賀県米原市、滋賀県甲賀市",
+   "lat": 35.11449,
+   "lng": 136.19485,
+   "description": "縱貫滋賀縣湖東地區、連接米原與貴生川的47.7公里私鐵路線，由舊彥根藩士與近江商人發起創設。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E9%89%84%E9%81%93%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Ohmi Railway Main Line",
+     "description": "A 47.7 km private railway from Maibara to Kibukawa, begun by former Hikone samurai and Omi merchants."
+    },
+    "zh-Hant": {
+     "description": "縱貫滋賀縣湖東地區、連接米原與貴生川的47.7公里私鐵路線，由舊彥根藩士與近江商人發起創設。"
+    },
+    "zh-Hans": {
+     "description": "纵贯滋贺县湖东地区、连接米原与贵生川的47.7公里私铁路线，由旧彦根藩士与近江商人发起创设。"
+    },
+    "ja": {
+     "description": "米原と貴生川を結ぶ47.7kmの私鉄路線。旧彦根藩士と近江商人の発起に始まる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-057",
+   "name": "信楽高原鐵道信楽線",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲賀市",
+   "lat": 34.91624,
+   "lng": 136.08786,
+   "description": "連接貴生川與信樂的鐵道，前身為國鐵路線，通往信樂燒的產地，是滋賀縣唯一的非電氣化路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E6%A5%BD%E9%AB%98%E5%8E%9F%E9%90%B5%E9%81%93%E4%BF%A1%E6%A5%BD%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Shigaraki Kohgen Railway",
+     "description": "A former national railway line from Kibukawa to the pottery town of Shigaraki, the only non-electrified line in Shiga."
+    },
+    "zh-Hant": {
+     "description": "連接貴生川與信樂的鐵道，前身為國鐵路線，通往信樂燒的產地，是滋賀縣唯一的非電氣化路線。"
+    },
+    "zh-Hans": {
+     "description": "连接贵生川与信乐的铁道，前身为国铁路线，通往信乐烧的产地，是滋贺县唯一的非电气化路线。"
+    },
+    "ja": {
+     "description": "貴生川と信楽を結ぶ旧国鉄の路線。信楽焼の産地へ通じ、滋賀県内で唯一の非電化路線。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-058",
+   "name": "JR湖西線",
+   "prefecture": "京都府・滋賀県",
+   "address": "京都府京都市、滋賀県長浜市",
+   "lat": 35.2926,
+   "lng": 136.0106,
+   "description": "沿琵琶湖西岸行駛、連接山科與近江鹽津的74.1公里路線，1974年開業，全線多為高架與路堤，視野開闊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%96%E8%A5%BF%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Kosei Line",
+     "description": "A 74.1 km line opened in 1974, running largely on viaducts and embankments along the western side of Lake Biwa."
+    },
+    "zh-Hant": {
+     "description": "沿琵琶湖西岸行駛、連接山科與近江鹽津的74.1公里路線，1974年開業，全線多為高架與路堤，視野開闊。"
+    },
+    "zh-Hans": {
+     "description": "沿琵琶湖西岸行驶、连接山科与近江盐津的74.1公里路线，1974年开业，全线多为高架与路堤，视野开阔。"
+    },
+    "ja": {
+     "description": "琵琶湖の西岸に沿って山科と近江塩津を結ぶ74.1kmの路線。1974年開業で、高架や盛土の区間が多い。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-059",
+   "name": "叡山電車鞍馬線",
+   "prefecture": "京都府",
+   "address": "京都府京都市",
+   "lat": 35.07782,
+   "lng": 135.76587,
+   "description": "連接寶池與鞍馬的路線，通往鞍馬寺與貴船神社，市原至二之瀨間的「楓葉隧道」秋季會點燈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A1%E5%B1%B1%E9%9B%BB%E9%89%84%E9%9E%8D%E9%A6%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Eizan Railway Kurama Line",
+     "description": "A line to Kurama Temple and Kifune Shrine that passes through a tunnel of maples between Ichihara and Ninose."
+    },
+    "zh-Hant": {
+     "description": "連接寶池與鞍馬的路線，通往鞍馬寺與貴船神社，市原至二之瀨間的「楓葉隧道」秋季會點燈。"
+    },
+    "zh-Hans": {
+     "description": "连接宝池与鞍马的路线，通往鞍马寺与贵船神社，市原至二之濑间的「枫叶隧道」秋季会点灯。"
+    },
+    "ja": {
+     "description": "宝ケ池と鞍馬を結び、鞍馬寺や貴船神社への足となる路線。市原と二ノ瀬の間は「もみじのトンネル」で知られる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-060",
+   "name": "北近畿タンゴ鉄道宮津線",
+   "prefecture": "京都府・兵庫県",
+   "address": "京都府舞鶴市、京都府宮津市、兵庫県豊岡市",
+   "lat": 35.54327,
+   "lng": 135.12588,
+   "description": "連接西舞鶴與豐岡的83.6公里路線，行經天橋立，2015年起稱為京都丹後鐵道宮舞線與宮豐線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%BF%91%E7%95%BF%E3%82%BF%E3%83%B3%E3%82%B4%E9%89%84%E9%81%93%E5%AE%AE%E6%B4%A5%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kyoto Tango Railway Miyazu Line",
+     "description": "An 83.6 km line from Nishi-Maizuru to Toyooka by way of Amanohashidate, run since 2015 as the Kyoto Tango Railway."
+    },
+    "zh-Hant": {
+     "description": "連接西舞鶴與豐岡的83.6公里路線，行經天橋立，2015年起稱為京都丹後鐵道宮舞線與宮豐線。"
+    },
+    "zh-Hans": {
+     "description": "连接西舞鹤与丰冈的83.6公里路线，行经天桥立，2015年起称为京都丹后铁道宫舞线与宫丰线。"
+    },
+    "ja": {
+     "description": "西舞鶴と豊岡を結ぶ83.6kmの路線で、天橋立への足。2015年から京都丹後鉄道の宮舞線・宮豊線となった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-061",
+   "name": "嵯峨野観光鉄道",
+   "prefecture": "京都府",
+   "address": "京都府京都市、京都府亀岡市",
+   "lat": 35.02611,
+   "lng": 135.64628,
+   "description": "利用山陰本線舊線於1991年開業的觀光鐵道，小火車沿保津峽行駛7.3公里，飽覽溪谷景色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B5%AF%E5%B3%A8%E9%87%8E%E8%A6%B3%E5%85%89%E9%89%84%E9%81%93%E5%B5%AF%E5%B3%A8%E9%87%8E%E8%A6%B3%E5%85%89%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Sagano Scenic Railway",
+     "description": "A tourist railway opened in 1991 on a disused stretch of the San-in Main Line, with small sightseeing trains running 7.3 km along the Hozu Gorge."
+    },
+    "zh-Hant": {
+     "description": "利用山陰本線舊線於1991年開業的觀光鐵道，小火車沿保津峽行駛7.3公里，飽覽溪谷景色。"
+    },
+    "zh-Hans": {
+     "description": "利用山阴本线旧线于1991年开业的观光铁道，小火车沿保津峡行驶7.3公里，饱览溪谷景色。"
+    },
+    "ja": {
+     "description": "山陰本線の旧線を生かして1991年に開業した観光鉄道。トロッコ列車が保津峡に沿って7.3kmを走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-062",
+   "name": "阪堺電気軌道阪堺線",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市、大阪府堺市",
+   "lat": 34.60065,
+   "lng": 135.48887,
+   "description": "連接大阪惠美須町與堺市濱寺車站前的14公里路面電車路線，部分路段與汽車共用紀州街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E5%A0%BA%E9%9B%BB%E6%B0%97%E8%BB%8C%E9%81%93%E9%98%AA%E5%A0%BA%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hankai Tramway Hankai Line",
+     "description": "A 14 km tram line from Ebisucho in Osaka to Hamadera in Sakai, running partly on the street along the old Kishu Kaido."
+    },
+    "zh-Hant": {
+     "description": "連接大阪惠美須町與堺市濱寺車站前的14公里路面電車路線，部分路段與汽車共用紀州街道。"
+    },
+    "zh-Hans": {
+     "description": "连接大阪惠美须町与堺市滨寺车站前的14公里路面电车路线，部分路段与汽车共用纪州街道。"
+    },
+    "ja": {
+     "description": "恵美須町と堺の浜寺駅前を結ぶ14kmの路線。一部は紀州街道の路上を走る路面電車。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-063",
+   "name": "近鉄奈良線",
+   "prefecture": "大阪府・奈良県",
+   "address": "大阪府東大阪市、奈良県奈良市",
+   "lat": 34.69299,
+   "lng": 135.69814,
+   "description": "連接大阪布施與奈良的近鐵路線，以連續陡坡攀上生駒山，再穿越生駒隧道進入奈良。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E9%89%84%E5%A5%88%E8%89%AF%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kintetsu Nara Line",
+     "description": "A Kintetsu line from Fuse to Nara that climbs steeply up Mount Ikoma and crosses to Nara through the Ikoma Tunnel."
+    },
+    "zh-Hant": {
+     "description": "連接大阪布施與奈良的近鐵路線，以連續陡坡攀上生駒山，再穿越生駒隧道進入奈良。"
+    },
+    "zh-Hans": {
+     "description": "连接大阪布施与奈良的近铁路线，以连续陡坡攀上生驹山，再穿越生驹隧道进入奈良。"
+    },
+    "ja": {
+     "description": "布施と近鉄奈良を結ぶ路線。瓢簞山から連続する急勾配で生駒山に挑み、生駒トンネルを抜けて奈良へ入る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-064",
+   "name": "南海電気鉄道高野線",
+   "prefecture": "大阪府・和歌山県",
+   "address": "大阪府大阪市、和歌山県高野町",
+   "lat": 34.43662,
+   "lng": 135.5713,
+   "description": "通往高野山的參拜路線，橋本至極樂橋之間為蜿蜒的山岳路段，坡度最大達千分之50，終點可轉乘纜車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B5%B7%E9%AB%98%E9%87%8E%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Nankai Koya Line",
+     "description": "The railway for pilgrims to Koyasan. Beyond Hashimoto it climbs a winding mountain section to meet the cable car at Gokurakubashi."
+    },
+    "zh-Hant": {
+     "description": "通往高野山的參拜路線，橋本至極樂橋之間為蜿蜒的山岳路段，坡度最大達千分之50，終點可轉乘纜車。"
+    },
+    "zh-Hans": {
+     "description": "通往高野山的参拜路线，桥本至极乐桥之间为蜿蜒的山岳路段，坡度最大达千分之50，终点可转乘缆车。"
+    },
+    "ja": {
+     "description": "高野山への参詣路線。橋本から先は曲線と勾配の続く山岳区間で、最大50‰の坂を上り、極楽橋でケーブルカーに接続する。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-065",
+   "name": "JR姫新線",
+   "prefecture": "兵庫県・岡山県",
+   "address": "兵庫県姫路市、岡山県新見市",
+   "lat": 35.04534,
+   "lng": 134.0675,
+   "description": "自姬路經津山通往新見的鐵路，穿行於日本「中國山地」東部的山間，途經童謠《紅蜻蜓》作詞者的故鄉龍野。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E6%96%B0%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kishin Line",
+     "description": "A line from Himeji to Niimi through the eastern Chugoku hills. It passes Tatsuno, home town of the poet of the children's song Red Dragonfly."
+    },
+    "zh-Hant": {
+     "description": "自姬路經津山通往新見的鐵路，穿行於日本「中國山地」東部的山間，途經童謠《紅蜻蜓》作詞者的故鄉龍野。"
+    },
+    "zh-Hans": {
+     "description": "自姬路经津山通往新见的铁路，穿行于日本「中国山地」东部的山间，途经童谣《红蜻蜓》作词者的故乡龙野。"
+    },
+    "ja": {
+     "description": "姫路から津山を経て新見へ、中国山地東部の山間を抜ける路線。沿線のたつの市は童謡「赤とんぼ」の詩人・三木露風の出身地。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-066",
+   "name": "北条鉄道",
+   "prefecture": "兵庫県",
+   "address": "兵庫県小野市、兵庫県加西市",
+   "lat": 34.87562,
+   "lng": 134.85602,
+   "description": "從粟生到北條町的地方鐵道，1915年通車，國鐵時代後改由公私合資的第三部門公司經營。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%A1%E9%89%84%E9%81%93%E5%8C%97%E6%9D%A1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hojo Railway Hojo Line",
+     "description": "A short rural line between Ao and Hojomachi, opened in 1915 and later handed over from the national railway to a public-private company."
+    },
+    "zh-Hant": {
+     "description": "從粟生到北條町的地方鐵道，1915年通車，國鐵時代後改由公私合資的第三部門公司經營。"
+    },
+    "zh-Hans": {
+     "description": "从粟生到北条町的地方铁道，1915年通车，国铁时代后改由公私合资的第三部门公司经营。"
+    },
+    "ja": {
+     "description": "粟生と北条町を結ぶローカル線。1915年に開業し、国鉄の路線を経て第三セクター鉄道に引き継がれた。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-067",
+   "name": "近鉄田原本線",
+   "prefecture": "奈良県",
+   "address": "奈良県王寺町、奈良県田原本町",
+   "lat": 34.57021,
+   "lng": 135.75146,
+   "description": "連接新王寺與西田原本的近鐵支線，由大和鐵道興建，與其他路線不共用車站，是一條獨立的路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E9%89%84%E7%94%B0%E5%8E%9F%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kintetsu Tawaramoto Line",
+     "description": "A Kintetsu line between Shin-Oji and Nishi-Tawaramoto. Built by another company, it shares no station with the rest of the network."
+    },
+    "zh-Hant": {
+     "description": "連接新王寺與西田原本的近鐵支線，由大和鐵道興建，與其他路線不共用車站，是一條獨立的路線。"
+    },
+    "zh-Hans": {
+     "description": "连接新王寺与西田原本的近铁支线，由大和铁道兴建，与其他路线不共用车站，是一条独立的路线。"
+    },
+    "ja": {
+     "description": "新王寺と西田原本を結ぶ近鉄の路線。大和鉄道が敷設した歴史から、他の路線と接続する駅を持たない。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-068",
+   "name": "紀州鉄道",
+   "prefecture": "和歌山県",
+   "address": "和歌山県御坊市",
+   "lat": 33.89657,
+   "lng": 135.1569,
+   "description": "行駛於御坊與西御坊之間、全長僅2.7公里的非電氣化私鐵，當地人至今仍以舊名暱稱「臨港」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%80%E5%B7%9E%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kishu Railway",
+     "description": "A private diesel railway just 2.7 km long in the town of Gobo, still called Rinko by locals after its old name."
+    },
+    "zh-Hant": {
+     "description": "行駛於御坊與西御坊之間、全長僅2.7公里的非電氣化私鐵，當地人至今仍以舊名暱稱「臨港」。"
+    },
+    "zh-Hans": {
+     "description": "行驶于御坊与西御坊之间、全长仅2.7公里的非电气化私铁，当地人至今仍以旧名暱称「临港」。"
+    },
+    "ja": {
+     "description": "御坊と西御坊を結ぶ、全長わずか2.7kmの非電化の私鉄。地元では旧社名にちなみ「りんこう」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-069",
+   "name": "和歌山電鐵",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市、和歌山県紀の川市",
+   "lat": 34.20403,
+   "lng": 135.25168,
+   "description": "由和歌山通往貴志的郊區鐵道，2006年由南海電鐵移交和歌山電鐵經營，有草莓電車、小玉電車等特色列車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E9%9B%BB%E9%90%B5%E8%B2%B4%E5%BF%97%E5%B7%9D%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Wakayama Electric Railway Kishigawa Line",
+     "description": "A line from Wakayama to Kishi, taken over from Nankai in 2006 and known for its trains redesigned on themes such as strawberries and Tama the cat."
+    },
+    "zh-Hant": {
+     "description": "由和歌山通往貴志的郊區鐵道，2006年由南海電鐵移交和歌山電鐵經營，有草莓電車、小玉電車等特色列車。"
+    },
+    "zh-Hans": {
+     "description": "由和歌山通往贵志的郊区铁道，2006年由南海电铁移交和歌山电铁经营，有草莓电车、小玉电车等特色列车。"
+    },
+    "ja": {
+     "description": "和歌山と貴志を結ぶ路線。2006年に南海電鉄から引き継がれ、「いちご電車」「たま電車」などの改装電車が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-070",
+   "name": "JR因美線",
+   "prefecture": "鳥取県・岡山県",
+   "address": "鳥取県鳥取市、岡山県津山市",
+   "lat": 35.23281,
+   "lng": 134.22579,
+   "description": "連接鳥取與津山的鐵路，曾是往來岡山與鳥取的要道，1994年智頭急行通車後，長途列車多已改道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%A0%E7%BE%8E%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Inbi Line",
+     "description": "A line between Tottori and Tsuyama that carried the Okayama to Tottori trains until the Chizu Express opened in 1994."
+    },
+    "zh-Hant": {
+     "description": "連接鳥取與津山的鐵路，曾是往來岡山與鳥取的要道，1994年智頭急行通車後，長途列車多已改道。"
+    },
+    "zh-Hans": {
+     "description": "连接鸟取与津山的铁路，曾是往来冈山与鸟取的要道，1994年智头急行通车后，长途列车多已改道。"
+    },
+    "ja": {
+     "description": "鳥取と津山を結ぶ路線。かつては岡山と鳥取をつなぐ幹線の役割を担ったが、1994年の智頭急行開業後にその役を譲った。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-071",
+   "name": "若桜鉄道若桜線",
+   "prefecture": "鳥取県",
+   "address": "鳥取県八頭町、鳥取県若桜町",
+   "lat": 35.36361,
+   "lng": 134.31715,
+   "description": "由郡家通往若櫻的地方鐵道，車站與轉車台等沿線設施2008年整批登錄為國家有形文化財，為日本首例。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%A1%9C%E9%89%84%E9%81%93%E8%8B%A5%E6%A1%9C%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Wakasa Railway Wakasa Line",
+     "description": "A rural line from Koge to Wakasa whose stations, turntable and other old structures were registered together as cultural property in 2008."
+    },
+    "zh-Hant": {
+     "description": "由郡家通往若櫻的地方鐵道，車站與轉車台等沿線設施2008年整批登錄為國家有形文化財，為日本首例。"
+    },
+    "zh-Hans": {
+     "description": "由郡家通往若樱的地方铁道，车站与转车台等沿线设施2008年整批登录为国家有形文化财，为日本首例。"
+    },
+    "ja": {
+     "description": "郡家と若桜を結ぶローカル線。駅舎や転車台など沿線の施設が2008年に一括して国の登録有形文化財となった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-072",
+   "name": "一畑電車",
+   "prefecture": "島根県",
+   "address": "島根県松江市、島根県出雲市",
+   "lat": 35.43233,
+   "lng": 132.82361,
+   "description": "行駛於島根縣東部的私鐵，以北松江線與大社線連接松江、出雲市與出雲大社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E7%95%91%E9%9B%BB%E8%BB%8A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Ichibata Electric Railway",
+     "description": "A private railway in eastern Shimane whose two lines link Matsue, Izumo and the Izumo Taisha shrine."
+    },
+    "zh-Hant": {
+     "description": "行駛於島根縣東部的私鐵，以北松江線與大社線連接松江、出雲市與出雲大社。"
+    },
+    "zh-Hans": {
+     "description": "行驶于岛根县东部的私铁，以北松江线与大社线连接松江、出云市与出云大社。"
+    },
+    "ja": {
+     "description": "島根県東部を走る私鉄。北松江線と大社線が松江、出雲市、出雲大社を結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-073",
+   "name": "JR木次線",
+   "prefecture": "島根県・広島県",
+   "address": "島根県松江市、広島県庄原市",
+   "lat": 35.19648,
+   "lng": 133.00992,
+   "description": "連接宍道與備後落合的山間鐵路，在出雲坂根以兩段之字形折返線翻越中國山地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%AC%A1%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kisuki Line",
+     "description": "A mountain line from Shinji to Bingo-Ochiai that crosses the Chugoku range by a two-stage switchback at Izumo-Sakane."
+    },
+    "zh-Hant": {
+     "description": "連接宍道與備後落合的山間鐵路，在出雲坂根以兩段之字形折返線翻越中國山地。"
+    },
+    "zh-Hans": {
+     "description": "连接宍道与备后落合的山间铁路，在出云坂根以两段之字形折返线翻越中国山地。"
+    },
+    "ja": {
+     "description": "宍道と備後落合を結ぶ山あいの路線。出雲坂根の2段式スイッチバックで中国山地を越える。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-074",
+   "name": "JR山口線",
+   "prefecture": "山口県・島根県",
+   "address": "山口県山口市、島根県益田市",
+   "lat": 34.37839,
+   "lng": 131.69452,
+   "description": "從新山口橫越本州西端至益田的鐵路，1979年起有蒸汽火車「SL山口號」行駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Yamaguchi Line",
+     "description": "A line across western Honshu from Shin-Yamaguchi to Masuda, where the SL Yamaguchi steam train has run since 1979."
+    },
+    "zh-Hant": {
+     "description": "從新山口橫越本州西端至益田的鐵路，1979年起有蒸汽火車「SL山口號」行駛。"
+    },
+    "zh-Hans": {
+     "description": "从新山口横越本州西端至益田的铁路，1979年起有蒸汽火车「SL山口号」行驶。"
+    },
+    "ja": {
+     "description": "新山口と島根県の益田を結ぶ路線。1979年から「SLやまぐち号」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-075",
+   "name": "井原鉄道井原線",
+   "prefecture": "岡山県・広島県",
+   "address": "岡山県総社市、岡山県井原市、広島県福山市",
+   "lat": 34.62919,
+   "lng": 133.58998,
+   "description": "連接總社與廣島縣神邊的地方鐵路，1999年1月11日11時11分11秒發出首班列車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E5%8E%9F%E9%89%84%E9%81%93%E4%BA%95%E5%8E%9F%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Ibara Line",
+     "description": "A local line from Soja to Kannabe whose first train left at 11:11:11 on January 11, 1999."
+    },
+    "zh-Hant": {
+     "description": "連接總社與廣島縣神邊的地方鐵路，1999年1月11日11時11分11秒發出首班列車。"
+    },
+    "zh-Hans": {
+     "description": "连接总社与广岛县神边的地方铁路，1999年1月11日11时11分11秒发出首班列车。"
+    },
+    "ja": {
+     "description": "総社と広島県の神辺を結ぶ路線。1999年1月11日11時11分11秒に最初の列車が出発した。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-076",
+   "name": "JR芸備線",
+   "prefecture": "岡山県・広島県",
+   "address": "岡山県新見市、広島県広島市",
+   "lat": 34.77422,
+   "lng": 132.91317,
+   "description": "連接備中神代與廣島的地方鐵路，全長約159公里，行駛於中國山地西部的山間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%B8%E5%82%99%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Geibi Line",
+     "description": "A 159 km rural line from Bitchu-Kojiro to Hiroshima through the western Chugoku Mountains."
+    },
+    "zh-Hant": {
+     "description": "連接備中神代與廣島的地方鐵路，全長約159公里，行駛於中國山地西部的山間。"
+    },
+    "zh-Hans": {
+     "description": "连接备中神代与广岛的地方铁路，全长约159公里，行驶于中国山地西部的山间。"
+    },
+    "ja": {
+     "description": "備中神代と広島を結ぶ約159kmの路線。中国山地西部の山あいを走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-077",
+   "name": "JR瀬戸大橋線",
+   "prefecture": "岡山県・香川県",
+   "address": "岡山県岡山市、香川県高松市",
+   "lat": 34.4626,
+   "lng": 133.80787,
+   "description": "經瀨戶大橋連接岡山與高松的鐵路路線暱稱，快速列車「Marine Liner」行駛其間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Seto-Ohashi Line",
+     "description": "The railway from Okayama to Takamatsu over the Great Seto Bridge, served by the Marine Liner rapid train."
+    },
+    "zh-Hant": {
+     "description": "經瀨戶大橋連接岡山與高松的鐵路路線暱稱，快速列車「Marine Liner」行駛其間。"
+    },
+    "zh-Hans": {
+     "description": "经濑户大桥连接冈山与高松的铁路路线暱称，快速列车「Marine Liner」行驶其间。"
+    },
+    "ja": {
+     "description": "瀬戸大橋を渡って岡山と高松を結ぶ路線の愛称。快速「マリンライナー」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-078",
+   "name": "JR呉線",
+   "prefecture": "広島県",
+   "address": "広島県三原市、広島県海田町",
+   "lat": 34.31817,
+   "lng": 132.81809,
+   "description": "從三原經昔日軍港吳市、沿瀨戶內海行駛至海田市的鐵路，部分區間可眺望海景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%91%89%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kure Line",
+     "description": "A line along the Inland Sea from Mihara to Kaitaichi by way of the old naval port of Kure, with sea views on the way."
+    },
+    "zh-Hant": {
+     "description": "從三原經昔日軍港吳市、沿瀨戶內海行駛至海田市的鐵路，部分區間可眺望海景。"
+    },
+    "zh-Hans": {
+     "description": "从三原经昔日军港吴市、沿濑户内海行驶至海田市的铁路，部分区间可眺望海景。"
+    },
+    "ja": {
+     "description": "三原から軍港の街・呉を経て海田市まで、瀬戸内海に沿って走る路線。車窓に海が広がる区間もある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-079",
+   "name": "JR美祢線",
+   "prefecture": "山口県",
+   "address": "山口県山陽小野田市、山口県長門市",
+   "lat": 34.19391,
+   "lng": 131.20869,
+   "description": "連接厚狹與長門市的鐵路，2023年夏季大雨沖毀橋梁後全線停駛，已決定改為公車捷運系統（BRT）。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E7%A5%A2%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Mine Line",
+     "description": "A line from Asa to Nagatoshi, closed since floods in summer 2023 and due to be replaced by bus rapid transit."
+    },
+    "zh-Hant": {
+     "description": "連接厚狹與長門市的鐵路，2023年夏季大雨沖毀橋梁後全線停駛，已決定改為公車捷運系統（BRT）。"
+    },
+    "zh-Hans": {
+     "description": "连接厚狭与长门市的铁路，2023年夏季大雨冲毁桥梁后全线停驶，已决定改为公车捷运系统（BRT）。"
+    },
+    "ja": {
+     "description": "厚狭と長門市を結ぶ路線。2023年夏の大雨で橋が崩れて全線不通となり、BRTへの転換が決まった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-080",
+   "name": "錦川清流線",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.19358,
+   "lng": 132.0336,
+   "description": "幾乎全線沿錦川行駛的鐵路，全長32.7公里，1987年接手JR岩日線開業。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E5%B7%9D%E9%89%84%E9%81%93%E9%8C%A6%E5%B7%9D%E6%B8%85%E6%B5%81%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Nishikigawa Seiryu Line",
+     "description": "A 32.7 km railway that follows the Nishiki River almost all the way, taken over from JR in 1987."
+    },
+    "zh-Hant": {
+     "description": "幾乎全線沿錦川行駛的鐵路，全長32.7公里，1987年接手JR岩日線開業。"
+    },
+    "zh-Hans": {
+     "description": "几乎全线沿锦川行驶的铁路，全长32.7公里，1987年接手JR岩日线开业。"
+    },
+    "ja": {
+     "description": "ほぼ全線が錦川に沿って走る32.7kmの鉄道。1987年にJR岩日線を引き継いで開業した。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-081",
+   "name": "JR高徳線",
+   "prefecture": "香川県・徳島県",
+   "address": "香川県高松市、徳島県徳島市",
+   "lat": 34.25161,
+   "lng": 134.33426,
+   "description": "連接高松與德島的鐵路，有特急列車「渦潮」號行駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%BE%B3%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kotoku Line",
+     "description": "The line between Takamatsu and Tokushima, served by the Uzushio limited express."
+    },
+    "zh-Hant": {
+     "description": "連接高松與德島的鐵路，有特急列車「渦潮」號行駛。"
+    },
+    "zh-Hans": {
+     "description": "连接高松与德岛的铁路，有特急列车「涡潮」号行驶。"
+    },
+    "ja": {
+     "description": "高松と徳島を結ぶ路線。特急「うずしお」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-082",
+   "name": "JR徳島線",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市、徳島県徳島市",
+   "lat": 34.05589,
+   "lng": 134.16381,
+   "description": "沿吉野川南岸貫穿德島縣東西的鐵路，暱稱「吉野川藍線」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Line",
+     "description": "A line across Tokushima along the south bank of the Yoshino River, nicknamed the Yoshinogawa Blue Line."
+    },
+    "zh-Hant": {
+     "description": "沿吉野川南岸貫穿德島縣東西的鐵路，暱稱「吉野川藍線」。"
+    },
+    "zh-Hans": {
+     "description": "沿吉野川南岸贯穿德岛县东西的铁路，暱称「吉野川蓝线」。"
+    },
+    "ja": {
+     "description": "吉野川の南岸に沿って徳島県を東西に結ぶ路線。愛称は「よしの川ブルーライン」。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-083",
+   "name": "JR牟岐線",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市、徳島県海陽町",
+   "lat": 33.82406,
+   "lng": 134.60537,
+   "description": "從德島沿縣東南海岸通往海陽町的鐵路，2020年起阿波海南至海部段移交阿佐海岸鐵道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%89%9F%E5%B2%90%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Mugi Line",
+     "description": "A line from Tokushima down the southeast coast to Kaiyo. Its last section passed to the Asa Coast Railway in 2020."
+    },
+    "zh-Hant": {
+     "description": "從德島沿縣東南海岸通往海陽町的鐵路，2020年起阿波海南至海部段移交阿佐海岸鐵道。"
+    },
+    "zh-Hans": {
+     "description": "从德岛沿县东南海岸通往海阳町的铁路，2020年起阿波海南至海部段移交阿佐海岸铁道。"
+    },
+    "ja": {
+     "description": "徳島から県南東部の海岸沿いを海陽町へ向かう路線。2020年に阿波海南〜海部間は阿佐海岸鉄道に移った。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-084",
+   "name": "JR土讃線",
+   "prefecture": "香川県・徳島県・高知県",
+   "address": "香川県多度津町、徳島県三好市、高知県四万十町",
+   "lat": 33.68038,
+   "lng": 133.68983,
+   "description": "從多度津翻越四國山地至高知、窪川的鐵路，沿吉野川上游可見大步危、小步危峽谷。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E8%AE%83%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Dosan Line",
+     "description": "A line from Tadotsu over the Shikoku Mountains to Kochi and Kubokawa, with views of the Oboke and Koboke gorges."
+    },
+    "zh-Hant": {
+     "description": "從多度津翻越四國山地至高知、窪川的鐵路，沿吉野川上游可見大步危、小步危峽谷。"
+    },
+    "zh-Hans": {
+     "description": "从多度津翻越四国山地至高知、洼川的铁路，沿吉野川上游可见大步危、小步危峡谷。"
+    },
+    "ja": {
+     "description": "多度津から四国山地を越えて高知、窪川へ至る路線。車窓に大歩危・小歩危の渓谷が広がる。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-085",
+   "name": "高松琴平電気鉄道琴平線",
+   "prefecture": "香川県",
+   "address": "香川県高松市、香川県琴平町",
+   "lat": 34.25921,
+   "lng": 133.97213,
+   "description": "1926年為金刀比羅宮參拜而開通的私鐵，全長32.9公里，連接高松築港與琴平。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9D%BE%E7%90%B4%E5%B9%B3%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93%E7%90%B4%E5%B9%B3%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kotoden Kotohira Line",
+     "description": "A 32.9 km private railway from Takamatsu's harbour to Kotohira, opened in 1926 to carry visitors to Kotohiragu Shrine."
+    },
+    "zh-Hant": {
+     "description": "1926年為金刀比羅宮參拜而開通的私鐵，全長32.9公里，連接高松築港與琴平。"
+    },
+    "zh-Hans": {
+     "description": "1926年为金刀比罗宫参拜而开通的私铁，全长32.9公里，连接高松筑港与琴平。"
+    },
+    "ja": {
+     "description": "1926年に金刀比羅宮への参詣路線として開業した私鉄。高松築港と琴平を32.9kmで結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-086",
+   "name": "JR予讃線",
+   "prefecture": "香川県・愛媛県",
+   "address": "香川県高松市、愛媛県宇和島市",
+   "lat": 34.06417,
+   "lng": 132.99359,
+   "description": "從高松經松山至宇和島，沿瀨戶內海行駛，為JR四國最長的路線，途經鄰海的下灘站。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%88%E8%AE%83%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Yosan Line",
+     "description": "JR Shikoku's longest line, from Takamatsu along the Inland Sea to Matsuyama and Uwajima, past the seaside Shimonada Station."
+    },
+    "zh-Hant": {
+     "description": "從高松經松山至宇和島，沿瀨戶內海行駛，為JR四國最長的路線，途經鄰海的下灘站。"
+    },
+    "zh-Hans": {
+     "description": "从高松经松山至宇和岛，沿濑户内海行驶，为JR四国最长的路线，途经邻海的下滩站。"
+    },
+    "ja": {
+     "description": "高松から松山を経て宇和島へ至るJR四国最長の路線。瀬戸内海沿いを走り、海に近い下灘駅もある。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-087",
+   "name": "JR予土線",
+   "prefecture": "愛媛県・高知県",
+   "address": "愛媛県宇和島市、高知県四万十町",
+   "lat": 33.20154,
+   "lng": 132.79153,
+   "description": "沿四萬十川行駛的鐵路，連結愛媛與高知。1984年，國鐵首列敞篷觀光列車在此行駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%88%E5%9C%9F%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Yodo Line",
+     "description": "A line along the Shimanto River between Ehime and Kochi, where Japan's national railway ran its first open-air sightseeing train in 1984."
+    },
+    "zh-Hant": {
+     "description": "沿四萬十川行駛的鐵路，連結愛媛與高知。1984年，國鐵首列敞篷觀光列車在此行駛。"
+    },
+    "zh-Hans": {
+     "description": "沿四万十川行驶的铁路，连结爱媛与高知。1984年，国铁首列敞篷观光列车在此行驶。"
+    },
+    "ja": {
+     "description": "四万十川に沿って愛媛と高知を結ぶ路線。1984年に国鉄初のトロッコ列車が走った。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-088",
+   "name": "坊っちゃん列車",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.8417,
+   "lng": 132.77492,
+   "description": "重現夏目漱石《少爺》中小火車的觀光列車，以柴油車頭牽引，行駛於松山市內軌道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93%E5%88%97%E8%BB%8A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Botchan Train",
+     "description": "A diesel-powered replica of the little steam train in Natsume Soseki's novel Botchan, running on Matsuyama's tram tracks."
+    },
+    "zh-Hant": {
+     "description": "重現夏目漱石《少爺》中小火車的觀光列車，以柴油車頭牽引，行駛於松山市內軌道。"
+    },
+    "zh-Hans": {
+     "description": "重现夏目漱石《少爷》中小火车的观光列车，以柴油车头牵引，行驶于松山市内轨道。"
+    },
+    "ja": {
+     "description": "漱石の小説「坊っちゃん」に登場する汽車を再現した列車。ディーゼル機関車が市内の軌道を走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-089",
+   "name": "土佐くろしお鉄道ごめん・なはり線",
+   "prefecture": "高知県",
+   "address": "高知県南国市、高知県奈半利町",
+   "lat": 33.51806,
+   "lng": 133.80914,
+   "description": "沿太平洋岸與田園行駛的鐵路，大半為高架，窗外景色開闊，並有設露天甲板的列車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E4%BD%90%E3%81%8F%E3%82%8D%E3%81%97%E3%81%8A%E9%89%84%E9%81%93%E3%81%94%E3%82%81%E3%82%93%E3%83%BB%E3%81%AA%E3%81%AF%E3%82%8A%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Gomen-Nahari Line",
+     "description": "A mostly elevated line along the Pacific coast and through farmland, with some trains that have an open deck."
+    },
+    "zh-Hant": {
+     "description": "沿太平洋岸與田園行駛的鐵路，大半為高架，窗外景色開闊，並有設露天甲板的列車。"
+    },
+    "zh-Hans": {
+     "description": "沿太平洋岸与田园行驶的铁路，大半为高架，窗外景色开阔，并有设露天甲板的列车。"
+    },
+    "ja": {
+     "description": "太平洋岸や田園を走る路線。大半が高架で眺めがよく、オープンデッキの車両も走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-090",
+   "name": "JR久大本線",
+   "prefecture": "福岡県・大分県",
+   "address": "福岡県久留米市、大分県大分市",
+   "lat": 33.28208,
+   "lng": 131.10133,
+   "description": "橫貫九州、連結久留米與大分的鐵路，經日田與由布院，觀光特急「由布院之森」行駛其間。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%A4%A7%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kyudai Main Line",
+     "description": "A line across Kyushu from Kurume to Oita by way of Hita and Yufuin, served by the Yufuin no Mori express."
+    },
+    "zh-Hant": {
+     "description": "橫貫九州、連結久留米與大分的鐵路，經日田與由布院，觀光特急「由布院之森」行駛其間。"
+    },
+    "zh-Hans": {
+     "description": "横贯九州、连结久留米与大分的铁路，经日田与由布院，观光特急「由布院之森」行驶其间。"
+    },
+    "ja": {
+     "description": "久留米と大分を結び九州を横断する路線。日田や由布院を通り、特急「ゆふいんの森」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-091",
+   "name": "平成筑豊鉄道",
+   "prefecture": "福岡県",
+   "address": "福岡県直方市、福岡県田川市、福岡県行橋市",
+   "lat": 33.68306,
+   "lng": 130.77622,
+   "description": "行駛於舊筑豐煤田的地方鐵路，原為運煤支線，今以單節柴油車為主。2026年已決定將改為公車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%88%90%E7%AD%91%E8%B1%8A%E9%89%84%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Heisei Chikuho Railway",
+     "description": "A local railway on former coal lines of the Chikuho field. In 2026 it was decided to replace it with buses."
+    },
+    "zh-Hant": {
+     "description": "行駛於舊筑豐煤田的地方鐵路，原為運煤支線，今以單節柴油車為主。2026年已決定將改為公車。"
+    },
+    "zh-Hans": {
+     "description": "行驶于旧筑丰煤田的地方铁路，原为运煤支线，今以单节柴油车为主。2026年已决定将改为公车。"
+    },
+    "ja": {
+     "description": "旧筑豊炭田を走る第三セクター鉄道。石炭輸送の支線が前身。2026年にバスへの転換が決まった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-092",
+   "name": "松浦鉄道西九州線",
+   "prefecture": "佐賀県・長崎県",
+   "address": "佐賀県有田町、長崎県佐世保市",
+   "lat": 33.36268,
+   "lng": 129.58276,
+   "description": "自有田經伊萬里、平戶口環繞北松浦半島至佐世保的鐵路，全長93.8公里，前身為運送陶瓷器的鐵道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B5%A6%E9%89%84%E9%81%93%E8%A5%BF%E4%B9%9D%E5%B7%9E%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Matsuura Railway Nishi-Kyushu Line",
+     "description": "A 93.8 km coastal line from Arita to Sasebo by way of Imari and Hirado, begun as a railway for carrying porcelain."
+    },
+    "zh-Hant": {
+     "description": "自有田經伊萬里、平戶口環繞北松浦半島至佐世保的鐵路，全長93.8公里，前身為運送陶瓷器的鐵道。"
+    },
+    "zh-Hans": {
+     "description": "自有田经伊万里、平户口环绕北松浦半岛至佐世保的铁路，全长93.8公里，前身为运送陶瓷器的铁道。"
+    },
+    "ja": {
+     "description": "有田から伊万里、たびら平戸口を経て佐世保へ至る93.8kmの路線。陶磁器を運ぶ鉄道として始まった。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-093",
+   "name": "島原鉄道",
+   "prefecture": "長崎県",
+   "address": "長崎県諫早市、長崎県島原市",
+   "lat": 32.8728,
+   "lng": 130.24386,
+   "description": "連結諫早與島原港的鐵路，沿有明海行駛，大三東站可飽覽海景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%8E%9F%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Shimabara Railway Line",
+     "description": "A railway from Isahaya to Shimabara Port along the Ariake Sea, with fine sea views from Omisaki Station."
+    },
+    "zh-Hant": {
+     "description": "連結諫早與島原港的鐵路，沿有明海行駛，大三東站可飽覽海景。"
+    },
+    "zh-Hans": {
+     "description": "连结谏早与岛原港的铁路，沿有明海行驶，大三东站可饱览海景。"
+    },
+    "ja": {
+     "description": "諫早と島原港を結ぶ路線。有明海に沿って走り、大三東駅は海の眺めがよい。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-094",
+   "name": "くま川鉄道",
+   "prefecture": "熊本県",
+   "address": "熊本県人吉市、熊本県湯前町",
+   "lat": 32.23604,
+   "lng": 130.89422,
+   "description": "行駛於球磨川流域人吉盆地的鐵路。2020年7月豪雨受創，2026年9月全線恢復通車。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%8F%E3%81%BE%E5%B7%9D%E9%89%84%E9%81%93%E6%B9%AF%E5%89%8D%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kumagawa Railway Yunomae Line",
+     "description": "A line through the Hitoyoshi Basin along the Kuma River, wrecked by the July 2020 floods and fully reopened in September 2026."
+    },
+    "zh-Hant": {
+     "description": "行駛於球磨川流域人吉盆地的鐵路。2020年7月豪雨受創，2026年9月全線恢復通車。"
+    },
+    "zh-Hans": {
+     "description": "行驶于球磨川流域人吉盆地的铁路。2020年7月豪雨受创，2026年9月全线恢复通车。"
+    },
+    "ja": {
+     "description": "球磨川流域の人吉盆地を走る路線。2020年7月の豪雨で被災し、2026年9月に全線が復旧した。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-095",
+   "name": "JR肥薩線",
+   "prefecture": "熊本県・宮崎県・鹿児島県",
+   "address": "熊本県八代市、宮崎県えびの市、鹿児島県霧島市",
+   "lat": 32.16483,
+   "lng": 130.78749,
+   "description": "沿球磨川急流而行，並以環形線與之字形折返越過矢岳的鐵路。2020年豪雨後，八代至吉松間仍停駛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%82%A5%E8%96%A9%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hisatsu Line",
+     "description": "A line along the Kuma rapids and over the mountains by loop and switchback. Yatsushiro to Yoshimatsu has been closed since the 2020 floods."
+    },
+    "zh-Hant": {
+     "description": "沿球磨川急流而行，並以環形線與之字形折返越過矢岳的鐵路。2020年豪雨後，八代至吉松間仍停駛。"
+    },
+    "zh-Hans": {
+     "description": "沿球磨川急流而行，并以环形线与之字形折返越过矢岳的铁路。2020年豪雨后，八代至吉松间仍停驶。"
+    },
+    "ja": {
+     "description": "球磨川の急流に沿い、ループ線とスイッチバックで矢岳を越える路線。2020年の豪雨から八代・吉松間は不通。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-096",
+   "name": "南阿蘇鉄道",
+   "prefecture": "熊本県",
+   "address": "熊本県南阿蘇村、熊本県高森町",
+   "lat": 32.82743,
+   "lng": 131.05351,
+   "description": "自立野至高森、行駛於阿蘇南麓的地方鐵道，沿途跨越高聳的第一白川橋梁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%98%BF%E8%98%87%E9%89%84%E9%81%93%E9%AB%98%E6%A3%AE%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Minamiaso Railway",
+     "description": "A local line running south of Mount Aso from Tateno to Takamori, crossing the high Daiichi-Shirakawa Bridge on the way."
+    },
+    "zh-Hant": {
+     "description": "自立野至高森、行駛於阿蘇南麓的地方鐵道，沿途跨越高聳的第一白川橋梁。"
+    },
+    "zh-Hans": {
+     "description": "自立野至高森、行驶于阿苏南麓的地方铁道，沿途跨越高耸的第一白川桥梁。"
+    },
+    "ja": {
+     "description": "立野から高森まで、阿蘇の南側を走るローカル線。深い谷に架かる第一白川橋梁を渡る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-097",
+   "name": "JR豊肥本線",
+   "prefecture": "大分県・熊本県",
+   "address": "大分県大分市、熊本県熊本市",
+   "lat": 32.92672,
+   "lng": 131.29786,
+   "description": "橫貫九州中部、連結大分與熊本的鐵路，暱稱「阿蘇高原線」，以折返式軌道翻入阿蘇破火山口。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E8%82%A5%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Hohi Main Line",
+     "description": "A line across central Kyushu between Oita and Kumamoto, climbing into the Aso caldera by a well-known switchback."
+    },
+    "zh-Hant": {
+     "description": "橫貫九州中部、連結大分與熊本的鐵路，暱稱「阿蘇高原線」，以折返式軌道翻入阿蘇破火山口。"
+    },
+    "zh-Hans": {
+     "description": "横贯九州中部、连结大分与熊本的铁路，暱称「阿苏高原线」，以折返式轨道翻入阿苏破火山口。"
+    },
+    "ja": {
+     "description": "大分と熊本を結び九州を横断する路線。愛称は「阿蘇高原線」で、スイッチバックで高度を稼いで阿蘇カルデラに入る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-098",
+   "name": "肥薩おれんじ鉄道",
+   "prefecture": "熊本県・鹿児島県",
+   "address": "熊本県八代市、鹿児島県薩摩川内市",
+   "lat": 32.12238,
+   "lng": 130.34223,
+   "description": "由舊鹿兒島本線轉型的跨縣鐵路，自八代至川內，設有可享用餐點的觀光列車「橙色食堂」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%82%A5%E8%96%A9%E3%81%8A%E3%82%8C%E3%82%93%E3%81%98%E9%89%84%E9%81%93%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Hisatsu Orange Railway",
+     "description": "A former main line between Yatsushiro and Sendai in Kagoshima, now known for its dining train, the Orange Shokudo."
+    },
+    "zh-Hant": {
+     "description": "由舊鹿兒島本線轉型的跨縣鐵路，自八代至川內，設有可享用餐點的觀光列車「橙色食堂」。"
+    },
+    "zh-Hans": {
+     "description": "由旧鹿儿岛本线转型的跨县铁路，自八代至川内，设有可享用餐点的观光列车「橙色食堂」。"
+    },
+    "ja": {
+     "description": "八代と川内を結ぶ、旧鹿児島本線の第三セクター鉄道。食事を楽しむ観光列車「おれんじ食堂」が走る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-099",
+   "name": "JR日南線",
+   "prefecture": "宮崎県・鹿児島県",
+   "address": "宮崎県宮崎市、鹿児島県志布志市",
+   "lat": 31.60278,
+   "lng": 131.38111,
+   "description": "自宮崎南下、行經日南海岸與山地至志布志的地方鐵路，沿途經過青島、飫肥與油津。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8D%97%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Nichinan Line",
+     "description": "A line south from Miyazaki to Shibushi, winding along the Nichinan coast and through the hills."
+    },
+    "zh-Hant": {
+     "description": "自宮崎南下、行經日南海岸與山地至志布志的地方鐵路，沿途經過青島、飫肥與油津。"
+    },
+    "zh-Hans": {
+     "description": "自宫崎南下、行经日南海岸与山地至志布志的地方铁路，沿途经过青岛、饫肥与油津。"
+    },
+    "ja": {
+     "description": "宮崎から日南海岸や山あいを縫って志布志まで走るローカル線。青島や飫肥、油津を通る。"
+    }
+   }
+  },
+  {
+   "id": "local-sen-100",
+   "name": "JR指宿枕崎線",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市、鹿児島県枕崎市",
+   "lat": 31.23751,
+   "lng": 130.6427,
+   "description": "由鹿兒島市南下，繞經指宿與開聞岳山麓至枕崎的鐵路，為JR集團最南端的路線。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E5%AE%BF%E6%9E%95%E5%B4%8E%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "JR Ibusuki Makurazaki Line",
+     "description": "The southernmost line of the JR group, running from Kagoshima past Ibusuki and Mount Kaimon to Makurazaki."
+    },
+    "zh-Hant": {
+     "description": "由鹿兒島市南下，繞經指宿與開聞岳山麓至枕崎的鐵路，為JR集團最南端的路線。"
+    },
+    "zh-Hans": {
+     "description": "由鹿儿岛市南下，绕经指宿与开闻岳山麓至枕崎的铁路，为JR集团最南端的路线。"
+    },
+    "ja": {
+     "description": "鹿児島市から指宿、開聞岳のふもとを経て枕崎へ向かう路線。JRグループで最も南を走る。"
+    }
+   }
+  }
+ ]
+}

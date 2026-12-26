@@ -1,0 +1,6185 @@
+{
+ "id": "rekishiteki-fudo",
+ "name": "美しい日本の歴史的風土100選",
+ "description": "為紀念《古都保存法》施行40週年，由古都保存財團等組成的執行委員會於2007年1月選出，表彰歷史文化資產與自然環境融為一體的地區。共228項，包含特別名額11項、100選101項與準100選116項。",
+ "source_urls": [
+  "https://ja.wikipedia.org/wiki/%E7%BE%8E%E3%81%97%E3%81%84%E6%97%A5%E6%9C%AC%E3%81%AE%E6%AD%B4%E5%8F%B2%E7%9A%84%E9%A2%A8%E5%9C%9F100%E9%81%B8",
+  "https://www.mlit.go.jp/singikai/infra/city_history/historic_climate/11/images/04-1.pdf",
+  "https://kotobank.jp/word/%E7%BE%8E%E3%81%97%E3%81%84%E6%97%A5%E6%9C%AC%E3%81%AE%E6%AD%B4%E5%8F%B2%E7%9A%84%E9%A2%A8%E5%9C%9F100%E9%81%B8%E6%BA%96100%E9%81%B8-1979704",
+  "https://j100s.com/rekishitekihudo.html"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "為紀念《古都保存法》施行40週年，由古都保存財團等組成的執行委員會於2007年1月選出，表彰歷史文化資產與自然環境融為一體的地區。共228項，包含特別名額11項、100選101項與準100選116項。"
+  },
+  "zh-Hans": {
+   "description": "为纪念《古都保存法》施行40周年，由古都保存财团等组成的执行委员会于2007年1月选出，表彰历史文化资产与自然环境融为一体的地区。共228项，包含特别名额11项、100选101项与准100选116项。"
+  },
+  "en": {
+   "name": "100 Beautiful Historic Landscapes of Japan",
+   "description": "Areas where historic and cultural assets blend with their natural setting, chosen in January 2007 by a committee including the Ancient Capitals Preservation Foundation for the 40th anniversary of the Ancient Capitals Preservation Act. There are 228 entries: 11 special, 101 main and 116 runner-up selections."
+  },
+  "ja": {
+   "description": "古都保存法の施行40周年を記念し、古都保存財団等からなる実行委員会が2007年1月に選んだ、歴史的・文化的資産と自然環境が一体となった地域。特別枠11件、100選101件、準100選116件の計228件。",
+   "name": "美しい日本の歴史的風土100選"
+  }
+ },
+ "places": [
+  {
+   "id": "rekishiteki-fudo-001",
+   "name": "小樽運河及び周辺の歴史的街並み",
+   "prefecture": "北海道",
+   "address": "北海道小樽市",
+   "lat": 43.20473,
+   "lng": 140.99943,
+   "description": "市民發起保存運動而留下的運河與倉庫街，舊倉庫如今成為玻璃工坊與餐廳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Otaru Canal Historic Townscape",
+     "description": "A canal and warehouse quarter saved by a citizens' campaign, its old buildings now glass studios, shops and restaurants."
+    },
+    "zh-Hant": {
+     "description": "市民發起保存運動而留下的運河與倉庫街，舊倉庫如今成為玻璃工坊與餐廳。"
+    },
+    "zh-Hans": {
+     "description": "市民发起保存运动而留下的运河与仓库街，旧仓库如今成为玻璃工坊与餐厅。"
+    },
+    "ja": {
+     "description": "市民の保存運動によって残った運河と倉庫の町並み。倉庫はガラス工房や飲食店などに生かされている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-002",
+   "name": "函館西部地区の歴史的街並み",
+   "prefecture": "北海道",
+   "address": "北海道函館市",
+   "lat": 41.7654,
+   "lng": 140.71349,
+   "description": "函館開港後，西洋文化傳入而形成的街區，教堂與和洋折衷的建築分布於山坡上。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Streets of Western Hakodate",
+     "description": "Streets shaped by foreign culture after the port opened, with churches and hybrid houses on the slopes of Mount Hakodate."
+    },
+    "zh-Hant": {
+     "description": "函館開港後，西洋文化傳入而形成的街區，教堂與和洋折衷的建築分布於山坡上。"
+    },
+    "zh-Hans": {
+     "description": "函馆开港后，西洋文化传入而形成的街区，教堂与和洋折衷的建筑分布于山坡上。"
+    },
+    "ja": {
+     "description": "開港とともに外国文化が入って生まれた町並み。函館山麓の坂に教会や和洋折衷の建物が並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-003",
+   "name": "松前家城下町の遺産",
+   "prefecture": "北海道",
+   "address": "北海道松前町",
+   "lat": 41.430325,
+   "lng": 140.1086,
+   "description": "松前藩的城下町，保留松前城的本丸御門、石垣與城北的寺町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%89%8D%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumae Castle Town",
+     "description": "The castle town of the Matsumae domain, with castle gates, stone walls and a temple quarter."
+    },
+    "zh-Hant": {
+     "description": "松前藩的城下町，保留松前城的本丸御門、石垣與城北的寺町。"
+    },
+    "zh-Hans": {
+     "description": "松前藩的城下町，保留松前城的本丸御门、石垣与城北的寺町。"
+    },
+    "ja": {
+     "description": "松前藩の城下町。松前城の本丸御門や石垣とともに寺町が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-004",
+   "name": "大通公園、円山・大倉山、北海道大学",
+   "prefecture": "北海道",
+   "address": "北海道札幌市",
+   "lat": 43.05972,
+   "lng": 141.34639,
+   "description": "札幌市內的歷史景觀：市中心的大通公園、圓山與大倉山，以及北海道大學。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Odori Park, Maruyama, Okurayama and Hokkaido University",
+     "description": "Historic scenery of Sapporo: Odori Park in the centre, the Maruyama and Okurayama hills, and Hokkaido University."
+    },
+    "zh-Hant": {
+     "description": "札幌市內的歷史景觀：市中心的大通公園、圓山與大倉山，以及北海道大學。"
+    },
+    "zh-Hans": {
+     "description": "札幌市内的历史景观：市中心的大通公园、圆山与大仓山，以及北海道大学。"
+    },
+    "ja": {
+     "description": "札幌の歴史を伝える風景。中心部の大通公園、円山・大倉山、北海道大学からなる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-005",
+   "name": "根室半島の灯台群",
+   "prefecture": "北海道",
+   "address": "北海道根室市",
+   "lat": 43.38516,
+   "lng": 145.81656,
+   "description": "根室半島的燈塔群，其中納沙布岬燈塔1872年點燈，是北海道最早的西式燈塔。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%8D%E6%B2%99%E5%B8%83%E5%B2%AC%E7%81%AF%E5%8F%B0",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Lighthouses of the Nemuro Peninsula",
+     "description": "Lighthouses of the Nemuro Peninsula, including Cape Nosappu, Hokkaido's first Western-style light, lit in 1872."
+    },
+    "zh-Hant": {
+     "description": "根室半島的燈塔群，其中納沙布岬燈塔1872年點燈，是北海道最早的西式燈塔。"
+    },
+    "zh-Hans": {
+     "description": "根室半岛的灯塔群，其中纳沙布岬灯塔1872年点灯，是北海道最早的西式灯塔。"
+    },
+    "ja": {
+     "description": "根室半島に立つ灯台群。納沙布岬灯台は1872年に初点灯した、北海道で最初の洋式灯台。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-006",
+   "name": "ニシン漁で栄えた港町のたたずまい",
+   "prefecture": "北海道",
+   "address": "北海道江差町",
+   "lat": 41.86714,
+   "lng": 140.12584,
+   "description": "因鯡魚漁業繁榮的港町，舊市街「江差古道」仍留昔日風貌，也是民謠江差追分的發源地。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Herring Port Townscape of Esashi",
+     "description": "A port that grew rich on herring, with old streets along Inishie Kaido. The folk song Esashi Oiwake was born here."
+    },
+    "zh-Hant": {
+     "description": "因鯡魚漁業繁榮的港町，舊市街「江差古道」仍留昔日風貌，也是民謠江差追分的發源地。"
+    },
+    "zh-Hans": {
+     "description": "因鲱鱼渔业繁荣的港町，旧市街「江差古道」仍留昔日风貌，也是民谣江差追分的发源地。"
+    },
+    "ja": {
+     "description": "ニシン漁で栄えた港町。旧市街の「いにしえ街道」に往時の面影が残る。民謡・江差追分の発祥地。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-007",
+   "name": "春採台・モシリヤなど遺跡群、釧路湿原、阿寒湖",
+   "prefecture": "北海道",
+   "address": "北海道釧路市、北海道釧路町",
+   "lat": 42.97398,
+   "lng": 144.40622,
+   "description": "釧路的歷史風土：愛努人所築的Moshiriya砦等遺跡，以及釧路濕原與阿寒湖。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%82%B7%E3%83%AA%E3%83%A4%E3%83%81%E3%83%A3%E3%82%B7",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Harutoridai and Moshiriya Sites, Kushiro Wetland and Lake Akan",
+     "description": "Ainu fort sites such as Moshiriya Chashi, together with the Kushiro Wetland and Lake Akan."
+    },
+    "zh-Hant": {
+     "description": "釧路的歷史風土：愛努人所築的Moshiriya砦等遺跡，以及釧路濕原與阿寒湖。"
+    },
+    "zh-Hans": {
+     "description": "钏路的历史风土：爱努人所筑的Moshiriya砦等遗迹，以及钏路湿原与阿寒湖。"
+    },
+    "ja": {
+     "description": "アイヌの砦跡モシリヤチャシなどの遺跡群と、釧路湿原、阿寒湖からなる釧路の風土。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-008",
+   "name": "写真の町東川の風景",
+   "prefecture": "北海道",
+   "address": "北海道東川町",
+   "lat": 43.69956,
+   "lng": 142.511,
+   "description": "以「寫真之町」為號召的東川町，全町的田園風景。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Higashikawa, Town of Photography",
+     "description": "The farming landscape of Higashikawa, a town that calls itself the Town of Photography."
+    },
+    "zh-Hant": {
+     "description": "以「寫真之町」為號召的東川町，全町的田園風景。"
+    },
+    "zh-Hans": {
+     "description": "以「写真之町」为号召的东川町，全町的田园风景。"
+    },
+    "ja": {
+     "description": "「写真の町」を掲げる東川町の、町全体に広がる田園風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-009",
+   "name": "津軽家城下町の遺産（城址公園、仲町の歴史的街並み）",
+   "prefecture": "青森県",
+   "address": "青森県弘前市",
+   "lat": 40.60803,
+   "lng": 140.46381,
+   "description": "弘前藩津輕家的城下町，保有江戶時代天守的弘前公園與仲町武家街區相鄰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hirosaki Castle Town (Castle Park and Nakacho)",
+     "description": "The castle town of the Tsugaru lords, with an Edo-period keep in Hirosaki Park and the samurai quarter of Nakacho."
+    },
+    "zh-Hant": {
+     "description": "弘前藩津輕家的城下町，保有江戶時代天守的弘前公園與仲町武家街區相鄰。"
+    },
+    "zh-Hans": {
+     "description": "弘前藩津轻家的城下町，保有江户时代天守的弘前公园与仲町武家街区相邻。"
+    },
+    "ja": {
+     "description": "弘前藩津軽家の城下町。江戸時代の天守が残る弘前公園と、仲町の武家町からなる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-010",
+   "name": "津軽家城下町の遺産（中町の歴史的街並み）",
+   "prefecture": "青森県",
+   "address": "青森県黒石市",
+   "lat": 40.64487,
+   "lng": 140.59657,
+   "description": "黑石的商家街區，留有名為「小見世」的木造騎樓、酒藏與重要文化財高橋家住宅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%94%BA%E3%81%93%E3%81%BF%E3%81%9B%E9%80%9A%E3%82%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakamachi Historic Quarter, Kuroishi",
+     "description": "A merchant quarter of Kuroishi with covered wooden walkways, sake breweries and the protected Takahashi House."
+    },
+    "zh-Hant": {
+     "description": "黑石的商家街區，留有名為「小見世」的木造騎樓、酒藏與重要文化財高橋家住宅。"
+    },
+    "zh-Hans": {
+     "description": "黑石的商家街区，留有名为「小见世」的木造骑楼、酒藏与重要文化财高桥家住宅。"
+    },
+    "ja": {
+     "description": "津軽家ゆかりの黒石の商家町。木造の庇「こみせ」が連なり、重要文化財の高橋家住宅や蔵が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-011",
+   "name": "新渡戸一族による開拓都市（官庁街通り、稲生川）、奥入瀬渓流",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.61236,
+   "lng": 141.20612,
+   "description": "新渡戶一族引稻生川水，在火山灰荒野三本木原開拓出的市街，另含奧入瀨溪流。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Nitobe Family's Pioneer Town and Oirase Stream",
+     "description": "A town the Nitobe family opened on barren land by digging the Inaoi River canal, listed with the Oirase Stream."
+    },
+    "zh-Hant": {
+     "description": "新渡戶一族引稻生川水，在火山灰荒野三本木原開拓出的市街，另含奧入瀨溪流。"
+    },
+    "zh-Hans": {
+     "description": "新渡户一族引稻生川水，在火山灰荒野三本木原开拓出的市街，另含奥入濑溪流。"
+    },
+    "ja": {
+     "description": "新渡戸一族が稲生川を引き、荒れ地の三本木原に開いた町。官庁街通りと、離れた奥入瀬渓流を含む。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-012",
+   "name": "奥州藤原氏に由来する歴史的文化的遺産",
+   "prefecture": "岩手県",
+   "address": "岩手県平泉町",
+   "lat": 39.00153,
+   "lng": 141.10272,
+   "description": "以中尊寺、毛越寺為代表，奧州藤原氏在平泉留下的歷史文化遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B0%8A%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Northern Fujiwara Heritage of Hiraizumi",
+     "description": "The heritage the Northern Fujiwara left in Hiraizumi, including Chusonji and Motsuji temples."
+    },
+    "zh-Hant": {
+     "description": "以中尊寺、毛越寺為代表，奧州藤原氏在平泉留下的歷史文化遺產。"
+    },
+    "zh-Hans": {
+     "description": "以中尊寺、毛越寺为代表，奥州藤原氏在平泉留下的历史文化遗产。"
+    },
+    "ja": {
+     "description": "中尊寺や毛越寺など、奥州藤原氏が平泉に残した歴史と文化の遺産。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-013",
+   "name": "一関本寺地区の屋敷林",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.978333,
+   "lng": 140.953333,
+   "description": "中世紀骨寺村莊園故地本寺地區的農家屋敷林，與田園一同構成歷史農村風景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AA%A8%E5%AF%BA%E6%9D%91%E8%8D%98%E5%9C%92%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Homestead Groves of Hondera",
+     "description": "Groves around the farmhouses of Hondera, a rural district that was once the medieval estate of Honedera."
+    },
+    "zh-Hant": {
+     "description": "中世紀骨寺村莊園故地本寺地區的農家屋敷林，與田園一同構成歷史農村風景。"
+    },
+    "zh-Hans": {
+     "description": "中世纪骨寺村庄园故地本寺地区的农家屋敷林，与田园一同构成历史农村风景。"
+    },
+    "ja": {
+     "description": "中世の骨寺村荘園の故地、本寺地区の家々を囲む屋敷林。田園とともに歴史ある農村風景をつくる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-014",
+   "name": "三陸海岸の高田松原",
+   "prefecture": "岩手県",
+   "address": "岩手県陸前高田市",
+   "lat": 39.00714,
+   "lng": 141.62692,
+   "description": "太平洋岸的松原，2011年海嘯中約7萬株松樹幾乎全毀，僅存「奇蹟的一本松」，其後重新植樹。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takata Matsubara",
+     "description": "A shore whose 70,000 pines were lost in the 2011 tsunami except for one, the Miracle Pine. New trees have since been planted."
+    },
+    "zh-Hant": {
+     "description": "太平洋岸的松原，2011年海嘯中約7萬株松樹幾乎全毀，僅存「奇蹟的一本松」，其後重新植樹。"
+    },
+    "zh-Hans": {
+     "description": "太平洋岸的松原，2011年海啸中约7万株松树几乎全毁，仅存「奇迹的一本松」，其后重新植树。"
+    },
+    "ja": {
+     "description": "約7万本の松が2011年の津波でほぼ失われた海岸。残った「奇跡の一本松」が知られ、のちに松が植え直された。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-015",
+   "name": "胆沢平野の散居村と水沢地区の寺院群",
+   "prefecture": "岩手県",
+   "address": "岩手県奥州市",
+   "lat": 39.11709,
+   "lng": 141.07001,
+   "description": "農家散布於田野間的膽澤平原散居聚落，以及水澤地區的寺院群。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Isawa Plain Scattered Villages and Mizusawa Temples",
+     "description": "Farmhouses scattered across the fields of the Isawa Plain, together with the cluster of temples in Mizusawa."
+    },
+    "zh-Hant": {
+     "description": "農家散布於田野間的膽澤平原散居聚落，以及水澤地區的寺院群。"
+    },
+    "zh-Hans": {
+     "description": "农家散布于田野间的胆泽平原散居聚落，以及水泽地区的寺院群。"
+    },
+    "ja": {
+     "description": "田園に農家が点在する胆沢平野の散居村と、水沢地区に集まる寺院群。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-016",
+   "name": "荒川高原",
+   "prefecture": "岩手県",
+   "address": "岩手県遠野市",
+   "lat": 39.44717,
+   "lng": 141.58717,
+   "description": "早池峰山周邊的牧草地，夏季放牧牛馬，承襲遠野自古的養馬傳統，為重要文化景觀。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Arakawa Kogen Highland",
+     "description": "Upland pastures near Mount Hayachine that carry on Tono's horse-breeding tradition, designated an Important Cultural Landscape."
+    },
+    "zh-Hant": {
+     "description": "早池峰山周邊的牧草地，夏季放牧牛馬，承襲遠野自古的養馬傳統，為重要文化景觀。"
+    },
+    "zh-Hans": {
+     "description": "早池峰山周边的牧草地，夏季放牧牛马，承袭远野自古的养马传统，为重要文化景观。"
+    },
+    "ja": {
+     "description": "早池峰山周辺に広がる牧草地。遠野の馬産の歴史を伝える放牧地で、重要文化的景観に選ばれている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-017",
+   "name": "日本三景松島",
+   "prefecture": "宮城県",
+   "address": "宮城県松島町",
+   "lat": 38.3556,
+   "lng": 141.0764,
+   "description": "日本三景之一，松島灣內外約有260座島嶼。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsushima",
+     "description": "One of Japan's three most scenic views, with about 260 islands in and around the bay."
+    },
+    "zh-Hant": {
+     "description": "日本三景之一，松島灣內外約有260座島嶼。"
+    },
+    "zh-Hans": {
+     "description": "日本三景之一，松岛湾内外约有260座岛屿。"
+    },
+    "ja": {
+     "description": "日本三景の一つ。松島湾の内外に約260の島々が浮かぶ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-018",
+   "name": "仙台城址、貞山堀など伊達家城下町の遺産、杜の都仙台の並木道、多賀城址",
+   "prefecture": "宮城県",
+   "address": "宮城県仙台市、宮城県多賀城市、宮城県岩沼市、宮城県名取市、宮城県七ヶ浜町、宮城県塩竈市",
+   "lat": 38.25248,
+   "lng": 140.85616,
+   "description": "仙台城遺址、貞山堀運河、綠蔭大道與多賀城遺址，匯集伊達家城下町及周邊的歷史風景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Date Family Heritage of Sendai and the Tagajo Ruins",
+     "description": "Historic places in and around the Date family's castle town: Sendai Castle, the Teizan Canal, tree-lined avenues and the Tagajo ruins."
+    },
+    "zh-Hant": {
+     "description": "仙台城遺址、貞山堀運河、綠蔭大道與多賀城遺址，匯集伊達家城下町及周邊的歷史風景。"
+    },
+    "zh-Hans": {
+     "description": "仙台城遗址、贞山堀运河、绿荫大道与多贺城遗址，汇集伊达家城下町及周边的历史风景。"
+    },
+    "ja": {
+     "description": "仙台城跡、貞山堀、並木道、多賀城跡など、伊達家の城下町とその周辺に残る歴史の風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-019",
+   "name": "白石城周辺、越河宿、齋川宿、上戸沢宿、下戸沢宿",
+   "prefecture": "宮城県",
+   "address": "宮城県白石市",
+   "lat": 38.00265,
+   "lng": 140.61715,
+   "description": "1995年以木造復原三階櫓的白石城，以及越河、齋川、上戶澤、下戶澤等舊街道宿場。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Shiroishi Castle and Post Towns",
+     "description": "Shiroishi Castle, whose turret was rebuilt in wood in 1995, and four old post towns on nearby highways."
+    },
+    "zh-Hant": {
+     "description": "1995年以木造復原三階櫓的白石城，以及越河、齋川、上戶澤、下戶澤等舊街道宿場。"
+    },
+    "zh-Hans": {
+     "description": "1995年以木造复原三阶橹的白石城，以及越河、斋川、上户泽、下户泽等旧街道宿场。"
+    },
+    "ja": {
+     "description": "1995年に三階櫓が木造で復元された白石城と、越河、斎川、上戸沢、下戸沢の旧宿場。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-020",
+   "name": "佐竹家城下町角館",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.600508,
+   "lng": 140.561425,
+   "description": "佐竹北家治理的城下町，至今沿用藩政時代的街區劃分，保存許多武家宅邸，人稱「陸奧小京都」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A7%92%E9%A4%A8",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakunodate Castle Town",
+     "description": "A castle town of the Satake family that keeps its old street plan and samurai houses, called the Little Kyoto of the north."
+    },
+    "zh-Hant": {
+     "description": "佐竹北家治理的城下町，至今沿用藩政時代的街區劃分，保存許多武家宅邸，人稱「陸奧小京都」。"
+    },
+    "zh-Hans": {
+     "description": "佐竹北家治理的城下町，至今沿用藩政时代的街区划分，保存许多武家宅邸，人称「陆奥小京都」。"
+    },
+    "ja": {
+     "description": "佐竹北家が治めた城下町。藩政時代の町割りと武家屋敷が残り、「みちのくの小京都」とも呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-021",
+   "name": "立石寺・山寺地域",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.312556,
+   "lng": 140.437389,
+   "description": "芭蕉吟詠蟬聲的天台宗山寺，相傳由圓仁開山，秋天岩山染上紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E7%9F%B3%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamadera (Risshakuji Temple)",
+     "description": "The mountain temple where Basho wrote of cicadas, said to have been founded by the monk Ennin, with autumn colour on its crags."
+    },
+    "zh-Hant": {
+     "description": "芭蕉吟詠蟬聲的天台宗山寺，相傳由圓仁開山，秋天岩山染上紅葉。"
+    },
+    "zh-Hans": {
+     "description": "芭蕉吟咏蝉声的天台宗山寺，相传由圆仁开山，秋天岩山染上红叶。"
+    },
+    "ja": {
+     "description": "芭蕉が蝉の句を詠んだ天台宗の山寺。円仁の開山と伝わり、秋は岩山が紅葉に染まる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-022",
+   "name": "羽州街道の宿場町 楢下宿",
+   "prefecture": "山形県",
+   "address": "山形県上山市",
+   "lat": 38.09584,
+   "lng": 140.31084,
+   "description": "羽州街道的宿場町，保留18世紀中葉的茅葺民家與明治時期的石造眼鏡橋，為國家史蹟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A5%A2%E4%B8%8B%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Narage-shuku Post Town",
+     "description": "An old post town on the Ushu Kaido with a house from the mid-1700s and Meiji-era stone arch bridges, a national Historic Site."
+    },
+    "zh-Hant": {
+     "description": "羽州街道的宿場町，保留18世紀中葉的茅葺民家與明治時期的石造眼鏡橋，為國家史蹟。"
+    },
+    "zh-Hans": {
+     "description": "羽州街道的宿场町，保留18世纪中叶的茅葺民家与明治时期的石造眼镜桥，为国家史迹。"
+    },
+    "ja": {
+     "description": "羽州街道の宿場町。18世紀中頃の茅葺きの家や、明治期の石造りの眼鏡橋が残る。国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-023",
+   "name": "山居倉庫の歴史的街並み",
+   "prefecture": "山形県",
+   "address": "山形県酒田市",
+   "lat": 38.911389,
+   "lng": 139.836806,
+   "description": "土藏造的米倉連綿，西側41株櫸木為倉庫遮擋日曬與冬季強風，為國家史蹟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B1%85%E5%80%89%E5%BA%AB",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sankyo Warehouses Historic Townscape",
+     "description": "A row of old rice storehouses, now a Historic Site, shielded from sun and winter winds by 41 zelkova trees."
+    },
+    "zh-Hant": {
+     "description": "土藏造的米倉連綿，西側41株櫸木為倉庫遮擋日曬與冬季強風，為國家史蹟。"
+    },
+    "zh-Hans": {
+     "description": "土藏造的米仓连绵，西侧41株榉木为仓库遮挡日晒与冬季强风，为国家史迹。"
+    },
+    "ja": {
+     "description": "土蔵造りの米倉が連なる国の史跡。西側の41本のケヤキが、日差しと冬の季節風から倉庫を守る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-024",
+   "name": "会津西街道の宿場町大内宿",
+   "prefecture": "福島県",
+   "address": "福島県下郷町",
+   "lat": 37.33363,
+   "lng": 139.86066,
+   "description": "會津西街道的宿場，曾為會津藩參勤交代的驛站，約450公尺的舊街道兩旁茅葺民家整齊排列。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ouchi-juku Post Town",
+     "description": "A post town on the Aizu Nishi Kaido once used by the lords of Aizu, with thatched houses lining a 450 m street."
+    },
+    "zh-Hant": {
+     "description": "會津西街道的宿場，曾為會津藩參勤交代的驛站，約450公尺的舊街道兩旁茅葺民家整齊排列。"
+    },
+    "zh-Hans": {
+     "description": "会津西街道的宿场，曾为会津藩参勤交代的驿站，约450公尺的旧街道两旁茅葺民家整齐排列。"
+    },
+    "ja": {
+     "description": "会津藩の参勤交代にも使われた会津西街道の宿場。約450mの往還に沿って茅葺きの民家が整然と並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-025",
+   "name": "蔵造りの街並み 喜多方",
+   "prefecture": "福島県",
+   "address": "福島県喜多方市",
+   "lat": 37.65015,
+   "lng": 139.87189,
+   "description": "以土藏建築聞名的城市，店鋪、味噌倉與客廳都設在土藏裡，「喜多方藏之里」園區內可參觀移建的土藏。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%96%9C%E5%A4%9A%E6%96%B9%E8%94%B5%E3%81%AE%E9%87%8C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kitakata Storehouse Townscape",
+     "description": "A town known for its many old kura storehouses, used as shops, miso stores and parlours. Some are gathered in an open-air museum."
+    },
+    "zh-Hant": {
+     "description": "以土藏建築聞名的城市，店鋪、味噌倉與客廳都設在土藏裡，「喜多方藏之里」園區內可參觀移建的土藏。"
+    },
+    "zh-Hans": {
+     "description": "以土藏建筑闻名的城市，店铺、味噌仓与客厅都设在土藏里，「喜多方藏之里」园区内可参观移建的土藏。"
+    },
+    "ja": {
+     "description": "蔵の多い町並みで知られる町。「喜多方蔵の里」には店蔵や味噌蔵、蔵座敷などが移築されている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-026",
+   "name": "田村家城下町 三春",
+   "prefecture": "福島県",
+   "address": "福島県三春町",
+   "lat": 37.44008,
+   "lng": 140.49204,
+   "description": "戰國時代田村氏作為根據地的城下町，三春城遺址今闢為公園，以賞櫻聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%98%A5%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miharu Castle Town",
+     "description": "A castle town that was the base of the Tamura clan in the 1500s. The castle site is now a park known for cherry blossoms."
+    },
+    "zh-Hant": {
+     "description": "戰國時代田村氏作為根據地的城下町，三春城遺址今闢為公園，以賞櫻聞名。"
+    },
+    "zh-Hans": {
+     "description": "战国时代田村氏作为根据地的城下町，三春城遗址今辟为公园，以赏樱闻名。"
+    },
+    "ja": {
+     "description": "戦国時代に田村氏が本拠とした城下町。三春城の跡は公園となり、桜の名所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-027",
+   "name": "南湖公園地域",
+   "prefecture": "福島県",
+   "address": "福島県白河市",
+   "lat": 37.11,
+   "lng": 140.22,
+   "description": "白河藩主松平定信將沼澤地整建為湖，供庶民同遊，被視為日本最古老的公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanko Park",
+     "description": "Lord Matsudaira Sadanobu turned a marsh into this lake for all to enjoy; it is called Japan's oldest park."
+    },
+    "zh-Hant": {
+     "description": "白河藩主松平定信將沼澤地整建為湖，供庶民同遊，被視為日本最古老的公園。"
+    },
+    "zh-Hans": {
+     "description": "白河藩主松平定信将沼泽地整建为湖，供庶民同游，被视为日本最古老的公园。"
+    },
+    "ja": {
+     "description": "白河藩主の松平定信が湿地を湖に整え、民衆とともに楽しんだ地。日本最古の公園といわれる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-028",
+   "name": "水戸徳川家の歴史的文化的遺産（偕楽園、千波湖、保和苑、弘道館、水戸城址など）",
+   "prefecture": "茨城県",
+   "address": "茨城県水戸市",
+   "lat": 36.37306,
+   "lng": 140.45621,
+   "description": "水戶德川家留下的文化遺產群，包括偕樂園、千波湖、保和苑、藩校弘道館與水戶城遺址。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mito Tokugawa Heritage Sites",
+     "description": "The legacy of the Mito Tokugawa family: Kairakuen, Lake Senba, Howaen garden, the Kodokan school and the castle site."
+    },
+    "zh-Hant": {
+     "description": "水戶德川家留下的文化遺產群，包括偕樂園、千波湖、保和苑、藩校弘道館與水戶城遺址。"
+    },
+    "zh-Hans": {
+     "description": "水户德川家留下的文化遗产群，包括偕乐园、千波湖、保和苑、藩校弘道馆与水户城遗址。"
+    },
+    "ja": {
+     "description": "水戸徳川家が残した文化遺産の数々。偕楽園、千波湖、保和苑、藩校の弘道館、水戸城跡などからなる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-029",
+   "name": "陣屋町真壁の歴史的街並み",
+   "prefecture": "茨城県",
+   "address": "茨城県桜川市",
+   "lat": 36.27748,
+   "lng": 140.10058,
+   "description": "以江戶時代陣屋為中心發展的街區，留存江戶末期至昭和前期的建築，為國家重要傳統建造物群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E5%A3%81%E4%BC%9D%E6%89%BF%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Townscape of Makabe",
+     "description": "A town around an Edo-period lord's headquarters, with many buildings from the late Edo to early Showa eras, now a national preservation district."
+    },
+    "zh-Hant": {
+     "description": "以江戶時代陣屋為中心發展的街區，留存江戶末期至昭和前期的建築，為國家重要傳統建造物群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "以江户时代阵屋为中心发展的街区，留存江户末期至昭和前期的建筑，为国家重要传统建造物群保存地区。"
+    },
+    "ja": {
+     "description": "江戸時代の陣屋を中心とした町。江戸末期から昭和前期の建物が多く残り、国の重要伝統的建造物群保存地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-030",
+   "name": "日光の社寺",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.75764,
+   "lng": 139.59911,
+   "description": "由二荒山神社、東照宮、輪王寺及其周邊組成，1999年登錄為世界文化遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E3%81%AE%E7%A4%BE%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shrines and Temples of Nikko",
+     "description": "Futarasan Shrine, Toshogu and Rinnoji Temple, inscribed together as a World Heritage Site in 1999."
+    },
+    "zh-Hant": {
+     "description": "由二荒山神社、東照宮、輪王寺及其周邊組成，1999年登錄為世界文化遺產。"
+    },
+    "zh-Hans": {
+     "description": "由二荒山神社、东照宫、轮王寺及其周边组成，1999年登录为世界文化遗产。"
+    },
+    "ja": {
+     "description": "二荒山神社、東照宮、輪王寺からなる。1999年に世界文化遺産に登録された。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-031",
+   "name": "大谷寺・大谷石採掘跡",
+   "prefecture": "栃木県",
+   "address": "栃木県宇都宮市",
+   "lat": 36.59642,
+   "lng": 139.8209,
+   "description": "本堂建於洞窟內的大谷寺，以岩壁上雕刻的千手觀音「大谷觀音」聞名，周圍留有大谷石採石場遺跡。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyaji Temple and Oya Stone Quarries",
+     "description": "Oyaji is a cave temple with a thousand-armed Kannon carved into the rock face, set among the old quarries of Oya stone."
+    },
+    "zh-Hant": {
+     "description": "本堂建於洞窟內的大谷寺，以岩壁上雕刻的千手觀音「大谷觀音」聞名，周圍留有大谷石採石場遺跡。"
+    },
+    "zh-Hans": {
+     "description": "本堂建于洞窟内的大谷寺，以岩壁上雕刻的千手观音「大谷观音」闻名，周围留有大谷石采石场遗迹。"
+    },
+    "ja": {
+     "description": "洞窟に堂を構える大谷寺は、岩壁に彫られた千手観音「大谷観音」で知られる。周辺に大谷石の採掘跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-032",
+   "name": "巴波川河岸の歴史的街並み",
+   "prefecture": "栃木県",
+   "address": "栃木県栃木市",
+   "lat": 36.37834,
+   "lng": 139.73094,
+   "description": "江戶時代藉河運與江戶通商而繁榮的河岸，倉庫式建築沿巴波川林立。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uzuma River Townscape",
+     "description": "A riverside merchant quarter that prospered on boat trade with Edo, its storehouses still lining the Uzuma River."
+    },
+    "zh-Hant": {
+     "description": "江戶時代藉河運與江戶通商而繁榮的河岸，倉庫式建築沿巴波川林立。"
+    },
+    "zh-Hans": {
+     "description": "江户时代藉河运与江户通商而繁荣的河岸，仓库式建筑沿巴波川林立。"
+    },
+    "ja": {
+     "description": "舟運で江戸と結ばれ、物資の集散地として栄えた川沿いの町。巴波川のほとりに蔵が立ち並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-033",
+   "name": "赤城神社と参道の松並木",
+   "prefecture": "群馬県",
+   "address": "群馬県前橋市",
+   "lat": 36.48458,
+   "lng": 139.17805,
+   "description": "坐落於赤城山南側山腹的赤城神社，參道上留有江戶時代種植的松樹行道。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akagi Shrine and Its Pine Avenue",
+     "description": "Akagi Shrine on the southern slopes of Mount Akagi, with an avenue of pines planted along its approach in the Edo period."
+    },
+    "zh-Hant": {
+     "description": "坐落於赤城山南側山腹的赤城神社，參道上留有江戶時代種植的松樹行道。"
+    },
+    "zh-Hans": {
+     "description": "坐落于赤城山南侧山腹的赤城神社，参道上留有江户时代种植的松树行道。"
+    },
+    "ja": {
+     "description": "赤城山の南側の山腹に鎮座する赤城神社。参道には江戸時代に植えられた松並木が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-034",
+   "name": "湯畑を中心とした温泉街のたたずまい",
+   "prefecture": "群馬県",
+   "address": "群馬県草津町",
+   "lat": 36.62294,
+   "lng": 138.59673,
+   "description": "草津溫泉街中心的源泉「湯畑」，溫泉流過木製導水槽，周圍旅館與商店環繞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E7%95%91",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yubatake and Kusatsu Spa Town",
+     "description": "The Yubatake at the heart of Kusatsu, where hot spring water runs down wooden channels amid the inns of the old spa town."
+    },
+    "zh-Hant": {
+     "description": "草津溫泉街中心的源泉「湯畑」，溫泉流過木製導水槽，周圍旅館與商店環繞。"
+    },
+    "zh-Hans": {
+     "description": "草津温泉街中心的源泉「汤畑」，温泉流过木制导水槽，周围旅馆与商店环绕。"
+    },
+    "ja": {
+     "description": "草津温泉の中心に湧く源泉「湯畑」。湯が木の樋を流れ、まわりに温泉街が広がる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-035",
+   "name": "蔵造りの街並み",
+   "prefecture": "埼玉県",
+   "address": "埼玉県川越市",
+   "lat": 35.92192,
+   "lng": 139.48277,
+   "description": "1893年大火後，商人改建耐火的倉庫式店鋪，形成今日的藏造街景，附近有時之鐘與菓子屋橫丁。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kawagoe",
+     "description": "After a great fire in 1893, merchants rebuilt with fireproof storehouse-style shops, which still line the main street."
+    },
+    "zh-Hant": {
+     "description": "1893年大火後，商人改建耐火的倉庫式店鋪，形成今日的藏造街景，附近有時之鐘與菓子屋橫丁。"
+    },
+    "zh-Hans": {
+     "description": "1893年大火后，商人改建耐火的仓库式店铺，形成今日的藏造街景，附近有时之钟与菓子屋横丁。"
+    },
+    "ja": {
+     "description": "1893年の大火のあと、商人たちが耐火の蔵造りの店を建てた町。時の鐘や菓子屋横丁もある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-036",
+   "name": "伊能忠敬を生んだ水郷の街並み",
+   "prefecture": "千葉県",
+   "address": "千葉県香取市",
+   "lat": 35.88804,
+   "lng": 140.49825,
+   "description": "測繪日本地圖的伊能忠敬所居的水鄉佐原，留有江戶末期至昭和初期的商家街屋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Streets of Sawara",
+     "description": "The canal town of mapmaker Ino Tadataka, with merchant houses from the late Edo period to the early Showa era."
+    },
+    "zh-Hant": {
+     "description": "測繪日本地圖的伊能忠敬所居的水鄉佐原，留有江戶末期至昭和初期的商家街屋。"
+    },
+    "zh-Hans": {
+     "description": "测绘日本地图的伊能忠敬所居的水乡佐原，留有江户末期至昭和初期的商家街屋。"
+    },
+    "ja": {
+     "description": "伊能忠敬が暮らした水郷佐原。江戸末期から昭和初期の町家や蔵造りの商家が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-037",
+   "name": "成田山新勝寺・門前の街並み",
+   "prefecture": "千葉県",
+   "address": "千葉県成田市",
+   "lat": 35.78633,
+   "lng": 140.31722,
+   "description": "真言宗智山派大本山新勝寺與門前參道的街景，江戶時代起因香客眾多而繁榮。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naritasan Shinshoji Temple and Omotesando",
+     "description": "Shinshoji Temple and the street leading to its gate, busy with pilgrims since the Edo period."
+    },
+    "zh-Hant": {
+     "description": "真言宗智山派大本山新勝寺與門前參道的街景，江戶時代起因香客眾多而繁榮。"
+    },
+    "zh-Hans": {
+     "description": "真言宗智山派大本山新胜寺与门前参道的街景，江户时代起因香客众多而繁荣。"
+    },
+    "ja": {
+     "description": "真言宗智山派の大本山、新勝寺とその表参道の町並み。江戸時代から参詣者でにぎわってきた。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-038",
+   "name": "手賀沼周辺の古墳・文化人の旧居",
+   "prefecture": "千葉県",
+   "address": "千葉県我孫子市",
+   "lat": 35.86705,
+   "lng": 140.01845,
+   "description": "手賀沼北岸有古墳群，大正時代志賀直哉、武者小路實篤等白樺派文人也在此居住。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E8%B3%80%E6%B2%BC",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Teganuma Burial Mounds and Writers' Homes",
+     "description": "Burial mounds and former homes of Shirakaba-school writers such as Shiga Naoya on the north shore of Lake Tega."
+    },
+    "zh-Hant": {
+     "description": "手賀沼北岸有古墳群，大正時代志賀直哉、武者小路實篤等白樺派文人也在此居住。"
+    },
+    "zh-Hans": {
+     "description": "手贺沼北岸有古坟群，大正时代志贺直哉、武者小路实笃等白桦派文人也在此居住。"
+    },
+    "ja": {
+     "description": "手賀沼の北岸に古墳や、大正時代に志賀直哉、武者小路実篤ら白樺派の文人が暮らした地が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-039",
+   "name": "利根運河",
+   "prefecture": "千葉県",
+   "address": "千葉県流山市",
+   "lat": 35.91606,
+   "lng": 139.90574,
+   "description": "荷蘭技師穆德設計，1890年竣工的日本首座西式運河。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E6%A0%B9%E9%81%8B%E6%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tone Canal",
+     "description": "Japan's first Western-style canal, finished in 1890 by a Dutch engineer."
+    },
+    "zh-Hant": {
+     "description": "荷蘭技師穆德設計，1890年竣工的日本首座西式運河。"
+    },
+    "zh-Hans": {
+     "description": "荷兰技师穆德设计，1890年竣工的日本首座西式运河。"
+    },
+    "ja": {
+     "description": "オランダ人技師ムルデルの指揮で1890年に完成した、日本初の西洋式運河。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-040",
+   "name": "寛永寺・上野公園、谷中の街並み",
+   "prefecture": "東京都",
+   "address": "東京都台東区",
+   "lat": 35.72143,
+   "lng": 139.77439,
+   "description": "德川將軍家的菩提寺寬永寺、原為其寺域的上野公園，以及谷中一帶的老街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%9B%E6%B0%B8%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaneiji Temple, Ueno Park and Yanaka",
+     "description": "Kaneiji, a family temple of the Tokugawa shoguns, with Ueno Park on its former grounds and the old streets of Yanaka."
+    },
+    "zh-Hant": {
+     "description": "德川將軍家的菩提寺寬永寺、原為其寺域的上野公園，以及谷中一帶的老街。"
+    },
+    "zh-Hans": {
+     "description": "德川将军家的菩提寺宽永寺、原为其寺域的上野公园，以及谷中一带的老街。"
+    },
+    "ja": {
+     "description": "徳川将軍家の菩提寺、寛永寺と、その旧境内にあたる上野公園、谷中の町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-041",
+   "name": "江戸の城下町、明治の市区改正、帝都復興の遺産、根津・千駄木、神楽坂",
+   "prefecture": "東京都",
+   "address": "東京都千代田区、東京都中央区、東京都文京区、東京都港区、東京都新宿区",
+   "lat": 35.72021,
+   "lng": 139.76069,
+   "description": "東京都心各處留存的江戶城下町、明治街區改造與震災復興遺產，包括根津、千馱木與神樂坂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Historic Townscapes of Central Tokyo",
+     "description": "Traces of the Edo castle town, Meiji street planning and post-1923 rebuilding, scattered from Nezu to Kagurazaka."
+    },
+    "zh-Hant": {
+     "description": "東京都心各處留存的江戶城下町、明治街區改造與震災復興遺產，包括根津、千馱木與神樂坂。"
+    },
+    "zh-Hans": {
+     "description": "东京都心各处留存的江户城下町、明治街区改造与震灾复兴遗产，包括根津、千驮木与神乐坂。"
+    },
+    "ja": {
+     "description": "江戸の城下町、明治の市区改正、震災後の帝都復興の跡が、根津や千駄木、神楽坂など都心の各所に残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-042",
+   "name": "柴又帝釈天及び周辺の街並み",
+   "prefecture": "東京都",
+   "address": "東京都葛飾区",
+   "lat": 35.7584,
+   "lng": 139.8782,
+   "description": "柴又帝釋天與售賣草糰子、鹽煎餅的門前參道，也是電影《男人真命苦》的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shibamata Taishakuten and Temple Street",
+     "description": "A Nichiren temple and its street of dumpling and rice-cracker shops, familiar from the Tora-san films."
+    },
+    "zh-Hant": {
+     "description": "柴又帝釋天與售賣草糰子、鹽煎餅的門前參道，也是電影《男人真命苦》的舞台。"
+    },
+    "zh-Hans": {
+     "description": "柴又帝释天与售卖草团子、盐煎饼的门前参道，也是电影《男人真命苦》的舞台。"
+    },
+    "ja": {
+     "description": "柴又帝釈天と、草だんごや塩せんべいの店が並ぶ参道。映画『男はつらいよ』の舞台として知られる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-043",
+   "name": "墨堤（隅田公園）の桜",
+   "prefecture": "東京都",
+   "address": "東京都墨田区",
+   "lat": 35.711944,
+   "lng": 139.803639,
+   "description": "隅田川東岸的賞櫻堤道，櫻樹最初是在八代將軍德川吉宗的主導下種植。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bokutei Cherry Trees (Sumida Park)",
+     "description": "A riverside embankment lined with cherry trees, first planted at the wish of the shogun Tokugawa Yoshimune."
+    },
+    "zh-Hant": {
+     "description": "隅田川東岸的賞櫻堤道，櫻樹最初是在八代將軍德川吉宗的主導下種植。"
+    },
+    "zh-Hans": {
+     "description": "隅田川东岸的赏樱堤道，樱树最初是在八代将军德川吉宗的主导下种植。"
+    },
+    "ja": {
+     "description": "隅田川東岸の堤に続く桜並木。八代将軍徳川吉宗のはからいで植えられたのが始まり。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-044",
+   "name": "御岳山、武蔵御嶽神社",
+   "prefecture": "東京都",
+   "address": "東京都青梅市",
+   "lat": 35.78312,
+   "lng": 139.15027,
+   "description": "鎌倉時代起武士崇敬的修驗聖地，藏有國寶赤絲威大鎧，並以「御犬大人」供奉狼神。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E5%BE%A1%E5%B6%BD%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mitake and Musashi Mitake Shrine",
+     "description": "A mountaintop shrine revered by Kanto warriors, with a National Treasure suit of armour and a wolf deity called Oinu-sama."
+    },
+    "zh-Hant": {
+     "description": "鎌倉時代起武士崇敬的修驗聖地，藏有國寶赤絲威大鎧，並以「御犬大人」供奉狼神。"
+    },
+    "zh-Hans": {
+     "description": "镰仓时代起武士崇敬的修验圣地，藏有国宝赤丝威大铠，并以「御犬大人」供奉狼神。"
+    },
+    "ja": {
+     "description": "修験の霊場として関東の武士に崇敬された神社。国宝の赤糸威大鎧を伝え、狼を「おいぬ様」としてまつる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-045",
+   "name": "古都保存法の古都指定都市",
+   "prefecture": "神奈川県・滋賀県・京都府・奈良県",
+   "address": "神奈川県鎌倉市、神奈川県逗子市、滋賀県大津市、京都府京都市、奈良県奈良市、奈良県天理市、奈良県橿原市、奈良県桜井市、奈良県斑鳩町、奈良県明日香村",
+   "lat": 35.32518,
+   "lng": 139.55618,
+   "description": "依《古都保存法》保護歷史景觀的鎌倉、京都、奈良等10個市町村。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Designated Cities under the Ancient Capitals Preservation Law",
+     "description": "Ten cities, towns and villages, including Kamakura, Kyoto and Nara, whose historic scenery is protected by law."
+    },
+    "zh-Hant": {
+     "description": "依《古都保存法》保護歷史景觀的鎌倉、京都、奈良等10個市町村。"
+    },
+    "zh-Hans": {
+     "description": "依《古都保存法》保护历史景观的镰仓、京都、奈良等10个市町村。"
+    },
+    "ja": {
+     "description": "古都保存法によって歴史的な風土が守られている、鎌倉・京都・奈良など10の市町村。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-046",
+   "name": "開港居留地の遺産、日本大通、山下公園、赤煉瓦倉庫",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横浜市",
+   "lat": 35.44742,
+   "lng": 139.64314,
+   "description": "開港時代的遺產，包括日本大通、以震災瓦礫填築的山下公園，以及明治末至大正年間的紅磚倉庫。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E4%B8%8B%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yokohama Treaty Port Heritage Sites",
+     "description": "Reminders of the treaty port: Nihon Odori, Yamashita Park, laid out on earthquake rubble, and the red-brick warehouses."
+    },
+    "zh-Hant": {
+     "description": "開港時代的遺產，包括日本大通、以震災瓦礫填築的山下公園，以及明治末至大正年間的紅磚倉庫。"
+    },
+    "zh-Hans": {
+     "description": "开港时代的遗产，包括日本大通、以震灾瓦砾填筑的山下公园，以及明治末至大正年间的红砖仓库。"
+    },
+    "ja": {
+     "description": "日本大通り、関東大震災のがれきを埋めて造った山下公園、明治末から大正の赤レンガ倉庫が港の歴史を伝える。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-047",
+   "name": "明治・大正に形成された別荘地",
+   "prefecture": "神奈川県",
+   "address": "神奈川県葉山町",
+   "lat": 35.26132,
+   "lng": 139.57807,
+   "description": "明治中期起成為療養地，1894年興建皇室御用邸後，海岸一帶別墅林立。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hayama Villa District",
+     "description": "A seaside villa district that rose to fame after the Imperial Villa was built here in 1894."
+    },
+    "zh-Hant": {
+     "description": "明治中期起成為療養地，1894年興建皇室御用邸後，海岸一帶別墅林立。"
+    },
+    "zh-Hans": {
+     "description": "明治中期起成为疗养地，1894年兴建皇室御用邸后，海岸一带别墅林立。"
+    },
+    "ja": {
+     "description": "明治中期から保養地として知られ、1894年の葉山御用邸の造営で名を高めた海辺の別荘地。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-048",
+   "name": "温泉観光保養地のさきがけ",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.23356,
+   "lng": 139.10479,
+   "description": "江戶時代沿東海道繁榮的箱根七湯，是日本溫泉度假地的先驅。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hakone Hot Spring Resort",
+     "description": "A pioneer of Japan's spa resorts, which flourished along the Tokaido road as the Seven Springs of Hakone."
+    },
+    "zh-Hant": {
+     "description": "江戶時代沿東海道繁榮的箱根七湯，是日本溫泉度假地的先驅。"
+    },
+    "zh-Hans": {
+     "description": "江户时代沿东海道繁荣的箱根七汤，是日本温泉度假地的先驱。"
+    },
+    "ja": {
+     "description": "江戸時代に東海道沿いの「箱根七湯」として栄えた、温泉保養地のさきがけ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-049",
+   "name": "明治・大正・昭和の政財界人の別荘群（大隈重信、陸奥宗光、安田善次郎、池田成彬、吉田茂邸など）",
+   "prefecture": "神奈川県",
+   "address": "神奈川県大磯町",
+   "lat": 35.30666,
+   "lng": 139.30627,
+   "description": "明治至昭和的政財界要人聚集的海濱別墅地，有大隈重信、陸奧宗光與吉田茂等人的宅邸。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oiso Villas",
+     "description": "A resort where leading politicians and financiers built villas, among them Okuma Shigenobu, Mutsu Munemitsu and Yoshida Shigeru."
+    },
+    "zh-Hant": {
+     "description": "明治至昭和的政財界要人聚集的海濱別墅地，有大隈重信、陸奧宗光與吉田茂等人的宅邸。"
+    },
+    "zh-Hans": {
+     "description": "明治至昭和的政财界要人聚集的海滨别墅地，有大隈重信、陆奥宗光与吉田茂等人的宅邸。"
+    },
+    "ja": {
+     "description": "明治から昭和にかけて政財界人が別荘を構えた地。大隈重信、陸奥宗光、吉田茂らの邸宅で知られる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-050",
+   "name": "小田原城址公園、西海子地区のたたずまい",
+   "prefecture": "神奈川県",
+   "address": "神奈川県小田原市",
+   "lat": 35.25108,
+   "lng": 139.155,
+   "description": "戰國北條氏本據小田原城的公園，以及附近的老街西海子小路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Odawara Castle Park and Saikachi Koji",
+     "description": "The park on the site of Odawara Castle, seat of the Hojo clan, and the old lane of Saikachi Koji nearby."
+    },
+    "zh-Hant": {
+     "description": "戰國北條氏本據小田原城的公園，以及附近的老街西海子小路。"
+    },
+    "zh-Hans": {
+     "description": "战国北条氏本据小田原城的公园，以及附近的老街西海子小路。"
+    },
+    "ja": {
+     "description": "北条氏の本拠だった小田原城の跡の公園と、近くの西海子小路のたたずまい。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-051",
+   "name": "江の島",
+   "prefecture": "神奈川県",
+   "address": "神奈川県藤沢市",
+   "lat": 35.3,
+   "lng": 139.48056,
+   "description": "周長約4公里的陸連島，自古為名勝，以江島神社與辯才天信仰聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E3%81%AE%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Enoshima",
+     "description": "A small island joined to the shore, a scenic spot since old times and home to Enoshima Shrine."
+    },
+    "zh-Hant": {
+     "description": "周長約4公里的陸連島，自古為名勝，以江島神社與辯才天信仰聞名。"
+    },
+    "zh-Hans": {
+     "description": "周长约4公里的陆连岛，自古为名胜，以江岛神社与辩才天信仰闻名。"
+    },
+    "ja": {
+     "description": "周囲約4kmの陸繋島。古くからの景勝地で、江島神社と弁才天への信仰で知られる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-052",
+   "name": "湯河原温泉郷、湯河原梅林",
+   "prefecture": "神奈川県",
+   "address": "神奈川県湯河原町",
+   "lat": 35.14528,
+   "lng": 139.07444,
+   "description": "《萬葉集》詠唱過的溫泉鄉，以及幕山山麓約4000棵梅樹的梅林。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B2%B3%E5%8E%9F%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yugawara Onsen and Plum Grove",
+     "description": "A hot spring town sung of in the Man'yoshu, and a grove of about 4,000 plum trees at the foot of Mount Maku."
+    },
+    "zh-Hant": {
+     "description": "《萬葉集》詠唱過的溫泉鄉，以及幕山山麓約4000棵梅樹的梅林。"
+    },
+    "zh-Hans": {
+     "description": "《万叶集》咏唱过的温泉乡，以及幕山山麓约4000棵梅树的梅林。"
+    },
+    "ja": {
+     "description": "『万葉集』に詠まれた温泉郷と、幕山の麓に約4000本の梅が咲く梅林。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-053",
+   "name": "旧日本海軍横須賀・猿島の歴史的遺産",
+   "prefecture": "神奈川県",
+   "address": "神奈川県横須賀市",
+   "lat": 35.28609,
+   "lng": 139.69402,
+   "description": "橫須賀的舊海軍設施與東京灣無人島猿島，島上留有明治時代的紅磚砲台要塞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naval Heritage of Yokosuka and Sarushima",
+     "description": "Former naval sites in Yokosuka and the uninhabited island of Sarushima, with the brick remains of a Meiji-era fortress."
+    },
+    "zh-Hant": {
+     "description": "橫須賀的舊海軍設施與東京灣無人島猿島，島上留有明治時代的紅磚砲台要塞。"
+    },
+    "zh-Hans": {
+     "description": "横须贺的旧海军设施与东京湾无人岛猿岛，岛上留有明治时代的红砖砲台要塞。"
+    },
+    "ja": {
+     "description": "旧海軍ゆかりの施設と、東京湾に浮かぶ無人島の猿島。島には明治期の煉瓦造りの砲台跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-054",
+   "name": "米沢街道の宿場町",
+   "prefecture": "新潟県",
+   "address": "新潟県関川村",
+   "lat": 38.09028,
+   "lng": 139.56495,
+   "description": "位於米澤街道要衝的宿場町「下關」，保留渡邊邸、佐藤家等豪農豪商宅邸與庭園。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Post Town of the Yonezawa Road, Shimoseki",
+     "description": "The old post town of Shimoseki on the Yonezawa Road, with the mansions and gardens of rich farmers and merchants."
+    },
+    "zh-Hant": {
+     "description": "位於米澤街道要衝的宿場町「下關」，保留渡邊邸、佐藤家等豪農豪商宅邸與庭園。"
+    },
+    "zh-Hans": {
+     "description": "位于米泽街道要冲的宿场町「下关」，保留渡边邸、佐藤家等豪农豪商宅邸与庭园。"
+    },
+    "ja": {
+     "description": "米沢街道の要所だった下関の宿場町。渡邉邸や佐藤家など、豪農・豪商の邸宅と庭園が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-055",
+   "name": "佐渡金山の遺構",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.042028,
+   "lng": 138.259111,
+   "description": "佐渡島的金銀礦山，江戶時代支撐幕府財政，2024年登錄為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sado Island Gold Mines",
+     "description": "The gold and silver mines of Sado Island, now a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "佐渡島的金銀礦山，江戶時代支撐幕府財政，2024年登錄為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "佐渡岛的金银矿山，江户时代支撑幕府财政，2024年登录为世界遗产。"
+    },
+    "ja": {
+     "description": "佐渡島の金銀山。世界遺産「佐渡島の金山」に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-056",
+   "name": "松平忠輝が築城した高田城、寺町",
+   "prefecture": "新潟県",
+   "address": "新潟県上越市",
+   "lat": 37.10987,
+   "lng": 138.25595,
+   "description": "松平忠輝修築的高田城遺址與寺町，城牆僅用土壘而無石牆，三重櫓於1993年復原。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%94%B0%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takada Castle and Teramachi",
+     "description": "The site of Matsudaira Tadateru's castle, built with earthworks instead of stone walls, and the town's temple quarter."
+    },
+    "zh-Hant": {
+     "description": "松平忠輝修築的高田城遺址與寺町，城牆僅用土壘而無石牆，三重櫓於1993年復原。"
+    },
+    "zh-Hans": {
+     "description": "松平忠辉修筑的高田城遗址与寺町，城墙仅用土垒而无石墙，三重橹于1993年复原。"
+    },
+    "ja": {
+     "description": "松平忠輝が築いた高田城の跡と寺町。城は石垣を使わず土塁で囲まれ、三重櫓は1993年に復興された。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-057",
+   "name": "綾子舞街道と荻の島茅葺環状集落",
+   "prefecture": "新潟県",
+   "address": "新潟県柏崎市",
+   "lat": 37.19825,
+   "lng": 138.6262,
+   "description": "女谷相傳有500年歷史的民俗舞蹈綾子舞，以及環繞水田而建的荻之島茅草屋聚落。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ayakomai Road and Oginoshima Thatched Village",
+     "description": "The Ayakomai folk dance of Onnadani, said to go back 500 years, and Oginoshima, a ring of thatched houses around rice paddies."
+    },
+    "zh-Hant": {
+     "description": "女谷相傳有500年歷史的民俗舞蹈綾子舞，以及環繞水田而建的荻之島茅草屋聚落。"
+    },
+    "zh-Hans": {
+     "description": "女谷相传有500年历史的民俗舞蹈绫子舞，以及环绕水田而建的荻之岛茅草屋聚落。"
+    },
+    "ja": {
+     "description": "約500年の歴史を持つと伝わる女谷の綾子舞と、田んぼを囲んで茅葺き民家が並ぶ荻ノ島の環状集落。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-058",
+   "name": "白川郷、五箇山の合掌造り集落",
+   "prefecture": "富山県・岐阜県",
+   "address": "富山県南砺市、岐阜県白川村",
+   "lat": 36.25735,
+   "lng": 136.90683,
+   "description": "白川鄉荻町與五箇山相倉、菅沼的三座聚落，陡峭茅草屋頂的合掌造民宅為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D%E9%83%B7%E3%83%BB%E4%BA%94%E7%AE%87%E5%B1%B1%E3%81%AE%E5%90%88%E6%8E%8C%E9%80%A0%E3%82%8A%E9%9B%86%E8%90%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Villages of Shirakawa-go and Gokayama",
+     "description": "Three World Heritage villages of steep-roofed thatched farmhouses: Ogimachi, Ainokura and Suganuma."
+    },
+    "zh-Hant": {
+     "description": "白川鄉荻町與五箇山相倉、菅沼的三座聚落，陡峭茅草屋頂的合掌造民宅為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "白川乡荻町与五个山相仓、菅沼的三座聚落，陡峭茅草屋顶的合掌造民宅为世界遗产。"
+    },
+    "ja": {
+     "description": "白川郷の荻町と、五箇山の相倉、菅沼。急な茅葺き屋根の合掌造り民家が並ぶ世界遺産の集落。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-059",
+   "name": "前田家城下町の遺産",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.7356,
+   "lng": 137.01054,
+   "description": "加賀前田家第2代當主前田利長建設的城下町，留有瑞龍寺、高岡城遺址與山町筋、金屋町等老街。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maeda Castle Town Heritage, Takaoka",
+     "description": "The castle town founded by Maeda Toshinaga, with Zuiryuji Temple, the castle site and old merchant and foundry streets."
+    },
+    "zh-Hant": {
+     "description": "加賀前田家第2代當主前田利長建設的城下町，留有瑞龍寺、高岡城遺址與山町筋、金屋町等老街。"
+    },
+    "zh-Hans": {
+     "description": "加贺前田家第2代当主前田利长建设的城下町，留有瑞龙寺、高冈城遗址与山町筋、金屋町等老街。"
+    },
+    "ja": {
+     "description": "前田利長が開いた城下町の遺産。瑞龍寺や高岡城跡、山町筋、金屋町などが残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-060",
+   "name": "砺波平野の散居村",
+   "prefecture": "富山県",
+   "address": "富山県砺波市",
+   "lat": 36.666667,
+   "lng": 136.95,
+   "description": "屋敷林環抱的農家散落水田中的散居村。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dispersed Settlements of the Tonami Plain",
+     "description": "Farmhouses in groves of trees, scattered across the paddies."
+    },
+    "zh-Hant": {
+     "description": "屋敷林環抱的農家散落水田中的散居村。"
+    },
+    "zh-Hans": {
+     "description": "屋敷林环抱的农家散落水田中的散居村。"
+    },
+    "ja": {
+     "description": "屋敷林に囲まれた家が水田に点在する散居村。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-061",
+   "name": "富山城址、八尾町の街並み",
+   "prefecture": "富山県",
+   "address": "富山県富山市",
+   "lat": 36.6932,
+   "lng": 137.21083,
+   "description": "富山前田家的居城遺址，以及「風之盆」舉行地八尾的老街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Toyama Castle Site and Yatsuo Townscape",
+     "description": "The castle site of the Maeda lords of Toyama, and the old streets of Yatsuo, home of the Kaze no Bon festival."
+    },
+    "zh-Hant": {
+     "description": "富山前田家的居城遺址，以及「風之盆」舉行地八尾的老街。"
+    },
+    "zh-Hans": {
+     "description": "富山前田家的居城遗址，以及「风之盆」举行地八尾的老街。"
+    },
+    "ja": {
+     "description": "富山藩前田家の居城の跡と、おわら風の盆で知られる八尾の町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-062",
+   "name": "前田家城下町の遺産（金沢城址、兼六園、用水群、寺院群など）",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.5643,
+   "lng": 136.6592,
+   "description": "加賀前田家的城下町，保有金澤城遺址、兼六園、流經市區的用水與寺院群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Maeda Castle Town Heritage, Kanazawa",
+     "description": "The castle town of the Maeda lords, with the castle site, Kenrokuen, historic canals and temple quarters."
+    },
+    "zh-Hant": {
+     "description": "加賀前田家的城下町，保有金澤城遺址、兼六園、流經市區的用水與寺院群。"
+    },
+    "zh-Hans": {
+     "description": "加贺前田家的城下町，保有金泽城遗址、兼六园、流经市区的用水与寺院群。"
+    },
+    "ja": {
+     "description": "加賀前田家の城下町。金沢城跡や兼六園、町をめぐる用水、寺院群が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-063",
+   "name": "前田家城下町の遺産、橋立の街並み",
+   "prefecture": "石川県",
+   "address": "石川県加賀市",
+   "lat": 36.35077,
+   "lng": 136.31016,
+   "description": "前田家支藩的城下町大聖寺，以及北前船船主豪邸林立的橋立。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daishoji Castle Town and Hashitate",
+     "description": "The Maeda castle town of Daishoji and Hashitate, a village of mansions built by Kitamaebune shipowners."
+    },
+    "zh-Hant": {
+     "description": "前田家支藩的城下町大聖寺，以及北前船船主豪邸林立的橋立。"
+    },
+    "zh-Hans": {
+     "description": "前田家支藩的城下町大圣寺，以及北前船船主豪邸林立的桥立。"
+    },
+    "ja": {
+     "description": "前田家の城下町・大聖寺と、北前船の船主たちの屋敷が並ぶ橋立の町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-064",
+   "name": "能登畠山氏の山城 七尾城跡",
+   "prefecture": "石川県",
+   "address": "石川県七尾市",
+   "lat": 37.009036,
+   "lng": 136.983917,
+   "description": "能登畠山氏的巨大山城，層層石牆至今仍在，山頂可望七尾灣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%B0%BE%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nanao Castle",
+     "description": "A vast mountain castle of the Hatakeyama clan, with tiers of stone walls and a view of Nanao Bay."
+    },
+    "zh-Hant": {
+     "description": "能登畠山氏的巨大山城，層層石牆至今仍在，山頂可望七尾灣。"
+    },
+    "zh-Hans": {
+     "description": "能登畠山氏的巨大山城，层层石墙至今仍在，山顶可望七尾湾。"
+    },
+    "ja": {
+     "description": "能登畠山氏の巨大な山城。何段もの石垣が残り、本丸から七尾湾を望む。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-065",
+   "name": "曹洞宗大本山永平寺",
+   "prefecture": "福井県",
+   "address": "福井県永平寺町",
+   "lat": 36.05571,
+   "lng": 136.35602,
+   "description": "曹洞宗大本山，1244年由道元開創，至今仍有眾多雲水僧在此修行。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%B9%B3%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eiheiji Temple",
+     "description": "A head temple of the Soto Zen school, founded by Dogen in 1244, where many monks still train."
+    },
+    "zh-Hant": {
+     "description": "曹洞宗大本山，1244年由道元開創，至今仍有眾多雲水僧在此修行。"
+    },
+    "zh-Hans": {
+     "description": "曹洞宗大本山，1244年由道元开创，至今仍有众多云水僧在此修行。"
+    },
+    "ja": {
+     "description": "道元が1244年に開いた曹洞宗の大本山。今も多くの雲水が修行を続ける。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-066",
+   "name": "戦国大名朝倉氏一乗谷遺跡、松平家城下町の遺産",
+   "prefecture": "福井県",
+   "address": "福井県福井市",
+   "lat": 36,
+   "lng": 136.3,
+   "description": "一乘谷留有戰國大名朝倉氏的城下町遺跡，福井市區則保有越前松平家城下町的遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E6%9C%9D%E5%80%89%E6%B0%8F%E9%81%BA%E8%B7%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ichijodani Ruins and Fukui Castle Town",
+     "description": "The ruined Asakura castle town at Ichijodani and the legacy of the Matsudaira lords' castle town in Fukui."
+    },
+    "zh-Hant": {
+     "description": "一乘谷留有戰國大名朝倉氏的城下町遺跡，福井市區則保有越前松平家城下町的遺產。"
+    },
+    "zh-Hans": {
+     "description": "一乘谷留有战国大名朝仓氏的城下町遗迹，福井市区则保有越前松平家城下町的遗产。"
+    },
+    "ja": {
+     "description": "戦国大名朝倉氏の城下町跡が残る一乗谷と、越前松平家の城下町だった福井の歴史遺産。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-067",
+   "name": "越前和紙の里五箇地域",
+   "prefecture": "福井県",
+   "address": "福井県越前市",
+   "lat": 35.91032,
+   "lng": 136.24618,
+   "description": "由大瀧、岩本等五個聚落組成的越前和紙產地，鄰近有祭祀紙神的岡太神社與大瀧神社。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goka Echizen Washi Villages",
+     "description": "Five villages that make Echizen washi paper, with shrines to the goddess of papermaking nearby."
+    },
+    "zh-Hant": {
+     "description": "由大瀧、岩本等五個聚落組成的越前和紙產地，鄰近有祭祀紙神的岡太神社與大瀧神社。"
+    },
+    "zh-Hans": {
+     "description": "由大泷、岩本等五个聚落组成的越前和纸产地，邻近有祭祀纸神的冈太神社与大泷神社。"
+    },
+    "ja": {
+     "description": "大滝・岩本など五つの集落からなる越前和紙の産地。紙の神をまつる岡太神社・大瀧神社がある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-068",
+   "name": "小浜の社寺群、酒井家城下町小浜",
+   "prefecture": "福井県",
+   "address": "福井県小浜市",
+   "lat": 35.45353,
+   "lng": 135.80449,
+   "description": "酒井家的城下町，市內散布古老寺社，明通寺的本堂與三重塔為國寶。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E9%80%9A%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obama Temples and Castle Town",
+     "description": "The Sakai lords' castle town, with old temples and shrines around it. Myotsuji's main hall and pagoda are National Treasures."
+    },
+    "zh-Hant": {
+     "description": "酒井家的城下町，市內散布古老寺社，明通寺的本堂與三重塔為國寶。"
+    },
+    "zh-Hans": {
+     "description": "酒井家的城下町，市内散布古老寺社，明通寺的本堂与三重塔为国宝。"
+    },
+    "ja": {
+     "description": "酒井家の城下町。市内に古い社寺が点在し、明通寺の本堂と三重塔は国宝に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-069",
+   "name": "白山信仰の拠点平泉寺",
+   "prefecture": "福井県",
+   "address": "福井県勝山市",
+   "lat": 36.043917,
+   "lng": 136.542111,
+   "description": "相傳717年由泰澄開創的白山信仰據點，參道旁與拜殿周圍覆滿青苔。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B3%89%E5%AF%BA%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heisenji Hakusan Shrine",
+     "description": "A centre of Hakusan mountain worship said to date from 717, its grounds carpeted in thick moss."
+    },
+    "zh-Hant": {
+     "description": "相傳717年由泰澄開創的白山信仰據點，參道旁與拜殿周圍覆滿青苔。"
+    },
+    "zh-Hans": {
+     "description": "相传717年由泰澄开创的白山信仰据点，参道旁与拜殿周围覆满青苔。"
+    },
+    "ja": {
+     "description": "717年に泰澄が開いたと伝わる白山信仰の拠点。拝殿のまわりには見事な苔が広がる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-070",
+   "name": "北前船の寄港地 三国湊",
+   "prefecture": "福井県",
+   "address": "福井県坂井市",
+   "lat": 36.21393,
+   "lng": 136.14869,
+   "description": "日本海側的港町，昔日為北前船的停靠港，位於今坂井市三國町。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mikuni Minato Port Town",
+     "description": "An old port town, now part of Sakai, where the Kitamaebune trading ships used to call."
+    },
+    "zh-Hant": {
+     "description": "日本海側的港町，昔日為北前船的停靠港，位於今坂井市三國町。"
+    },
+    "zh-Hans": {
+     "description": "日本海侧的港町，昔日为北前船的停靠港，位于今坂井市三国町。"
+    },
+    "ja": {
+     "description": "北前船の寄港地だった港町。現在の坂井市三国町にある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-071",
+   "name": "鯖街道の若狭町熊川宿",
+   "prefecture": "福井県",
+   "address": "福井県若狭町",
+   "lat": 35.443119,
+   "lng": 135.901453,
+   "description": "連結若狹與京都的鯖街道宿場町，1589年由淺野長政整備，為國家重要傳統建造物群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E5%B7%9D%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumagawa-juku",
+     "description": "A post town on the Mackerel Road between Wakasa and Kyoto, set up in 1589. Its streets are a nationally protected district."
+    },
+    "zh-Hant": {
+     "description": "連結若狹與京都的鯖街道宿場町，1589年由淺野長政整備，為國家重要傳統建造物群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "连结若狭与京都的鲭街道宿场町，1589年由浅野长政整备，为国家重要传统建造物群保存地区。"
+    },
+    "ja": {
+     "description": "若狭と京都を結ぶ鯖街道の宿場町。1589年に浅野長政が整えたもので、町並みは国の重伝建地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-072",
+   "name": "越前大野城城下町",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 35.986588,
+   "lng": 136.483042,
+   "description": "金森長近於亀山築城並開闢的城下町，至今仍有寺町與朝市，有「越前小京都」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E_%28%E8%B6%8A%E5%89%8D%E5%9B%BD%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Echizen Ono Castle Town",
+     "description": "A castle town laid out by Kanamori Nagachika below Kameyama hill, called the Little Kyoto of Echizen, with a temple quarter and morning market."
+    },
+    "zh-Hant": {
+     "description": "金森長近於亀山築城並開闢的城下町，至今仍有寺町與朝市，有「越前小京都」之稱。"
+    },
+    "zh-Hans": {
+     "description": "金森长近于亀山筑城并开辟的城下町，至今仍有寺町与朝市，有「越前小京都」之称。"
+    },
+    "ja": {
+     "description": "金森長近が亀山に城を築き、その麓に開いた城下町。寺町や朝市が残り、越前の小京都と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-073",
+   "name": "富士山麓の湖沼と社寺群",
+   "prefecture": "山梨県",
+   "address": "山梨県富士河口湖町",
+   "lat": 35.51306,
+   "lng": 138.74482,
+   "description": "富士山北麓的歷史景觀，河口湖等湖泊與淺間信仰的神社相鄰，湖面可映出逆富士。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%B9%96",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Lakes and Shrines at the Foot of Mount Fuji",
+     "description": "Lakes and shrines at the northern foot of Mount Fuji. Lake Kawaguchi is known for its mirror image of the peak."
+    },
+    "zh-Hant": {
+     "description": "富士山北麓的歷史景觀，河口湖等湖泊與淺間信仰的神社相鄰，湖面可映出逆富士。"
+    },
+    "zh-Hans": {
+     "description": "富士山北麓的历史景观，河口湖等湖泊与浅间信仰的神社相邻，湖面可映出逆富士。"
+    },
+    "ja": {
+     "description": "富士山の北麓に湖と神社が集まる一帯。河口湖の湖面には逆さ富士が映る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-074",
+   "name": "最古の土木治水遺産 信玄堤とお林",
+   "prefecture": "山梨県",
+   "address": "山梨県甲斐市",
+   "lat": 35.66568,
+   "lng": 138.50267,
+   "description": "相傳由武田信玄修築的釜無川堤防，減輕了甲府盆地的水患，為新田開發奠定基礎。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E7%8E%84%E5%A0%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shingen Embankment",
+     "description": "Banks along the Kamanashi River credited to Takeda Shingen, which eased flooding and opened new farmland."
+    },
+    "zh-Hant": {
+     "description": "相傳由武田信玄修築的釜無川堤防，減輕了甲府盆地的水患，為新田開發奠定基礎。"
+    },
+    "zh-Hans": {
+     "description": "相传由武田信玄修筑的釜无川堤防，减轻了甲府盆地的水患，为新田开发奠定基础。"
+    },
+    "ja": {
+     "description": "武田信玄が築いたと伝わる釜無川の堤防。甲府盆地の水害をやわらげ、新田開発を進めた。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-075",
+   "name": "中山道の宿場町妻籠宿",
+   "prefecture": "長野県",
+   "address": "長野県南木曽町",
+   "lat": 35.57699,
+   "lng": 137.59542,
+   "description": "中山道第42個宿場，率先推動街區保存，1976年成為首批國家重要傳統建造物群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A6%BB%E7%B1%A0%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsumago-juku",
+     "description": "The 42nd post town on the Nakasendo and a pioneer of preservation, among Japan's first protected townscapes in 1976."
+    },
+    "zh-Hant": {
+     "description": "中山道第42個宿場，率先推動街區保存，1976年成為首批國家重要傳統建造物群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "中山道第42个宿场，率先推动街区保存，1976年成为首批国家重要传统建造物群保存地区。"
+    },
+    "ja": {
+     "description": "中山道42番目の宿場。いち早く町並み保存に取り組み、1976年に最初の重伝建地区の一つとなった。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-076",
+   "name": "中山道の宿場町奈良井宿",
+   "prefecture": "長野県",
+   "address": "長野県塩尻市",
+   "lat": 35.96516,
+   "lng": 137.81067,
+   "description": "中山道第34個宿場，曾有「奈良井千軒」之稱，傳統街屋沿奈良井川綿延約1公里。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E4%BA%95%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Narai-juku",
+     "description": "The 34th post town on the Nakasendo, once so busy it was called Narai of a thousand houses. Old streets run for about 1 km."
+    },
+    "zh-Hant": {
+     "description": "中山道第34個宿場，曾有「奈良井千軒」之稱，傳統街屋沿奈良井川綿延約1公里。"
+    },
+    "zh-Hans": {
+     "description": "中山道第34个宿场，曾有「奈良井千轩」之称，传统街屋沿奈良井川绵延约1公里。"
+    },
+    "ja": {
+     "description": "中山道34番目の宿場。「奈良井千軒」といわれてにぎわい、約1kmにわたって古い町並みが残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-077",
+   "name": "善光寺の門前町、戸隠神社、真田家城下町松代",
+   "prefecture": "長野県",
+   "address": "長野県長野市",
+   "lat": 36.66142,
+   "lng": 138.18766,
+   "description": "善光寺的門前町、山中的戶隱神社，以及昔日的城下町松代，三處各自分布於長野市內。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Zenkoji Temple Town, Togakushi Shrine and Matsushiro",
+     "description": "Three historic places in Nagano City: the temple town of Zenkoji, Togakushi Shrine and Matsushiro, castle town of the Sanada."
+    },
+    "zh-Hant": {
+     "description": "善光寺的門前町、山中的戶隱神社，以及昔日的城下町松代，三處各自分布於長野市內。"
+    },
+    "zh-Hans": {
+     "description": "善光寺的门前町、山中的户隐神社，以及昔日的城下町松代，三处各自分布于长野市内。"
+    },
+    "ja": {
+     "description": "善光寺の門前町、山あいの戸隠神社、真田家の城下町・松代。長野市内に離れて残る三つの歴史の地。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-078",
+   "name": "国宝松本城と城下町、上高地",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.23889,
+   "lng": 137.96917,
+   "description": "國寶松本城與其城下町，以及市域西部的山岳名勝上高地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsumoto Castle Town and Kamikochi",
+     "description": "Matsumoto Castle, a National Treasure, with its castle town, and the alpine valley of Kamikochi to the west."
+    },
+    "zh-Hant": {
+     "description": "國寶松本城與其城下町，以及市域西部的山岳名勝上高地。"
+    },
+    "zh-Hans": {
+     "description": "国宝松本城与其城下町，以及市域西部的山岳名胜上高地。"
+    },
+    "ja": {
+     "description": "国宝の松本城とその城下町、そして市の西部にある山岳景勝地の上高地。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-079",
+   "name": "葛飾北斎ゆかりの在郷町小布施",
+   "prefecture": "長野県",
+   "address": "長野県小布施町",
+   "lat": 36.69415,
+   "lng": 138.31701,
+   "description": "江戶末期葛飾北齋應高井鴻山之邀長期停留的小城，北齋館收藏其肉筆畫。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%8E%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obuse Old Town",
+     "description": "A small town where Hokusai stayed at length as the guest of Takai Kozan. The Hokusai Museum shows his paintings."
+    },
+    "zh-Hant": {
+     "description": "江戶末期葛飾北齋應高井鴻山之邀長期停留的小城，北齋館收藏其肉筆畫。"
+    },
+    "zh-Hans": {
+     "description": "江户末期葛饰北斋应高井鸿山之邀长期停留的小城，北斋馆收藏其肉笔画。"
+    },
+    "ja": {
+     "description": "高井鴻山の招きで葛飾北斎が長く滞在した町。北斎館に肉筆画が伝わる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-080",
+   "name": "旧軽井沢の別荘地",
+   "prefecture": "長野県",
+   "address": "長野県軽井沢町",
+   "lat": 36.35988,
+   "lng": 138.63685,
+   "description": "輕井澤歷史最悠久的別墅區，明治以後由別墅主人等植下的樹木，如今已鬱鬱蔥蔥。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E8%BB%BD%E4%BA%95%E6%B2%A2",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Old Karuizawa Villa District",
+     "description": "The oldest villa district in Karuizawa, shaded by trees planted by its residents and developers since the Meiji era."
+    },
+    "zh-Hant": {
+     "description": "輕井澤歷史最悠久的別墅區，明治以後由別墅主人等植下的樹木，如今已鬱鬱蔥蔥。"
+    },
+    "zh-Hans": {
+     "description": "轻井泽历史最悠久的别墅区，明治以后由别墅主人等植下的树木，如今已郁郁葱葱。"
+    },
+    "ja": {
+     "description": "軽井沢で最も歴史の古い別荘地。明治以降に別荘の住民らが植えた木々が茂る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-081",
+   "name": "塩田平の歴史的文化的遺産",
+   "prefecture": "長野県",
+   "address": "長野県上田市",
+   "lat": 36.347222,
+   "lng": 138.177222,
+   "description": "有「信州鎌倉」之稱的平原，在鎌倉時代北條氏治理下禪宗文化興盛，古寺與蓄水池散布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%94%B0%E5%B9%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shioda Plain",
+     "description": "Called the Kamakura of Shinshu, a plain of old temples and ponds where Zen culture flourished under the Hojo clan."
+    },
+    "zh-Hant": {
+     "description": "有「信州鎌倉」之稱的平原，在鎌倉時代北條氏治理下禪宗文化興盛，古寺與蓄水池散布。"
+    },
+    "zh-Hans": {
+     "description": "有「信州镰仓」之称的平原，在镰仓时代北条氏治理下禅宗文化兴盛，古寺与蓄水池散布。"
+    },
+    "ja": {
+     "description": "「信州の鎌倉」と呼ばれる地域。鎌倉時代に北条氏のもとで禅宗文化が栄え、古寺とため池が点在する。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-082",
+   "name": "北国街道の宿場町 海野宿",
+   "prefecture": "長野県",
+   "address": "長野県東御市",
+   "lat": 36.36127,
+   "lng": 138.3151,
+   "description": "北國街道宿場町的老街，約100棟有格子門窗與防火牆的民宅相連，路中央有水渠流過。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%87%8E%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hokkoku Kaido at Unno-juku",
+     "description": "An old post town street on the Hokkoku Kaido, with about 100 latticed houses and a water channel down the middle."
+    },
+    "zh-Hant": {
+     "description": "北國街道宿場町的老街，約100棟有格子門窗與防火牆的民宅相連，路中央有水渠流過。"
+    },
+    "zh-Hans": {
+     "description": "北国街道宿场町的老街，约100栋有格子门窗与防火墙的民宅相连，路中央有水渠流过。"
+    },
+    "ja": {
+     "description": "北国街道の宿場町。格子戸とうだつのある家が約100棟並び、通りの中央を用水が流れる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-083",
+   "name": "中山道の宿場町 下諏訪宿",
+   "prefecture": "長野県",
+   "address": "長野県下諏訪町",
+   "lat": 36.07617,
+   "lng": 138.09005,
+   "description": "中山道第29個宿場，也是甲州街道的終點，為中山道唯一擁有溫泉的宿場町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E8%AB%8F%E8%A8%AA%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimosuwa-juku",
+     "description": "A post town where the Koshu Kaido met the Nakasendo, and the only stop on the Nakasendo with hot springs."
+    },
+    "zh-Hant": {
+     "description": "中山道第29個宿場，也是甲州街道的終點，為中山道唯一擁有溫泉的宿場町。"
+    },
+    "zh-Hans": {
+     "description": "中山道第29个宿场，也是甲州街道的终点，为中山道唯一拥有温泉的宿场町。"
+    },
+    "ja": {
+     "description": "中山道の29番目の宿場で、甲州街道の終点。中山道でただ一つ温泉のある宿場だった。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-084",
+   "name": "千国街道大町の歴史的文化的遺産（仁科神明宮、盛蓮寺観音堂、霊松寺山門、若一王子神社、天正寺など）",
+   "prefecture": "長野県",
+   "address": "長野県大町市",
+   "lat": 36.44962,
+   "lng": 137.87896,
+   "description": "千國街道沿線的大町市古寺神社群，以本殿等為國寶的仁科神明宮為代表。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%81%E7%A7%91%E7%A5%9E%E6%98%8E%E5%AE%AE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omachi Shrines and Temples on the Chikuni Kaido",
+     "description": "Shrines and temples along the old Chikuni road in Omachi, led by Nishina Shinmei Shrine, a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "千國街道沿線的大町市古寺神社群，以本殿等為國寶的仁科神明宮為代表。"
+    },
+    "zh-Hans": {
+     "description": "千国街道沿线的大町市古寺神社群，以本殿等为国宝的仁科神明宫为代表。"
+    },
+    "ja": {
+     "description": "千国街道の町・大町に残る社寺。国宝の社殿をもつ仁科神明宮などがある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-085",
+   "name": "中山道の景勝地 寝覚の床",
+   "prefecture": "長野県",
+   "address": "長野県上松町",
+   "lat": 35.771868,
+   "lng": 137.700324,
+   "description": "木曾川侵蝕花崗岩形成的國家名勝，留有浦島太郎在此垂釣的傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%9D%E8%A6%9A%E3%81%AE%E5%BA%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nezame no Toko",
+     "description": "A Place of Scenic Beauty where the Kiso River has carved great granite blocks, tied to the legend of Urashima Taro."
+    },
+    "zh-Hant": {
+     "description": "木曾川侵蝕花崗岩形成的國家名勝，留有浦島太郎在此垂釣的傳說。"
+    },
+    "zh-Hans": {
+     "description": "木曾川侵蚀花岗岩形成的国家名胜，留有浦岛太郎在此垂钓的传说。"
+    },
+    "ja": {
+     "description": "木曽川が花崗岩を削ってできた景勝地。浦島太郎の伝説が残る国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-086",
+   "name": "大火復興のリンゴ並木、遠山郷下栗の山村集落",
+   "prefecture": "長野県",
+   "address": "長野県飯田市",
+   "lat": 35.51426,
+   "lng": 137.82455,
+   "description": "大火後中學生種下的蘋果行道樹，以及遠山鄉陡坡上民家與耕地相依的下栗之里。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iida Apple Trees and Shimoguri Village",
+     "description": "Iida's apple tree avenue, born of recovery from fire, and Shimoguri, a hamlet clinging to a steep slope in Toyamago."
+    },
+    "zh-Hant": {
+     "description": "大火後中學生種下的蘋果行道樹，以及遠山鄉陡坡上民家與耕地相依的下栗之里。"
+    },
+    "zh-Hans": {
+     "description": "大火后中学生种下的苹果行道树，以及远山乡陡坡上民家与耕地相依的下栗之里。"
+    },
+    "ja": {
+     "description": "大火の復興で生まれた市街地のりんご並木と、遠山郷の急斜面に家と畑が張り付く下栗の集落。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-087",
+   "name": "信長天下統一の拠点の城下町と中山道の宿場町",
+   "prefecture": "岐阜県",
+   "address": "岐阜県岐阜市",
+   "lat": 35.43392,
+   "lng": 136.78205,
+   "description": "織田信長以岐阜城為據點、標榜天下布武的城下町，市內還有中山道的加納宿與河渡宿。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gifu Castle Town and the Nakasendo Post Towns",
+     "description": "The castle town from which Oda Nobunaga set out to unify Japan, together with the Nakasendo post towns of Kano and Godo."
+    },
+    "zh-Hant": {
+     "description": "織田信長以岐阜城為據點、標榜天下布武的城下町，市內還有中山道的加納宿與河渡宿。"
+    },
+    "zh-Hans": {
+     "description": "织田信长以岐阜城为据点、标榜天下布武的城下町，市内还有中山道的加纳宿与河渡宿。"
+    },
+    "ja": {
+     "description": "織田信長が岐阜城を本拠に天下統一を目指した城下町。中山道の加納宿と河渡宿も市内にある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-088",
+   "name": "城下町高山の街並み",
+   "prefecture": "岐阜県",
+   "address": "岐阜県高山市",
+   "lat": 36.14149,
+   "lng": 137.25959,
+   "description": "高山的城下町，至今保存江戶時代以來的武家與商家街區，有「飛驒小京都」之稱。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takayama Castle Town",
+     "description": "The castle town of Takayama, whose merchant streets from the Edo period earned it the name \"Little Kyoto of Hida\"."
+    },
+    "zh-Hant": {
+     "description": "高山的城下町，至今保存江戶時代以來的武家與商家街區，有「飛驒小京都」之稱。"
+    },
+    "zh-Hans": {
+     "description": "高山的城下町，至今保存江户时代以来的武家与商家街区，有「飞驒小京都」之称。"
+    },
+    "ja": {
+     "description": "江戸時代以来の城下町と商家町の姿が残り、「飛騨の小京都」と呼ばれる高山の町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-089",
+   "name": "城下町飛騨古川の街並み",
+   "prefecture": "岐阜県",
+   "address": "岐阜県飛騨市",
+   "lat": 36.23695,
+   "lng": 137.18584,
+   "description": "飛驒古川的老街，白牆土藏沿瀨戶川並排，水渠中鯉魚悠游。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hida-Furukawa Old Town",
+     "description": "The old town of Hida-Furukawa, with white-walled storehouses and carp swimming in the Seto River canal."
+    },
+    "zh-Hant": {
+     "description": "飛驒古川的老街，白牆土藏沿瀨戶川並排，水渠中鯉魚悠游。"
+    },
+    "zh-Hans": {
+     "description": "飞驒古川的老街，白墙土藏沿濑户川并排，水渠中鲤鱼悠游。"
+    },
+    "ja": {
+     "description": "白壁の土蔵が並び、瀬戸川を鯉が泳ぐ飛騨古川の町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-090",
+   "name": "城下町郡上八幡の街並み",
+   "prefecture": "岐阜県",
+   "address": "岐阜県郡上市",
+   "lat": 35.74986,
+   "lng": 136.95937,
+   "description": "郡上八幡城山腳下的城下町，1933年重建的木造天守俯瞰街區，夏夜街頭舉行郡上舞。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gujo Hachiman Castle Town",
+     "description": "The town below Gujo Hachiman Castle, whose wooden keep of 1933 looks down on streets that fill with dancers in summer."
+    },
+    "zh-Hant": {
+     "description": "郡上八幡城山腳下的城下町，1933年重建的木造天守俯瞰街區，夏夜街頭舉行郡上舞。"
+    },
+    "zh-Hans": {
+     "description": "郡上八幡城山脚下的城下町，1933年重建的木造天守俯瞰街区，夏夜街头举行郡上舞。"
+    },
+    "ja": {
+     "description": "郡上八幡城のふもとに広がる城下町。1933年に建てられた木造天守が町を見下ろし、夏は郡上おどりでにぎわう。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-091",
+   "name": "名勝木曽川、日本ライン、国宝犬山城と城下町",
+   "prefecture": "岐阜県・愛知県",
+   "address": "岐阜県各務原市、愛知県犬山市",
+   "lat": 35.38833,
+   "lng": 136.93928,
+   "description": "木曾川的峽谷「日本萊茵」，以及河畔山丘上的國寶犬山城與其城下町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiso River, Nihon Rhine and Inuyama Castle Town",
+     "description": "The Nihon Rhine stretch of the Kiso River, with Inuyama Castle, a National Treasure, and its castle town on the bank."
+    },
+    "zh-Hant": {
+     "description": "木曾川的峽谷「日本萊茵」，以及河畔山丘上的國寶犬山城與其城下町。"
+    },
+    "zh-Hans": {
+     "description": "木曾川的峡谷「日本莱茵」，以及河畔山丘上的国宝犬山城与其城下町。"
+    },
+    "ja": {
+     "description": "木曽川の渓谷・日本ラインと、川を見下ろす丘に立つ国宝犬山城、その城下町。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-092",
+   "name": "中山道の宿場町馬籠宿",
+   "prefecture": "岐阜県",
+   "address": "岐阜県中津川市",
+   "lat": 35.52655,
+   "lng": 137.56748,
+   "description": "中山道第43個宿場，石板坡道兩旁是復原的街屋，也是作家島崎藤村的故鄉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E7%B1%A0%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Magome-juku",
+     "description": "The 43rd post town on the Nakasendo, with rebuilt old houses along a stone-paved slope. Birthplace of the writer Shimazaki Toson."
+    },
+    "zh-Hant": {
+     "description": "中山道第43個宿場，石板坡道兩旁是復原的街屋，也是作家島崎藤村的故鄉。"
+    },
+    "zh-Hans": {
+     "description": "中山道第43个宿场，石板坡道两旁是复原的街屋，也是作家岛崎藤村的故乡。"
+    },
+    "ja": {
+     "description": "中山道43番目の宿場。石畳の坂道に沿って復元された町並みが続く。作家・島崎藤村の故郷。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-093",
+   "name": "うだつのあがる歴史的街並み",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃市",
+   "lat": 35.54654,
+   "lng": 136.91289,
+   "description": "美濃町的老街，町家屋頂兩端立有稱為「卯建」的防火牆。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mino Old Town and Its Udatsu Houses",
+     "description": "The old streets of Mino, lined with merchant houses whose roofs carry raised firewalls called udatsu."
+    },
+    "zh-Hant": {
+     "description": "美濃町的老街，町家屋頂兩端立有稱為「卯建」的防火牆。"
+    },
+    "zh-Hans": {
+     "description": "美浓町的老街，町家屋顶两端立有称为「卯建」的防火墙。"
+    },
+    "ja": {
+     "description": "屋根に「うだつ」と呼ばれる防火壁を上げた町家が並ぶ、美濃町の古い町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-094",
+   "name": "城下町岩村の街並み",
+   "prefecture": "岐阜県",
+   "address": "岐阜県恵那市",
+   "lat": 35.36506,
+   "lng": 137.44231,
+   "description": "岩村城山麓發展出的城下町，流傳女城主的故事，當地酒廠至今仍釀造以「女城主」為名的酒。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%9D%91%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwamura Castle Town",
+     "description": "The town laid out below Iwamura Castle, where the tale of a woman lord lives on, even in the name of the local sake."
+    },
+    "zh-Hant": {
+     "description": "岩村城山麓發展出的城下町，流傳女城主的故事，當地酒廠至今仍釀造以「女城主」為名的酒。"
+    },
+    "zh-Hans": {
+     "description": "岩村城山麓发展出的城下町，流传女城主的故事，当地酒厂至今仍酿造以「女城主」为名的酒。"
+    },
+    "ja": {
+     "description": "岩村城のふもとに開かれた城下町。女城主の物語が伝わり、「女城主」の名の地酒もある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-095",
+   "name": "千本松原",
+   "prefecture": "岐阜県",
+   "address": "岐阜県海津市",
+   "lat": 35.13889,
+   "lng": 136.66889,
+   "description": "薩摩藩士治水工程後所植的松樹堤防。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%9C%AC%E6%9D%BE%E5%8E%9F_%28%E5%B2%90%E9%98%9C%E7%9C%8C%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Senbonmatsubara",
+     "description": "Pines on a river dyke built at great cost by Satsuma samurai."
+    },
+    "zh-Hant": {
+     "description": "薩摩藩士治水工程後所植的松樹堤防。"
+    },
+    "zh-Hans": {
+     "description": "萨摩藩士治水工程后所植的松树堤防。"
+    },
+    "ja": {
+     "description": "薩摩藩士が苦労して築いた治水の堤に続く松並木。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-096",
+   "name": "富士山の景観、富士山本宮浅間大社",
+   "prefecture": "静岡県",
+   "address": "静岡県富士宮市",
+   "lat": 35.2278,
+   "lng": 138.61014,
+   "description": "供奉富士山之神的神社，本殿由德川家康興建，為「淺間造」樣式；境內湧玉池湧出富士山泉水。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E6%9C%AC%E5%AE%AE%E6%B5%85%E9%96%93%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Fuji and Fujisan Hongu Sengen Taisha",
+     "description": "A shrine to Mount Fuji whose main hall was built by Tokugawa Ieyasu, with a pond fed by the mountain's spring water."
+    },
+    "zh-Hant": {
+     "description": "供奉富士山之神的神社，本殿由德川家康興建，為「淺間造」樣式；境內湧玉池湧出富士山泉水。"
+    },
+    "zh-Hans": {
+     "description": "供奉富士山之神的神社，本殿由德川家康兴建，为「浅间造」样式；境内涌玉池涌出富士山泉水。"
+    },
+    "ja": {
+     "description": "富士山をまつる神社。徳川家康が建てた「浅間造」の本殿は重要文化財で、境内の湧玉池に富士山の水が湧く。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-097",
+   "name": "箱根旧街道西坂及び宿場町 三島宿",
+   "prefecture": "静岡県",
+   "address": "静岡県三島市",
+   "lat": 35.12183,
+   "lng": 138.91916,
+   "description": "舊東海道由箱根下至三島的西側坡道與宿場，留有石板路與一里塚，箱根舊街道為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B6%8B%E5%A4%A7%E7%A4%BE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakone Old Road West Slope and Mishima-juku",
+     "description": "The western descent of the old Tokaido from Hakone to the post town of Mishima, with stone paving and milestone mounds."
+    },
+    "zh-Hant": {
+     "description": "舊東海道由箱根下至三島的西側坡道與宿場，留有石板路與一里塚，箱根舊街道為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "旧东海道由箱根下至三岛的西侧坡道与宿场，留有石板路与一里冢，箱根旧街道为国家史迹。"
+    },
+    "ja": {
+     "description": "箱根から三島へ下る旧東海道の西坂と宿場町。石畳や一里塚が残り、箱根旧街道は国の史跡。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-098",
+   "name": "三保の松原",
+   "prefecture": "静岡県",
+   "address": "静岡県静岡市",
+   "lat": 34.995,
+   "lng": 138.522778,
+   "description": "三保半島上綿延7公里的松林海岸，可隔駿河灣眺望富士山，是羽衣傳說的舞台，屬富士山世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Miho no Matsubara",
+     "description": "A 7 km pine-lined shore with views of Mount Fuji across the bay, setting of the celestial robe legend and part of the Fuji World Heritage Site."
+    },
+    "zh-Hant": {
+     "description": "三保半島上綿延7公里的松林海岸，可隔駿河灣眺望富士山，是羽衣傳說的舞台，屬富士山世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "三保半岛上绵延7公里的松林海岸，可隔骏河湾眺望富士山，是羽衣传说的舞台，属富士山世界遗产。"
+    },
+    "ja": {
+     "description": "三保半島に7km続く松原の浜。駿河湾越しに富士山を望み、羽衣伝説の舞台として知られる。富士山世界遺産の構成資産。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-099",
+   "name": "港町下田の歴史的街並み",
+   "prefecture": "静岡県",
+   "address": "静岡県下田市",
+   "lat": 34.67128,
+   "lng": 138.94426,
+   "description": "以開國之港知名的下田老街，培里路一帶留有古樸的港町街景。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shimoda Old Port Town",
+     "description": "The old streets of Shimoda, the port known for the opening of Japan, with historic buildings along Perry Road."
+    },
+    "zh-Hant": {
+     "description": "以開國之港知名的下田老街，培里路一帶留有古樸的港町街景。"
+    },
+    "zh-Hans": {
+     "description": "以开国之港知名的下田老街，培里路一带留有古朴的港町街景。"
+    },
+    "ja": {
+     "description": "開国の港として知られる下田の古い町並み。ペリーロード沿いに港町の面影が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-100",
+   "name": "伊那街道の宿場町 足助の街並み、香嵐渓",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.13656,
+   "lng": 137.31861,
+   "description": "三州街道的宿場町足助老街，以及鄰近的賞楓溪谷香嵐溪。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Asuke Old Town and Korankei",
+     "description": "The old streets of Asuke, a post town on the Sanshu Kaido, and the nearby maple valley of Korankei."
+    },
+    "zh-Hant": {
+     "description": "三州街道的宿場町足助老街，以及鄰近的賞楓溪谷香嵐溪。"
+    },
+    "zh-Hans": {
+     "description": "三州街道的宿场町足助老街，以及邻近的赏枫溪谷香岚溪。"
+    },
+    "ja": {
+     "description": "三州街道の宿場として栄えた足助の町並みと、巴川の紅葉の名所、香嵐渓。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-101",
+   "name": "熱田神宮、名古屋城、徳川園、白壁地区",
+   "prefecture": "愛知県",
+   "address": "愛知県名古屋市",
+   "lat": 35.12543,
+   "lng": 136.90925,
+   "description": "供奉草薙劍的熱田神宮、立有金鯱的名古屋城、尾張藩主隱居宅邸舊址德川園，以及白壁地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sites of Nagoya",
+     "description": "Atsuta Shrine, home of the sacred sword, Nagoya Castle with its golden shachi, the Tokugawaen garden and the Shirakabe district."
+    },
+    "zh-Hant": {
+     "description": "供奉草薙劍的熱田神宮、立有金鯱的名古屋城、尾張藩主隱居宅邸舊址德川園，以及白壁地區。"
+    },
+    "zh-Hans": {
+     "description": "供奉草薙剑的热田神宫、立有金𩾇的名古屋城、尾张藩主隐居宅邸旧址德川园，以及白壁地区。"
+    },
+    "ja": {
+     "description": "草薙剣をまつる熱田神宮、金鯱の名古屋城、尾張藩主の隠居所跡につくられた徳川園、そして白壁地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-102",
+   "name": "醸造業の繁栄を伝える運河沿いの景観",
+   "prefecture": "愛知県",
+   "address": "愛知県半田市",
+   "lat": 34.89363,
+   "lng": 136.93508,
+   "description": "釀造醋與酒的黑牆倉庫並列於運河兩岸，倒影映在水面，也有名為「黑藏之道」的步道。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Handa Canal",
+     "description": "Black-walled vinegar and sake storehouses reflected in the water of the canal, with a promenade alongside."
+    },
+    "zh-Hant": {
+     "description": "釀造醋與酒的黑牆倉庫並列於運河兩岸，倒影映在水面，也有名為「黑藏之道」的步道。"
+    },
+    "zh-Hans": {
+     "description": "酿造醋与酒的黑墙仓库并列于运河两岸，倒影映在水面，也有名为「黑藏之道」的步道。"
+    },
+    "ja": {
+     "description": "酢や酒を醸した黒壁の蔵が運河沿いに並び、水面に映る。「黒蔵の道」という遊歩道もある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-103",
+   "name": "陶業のやきもの散歩道",
+   "prefecture": "愛知県",
+   "address": "愛知県常滑市",
+   "lat": 34.8876,
+   "lng": 136.83986,
+   "description": "日本六古窯之一常滑的散步路線，沿途可見登窯、磚造煙囪、黑色板牆工廠與土管堆砌的「土管坂」。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokoname Pottery Footpath",
+     "description": "A walk through the old kiln town of Tokoname, past a climbing kiln, brick chimneys, black-walled workshops and Dokanzaka, a slope lined with clay pipes."
+    },
+    "zh-Hant": {
+     "description": "日本六古窯之一常滑的散步路線，沿途可見登窯、磚造煙囪、黑色板牆工廠與土管堆砌的「土管坂」。"
+    },
+    "zh-Hans": {
+     "description": "日本六古窑之一常滑的散步路线，沿途可见登窑、砖造烟囱、黑色板墙工厂与土管堆砌的「土管坂」。"
+    },
+    "ja": {
+     "description": "日本六古窯の一つ、常滑の散策コース。登窯やれんが煙突、黒い板壁の工場、土管を積んだ「土管坂」をめぐる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-104",
+   "name": "紀伊山地の霊場と参詣道",
+   "prefecture": "三重県・奈良県・和歌山県",
+   "address": "三重県尾鷲市、三重県熊野市、三重県大紀町、三重県紀北町、三重県御浜町、三重県紀宝町、奈良県五條市、奈良県吉野町、奈良県黒滝村、奈良県天川村、奈良県野迫川村、奈良県十津川村、奈良県下北山村、奈良県上北山村、奈良県川上村、和歌山県新宮市、和歌山県田辺市、和歌山県かつらぎ町、和歌山県九度山町、和歌山県高野町、和歌山県白浜町、和歌山県すさみ町、和歌山県那智勝浦町",
+   "lat": 33.84035,
+   "lng": 135.77363,
+   "description": "橫跨和歌山、奈良、三重三縣的世界遺產，包含三處靈場及其參拜道，是日本首度有「道路」列入世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%B4%80%E4%BC%8A%E5%B1%B1%E5%9C%B0%E3%81%AE%E9%9C%8A%E5%A0%B4%E3%81%A8%E5%8F%82%E8%A9%A3%E9%81%93",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range",
+     "description": "A World Heritage site in three prefectures: three holy places and the pilgrim routes to them, the first roads in Japan to be listed."
+    },
+    "zh-Hant": {
+     "description": "橫跨和歌山、奈良、三重三縣的世界遺產，包含三處靈場及其參拜道，是日本首度有「道路」列入世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "横跨和歌山、奈良、三重三县的世界遗产，包含三处灵场及其参拜道，是日本首度有「道路」列入世界遗产。"
+    },
+    "ja": {
+     "description": "和歌山・奈良・三重の3県にまたがる世界遺産。3つの霊場と参詣道からなり、日本で初めて道が登録された。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-105",
+   "name": "伊勢神宮、二見浦、夫婦岩と参道の街並み",
+   "prefecture": "三重県",
+   "address": "三重県伊勢市",
+   "lat": 34.455,
+   "lng": 136.72518,
+   "description": "伊勢神宮與門前町御祓町，以及朝聖者淨身之地二見浦與夫婦岩。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ise Jingu, Futami and Oharaimachi",
+     "description": "Ise Jingu and its approach town of Oharaimachi, with Futami Beach and the Wedded Rocks, where pilgrims purified themselves."
+    },
+    "zh-Hant": {
+     "description": "伊勢神宮與門前町御祓町，以及朝聖者淨身之地二見浦與夫婦岩。"
+    },
+    "zh-Hans": {
+     "description": "伊势神宫与门前町御祓町，以及朝圣者净身之地二见浦与夫妇岩。"
+    },
+    "ja": {
+     "description": "伊勢神宮と門前町のおはらい町、参拝者が身を清めた二見浦と夫婦岩。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-106",
+   "name": "東海道の宿場町関宿",
+   "prefecture": "三重県",
+   "address": "三重県亀山市",
+   "lat": 34.85264,
+   "lng": 136.39166,
+   "description": "舊東海道的宿場町，約1.8公里街道兩側保存200棟以上傳統町家，江戶時代風貌猶存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%AE%BF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Seki-juku",
+     "description": "A post town on the old Tokaido where more than 200 traditional houses line about 1.8 km of road."
+    },
+    "zh-Hant": {
+     "description": "舊東海道的宿場町，約1.8公里街道兩側保存200棟以上傳統町家，江戶時代風貌猶存。"
+    },
+    "zh-Hans": {
+     "description": "旧东海道的宿场町，约1.8公里街道两侧保存200栋以上传统町家，江户时代风貌犹存。"
+    },
+    "ja": {
+     "description": "東海道の宿場町。約1.8kmの道沿いに200棟以上の伝統的な町家が残り、江戸時代の面影を伝える。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-107",
+   "name": "港町鳥羽の歴史的文化的遺産（砲台跡、鳥羽城址、日和山の方位石など）",
+   "prefecture": "三重県",
+   "address": "三重県鳥羽市",
+   "lat": 34.48081,
+   "lng": 136.84468,
+   "description": "港町鳥羽留有砲台遺跡、九鬼嘉隆所築的鳥羽城遺址，以及日和山的方位石，訴說這裡與海共生的歷史。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Port Town of Toba",
+     "description": "Gun battery remains, the site of Kuki Yoshitaka's sea castle and a compass stone on Mount Hiyori tell of Toba's life as a port."
+    },
+    "zh-Hant": {
+     "description": "港町鳥羽留有砲台遺跡、九鬼嘉隆所築的鳥羽城遺址，以及日和山的方位石，訴說這裡與海共生的歷史。"
+    },
+    "zh-Hans": {
+     "description": "港町鸟羽留有砲台遗迹、九鬼嘉隆所筑的鸟羽城遗址，以及日和山的方位石，诉说这里与海共生的历史。"
+    },
+    "ja": {
+     "description": "砲台跡、九鬼嘉隆が築いた鳥羽城の跡、日和山の方位石など、港町鳥羽の海とのかかわりを伝える史跡。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-108",
+   "name": "松阪城址、本居宣長生誕、三井家発祥の商家町",
+   "prefecture": "三重県",
+   "address": "三重県松阪市",
+   "lat": 34.57606,
+   "lng": 136.52596,
+   "description": "留有雄偉石牆的松坂城跡，以及國學家本居宣長的出生地、三井家發祥的商人町，串起松阪的歷史。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsusaka Castle Site and Merchant Town",
+     "description": "Matsusaka's castle walls and merchant quarter, birthplace of the scholar Motoori Norinaga and of the Mitsui house."
+    },
+    "zh-Hant": {
+     "description": "留有雄偉石牆的松坂城跡，以及國學家本居宣長的出生地、三井家發祥的商人町，串起松阪的歷史。"
+    },
+    "zh-Hans": {
+     "description": "留有雄伟石墙的松坂城迹，以及国学家本居宣长的出生地、三井家发祥的商人町，串起松阪的历史。"
+    },
+    "ja": {
+     "description": "石垣の残る松坂城跡に、国学者・本居宣長の生誕の地、三井家発祥の商家町。松阪の歴史を伝える一帯。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-109",
+   "name": "古都京都の文化財",
+   "prefecture": "滋賀県・京都府",
+   "address": "滋賀県大津市、京都府京都市、京都府宇治市",
+   "lat": 34.99483,
+   "lng": 135.785,
+   "description": "由京都、宇治、大津三市的17處社寺與城堡組成的世界遺產，1994年登錄。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E9%83%BD%E4%BA%AC%E9%83%BD%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Historic Monuments of Ancient Kyoto",
+     "description": "A World Heritage site listed in 1994: seventeen temples, shrines and a castle in Kyoto, Uji and Otsu."
+    },
+    "zh-Hant": {
+     "description": "由京都、宇治、大津三市的17處社寺與城堡組成的世界遺產，1994年登錄。"
+    },
+    "zh-Hans": {
+     "description": "由京都、宇治、大津三市的17处社寺与城堡组成的世界遗产，1994年登录。"
+    },
+    "ja": {
+     "description": "京都市・宇治市・大津市の17の社寺と城からなる世界遺産。1994年に登録された。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-110",
+   "name": "城下町近江八幡の街並み（八幡堀、近江商人の商家群）",
+   "prefecture": "滋賀県",
+   "address": "滋賀県近江八幡市",
+   "lat": 35.13962,
+   "lng": 136.0881,
+   "description": "豐臣秀次所築的城下町，廢城後在近江商人手中繁榮，八幡堀與商家建築群保存至今。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omihachiman Old Town",
+     "description": "A castle town laid out by Toyotomi Hidetsugu that flourished under the Omi merchants, with its canal and merchant houses intact."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀次所築的城下町，廢城後在近江商人手中繁榮，八幡堀與商家建築群保存至今。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀次所筑的城下町，废城后在近江商人手中繁荣，八幡堀与商家建筑群保存至今。"
+    },
+    "ja": {
+     "description": "豊臣秀次が築いた城下町。廃城後は近江商人の町として栄え、八幡堀と商家の町並みが残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-111",
+   "name": "国宝彦根城と城下町",
+   "prefecture": "滋賀県",
+   "address": "滋賀県彦根市",
+   "lat": 35.27642,
+   "lng": 136.25189,
+   "description": "德川譜代大名井伊氏35萬石的城與城下町，國寶天守及多座櫓、門保存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hikone Castle and Castle Town",
+     "description": "The castle and castle town of the Ii lords, with a National Treasure keep and several original turrets and gates."
+    },
+    "zh-Hant": {
+     "description": "德川譜代大名井伊氏35萬石的城與城下町，國寶天守及多座櫓、門保存至今。"
+    },
+    "zh-Hans": {
+     "description": "德川谱代大名井伊氏35万石的城与城下町，国宝天守及多座橹、门保存至今。"
+    },
+    "ja": {
+     "description": "譜代大名筆頭・井伊氏35万石の城と城下町。国宝の天守をはじめ、櫓や門が今も残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-112",
+   "name": "近江商人のふるさと、五個荘",
+   "prefecture": "滋賀県",
+   "address": "滋賀県東近江市",
+   "lat": 35.15533,
+   "lng": 136.18069,
+   "description": "近江商人的發祥地之一，田園中白牆商人宅邸與寺社林立，水路有鯉魚悠游，為國家選定的保存街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%80%8B%E8%8D%98%E9%87%91%E5%A0%82%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gokasho, Home of the Omi Merchants",
+     "description": "Home of the Omi merchants, whose mansions stand among temples, carp-filled channels and rice fields in a protected district."
+    },
+    "zh-Hant": {
+     "description": "近江商人的發祥地之一，田園中白牆商人宅邸與寺社林立，水路有鯉魚悠游，為國家選定的保存街區。"
+    },
+    "zh-Hans": {
+     "description": "近江商人的发祥地之一，田园中白墙商人宅邸与寺社林立，水路有鲤鱼悠游，为国家选定的保存街区。"
+    },
+    "ja": {
+     "description": "近江商人の発祥地の一つ。田園の中に商人屋敷や社寺が建ち並び、水路に鯉が泳ぐ。金堂地区は国の重伝建地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-113",
+   "name": "金剛輪寺地区",
+   "prefecture": "滋賀県",
+   "address": "滋賀県愛荘町",
+   "lat": 35.16128,
+   "lng": 136.28304,
+   "description": "湖東三山之一金剛輪寺一帶，本堂為中世天台佛堂的代表作、列為國寶，秋天的「血染紅葉」遠近馳名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%89%9B%E8%BC%AA%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kongorinji Temple Area",
+     "description": "The area around Kongorinji, one of three old temples east of Lake Biwa, with a National Treasure hall and blood-red maples."
+    },
+    "zh-Hant": {
+     "description": "湖東三山之一金剛輪寺一帶，本堂為中世天台佛堂的代表作、列為國寶，秋天的「血染紅葉」遠近馳名。"
+    },
+    "zh-Hans": {
+     "description": "湖东三山之一金刚轮寺一带，本堂为中世天台佛堂的代表作、列为国宝，秋天的「血染红叶」远近驰名。"
+    },
+    "ja": {
+     "description": "湖東三山の一つ、金剛輪寺の一帯。中世天台仏堂の代表作とされる本堂は国宝で、「血染めのもみじ」の名所。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-114",
+   "name": "秀吉最初の城下町・長浜",
+   "prefecture": "滋賀県",
+   "address": "滋賀県長浜市",
+   "lat": 35.37756,
+   "lng": 136.26097,
+   "description": "羽柴秀吉將「今濱」改名長濱並築城，把小谷的城下町遷來此地，形成今日市中心街區。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagahama, Hideyoshi's First Castle Town",
+     "description": "Hideyoshi renamed the place Nagahama, built his castle and moved the castle town here from Odani; it became today's town centre."
+    },
+    "zh-Hant": {
+     "description": "羽柴秀吉將「今濱」改名長濱並築城，把小谷的城下町遷來此地，形成今日市中心街區。"
+    },
+    "zh-Hans": {
+     "description": "羽柴秀吉将「今滨」改名长滨并筑城，把小谷的城下町迁来此地，形成今日市中心街区。"
+    },
+    "ja": {
+     "description": "羽柴秀吉が「今浜」を長浜と改めて城を築き、小谷から城下町を移した。今の中心市街のもとになった町。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-115",
+   "name": "日本三景天橋立",
+   "prefecture": "京都府",
+   "address": "京都府宮津市",
+   "lat": 35.569361,
+   "lng": 135.191528,
+   "description": "宮津灣與阿蘇海之間長3.6公里的沙洲，與松島、宮島並列日本三景，1689年貝原益軒的遊記已有此稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%A9%8B%E7%AB%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Amanohashidate, One of the Three Views of Japan",
+     "description": "A 3.6 km sandbar ranked with Matsushima and Miyajima; Kaibara Ekiken wrote of these Three Views of Japan in 1689."
+    },
+    "zh-Hant": {
+     "description": "宮津灣與阿蘇海之間長3.6公里的沙洲，與松島、宮島並列日本三景，1689年貝原益軒的遊記已有此稱。"
+    },
+    "zh-Hans": {
+     "description": "宫津湾与阿苏海之间长3.6公里的沙洲，与松岛、宫岛并列日本三景，1689年贝原益轩的游记已有此称。"
+    },
+    "ja": {
+     "description": "宮津湾と阿蘇海を隔てる全長3.6kmの砂州。松島・厳島と並ぶ日本三景で、貝原益軒が1689年の紀行に記している。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-116",
+   "name": "伊根浦舟屋群の街並み",
+   "prefecture": "京都府",
+   "address": "京都府伊根町",
+   "lat": 35.67572,
+   "lng": 135.28744,
+   "description": "保存江戶末期至昭和初期舟屋與主屋的漁村街區，列為國家重要傳統建造物群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%A0%B9%E3%81%AE%E8%88%9F%E5%B1%8B",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ineura Boathouse District",
+     "description": "A protected fishing village where boathouses and main houses from the late Edo period to the early Showa era line the bay."
+    },
+    "zh-Hant": {
+     "description": "保存江戶末期至昭和初期舟屋與主屋的漁村街區，列為國家重要傳統建造物群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "保存江户末期至昭和初期舟屋与主屋的渔村街区，列为国家重要传统建造物群保存地区。"
+    },
+    "ja": {
+     "description": "江戸末期から昭和初期の舟屋や主屋が伊根湾沿いに連なる漁村。国の重要伝統的建造物群保存地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-117",
+   "name": "当尾（浄瑠璃寺、岩船寺など）",
+   "prefecture": "京都府",
+   "address": "京都府木津川市",
+   "lat": 34.71566,
+   "lng": 135.87307,
+   "description": "當尾之里古寺相望，淨瑠璃寺保存安放九尊阿彌陀像的國寶本堂與淨土庭園，附近散布鎌倉時代石佛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B5%84%E7%91%A0%E7%92%83%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tono Area (Joruriji and Gansenji)",
+     "description": "A rural area of old temples and Kamakura-period stone Buddhas. Joruriji's hall of nine Amida statues is a National Treasure."
+    },
+    "zh-Hant": {
+     "description": "當尾之里古寺相望，淨瑠璃寺保存安放九尊阿彌陀像的國寶本堂與淨土庭園，附近散布鎌倉時代石佛。"
+    },
+    "zh-Hans": {
+     "description": "当尾之里古寺相望，净瑠璃寺保存安放九尊阿弥陀像的国宝本堂与净土庭园，附近散布镰仓时代石佛。"
+    },
+    "ja": {
+     "description": "「当尾の里」と呼ばれる古寺と石仏の里。浄瑠璃寺には九体の阿弥陀像を祀る国宝の本堂と浄土式庭園が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-118",
+   "name": "ちりめん街道加悦の歴史的街並み",
+   "prefecture": "京都府",
+   "address": "京都府与謝野町",
+   "lat": 35.50458,
+   "lng": 135.09212,
+   "description": "丹後縐綢流通的據點，織物工廠、商家、旅館與舊町公所等建築並列，為國家選定的保存街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%82%8A%E3%82%81%E3%82%93%E8%A1%97%E9%81%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chirimen Kaido, Kaya",
+     "description": "An old street that prospered from the Tango silk crepe trade, lined with weaving mills, merchant houses, inns and a former town hall."
+    },
+    "zh-Hant": {
+     "description": "丹後縐綢流通的據點，織物工廠、商家、旅館與舊町公所等建築並列，為國家選定的保存街區。"
+    },
+    "zh-Hans": {
+     "description": "丹后绉绸流通的据点，织物工厂、商家、旅馆与旧町公所等建筑并列，为国家选定的保存街区。"
+    },
+    "ja": {
+     "description": "丹後ちりめんの流通拠点として栄えた旧街道。織物工場や商家、旅館、旧役場などが並ぶ重伝建地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-119",
+   "name": "山崎の合戦の地、天王山",
+   "prefecture": "京都府",
+   "address": "京都府大山崎町",
+   "lat": 34.9018,
+   "lng": 135.67671,
+   "description": "1582年羽柴秀吉擊敗明智光秀的山崎之戰舞台，秀吉搶先占領此山，戰後改建山崎城作為據點。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tennozan",
+     "description": "The hill seized by Hideyoshi in 1582 when he defeated Akechi Mitsuhide at the Battle of Yamazaki, and later his base."
+    },
+    "zh-Hant": {
+     "description": "1582年羽柴秀吉擊敗明智光秀的山崎之戰舞台，秀吉搶先占領此山，戰後改建山崎城作為據點。"
+    },
+    "zh-Hans": {
+     "description": "1582年羽柴秀吉击败明智光秀的山崎之战舞台，秀吉抢先占领此山，战后改建山崎城作为据点。"
+    },
+    "ja": {
+     "description": "1582年、羽柴秀吉が明智光秀を破った山崎の戦いの舞台。秀吉は先にこの山を押さえ、戦後は山崎城を本拠とした。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-120",
+   "name": "長岡京の歴史的文化的遺産（西山、竹、長岡京、光明寺、長岡天満宮）",
+   "prefecture": "京都府",
+   "address": "京都府長岡京市",
+   "lat": 34.92316,
+   "lng": 135.68689,
+   "description": "西山竹林與長岡京舊都遺跡所在之地，光明寺與長岡天滿宮等古社寺並立，後者的八條池畔開滿霧島杜鵑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E5%A4%A9%E6%BA%80%E5%AE%AE",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Landscape of Nagaokakyo",
+     "description": "Bamboo-clad western hills, the site of the old capital Nagaokakyo, Komyoji Temple and a Tenjin shrine known for its azaleas."
+    },
+    "zh-Hant": {
+     "description": "西山竹林與長岡京舊都遺跡所在之地，光明寺與長岡天滿宮等古社寺並立，後者的八條池畔開滿霧島杜鵑。"
+    },
+    "zh-Hans": {
+     "description": "西山竹林与长冈京旧都遗迹所在之地，光明寺与长冈天满宫等古社寺并立，后者的八条池畔开满雾岛杜鹃。"
+    },
+    "ja": {
+     "description": "西山の竹林や長岡京の跡、光明寺、長岡天満宮など。天満宮の八条ヶ池の堤にはキリシマツツジが咲く。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-121",
+   "name": "信仰の山 笠置山",
+   "prefecture": "京都府",
+   "address": "京都府笠置町",
+   "lat": 34.755,
+   "lng": 135.9425,
+   "description": "元弘之亂時，後醍醐天皇曾據守山上的笠置寺；此山花崗岩奇石林立，留有彌勒磨崖佛，為國家史跡及名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E7%BD%AE%E5%B1%B1_%28%E4%BA%AC%E9%83%BD%E5%BA%9C%29",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Kasagi",
+     "description": "The mountain where Emperor Go-Daigo held out against the shogunate at Kasagidera, with strange rocks and a Miroku cliff carving."
+    },
+    "zh-Hant": {
+     "description": "元弘之亂時，後醍醐天皇曾據守山上的笠置寺；此山花崗岩奇石林立，留有彌勒磨崖佛，為國家史跡及名勝。"
+    },
+    "zh-Hans": {
+     "description": "元弘之乱时，后醍醐天皇曾据守山上的笠置寺；此山花岗岩奇石林立，留有弥勒磨崖佛，为国家史迹及名胜。"
+    },
+    "ja": {
+     "description": "元弘の乱で後醍醐天皇が笠置寺に入り籠城した山。花崗岩の奇岩や弥勒磨崖仏が見られ、国の史跡・名勝。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-122",
+   "name": "石清水八幡宮と男山保全地域",
+   "prefecture": "京都府",
+   "address": "京都府八幡市",
+   "lat": 34.87904,
+   "lng": 135.70026,
+   "description": "石清水八幡宮所在的男山，社名源自山腰湧出的清泉；山上竹材曾用於愛迪生改良燈泡，立有紀念碑。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B8%85%E6%B0%B4%E5%85%AB%E5%B9%A1%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwashimizu Hachimangu and Mount Otoko",
+     "description": "The wooded hill of Iwashimizu Hachimangu, named after its spring. Bamboo from here was used by Edison to improve the light bulb."
+    },
+    "zh-Hant": {
+     "description": "石清水八幡宮所在的男山，社名源自山腰湧出的清泉；山上竹材曾用於愛迪生改良燈泡，立有紀念碑。"
+    },
+    "zh-Hans": {
+     "description": "石清水八幡宫所在的男山，社名源自山腰涌出的清泉；山上竹材曾用于爱迪生改良灯泡，立有纪念碑。"
+    },
+    "ja": {
+     "description": "石清水八幡宮が鎮座する男山。社名は山腹の湧き水に由来し、エジソンが電球の改良に境内の竹を使った縁で記念碑が立つ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-123",
+   "name": "袖志の棚田と丹後松島",
+   "prefecture": "京都府",
+   "address": "京都府京丹後市",
+   "lat": 35.76413,
+   "lng": 135.20854,
+   "description": "面海的袖志梯田為「日本梯田百選」之一，與有「丹後松島」之稱的鄰近海岸構成山海相依的風景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%96%E5%BF%97",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sodeshi Rice Terraces and Tango Matsushima",
+     "description": "Rice terraces above the sea at Sodeshi, on a list of Japan's 100 best, and the nearby coast known as Tango Matsushima."
+    },
+    "zh-Hant": {
+     "description": "面海的袖志梯田為「日本梯田百選」之一，與有「丹後松島」之稱的鄰近海岸構成山海相依的風景。"
+    },
+    "zh-Hans": {
+     "description": "面海的袖志梯田为「日本梯田百选」之一，与有「丹后松岛」之称的邻近海岸构成山海相依的风景。"
+    },
+    "ja": {
+     "description": "海に面した袖志の棚田と、丹後松島と呼ばれる周辺の海岸。棚田は「日本の棚田百選」の一つ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-124",
+   "name": "鷲峰山保全地域",
+   "prefecture": "京都府",
+   "address": "京都府和束町",
+   "lat": 34.83003,
+   "lng": 135.90911,
+   "description": "位於和束町、標高682公尺的山及其周邊保全地區。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Jubu",
+     "description": "A 682 m mountain in the town of Wazuka and the protected landscape around it."
+    },
+    "zh-Hant": {
+     "description": "位於和束町、標高682公尺的山及其周邊保全地區。"
+    },
+    "zh-Hans": {
+     "description": "位于和束町、标高682公尺的山及其周边保全地区。"
+    },
+    "ja": {
+     "description": "和束町にある標高682mの山と、その周辺の保全地域。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-125",
+   "name": "仁徳陵古墳など百舌鳥古墳群",
+   "prefecture": "大阪府",
+   "address": "大阪府堺市",
+   "lat": 34.563889,
+   "lng": 135.4875,
+   "description": "日本最大的仁德天皇陵古墳等，世界遺產古墳群。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E8%88%8C%E9%B3%A5%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mozu Kofun Group",
+     "description": "World Heritage burial mounds, including Japan's largest keyhole tomb."
+    },
+    "zh-Hant": {
+     "description": "日本最大的仁德天皇陵古墳等，世界遺產古墳群。"
+    },
+    "zh-Hans": {
+     "description": "日本最大的仁德天皇陵古坟等，世界遗产古坟群。"
+    },
+    "ja": {
+     "description": "仁徳天皇陵古墳をはじめとする世界遺産の古墳群。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-126",
+   "name": "寺内町富田林",
+   "prefecture": "大阪府",
+   "address": "大阪府富田林市",
+   "lat": 34.50035,
+   "lng": 135.60233,
+   "description": "戰國末期興正寺證秀開闢的寺內町，棋盤狀街區留存江戶至昭和初期的町家，為國家選定的保存街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E7%94%B0%E6%9E%97%E5%AF%BA%E5%86%85%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tondabayashi Jinaimachi",
+     "description": "A temple town laid out in the 16th century, whose grid of streets keeps merchant houses from the Edo period to the early 20th century."
+    },
+    "zh-Hant": {
+     "description": "戰國末期興正寺證秀開闢的寺內町，棋盤狀街區留存江戶至昭和初期的町家，為國家選定的保存街區。"
+    },
+    "zh-Hans": {
+     "description": "战国末期兴正寺证秀开辟的寺内町，棋盘状街区留存江户至昭和初期的町家，为国家选定的保存街区。"
+    },
+    "ja": {
+     "description": "戦国末期に興正寺の証秀が開いた寺内町。碁盤目の町割りに江戸から昭和初期の町家が残る重伝建地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-127",
+   "name": "住吉大社・住吉公園、大阪城公園、御堂筋、造幣局桜の通り抜け、毛馬桜之宮公園",
+   "prefecture": "大阪府",
+   "address": "大阪府大阪市",
+   "lat": 34.61239,
+   "lng": 135.49378,
+   "description": "集合大阪市內多處歷史名勝：航海之神住吉大社、大阪城公園、銀杏大道御堂筋，以及造幣局與毛馬櫻之宮的櫻花。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sights of Osaka City",
+     "description": "Osaka's historic sights together: Sumiyoshi Taisha, Osaka Castle Park, ginkgo-lined Midosuji and the riverside cherries by the Mint."
+    },
+    "zh-Hant": {
+     "description": "集合大阪市內多處歷史名勝：航海之神住吉大社、大阪城公園、銀杏大道御堂筋，以及造幣局與毛馬櫻之宮的櫻花。"
+    },
+    "zh-Hans": {
+     "description": "集合大阪市内多处历史名胜：航海之神住吉大社、大阪城公园、银杏大道御堂筋，以及造币局与毛马樱之宫的樱花。"
+    },
+    "ja": {
+     "description": "航海の神を祀る住吉大社、大阪城公園、イチョウの御堂筋、造幣局や毛馬桜之宮公園の桜など、市内の歴史ある名所。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-128",
+   "name": "箕面山の自然と文化的遺産",
+   "prefecture": "大阪府",
+   "address": "大阪府箕面市",
+   "lat": 34.84106,
+   "lng": 135.47156,
+   "description": "明治之森箕面國定公園的山林，沿瀑布步道有瀧安寺、唐人戾岩等名勝，盡頭是箕面瀑布。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Minoh",
+     "description": "The wooded hills of a quasi-national park, with Ryuanji Temple, odd rocks and Minoh Falls along the valley path."
+    },
+    "zh-Hant": {
+     "description": "明治之森箕面國定公園的山林，沿瀑布步道有瀧安寺、唐人戾岩等名勝，盡頭是箕面瀑布。"
+    },
+    "zh-Hans": {
+     "description": "明治之森箕面国定公园的山林，沿瀑布步道有泷安寺、唐人戾岩等名胜，尽头是箕面瀑布。"
+    },
+    "ja": {
+     "description": "明治の森箕面国定公園の山。滝道沿いに瀧安寺や唐人戻岩、箕面滝などの名所が点在する。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-129",
+   "name": "慈眼寺（野崎観音）及び堂山古墳群",
+   "prefecture": "大阪府",
+   "address": "大阪府大東市",
+   "lat": 34.71918,
+   "lng": 135.64467,
+   "description": "俗稱「野崎觀音」的曹洞宗寺院，5月的「野崎詣」自江戶時代延續至今；後山一帶有堂山古墳群。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jigenji Temple (Nozaki Kannon) and Doyama Kofun",
+     "description": "A Soto Zen temple popularly called Nozaki Kannon, whose May pilgrimage dates from the Edo period, and a group of ancient tombs."
+    },
+    "zh-Hant": {
+     "description": "俗稱「野崎觀音」的曹洞宗寺院，5月的「野崎詣」自江戶時代延續至今；後山一帶有堂山古墳群。"
+    },
+    "zh-Hans": {
+     "description": "俗称「野崎观音」的曹洞宗寺院，5月的「野崎诣」自江户时代延续至今；后山一带有堂山古坟群。"
+    },
+    "ja": {
+     "description": "野崎観音の名で親しまれる曹洞宗の寺と、市指定史跡の堂山古墳群。5月の「野崎詣り」は江戸時代から続く。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-130",
+   "name": "日本最古の官道竹内街道と周辺の古墳群",
+   "prefecture": "大阪府",
+   "address": "大阪府太子町",
+   "lat": 34.51791,
+   "lng": 135.65232,
+   "description": "連接堺與奈良葛城的日本最古老官道，行經二上山南麓，太子町一帶沿途有多處古墳。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takenouchi Kaido and Its Kofun",
+     "description": "Japan's oldest government road, running from Sakai past Mount Nijo to Nara, with ancient burial mounds along the way in Taishi."
+    },
+    "zh-Hant": {
+     "description": "連接堺與奈良葛城的日本最古老官道，行經二上山南麓，太子町一帶沿途有多處古墳。"
+    },
+    "zh-Hans": {
+     "description": "连接堺与奈良葛城的日本最古老官道，行经二上山南麓，太子町一带沿途有多处古坟。"
+    },
+    "ja": {
+     "description": "堺から二上山の南麓を通って奈良県葛城市へ至る、日本最古の官道。太子町の沿道には古墳が点在する。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-131",
+   "name": "日根荘の歴史的文化的遺産",
+   "prefecture": "大阪府",
+   "address": "大阪府泉佐野市",
+   "lat": 34.37415,
+   "lng": 135.34256,
+   "description": "1234年成立的攝關名門九條家的莊園「日根莊」遺跡，日根神社等地列為國家史跡，留存中世農村景觀。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%A0%B9%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hine-no-sho Medieval Estate",
+     "description": "Traces of Hine-no-sho, a medieval estate set up by the Kujo family in the 13th century, with shrines and other sites protected."
+    },
+    "zh-Hant": {
+     "description": "1234年成立的攝關名門九條家的莊園「日根莊」遺跡，日根神社等地列為國家史跡，留存中世農村景觀。"
+    },
+    "zh-Hans": {
+     "description": "1234年成立的摄关名门九条家的庄园「日根庄」遗迹，日根神社等地列为国家史迹，留存中世农村景观。"
+    },
+    "ja": {
+     "description": "鎌倉時代に立荘された九条家の荘園・日根荘の遺跡。日根神社などが国の史跡に指定され、中世の村の景観を伝える。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-132",
+   "name": "姫路城",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.839444,
+   "lng": 134.693611,
+   "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Himeji Castle",
+     "description": "A World Heritage castle whose early 17th-century keep and turrets survive, its white walls set off by the blossoms."
+    },
+    "zh-Hant": {
+     "description": "江戶初期的天守與櫓保存至今，國寶兼世界遺產，白色城郭與櫻花相映。"
+    },
+    "zh-Hans": {
+     "description": "江户初期的天守与橹保存至今，国宝兼世界遗产，白色城郭与樱花相映。"
+    },
+    "ja": {
+     "description": "江戸時代初期の天守や櫓が残る国宝で世界遺産。白い城と桜の対比が美しい。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-133",
+   "name": "須磨浦公園、有馬温泉、旧居留地、北野、六甲山麓",
+   "prefecture": "兵庫県",
+   "address": "兵庫県神戸市",
+   "lat": 34.68833,
+   "lng": 135.19084,
+   "description": "涵蓋須磨海濱、有馬溫泉、舊外國人居留地、北野與六甲山麓，呈現神戶多元的歷史風貌。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Historic Landscapes of Kobe",
+     "description": "Five places that show the varied history of Kobe: Suma seaside, Arima Onsen, the old foreign settlement, Kitano and the foot of Mount Rokko."
+    },
+    "zh-Hant": {
+     "description": "涵蓋須磨海濱、有馬溫泉、舊外國人居留地、北野與六甲山麓，呈現神戶多元的歷史風貌。"
+    },
+    "zh-Hans": {
+     "description": "涵盖须磨海滨、有马温泉、旧外国人居留地、北野与六甲山麓，呈现神户多元的历史风貌。"
+    },
+    "ja": {
+     "description": "須磨の海辺、有馬温泉、旧居留地、北野、六甲山麓と、神戸市内に点在する歴史ある風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-134",
+   "name": "城下町篠山の街並み",
+   "prefecture": "兵庫県",
+   "address": "兵庫県丹波篠山市",
+   "lat": 35.07325,
+   "lng": 135.21772,
+   "description": "1609年隨德川家康命諸大名修築的篠山城而興建的城下町，武家街與商家街留存，為國家選定的保存街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sasayama Castle Town",
+     "description": "A castle town begun in 1609 with Sasayama Castle, with streets of samurai houses and merchant shops in a protected district."
+    },
+    "zh-Hant": {
+     "description": "1609年隨德川家康命諸大名修築的篠山城而興建的城下町，武家街與商家街留存，為國家選定的保存街區。"
+    },
+    "zh-Hans": {
+     "description": "1609年随德川家康命诸大名修筑的筿山城而兴建的城下町，武家街与商家街留存，为国家选定的保存街区。"
+    },
+    "ja": {
+     "description": "1609年に天下普請で築かれた篠山城の城下町。武家町と商家の町並みが残り、国の重伝建地区に選ばれている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-135",
+   "name": "城崎温泉の街並み",
+   "prefecture": "兵庫県",
+   "address": "兵庫県豊岡市",
+   "lat": 35.62616,
+   "lng": 134.80953,
+   "description": "大谿川畔垂柳成行的溫泉街，旅客身穿浴衣腳踏木屐，逐一造訪七處外湯。志賀直哉等文豪也曾來訪。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%B4%8E%E6%B8%A9%E6%B3%89",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kinosaki Onsen Townscape",
+     "description": "A spa town along the willow-lined Otani River, where guests stroll between seven public baths in yukata and wooden clogs."
+    },
+    "zh-Hant": {
+     "description": "大谿川畔垂柳成行的溫泉街，旅客身穿浴衣腳踏木屐，逐一造訪七處外湯。志賀直哉等文豪也曾來訪。"
+    },
+    "zh-Hans": {
+     "description": "大谿川畔垂柳成行的温泉街，旅客身穿浴衣脚踏木屐，逐一造访七处外汤。志贺直哉等文豪也曾来访。"
+    },
+    "ja": {
+     "description": "柳の並ぶ大谿川沿いの温泉街。浴衣に下駄で7つの外湯をめぐる姿が名物で、志賀直哉ら多くの文人も訪れた。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-136",
+   "name": "生野鉱山、竹田城址及び周辺の街並み",
+   "prefecture": "兵庫県",
+   "address": "兵庫県朝来市",
+   "lat": 35.17168,
+   "lng": 134.81965,
+   "description": "朝來市的兩處歷史風景：曾由政府直營的生野銀山及其街區，以及山頂留有石牆群的竹田城遺址與山下街道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%B0%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ikuno Mine and Takeda Castle Townscapes",
+     "description": "Two historic landscapes in Asago: the old silver-mining town of Ikuno and the mountaintop ruins of Takeda Castle with the streets below."
+    },
+    "zh-Hant": {
+     "description": "朝來市的兩處歷史風景：曾由政府直營的生野銀山及其街區，以及山頂留有石牆群的竹田城遺址與山下街道。"
+    },
+    "zh-Hans": {
+     "description": "朝来市的两处历史风景：曾由政府直营的生野银山及其街区，以及山顶留有石墙群的竹田城遗址与山下街道。"
+    },
+    "ja": {
+     "description": "政府直轄の鉱山だった生野銀山とその町並み、山上に石垣が残る竹田城跡とその城下。朝来市の二つの歴史的な風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-137",
+   "name": "自然発生的な宿場町を原形とした城下町",
+   "prefecture": "兵庫県",
+   "address": "兵庫県たつの市",
+   "lat": 34.86874,
+   "lng": 134.54473,
+   "description": "由宿場町發展而成的龍野藩5萬3千石城下町，武家宅邸與白牆土藏猶存，有「播磨小京都」之稱。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E9%87%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tatsuno Castle Town",
+     "description": "The castle town of Tatsuno, grown from a post town. Its samurai houses and white storehouses earn it the name Little Kyoto of Harima."
+    },
+    "zh-Hant": {
+     "description": "由宿場町發展而成的龍野藩5萬3千石城下町，武家宅邸與白牆土藏猶存，有「播磨小京都」之稱。"
+    },
+    "zh-Hans": {
+     "description": "由宿场町发展而成的龙野藩5万3千石城下町，武家宅邸与白墙土藏犹存，有「播磨小京都」之称。"
+    },
+    "ja": {
+     "description": "宿場町をもとに発展した龍野藩5万3千石の城下町。武家屋敷や白壁の土蔵が残り「播磨の小京都」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-138",
+   "name": "港町坂越の歴史的街並み",
+   "prefecture": "兵庫県",
+   "address": "兵庫県赤穂市",
+   "lat": 34.76649,
+   "lng": 134.43053,
+   "description": "面向坂越灣的港町，曾是北前船的停靠港。名為「大道」的主街上，商家、酒藏與船主宅邸相連。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E8%B6%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sakoshi",
+     "description": "A port town on Sakoshi Bay that prospered from coastal trading ships. Merchant houses, a sake brewery and shipowners' homes line its main street."
+    },
+    "zh-Hant": {
+     "description": "面向坂越灣的港町，曾是北前船的停靠港。名為「大道」的主街上，商家、酒藏與船主宅邸相連。"
+    },
+    "zh-Hans": {
+     "description": "面向坂越湾的港町，曾是北前船的停靠港。名为「大道」的主街上，商家、酒藏与船主宅邸相连。"
+    },
+    "ja": {
+     "description": "坂越湾に面し、北前船の寄港地として栄えた港町。「大道」には商家や酒蔵、船主の屋敷が軒を連ねる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-139",
+   "name": "歴史的な意味を持つ街並み（町割り及び町名）",
+   "prefecture": "兵庫県",
+   "address": "兵庫県高砂市",
+   "lat": 34.74573,
+   "lng": 134.80037,
+   "description": "高砂舊市區，沿襲昔日的街區劃分與町名。當地的高砂神社以相生之松與能劇《高砂》聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A0%82%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takasago Old Town",
+     "description": "The old quarter of Takasago, which keeps its historic street plan and names. Its shrine is linked to the Noh play Takasago."
+    },
+    "zh-Hant": {
+     "description": "高砂舊市區，沿襲昔日的街區劃分與町名。當地的高砂神社以相生之松與能劇《高砂》聞名。"
+    },
+    "zh-Hans": {
+     "description": "高砂旧市区，沿袭昔日的街区划分与町名。当地的高砂神社以相生之松与能剧《高砂》闻名。"
+    },
+    "ja": {
+     "description": "昔からの町割りと町名を受け継ぐ高砂の旧市街。相生の松と能「高砂」で知られる高砂神社がある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-140",
+   "name": "夙川河川敷緑地（夙川公園）",
+   "prefecture": "兵庫県",
+   "address": "兵庫県西宮市",
+   "lat": 34.73556,
+   "lng": 135.32894,
+   "description": "沿夙川河岸綿延約4公里的帶狀公園，1937年完工，為西宮的賞櫻名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%99%E5%B7%9D%E6%B2%B3%E5%B7%9D%E6%95%B7%E7%B7%91%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shukugawa Park",
+     "description": "A ribbon of parkland running about 4 km along the Shukugawa River in Nishinomiya, completed in 1937."
+    },
+    "zh-Hant": {
+     "description": "沿夙川河岸綿延約4公里的帶狀公園，1937年完工，為西宮的賞櫻名所。"
+    },
+    "zh-Hans": {
+     "description": "沿夙川河岸绵延约4公里的带状公园，1937年完工，为西宫的赏樱名所。"
+    },
+    "ja": {
+     "description": "夙川沿いに約4km続く緑地。1937年に造られ、西宮の桜の名所となっている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-141",
+   "name": "法隆寺地域の仏教建造物",
+   "prefecture": "奈良県",
+   "address": "奈良県斑鳩町",
+   "lat": 34.61474,
+   "lng": 135.73417,
+   "description": "由法隆寺與法起寺的佛教建築組成，1993年與姬路城等同為日本首批世界遺產，包含世界最古老的木造建築。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B3%95%E9%9A%86%E5%AF%BA%E5%9C%B0%E5%9F%9F%E3%81%AE%E4%BB%8F%E6%95%99%E5%BB%BA%E9%80%A0%E7%89%A9",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Buddhist Monuments in the Horyu-ji Area",
+     "description": "The buildings of Horyuji and Hokiji temples, including the world's oldest wooden ones, among Japan's first World Heritage sites in 1993."
+    },
+    "zh-Hant": {
+     "description": "由法隆寺與法起寺的佛教建築組成，1993年與姬路城等同為日本首批世界遺產，包含世界最古老的木造建築。"
+    },
+    "zh-Hans": {
+     "description": "由法隆寺与法起寺的佛教建筑组成，1993年与姬路城等同为日本首批世界遗产，包含世界最古老的木造建筑。"
+    },
+    "ja": {
+     "description": "法隆寺と法起寺の建造物からなる世界遺産。1993年に姫路城などとともに日本で最初に登録された。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-142",
+   "name": "古都奈良の文化財",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.68849,
+   "lng": 135.84043,
+   "description": "1998年登錄的世界遺產，由東大寺、興福寺、春日大社、藥師寺、平城宮遺址等八處組成。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E9%83%BD%E5%A5%88%E8%89%AF%E3%81%AE%E6%96%87%E5%8C%96%E8%B2%A1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Historic Monuments of Ancient Nara",
+     "description": "A World Heritage site listed in 1998, made up of eight places including Todaiji, Kofukuji, Kasuga Taisha and the Heijo Palace site."
+    },
+    "zh-Hant": {
+     "description": "1998年登錄的世界遺產，由東大寺、興福寺、春日大社、藥師寺、平城宮遺址等八處組成。"
+    },
+    "zh-Hans": {
+     "description": "1998年登录的世界遗产，由东大寺、兴福寺、春日大社、药师寺、平城宫遗址等八处组成。"
+    },
+    "ja": {
+     "description": "1998年に登録された世界遺産。東大寺、興福寺、春日大社、薬師寺、平城宮跡など8件からなる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-143",
+   "name": "生駒山、宝山寺",
+   "prefecture": "奈良県",
+   "address": "奈良県生駒市",
+   "lat": 34.6844,
+   "lng": 135.68656,
+   "description": "標高642公尺的生駒山橫亙奈良與大阪交界，山腹的寶山寺人稱「生駒聖天」，自古深受大阪商人信仰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E5%B1%B1%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Ikoma and Hozanji Temple",
+     "description": "Mount Ikoma, 642 m high on the Osaka border, and Hozanji, the hillside temple long favoured by Osaka merchants."
+    },
+    "zh-Hant": {
+     "description": "標高642公尺的生駒山橫亙奈良與大阪交界，山腹的寶山寺人稱「生駒聖天」，自古深受大阪商人信仰。"
+    },
+    "zh-Hans": {
+     "description": "标高642公尺的生驹山横亘奈良与大阪交界，山腹的宝山寺人称「生驹圣天」，自古深受大阪商人信仰。"
+    },
+    "ja": {
+     "description": "奈良・大阪府県境にそびえる標高642mの生駒山と、「生駒聖天」の名で大阪商人の信仰を集めてきた宝山寺。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-144",
+   "name": "城下町宇陀松山",
+   "prefecture": "奈良県",
+   "address": "奈良県宇陀市",
+   "lat": 34.48132,
+   "lng": 135.93261,
+   "description": "起源於戰國時代秋山城城下町的老街，保留許多江戶至明治時代的商家，為國家重要傳統建造物群保存地區。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uda-Matsuyama",
+     "description": "A town that grew up below a 16th-century castle in Uda, with many Edo and Meiji merchant houses in a nationally protected historic district."
+    },
+    "zh-Hant": {
+     "description": "起源於戰國時代秋山城城下町的老街，保留許多江戶至明治時代的商家，為國家重要傳統建造物群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "起源于战国时代秋山城城下町的老街，保留许多江户至明治时代的商家，为国家重要传统建造物群保存地区。"
+    },
+    "ja": {
+     "description": "戦国時代の秋山城の城下町に始まる町並み。江戸から明治の商家が数多く残り、国の重要伝統的建造物群保存地区となっている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-145",
+   "name": "二上山、當麻寺、石光寺",
+   "prefecture": "奈良県",
+   "address": "奈良県葛城市",
+   "lat": 34.51576,
+   "lng": 135.69658,
+   "description": "雙峰的二上山與山麓古寺。當麻寺東西兩座古三重塔並存，與石光寺同樣流傳中將姬的傳說。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%95%B6%E9%BA%BB%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Nijo, Taimadera and Sekkoji",
+     "description": "Twin-peaked Mount Nijo and the old temples below it: Taimadera, with its pair of ancient pagodas, and Sekkoji, both tied to the legend of Chujohime."
+    },
+    "zh-Hant": {
+     "description": "雙峰的二上山與山麓古寺。當麻寺東西兩座古三重塔並存，與石光寺同樣流傳中將姬的傳說。"
+    },
+    "zh-Hans": {
+     "description": "双峰的二上山与山麓古寺。当麻寺东西两座古三重塔并存，与石光寺同样流传中将姬的传说。"
+    },
+    "ja": {
+     "description": "雄岳と雌岳が並ぶ二上山と麓の古寺。當麻寺には古代の東西両塔がそろい、石光寺にも中将姫ゆかりの井戸が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-146",
+   "name": "馬見古墳群",
+   "prefecture": "奈良県",
+   "address": "奈良県広陵町、奈良県河合町、奈良県大和高田市",
+   "lat": 34.55703,
+   "lng": 135.74108,
+   "description": "馬見丘陵一帶的古墳群，數量超過250座，與佐紀、大和柳本並稱大和三大古墳群，其中巢山古墳為特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E8%A6%8B%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Umami Kofun Group",
+     "description": "More than 250 ancient burial mounds spread over the Umami hills, one of the three great kofun groups of the Nara basin."
+    },
+    "zh-Hant": {
+     "description": "馬見丘陵一帶的古墳群，數量超過250座，與佐紀、大和柳本並稱大和三大古墳群，其中巢山古墳為特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "马见丘陵一带的古坟群，数量超过250座，与佐纪、大和柳本并称大和三大古坟群，其中巢山古坟为特别史迹。"
+    },
+    "ja": {
+     "description": "馬見丘陵とその周辺に250基以上が集まる古墳群。大和三大古墳群の一つで、特別史跡の巣山古墳などがある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-147",
+   "name": "古代遺跡を巡る散策路「巨勢の道」",
+   "prefecture": "奈良県",
+   "address": "奈良県御所市",
+   "lat": 34.42332,
+   "lng": 135.74998,
+   "description": "位於御所市，沿線可尋訪古代遺跡的散步道。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kose no Michi",
+     "description": "A walking route in Gose that links sites from ancient times."
+    },
+    "zh-Hant": {
+     "description": "位於御所市，沿線可尋訪古代遺跡的散步道。"
+    },
+    "zh-Hans": {
+     "description": "位于御所市，沿线可寻访古代遗迹的散步道。"
+    },
+    "ja": {
+     "description": "御所市にある、古代の遺跡をめぐりながら歩く散策路。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-148",
+   "name": "和歌浦、紀三井寺、和歌山城、友ヶ島",
+   "prefecture": "和歌山県",
+   "address": "和歌山県和歌山市",
+   "lat": 34.18758,
+   "lng": 135.17242,
+   "description": "和歌山市的四處名勝：和歌浦海岸、以早開櫻花聞名的紀三井寺、紀州德川家的和歌山城，以及海上的友島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Wakanoura, Kimiidera, Wakayama Castle and Tomogashima",
+     "description": "Four historic places in Wakayama: the Wakanoura shore, Kimiidera Temple, the Kishu Tokugawa's castle and the Tomogashima islands."
+    },
+    "zh-Hant": {
+     "description": "和歌山市的四處名勝：和歌浦海岸、以早開櫻花聞名的紀三井寺、紀州德川家的和歌山城，以及海上的友島。"
+    },
+    "zh-Hans": {
+     "description": "和歌山市的四处名胜：和歌浦海岸、以早开樱花闻名的纪三井寺、纪州德川家的和歌山城，以及海上的友岛。"
+    },
+    "ja": {
+     "description": "和歌浦の海辺、早咲きの桜の紀三井寺、紀州徳川家の和歌山城、沖に浮かぶ友ヶ島。和歌山市内の四つの名所。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-149",
+   "name": "醸造文化の薫り漂う街並み",
+   "prefecture": "和歌山県",
+   "address": "和歌山県湯浅町",
+   "lat": 34.03662,
+   "lng": 135.17543,
+   "description": "相傳為醬油釀造發祥地的老街，保存著醬油與味噌釀造業者的町家和土藏，為國家指定保存的傳統街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B5%85%E7%94%BA%E6%B9%AF%E6%B5%85%E4%BC%9D%E7%B5%B1%E7%9A%84%E5%BB%BA%E9%80%A0%E7%89%A9%E7%BE%A4%E4%BF%9D%E5%AD%98%E5%9C%B0%E5%8C%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yuasa Brewing Townscape",
+     "description": "The old streets of Yuasa, said to be the birthplace of soy sauce brewing, with merchant houses and storehouses still in use."
+    },
+    "zh-Hant": {
+     "description": "相傳為醬油釀造發祥地的老街，保存著醬油與味噌釀造業者的町家和土藏，為國家指定保存的傳統街區。"
+    },
+    "zh-Hans": {
+     "description": "相传为酱油酿造发祥地的老街，保存著酱油与味噌酿造业者的町家和土藏，为国家指定保存的传统街区。"
+    },
+    "ja": {
+     "description": "醤油醸造発祥の地といわれる湯浅の町並み。醤油や味噌の醸造にかかわる町家や蔵が残り、昔ながらの製法も続く。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-150",
+   "name": "伯耆の国国庁跡、国分寺跡、陣屋町倉吉の街並み",
+   "prefecture": "鳥取県",
+   "address": "鳥取県倉吉市",
+   "lat": 35.4316,
+   "lng": 133.7862,
+   "description": "倉吉市的歷史景觀，包括古代伯耆國的行政中心國廳遺址、相鄰的國分寺遺址，以及江戶時代陣屋町的街區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BC%AF%E8%80%86%E5%9B%BD%E5%BA%81%E8%B7%A1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Hoki Provincial Sites and Kurayoshi Old Town",
+     "description": "Historic Kurayoshi: the hilltop site of the ancient Hoki provincial offices, the nearby Kokubunji ruins and the old streets of the town."
+    },
+    "zh-Hant": {
+     "description": "倉吉市的歷史景觀，包括古代伯耆國的行政中心國廳遺址、相鄰的國分寺遺址，以及江戶時代陣屋町的街區。"
+    },
+    "zh-Hans": {
+     "description": "仓吉市的历史景观，包括古代伯耆国的行政中心国厅遗址、相邻的国分寺遗址，以及江户时代阵屋町的街区。"
+    },
+    "ja": {
+     "description": "古代の伯耆国の役所だった国庁跡、隣り合う国分寺跡、陣屋町として栄えた倉吉の町並みからなる歴史的な風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-151",
+   "name": "三徳山",
+   "prefecture": "鳥取県",
+   "address": "鳥取県三朝町",
+   "lat": 35.399319,
+   "lng": 133.955761,
+   "description": "三佛寺所在的靈山，國寶投入堂嵌於斷崖之中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%BE%B3%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Mitoku",
+     "description": "The sacred mountain of Sanbutsu-ji, whose Nageire-do hall clings to a cliff."
+    },
+    "zh-Hant": {
+     "description": "三佛寺所在的靈山，國寶投入堂嵌於斷崖之中。"
+    },
+    "zh-Hans": {
+     "description": "三佛寺所在的灵山，国宝投入堂嵌于断崖之中。"
+    },
+    "ja": {
+     "description": "三佛寺の境内となっている山。断崖に浮かぶように建つ投入堂は国宝。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-152",
+   "name": "大山寺周辺地域及び大山道",
+   "prefecture": "鳥取県",
+   "address": "鳥取県大山町、鳥取県伯耆町、鳥取県江府町",
+   "lat": 35.39118,
+   "lng": 133.53438,
+   "description": "大山山腹的古剎大山寺及通往此地的參拜道路，平安時代為擁有三千多名僧兵的修行道場。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisenji Temple Area and Daisen Road",
+     "description": "The area around Daisenji Temple on Mount Daisen and the old pilgrim roads leading to it, a major training ground in the Heian period."
+    },
+    "zh-Hant": {
+     "description": "大山山腹的古剎大山寺及通往此地的參拜道路，平安時代為擁有三千多名僧兵的修行道場。"
+    },
+    "zh-Hans": {
+     "description": "大山山腹的古刹大山寺及通往此地的参拜道路，平安时代为拥有三千多名僧兵的修行道场。"
+    },
+    "ja": {
+     "description": "伯耆大山の中腹にある大山寺と、そこへ通じる大山道の一帯。平安時代には3000人以上の僧兵を抱えた修行の道場だった。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-153",
+   "name": "因幡三山と稲葉山一帯",
+   "prefecture": "鳥取県",
+   "address": "鳥取県鳥取市、鳥取県岩美町",
+   "lat": 35.47498,
+   "lng": 134.26606,
+   "description": "因幡三山為面影山、甑山與今木山，與稻葉山一帶共同構成鳥取平野的歷史景觀。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Three Hills of Inaba and Mount Inaba",
+     "description": "The historic landscape around the three hills of Inaba, Omokage, Koshiki and Imaki, and nearby Mount Inaba."
+    },
+    "zh-Hant": {
+     "description": "因幡三山為面影山、甑山與今木山，與稻葉山一帶共同構成鳥取平野的歷史景觀。"
+    },
+    "zh-Hans": {
+     "description": "因幡三山为面影山、甑山与今木山，与稻叶山一带共同构成鸟取平野的历史景观。"
+    },
+    "ja": {
+     "description": "面影山、甑山、今木山の因幡三山と、稲葉山の一帯に広がる歴史的な風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-154",
+   "name": "若桜街道と智頭街道の宿場町の街並み",
+   "prefecture": "鳥取県",
+   "address": "鳥取県若桜町、鳥取県智頭町、鳥取県八頭町",
+   "lat": 35.34341,
+   "lng": 134.39843,
+   "description": "若櫻街道與智頭街道沿線的舊宿場町。智頭宿曾是參勤交代的必經之地，至今留有町家與寺社。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Post Towns of the Wakasa and Chizu Roads",
+     "description": "Old post towns along the Wakasa and Chizu roads. Chizu, on a route used by feudal lords' processions, keeps its merchant houses."
+    },
+    "zh-Hant": {
+     "description": "若櫻街道與智頭街道沿線的舊宿場町。智頭宿曾是參勤交代的必經之地，至今留有町家與寺社。"
+    },
+    "zh-Hans": {
+     "description": "若樱街道与智头街道沿线的旧宿场町。智头宿曾是参勤交代的必经之地，至今留有町家与寺社。"
+    },
+    "ja": {
+     "description": "若桜街道と智頭街道に沿う宿場町の町並み。智頭宿は参勤交代の道に開け、町家や社寺が今も残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-155",
+   "name": "石見銀山遺跡（大森町の街並み、銀山街道、温泉津の街並み）",
+   "prefecture": "島根県",
+   "address": "島根県大田市",
+   "lat": 35.112778,
+   "lng": 132.435,
+   "description": "世界遺產石見銀山的歷史景觀，包括礦山中心大森的街區、運送白銀的街道，以及溫泉津的老街。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%A6%8B%E9%8A%80%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omori, Silver Mine Road and Yunotsu",
+     "description": "The World Heritage silver mine's historic setting: the mining town of Omori, the silver road and the old streets of Yunotsu."
+    },
+    "zh-Hant": {
+     "description": "世界遺產石見銀山的歷史景觀，包括礦山中心大森的街區、運送白銀的街道，以及溫泉津的老街。"
+    },
+    "zh-Hans": {
+     "description": "世界遗产石见银山的历史景观，包括矿山中心大森的街区、运送白银的街道，以及温泉津的老街。"
+    },
+    "ja": {
+     "description": "世界遺産・石見銀山にかかわる歴史的な風景。鉱山の中心だった大森の町並み、銀山街道、温泉津の町並みからなる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-156",
+   "name": "城下町津和野の街並み",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.46768,
+   "lng": 131.77403,
+   "description": "津和野藩龜井氏的城下町，殿町通兩側是海鼠牆，水渠中有成群鯉魚悠游。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsuwano Castle Town",
+     "description": "The castle town of the Kamei lords, where carp swim in the channels beside the lattice-patterned walls of Tonomachi Street."
+    },
+    "zh-Hant": {
+     "description": "津和野藩龜井氏的城下町，殿町通兩側是海鼠牆，水渠中有成群鯉魚悠游。"
+    },
+    "zh-Hans": {
+     "description": "津和野藩龟井氏的城下町，殿町通两侧是海鼠墙，水渠中有成群鲤鱼悠游。"
+    },
+    "ja": {
+     "description": "津和野藩亀井氏の城下町。殿町通りにはなまこ塀が続き、掘割にたくさんの鯉が泳ぐ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-157",
+   "name": "松江城と城下町の街並み、田和山史跡公園",
+   "prefecture": "島根県",
+   "address": "島根県松江市",
+   "lat": 35.47498,
+   "lng": 133.05056,
+   "description": "包括國寶天守所在的松江城、城下街區，以及保存彌生時代環濠遺跡的田和山史跡公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsue Castle Town and Tawayama Historic Park",
+     "description": "Matsue Castle with its National Treasure keep, the old town around it, and Tawayama, a hilltop site moated in the Yayoi period."
+    },
+    "zh-Hant": {
+     "description": "包括國寶天守所在的松江城、城下街區，以及保存彌生時代環濠遺跡的田和山史跡公園。"
+    },
+    "zh-Hans": {
+     "description": "包括国宝天守所在的松江城、城下街区，以及保存弥生时代环濠遗迹的田和山史迹公园。"
+    },
+    "ja": {
+     "description": "国宝の天守が立つ松江城と城下町の町並み、弥生時代の環濠遺跡を残す田和山史跡公園からなる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-158",
+   "name": "清水月山周辺地域",
+   "prefecture": "島根県",
+   "address": "島根県安来市",
+   "lat": 35.40223,
+   "lng": 133.28188,
+   "description": "安來市的歷史景觀，包括天台宗古剎清水寺，以及戰國大名尼子氏據守的月山富田城遺址。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Kiyomizudera and Gassan-Toda Castle Area",
+     "description": "The historic country around Kiyomizudera Temple in Yasugi and the ruined mountain castle of the Amago warlords."
+    },
+    "zh-Hant": {
+     "description": "安來市的歷史景觀，包括天台宗古剎清水寺，以及戰國大名尼子氏據守的月山富田城遺址。"
+    },
+    "zh-Hans": {
+     "description": "安来市的历史景观，包括天台宗古刹清水寺，以及战国大名尼子氏据守的月山富田城遗址。"
+    },
+    "ja": {
+     "description": "天台宗の古刹・清水寺と、戦国大名の尼子氏が本拠とした月山富田城跡の周辺に残る歴史的な風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-159",
+   "name": "銀山街道と宍道、尾道街道の宿場町、琴引山",
+   "prefecture": "島根県",
+   "address": "島根県飯南町",
+   "lat": 34.99698,
+   "lng": 132.71612,
+   "description": "銀山街道連接石見銀山與尾道，途經的飯南町留有赤名等宿場町，並有琴引山。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Ginzan Kaido Post Towns and Mount Kotobiki",
+     "description": "Post towns such as Akana on the road that carried silver from Iwami Ginzan to Onomichi, with Mt. Kotobiki nearby."
+    },
+    "zh-Hant": {
+     "description": "銀山街道連接石見銀山與尾道，途經的飯南町留有赤名等宿場町，並有琴引山。"
+    },
+    "zh-Hans": {
+     "description": "银山街道连接石见银山与尾道，途经的饭南町留有赤名等宿场町，并有琴引山。"
+    },
+    "ja": {
+     "description": "石見銀山と尾道を結ぶ銀山街道が通る飯南町。赤名などの宿場町と琴引山がある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-160",
+   "name": "倉敷美観地区",
+   "prefecture": "岡山県",
+   "address": "岡山県倉敷市",
+   "lat": 34.59652,
+   "lng": 133.77259,
+   "description": "從倉敷川畔到鶴形山南側街道，成排白牆與海鼠牆的宅邸倉庫，保留幕府天領時代的街景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kurashiki Bikan Historical Quarter",
+     "description": "White-walled houses and storehouses line the Kurashiki River and an old highway, keeping the look of the Edo period."
+    },
+    "zh-Hant": {
+     "description": "從倉敷川畔到鶴形山南側街道，成排白牆與海鼠牆的宅邸倉庫，保留幕府天領時代的街景。"
+    },
+    "zh-Hans": {
+     "description": "从仓敷川畔到鹤形山南侧街道，成排白墙与海鼠墙的宅邸仓库，保留幕府天领时代的街景。"
+    },
+    "ja": {
+     "description": "倉敷川の畔から鶴形山南側の街道に、白壁やなまこ壁の屋敷と蔵が並ぶ。天領時代の町並みを残す地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-161",
+   "name": "備中松山城と城下町高梁",
+   "prefecture": "岡山県",
+   "address": "岡山県高梁市",
+   "lat": 34.80909,
+   "lng": 133.62232,
+   "description": "備中松山藩的城下町高梁，與海拔約430公尺山頂上保有現存天守的山城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%82%99%E4%B8%AD%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bitchu Matsuyama Castle and Takahashi Castle Town",
+     "description": "The castle town of Takahashi and, on a peak some 430 m high, the mountain castle that still has its original keep."
+    },
+    "zh-Hant": {
+     "description": "備中松山藩的城下町高梁，與海拔約430公尺山頂上保有現存天守的山城。"
+    },
+    "zh-Hans": {
+     "description": "备中松山藩的城下町高梁，与海拔约430公尺山顶上保有现存天守的山城。"
+    },
+    "ja": {
+     "description": "備中松山藩の城下町・高梁と、標高約430mの山頂に現存天守が立つ山城。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-162",
+   "name": "岡山城、後楽園",
+   "prefecture": "岡山県",
+   "address": "岡山県岡山市",
+   "lat": 34.66766,
+   "lng": 133.93506,
+   "description": "隔旭川相望的黑色岡山城與後樂園，藩主池田綱政所造的庭園以城為借景。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okayama Castle and Korakuen Garden",
+     "description": "The black castle of Okayama and, across the Asahi River, the lord's garden of Korakuen that uses it as borrowed scenery."
+    },
+    "zh-Hant": {
+     "description": "隔旭川相望的黑色岡山城與後樂園，藩主池田綱政所造的庭園以城為借景。"
+    },
+    "zh-Hans": {
+     "description": "隔旭川相望的黑色冈山城与后乐园，藩主池田纲政所造的庭园以城为借景。"
+    },
+    "ja": {
+     "description": "旭川を挟んで向き合う黒い岡山城と後楽園。藩主池田綱政が造った庭園は城を借景とする。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-163",
+   "name": "吉備文化発祥の地、古代山城鬼ノ城",
+   "prefecture": "岡山県",
+   "address": "岡山県総社市",
+   "lat": 34.7277,
+   "lng": 133.7678,
+   "description": "吉備文化的發祥地。海拔397公尺的鬼城山山頂留有古代山城，為溫羅傳說的舞台。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E3%83%8E%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Heartland of Kibi Culture and Ki Castle",
+     "description": "The heartland of ancient Kibi, where a fortress tied to the legend of the ogre Ura crowns the 397 m Mt. Kijo."
+    },
+    "zh-Hant": {
+     "description": "吉備文化的發祥地。海拔397公尺的鬼城山山頂留有古代山城，為溫羅傳說的舞台。"
+    },
+    "zh-Hans": {
+     "description": "吉备文化的发祥地。海拔397公尺的鬼城山山顶留有古代山城，为温罗传说的舞台。"
+    },
+    "ja": {
+     "description": "吉備文化発祥の地。標高397mの鬼城山の頂には、温羅伝説の舞台となった古代山城が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-164",
+   "name": "鶴山公園",
+   "prefecture": "岡山県",
+   "address": "岡山県津山市",
+   "lat": 35.061528,
+   "lng": 134.005611,
+   "description": "津山城遺址公園，1900年開放，約1,000棵櫻花在夜間點燈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kakuzan Park",
+     "description": "The site of Tsuyama Castle, opened as a park in 1900. Its 1,000 or so cherry trees are lit at night."
+    },
+    "zh-Hant": {
+     "description": "津山城遺址公園，1900年開放，約1,000棵櫻花在夜間點燈。"
+    },
+    "zh-Hans": {
+     "description": "津山城遗址公园，1900年开放，约1,000棵樱花在夜间点灯。"
+    },
+    "ja": {
+     "description": "1900年に公開された津山城跡の公園。約1,000本の桜が夜間ライトアップされる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-165",
+   "name": "原爆ドーム",
+   "prefecture": "広島県",
+   "address": "広島県広島市",
+   "lat": 34.395556,
+   "lng": 132.453611,
+   "description": "1945年原子彈爆炸後留存的建築遺跡，世界遺產，作為祈願和平的紀念碑向後世傳達慘禍。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Atomic Bomb Dome (Hiroshima Peace Memorial)",
+     "description": "The ruin of a building struck by the 1945 atomic bomb, kept as a memorial for peace and listed as World Heritage."
+    },
+    "zh-Hant": {
+     "description": "1945年原子彈爆炸後留存的建築遺跡，世界遺產，作為祈願和平的紀念碑向後世傳達慘禍。"
+    },
+    "zh-Hans": {
+     "description": "1945年原子弹爆炸后留存的建筑遗迹，世界遗产，作为祈愿和平的纪念碑向后世传达惨祸。"
+    },
+    "ja": {
+     "description": "1945年の原爆で被爆した建物の遺構。惨禍を今に伝える平和の記念碑として、世界遺産に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-166",
+   "name": "厳島神社",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.296022,
+   "lng": 132.319894,
+   "description": "相傳由平清盛奠定今日規模的海上神社，本殿與迴廊等為國寶，海中立有高16公尺的大鳥居。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Itsukushima Shrine",
+     "description": "A shrine built over the sea, given its present scale by Taira no Kiyomori, with National Treasure halls and a 16 m gate in the water."
+    },
+    "zh-Hant": {
+     "description": "相傳由平清盛奠定今日規模的海上神社，本殿與迴廊等為國寶，海中立有高16公尺的大鳥居。"
+    },
+    "zh-Hans": {
+     "description": "相传由平清盛奠定今日规模的海上神社，本殿与回廊等为国宝，海中立有高16公尺的大鸟居。"
+    },
+    "ja": {
+     "description": "平清盛が今に伝わる海上の社殿を整えた神社。本殿や回廊は国宝で、海中に高さ16mの大鳥居が立つ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-167",
+   "name": "鞆の浦",
+   "prefecture": "広島県",
+   "address": "広島県福山市",
+   "lat": 34.38088,
+   "lng": 133.38033,
+   "description": "自古為等候潮汐的港町，常夜燈、雁木等江戶時代港灣設施完整保存至今。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9E%86%E3%81%AE%E6%B5%A6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tomonoura",
+     "description": "An old port where ships waited for the tide, with its Edo-period lighthouse lantern, stone steps and breakwaters all intact."
+    },
+    "zh-Hant": {
+     "description": "自古為等候潮汐的港町，常夜燈、雁木等江戶時代港灣設施完整保存至今。"
+    },
+    "zh-Hans": {
+     "description": "自古为等候潮汐的港町，常夜灯、雁木等江户时代港湾设施完整保存至今。"
+    },
+    "ja": {
+     "description": "古くから「潮待ちの港」として知られた町。常夜燈や雁木など江戸時代の港湾施設がそろって残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-168",
+   "name": "海の豪商が築いた街並み、寺院群",
+   "prefecture": "広島県",
+   "address": "広島県尾道市",
+   "lat": 34.41036,
+   "lng": 133.19869,
+   "description": "因海運繁榮的尾道，商人築起的街區與淨土寺、千光寺等寺院沿山坡相連。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Merchant Town and Temples of Onomichi",
+     "description": "The port town of Onomichi, built by wealthy sea merchants, with temples such as Jodoji and Senkoji along its hillside."
+    },
+    "zh-Hant": {
+     "description": "因海運繁榮的尾道，商人築起的街區與淨土寺、千光寺等寺院沿山坡相連。"
+    },
+    "zh-Hans": {
+     "description": "因海运繁荣的尾道，商人筑起的街区与净土寺、千光寺等寺院沿山坡相连。"
+    },
+    "ja": {
+     "description": "海運で栄えた尾道の町並み。豪商の街と、浄土寺や千光寺などの寺院群が山すそに連なる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-169",
+   "name": "旧海軍の建築群、豊町御手洗",
+   "prefecture": "広島県",
+   "address": "広島県呉市",
+   "lat": 34.24041,
+   "lng": 132.56391,
+   "description": "吳市留存的舊海軍建築群，以及大崎下島上保存港町街景的御手洗。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Former Naval Buildings of Kure and Mitarai Port Town",
+     "description": "Former navy buildings in Kure, and the preserved old port of Mitarai on the island of Osaki-Shimojima."
+    },
+    "zh-Hant": {
+     "description": "吳市留存的舊海軍建築群，以及大崎下島上保存港町街景的御手洗。"
+    },
+    "zh-Hans": {
+     "description": "吴市留存的旧海军建筑群，以及大崎下岛上保存港町街景的御手洗。"
+    },
+    "ja": {
+     "description": "呉に残る旧海軍の建築群と、大崎下島の港町・御手洗の古い町並み。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-170",
+   "name": "棒瓦と格子窓の街並み",
+   "prefecture": "広島県",
+   "address": "広島県竹原市",
+   "lat": 34.34719,
+   "lng": 132.90982,
+   "description": "江戶後期因製鹽而繁榮的竹原，留有棒瓦屋頂與格子窗的町家街景，有「安藝小京都」之稱。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Old Townscape of Takehara",
+     "description": "Tiled roofs and lattice windows in Takehara, a town that grew rich on salt and is called the Little Kyoto of Aki."
+    },
+    "zh-Hant": {
+     "description": "江戶後期因製鹽而繁榮的竹原，留有棒瓦屋頂與格子窗的町家街景，有「安藝小京都」之稱。"
+    },
+    "zh-Hans": {
+     "description": "江户后期因制盐而繁荣的竹原，留有棒瓦屋顶与格子窗的町家街景，有「安艺小京都」之称。"
+    },
+    "ja": {
+     "description": "江戸後期に製塩で栄えた竹原の町並み。棒瓦の屋根と格子窓の家が並び、「安芸の小京都」と呼ばれる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-171",
+   "name": "毛利家城下町萩",
+   "prefecture": "山口県",
+   "address": "山口県萩市",
+   "lat": 34.41121,
+   "lng": 131.39468,
+   "description": "毛利家長州藩的城下町，留有武家宅邸與維新志士舊居，與萩城跡同為世界遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hagi Castle Town",
+     "description": "The castle town of the Mori lords, with samurai houses and homes of Meiji Restoration figures, now part of a World Heritage site."
+    },
+    "zh-Hant": {
+     "description": "毛利家長州藩的城下町，留有武家宅邸與維新志士舊居，與萩城跡同為世界遺產。"
+    },
+    "zh-Hans": {
+     "description": "毛利家长州藩的城下町，留有武家宅邸与维新志士旧居，与萩城迹同为世界遗产。"
+    },
+    "ja": {
+     "description": "毛利家の城下町。武家屋敷や幕末の志士ゆかりの家が残り、萩城跡とともに世界遺産に登録されている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-172",
+   "name": "吉川家城下町と錦帯橋",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.1676,
+   "lng": 132.17837,
+   "description": "吉川家岩國領6萬石的城下町，五連拱的錦帶橋跨越錦川，連接城堡與對岸市街。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iwakuni Castle Town and Kintaikyo Bridge",
+     "description": "The castle town of the Kikkawa family, where the arched Kintaikyo Bridge joined the castle to the town across the Nishiki River."
+    },
+    "zh-Hant": {
+     "description": "吉川家岩國領6萬石的城下町，五連拱的錦帶橋跨越錦川，連接城堡與對岸市街。"
+    },
+    "zh-Hans": {
+     "description": "吉川家岩国领6万石的城下町，五连拱的锦带桥跨越锦川，连接城堡与对岸市街。"
+    },
+    "ja": {
+     "description": "吉川家6万石の城下町。錦川に架かる錦帯橋が、岩国城と対岸の町を結んだ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-173",
+   "name": "関門海峡を舞台とした歴史遺産（壇ノ浦、戦国大名大内家、巌流島、下関戦争、城下町長府、門司港）",
+   "prefecture": "山口県・福岡県",
+   "address": "山口県下関市、福岡県北九州市",
+   "lat": 33.96443,
+   "lng": 130.95619,
+   "description": "關門海峽兩岸的史跡，包括源平最後決戰地壇之浦、巖流島、城下町長府與門司港。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sites of the Kanmon Strait",
+     "description": "Historic places on both sides of the strait, from Dannoura, site of the last Genpei battle, to Ganryujima, Chofu and Moji Port."
+    },
+    "zh-Hant": {
+     "description": "關門海峽兩岸的史跡，包括源平最後決戰地壇之浦、巖流島、城下町長府與門司港。"
+    },
+    "zh-Hans": {
+     "description": "关门海峡两岸的史迹，包括源平最后决战地坛之浦、岩流岛、城下町长府与门司港。"
+    },
+    "ja": {
+     "description": "源平最後の合戦の地・壇ノ浦をはじめ、巌流島、城下町長府、門司港など、海峡の両岸に残る歴史の舞台。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-174",
+   "name": "戦国大名大内家の文化遺産",
+   "prefecture": "山口県",
+   "address": "山口県山口市",
+   "lat": 34.18983,
+   "lng": 131.47178,
+   "description": "戰國大名大內氏統治下的山口，有「西之京」之稱，留有國寶瑠璃光寺五重塔等遺產。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cultural Heritage of the Ouchi Clan",
+     "description": "Remains of the Ouchi warlords' culture in Yamaguchi, the \"Kyoto of the West\", led by the National Treasure pagoda of Rurikoji."
+    },
+    "zh-Hant": {
+     "description": "戰國大名大內氏統治下的山口，有「西之京」之稱，留有國寶瑠璃光寺五重塔等遺產。"
+    },
+    "zh-Hans": {
+     "description": "战国大名大内氏统治下的山口，有「西之京」之称，留有国宝瑠璃光寺五重塔等遗产。"
+    },
+    "ja": {
+     "description": "「西の京」と呼ばれた山口に残る、大内氏の文化遺産。国宝の瑠璃光寺五重塔がその代表。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-175",
+   "name": "防府天満宮・周防国の国分寺・毛利邸・毛利氏庭園",
+   "prefecture": "山口県",
+   "address": "山口県防府市",
+   "lat": 34.06328,
+   "lng": 131.57411,
+   "description": "有日本三大天神之稱的防府天滿宮、周防國分寺，以及毛利家宅邸與庭園等防府史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%98%B2%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hofu Tenmangu, Suo Kokubunji and Mori Residence",
+     "description": "Hofu's historic sites: the Tenmangu shrine to Sugawara no Michizane, the Suo Kokubunji temple, and the Mori mansion and garden."
+    },
+    "zh-Hant": {
+     "description": "有日本三大天神之稱的防府天滿宮、周防國分寺，以及毛利家宅邸與庭園等防府史跡。"
+    },
+    "zh-Hans": {
+     "description": "有日本三大天神之称的防府天满宫、周防国分寺，以及毛利家宅邸与庭园等防府史迹。"
+    },
+    "ja": {
+     "description": "菅原道真を祀る防府天満宮、周防国分寺、毛利家の邸宅と庭園など、防府の歴史を伝える名所。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-176",
+   "name": "象鼻ヶ岬一帯、石城山",
+   "prefecture": "山口県",
+   "address": "山口県光市",
+   "lat": 33.92214,
+   "lng": 131.97632,
+   "description": "室積海邊突出的象鼻岬一帶，以及標高362公尺、留有古代山城遺跡「神籠石」的石城山。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Cape Zobigasaki and Mount Iwaki",
+     "description": "The cape of Zobigasaki at Murozumi, and the 362 m Mt. Iwaki with the stone remains of an ancient mountain fortress."
+    },
+    "zh-Hant": {
+     "description": "室積海邊突出的象鼻岬一帶，以及標高362公尺、留有古代山城遺跡「神籠石」的石城山。"
+    },
+    "zh-Hans": {
+     "description": "室积海边突出的象鼻岬一带，以及标高362公尺、留有古代山城遗迹「神笼石」的石城山。"
+    },
+    "ja": {
+     "description": "室積の海に突き出た象鼻ヶ岬の一帯と、古代山城の跡「神籠石」が残る標高362mの石城山。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-177",
+   "name": "柳井市 白壁の町並み",
+   "prefecture": "山口県",
+   "address": "山口県柳井市",
+   "lat": 33.96935,
+   "lng": 132.10864,
+   "description": "山口縣東南部柳井市的古市、金屋地區，昔日商人町的白牆街景保存至今。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "White-Walled Streets of Yanai",
+     "description": "A street of white-walled houses in the old merchant quarter of Yanai, in the southeast of Yamaguchi Prefecture."
+    },
+    "zh-Hant": {
+     "description": "山口縣東南部柳井市的古市、金屋地區，昔日商人町的白牆街景保存至今。"
+    },
+    "zh-Hans": {
+     "description": "山口县东南部柳井市的古市、金屋地区，昔日商人町的白墙街景保存至今。"
+    },
+    "ja": {
+     "description": "山口県南東部の柳井市、古市・金屋に残る商人町。白壁の家並みが続く。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-178",
+   "name": "祖谷地方",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 33.87525,
+   "lng": 133.83533,
+   "description": "祖谷川與松尾川流域的山村，留有平家後人隱居的傳說，江戶時代由當地豪族治理。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%96%E8%B0%B7%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Iya Region",
+     "description": "Mountain villages with legends of Heike fugitives, which kept their own local rulers even in the Edo period."
+    },
+    "zh-Hant": {
+     "description": "祖谷川與松尾川流域的山村，留有平家後人隱居的傳說，江戶時代由當地豪族治理。"
+    },
+    "zh-Hans": {
+     "description": "祖谷川与松尾川流域的山村，留有平家后人隐居的传说，江户时代由当地豪族治理。"
+    },
+    "ja": {
+     "description": "祖谷川と松尾川の流域に開けた山里。平家の落人伝説が残り、江戸時代も土豪による独自の支配が続いた。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-179",
+   "name": "脇町の歴史的街並み",
+   "prefecture": "徳島県",
+   "address": "徳島県美馬市",
+   "lat": 34.06801,
+   "lng": 134.14648,
+   "description": "脇町的歷史街區，最古老的町家建於1707年，約50座白牆「卯建」展現昔日的富裕。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%84%87%E7%94%BA%E5%8D%97%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Townscape of Wakimachi",
+     "description": "The old streets of Wakimachi, where some 50 plastered firewalls stand and the oldest house dates from 1707."
+    },
+    "zh-Hant": {
+     "description": "脇町的歷史街區，最古老的町家建於1707年，約50座白牆「卯建」展現昔日的富裕。"
+    },
+    "zh-Hans": {
+     "description": "脇町的历史街区，最古老的町家建于1707年，约50座白墙「卯建」展现昔日的富裕。"
+    },
+    "ja": {
+     "description": "18世紀初めからの町家が残る脇町。最も古い家は1707年の棟札をもち、約50のうだつが並ぶ。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-180",
+   "name": "徳島城址、新町川公園",
+   "prefecture": "徳島県",
+   "address": "徳島県徳島市",
+   "lat": 34.07519,
+   "lng": 134.55527,
+   "description": "德島藩蜂須賀家居城遺址，以阿波青石砌成的石牆聞名，另含市內新町川畔的公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tokushima Castle Site and Shinmachi River Park",
+     "description": "The castle site of the Hachisuka lords, with walls of local blue-green stone, and the park along the Shinmachi River."
+    },
+    "zh-Hant": {
+     "description": "德島藩蜂須賀家居城遺址，以阿波青石砌成的石牆聞名，另含市內新町川畔的公園。"
+    },
+    "zh-Hans": {
+     "description": "德岛藩蜂须贺家居城遗址，以阿波青石砌成的石墙闻名，另含市内新町川畔的公园。"
+    },
+    "ja": {
+     "description": "阿波の青石を積んだ石垣が残る徳島藩主・蜂須賀家の城跡と、市街を流れる新町川の水辺の公園。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-181",
+   "name": "鳴門市 大津・大麻エリアの往来景観",
+   "prefecture": "徳島県",
+   "address": "徳島県鳴門市",
+   "lat": 34.15944,
+   "lng": 134.5028,
+   "description": "鳴門市大津與大麻地區，保留昔日街道往來風貌的地帶，境內有遍路起點靈山寺。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Otsu and Oasa Road Landscape, Naruto",
+     "description": "Old roads through the Otsu and Oasa areas of Naruto, where the first temple of the Shikoku pilgrimage stands."
+    },
+    "zh-Hant": {
+     "description": "鳴門市大津與大麻地區，保留昔日街道往來風貌的地帶，境內有遍路起點靈山寺。"
+    },
+    "zh-Hans": {
+     "description": "鸣门市大津与大麻地区，保留昔日街道往来风貌的地带，境内有遍路起点灵山寺。"
+    },
+    "ja": {
+     "description": "鳴門市の大津・大麻地区に残る街道の風景。大麻には四国遍路の1番札所・霊山寺がある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-182",
+   "name": "象頭山、金刀比羅宮、金丸座など",
+   "prefecture": "香川県",
+   "address": "香川県琴平町",
+   "lat": 34.18399,
+   "lng": 133.80939,
+   "description": "坐落於象頭山山腰的金刀比羅宮，以及門前町中日本現存最古老的歌舞伎劇場金丸座。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%88%80%E6%AF%94%E7%BE%85%E5%AE%AE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Zozu, Kotohiragu Shrine and Kanamaruza",
+     "description": "Kotohiragu Shrine on the side of Mt. Zozu, and in the town below the Kanamaruza, Japan's oldest surviving kabuki theatre."
+    },
+    "zh-Hant": {
+     "description": "坐落於象頭山山腰的金刀比羅宮，以及門前町中日本現存最古老的歌舞伎劇場金丸座。"
+    },
+    "zh-Hans": {
+     "description": "坐落于象头山山腰的金刀比罗宫，以及门前町中日本现存最古老的歌舞伎剧场金丸座。"
+    },
+    "ja": {
+     "description": "象頭山の中腹に鎮まる金刀比羅宮と、門前町に残る現存最古の芝居小屋・金丸座。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-183",
+   "name": "中山千枚田",
+   "prefecture": "香川県",
+   "address": "香川県小豆島町",
+   "lat": 34.504167,
+   "lng": 134.239444,
+   "description": "海拔150至250公尺、約800枚，南北朝至江戶中期開墾。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%8D%83%E6%9E%9A%E7%94%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakayama Senmaida",
+     "description": "About 800 paddies between 150 and 250 m, opened from the 14th century on."
+    },
+    "zh-Hant": {
+     "description": "海拔150至250公尺、約800枚，南北朝至江戶中期開墾。"
+    },
+    "zh-Hans": {
+     "description": "海拔150至250公尺、约800枚，南北朝至江户中期开垦。"
+    },
+    "ja": {
+     "description": "標高150〜250mに大小約800枚。南北朝から江戸中期に開かれた。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-184",
+   "name": "栗林公園、玉藻城",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.32958,
+   "lng": 134.04389,
+   "description": "高松藩主的大名庭園栗林公園，以及護城河引入海水、又稱玉藻城的高松城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ritsurin Garden and Tamamo Castle",
+     "description": "The lord's garden of Ritsurin, and Takamatsu Castle, also called Tamamo, whose moats are filled by the sea."
+    },
+    "zh-Hant": {
+     "description": "高松藩主的大名庭園栗林公園，以及護城河引入海水、又稱玉藻城的高松城。"
+    },
+    "zh-Hans": {
+     "description": "高松藩主的大名庭园栗林公园，以及护城河引入海水、又称玉藻城的高松城。"
+    },
+    "ja": {
+     "description": "大名庭園の栗林公園と、堀に瀬戸内海の海水を引き入れた高松城（玉藻城）。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-185",
+   "name": "四国遍路結願の道",
+   "prefecture": "香川県",
+   "address": "香川県さぬき市",
+   "lat": 34.19142,
+   "lng": 134.20675,
+   "description": "從長尾寺通往第88番札所大窪寺的最後一段遍路道，部分路段為國家史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%AA%AA%E5%AF%BA",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Final Path of the Shikoku Pilgrimage",
+     "description": "The last stretch of the Shikoku pilgrimage, leading to temple 88, Okuboji. Parts of the path are a Historic Site."
+    },
+    "zh-Hant": {
+     "description": "從長尾寺通往第88番札所大窪寺的最後一段遍路道，部分路段為國家史跡。"
+    },
+    "zh-Hans": {
+     "description": "从长尾寺通往第88番札所大洼寺的最后一段遍路道，部分路段为国家史迹。"
+    },
+    "ja": {
+     "description": "第88番札所・大窪寺へ向かう最後の遍路道。長尾寺からの道の一部は国の史跡に指定されている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-186",
+   "name": "木蝋生産の在郷町内子",
+   "prefecture": "愛媛県",
+   "address": "愛媛県内子町",
+   "lat": 33.55648,
+   "lng": 132.65344,
+   "description": "江戶至明治時期因木蠟與和紙致富的商家聚落，八日市護國地區仍保存製蠟商的豪宅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%97%A5%E5%B8%82%E8%AD%B7%E5%9B%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Uchiko, Town of Wax Merchants",
+     "description": "A town that grew rich on vegetable wax and paper, where the mansions of wax merchants still stand."
+    },
+    "zh-Hant": {
+     "description": "江戶至明治時期因木蠟與和紙致富的商家聚落，八日市護國地區仍保存製蠟商的豪宅。"
+    },
+    "zh-Hans": {
+     "description": "江户至明治时期因木蜡与和纸致富的商家聚落，八日市护国地区仍保存制蜡商的豪宅。"
+    },
+    "ja": {
+     "description": "木蝋と和紙で栄えた町。八日市護国の町並みに、製蝋で財をなした商家の屋敷が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-187",
+   "name": "松山城、道後温泉",
+   "prefecture": "愛媛県",
+   "address": "愛媛県松山市",
+   "lat": 33.8455,
+   "lng": 132.7657,
+   "description": "松山的兩大歷史名勝：保存江戶時代天守的松山城，以及日本三古湯之一的道後溫泉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Matsuyama Castle and Dogo Onsen",
+     "description": "Matsuyama's two historic landmarks: a castle with its original keep and one of Japan's three oldest spas."
+    },
+    "zh-Hant": {
+     "description": "松山的兩大歷史名勝：保存江戶時代天守的松山城，以及日本三古湯之一的道後溫泉。"
+    },
+    "zh-Hans": {
+     "description": "松山的两大历史名胜：保存江户时代天守的松山城，以及日本三古汤之一的道后温泉。"
+    },
+    "ja": {
+     "description": "現存天守の残る松山城と、日本三古湯の一つ道後温泉。松山を代表する二つの歴史的風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-188",
+   "name": "風水害に備えた石垣集落外泊",
+   "prefecture": "愛媛県",
+   "address": "愛媛県愛南町",
+   "lat": 32.93679,
+   "lng": 132.47692,
+   "description": "約50戶人家沿海灣陡坡而居，以高及屋簷的石牆抵擋颱風與冬季強風。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E6%B3%8A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sotodomari, Village of Stone Walls",
+     "description": "A hillside fishing village of about 50 houses, shielded from typhoons and winter winds by walls as high as the eaves."
+    },
+    "zh-Hant": {
+     "description": "約50戶人家沿海灣陡坡而居，以高及屋簷的石牆抵擋颱風與冬季強風。"
+    },
+    "zh-Hans": {
+     "description": "约50户人家沿海湾陡坡而居，以高及屋簷的石墙抵挡台风与冬季强风。"
+    },
+    "ja": {
+     "description": "入り江の急斜面に約50軒が並ぶ集落。台風や冬の季節風を防ぐ石垣は、軒に届くほど高い。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-189",
+   "name": "大洲城、河辺地域浪漫八橋、長浜大橋",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市",
+   "lat": 33.5094,
+   "lng": 132.541,
+   "description": "大洲市的三處歷史景觀：肱川畔的大洲城、河邊地區的八座浪漫橋，以及河口可開合的長濱大橋。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ozu Castle, Kawabe Bridges and Nagahama Bridge",
+     "description": "Three historic sights of Ozu: the riverside castle, the covered bridges of Kawabe and the bascule bridge at Nagahama."
+    },
+    "zh-Hant": {
+     "description": "大洲市的三處歷史景觀：肱川畔的大洲城、河邊地區的八座浪漫橋，以及河口可開合的長濱大橋。"
+    },
+    "zh-Hans": {
+     "description": "大洲市的三处历史景观：肱川畔的大洲城、河边地区的八座浪漫桥，以及河口可开合的长滨大桥。"
+    },
+    "ja": {
+     "description": "大洲市の三つの歴史的風景。肱川のほとりの大洲城、河辺地域の屋根付き橋、河口の開閉橋・長浜大橋。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-190",
+   "name": "能島水軍文化の里",
+   "prefecture": "愛媛県",
+   "address": "愛媛県今治市",
+   "lat": 34.18268,
+   "lng": 133.08067,
+   "description": "能島村上水軍的據點。海流湍急的無人島能島上，留有中世的水軍城遺跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Noshima, Home of the Murakami Sea Lords",
+     "description": "Home waters of the Noshima Murakami sea lords, whose medieval island fortress stood amid racing tides."
+    },
+    "zh-Hant": {
+     "description": "能島村上水軍的據點。海流湍急的無人島能島上，留有中世的水軍城遺跡。"
+    },
+    "zh-Hans": {
+     "description": "能岛村上水军的据点。海流湍急的无人岛能岛上，留有中世的水军城遗迹。"
+    },
+    "ja": {
+     "description": "能島村上水軍の本拠地。急潮に囲まれた無人島の能島に、中世の水軍城の跡が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-191",
+   "name": "藩政時代の面影を今も残す土居廓中",
+   "prefecture": "高知県",
+   "address": "高知県安芸市",
+   "lat": 33.51915,
+   "lng": 133.91172,
+   "description": "土佐藩家老五藤家治下的武家町，烏岡櫟與土用竹的樹籬至今保留，為國家重要傳統建築群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B1%85%E5%BB%93%E4%B8%AD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Doi Kachu Samurai Quarter",
+     "description": "A samurai quarter of the Goto family, senior retainers of Tosa, still lined with oak and bamboo hedges."
+    },
+    "zh-Hant": {
+     "description": "土佐藩家老五藤家治下的武家町，烏岡櫟與土用竹的樹籬至今保留，為國家重要傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "土佐藩家老五藤家治下的武家町，乌冈栎与土用竹的树篱至今保留，为国家重要传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "土佐藩家老・五藤家の武家町。ウバメガシや土用竹の生垣が残り、重要伝統的建造物群保存地区に選ばれている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-192",
+   "name": "台風常襲地域の伝統的街並み",
+   "prefecture": "高知県",
+   "address": "高知県室戸市",
+   "lat": 33.33076,
+   "lng": 134.09851,
+   "description": "颱風常襲之地吉良川町的老街，家屋以稱為「いしぐろ」的石牆圍繞，抵擋風雨，為重要傳統建築群保存地區。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiragawa Historic Townscape",
+     "description": "Old streets on a typhoon-swept coast, where houses are sheltered behind walls of stacked stone called ishiguro."
+    },
+    "zh-Hant": {
+     "description": "颱風常襲之地吉良川町的老街，家屋以稱為「いしぐろ」的石牆圍繞，抵擋風雨，為重要傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "台风常袭之地吉良川町的老街，家屋以称为「いしぐろ」的石墙围绕，抵挡风雨，为重要传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "台風常襲地にある町並み。「いしぐろ」と呼ばれる石垣塀で風雨から家を守る。重要伝統的建造物群保存地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-193",
+   "name": "志賀島金印、鴻臚館、元寇防塁、福岡城址、大濠公園",
+   "prefecture": "福岡県",
+   "address": "福岡県福岡市",
+   "lat": 33.58438,
+   "lng": 130.3831,
+   "description": "福岡市內的歷史遺跡群，包括金印出土地志賀島、古代迎賓館鴻臚館、元寇防壘與福岡城。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sites of Fukuoka",
+     "description": "Historic places across Fukuoka: Shikanoshima of the gold seal, the Korokan, the Mongol invasion walls and the castle."
+    },
+    "zh-Hant": {
+     "description": "福岡市內的歷史遺跡群，包括金印出土地志賀島、古代迎賓館鴻臚館、元寇防壘與福岡城。"
+    },
+    "zh-Hans": {
+     "description": "福冈市内的历史遗迹群，包括金印出土地志贺岛、古代迎宾馆鸿胪馆、元寇防垒与福冈城。"
+    },
+    "ja": {
+     "description": "金印の志賀島、鴻臚館跡、元寇防塁、福岡城跡など、福岡市内に点在する歴史の舞台。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-194",
+   "name": "太宰府政庁、大野城、水城、基城、太宰府天満宮",
+   "prefecture": "福岡県・佐賀県",
+   "address": "福岡県太宰府市、福岡県大野城市、福岡県宇美町、佐賀県基山町",
+   "lat": 33.5147,
+   "lng": 130.51514,
+   "description": "守護九州官府大宰府的古代遺跡群：政廳遺址、大野城、水城與基肄城，加上祀奉菅原道真的天滿宮。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%B0%E5%BA%9C",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dazaifu and Its Ancient Forts",
+     "description": "The site of the ancient government office, the forts and embankment that guarded it, and the shrine to Michizane."
+    },
+    "zh-Hant": {
+     "description": "守護九州官府大宰府的古代遺跡群：政廳遺址、大野城、水城與基肄城，加上祀奉菅原道真的天滿宮。"
+    },
+    "zh-Hans": {
+     "description": "守护九州官府大宰府的古代遗迹群：政厅遗址、大野城、水城与基肄城，加上祀奉菅原道真的天满宫。"
+    },
+    "ja": {
+     "description": "九州の役所・大宰府の政庁跡と、それを守った大野城・水城・基肄城、菅原道真をまつる天満宮。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-195",
+   "name": "竹地区の棚田及び岩屋神社などの山岳信仰遺跡群",
+   "prefecture": "福岡県",
+   "address": "福岡県東峰村",
+   "lat": 33.43666,
+   "lng": 130.87504,
+   "description": "舊寶珠山村竹集落的石砌梯田，與岩屋神社等山岳信仰遺跡並存的山村。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Take Rice Terraces and Iwaya Shrine",
+     "description": "A mountain hamlet of rice terraces beside Iwaya Shrine and other sites of mountain worship."
+    },
+    "zh-Hant": {
+     "description": "舊寶珠山村竹集落的石砌梯田，與岩屋神社等山岳信仰遺跡並存的山村。"
+    },
+    "zh-Hans": {
+     "description": "旧宝珠山村竹集落的石砌梯田，与岩屋神社等山岳信仰遗迹并存的山村。"
+    },
+    "ja": {
+     "description": "旧宝珠山村の竹集落の棚田と、岩屋神社などの山岳信仰の跡が残る山里。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-196",
+   "name": "新川・田篭地区のかやぶき民家群とつづら棚田",
+   "prefecture": "福岡県",
+   "address": "福岡県うきは市",
+   "lat": 33.2678,
+   "lng": 130.82441,
+   "description": "保存茅葺民家群與「葛籠棚田」石牆梯田的山村風景。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Niikawa and Tagomori with the Tsuzura Terraces",
+     "description": "A mountain valley of thatched farmhouses and the Tsuzura rice terraces in the former town of Ukiha."
+    },
+    "zh-Hant": {
+     "description": "保存茅葺民家群與「葛籠棚田」石牆梯田的山村風景。"
+    },
+    "zh-Hans": {
+     "description": "保存茅葺民家群与「葛笼棚田」石墙梯田的山村风景。"
+    },
+    "ja": {
+     "description": "かやぶきの民家群と「つづら棚田」が残る、旧浮羽町の山里の風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-197",
+   "name": "商家町八女福島の歴史的街並み",
+   "prefecture": "福岡県",
+   "address": "福岡県八女市",
+   "lat": 33.20905,
+   "lng": 130.55814,
+   "description": "江戶時代起以提燈、佛壇、和傘等工藝與批發商而興盛的商家老街。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yame-Fukushima Merchant Town",
+     "description": "An old merchant quarter that prospered on crafts such as paper lanterns, Buddhist altars and umbrellas."
+    },
+    "zh-Hant": {
+     "description": "江戶時代起以提燈、佛壇、和傘等工藝與批發商而興盛的商家老街。"
+    },
+    "zh-Hans": {
+     "description": "江户时代起以提灯、佛坛、和伞等工艺与批发商而兴盛的商家老街。"
+    },
+    "ja": {
+     "description": "江戸時代から提灯や仏壇、和傘などの工芸と問屋でにぎわった商家町。今も古い町並みが残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-198",
+   "name": "立花家の城下町、堀割の町",
+   "prefecture": "福岡県",
+   "address": "福岡県柳川市",
+   "lat": 33.15801,
+   "lng": 130.39825,
+   "description": "立花家的城下町，水渠縱橫的水鄉。藩主宅邸「御花」與庭園至今仍存。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E8%8A%B1%E6%B0%8F%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yanagawa, Castle Town of Canals",
+     "description": "The castle town of the Tachibana lords, a place of canals where their villa and garden survive."
+    },
+    "zh-Hant": {
+     "description": "立花家的城下町，水渠縱橫的水鄉。藩主宅邸「御花」與庭園至今仍存。"
+    },
+    "zh-Hans": {
+     "description": "立花家的城下町，水渠纵横的水乡。藩主宅邸「御花」与庭园至今仍存。"
+    },
+    "ja": {
+     "description": "立花家の城下町。堀割が縦横に巡り、藩主の屋敷「御花」と庭園が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-199",
+   "name": "城下町唐津の街並み、虹の松原、蕨野の棚田",
+   "prefecture": "佐賀県",
+   "address": "佐賀県唐津市",
+   "lat": 33.45362,
+   "lng": 129.97825,
+   "description": "唐津城與城下町、江戶初期栽種的防風松林虹之松原，以及石牆高聳的蕨野梯田。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B4%A5%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karatsu Castle Town, Nijinomatsubara and Warabino",
+     "description": "A castle town, the pine belt planted by its first lord to stop wind and sand, and the high-walled terraces of Warabino."
+    },
+    "zh-Hant": {
+     "description": "唐津城與城下町、江戶初期栽種的防風松林虹之松原，以及石牆高聳的蕨野梯田。"
+    },
+    "zh-Hans": {
+     "description": "唐津城与城下町、江户初期栽种的防风松林虹之松原，以及石墙高耸的蕨野梯田。"
+    },
+    "ja": {
+     "description": "唐津城の城下町と、江戸初期に藩主が植えた虹の松原、高い石垣の蕨野の棚田。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-200",
+   "name": "鍋島家城下町、石井樋など佐賀藩の歴史遺産",
+   "prefecture": "佐賀県",
+   "address": "佐賀県佐賀市",
+   "lat": 33.24535,
+   "lng": 130.30284,
+   "description": "鍋島家的城下町。佐賀城僅存鯱之門等，石井樋則是江戶初期引水入城下的取水設施。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saga Castle Town and Ishiibi",
+     "description": "The castle town of the Nabeshima lords, with the surviving Shachi Gate and the early Edo waterworks of Ishiibi."
+    },
+    "zh-Hant": {
+     "description": "鍋島家的城下町。佐賀城僅存鯱之門等，石井樋則是江戶初期引水入城下的取水設施。"
+    },
+    "zh-Hans": {
+     "description": "锅岛家的城下町。佐贺城仅存𩾇之门等，石井樋则是江户初期引水入城下的取水设施。"
+    },
+    "ja": {
+     "description": "鍋島家の城下町。佐賀城の鯱の門や、江戸初期に城下へ水を引いた石井樋などが残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-201",
+   "name": "長崎街道の宿場町・川港塩田津の歴史的街並み",
+   "prefecture": "佐賀県",
+   "address": "佐賀県嬉野市",
+   "lat": 33.1298,
+   "lng": 130.05952,
+   "description": "長崎街道的宿場町，也是鹽田川的河港，白色灰泥牆的防火商家「居藏家」成排而立。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%94%B0%E6%B4%A5",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiotatsu Post Town",
+     "description": "A post town on the Nagasaki Kaido and a river port, lined with white-plastered, fire-resistant merchant houses."
+    },
+    "zh-Hant": {
+     "description": "長崎街道的宿場町，也是鹽田川的河港，白色灰泥牆的防火商家「居藏家」成排而立。"
+    },
+    "zh-Hans": {
+     "description": "长崎街道的宿场町，也是盐田川的河港，白色灰泥墙的防火商家「居藏家」成排而立。"
+    },
+    "ja": {
+     "description": "長崎街道の宿場町で、塩田川の川港としても栄えた。白漆喰の「居蔵家」が軒を連ねる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-202",
+   "name": "小城鍋島家城下町の遺産（小城公園、星巌寺山門、陣屋跡、三岳寺、見瀧寺など）",
+   "prefecture": "佐賀県",
+   "address": "佐賀県小城市",
+   "lat": 33.28914,
+   "lng": 130.19669,
+   "description": "小城鍋島家的城下町，保留藩主兩代所建的小城公園、陣屋遺址與星巖寺山門等。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%9F%8E%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ogi Nabeshima Castle Town",
+     "description": "The seat of the Ogi branch of the Nabeshima lords, with the park they created, their residence site and old temples."
+    },
+    "zh-Hant": {
+     "description": "小城鍋島家的城下町，保留藩主兩代所建的小城公園、陣屋遺址與星巖寺山門等。"
+    },
+    "zh-Hans": {
+     "description": "小城锅岛家的城下町，保留藩主两代所建的小城公园、阵屋遗址与星岩寺山门等。"
+    },
+    "ja": {
+     "description": "小城鍋島家の城下町。藩主が二代で築いた小城公園のほか、陣屋跡や星巌寺の山門などが残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-203",
+   "name": "肥前浜宿の歴史的街並み",
+   "prefecture": "佐賀県",
+   "address": "佐賀県鹿島市",
+   "lat": 33.09243,
+   "lng": 130.11736,
+   "description": "鹿島市的舊宿場町，以釀酒老鋪林立的「酒藏通」聞名，為傳統建築群保存地區。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hizen Hamashuku",
+     "description": "An old post town in Kashima, Saga, known for its street of sake breweries and protected for its historic buildings."
+    },
+    "zh-Hant": {
+     "description": "鹿島市的舊宿場町，以釀酒老鋪林立的「酒藏通」聞名，為傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "鹿岛市的旧宿场町，以酿酒老铺林立的「酒藏通」闻名，为传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "鹿島市にある宿場町。造り酒屋の並ぶ「酒蔵通り」で知られ、伝統的建造物群保存地区となっている。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-204",
+   "name": "熊本城、水前寺公園",
+   "prefecture": "熊本県",
+   "address": "熊本県熊本市",
+   "lat": 32.80603,
+   "lng": 130.7059,
+   "description": "加藤清正所築、後為細川家居城的熊本城，與細川家於江戶時代營造的庭園水前寺公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumamoto Castle and Suizenji Park",
+     "description": "The castle built by Kato Kiyomasa and later held by the Hosokawa lords, together with the garden they laid out at Suizenji."
+    },
+    "zh-Hant": {
+     "description": "加藤清正所築、後為細川家居城的熊本城，與細川家於江戶時代營造的庭園水前寺公園。"
+    },
+    "zh-Hans": {
+     "description": "加藤清正所筑、后为细川家居城的熊本城，与细川家于江户时代营造的庭园水前寺公园。"
+    },
+    "ja": {
+     "description": "加藤清正が築き細川家が居城とした熊本城と、細川家が江戸時代に造った水前寺公園（水前寺成趣園）。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-205",
+   "name": "通潤橋をはじめとする石橋群",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町、熊本県美里町、熊本県御船町",
+   "lat": 32.68144,
+   "lng": 130.99164,
+   "description": "通潤橋與靈台橋等，由肥後石匠在江戶時代築起的石拱橋群，分布於綠川流域。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsujun Bridge and Stone Bridges of the Midori River",
+     "description": "Edo-period stone arch bridges around the Midori River, including Tsujun Bridge and Reitai Bridge, built by the masons of old Higo Province."
+    },
+    "zh-Hant": {
+     "description": "通潤橋與靈台橋等，由肥後石匠在江戶時代築起的石拱橋群，分布於綠川流域。"
+    },
+    "zh-Hans": {
+     "description": "通润桥与灵台桥等，由肥后石匠在江户时代筑起的石拱桥群，分布于绿川流域。"
+    },
+    "ja": {
+     "description": "通潤橋や霊台橋など、肥後の石工が江戸時代に築いた石橋の数々。緑川の流域に点在する。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-206",
+   "name": "豊前街道の宿場町 山鹿",
+   "prefecture": "熊本県",
+   "address": "熊本県山鹿市",
+   "lat": 33.0163,
+   "lng": 130.68856,
+   "description": "因諸侯參勤交代往來的豐前街道而興盛的宿場町，也是溫泉地，保留著明治時代的戲院八千代座。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%83%E4%BB%A3%E5%BA%A7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamaga Post Town on the Buzen Kaido",
+     "description": "A post town and hot spring on the Buzen Kaido, the road used by feudal lords, with the 1910 Yachiyo-za playhouse."
+    },
+    "zh-Hant": {
+     "description": "因諸侯參勤交代往來的豐前街道而興盛的宿場町，也是溫泉地，保留著明治時代的戲院八千代座。"
+    },
+    "zh-Hans": {
+     "description": "因诸侯参勤交代往来的丰前街道而兴盛的宿场町，也是温泉地，保留著明治时代的戏院八千代座。"
+    },
+    "ja": {
+     "description": "参勤交代の大名が往来した豊前街道の宿場町。温泉の町でもあり、明治の芝居小屋・八千代座が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-207",
+   "name": "三角西港、松合の土蔵白壁建造物群",
+   "prefecture": "熊本県",
+   "address": "熊本県宇城市",
+   "lat": 32.62199,
+   "lng": 130.45575,
+   "description": "明治時代以石材築成的三角西港，與白牆倉庫林立的松合地區。松合的倉庫在2026年熊本地震中受損。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Misumi West Port and Matsuai White-Walled Storehouses",
+     "description": "The stone-built Meiji port of Misumi West and the white-walled storehouses of Matsuai, which were damaged in the 2026 Kumamoto earthquake."
+    },
+    "zh-Hant": {
+     "description": "明治時代以石材築成的三角西港，與白牆倉庫林立的松合地區。松合的倉庫在2026年熊本地震中受損。"
+    },
+    "zh-Hans": {
+     "description": "明治时代以石材筑成的三角西港，与白墙仓库林立的松合地区。松合的仓库在2026年熊本地震中受损。"
+    },
+    "ja": {
+     "description": "明治期に切石で築かれた三角西港と、白壁の土蔵が並ぶ松合の町並み。松合の土蔵は2026年の熊本地震で被災した。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-208",
+   "name": "天草の歴史的文化的遺産（祇園橋、上田家住宅、崎野津天主堂）",
+   "prefecture": "熊本県",
+   "address": "熊本県天草市",
+   "lat": 32.4564,
+   "lng": 130.18809,
+   "description": "天草各地的歷史遺產，包括1832年架設的石造桁橋「祇園橋」、上田家住宅，以及潛伏基督徒之里的崎津天主堂。",
+   "source_url": "https://ja.wikipedia.org/wiki/%EF%A8%91%E6%B4%A5%E9%9B%86%E8%90%BD",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sites of Amakusa (Gion Bridge, Ueda House, Sakitsu Church)",
+     "description": "Scattered heritage of the Amakusa islands: the 1832 stone Gion Bridge, the Ueda family house and the church at Sakitsu."
+    },
+    "zh-Hant": {
+     "description": "天草各地的歷史遺產，包括1832年架設的石造桁橋「祇園橋」、上田家住宅，以及潛伏基督徒之里的崎津天主堂。"
+    },
+    "zh-Hans": {
+     "description": "天草各地的历史遗产，包括1832年架设的石造桁桥「祇园桥」、上田家住宅，以及潜伏基督徒之里的崎津天主堂。"
+    },
+    "ja": {
+     "description": "天草の各地に残る歴史遺産。天保3年（1832年）架橋の石造桁橋・祇園橋、上田家住宅、潜伏キリシタンの里に立つ﨑津天主堂など。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-209",
+   "name": "大友宗麟が築いた城下町",
+   "prefecture": "大分県",
+   "address": "大分県臼杵市",
+   "lat": 33.1222,
+   "lng": 131.80413,
+   "description": "戰國大名大友宗麟以海上小島丹生島築城，並填築灘地開闢的城下町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%87%BC%E6%9D%B5%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Usuki Castle Town",
+     "description": "A castle town founded by the 16th-century lord Otomo Sorin, who fortified a small island and built the town on reclaimed tidal flats."
+    },
+    "zh-Hant": {
+     "description": "戰國大名大友宗麟以海上小島丹生島築城，並填築灘地開闢的城下町。"
+    },
+    "zh-Hans": {
+     "description": "战国大名大友宗麟以海上小岛丹生岛筑城，并填筑滩地开辟的城下町。"
+    },
+    "ja": {
+     "description": "戦国大名・大友宗麟が海に浮かぶ丹生島に城を築き、干潟を埋めて開いた城下町。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-210",
+   "name": "別府八湯、湯けむり、内成の棚田",
+   "prefecture": "大分県",
+   "address": "大分県別府市",
+   "lat": 33.31385,
+   "lng": 131.47533,
+   "description": "別府八處溫泉地的裊裊蒸氣，以及市區南方山坡上約千枚水田組成的內成梯田。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Beppu Hatto Steam and Uchinari Rice Terraces",
+     "description": "The rising steam of Beppu's eight spas and, on the slopes to the south, the thousand or so small paddies of the Uchinari rice terraces."
+    },
+    "zh-Hant": {
+     "description": "別府八處溫泉地的裊裊蒸氣，以及市區南方山坡上約千枚水田組成的內成梯田。"
+    },
+    "zh-Hans": {
+     "description": "别府八处温泉地的袅袅蒸气，以及市区南方山坡上约千枚水田组成的内成梯田。"
+    },
+    "ja": {
+     "description": "八つの温泉地に立つ湯けむりと、市の南の斜面におよそ千枚の水田が重なる内成の棚田。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-211",
+   "name": "商家町豆田町の歴史的街並み",
+   "prefecture": "大分県",
+   "address": "大分県日田市",
+   "lat": 33.32759,
+   "lng": 130.93681,
+   "description": "花月川畔的商家町，留有許多江戶時代以來的商家與土牆倉庫。日田曾為幕府直轄地，此街區為重要傳統建築群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B1%86%E7%94%B0%E7%94%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mameda-machi Merchant Quarter",
+     "description": "A merchant quarter by the Kagetsu River, full of old shops and storehouses from the days when Hita was ruled directly by the shogunate."
+    },
+    "zh-Hant": {
+     "description": "花月川畔的商家町，留有許多江戶時代以來的商家與土牆倉庫。日田曾為幕府直轄地，此街區為重要傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "花月川畔的商家町，留有许多江户时代以来的商家与土墙仓库。日田曾为幕府直辖地，此街区为重要传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "花月川沿いの商家町。日田は幕府の直轄地で、江戸時代以来の商家や土蔵が多く残る。重要伝統的建造物群保存地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-212",
+   "name": "由布院盆地の歴史的遺産（旧日野医院、由布院キリシタン墓群、大杵社の大スギなど）と田園",
+   "prefecture": "大分県",
+   "address": "大分県由布市",
+   "lat": 33.24204,
+   "lng": 131.32415,
+   "description": "由布院盆地的田園與歷史遺產：國家重要文化財的舊日野醫院、基督徒墓群，以及大杵社的巨杉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%97%A5%E9%87%8E%E5%8C%BB%E9%99%A2",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sites and Countryside of Yufuin Basin",
+     "description": "Farmland and historic sites in the Yufuin basin: the old Hino clinic, early Christian graves and the giant cedar of Ogosha Shrine."
+    },
+    "zh-Hant": {
+     "description": "由布院盆地的田園與歷史遺產：國家重要文化財的舊日野醫院、基督徒墓群，以及大杵社的巨杉。"
+    },
+    "zh-Hans": {
+     "description": "由布院盆地的田园与历史遗产：国家重要文化财的旧日野医院、基督徒墓群，以及大杵社的巨杉。"
+    },
+    "ja": {
+     "description": "由布院盆地の田園と、そこに残る歴史遺産。国の重要文化財の旧日野医院、キリシタン墓群、天然記念物の大杵社の大スギなど。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-213",
+   "name": "佐賀関の歴史的文化的遺産（太田缶詰工場、早吸日女神社など）",
+   "prefecture": "大分県",
+   "address": "大分県大分市",
+   "lat": 33.2502,
+   "lng": 131.87842,
+   "description": "佐賀關半島上的歷史遺產，包括太田罐頭工廠，以及流傳大章魚護守神劍傳說的早吸日女神社。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A9%E5%90%B8%E6%97%A5%E5%A5%B3%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Historic Sites of Saganoseki",
+     "description": "Heritage of the Saganoseki peninsula, such as the Ota cannery and Hayasuhime Shrine, with its legend of an octopus guarding a sacred sword."
+    },
+    "zh-Hant": {
+     "description": "佐賀關半島上的歷史遺產，包括太田罐頭工廠，以及流傳大章魚護守神劍傳說的早吸日女神社。"
+    },
+    "zh-Hans": {
+     "description": "佐贺关半岛上的历史遗产，包括太田罐头工厂，以及流传大章鱼护守神剑传说的早吸日女神社。"
+    },
+    "ja": {
+     "description": "佐賀関半島の港町に残る歴史遺産。太田缶詰工場や、大蛸が神剣を守ったという伝説の早吸日女神社など。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-214",
+   "name": "荘園村落遺跡 田染荘小崎地区",
+   "prefecture": "大分県",
+   "address": "大分県豊後高田市",
+   "lat": 33.50817,
+   "lng": 131.5043,
+   "description": "昔日宇佐神宮的莊園，聚落與水田的位置據說自平安、鎌倉時代以來幾乎未變。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9F%93%E8%8D%98",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tashibunosho Osaki Manor Village",
+     "description": "A former estate of Usa Jingu, where the hamlets and rice paddies are said to lie almost exactly as they did in medieval times."
+    },
+    "zh-Hant": {
+     "description": "昔日宇佐神宮的莊園，聚落與水田的位置據說自平安、鎌倉時代以來幾乎未變。"
+    },
+    "zh-Hans": {
+     "description": "昔日宇佐神宫的庄园，聚落与水田的位置据说自平安、镰仓时代以来几乎未变。"
+    },
+    "ja": {
+     "description": "かつての宇佐神宮の荘園。平安・鎌倉時代の集落や水田の位置が、今もほとんど変わらずに残るとされる。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-215",
+   "name": "出島、中島川の石橋群、外国人居留地、深堀鍋島家の陣屋町",
+   "prefecture": "長崎県",
+   "address": "長崎県長崎市",
+   "lat": 32.74352,
+   "lng": 129.87302,
+   "description": "長崎市內的歷史景觀，包括與荷蘭貿易的出島、中島川石橋群、外國人居留地與深堀武家町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dejima and Historic Nagasaki",
+     "description": "Nagasaki's layers of history: the Dutch trading island, old stone bridges, the foreign settlement and a samurai quarter."
+    },
+    "zh-Hant": {
+     "description": "長崎市內的歷史景觀，包括與荷蘭貿易的出島、中島川石橋群、外國人居留地與深堀武家町。"
+    },
+    "zh-Hans": {
+     "description": "长崎市内的历史景观，包括与荷兰贸易的出岛、中岛川石桥群、外国人居留地与深堀武家町。"
+    },
+    "ja": {
+     "description": "オランダ貿易の出島、中島川の石橋群、外国人居留地、深堀の陣屋町と、長崎の歴史を伝える風景。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-216",
+   "name": "神代小路の武家屋敷群及び周辺の歴史的文化的遺産（神代城趾、明治・大正期の建築など）",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市",
+   "lat": 32.868792,
+   "lng": 130.267442,
+   "description": "佐賀藩鍋島一門領地的武家屋敷街，為重要傳統建築群保存地區，鍋島邸與鶴龜城遺址皆在此。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E4%BB%A3%E5%B0%8F%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kojirokuji Samurai Quarter",
+     "description": "A samurai quarter laid out by a branch of the Nabeshima clan, with their residence and a castle site close by."
+    },
+    "zh-Hant": {
+     "description": "佐賀藩鍋島一門領地的武家屋敷街，為重要傳統建築群保存地區，鍋島邸與鶴龜城遺址皆在此。"
+    },
+    "zh-Hans": {
+     "description": "佐贺藩锅岛一门领地的武家屋敷街，为重要传统建筑群保存地区，锅岛邸与鹤龟城遗址皆在此。"
+    },
+    "ja": {
+     "description": "佐賀藩の鍋島一門が治めた領地に整えられた武家屋敷の町。重要伝統的建造物群保存地区で、鍋島邸や鶴亀城跡がある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-217",
+   "name": "伊東家城下町飫肥と港町油津",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日南市",
+   "lat": 31.62911,
+   "lng": 131.3503,
+   "description": "伊東家的城下町飫肥，留有江戶初期的街區與武家宅邸，有「九州小京都」之稱；油津則是輸出飫肥杉的港町。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A3%AB%E8%82%A5%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Obi Castle Town and Aburatsu Port",
+     "description": "Obi, the Ito family's castle town, called the little Kyoto of Kyushu, and Aburatsu, the port that shipped out its cedar."
+    },
+    "zh-Hant": {
+     "description": "伊東家的城下町飫肥，留有江戶初期的街區與武家宅邸，有「九州小京都」之稱；油津則是輸出飫肥杉的港町。"
+    },
+    "zh-Hans": {
+     "description": "伊东家的城下町饫肥，留有江户初期的街区与武家宅邸，有「九州小京都」之称；油津则是输出饫肥杉的港町。"
+    },
+    "ja": {
+     "description": "伊東家の城下町・飫肥は江戸初期の町割りを残し、「九州の小京都」と呼ばれる。油津は飫肥杉の積み出しで栄えた港町。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-218",
+   "name": "廻船問屋の港町",
+   "prefecture": "宮崎県",
+   "address": "宮崎県日向市",
+   "lat": 32.33735,
+   "lng": 131.6111,
+   "description": "耳川河口的港町，曾為高鍋藩的商港，幕末至大正年間因海運業而繁榮。相傳神武天皇由此出航東征。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E3%80%85%E6%B4%A5",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mimitsu Port Town",
+     "description": "A port at the mouth of the Mimi River that prospered from shipping, and in legend the place where Emperor Jimmu set sail."
+    },
+    "zh-Hant": {
+     "description": "耳川河口的港町，曾為高鍋藩的商港，幕末至大正年間因海運業而繁榮。相傳神武天皇由此出航東征。"
+    },
+    "zh-Hans": {
+     "description": "耳川河口的港町，曾为高锅藩的商港，幕末至大正年间因海运业而繁荣。相传神武天皇由此出航东征。"
+    },
+    "ja": {
+     "description": "耳川の河口の港町・美々津。高鍋藩の交易港で、幕末から大正にかけて廻船業でにぎわった。神武天皇の船出の地という伝説も残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-219",
+   "name": "椎葉村十根川の山村集落",
+   "prefecture": "宮崎県",
+   "address": "宮崎県椎葉村",
+   "lat": 32.51222,
+   "lng": 131.1925,
+   "description": "山谷南向斜坡上的山村，住屋、馬廄與倉庫排成一列，以高低層疊的石牆支撐，為重要傳統建築群保存地區。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A4%8E%E8%91%89%E6%9D%91%E5%8D%81%E6%A0%B9%E5%B7%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tonegawa Mountain Village, Shiiba",
+     "description": "A hamlet on a south-facing slope, its houses, stables and storehouses set in single rows on high stone walls."
+    },
+    "zh-Hant": {
+     "description": "山谷南向斜坡上的山村，住屋、馬廄與倉庫排成一列，以高低層疊的石牆支撐，為重要傳統建築群保存地區。"
+    },
+    "zh-Hans": {
+     "description": "山谷南向斜坡上的山村，住屋、马厩与仓库排成一列，以高低层叠的石墙支撑，为重要传统建筑群保存地区。"
+    },
+    "ja": {
+     "description": "谷の南斜面に開けた山村。石垣で築いた屋敷に主屋や馬屋、蔵が横一列に並ぶ。重要伝統的建造物群保存地区。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-220",
+   "name": "西都原古墳群",
+   "prefecture": "宮崎県",
+   "address": "宮崎県西都市",
+   "lat": 32.117778,
+   "lng": 131.389444,
+   "description": "現存約319座古墳的大型古墳群，為國家特別史跡。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E9%83%BD%E5%8E%9F%E5%8F%A4%E5%A2%B3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saitobaru Kofun Cluster",
+     "description": "One of Japan's largest tomb clusters, with 319 surviving mounds, a Special Historic Site."
+    },
+    "zh-Hant": {
+     "description": "現存約319座古墳的大型古墳群，為國家特別史跡。"
+    },
+    "zh-Hans": {
+     "description": "现存约319座古坟的大型古坟群，为国家特别史迹。"
+    },
+    "ja": {
+     "description": "高塚墳319基が残る日本最大級の古墳群。国の特別史跡。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-221",
+   "name": "知覧島津家の武家屋敷群",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県南九州市",
+   "lat": 31.37878,
+   "lng": 130.44502,
+   "description": "知覽的武士聚落街道，石牆與羅漢松樹籬綿延約700公尺，沿途七座庭園為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A_%28%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chiran Samurai Residence Street",
+     "description": "A 700 m lane of samurai houses behind stone walls and hedges in Chiran, with seven gardens that are national Places of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "知覽的武士聚落街道，石牆與羅漢松樹籬綿延約700公尺，沿途七座庭園為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "知览的武士聚落街道，石墙与罗汉松树篱绵延约700公尺，沿途七座庭园为国家名胜。"
+    },
+    "ja": {
+     "description": "石垣とイヌマキの生け垣に囲まれた武家屋敷が約700m続く知覧の道。沿道の七つの庭園は国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-222",
+   "name": "鶴丸城址、城山公園、仙厳園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県鹿児島市",
+   "lat": 31.59883,
+   "lng": 130.55513,
+   "description": "島津家相關史蹟：江戶初期的居城鶴丸城遺址、其背後的城山，以及借景櫻島的別邸庭園仙巖園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%B7%8C%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tsurumaru Castle Ruins, Shiroyama Park and Sengan-en",
+     "description": "Sites of the Shimazu lords: the remains of their castle, the wooded hill behind it, and their villa garden facing Sakurajima."
+    },
+    "zh-Hant": {
+     "description": "島津家相關史蹟：江戶初期的居城鶴丸城遺址、其背後的城山，以及借景櫻島的別邸庭園仙巖園。"
+    },
+    "zh-Hans": {
+     "description": "岛津家相关史迹：江户初期的居城鹤丸城遗址、其背后的城山，以及借景樱岛的别邸庭园仙岩园。"
+    },
+    "ja": {
+     "description": "島津家ゆかりの史跡。江戸時代初めの居城・鶴丸城の跡、その背後の城山、桜島を借景とする別邸の仙巌園。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-223",
+   "name": "入来麓の武家屋敷群、新田神社と参道",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県薩摩川内市",
+   "lat": 31.80659,
+   "lng": 130.43278,
+   "description": "石牆與樹籬相連的武士聚落入來麓，以及供奉瓊瓊杵尊、後方有其陵墓的新田神社與參道。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Iriki-Fumoto Samurai Residences and Nitta Shrine",
+     "description": "The samurai settlement of Iriki-Fumoto and Nitta Shrine, which stands before the tomb said to be that of the god Ninigi."
+    },
+    "zh-Hant": {
+     "description": "石牆與樹籬相連的武士聚落入來麓，以及供奉瓊瓊杵尊、後方有其陵墓的新田神社與參道。"
+    },
+    "zh-Hans": {
+     "description": "石墙与树篱相连的武士聚落入来麓，以及供奉琼琼杵尊、后方有其陵墓的新田神社与参道。"
+    },
+    "ja": {
+     "description": "薩摩藩の武士が暮らした入来麓の町並みと、ニニギノミコトをまつり背後にその陵墓とされる可愛山陵のある新田神社の参道。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-224",
+   "name": "出水麓の武家屋敷群",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県出水市",
+   "lat": 32.07556,
+   "lng": 130.35785,
+   "description": "薩摩藩於各地設置的武士聚落「麓」中最古老、規模最大者，至今留有約50戶武家宅邸。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E6%B0%B4%E9%BA%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Izumi-Fumoto Samurai Residences",
+     "description": "The oldest and largest of the samurai settlements the Satsuma domain kept across its lands, with about 50 warrior houses still standing."
+    },
+    "zh-Hant": {
+     "description": "薩摩藩於各地設置的武士聚落「麓」中最古老、規模最大者，至今留有約50戶武家宅邸。"
+    },
+    "zh-Hans": {
+     "description": "萨摩藩于各地设置的武士聚落「麓」中最古老、规模最大者，至今留有约50户武家宅邸。"
+    },
+    "ja": {
+     "description": "薩摩藩が各地に置いた武士の集落「麓」のうち、最も古く最も大きいもの。約50戸の武家屋敷が残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-225",
+   "name": "竹富島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県竹富町",
+   "lat": 24.329722,
+   "lng": 124.086667,
+   "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%AF%8C%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Taketomi",
+     "description": "An island of red-tiled roofs, coral walls and white-sand lanes."
+    },
+    "zh-Hant": {
+     "description": "紅瓦屋頂、珊瑚石牆與白沙小路的島。"
+    },
+    "zh-Hans": {
+     "description": "红瓦屋顶、珊瑚石墙与白沙小路的岛。"
+    },
+    "ja": {
+     "description": "赤瓦の家とサンゴの石垣、白砂の道が残る島。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-226",
+   "name": "備瀬のフクギ屋敷林",
+   "prefecture": "沖縄県",
+   "address": "沖縄県本部町",
+   "lat": 26.70191,
+   "lng": 127.88016,
+   "description": "福木成排圍繞民宅與小路的聚落，鄰近海洋博公園。",
+   "source_url": "https://j100s.com/rekishitekihudo.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bise Fukugi Tree Village",
+     "description": "A village near Ocean Expo Park whose houses and lanes are wrapped in rows of fukugi trees."
+    },
+    "zh-Hant": {
+     "description": "福木成排圍繞民宅與小路的聚落，鄰近海洋博公園。"
+    },
+    "zh-Hans": {
+     "description": "福木成排围绕民宅与小路的聚落，邻近海洋博公园。"
+    },
+    "ja": {
+     "description": "家々と小道を囲むようにフクギの並木が続く集落。海洋博公園の近くにある。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-227",
+   "name": "渡名喜島",
+   "prefecture": "沖縄県",
+   "address": "沖縄県渡名喜村",
+   "lat": 26.37221,
+   "lng": 127.14141,
+   "description": "觀光開發極少的小島，聚落中紅瓦民宅、福木防風林與石牆保存良好。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E5%90%8D%E5%96%9C%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tonaki Island",
+     "description": "A quiet little island whose village keeps its red-tiled houses, fukugi windbreak trees and stone walls."
+    },
+    "zh-Hant": {
+     "description": "觀光開發極少的小島，聚落中紅瓦民宅、福木防風林與石牆保存良好。"
+    },
+    "zh-Hans": {
+     "description": "观光开发极少的小岛，聚落中红瓦民宅、福木防风林与石墙保存良好。"
+    },
+    "ja": {
+     "description": "観光開発のほとんどない小さな島。赤瓦の家並み、フクギの屋敷林、石垣がよく残る。"
+    }
+   }
+  },
+  {
+   "id": "rekishiteki-fudo-228",
+   "name": "琉球王国のグスク及び関連遺産群",
+   "prefecture": "沖縄県",
+   "address": "沖縄県那覇市、沖縄県今帰仁村、沖縄県うるま市、沖縄県読谷村、沖縄県北中城村、沖縄県中城村、沖縄県南城市",
+   "lat": 26.21703,
+   "lng": 127.71948,
+   "description": "由首里城等城堡遺址、王陵、庭園與聖地共9處組成的世界文化遺產，2000年登錄，訴說琉球王國的歷史。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%90%89%E7%90%83%E7%8E%8B%E5%9B%BD%E3%81%AE%E3%82%B0%E3%82%B9%E3%82%AF%E5%8F%8A%E3%81%B3%E9%96%A2%E9%80%A3%E9%81%BA%E7%94%A3%E7%BE%A4",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+     "description": "Nine castle ruins, tombs, gardens and sacred places of the old Ryukyu Kingdom, a World Heritage Site since 2000."
+    },
+    "zh-Hant": {
+     "description": "由首里城等城堡遺址、王陵、庭園與聖地共9處組成的世界文化遺產，2000年登錄，訴說琉球王國的歷史。"
+    },
+    "zh-Hans": {
+     "description": "由首里城等城堡遗址、王陵、庭园与圣地共9处组成的世界文化遗产，2000年登录，诉说琉球王国的历史。"
+    },
+    "ja": {
+     "description": "首里城などのグスクの跡に王陵、庭園、聖地を合わせた9か所からなる世界文化遺産。2000年に登録された。"
+    }
+   }
+  }
+ ]
+}

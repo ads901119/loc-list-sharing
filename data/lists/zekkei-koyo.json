@@ -1,0 +1,2781 @@
+{
+ "id": "zekkei-koyo",
+ "name": "絶景 紅葉100選",
+ "description": "由票務與出版公司「Pia」旗下的休閒團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的全國賞楓名勝。名為百選，實際收錄102處。",
+ "source_urls": [
+  "https://j100s.com/momiji.html",
+  "https://kawatsuri.com/zekkei-kouyou100/"
+ ],
+ "i18n": {
+  "zh-Hant": {
+   "description": "由票務與出版公司「Pia」旗下的休閒團隊挑選，刊登於佳能會員網站「CANON iMAGE GATEWAY」的全國賞楓名勝。名為百選，實際收錄102處。"
+  },
+  "zh-Hans": {
+   "description": "由票务与出版公司「Pia」旗下的休闲团队挑选，刊登于佳能会员网站「CANON iMAGE GATEWAY」的全国赏枫名胜。名为百选，实际收录102处。"
+  },
+  "en": {
+   "name": "Scenic Autumn Leaves 100 (Canon and Pia)",
+   "description": "Autumn-leaf spots across Japan picked by the Pia Leisure Group for the Canon iMAGE GATEWAY website. Called a list of 100, it actually has 102 places."
+  },
+  "ja": {
+   "description": "ぴあレジャーグループが全国の紅葉の名所から選び、「CANON iMAGE GATEWAY」に掲載したおすすめスポット。名称は100選だが、実際には102か所を収める。",
+   "name": "絶景 紅葉100選"
+  }
+ },
+ "places": [
+  {
+   "id": "zekkei-koyo-001",
+   "name": "大沼国定公園",
+   "prefecture": "北海道",
+   "address": "北海道七飯町、北海道鹿部町、北海道森町",
+   "lat": 41.98537,
+   "lng": 140.65702,
+   "description": "由活火山北海道駒岳與大沼、小沼、蓴菜沼構成的國定公園，大沼一帶為賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%BC%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Onuma Quasi-National Park",
+     "description": "A park made up of the active volcano Hokkaido Komagatake and three lakes, with autumn colour around Lake Onuma."
+    },
+    "zh-Hant": {
+     "description": "由活火山北海道駒岳與大沼、小沼、蓴菜沼構成的國定公園，大沼一帶為賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "由活火山北海道驹岳与大沼、小沼、莼菜沼构成的国定公园，大沼一带为赏枫名所。"
+    },
+    "ja": {
+     "description": "活火山の北海道駒ヶ岳と、大沼・小沼・蓴菜沼からなる国定公園。大沼の周辺は紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-002",
+   "name": "層雲峡 紅葉谷",
+   "prefecture": "北海道",
+   "address": "北海道上川町",
+   "lat": 43.72125,
+   "lng": 142.95797,
+   "description": "層雲峽的山谷，秋天紅葉鮮豔。從溫泉街沿步道走約30分鐘，可抵達紅葉瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B1%A4%E9%9B%B2%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momijidani, Sounkyo",
+     "description": "A valley in Sounkyo Gorge with vivid autumn leaves. A walk of about 30 minutes from the spa town leads to Momiji Falls."
+    },
+    "zh-Hant": {
+     "description": "層雲峽的山谷，秋天紅葉鮮豔。從溫泉街沿步道走約30分鐘，可抵達紅葉瀑布。"
+    },
+    "zh-Hans": {
+     "description": "层云峡的山谷，秋天红叶鲜艳。从温泉街沿步道走约30分钟，可抵达红叶瀑布。"
+    },
+    "ja": {
+     "description": "層雲峡にある紅葉の名所の谷。温泉街から遊歩道を30分ほど歩くと紅葉滝に着く。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-003",
+   "name": "大雪山・旭岳・天人峡",
+   "prefecture": "北海道",
+   "address": "北海道東川町",
+   "lat": 43.663583,
+   "lng": 142.854139,
+   "description": "日本最早入秋的大雪山，9月起旭岳一帶轉紅；山麓的天人峽有落差270公尺的羽衣瀑布。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%9B%AA%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daisetsuzan, Asahidake and Tenninkyo",
+     "description": "Japan's earliest autumn colour, starting in September around Asahidake, with the 270 m Hagoromo Falls below in Tenninkyo."
+    },
+    "zh-Hant": {
+     "description": "日本最早入秋的大雪山，9月起旭岳一帶轉紅；山麓的天人峽有落差270公尺的羽衣瀑布。"
+    },
+    "zh-Hans": {
+     "description": "日本最早入秋的大雪山，9月起旭岳一带转红；山麓的天人峡有落差270公尺的羽衣瀑布。"
+    },
+    "ja": {
+     "description": "日本で最も早く紅葉する大雪山。9月から旭岳が色づき、ふもとの天人峡には落差270mの羽衣の滝がかかる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-004",
+   "name": "中野もみじ山",
+   "prefecture": "青森県",
+   "address": "青森県黒石市",
+   "lat": 40.61068,
+   "lng": 140.68201,
+   "description": "以紅葉聞名的小山，三棵楓樹與三棵大杉樹為黑石市天然紀念物。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakano Momijiyama",
+     "description": "A hill in Kuroishi famed for its maples; three old maples and three giant cedars are city monuments."
+    },
+    "zh-Hant": {
+     "description": "以紅葉聞名的小山，三棵楓樹與三棵大杉樹為黑石市天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "以红叶闻名的小山，三棵枫树与三棵大杉树为黑石市天然纪念物。"
+    },
+    "ja": {
+     "description": "黒石市南中野にある紅葉の名所。3本のもみじと3本の大杉は市の天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-005",
+   "name": "奥入瀬渓流",
+   "prefecture": "青森県",
+   "address": "青森県十和田市",
+   "lat": 40.52528,
+   "lng": 140.9745,
+   "description": "自十和田湖流出約14公里的溪流，沿途瀑布相連，步道兩旁秋季染上紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oirase Stream",
+     "description": "A 14 km stream from Lake Towada, with one waterfall after another and a riverside path popular for autumn colour."
+    },
+    "zh-Hant": {
+     "description": "自十和田湖流出約14公里的溪流，沿途瀑布相連，步道兩旁秋季染上紅葉。"
+    },
+    "zh-Hans": {
+     "description": "自十和田湖流出约14公里的溪流，沿途瀑布相连，步道两旁秋季染上红叶。"
+    },
+    "ja": {
+     "description": "十和田湖から約14km続く渓流。滝が次々に現れ、遊歩道沿いの紅葉を目当てに多くの人が訪れる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-006",
+   "name": "十和田湖",
+   "prefecture": "青森県・秋田県",
+   "address": "青森県十和田市、秋田県小坂町",
+   "lat": 40.464722,
+   "lng": 140.877222,
+   "description": "橫跨青森與秋田的雙重破火山口湖，最深326.8公尺，為日本第三深湖，湖畔秋葉繽紛。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%92%8C%E7%94%B0%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Towada",
+     "description": "A double-caldera lake on the Aomori and Akita border, Japan's third deepest at 326.8 m, ringed by autumn colour."
+    },
+    "zh-Hant": {
+     "description": "橫跨青森與秋田的雙重破火山口湖，最深326.8公尺，為日本第三深湖，湖畔秋葉繽紛。"
+    },
+    "zh-Hans": {
+     "description": "横跨青森与秋田的双重破火山口湖，最深326.8公尺，为日本第三深湖，湖畔秋叶缤纷。"
+    },
+    "ja": {
+     "description": "青森・秋田県境の二重カルデラ湖。水深326.8mは日本で3番目に深く、秋は湖畔が色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-007",
+   "name": "猊鼻渓",
+   "prefecture": "岩手県",
+   "address": "岩手県一関市",
+   "lat": 38.98655,
+   "lng": 141.26508,
+   "description": "砂鐵川畔的溪谷，高數十至百公尺的絕壁綿延約2公里，可搭船遊覽，紅葉與紫藤皆美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%8C%8A%E9%BC%BB%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Geibikei Gorge",
+     "description": "A gorge on the Satetsu River with 2 km of cliffs up to about 100 m high, seen by boat and lovely in autumn."
+    },
+    "zh-Hant": {
+     "description": "砂鐵川畔的溪谷，高數十至百公尺的絕壁綿延約2公里，可搭船遊覽，紅葉與紫藤皆美。"
+    },
+    "zh-Hans": {
+     "description": "砂铁川畔的溪谷，高数十至百公尺的绝壁绵延约2公里，可搭船游览，红叶与紫藤皆美。"
+    },
+    "ja": {
+     "description": "砂鉄川沿いに高さ数十mから100mほどの絶壁が約2km続く渓谷。舟下りで巡り、紅葉や藤も美しい。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-008",
+   "name": "中尊寺",
+   "prefecture": "岩手県",
+   "address": "岩手県平泉町",
+   "lat": 39.001528,
+   "lng": 141.102722,
+   "description": "平泉的天台宗古剎，為世界遺產的構成資產，秋天可賞紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B0%8A%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Chusonji Temple",
+     "description": "A Tendai temple in Hiraizumi, part of the World Heritage site and a place for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "平泉的天台宗古剎，為世界遺產的構成資產，秋天可賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "平泉的天台宗古刹，为世界遗产的构成资产，秋天可赏红叶。"
+    },
+    "ja": {
+     "description": "世界遺産・平泉を構成する天台宗の古刹。秋は境内の紅葉が見られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-009",
+   "name": "鳴子峡",
+   "prefecture": "宮城県",
+   "address": "宮城県大崎市",
+   "lat": 38.736389,
+   "lng": 140.692222,
+   "description": "宮城代表性的賞楓勝地，深谷兩側岩壁披上紅黃。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E5%AD%90%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Naruko Canyon",
+     "description": "Miyagi's most famous autumn gorge, in Kurikoma Quasi-National Park."
+    },
+    "zh-Hant": {
+     "description": "宮城代表性的賞楓勝地，深谷兩側岩壁披上紅黃。"
+    },
+    "zh-Hans": {
+     "description": "宫城代表性的赏枫胜地，深谷两侧岩壁披上红黄。"
+    },
+    "ja": {
+     "description": "宮城県を代表する紅葉の名所。県の名勝で、栗駒国定公園内にある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-010",
+   "name": "円通院",
+   "prefecture": "宮城県",
+   "address": "宮城県松島町",
+   "lat": 38.371288,
+   "lng": 141.05996,
+   "description": "松島的臨濟宗寺院，供奉早逝的伊達光宗，青苔庭園以夜間點燈聞名，又稱「薔薇寺」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%86%86%E9%80%9A%E9%99%A2_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%E6%9D%BE%E5%B3%B6%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Entsuin Temple",
+     "description": "A Zen temple in Matsushima built for a Date heir who died at 19, known for its moss, roses and evening garden lights."
+    },
+    "zh-Hant": {
+     "description": "松島的臨濟宗寺院，供奉早逝的伊達光宗，青苔庭園以夜間點燈聞名，又稱「薔薇寺」。"
+    },
+    "zh-Hans": {
+     "description": "松岛的临济宗寺院，供奉早逝的伊达光宗，青苔庭园以夜间点灯闻名，又称「蔷薇寺」。"
+    },
+    "ja": {
+     "description": "19歳で早世した伊達光宗の菩提寺。苔とバラの庭があり、庭園のライトアップで知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-011",
+   "name": "八幡平国立公園大沼自然遊歩道",
+   "prefecture": "秋田県",
+   "address": "秋田県鹿角市",
+   "lat": 39.98411,
+   "lng": 140.79957,
+   "description": "環繞八幡平大沼的自然步道，屬十和田八幡平國立公園，秋天可賞紅葉。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Onuma Nature Trail, Hachimantai",
+     "description": "A nature trail around the pond of Onuma at Hachimantai, in Towada-Hachimantai National Park, good for autumn colour."
+    },
+    "zh-Hant": {
+     "description": "環繞八幡平大沼的自然步道，屬十和田八幡平國立公園，秋天可賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "环绕八幡平大沼的自然步道，属十和田八幡平国立公园，秋天可赏红叶。"
+    },
+    "ja": {
+     "description": "八幡平の大沼を一周する自然遊歩道。十和田八幡平国立公園にあり、秋は紅葉が楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-012",
+   "name": "安の滝",
+   "prefecture": "秋田県",
+   "address": "秋田県北秋田市",
+   "lat": 39.94414,
+   "lng": 140.61391,
+   "description": "位於打當川上游溪谷的兩段式瀑布，流傳著悲戀傳說，秋天紅葉優美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yasu Falls",
+     "description": "A two-tiered waterfall in the Nakanomata valley, known for a sad love story and autumn colour."
+    },
+    "zh-Hant": {
+     "description": "位於打當川上游溪谷的兩段式瀑布，流傳著悲戀傳說，秋天紅葉優美。"
+    },
+    "zh-Hans": {
+     "description": "位于打当川上游溪谷的两段式瀑布，流传著悲恋传说，秋天红叶优美。"
+    },
+    "ja": {
+     "description": "中ノ又渓谷の奥にある2段の滝。悲恋の伝説が残り、紅葉の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-013",
+   "name": "田沢湖",
+   "prefecture": "秋田県",
+   "address": "秋田県仙北市",
+   "lat": 39.72484,
+   "lng": 140.66327,
+   "description": "日本最深的湖泊，水深423.4公尺，呈圓形，流傳辰子化身為龍的傳說，湖畔立有辰子像。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%B2%A2%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Tazawa",
+     "description": "Japan's deepest lake at 423.4 m, almost round, with a lakeside statue of Tatsuko, a girl of legend who became a dragon."
+    },
+    "zh-Hant": {
+     "description": "日本最深的湖泊，水深423.4公尺，呈圓形，流傳辰子化身為龍的傳說，湖畔立有辰子像。"
+    },
+    "zh-Hans": {
+     "description": "日本最深的湖泊，水深423.4公尺，呈圆形，流传辰子化身为龙的传说，湖畔立有辰子像。"
+    },
+    "ja": {
+     "description": "水深423.4m、日本で最も深い湖。竜になったという辰子の伝説があり、湖畔にたつこ像が立つ。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-014",
+   "name": "もみじ公園",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.24586,
+   "lng": 140.34475,
+   "description": "山形市東原町的公園，原為寶幢寺庭園，秋天紅葉映照園中。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momiji Park, Yamagata",
+     "description": "A park in Yamagata City made from the garden of the former Hodoji Temple, known for its autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "山形市東原町的公園，原為寶幢寺庭園，秋天紅葉映照園中。"
+    },
+    "zh-Hans": {
+     "description": "山形市东原町的公园，原为宝幢寺庭园，秋天红叶映照园中。"
+    },
+    "ja": {
+     "description": "山形市東原町にある、旧宝幢寺の庭園を引き継いだ公園。秋の紅葉で知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-015",
+   "name": "立石寺(山寺)",
+   "prefecture": "山形県",
+   "address": "山形県山形市",
+   "lat": 38.312556,
+   "lng": 140.437389,
+   "description": "芭蕉吟詠蟬聲的天台宗山寺，相傳由圓仁開山，秋天岩山染上紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E7%9F%B3%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yamadera (Risshakuji Temple)",
+     "description": "The mountain temple where Basho wrote of cicadas, said to have been founded by the monk Ennin, with autumn colour on its crags."
+    },
+    "zh-Hant": {
+     "description": "芭蕉吟詠蟬聲的天台宗山寺，相傳由圓仁開山，秋天岩山染上紅葉。"
+    },
+    "zh-Hans": {
+     "description": "芭蕉吟咏蝉声的天台宗山寺，相传由圆仁开山，秋天岩山染上红叶。"
+    },
+    "ja": {
+     "description": "芭蕉が蝉の句を詠んだ天台宗の山寺。円仁の開山と伝わり、秋は岩山が紅葉に染まる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-016",
+   "name": "磐梯吾妻スカイライン",
+   "prefecture": "福島県",
+   "address": "福島県福島市",
+   "lat": 37.72657,
+   "lng": 140.25939,
+   "description": "穿越吾妻連峰的山岳道路，最高點海拔1622公尺，不動澤橋一帶的燕谷以紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E5%90%BE%E5%A6%BB%E9%81%93%E8%B7%AF",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Bandai-Azuma Skyline",
+     "description": "A mountain road over the Azuma range, reaching 1,622 m, with autumn colour around the Fudosawa Bridge."
+    },
+    "zh-Hant": {
+     "description": "穿越吾妻連峰的山岳道路，最高點海拔1622公尺，不動澤橋一帶的燕谷以紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "穿越吾妻连峰的山岳道路，最高点海拔1622公尺，不动泽桥一带的燕谷以红叶闻名。"
+    },
+    "ja": {
+     "description": "吾妻連峰を越える山岳道路。最高点は標高1622m。不動沢橋のかかるつばくろ谷などが紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-017",
+   "name": "五色沼",
+   "prefecture": "福島県",
+   "address": "福島県北塩原村",
+   "lat": 37.65164,
+   "lng": 140.08895,
+   "description": "1888年磐梯山噴火堰塞河川而生的30餘座湖沼，因水質與藻類呈現綠、紅、藍等色彩，設有步道。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%89%B2%E6%B2%BC_%28%E5%8C%97%E5%A1%A9%E5%8E%9F%E6%9D%91%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Goshikinuma Ponds",
+     "description": "Some 30 ponds formed by the 1888 eruption of Mount Bandai, coloured green, red and blue by minerals and algae, linked by a trail."
+    },
+    "zh-Hant": {
+     "description": "1888年磐梯山噴火堰塞河川而生的30餘座湖沼，因水質與藻類呈現綠、紅、藍等色彩，設有步道。"
+    },
+    "zh-Hans": {
+     "description": "1888年磐梯山喷火堰塞河川而生的30余座湖沼，因水质与藻类呈现绿、红、蓝等色彩，设有步道。"
+    },
+    "ja": {
+     "description": "1888年の磐梯山の噴火で生まれた30余りの湖沼群。水質や植物により緑、赤、青に見え、自然探勝路が通る。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-018",
+   "name": "筑波山",
+   "prefecture": "茨城県",
+   "address": "茨城県つくば市",
+   "lat": 36.225333,
+   "lng": 140.106861,
+   "description": "由男體山與女體山組成的雙峰，標高877公尺，是百名山中最低的一座。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E6%B3%A2%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tsukuba",
+     "description": "A twin-peaked mountain of 877 m, the lowest of the 100 Famous Mountains."
+    },
+    "zh-Hant": {
+     "description": "由男體山與女體山組成的雙峰，標高877公尺，是百名山中最低的一座。"
+    },
+    "zh-Hans": {
+     "description": "由男体山与女体山组成的双峰，标高877公尺，是百名山中最低的一座。"
+    },
+    "ja": {
+     "description": "男体山と女体山からなる双耳峰。標高877mは百名山で最も低い。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-019",
+   "name": "袋田の滝",
+   "prefecture": "茨城県",
+   "address": "茨城県大子町",
+   "lat": 36.764194,
+   "lng": 140.407361,
+   "description": "日本三名瀑之一，水流分四段落下，高120公尺、寬73公尺，秋季與紅葉相映成趣。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A2%8B%E7%94%B0%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Fukuroda Falls",
+     "description": "One of Japan's three finest waterfalls, dropping 120 m in four tiers, 73 m wide and framed by autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "日本三名瀑之一，水流分四段落下，高120公尺、寬73公尺，秋季與紅葉相映成趣。"
+    },
+    "zh-Hans": {
+     "description": "日本三名瀑之一，水流分四段落下，高120公尺、宽73公尺，秋季与红叶相映成趣。"
+    },
+    "ja": {
+     "description": "日本三名瀑の一つ。高さ120m、幅73mの岩壁を4段に流れ落ち、秋は紅葉との調和が美しい。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-020",
+   "name": "中禅寺湖",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.73685,
+   "lng": 139.47687,
+   "description": "約兩萬年前男體山噴發堰塞而成的湖泊，最大水深163公尺，南側八丁出島以紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%A6%85%E5%AF%BA%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Chuzenji",
+     "description": "A lake dammed by an eruption of Mount Nantai about 20,000 years ago. The Hatchodejima peninsula is famed for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "約兩萬年前男體山噴發堰塞而成的湖泊，最大水深163公尺，南側八丁出島以紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "约两万年前男体山喷发堰塞而成的湖泊，最大水深163公尺，南侧八丁出岛以红叶闻名。"
+    },
+    "ja": {
+     "description": "約2万年前、男体山の噴火でできた堰止湖。最大水深は163m。南側に突き出す八丁出島は紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-021",
+   "name": "竜頭ノ滝",
+   "prefecture": "栃木県",
+   "address": "栃木県日光市",
+   "lat": 36.75888,
+   "lng": 139.451487,
+   "description": "湯川末流全長210公尺的急斜瀑布，下段分為兩股，形似龍頭，為奧日光最早轉紅的地方之一。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E9%A0%AD%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ryuzu Falls",
+     "description": "A 210 m cascade that splits in two, likened to a dragon's head, where autumn colour comes early in Okunikko."
+    },
+    "zh-Hant": {
+     "description": "湯川末流全長210公尺的急斜瀑布，下段分為兩股，形似龍頭，為奧日光最早轉紅的地方之一。"
+    },
+    "zh-Hans": {
+     "description": "汤川末流全长210公尺的急斜瀑布，下段分为两股，形似龙头，为奥日光最早转红的地方之一。"
+    },
+    "ja": {
+     "description": "湯川の末流、長さ210mの急斜面を流れ下る滝。二手に分かれた姿が竜の頭に見える。奥日光でも紅葉が早い。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-022",
+   "name": "塩原渓谷遊歩道",
+   "prefecture": "栃木県",
+   "address": "栃木県那須塩原市",
+   "lat": 36.96614,
+   "lng": 139.83703,
+   "description": "沿箒川溪谷，連結鹽原溫泉吊橋與瀑布的步道。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shiobara Valley Trail",
+     "description": "A trail along the Hoki River joining the bridges and falls of Shiobara Onsen."
+    },
+    "zh-Hant": {
+     "description": "沿箒川溪谷，連結鹽原溫泉吊橋與瀑布的步道。"
+    },
+    "zh-Hans": {
+     "description": "沿箒川溪谷，连结盐原温泉吊桥与瀑布的步道。"
+    },
+    "ja": {
+     "description": "箒川に沿い、塩原温泉の吊橋や滝をつなぐ歩道。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-023",
+   "name": "谷川岳",
+   "prefecture": "群馬県",
+   "address": "群馬県みなかみ町",
+   "lat": 36.8372,
+   "lng": 138.9297,
+   "description": "群馬與新潟縣境的雙峰山，最高點1977公尺，一之倉澤等險峻岩壁一帶以紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E5%B7%9D%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Tanigawa",
+     "description": "A twin-peaked mountain of 1,977 m whose valleys, below sheer rock walls such as Ichinokurasawa, are known for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "群馬與新潟縣境的雙峰山，最高點1977公尺，一之倉澤等險峻岩壁一帶以紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "群马与新潟县境的双峰山，最高点1977公尺，一之仓泽等险峻岩壁一带以红叶闻名。"
+    },
+    "ja": {
+     "description": "群馬・新潟県境の双耳峰で最高点は1977m。一ノ倉沢など険しい岩壁の沢は紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-024",
+   "name": "国営武蔵丘陵森林公園",
+   "prefecture": "埼玉県",
+   "address": "埼玉県滑川町、埼玉県熊谷市",
+   "lat": 36.09137,
+   "lng": 139.36838,
+   "description": "為紀念明治百年而設的國營公園，1974年開園，丘陵上有赤松與枹櫟林，秋季夜間點燈賞楓。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%AD%A6%E8%94%B5%E4%B8%98%E9%99%B5%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Musashi Kyuryo National Government Park",
+     "description": "A state-run park of wooded hills opened in 1974 to mark a century since the Meiji era, with evening maple viewing in autumn."
+    },
+    "zh-Hant": {
+     "description": "為紀念明治百年而設的國營公園，1974年開園，丘陵上有赤松與枹櫟林，秋季夜間點燈賞楓。"
+    },
+    "zh-Hans": {
+     "description": "为纪念明治百年而设的国营公园，1974年开园，丘陵上有赤松与枹栎林，秋季夜间点灯赏枫。"
+    },
+    "ja": {
+     "description": "明治百年を記念して1974年に開園した国営公園。アカマツやコナラの林が広がり、秋は紅葉の夜間観賞もある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-025",
+   "name": "長瀞渓谷",
+   "prefecture": "埼玉県",
+   "address": "埼玉県長瀞町",
+   "lat": 36.091783,
+   "lng": 139.116997,
+   "description": "荒川沿岸的溪谷，以岩疊與泛舟聞名，為國家名勝暨天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%80%9E%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nagatoro Valley",
+     "description": "A gorge on the Arakawa with broad rock terraces, a national scenic monument."
+    },
+    "zh-Hant": {
+     "description": "荒川沿岸的溪谷，以岩疊與泛舟聞名，為國家名勝暨天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "荒川沿岸的溪谷，以岩叠与泛舟闻名，为国家名胜暨天然纪念物。"
+    },
+    "ja": {
+     "description": "荒川の渓谷。岩畳が広がる国の名勝・天然記念物で、秋は両岸が色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-026",
+   "name": "小松寺",
+   "prefecture": "千葉県",
+   "address": "千葉県南房総市",
+   "lat": 34.968374,
+   "lng": 139.910145,
+   "description": "位於千倉町的真言宗寺院，相傳創建於奈良時代的718年，也是賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E5%AF%BA_%28%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komatsuji Temple",
+     "description": "A Shingon temple in Chikura, said to have been founded in 718 and visited for its autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "位於千倉町的真言宗寺院，相傳創建於奈良時代的718年，也是賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "位于千仓町的真言宗寺院，相传创建于奈良时代的718年，也是赏枫名所。"
+    },
+    "ja": {
+     "description": "千倉町にある真言宗智山派の寺。718年の創建と伝わり、紅葉でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-027",
+   "name": "養老渓谷",
+   "prefecture": "千葉県",
+   "address": "千葉県大多喜町、千葉県市原市",
+   "lat": 35.257611,
+   "lng": 140.160083,
+   "description": "千葉的溪谷，關東紅葉季最晚的地點之一，粟又瀑布長100公尺。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E8%80%81%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoro Gorge",
+     "description": "A Chiba valley with the 100 m-long Awamata Falls, coloured late in the season."
+    },
+    "zh-Hant": {
+     "description": "千葉的溪谷，關東紅葉季最晚的地點之一，粟又瀑布長100公尺。"
+    },
+    "zh-Hans": {
+     "description": "千叶的溪谷，关东红叶季最晚的地点之一，粟又瀑布长100公尺。"
+    },
+    "ja": {
+     "description": "養老川がつくる渓谷。長さ100mの粟又の滝や弘文洞跡がある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-028",
+   "name": "新宿御苑",
+   "prefecture": "東京都",
+   "address": "東京都新宿区、東京都渋谷区",
+   "lat": 35.687169,
+   "lng": 139.710644,
+   "description": "原為信濃高遠藩內藤家的宅邸，融合日式、英式與法式庭園的國民公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shinjuku Gyoen",
+     "description": "Once the estate of the Naito family, now a national garden combining Japanese, English and French styles."
+    },
+    "zh-Hant": {
+     "description": "原為信濃高遠藩內藤家的宅邸，融合日式、英式與法式庭園的國民公園。"
+    },
+    "zh-Hans": {
+     "description": "原为信浓高远藩内藤家的宅邸，融合日式、英式与法式庭园的国民公园。"
+    },
+    "ja": {
+     "description": "信濃高遠藩内藤家の屋敷跡。日本、イギリス、フランスの様式を組み合わせた庭園をもつ国民公園。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-029",
+   "name": "六義園",
+   "prefecture": "東京都",
+   "address": "東京都文京区",
+   "lat": 35.733056,
+   "lng": 139.746667,
+   "description": "柳澤吉保於元祿年間營造的迴遊式庭園，以和歌名勝選出八十八景，春櫻秋楓皆美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Rikugien Garden",
+     "description": "A strolling garden built by Yanagisawa Yoshiyasu around 1700, with scenes drawn from classical poetry, cherries and maples."
+    },
+    "zh-Hant": {
+     "description": "柳澤吉保於元祿年間營造的迴遊式庭園，以和歌名勝選出八十八景，春櫻秋楓皆美。"
+    },
+    "zh-Hans": {
+     "description": "柳泽吉保于元禄年间营造的回游式庭园，以和歌名胜选出八十八景，春樱秋枫皆美。"
+    },
+    "ja": {
+     "description": "柳沢吉保が元禄年間に築いた回遊式庭園。和歌の名所にちなむ八十八境を写し、春の桜と秋の紅葉も名高い。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-030",
+   "name": "高尾山",
+   "prefecture": "東京都",
+   "address": "東京都八王子市",
+   "lat": 35.625278,
+   "lng": 139.243611,
+   "description": "標高599公尺的東京近郊名山，日本遺產，11月紅葉遊客眾多。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B0%BE%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Takao",
+     "description": "Tokyo's favourite mountain at 599 m, recognised as Japan Heritage."
+    },
+    "zh-Hant": {
+     "description": "標高599公尺的東京近郊名山，日本遺產，11月紅葉遊客眾多。"
+    },
+    "zh-Hans": {
+     "description": "标高599公尺的东京近郊名山，日本遗产，11月红叶游客众多。"
+    },
+    "ja": {
+     "description": "標高599mの東京近郊の人気の山。日本遺産に認定されている。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-031",
+   "name": "国営昭和記念公園",
+   "prefecture": "東京都",
+   "address": "東京都立川市、東京都昭島市",
+   "lat": 35.707417,
+   "lng": 139.394306,
+   "description": "橫跨立川與昭島的大型國營公園，秋天銀杏轉黃，落葉鋪成金黃地毯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%96%B6%E6%98%AD%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Showa Memorial Park",
+     "description": "A large national government park in western Tokyo, where ginkgo leaves carpet the ground yellow in autumn."
+    },
+    "zh-Hant": {
+     "description": "橫跨立川與昭島的大型國營公園，秋天銀杏轉黃，落葉鋪成金黃地毯。"
+    },
+    "zh-Hans": {
+     "description": "横跨立川与昭岛的大型国营公园，秋天银杏转黄，落叶铺成金黄地毯。"
+    },
+    "ja": {
+     "description": "立川市と昭島市にまたがる広い国営公園。秋はイチョウが色づき、黄色のじゅうたんが広がる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-032",
+   "name": "明月院",
+   "prefecture": "神奈川県",
+   "address": "神奈川県鎌倉市",
+   "lat": 35.33491,
+   "lng": 139.55164,
+   "description": "以藍色繡球花「明月院藍」聞名的北鎌倉禪寺，秋天紅葉也吸引遊客。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%9C%88%E9%99%A2",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Meigetsuin Temple",
+     "description": "A Zen temple in north Kamakura famous for its blue hydrangeas and also visited for autumn colour."
+    },
+    "zh-Hant": {
+     "description": "以藍色繡球花「明月院藍」聞名的北鎌倉禪寺，秋天紅葉也吸引遊客。"
+    },
+    "zh-Hans": {
+     "description": "以蓝色绣球花「明月院蓝」闻名的北镰仓禅寺，秋天红叶也吸引游客。"
+    },
+    "ja": {
+     "description": "青いアジサイ「明月院ブルー」で名高い北鎌倉の寺。秋の紅葉も見どころとなる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-033",
+   "name": "大山不動尊 大山寺",
+   "prefecture": "神奈川県",
+   "address": "神奈川県伊勢原市",
+   "lat": 35.424524,
+   "lng": 139.248727,
+   "description": "相傳由良辨開創的真言宗寺院，供奉不動明王，江戶時代因「大山詣」香火鼎盛，秋天則為賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%AF%BA_%28%E4%BC%8A%E5%8B%A2%E5%8E%9F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyamadera Temple",
+     "description": "A mountainside temple of Fudo Myoo, a favourite pilgrimage from Edo and now known for its autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "相傳由良辨開創的真言宗寺院，供奉不動明王，江戶時代因「大山詣」香火鼎盛，秋天則為賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "相传由良辨开创的真言宗寺院，供奉不动明王，江户时代因「大山诣」香火鼎盛，秋天则为赏枫名所。"
+    },
+    "ja": {
+     "description": "良弁の開基と伝わり、「大山不動」と呼ばれる真言宗の寺。江戸時代に大山詣りでにぎわい、秋は紅葉の名所となる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-034",
+   "name": "箱根美術館",
+   "prefecture": "神奈川県",
+   "address": "神奈川県箱根町",
+   "lat": 35.248192,
+   "lng": 139.042707,
+   "description": "箱根歷史最久的美術館，苔庭有約130種苔蘚與200棵楓樹，11月楓葉一齊轉紅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E7%BE%8E%E8%A1%93%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hakone Museum of Art",
+     "description": "Hakone's oldest museum, with a moss garden of some 130 species where 200 maples turn red in November."
+    },
+    "zh-Hant": {
+     "description": "箱根歷史最久的美術館，苔庭有約130種苔蘚與200棵楓樹，11月楓葉一齊轉紅。"
+    },
+    "zh-Hans": {
+     "description": "箱根历史最久的美术馆，苔庭有约130种苔藓与200棵枫树，11月枫叶一齐转红。"
+    },
+    "ja": {
+     "description": "箱根で最も古い美術館。約130種の苔と200本のモミジがある苔庭は、11月に一斉に色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-035",
+   "name": "宮ケ瀬湖",
+   "prefecture": "神奈川県",
+   "address": "神奈川県清川村、神奈川県愛川町、神奈川県相模原市緑区",
+   "lat": 35.529444,
+   "lng": 139.229167,
+   "description": "宮瀨水壩形成的東丹澤湖泊，秋天湖畔山林染上紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E3%83%B6%E7%80%AC%E6%B9%96",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Miyagase",
+     "description": "A dam lake in the eastern Tanzawa hills, ringed by autumn colour."
+    },
+    "zh-Hant": {
+     "description": "宮瀨水壩形成的東丹澤湖泊，秋天湖畔山林染上紅葉。"
+    },
+    "zh-Hans": {
+     "description": "宫濑水坝形成的东丹泽湖泊，秋天湖畔山林染上红叶。"
+    },
+    "ja": {
+     "description": "宮ヶ瀬ダムによってできた東丹沢の湖。秋には湖を囲む山々が色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-036",
+   "name": "中野邸美術館 もみじ園",
+   "prefecture": "新潟県",
+   "address": "新潟県新潟市秋葉区",
+   "lat": 37.7501,
+   "lng": 139.11389,
+   "description": "石油大王中野貫一的明治時代宅邸，庭園種有約2000棵楓樹，現名中野邸紀念館。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E9%82%B8%E8%A8%98%E5%BF%B5%E9%A4%A8",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nakano Residence Maple Garden",
+     "description": "The Meiji-era mansion of an oil magnate, with a garden of some 2,000 maples; now called the Nakano Residence Memorial Hall."
+    },
+    "zh-Hant": {
+     "description": "石油大王中野貫一的明治時代宅邸，庭園種有約2000棵楓樹，現名中野邸紀念館。"
+    },
+    "zh-Hans": {
+     "description": "石油大王中野贯一的明治时代宅邸，庭园种有约2000棵枫树，现名中野邸纪念馆。"
+    },
+    "ja": {
+     "description": "石油王・中野貫一が明治期に建てた邸宅。庭には約2000本のモミジが植わる。現在の名は中野邸記念館。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-037",
+   "name": "大佐渡スカイライン",
+   "prefecture": "新潟県",
+   "address": "新潟県佐渡市",
+   "lat": 38.08094,
+   "lng": 138.33329,
+   "description": "沿大佐渡山脈稜線而行的公路，最高點標高942公尺，秋天可沿途賞紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%9C%8C%E9%81%93463%E5%8F%B7%E7%99%BD%E9%9B%B2%E5%8F%B0%E4%B9%99%E5%92%8C%E6%B1%A0%E7%9B%B8%E5%B7%9D%E7%B7%9A",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Osado Skyline",
+     "description": "A ridge road over Sado's northern mountains, rising to 942 m, with sweeping views of autumn colour."
+    },
+    "zh-Hant": {
+     "description": "沿大佐渡山脈稜線而行的公路，最高點標高942公尺，秋天可沿途賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "沿大佐渡山脉棱线而行的公路，最高点标高942公尺，秋天可沿途赏红叶。"
+    },
+    "ja": {
+     "description": "大佐渡山脈の尾根を走る道路。最高地点は標高942mで、秋には山々の紅葉を見渡せる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-038",
+   "name": "西沢渓谷",
+   "prefecture": "山梨県",
+   "address": "山梨県山梨市",
+   "lat": 35.864556,
+   "lng": 138.732028,
+   "description": "笛吹川源流的溪谷，沿健行步道可見連續的瀑布與深潭，秋季紅葉尤其出色。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%B2%A2%E6%B8%93%E8%B0%B7%E3%81%A8%E6%9D%B1%E6%B2%A2%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishizawa Gorge",
+     "description": "A gorge at the source of the Fuefuki River, with a trail past waterfalls and pools and splendid autumn colours."
+    },
+    "zh-Hant": {
+     "description": "笛吹川源流的溪谷，沿健行步道可見連續的瀑布與深潭，秋季紅葉尤其出色。"
+    },
+    "zh-Hans": {
+     "description": "笛吹川源流的溪谷，沿健行步道可见连续的瀑布与深潭，秋季红叶尤其出色。"
+    },
+    "ja": {
+     "description": "笛吹川の源流にある渓谷。滝や淵の続く遊歩道があり、秋の紅葉がとりわけ見事。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-039",
+   "name": "河口湖畔もみじ回廊",
+   "prefecture": "山梨県",
+   "address": "山梨県富士河口湖町",
+   "lat": 35.52559,
+   "lng": 138.76244,
+   "description": "位於河口湖北側河口地區的紅葉步道，以成排楓樹聞名。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momiji Corridor, Lake Kawaguchi",
+     "description": "An autumn walk lined with maples in the Kawaguchi district by Lake Kawaguchi."
+    },
+    "zh-Hant": {
+     "description": "位於河口湖北側河口地區的紅葉步道，以成排楓樹聞名。"
+    },
+    "zh-Hans": {
+     "description": "位于河口湖北侧河口地区的红叶步道，以成排枫树闻名。"
+    },
+    "ja": {
+     "description": "河口湖北岸の河口地区にある、もみじの並ぶ紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-040",
+   "name": "上高地",
+   "prefecture": "長野県",
+   "address": "長野県松本市",
+   "lat": 36.246969,
+   "lng": 137.633333,
+   "description": "梓川清流沿岸的山谷，自河童橋可仰望穗高連峰，為國家特別名勝與特別天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%AB%98%E5%9C%B0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamikochi",
+     "description": "A valley on the clear Azusa River below the Hotaka peaks, protected as a Special Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "梓川清流沿岸的山谷，自河童橋可仰望穗高連峰，為國家特別名勝與特別天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "梓川清流沿岸的山谷，自河童桥可仰望穗高连峰，为国家特别名胜与特别天然纪念物。"
+    },
+    "ja": {
+     "description": "梓川の清流に沿う山岳景勝地。河童橋から穂高の峰々を望む。国の特別名勝・特別天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-041",
+   "name": "小諸城址懐古園",
+   "prefecture": "長野県",
+   "address": "長野県小諸市",
+   "lat": 36.327336,
+   "lng": 138.417247,
+   "description": "小諸城遺址上的公園，保留三之門與石牆，秋季紅葉與春季櫻花同樣吸引眾多遊客。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%AB%B8%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Komoro Castle Ruins Kaikoen",
+     "description": "A park on the site of Komoro Castle, whose gate and stone walls remain. Its autumn leaves draw crowds as the cherries do."
+    },
+    "zh-Hant": {
+     "description": "小諸城遺址上的公園，保留三之門與石牆，秋季紅葉與春季櫻花同樣吸引眾多遊客。"
+    },
+    "zh-Hans": {
+     "description": "小诸城遗址上的公园，保留三之门与石墙，秋季红叶与春季樱花同样吸引众多游客。"
+    },
+    "ja": {
+     "description": "小諸城の跡に広がる公園。三之門と石垣が残り、秋の紅葉も春の桜に負けない人気がある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-042",
+   "name": "白駒の池",
+   "prefecture": "長野県",
+   "address": "長野県佐久穂町、長野県小海町",
+   "lat": 36.051234,
+   "lng": 138.361687,
+   "description": "日本標高2100公尺以上最大的天然湖，四周是長滿青苔的原生林，為紅葉名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%A7%92%E3%81%AE%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirakoma Pond",
+     "description": "Japan's largest natural lake above 2,100 m, set in mossy old forest and known for its autumn colours."
+    },
+    "zh-Hant": {
+     "description": "日本標高2100公尺以上最大的天然湖，四周是長滿青苔的原生林，為紅葉名勝。"
+    },
+    "zh-Hans": {
+     "description": "日本标高2100公尺以上最大的天然湖，四周是长满青苔的原生林，为红叶名胜。"
+    },
+    "ja": {
+     "description": "標高2100m以上では日本最大の天然湖。苔むした原生林に囲まれ、紅葉の名所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-043",
+   "name": "雲場池",
+   "prefecture": "長野県",
+   "address": "長野県軽井沢町",
+   "lat": 36.35209,
+   "lng": 138.626885,
+   "description": "大正時代攔截湧泉小溪而成的池塘，曾有天鵝湖之稱，環池步道秋季紅葉優美。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E5%A0%B4%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kumoba Pond",
+     "description": "A pond made in the 1910s or 20s from a spring-fed stream, once nicknamed Swan Lake, ringed by a path with fine autumn colours."
+    },
+    "zh-Hant": {
+     "description": "大正時代攔截湧泉小溪而成的池塘，曾有天鵝湖之稱，環池步道秋季紅葉優美。"
+    },
+    "zh-Hans": {
+     "description": "大正时代拦截涌泉小溪而成的池塘，曾有天鹅湖之称，环池步道秋季红叶优美。"
+    },
+    "ja": {
+     "description": "大正時代に湧水の小川をせき止めてできた池。「スワンレイク」とも呼ばれ、池をめぐる道の紅葉が美しい。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-044",
+   "name": "高岡古城公園",
+   "prefecture": "富山県",
+   "address": "富山県高岡市",
+   "lat": 36.749167,
+   "lng": 137.020556,
+   "description": "高岡城遺址公園，幾乎完整保有築城當時的護城河，可賞春櫻與秋日紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takaoka Kojo Park",
+     "description": "A park on the site of Takaoka Castle, its original moats intact, with cherry blossom in spring and red leaves in autumn."
+    },
+    "zh-Hant": {
+     "description": "高岡城遺址公園，幾乎完整保有築城當時的護城河，可賞春櫻與秋日紅葉。"
+    },
+    "zh-Hans": {
+     "description": "高冈城遗址公园，几乎完整保有筑城当时的护城河，可赏春樱与秋日红叶。"
+    },
+    "ja": {
+     "description": "高岡城の跡に広がる公園。築城当時の水濠がほぼそのまま残り、春の桜と秋の紅葉が楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-045",
+   "name": "黒部峡谷鉄道沿線",
+   "prefecture": "富山県",
+   "address": "富山県黒部市",
+   "lat": 36.76713,
+   "lng": 137.63375,
+   "description": "搭乘小火車從宇奈月駛向櫸平，沿途欣賞黑部峽谷的紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E9%83%A8%E5%B3%A1%E8%B0%B7%E9%89%84%E9%81%93%E6%9C%AC%E7%B7%9A",
+   "coord_precision": "approximate",
+   "coord_level": "segment",
+   "i18n": {
+    "en": {
+     "name": "Kurobe Gorge Railway in Autumn",
+     "description": "Autumn colour along the Kurobe River, seen from the open trolley train between Unazuki and Keyakidaira."
+    },
+    "zh-Hant": {
+     "description": "搭乘小火車從宇奈月駛向櫸平，沿途欣賞黑部峽谷的紅葉。"
+    },
+    "zh-Hans": {
+     "description": "搭乘小火车从宇奈月驶向榉平，沿途欣赏黑部峡谷的红叶。"
+    },
+    "ja": {
+     "description": "宇奈月から欅平へ黒部川沿いを走るトロッコ電車。車窓に峡谷の紅葉が続く。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-046",
+   "name": "兼六園",
+   "prefecture": "石川県",
+   "address": "石川県金沢市",
+   "lat": 36.561944,
+   "lng": 136.6625,
+   "description": "日本三名園之一，加賀前田家歷代藩主營造的大名庭園，櫻花、紅葉與雪景皆著名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%85%BC%E5%85%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kenrokuen Garden",
+     "description": "One of Japan's three great gardens, shaped by generations of Maeda lords and loved for its cherry blossom and maples."
+    },
+    "zh-Hant": {
+     "description": "日本三名園之一，加賀前田家歷代藩主營造的大名庭園，櫻花、紅葉與雪景皆著名。"
+    },
+    "zh-Hans": {
+     "description": "日本三名园之一，加贺前田家历代藩主营造的大名庭园，樱花、红叶与雪景皆著名。"
+    },
+    "ja": {
+     "description": "日本三名園の一つ。加賀藩主前田家が代々手を加えた大名庭園で、桜や紅葉の名所でもある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-047",
+   "name": "那谷寺",
+   "prefecture": "石川県",
+   "address": "石川県小松市",
+   "lat": 36.313408,
+   "lng": 136.420392,
+   "description": "相傳717年由泰澄開創，奇岩洞窟間建有佛殿，松尾芭蕉曾來訪吟詠，秋天紅葉映襯岩壁。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E8%B0%B7%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Natadera Temple",
+     "description": "A temple said to date from 717, with halls built into strange rock cliffs, praised by the poet Basho and lovely in autumn."
+    },
+    "zh-Hant": {
+     "description": "相傳717年由泰澄開創，奇岩洞窟間建有佛殿，松尾芭蕉曾來訪吟詠，秋天紅葉映襯岩壁。"
+    },
+    "zh-Hans": {
+     "description": "相传717年由泰澄开创，奇岩洞窟间建有佛殿，松尾芭蕉曾来访吟咏，秋天红叶映衬岩壁。"
+    },
+    "ja": {
+     "description": "717年に泰澄が開いたと伝わる寺。岩窟の本殿と奇岩の景観で知られ、芭蕉も句を残した。秋は紅葉が岩肌を彩る。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-048",
+   "name": "刈込池",
+   "prefecture": "福井県",
+   "address": "福井県大野市",
+   "lat": 36.068071,
+   "lng": 136.727326,
+   "description": "打波川上游周長約400公尺的池塘，秋天池面映出紅黃樹葉與積雪的三之峰。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%88%88%E8%BE%BC%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Karikomi Pond",
+     "description": "A small pond in the upper Uchinami valley. In autumn it mirrors coloured leaves and the snow-dusted peak of Sannomine."
+    },
+    "zh-Hant": {
+     "description": "打波川上游周長約400公尺的池塘，秋天池面映出紅黃樹葉與積雪的三之峰。"
+    },
+    "zh-Hans": {
+     "description": "打波川上游周长约400公尺的池塘，秋天池面映出红黄树叶与积雪的三之峰。"
+    },
+    "ja": {
+     "description": "打波川上流にある周囲約400mの池。秋は色づいた木々と雪化粧した三ノ峰が水面に映る。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-049",
+   "name": "西山公園",
+   "prefecture": "福井県",
+   "address": "福井県鯖江市",
+   "lat": 35.950583,
+   "lng": 136.182278,
+   "description": "鯖江市的都市公園，春天有約5萬株杜鵑，11月上旬舉行紅葉祭，園內還有小貓熊。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B1%B1%E5%85%AC%E5%9C%92_%28%E9%AF%96%E6%B1%9F%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nishiyama Park (Sabae)",
+     "description": "A park in Sabae known for 50,000 azaleas, an autumn maple festival in early November and its red pandas."
+    },
+    "zh-Hant": {
+     "description": "鯖江市的都市公園，春天有約5萬株杜鵑，11月上旬舉行紅葉祭，園內還有小貓熊。"
+    },
+    "zh-Hans": {
+     "description": "鲭江市的都市公园，春天有约5万株杜鹃，11月上旬举行红叶祭，园内还有小猫熊。"
+    },
+    "ja": {
+     "description": "約5万株のツツジで知られる公園。11月上旬にはもみじまつりが開かれ、レッサーパンダもいる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-050",
+   "name": "大矢田もみじ谷(大矢田神社)",
+   "prefecture": "岐阜県",
+   "address": "岐阜県美濃市",
+   "lat": 35.555806,
+   "lng": 136.868375,
+   "description": "大矢田神社境內的楓谷，本殿與拜殿為重要文化財。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oyada Maple Valley",
+     "description": "The maple valley of Oyada Shrine, whose 17th-century halls are Important Cultural Properties."
+    },
+    "zh-Hant": {
+     "description": "大矢田神社境內的楓谷，本殿與拜殿為重要文化財。"
+    },
+    "zh-Hans": {
+     "description": "大矢田神社境内的枫谷，本殿与拜殿为重要文化财。"
+    },
+    "ja": {
+     "description": "大矢田神社のもみじ谷。江戸初期の本殿と拝殿は重要文化財。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-051",
+   "name": "曽木公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県土岐市",
+   "lat": 35.296302,
+   "lng": 137.262718,
+   "description": "位於兩條河川匯流處的公園，園內約300棵樹，秋季紅葉倒映池中，形成「逆紅葉」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%9C%A8%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sogi Park",
+     "description": "A park where two rivers meet, with some 300 trees whose autumn colours are mirrored in its ponds."
+    },
+    "zh-Hant": {
+     "description": "位於兩條河川匯流處的公園，園內約300棵樹，秋季紅葉倒映池中，形成「逆紅葉」。"
+    },
+    "zh-Hans": {
+     "description": "位于两条河川汇流处的公园，园内约300棵树，秋季红叶倒映池中，形成「逆红叶」。"
+    },
+    "ja": {
+     "description": "二つの川の合流点にある公園。約300本の木があり、秋は池に「逆さ紅葉」が映る。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-052",
+   "name": "養老公園",
+   "prefecture": "岐阜県",
+   "address": "岐阜県養老町",
+   "lat": 35.282948,
+   "lng": 136.546495,
+   "description": "沿養老山坡展開的公園，園內有落差32公尺的養老瀑布與藝術作品「養老天命反轉地」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E8%80%81%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Yoro Park",
+     "description": "A park on the slopes of Mount Yoro with the 32 m Yoro Falls and the walk-in artwork Site of Reversible Destiny."
+    },
+    "zh-Hant": {
+     "description": "沿養老山坡展開的公園，園內有落差32公尺的養老瀑布與藝術作品「養老天命反轉地」。"
+    },
+    "zh-Hans": {
+     "description": "沿养老山坡展开的公园，园内有落差32公尺的养老瀑布与艺术作品「养老天命反转地」。"
+    },
+    "ja": {
+     "description": "養老山の斜面に広がる公園。落差32mの養老の滝や、アート作品「養老天命反転地」がある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-053",
+   "name": "修善寺虹の郷",
+   "prefecture": "静岡県",
+   "address": "静岡県伊豆市",
+   "lat": 34.974334,
+   "lng": 138.909921,
+   "description": "前身為1924年種植楓樹整備而成的修善寺公園，園內有英國村、加拿大村與迷你鐵路。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E8%99%B9%E3%81%AE%E9%83%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shuzenji Niji no Sato",
+     "description": "A park that grew out of maples planted in 1924, now with British and Canadian villages linked by a miniature railway."
+    },
+    "zh-Hant": {
+     "description": "前身為1924年種植楓樹整備而成的修善寺公園，園內有英國村、加拿大村與迷你鐵路。"
+    },
+    "zh-Hans": {
+     "description": "前身为1924年种植枫树整备而成的修善寺公园，园内有英国村、加拿大村与迷你铁路。"
+    },
+    "ja": {
+     "description": "1924年にもみじを植えて整えた修善寺公園が前身。イギリス村やカナダ村をミニ鉄道が結ぶ。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-054",
+   "name": "小國神社",
+   "prefecture": "静岡県",
+   "address": "静岡県森町",
+   "lat": 34.847169,
+   "lng": 137.899419,
+   "description": "境內以紅葉聞名的神社，曾在武田信玄進攻時支持德川家康，社殿後由家康重建。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%9B%BD%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okuni Shrine",
+     "description": "A shrine known for autumn leaves that sided with Tokugawa Ieyasu against Takeda Shingen and had its halls rebuilt by him."
+    },
+    "zh-Hant": {
+     "description": "境內以紅葉聞名的神社，曾在武田信玄進攻時支持德川家康，社殿後由家康重建。"
+    },
+    "zh-Hans": {
+     "description": "境内以红叶闻名的神社，曾在武田信玄进攻时支持德川家康，社殿后由家康重建。"
+    },
+    "ja": {
+     "description": "境内が紅葉の名所として知られる神社。武田信玄の侵攻時に徳川家康に味方し、のちに家康が社殿を再建した。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-055",
+   "name": "岡崎市東公園",
+   "prefecture": "愛知県",
+   "address": "愛知県岡崎市",
+   "lat": 34.954517,
+   "lng": 137.195492,
+   "description": "1928年開園的都市公園，秋季可賞紅葉，園內有免費入場的動物園與高14公尺的腕龍模型。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%85%AC%E5%9C%92_%28%E5%B2%A1%E5%B4%8E%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Okazaki Higashi Park",
+     "description": "A city park opened in 1928, with autumn leaves, a free zoo and a 14 m model Brachiosaurus."
+    },
+    "zh-Hant": {
+     "description": "1928年開園的都市公園，秋季可賞紅葉，園內有免費入場的動物園與高14公尺的腕龍模型。"
+    },
+    "zh-Hans": {
+     "description": "1928年开园的都市公园，秋季可赏红叶，园内有免费入场的动物园与高14公尺的腕龙模型。"
+    },
+    "ja": {
+     "description": "1928年に開園した都市公園。秋は紅葉が美しく、入園無料の動物園や高さ14mのブラキオサウルスの像がある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-056",
+   "name": "香嵐渓",
+   "prefecture": "愛知県",
+   "address": "愛知県豊田市",
+   "lat": 35.13194,
+   "lng": 137.31301,
+   "description": "巴川溪谷的賞楓勝地，相傳始於1634年香積寺三榮和尚在參道種植楓樹，後由居民陸續增植。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B5%90%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Korankei",
+     "description": "A famous maple valley on the Tomoe River, said to have begun when a priest of Kojakuji Temple planted trees in 1634."
+    },
+    "zh-Hant": {
+     "description": "巴川溪谷的賞楓勝地，相傳始於1634年香積寺三榮和尚在參道種植楓樹，後由居民陸續增植。"
+    },
+    "zh-Hans": {
+     "description": "巴川溪谷的赏枫胜地，相传始于1634年香积寺三荣和尚在参道种植枫树，后由居民陆续增植。"
+    },
+    "ja": {
+     "description": "巴川の渓谷に広がる紅葉の名所。1634年に香積寺の三栄和尚が参道にカエデを植えたのが始まりとされる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-057",
+   "name": "寂光院",
+   "prefecture": "愛知県",
+   "address": "愛知県犬山市",
+   "lat": 35.396294,
+   "lng": 136.962009,
+   "description": "有「尾張紅葉寺」之稱的賞楓名所，寺傳於654年由道昭和尚開創，供奉千手觀音。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%82%E5%85%89%E9%99%A2_%28%E7%8A%AC%E5%B1%B1%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Jakkoin Temple",
+     "description": "A temple loved as the \"Maple Temple of Owari\", said to have been founded in 654 by the monk Dosho."
+    },
+    "zh-Hant": {
+     "description": "有「尾張紅葉寺」之稱的賞楓名所，寺傳於654年由道昭和尚開創，供奉千手觀音。"
+    },
+    "zh-Hans": {
+     "description": "有「尾张红叶寺」之称的赏枫名所，寺传于654年由道昭和尚开创，供奉千手观音。"
+    },
+    "ja": {
+     "description": "「尾張のもみじ寺」と親しまれる紅葉の名所。654年に道昭が開いたと伝わり、本尊は千手観音。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-058",
+   "name": "香落渓",
+   "prefecture": "三重県",
+   "address": "三重県名張市",
+   "lat": 34.57003,
+   "lng": 136.11625,
+   "description": "青蓮寺川上游長約8公里的溪谷，兩岸聳立柱狀節理的岩壁與奇岩，秋天滿山紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E8%90%BD%E6%B8%93",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kaochi Valley",
+     "description": "An 8 km gorge on the upper Shorenji River, with cliffs of columnar rock that glow red with autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "青蓮寺川上游長約8公里的溪谷，兩岸聳立柱狀節理的岩壁與奇岩，秋天滿山紅葉。"
+    },
+    "zh-Hans": {
+     "description": "青莲寺川上游长约8公里的溪谷，两岸耸立柱状节理的岩壁与奇岩，秋天满山红叶。"
+    },
+    "ja": {
+     "description": "青蓮寺川の上流に約8km続く渓谷。柱状節理の断崖や奇岩がそびえ、秋には山が真っ赤に色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-059",
+   "name": "御在所岳",
+   "prefecture": "三重県",
+   "address": "三重県菰野町",
+   "lat": 35.0206,
+   "lng": 136.4178,
+   "description": "標高1212公尺的山，與愛知縣香嵐溪並列東海地方屈指可數的賞楓名勝，也以藤內壁攀岩聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%9C%A8%E6%89%80%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Gozaisho",
+     "description": "A 1,212 m mountain ranked with Korankei among the Tokai region's best places for autumn colour, also known for rock climbing."
+    },
+    "zh-Hant": {
+     "description": "標高1212公尺的山，與愛知縣香嵐溪並列東海地方屈指可數的賞楓名勝，也以藤內壁攀岩聞名。"
+    },
+    "zh-Hans": {
+     "description": "标高1212公尺的山，与爱知县香岚溪并列东海地方屈指可数的赏枫名胜，也以藤内壁攀岩闻名。"
+    },
+    "ja": {
+     "description": "標高1212mの山。愛知の香嵐渓と並ぶ東海地方屈指の紅葉の名所で、岩登りの藤内壁でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-060",
+   "name": "瀞峡",
+   "prefecture": "三重県・奈良県・和歌山県",
+   "address": "三重県熊野市、奈良県十津川村、和歌山県新宮市",
+   "lat": 33.90938,
+   "lng": 135.88077,
+   "description": "北山川上游的峽谷，橫跨三重、奈良、和歌山，分為奧瀞、上瀞、下瀞，下瀞又稱「瀞八丁」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%80%9E%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Dorokyo Gorge",
+     "description": "A gorge of the Kitayama River where Mie, Nara and Wakayama meet. Its lower reach is known as Dorohatcho."
+    },
+    "zh-Hant": {
+     "description": "北山川上游的峽谷，橫跨三重、奈良、和歌山，分為奧瀞、上瀞、下瀞，下瀞又稱「瀞八丁」。"
+    },
+    "zh-Hans": {
+     "description": "北山川上游的峡谷，横跨三重、奈良、和歌山，分为奥瀞、上瀞、下瀞，下瀞又称「瀞八丁」。"
+    },
+    "ja": {
+     "description": "三重・奈良・和歌山の3県にまたがる北山川の峡谷。奥瀞・上瀞・下瀞に分かれ、下瀞は瀞八丁として知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-061",
+   "name": "永源寺",
+   "prefecture": "滋賀県",
+   "address": "滋賀県東近江市",
+   "lat": 35.08058,
+   "lng": 136.31999,
+   "description": "臨濟宗永源寺派大本山，南北朝時代迎寂室元光開山，為滋賀縣內首屈一指的賞楓名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E6%BA%90%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eigenji Temple",
+     "description": "Head temple of the Eigenji branch of Rinzai Zen, founded for the monk Jakushitsu Genko and regarded as Shiga's finest place for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "臨濟宗永源寺派大本山，南北朝時代迎寂室元光開山，為滋賀縣內首屈一指的賞楓名勝。"
+    },
+    "zh-Hans": {
+     "description": "临济宗永源寺派大本山，南北朝时代迎寂室元光开山，为滋贺县内首屈一指的赏枫名胜。"
+    },
+    "ja": {
+     "description": "寂室元光を開山とする臨済宗永源寺派の大本山。滋賀県内随一の紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-062",
+   "name": "西明寺(湖東三山)",
+   "prefecture": "滋賀県",
+   "address": "滋賀県甲良町",
+   "lat": 35.183343,
+   "lng": 136.28475,
+   "description": "湖東三山之一的天台宗寺院，本堂與三重塔為鎌倉時代建築，境內是賞楓名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%98%8E%E5%AF%BA_%28%E6%BB%8B%E8%B3%80%E7%9C%8C%E7%94%B2%E8%89%AF%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Saimyoji Temple",
+     "description": "One of three old Tendai temples east of Lake Biwa, with a Kamakura-period main hall and pagoda among autumn maples."
+    },
+    "zh-Hant": {
+     "description": "湖東三山之一的天台宗寺院，本堂與三重塔為鎌倉時代建築，境內是賞楓名勝。"
+    },
+    "zh-Hans": {
+     "description": "湖东三山之一的天台宗寺院，本堂与三重塔为镰仓时代建筑，境内是赏枫名胜。"
+    },
+    "ja": {
+     "description": "湖東三山の一つに数えられる天台宗の寺。本堂と三重塔は鎌倉時代の建築で、境内は紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-063",
+   "name": "永観堂",
+   "prefecture": "京都府",
+   "address": "京都府京都市左京区",
+   "lat": 35.014711,
+   "lng": 135.793791,
+   "description": "正式名稱為禪林寺，自古有「秋為紅葉永觀堂」之譽，本尊為回首姿態的「回望阿彌陀」。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A6%85%E6%9E%97%E5%AF%BA_%28%E4%BA%AC%E9%83%BD%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Eikando Zenrinji Temple",
+     "description": "Formally Zenrinji, this temple has long been praised for its maples. Its Amida statue looks back over the shoulder."
+    },
+    "zh-Hant": {
+     "description": "正式名稱為禪林寺，自古有「秋為紅葉永觀堂」之譽，本尊為回首姿態的「回望阿彌陀」。"
+    },
+    "zh-Hans": {
+     "description": "正式名称为禅林寺，自古有「秋为红叶永观堂」之誉，本尊为回首姿态的「回望阿弥陀」。"
+    },
+    "ja": {
+     "description": "正式名は禅林寺。古くから「秋はもみじの永観堂」といわれる紅葉の名所で、本尊は「みかえり阿弥陀」。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-064",
+   "name": "三千院",
+   "prefecture": "京都府",
+   "address": "京都府京都市左京区",
+   "lat": 35.119722,
+   "lng": 135.834444,
+   "description": "大原的天台宗寺院，往生極樂院安奉國寶阿彌陀三尊像。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8D%83%E9%99%A2",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sanzen-in Temple",
+     "description": "A temple in Ohara with moss gardens and a National Treasure Amida triad."
+    },
+    "zh-Hant": {
+     "description": "大原的天台宗寺院，往生極樂院安奉國寶阿彌陀三尊像。"
+    },
+    "zh-Hans": {
+     "description": "大原的天台宗寺院，往生极乐院安奉国宝阿弥陀三尊像。"
+    },
+    "ja": {
+     "description": "大原にある天台宗の寺院。往生極楽院に国宝の阿弥陀三尊像を安置する。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-065",
+   "name": "清水寺",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区",
+   "lat": 34.994831,
+   "lng": 135.785003,
+   "description": "世界遺產寺院，秋天時由斷崖上搭建的「清水舞台」俯瞰，錦雲溪滿谷紅葉盡收眼底。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kiyomizu-dera",
+     "description": "A World Heritage temple whose great wooden stage, built out over the hillside, looks down on a valley of autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "世界遺產寺院，秋天時由斷崖上搭建的「清水舞台」俯瞰，錦雲溪滿谷紅葉盡收眼底。"
+    },
+    "zh-Hans": {
+     "description": "世界遗产寺院，秋天时由断崖上搭建的「清水舞台」俯瞰，锦云溪满谷红叶尽收眼底。"
+    },
+    "ja": {
+     "description": "世界遺産の寺。斜面にせり出した「清水の舞台」から、錦雲渓の谷を染める紅葉を見下ろす。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-066",
+   "name": "高台寺",
+   "prefecture": "京都府",
+   "address": "京都府京都市東山区",
+   "lat": 35.000509,
+   "lng": 135.77996,
+   "description": "豐臣秀吉的正室北政所為祈求夫君冥福而建的寺院，傳為小堀遠州所作的庭園秋季紅葉美麗。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8F%B0%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kodaiji Temple",
+     "description": "A temple founded by Toyotomi Hideyoshi's wife in his memory, with autumn colour in a garden attributed to Kobori Enshu."
+    },
+    "zh-Hant": {
+     "description": "豐臣秀吉的正室北政所為祈求夫君冥福而建的寺院，傳為小堀遠州所作的庭園秋季紅葉美麗。"
+    },
+    "zh-Hans": {
+     "description": "丰臣秀吉的正室北政所为祈求夫君冥福而建的寺院，传为小堀远州所作的庭园秋季红叶美丽。"
+    },
+    "ja": {
+     "description": "豊臣秀吉の正室・北政所が秀吉の冥福を祈って建てた寺。小堀遠州作とされる庭園があり、秋は紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-067",
+   "name": "嵐山",
+   "prefecture": "京都府",
+   "address": "京都府京都市西京区、京都府京都市右京区",
+   "lat": 35.009583,
+   "lng": 135.666389,
+   "description": "京都西部標高382公尺的山，也泛指山麓的觀光名勝，自古以櫻花與紅葉聞名，為國家史跡名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B5%90%E5%B1%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Arashiyama",
+     "description": "A 382 m hill in western Kyoto and the sights around its foot, long famous for autumn leaves as well as cherry blossom."
+    },
+    "zh-Hant": {
+     "description": "京都西部標高382公尺的山，也泛指山麓的觀光名勝，自古以櫻花與紅葉聞名，為國家史跡名勝。"
+    },
+    "zh-Hans": {
+     "description": "京都西部标高382公尺的山，也泛指山麓的观光名胜，自古以樱花与红叶闻名，为国家史迹名胜。"
+    },
+    "ja": {
+     "description": "標高382mの山で、桂川の両岸に広がる山麓の観光地も指す。桜と紅葉の名所で、国の史跡名勝。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-068",
+   "name": "大阪府営 箕面公園",
+   "prefecture": "大阪府",
+   "address": "大阪府箕面市",
+   "lat": 34.841056,
+   "lng": 135.471556,
+   "description": "箕面瀑布步道沿線的紅葉名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E3%81%AE%E6%A3%AE%E7%AE%95%E9%9D%A2%E5%9B%BD%E5%AE%9A%E5%85%AC%E5%9C%92",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Minoh Park",
+     "description": "The path to Minoh Falls, famous for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "箕面瀑布步道沿線的紅葉名勝。"
+    },
+    "zh-Hans": {
+     "description": "箕面瀑布步道沿线的红叶名胜。"
+    },
+    "ja": {
+     "description": "箕面滝へ続く滝道のある公園。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-069",
+   "name": "姫路城西御屋敷跡庭園 好古園",
+   "prefecture": "兵庫県",
+   "address": "兵庫県姫路市",
+   "lat": 34.836537,
+   "lng": 134.690297,
+   "description": "姬路城旁的9座日本庭園，最大的「御屋敷之庭」為池泉迴遊式，秋天紅葉點綴園中。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%BD%E5%8F%A4%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kokoen Garden",
+     "description": "Nine gardens beside Himeji Castle, the largest laid out around a pond, coloured by maples in autumn."
+    },
+    "zh-Hant": {
+     "description": "姬路城旁的9座日本庭園，最大的「御屋敷之庭」為池泉迴遊式，秋天紅葉點綴園中。"
+    },
+    "zh-Hans": {
+     "description": "姬路城旁的9座日本庭园，最大的「御屋敷之庭」为池泉回游式，秋天红叶点缀园中。"
+    },
+    "ja": {
+     "description": "姫路城の隣に広がる9つの日本庭園。最大の「御屋敷の庭」は池泉回遊式で、秋は紅葉に彩られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-070",
+   "name": "高源寺",
+   "prefecture": "兵庫県",
+   "address": "兵庫県丹波市",
+   "lat": 35.245444,
+   "lng": 134.972722,
+   "description": "丹波的臨濟宗寺院，以自中國帶回的天目楓聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%BA%90%E5%AF%BA_%28%E4%B8%B9%E6%B3%A2%E5%B8%82%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kogen-ji Temple",
+     "description": "A Zen temple in Tamba, one of the area's best-loved maple spots."
+    },
+    "zh-Hant": {
+     "description": "丹波的臨濟宗寺院，以自中國帶回的天目楓聞名。"
+    },
+    "zh-Hans": {
+     "description": "丹波的临济宗寺院，以自中国带回的天目枫闻名。"
+    },
+    "ja": {
+     "description": "丹波市青垣にある臨済宗の寺院。丹波の紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-071",
+   "name": "奈良公園",
+   "prefecture": "奈良県",
+   "address": "奈良県奈良市",
+   "lat": 34.685556,
+   "lng": 135.843333,
+   "description": "面積約502公頃，鄰接東大寺、興福寺與春日大社，為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nara Park",
+     "description": "A 502 ha park beside Todai-ji, Kofuku-ji and Kasuga Taisha, a national Place of Scenic Beauty."
+    },
+    "zh-Hant": {
+     "description": "面積約502公頃，鄰接東大寺、興福寺與春日大社，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "面积约502公顷，邻接东大寺、兴福寺与春日大社，为国家名胜。"
+    },
+    "ja": {
+     "description": "総面積約502ha。東大寺、興福寺、春日大社に接する、国の名勝の公園。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-072",
+   "name": "談山神社",
+   "prefecture": "奈良県",
+   "address": "奈良県桜井市",
+   "lat": 34.465806,
+   "lng": 135.861654,
+   "description": "祭祀藤原鎌足的神社，以十三重塔與櫻花、紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%AB%87%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tanzan Shrine",
+     "description": "A mountain shrine at Tonomine, famous for cherry blossoms and maples."
+    },
+    "zh-Hant": {
+     "description": "祭祀藤原鎌足的神社，以十三重塔與櫻花、紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "祭祀藤原镰足的神社，以十三重塔与樱花、红叶闻名。"
+    },
+    "ja": {
+     "description": "多武峰にある神社。桜と紅葉の名所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-073",
+   "name": "高野龍神スカイライン",
+   "prefecture": "和歌山県",
+   "address": "和歌山県高野町、和歌山県田辺市",
+   "lat": 34.06091,
+   "lng": 135.56445,
+   "description": "由高野山經護摩壇山通往龍神溫泉、全長42.7公里的山脊道路，沿線海拔多逾千公尺，以紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E9%BE%8D%E7%A5%9E%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Koya-Ryujin Skyline",
+     "description": "A 42.7 km ridge road from Koyasan past Mount Gomadan to Ryujin Onsen, much of it around 1,000 m and busy in autumn colour season."
+    },
+    "zh-Hant": {
+     "description": "由高野山經護摩壇山通往龍神溫泉、全長42.7公里的山脊道路，沿線海拔多逾千公尺，以紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "由高野山经护摩坛山通往龙神温泉、全长42.7公里的山脊道路，沿线海拔多逾千公尺，以红叶闻名。"
+    },
+    "ja": {
+     "description": "高野山から護摩壇山を経て龍神温泉へ至る延長42.7kmの道路。標高1000m級の尾根を走り、紅葉の季節は特ににぎわう。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-074",
+   "name": "芦津渓谷",
+   "prefecture": "鳥取県",
+   "address": "鳥取県智頭町",
+   "lat": 35.27615,
+   "lng": 134.31326,
+   "description": "北股川上游的溪谷，自蘆津延伸至三瀧水庫，兩岸覆蓋山毛櫸與水楢等巨木的原生林，屬國定公園。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E6%B4%A5%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ashizu Valley",
+     "description": "A valley on the upper Kitamata River in Chizu, its sides covered with old-growth forest of beech and oak."
+    },
+    "zh-Hant": {
+     "description": "北股川上游的溪谷，自蘆津延伸至三瀧水庫，兩岸覆蓋山毛櫸與水楢等巨木的原生林，屬國定公園。"
+    },
+    "zh-Hans": {
+     "description": "北股川上游的溪谷，自芦津延伸至三泷水库，两岸覆盖山毛榉与水楢等巨木的原生林，属国定公园。"
+    },
+    "ja": {
+     "description": "北股川上流、芦津から三滝ダムまで続く渓谷。両岸をブナやミズナラなど巨木の原生林が覆い、国定公園に含まれる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-075",
+   "name": "小鹿渓",
+   "prefecture": "鳥取県",
+   "address": "鳥取県三朝町",
+   "lat": 35.37378,
+   "lng": 133.9755,
+   "description": "小鹿川上游的溪谷，有雄淵、雌淵等眾多深潭，兩岸為自然林，以新綠、紅葉與石楠花聞名，為國家名勝。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%B9%BF%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oshika Valley",
+     "description": "A valley of deep river pools in natural forest, a national Place of Scenic Beauty known for fresh greenery, rhododendrons and autumn colour."
+    },
+    "zh-Hant": {
+     "description": "小鹿川上游的溪谷，有雄淵、雌淵等眾多深潭，兩岸為自然林，以新綠、紅葉與石楠花聞名，為國家名勝。"
+    },
+    "zh-Hans": {
+     "description": "小鹿川上游的溪谷，有雄渊、雌渊等众多深潭，两岸为自然林，以新绿、红叶与石楠花闻名，为国家名胜。"
+    },
+    "ja": {
+     "description": "小鹿川上流の渓谷で、国の名勝。雄淵や雌淵など多くの淵が続き、新緑と紅葉、シャクナゲの名所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-076",
+   "name": "鰐淵寺",
+   "prefecture": "島根県",
+   "address": "島根県出雲市",
+   "lat": 35.424009,
+   "lng": 132.748831,
+   "description": "相傳開創於推古天皇時代的天台宗山寺，傳說武僧「弁慶」曾在此修行，還一夜之間從大山寺運來釣鐘。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%B0%90%E6%B7%B5%E5%AF%BA",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Gakuenji Temple",
+     "description": "A mountain temple dating in legend from Empress Suiko's time, where Benkei is said to have trained and carried a bell from Daisenji in one night."
+    },
+    "zh-Hant": {
+     "description": "相傳開創於推古天皇時代的天台宗山寺，傳說武僧「弁慶」曾在此修行，還一夜之間從大山寺運來釣鐘。"
+    },
+    "zh-Hans": {
+     "description": "相传开创于推古天皇时代的天台宗山寺，传说武僧「弁庆」曾在此修行，还一夜之间从大山寺运来钓钟。"
+    },
+    "ja": {
+     "description": "推古天皇の時代の開創と伝わる天台宗の山寺。弁慶が修行し、大山寺から一夜で釣鐘を運んだという伝説が残る。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-077",
+   "name": "堀庭園",
+   "prefecture": "島根県",
+   "address": "島根県津和野町",
+   "lat": 34.49614,
+   "lng": 131.72304,
+   "description": "曾任幕府天領銅山年寄的堀家庭園，為國家名勝，深秋時後山的楓樹染紅。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%BA%AD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Hori Garden",
+     "description": "The garden of the Hori family, copper mine officials under the shogunate, set against a hill of autumn maples."
+    },
+    "zh-Hant": {
+     "description": "曾任幕府天領銅山年寄的堀家庭園，為國家名勝，深秋時後山的楓樹染紅。"
+    },
+    "zh-Hans": {
+     "description": "曾任幕府天领铜山年寄的堀家庭园，为国家名胜，深秋时后山的枫树染红。"
+    },
+    "ja": {
+     "description": "天領の銅山年寄役を務めた堀家の庭園。国の名勝で、秋には借景の裏山のもみじが色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-078",
+   "name": "宇甘渓",
+   "prefecture": "岡山県",
+   "address": "岡山県吉備中央町",
+   "lat": 34.84809,
+   "lng": 133.83399,
+   "description": "宇甘川刻成約4公里的溪谷，為岡山的賞楓勝地。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ukai Gorge",
+     "description": "A 4 km gorge on the Ukai River, a favourite maple spot in Okayama."
+    },
+    "zh-Hant": {
+     "description": "宇甘川刻成約4公里的溪谷，為岡山的賞楓勝地。"
+    },
+    "zh-Hans": {
+     "description": "宇甘川刻成约4公里的溪谷，为冈山的赏枫胜地。"
+    },
+    "ja": {
+     "description": "宇甘川が約4kmにわたって刻む渓谷。岡山県の紅葉の景勝地。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-079",
+   "name": "宮島(紅葉谷公園)",
+   "prefecture": "広島県",
+   "address": "広島県廿日市市",
+   "lat": 34.29381,
+   "lng": 132.32504,
+   "description": "位於日本三景宮島的公園，秋天可在楓樹環繞的山谷中賞紅葉。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%8E%B3%E5%B3%B6",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momijidani Park, Miyajima",
+     "description": "A maple valley park on the island of Miyajima, one of Japan's three classic views."
+    },
+    "zh-Hant": {
+     "description": "位於日本三景宮島的公園，秋天可在楓樹環繞的山谷中賞紅葉。"
+    },
+    "zh-Hans": {
+     "description": "位于日本三景宫岛的公园，秋天可在枫树环绕的山谷中赏红叶。"
+    },
+    "ja": {
+     "description": "日本三景の宮島にある紅葉の名所。秋には谷あいのもみじが色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-080",
+   "name": "紅葉谷公園",
+   "prefecture": "山口県",
+   "address": "山口県岩国市",
+   "lat": 34.16857,
+   "lng": 132.17212,
+   "description": "吉香公園一帶山谷中的森林公園，秋天楓紅。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Momijidani Park (Iwakuni)",
+     "description": "A wooded valley park next to Kikko Park, full of maples that turn red in autumn."
+    },
+    "zh-Hant": {
+     "description": "吉香公園一帶山谷中的森林公園，秋天楓紅。"
+    },
+    "zh-Hans": {
+     "description": "吉香公园一带山谷中的森林公园，秋天枫红。"
+    },
+    "ja": {
+     "description": "吉香公園に続く谷あいの森林公園。秋には紅葉に包まれる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-081",
+   "name": "大歩危・小歩危",
+   "prefecture": "徳島県",
+   "address": "徳島県三好市",
+   "lat": 33.88667,
+   "lng": 133.76056,
+   "description": "吉野川切穿四國山地形成的V字峽谷，岩石奇峭，可乘遊覽船或體驗激流泛舟。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A9%E5%8D%B1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Oboke and Koboke Gorges",
+     "description": "A V-shaped gorge of the Yoshino River with sculpted rocks, seen from sightseeing boats or by rafting its rapids."
+    },
+    "zh-Hant": {
+     "description": "吉野川切穿四國山地形成的V字峽谷，岩石奇峭，可乘遊覽船或體驗激流泛舟。"
+    },
+    "zh-Hans": {
+     "description": "吉野川切穿四国山地形成的V字峡谷，岩石奇峭，可乘游览船或体验激流泛舟。"
+    },
+    "ja": {
+     "description": "吉野川がつくったV字谷の渓谷。岩肌の間を遊覧船が進み、激流のラフティングも楽しめる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-082",
+   "name": "栗林公園",
+   "prefecture": "香川県",
+   "address": "香川県高松市",
+   "lat": 34.329583,
+   "lng": 134.043889,
+   "description": "江戶初期開始營造的大名庭園，1745年完成，為國家特別名勝，面積居日本文化財庭園之冠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E5%85%AC%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ritsurin Garden",
+     "description": "A lord's garden completed in 1745, a Special Place of Scenic Beauty and at 75 ha the largest among Japan's protected gardens."
+    },
+    "zh-Hant": {
+     "description": "江戶初期開始營造的大名庭園，1745年完成，為國家特別名勝，面積居日本文化財庭園之冠。"
+    },
+    "zh-Hans": {
+     "description": "江户初期开始营造的大名庭园，1745年完成，为国家特别名胜，面积居日本文化财庭园之冠。"
+    },
+    "ja": {
+     "description": "江戸初期に始まり、1745年に完成した大名庭園。特別名勝で、文化財庭園では国内最大の約75ha。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-083",
+   "name": "寒霞渓",
+   "prefecture": "香川県",
+   "address": "香川県小豆島町",
+   "lat": 34.51564,
+   "lng": 134.30036,
+   "description": "約1300萬年前火山活動形成的岩層受侵蝕而成的奇岩峽谷，為國家名勝，紅葉與海景並陳。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E9%9C%9E%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kankakei Gorge",
+     "description": "A gorge of cliffs and odd rocks carved from 13-million-year-old volcanic deposits, with autumn colour and sea views."
+    },
+    "zh-Hant": {
+     "description": "約1300萬年前火山活動形成的岩層受侵蝕而成的奇岩峽谷，為國家名勝，紅葉與海景並陳。"
+    },
+    "zh-Hans": {
+     "description": "约1300万年前火山活动形成的岩层受侵蚀而成的奇岩峡谷，为国家名胜，红叶与海景并陈。"
+    },
+    "ja": {
+     "description": "約1300万年前の火山活動でできた岩が浸食された渓谷。奇岩と紅葉、海を一望できる国の名勝。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-084",
+   "name": "滑床渓谷",
+   "prefecture": "愛媛県",
+   "address": "愛媛県宇和島市、愛媛県松野町",
+   "lat": 33.20048,
+   "lng": 132.64776,
+   "description": "花崗岩河床被水流磨得光滑的溪谷，水沿80公尺岩面滑落的雪輪瀑布最為著名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%BB%91%E5%BA%8A%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Nametoko Gorge",
+     "description": "A gorge of water-smoothed granite, best known for Yukiwa Falls sliding 80 m down a single rock face."
+    },
+    "zh-Hant": {
+     "description": "花崗岩河床被水流磨得光滑的溪谷，水沿80公尺岩面滑落的雪輪瀑布最為著名。"
+    },
+    "zh-Hans": {
+     "description": "花岗岩河床被水流磨得光滑的溪谷，水沿80公尺岩面滑落的雪轮瀑布最为著名。"
+    },
+    "ja": {
+     "description": "花崗岩の川床がなめらかに磨かれた渓谷。80mの一枚岩を水が滑り落ちる雪輪の滝が見どころ。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-085",
+   "name": "白滝公園",
+   "prefecture": "愛媛県",
+   "address": "愛媛県大洲市",
+   "lat": 33.58107,
+   "lng": 132.52942,
+   "description": "以瀑布與紅葉聞名，每年11月23日舉行琉璃姬祭。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shirataki Park",
+     "description": "A park of waterfalls and maples in Ozu, with the Rurihime Festival each November."
+    },
+    "zh-Hant": {
+     "description": "以瀑布與紅葉聞名，每年11月23日舉行琉璃姬祭。"
+    },
+    "zh-Hans": {
+     "description": "以瀑布与红叶闻名，每年11月23日举行琉璃姬祭。"
+    },
+    "ja": {
+     "description": "滝と紅葉で知られる公園。11月23日に「るり姫祭り」が開かれる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-086",
+   "name": "面河渓",
+   "prefecture": "愛媛県",
+   "address": "愛媛県久万高原町",
+   "lat": 33.73624,
+   "lng": 133.11496,
+   "description": "仁淀川上游的溪谷，為國家名勝。有五色河原、龜腹、御來光瀑布等景點，也是賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9D%A2%E6%B2%B3%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Omogo Gorge",
+     "description": "A gorge on the upper Niyodo River, a national Place of Scenic Beauty known for rock formations, waterfalls and autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "仁淀川上游的溪谷，為國家名勝。有五色河原、龜腹、御來光瀑布等景點，也是賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "仁淀川上游的溪谷，为国家名胜。有五色河原、龟腹、御来光瀑布等景点，也是赏枫名所。"
+    },
+    "ja": {
+     "description": "仁淀川上流の渓谷で、国の名勝。五色河原、亀腹、御来光の滝などの見どころがあり、紅葉でも知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-087",
+   "name": "黒尊渓谷",
+   "prefecture": "高知県",
+   "address": "高知県四万十市",
+   "lat": 33.10202,
+   "lng": 132.72753,
+   "description": "四萬十川支流黑尊川沿岸的溪谷，以清流與紅葉聞名。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "approximate",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kuroson Gorge",
+     "description": "The valley of the Kuroson, a clear tributary of the Shimanto River, known for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "四萬十川支流黑尊川沿岸的溪谷，以清流與紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "四万十川支流黑尊川沿岸的溪谷，以清流与红叶闻名。"
+    },
+    "ja": {
+     "description": "四万十川の支流、黒尊川の渓谷。清流と紅葉で知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-088",
+   "name": "天狗高原",
+   "prefecture": "高知県",
+   "address": "高知県津野町",
+   "lat": 33.474694,
+   "lng": 132.994556,
+   "description": "四國喀斯特東端的高原，標高1000至1400公尺，可賞雲海與星空。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8B%97%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Tengu Highland",
+     "description": "A highland at 1,000 to 1,400 m, known for seas of cloud and starry skies."
+    },
+    "zh-Hant": {
+     "description": "四國喀斯特東端的高原，標高1000至1400公尺，可賞雲海與星空。"
+    },
+    "zh-Hans": {
+     "description": "四国喀斯特东端的高原，标高1000至1400公尺，可赏云海与星空。"
+    },
+    "ja": {
+     "description": "標高1000〜1400mの高原。雲海と星空の名所として知られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-089",
+   "name": "竈門神社",
+   "prefecture": "福岡県",
+   "address": "福岡県太宰府市",
+   "lat": 33.52883,
+   "lng": 130.552445,
+   "description": "寶滿山麓的神社，相傳為守護大宰府而祀奉灶神，秋季為賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%AB%88%E9%96%80%E7%A5%9E%E7%A4%BE",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kamado Shrine",
+     "description": "A shrine at the foot of Mount Homan, long linked with the protection of Dazaifu and known for autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "寶滿山麓的神社，相傳為守護大宰府而祀奉灶神，秋季為賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "宝满山麓的神社，相传为守护大宰府而祀奉灶神，秋季为赏枫名所。"
+    },
+    "ja": {
+     "description": "宝満山のふもとにある神社。大宰府を守るためカマドの神をまつったとも伝わり、秋は紅葉の名所となる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-090",
+   "name": "秋月城跡",
+   "prefecture": "福岡県",
+   "address": "福岡県朝倉市",
+   "lat": 33.46532,
+   "lng": 130.6955,
+   "description": "1624年黑田長興所築城館的遺址，仍存石牆、護城河與黑門，秋季楓紅映襯。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E6%9C%88%E5%9F%8E",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Akizuki Castle Ruins",
+     "description": "The site of a castle built in 1624 by Kuroda Nagaoki, where walls, moat and the Black Gate are framed by autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "1624年黑田長興所築城館的遺址，仍存石牆、護城河與黑門，秋季楓紅映襯。"
+    },
+    "zh-Hans": {
+     "description": "1624年黑田长兴所筑城馆的遗址，仍存石墙、护城河与黑门，秋季枫红映衬。"
+    },
+    "ja": {
+     "description": "1624年に黒田長興が築いた城の跡。石垣や堀、黒門が残り、秋は紅葉に彩られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-091",
+   "name": "御船山楽園",
+   "prefecture": "佐賀県",
+   "address": "佐賀県武雄市",
+   "lat": 33.181909,
+   "lng": 130.018252,
+   "description": "武雄領主鍋島茂義於1845年完成的別墅庭園，背倚御船山斷崖，以杜鵑與紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E8%88%B9%E5%B1%B1%E6%A5%BD%E5%9C%92",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mifuneyama Rakuen",
+     "description": "A garden completed in 1845 for the lord of Takeo below the cliffs of Mount Mifune, famed for azaleas and autumn leaves."
+    },
+    "zh-Hant": {
+     "description": "武雄領主鍋島茂義於1845年完成的別墅庭園，背倚御船山斷崖，以杜鵑與紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "武雄领主锅岛茂义于1845年完成的别墅庭园，背倚御船山断崖，以杜鹃与红叶闻名。"
+    },
+    "ja": {
+     "description": "武雄領主・鍋島茂義が1845年までに造った別邸の庭園。御船山の断崖を背に、ツツジと紅葉が彩る。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-092",
+   "name": "大興善寺",
+   "prefecture": "佐賀県",
+   "address": "佐賀県基山町",
+   "lat": 33.429683,
+   "lng": 130.496035,
+   "description": "相傳為行基所創的古寺，別名「杜鵑寺」。後山種有5萬株杜鵑，秋季楓紅時於傍晚點燈。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%88%88%E5%96%84%E5%AF%BA_%28%E4%BD%90%E8%B3%80%E7%9C%8C%E5%9F%BA%E5%B1%B1%E7%94%BA%29",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Daikozenji Temple",
+     "description": "An old temple known as the Azalea Temple for the 50,000 bushes on its hill, with maples lit up on autumn evenings."
+    },
+    "zh-Hant": {
+     "description": "相傳為行基所創的古寺，別名「杜鵑寺」。後山種有5萬株杜鵑，秋季楓紅時於傍晚點燈。"
+    },
+    "zh-Hans": {
+     "description": "相传为行基所创的古寺，别名「杜鹃寺」。后山种有5万株杜鹃，秋季枫红时于傍晚点灯。"
+    },
+    "ja": {
+     "description": "行基が創建したと伝わる寺。裏山に5万本のツツジが植えられ「つつじ寺」と呼ばれる。秋は紅葉のライトアップも。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-093",
+   "name": "雲仙岳",
+   "prefecture": "長崎県",
+   "address": "長崎県雲仙市、長崎県島原市、長崎県南島原市",
+   "lat": 32.761342,
+   "lng": 130.298694,
+   "description": "島原半島中央的火山群，主峰平成新山標高1483公尺，形成於1990年代的噴發。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E4%BB%99%E5%B2%B3",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Mount Unzen",
+     "description": "A volcanic group on the Shimabara Peninsula, topped by 1,483 m Heisei Shinzan, born of the 1990s eruption."
+    },
+    "zh-Hant": {
+     "description": "島原半島中央的火山群，主峰平成新山標高1483公尺，形成於1990年代的噴發。"
+    },
+    "zh-Hans": {
+     "description": "岛原半岛中央的火山群，主峰平成新山标高1483公尺，形成于1990年代的喷发。"
+    },
+    "ja": {
+     "description": "島原半島中央部の火山群。最高峰は標高1483mの平成新山。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-094",
+   "name": "菊池渓谷",
+   "prefecture": "熊本県",
+   "address": "熊本県菊池市、熊本県阿蘇市",
+   "lat": 33.00163,
+   "lng": 130.94771,
+   "description": "菊池川源流的溪谷，為避暑與賞楓名所。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B8%93%E8%B0%B7",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kikuchi Gorge",
+     "description": "The source gorge of the Kikuchi River, cool in summer and bright in autumn."
+    },
+    "zh-Hant": {
+     "description": "菊池川源流的溪谷，為避暑與賞楓名所。"
+    },
+    "zh-Hans": {
+     "description": "菊池川源流的溪谷，为避暑与赏枫名所。"
+    },
+    "ja": {
+     "description": "菊池川の源流の渓谷。避暑と紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-095",
+   "name": "蘇陽峡",
+   "prefecture": "熊本県",
+   "address": "熊本県山都町",
+   "lat": 32.72089,
+   "lng": 131.18651,
+   "description": "五瀨川刻成的U字形峽谷，寬200至300公尺，秋天舉行紅葉祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%98%87%E9%99%BD%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Soyo Gorge",
+     "description": "A U-shaped gorge on the Gokase River, 200 to 300 m wide, with a maple festival."
+    },
+    "zh-Hant": {
+     "description": "五瀨川刻成的U字形峽谷，寬200至300公尺，秋天舉行紅葉祭。"
+    },
+    "zh-Hans": {
+     "description": "五濑川刻成的U字形峡谷，宽200至300公尺，秋天举行红叶祭。"
+    },
+    "ja": {
+     "description": "五ヶ瀬川が刻んだU字形の峡谷。幅は200〜300mで、秋にもみじ祭りが開かれる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-096",
+   "name": "深耶馬溪",
+   "prefecture": "大分県",
+   "address": "大分県中津市",
+   "lat": 33.37187,
+   "lng": 131.16519,
+   "description": "耶馬溪中的支流溪谷，奇岩與紅葉相映，其中最負盛名的是可一次望見群峰的「一目八景」。",
+   "source_url": "https://j100s.com/momiji.html",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Shin-Yabakei Gorge",
+     "description": "One of the valleys of Yabakei, where maples colour the strange rocks. It holds the area's most famous view, Hitome Hakkei."
+    },
+    "zh-Hant": {
+     "description": "耶馬溪中的支流溪谷，奇岩與紅葉相映，其中最負盛名的是可一次望見群峰的「一目八景」。"
+    },
+    "zh-Hans": {
+     "description": "耶马溪中的支流溪谷，奇岩与红叶相映，其中最负盛名的是可一次望见群峰的「一目八景」。"
+    },
+    "ja": {
+     "description": "奇岩と紅葉が彩る耶馬渓の谷の一つ。耶馬渓でも最も名高い景勝「一目八景」がある。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-097",
+   "name": "祖母山山麓",
+   "prefecture": "大分県",
+   "address": "大分県豊後大野市",
+   "lat": 32.82165,
+   "lng": 131.388,
+   "description": "標高1756公尺的祖母山大分縣側山麓，擁有豐富的自然林，秋天以紅葉聞名。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E7%A5%96%E6%AF%8D%E5%B1%B1",
+   "coord_precision": "approximate",
+   "coord_level": "district",
+   "i18n": {
+    "en": {
+     "name": "Foot of Mount Sobo",
+     "description": "The Oita side of 1,756 m Mount Sobo, where rich natural forest turns colour in autumn."
+    },
+    "zh-Hant": {
+     "description": "標高1756公尺的祖母山大分縣側山麓，擁有豐富的自然林，秋天以紅葉聞名。"
+    },
+    "zh-Hans": {
+     "description": "标高1756公尺的祖母山大分县侧山麓，拥有丰富的自然林，秋天以红叶闻名。"
+    },
+    "ja": {
+     "description": "標高1756mの祖母山の、大分県側のふもと。豊かな自然林が秋に色づく。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-098",
+   "name": "九酔渓",
+   "prefecture": "大分県",
+   "address": "大分県九重町",
+   "lat": 33.17528,
+   "lng": 131.22444,
+   "description": "深約200公尺的V形谷，山坡覆滿楓樹，為九州首屈一指的賞楓地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%85%94%E6%B8%93",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Kyusuikei Valley",
+     "description": "A 200 m-deep V-shaped valley covered in maples, among the best in Kyushu."
+    },
+    "zh-Hant": {
+     "description": "深約200公尺的V形谷，山坡覆滿楓樹，為九州首屈一指的賞楓地。"
+    },
+    "zh-Hans": {
+     "description": "深约200公尺的V形谷，山坡覆满枫树，为九州首屈一指的赏枫地。"
+    },
+    "ja": {
+     "description": "深さ約200mのV字谷。斜面をモミやカエデが覆い、九州有数の紅葉の名所。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-099",
+   "name": "えびの高原",
+   "prefecture": "宮崎県",
+   "address": "宮崎県えびの市",
+   "lat": 31.94579,
+   "lng": 130.84286,
+   "description": "韓國岳等霧島群山環繞的盆地狀高原，亦有溫泉湧出，還能見到全世界僅自生於此一帶的野海棠。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%B3%E3%81%AE%E9%AB%98%E5%8E%9F",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Ebino Plateau",
+     "description": "A highland ringed by the Kirishima volcanoes, with hot springs and a wild crab apple, the nokaido, found growing wild nowhere else."
+    },
+    "zh-Hant": {
+     "description": "韓國岳等霧島群山環繞的盆地狀高原，亦有溫泉湧出，還能見到全世界僅自生於此一帶的野海棠。"
+    },
+    "zh-Hans": {
+     "description": "韩国岳等雾岛群山环绕的盆地状高原，亦有温泉涌出，还能见到全世界仅自生于此一带的野海棠。"
+    },
+    "ja": {
+     "description": "韓国岳など霧島の山々に囲まれた高原で、温泉も湧く。世界でもこの付近にしか自生しないノカイドウが見られる。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-100",
+   "name": "高千穂峡",
+   "prefecture": "宮崎県",
+   "address": "宮崎県高千穂町",
+   "lat": 32.70261,
+   "lng": 131.30083,
+   "description": "五瀨川侵蝕阿蘇熔岩而成的峽谷，柱狀節理的峭壁相對，瀑布自崖上飛瀉而下，為國家名勝暨天然紀念物。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8D%83%E7%A9%82%E5%B3%A1",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Takachiho Gorge",
+     "description": "A gorge cut by the Gokase River through lava from Aso, with columned cliffs and Manai Falls dropping into the water."
+    },
+    "zh-Hant": {
+     "description": "五瀨川侵蝕阿蘇熔岩而成的峽谷，柱狀節理的峭壁相對，瀑布自崖上飛瀉而下，為國家名勝暨天然紀念物。"
+    },
+    "zh-Hans": {
+     "description": "五濑川侵蚀阿苏熔岩而成的峡谷，柱状节理的峭壁相对，瀑布自崖上飞泻而下，为国家名胜暨天然纪念物。"
+    },
+    "ja": {
+     "description": "五ヶ瀬川が阿蘇の溶岩を刻んだ峡谷。柱状節理の崖がそそり立ち、真名井の滝が流れ落ちる。国の名勝・天然記念物。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-101",
+   "name": "藺牟田池県立自然公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県薩摩川内市",
+   "lat": 31.81822,
+   "lng": 130.46726,
+   "description": "直徑約1公里的火山湖，群山環抱，湖面有泥炭形成的浮島，這在溫暖地區十分罕見，為拉姆薩公約登錄濕地。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E8%97%BA%E7%89%9F%E7%94%B0%E6%B1%A0",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Lake Imuta Prefectural Natural Park",
+     "description": "A crater lake 1 km across, ringed by hills, with floating islands of peat that are rare in a warm climate. It is a Ramsar site."
+    },
+    "zh-Hant": {
+     "description": "直徑約1公里的火山湖，群山環抱，湖面有泥炭形成的浮島，這在溫暖地區十分罕見，為拉姆薩公約登錄濕地。"
+    },
+    "zh-Hans": {
+     "description": "直径约1公里的火山湖，群山环抱，湖面有泥炭形成的浮岛，这在温暖地区十分罕见，为拉姆萨公约登录湿地。"
+    },
+    "ja": {
+     "description": "山々に囲まれた直径約1kmの火山湖。温暖な地域では珍しい泥炭の浮島があり、国の天然記念物でラムサール条約の登録湿地。"
+    }
+   }
+  },
+  {
+   "id": "zekkei-koyo-102",
+   "name": "曽木の滝公園",
+   "prefecture": "鹿児島県",
+   "address": "鹿児島県伊佐市",
+   "lat": 32.011492,
+   "lng": 130.577223,
+   "description": "壯觀瀑布旁的公園，春櫻秋楓，11月下旬舉行紅葉祭。",
+   "source_url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%9C%A8%E3%81%AE%E6%BB%9D",
+   "coord_precision": "exact",
+   "coord_level": "site",
+   "i18n": {
+    "en": {
+     "name": "Sogi Falls Park",
+     "description": "A park beside the broad Sogi Falls, with a maple festival in late November."
+    },
+    "zh-Hant": {
+     "description": "壯觀瀑布旁的公園，春櫻秋楓，11月下旬舉行紅葉祭。"
+    },
+    "zh-Hans": {
+     "description": "壮观瀑布旁的公园，春樱秋枫，11月下旬举行红叶祭。"
+    },
+    "ja": {
+     "description": "川内川の大滝・曽木の滝に面した公園。11月下旬にもみじ祭りが開かれる。"
+    }
+   }
+  }
+ ]
+}
